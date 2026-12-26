@@ -1,5 +1,5 @@
 PYTHON ?= python3
-PORT ?= 8765
+PORT ?= 8787
 FORMATS ?= pdf,cbz,epub
 
 .PHONY: help release chapters books publish-plan publish-prepare publish site test letter editor check clean
@@ -15,7 +15,7 @@ help:
 	@echo "  make site      Preview the index site and RSS feeds in output/site/"
 	@echo "  make test      Run the release and lettering editor tests"
 	@echo "  make letter    Regenerate programmatic lettering pages from clean-art/ + layouts/"
-	@echo "  make editor    Fix balloon tails by hand in the browser (PORT=8765)"
+	@echo "  make editor    Fix balloon tails by hand in the browser (PORT=8787)"
 	@echo "  make check     Run repository hygiene checks (absolute paths, symlinks, briefs)"
 	@echo "  make clean     Remove generated output/ artifacts"
 

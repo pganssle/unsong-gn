@@ -494,7 +494,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Fix the lettering of a comic page by hand, in the browser.")
-    parser.add_argument("--port", type=int, default=8765, help="0 picks a free one (default: %(default)s)")
+    parser.add_argument("--port", type=int, default=8787, help="0 picks a free one (default: %(default)s)")
     parser.add_argument("--layouts", type=pathlib.Path, default=HERE / "layouts", help="the folder of layout files")
     args = parser.parse_args()
     if not args.layouts.is_dir():
