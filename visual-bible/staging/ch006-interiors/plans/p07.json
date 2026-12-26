@@ -1,0 +1,79 @@
+{
+ "script": [
+  "ch006",
+  7
+ ],
+ "panels": {
+  "1": [
+   109,
+   113,
+   1003,
+   1514
+  ],
+  "2": [
+   1045,
+   113,
+   1939,
+   1514
+  ],
+  "3": [
+   109,
+   1556,
+   1003,
+   2958
+  ],
+  "4": [
+   1045,
+   1556,
+   1939,
+   2958
+  ]
+ },
+ "place": [
+  {
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "corner": "top-left",
+   "lines": 6
+  },
+  {
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "corner": "bottom-right",
+   "lines": 3
+  },
+  {
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "corner": "top-centre",
+   "lines": 6
+  },
+  {
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "corner": "top-centre",
+   "lines": 5
+  },
+  {
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "corner": "top-centre",
+   "lines": 6
+  }
+ ]
+}

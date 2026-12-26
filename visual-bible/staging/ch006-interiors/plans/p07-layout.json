@@ -1,0 +1,105 @@
+{
+ "art": null,
+ "script": [
+  "ch006",
+  7
+ ],
+ "items": [
+  {
+   "voice": "speech",
+   "at": [
+    379,
+    276
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    4,
+    4,
+    5,
+    3,
+    5,
+    4
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    768,
+    1410
+   ],
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    2,
+    4,
+    4
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1492,
+    287
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    6,
+    6,
+    5,
+    5,
+    6,
+    5
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    556,
+    1707
+   ],
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    6,
+    4,
+    5,
+    4,
+    7
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1492,
+    1730
+   ],
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    4,
+    6,
+    5,
+    5,
+    4,
+    5
+   ]
+  }
+ ]
+}

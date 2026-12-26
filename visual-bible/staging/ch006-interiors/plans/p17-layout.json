@@ -1,0 +1,125 @@
+{
+ "art": null,
+ "script": [
+  "ch006",
+  17
+ ],
+ "items": [
+  {
+   "voice": "caption",
+   "at": [
+    137,
+    139
+   ],
+   "from": [
+    1,
+    "captions",
+    0
+   ],
+   "breaks": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1688,
+    194
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    1,
+    4
+   ]
+  },
+  {
+   "voice": "telepathy",
+   "at": [
+    1068,
+    1224
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    1
+   ],
+   "frame": "cream"
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1638,
+    1815
+   ],
+   "from": [
+    2,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    4,
+    2,
+    6,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "voice": "telepathy",
+   "at": [
+    224,
+    2189
+   ],
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    1,
+    1
+   ],
+   "frame": "cream"
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1745,
+    2872
+   ],
+   "from": [
+    3,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    5,
+    5,
+    3,
+    3,
+    4,
+    4,
+    5,
+    8
+   ]
+  }
+ ]
+}
