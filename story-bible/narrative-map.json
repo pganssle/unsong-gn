@@ -1,0 +1,26 @@
+{
+  "title": "Unsong",
+  "author": "Scott Alexander",
+  "source_manifest": "source/manifest.json",
+  "scope": "Book I opening pilot (Prologue, Chapter 1, Interlude א, Chapter 2) with full-book structural map",
+  "books": [
+    {
+      "book": "Prologue",
+      "source_chapters": ["ch002.txt"],
+      "summary": "Christmas Eve 1968: bizarre omens unfold across Earth while Apollo 8 reads Genesis from lunar orbit and crashes into the crystal sphere surrounding the world."
+    },
+    {
+      "book": "Book I: Genesis",
+      "source_chapters": ["ch004.txt", "ch005.txt", "ch006.txt"],
+      "summary": "Introduces Aaron Smith-Teller at Countenance in Palo Alto, the cracked-sky post-1968 world (Nixon & Uriel), Aaron's accidental discovery of the 58-letter Vital Name (neshamah), and the underground Unitarian choir in San Jose with Ana Thurmond, Erica Lowry, and the angel Pirindiel."
+    }
+  ],
+  "pilot_chapters": [
+    {
+      "chapter_id": "ch001",
+      "label": "Prologue + Chapter 1: Dark Satanic Mills",
+      "source_files": ["source/chapters/ch002.txt", "source/chapters/ch004.txt"],
+      "narrative_job": "Hook the reader with Apollo 8 shattering the crystal sphere (1968), then smash-cut to May 10, 2017 Palo Alto where 22-year-old ex-Stanford kabbalist Aaron Smith-Teller grinds minimum wage at Countenance, gets fined $70 by UNSONG for speaking the Wakening Name, and accidentally discovers the 58-letter Name that bestows a divine soul (neshamah)."
+    }
+  ]
+}

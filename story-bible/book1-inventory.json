@@ -1,0 +1,1869 @@
+{
+  "title": "Book I factual inventory: Interlude א through Chapter 6",
+  "status": "draft_for_review",
+  "scope": [
+    "source/chapters/ch005.txt:L1-L55",
+    "source/chapters/ch006.txt:L1-L107",
+    "source/chapters/ch007.txt:L1-L93",
+    "source/chapters/ch008.txt:L1-L98",
+    "source/chapters/ch009.txt:L1-L64",
+    "source/chapters/ch010.txt:L1-L437",
+    "source/chapters/ch011.txt:L1-L39",
+    "source/chapters/ch012.txt:L1-L119"
+  ],
+  "conventions": {
+    "quote": "Verbatim source text. A line break in the source file is shown as one space.",
+    "source_span": "Workspace-relative path and 1-based line numbers.",
+    "existing_id": "Matching id in story-bible/characters.json or settings.json, where there is one.",
+    "presence": "on_page, voice_only, flashback, mentioned_only or interlude subject."
+  },
+  "chapters": [
+    {
+      "source_file": "source/chapters/ch005.txt",
+      "title": "Interlude א: The Cracks In The Sky",
+      "date": "March 14, 1969",
+      "place": "Washington, DC",
+      "narration": "third person"
+    },
+    {
+      "source_file": "source/chapters/ch006.txt",
+      "title": "Chapter 2: Arise To Spiritual Strife",
+      "date": "May 10, 2017",
+      "place": "San Jose",
+      "narration": "Aaron, first person"
+    },
+    {
+      "source_file": "source/chapters/ch007.txt",
+      "title": "Interlude ב: The Code of the World",
+      "date": "March 2017 (publication date)",
+      "place": "Stevensite Standard article",
+      "narration": "essay by Aaron"
+    },
+    {
+      "source_file": "source/chapters/ch008.txt",
+      "title": "Chapter 3: On A Cloud I Saw A Child",
+      "date": "September 29, 1990",
+      "place": "Gulf of Mexico",
+      "narration": "third person"
+    },
+    {
+      "source_file": "source/chapters/ch009.txt",
+      "title": "Chapter 4: Tools Were Made And Born Were Hands",
+      "date": "May 10, 2017",
+      "place": "San Jose",
+      "narration": "Aaron, first person"
+    },
+    {
+      "source_file": "source/chapters/ch010.txt",
+      "title": "Chapter 5: Never Seek To Tell Thy Love",
+      "date": "Flashbacks before May 2017",
+      "place": "Bay Area",
+      "narration": "Aaron, first person"
+    },
+    {
+      "source_file": "source/chapters/ch011.txt",
+      "title": "Interlude ג: Cantors and Singers",
+      "date": "Undated",
+      "place": "Essay",
+      "narration": "essay"
+    },
+    {
+      "source_file": "source/chapters/ch012.txt",
+      "title": "Chapter 6: Till We Have Built Jerusalem",
+      "date": "Early morning, May 11, 2017",
+      "place": "San Jose",
+      "narration": "Aaron, first person"
+    }
+  ],
+  "characters": [
+    {
+      "key": "aaron-smith-teller",
+      "name": "Aaron Smith-Teller",
+      "existing_id": "char-001",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt:L9",
+      "first_in_scope": "source/chapters/ch006.txt:L9",
+      "not_stated_in_source": "Hair colour, build and everyday clothing are not described in ch002-ch026.",
+      "continuity": "Glasses on until the vision-correcting Name in the early morning of May 11, 2017 (ch012), then off.",
+      "details": [
+        {
+          "category": "prop",
+          "quote": "I spoke it once, then took off my glasses. I had perfect 20-20 vision.",
+          "source_span": "source/chapters/ch012.txt:L34"
+        },
+        {
+          "category": "role",
+          "quote": "So a few words about security from our choir director, Brother Aaron.",
+          "source_span": "source/chapters/ch006.txt:L49"
+        },
+        {
+          "category": "behavior",
+          "quote": "I strode confidently to the front of the assembly.",
+          "source_span": "source/chapters/ch006.txt:L51"
+        },
+        {
+          "category": "behavior",
+          "quote": "If you’re not a freaky mnemonist like me",
+          "source_span": "source/chapters/ch006.txt:L88"
+        },
+        {
+          "category": "prop",
+          "quote": "I reached into my pocket, pulled out my scroll wheel",
+          "source_span": "source/chapters/ch010.txt:L298"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "I think I had a white one at the bottom of a drawer, unworn.",
+          "source_span": "source/chapters/ch010.txt:L174"
+        },
+        {
+          "category": "background",
+          "quote": "I was expelled from Stanford for publishing a method for breaking klipot.",
+          "source_span": "source/chapters/ch010.txt:L138"
+        },
+        {
+          "category": "background",
+          "quote": "My great-uncle Edward Teller invented the hydrogen bomb.",
+          "source_span": "source/chapters/ch012.txt:L54"
+        }
+      ]
+    },
+    {
+      "key": "ana-thurmond",
+      "name": "Ana Thurmond",
+      "existing_id": "char-002",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt:L77 (telepathy only)",
+      "first_in_scope": "source/chapters/ch006.txt:L18",
+      "not_stated_in_source": "Age is not stated in ch002-ch026.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "she was like 5’4, maybe 5’5",
+          "source_span": "source/chapters/ch010.txt:L12"
+        },
+        {
+          "category": "physical",
+          "quote": "a pretty girl with blonde hair in a sort of bun",
+          "source_span": "source/chapters/ch010.txt:L31"
+        },
+        {
+          "category": "physical",
+          "quote": "My girl was short and had blond hair in a sort of bun and spoke way too fast.",
+          "source_span": "source/chapters/ch010.txt:L33"
+        },
+        {
+          "category": "physical",
+          "quote": "my short blonde girl with the pale blue eyes, the girl with the ladder",
+          "source_span": "source/chapters/ch010.txt:L55"
+        },
+        {
+          "category": "physical",
+          "quote": "ran her fingers through her pale blonde hair",
+          "source_span": "source/chapters/ch010.txt:L63"
+        },
+        {
+          "category": "voice",
+          "quote": "She had the voice of a singer, lowercase-s",
+          "source_span": "source/chapters/ch010.txt:L194"
+        },
+        {
+          "category": "voice",
+          "quote": "I swear to God she said “Euphemism.”",
+          "source_span": "source/chapters/ch010.txt:L10"
+        },
+        {
+          "category": "behavior",
+          "quote": "She was reading a book and pretending to ignore everybody, while actually shooting me psychic commentary",
+          "source_span": "source/chapters/ch006.txt:L18"
+        },
+        {
+          "category": "prop",
+          "quote": "She looked ethereally beautiful as she descended the staircase, a bag of books in her hand.",
+          "source_span": "source/chapters/ch010.txt:L192"
+        },
+        {
+          "category": "role",
+          "quote": "named the Augustine Distinguished Scholar in Theodicy",
+          "source_span": "source/chapters/ch010.txt:L165"
+        },
+        {
+          "category": "background",
+          "quote": "I’m a grad student at Stanford",
+          "source_span": "source/chapters/ch010.txt:L154"
+        },
+        {
+          "category": "background",
+          "quote": "“Aaron,” she said. “I’m asexual.”",
+          "source_span": "source/chapters/ch010.txt:L313"
+        }
+      ]
+    },
+    {
+      "key": "erica-lowry",
+      "name": "Erica Lowry",
+      "existing_id": "char-004",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L12",
+      "first_in_scope": "source/chapters/ch006.txt:L12",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "a tall girl with dark hair that looked like it had rejected a mohawk as too conformist",
+          "source_span": "source/chapters/ch010.txt:L33"
+        },
+        {
+          "category": "physical",
+          "quote": "Her hair was in something that made mohawks look conservative",
+          "source_span": "source/chapters/ch006.txt:L12"
+        },
+        {
+          "category": "physical",
+          "quote": "hairstyles seemed to be inspired by the crests on species of extinct reptiles",
+          "source_span": "source/chapters/ch010.txt:L34"
+        },
+        {
+          "category": "physical",
+          "quote": "although you couldn’t see it now she had the flaming chalice symbol of Unitarianism tattooed on her shoulder",
+          "source_span": "source/chapters/ch006.txt:L12"
+        },
+        {
+          "category": "role",
+          "quote": "our fearless leader, and editor of the Stevensite Standard alternative newspaper",
+          "source_span": "source/chapters/ch006.txt:L12-L14"
+        },
+        {
+          "category": "role",
+          "quote": "Also the leaseholder for our group home. Also Ana’s cousin.",
+          "source_span": "source/chapters/ch006.txt:L14"
+        },
+        {
+          "category": "behavior",
+          "quote": "She stood on a chair, and started giving what from then on I would always recognize as The Spiel.",
+          "source_span": "source/chapters/ch010.txt:L122"
+        },
+        {
+          "category": "prop",
+          "quote": "so she picked up three balls and began to orate",
+          "source_span": "source/chapters/ch010.txt:L124"
+        },
+        {
+          "category": "behavior",
+          "quote": "She was a really good cook",
+          "source_span": "source/chapters/ch010.txt:L175"
+        }
+      ]
+    },
+    {
+      "key": "pirindiel",
+      "name": "Pirindiel",
+      "existing_id": "char-005",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L33",
+      "first_in_scope": "source/chapters/ch006.txt:L33",
+      "continuity": "Outside this scope, ch020.txt:L35 adds a halo ('A haloed head peeked out').",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Pirindiel was certainly tall and beautiful",
+          "source_span": "source/chapters/ch006.txt:L33"
+        },
+        {
+          "category": "physical",
+          "quote": "a kind of awkward deer-in-the-headlights look",
+          "source_span": "source/chapters/ch006.txt:L33"
+        },
+        {
+          "category": "physical",
+          "quote": "ducking and fidgeting awkwardly to fit his tall winged form through the door",
+          "source_span": "source/chapters/ch010.txt:L178"
+        },
+        {
+          "category": "prop",
+          "quote": "He held out a bouquet of extremely dead flowers.",
+          "source_span": "source/chapters/ch010.txt:L178"
+        },
+        {
+          "category": "prop",
+          "quote": "sword of fire materializing in his hands",
+          "source_span": "source/chapters/ch010.txt:L289"
+        },
+        {
+          "category": "role",
+          "quote": "You invited a fallen angel to the dinner party? Really?",
+          "source_span": "source/chapters/ch010.txt:L180"
+        },
+        {
+          "category": "rule",
+          "quote": "Angels cannot sing the Names",
+          "source_span": "source/chapters/ch006.txt:L87"
+        },
+        {
+          "category": "rule",
+          "quote": "forgetting little things like the tendency of earthly life to decay and die",
+          "source_span": "source/chapters/ch010.txt:L191"
+        }
+      ]
+    },
+    {
+      "key": "uriel",
+      "name": "Archangel Uriel",
+      "presence": "voice_only in ch005 (1969); on_page in ch008 (1990)",
+      "first_mention": "source/chapters/ch004.txt:L23",
+      "first_appearance": "source/chapters/ch005.txt:L47",
+      "first_in_scope": "source/chapters/ch005.txt:L47",
+      "lettering": "All dialogue is in capitals in the source.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "He is five hundred feet tall",
+          "source_span": "source/chapters/ch008.txt:L5"
+        },
+        {
+          "category": "physical",
+          "quote": "dressed in luminous white, with great golden wings protruding from his back, and eyes that glowed gold like the sun",
+          "source_span": "source/chapters/ch008.txt:L19"
+        },
+        {
+          "category": "physical",
+          "quote": "Uriel’s great golden eyes narrowed.",
+          "source_span": "source/chapters/ch008.txt:L60"
+        },
+        {
+          "category": "effect",
+          "quote": "around him whirl colorful streams of letters from every alphabet and syllabary and abjad of every culture in history",
+          "source_span": "source/chapters/ch008.txt:L5"
+        },
+        {
+          "category": "behavior",
+          "quote": "The archangel started fidgeting awkwardly.",
+          "source_span": "source/chapters/ch008.txt:L73"
+        },
+        {
+          "category": "voice",
+          "quote": "HELLO PRESIDENT NIXON. THIS IS THE ARCHANGEL URIEL.",
+          "source_span": "source/chapters/ch005.txt:L47"
+        },
+        {
+          "category": "state",
+          "quote": "I AM STILL MOSTLY METAPHORICAL",
+          "source_span": "source/chapters/ch005.txt:L47"
+        }
+      ]
+    },
+    {
+      "key": "sohu",
+      "name": "Sohu",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch008.txt:L11",
+      "first_in_scope": "source/chapters/ch008.txt:L11",
+      "continuity": "Her father is not named in ch005-ch012.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "She was young, even for a human, maybe only seven or eight years old. She had light brown skin, dark brown eyes, braided black hair.",
+          "source_span": "source/chapters/ch008.txt:L14"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "She was wearing a life jacket.",
+          "source_span": "source/chapters/ch008.txt:L14"
+        },
+        {
+          "category": "prop",
+          "quote": "The girl, sopping wet, still shaking, still holding the paddle.",
+          "source_span": "source/chapters/ch008.txt:L19"
+        },
+        {
+          "category": "prop",
+          "quote": "Father got a very stern look on his face and said I was to get in the flying kayak",
+          "source_span": "source/chapters/ch008.txt:L35"
+        },
+        {
+          "category": "ability",
+          "quote": "Sohu reached up and plucked one of the letters from the cloud whirling around them.",
+          "source_span": "source/chapters/ch008.txt:L27"
+        },
+        {
+          "category": "behavior",
+          "quote": "Sohu wiggled her ears.",
+          "source_span": "source/chapters/ch008.txt:L45"
+        }
+      ]
+    },
+    {
+      "key": "bill-dodd",
+      "name": "Bill Dodd",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L18",
+      "first_in_scope": "source/chapters/ch006.txt:L18",
+      "details": [
+        {
+          "category": "introduction",
+          "quote": "as Bill Dodd and Karen Happick came through the door arm in arm",
+          "source_span": "source/chapters/ch006.txt:L18"
+        },
+        {
+          "category": "background",
+          "quote": "He’d been a physics grad student at Berkeley before ending as one of the washed-up scientists",
+          "source_span": "source/chapters/ch010.txt:L171"
+        },
+        {
+          "category": "voice",
+          "quote": "“As a physicist, I think…”",
+          "source_span": "source/chapters/ch010.txt:L171"
+        },
+        {
+          "category": "prop",
+          "quote": "It was expensive. It was lightweight. It was blindingly fast. And it was an Apple.",
+          "source_span": "source/chapters/ch012.txt:L111"
+        }
+      ]
+    },
+    {
+      "key": "karen-happick",
+      "name": "Karen Happick",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L18",
+      "details": [
+        {
+          "category": "introduction",
+          "quote": "as Bill Dodd and Karen Happick came through the door arm in arm",
+          "source_span": "source/chapters/ch006.txt:L18"
+        },
+        {
+          "category": "background",
+          "quote": "Karen Happick from the North Bay had been selling them at cost",
+          "source_span": "source/chapters/ch010.txt:L174"
+        }
+      ]
+    },
+    {
+      "key": "brian-young",
+      "name": "Brian Young",
+      "presence": "on_page (flashback)",
+      "first_appearance": "source/chapters/ch010.txt:L99",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "He was tall and looked like he worked out.",
+          "source_span": "source/chapters/ch010.txt:L99"
+        },
+        {
+          "category": "behavior",
+          "quote": "“Brian Young,” he said, barely looking up from his paper.",
+          "source_span": "source/chapters/ch010.txt:L100"
+        },
+        {
+          "category": "behavior",
+          "quote": "Brian’s the strong, silent type",
+          "source_span": "source/chapters/ch010.txt:L103"
+        }
+      ]
+    },
+    {
+      "key": "eli-foss",
+      "name": "Eliot \"Eli\" Foss",
+      "presence": "on_page (flashback)",
+      "first_appearance": "source/chapters/ch010.txt:L172",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "Calm, quiet Eliot",
+          "source_span": "source/chapters/ch010.txt:L172"
+        },
+        {
+          "category": "background",
+          "quote": "Erica had picked him up at a Unitarian meeting in Oakland",
+          "source_span": "source/chapters/ch010.txt:L172"
+        },
+        {
+          "category": "background",
+          "quote": "Rumor had it that he was actually religious instead of meta-ironically religious",
+          "source_span": "source/chapters/ch010.txt:L172"
+        }
+      ]
+    },
+    {
+      "key": "ally-hu",
+      "name": "Ally Hu",
+      "presence": "on_page (flashback)",
+      "first_appearance": "source/chapters/ch010.txt:L173",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "who was smiling awkwardly and talking to Eliot in her crisp, overly-enunciated English",
+          "source_span": "source/chapters/ch010.txt:L173"
+        },
+        {
+          "category": "background",
+          "quote": "Her family had been bigwigs in the Harmonious Jade Dragon Empire before the latest round of purges.",
+          "source_span": "source/chapters/ch010.txt:L173"
+        }
+      ]
+    },
+    {
+      "key": "zoe-farr",
+      "name": "Zoe Farr",
+      "presence": "on_page (flashback)",
+      "first_appearance": "source/chapters/ch010.txt:L174",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "She was in a tight pink t-shirt with a big yud on it.",
+          "source_span": "source/chapters/ch010.txt:L174"
+        },
+        {
+          "category": "background",
+          "quote": "“I was raised Catholic,” said Zoe Farr.",
+          "source_span": "source/chapters/ch010.txt:L242"
+        }
+      ]
+    },
+    {
+      "key": "david",
+      "name": "David (rabbinical student)",
+      "presence": "on_page (flashback)",
+      "first_appearance": "source/chapters/ch010.txt:L34",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "a cherubic-faced young man with absolutely perfect curly hair whose name I think was David",
+          "source_span": "source/chapters/ch010.txt:L34"
+        }
+      ]
+    },
+    {
+      "key": "tall-housemate",
+      "name": "Unnamed Ithaca resident",
+      "presence": "on_page (flashback)",
+      "first_appearance": "source/chapters/ch010.txt:L303",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "a tall Asian guy who didn’t like to talk very much",
+          "source_span": "source/chapters/ch010.txt:L303"
+        }
+      ]
+    },
+    {
+      "key": "leather-jacket-guy",
+      "name": "Unnamed congregant in a leather jacket",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L14",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "She was chatting with a guy in a leather jacket",
+          "source_span": "source/chapters/ch006.txt:L14"
+        }
+      ]
+    },
+    {
+      "key": "unitarian-congregation",
+      "name": "San Jose Unitarian congregation (group)",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L9",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "mostly male twenty or thirty-somethings in jeans and hoodies, shuffling in awkwardly, grumbling about traffic",
+          "source_span": "source/chapters/ch006.txt:L9"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "these men of the ratty t-shirts and faded jeans",
+          "source_span": "source/chapters/ch006.txt:L9"
+        },
+        {
+          "category": "count",
+          "quote": "There were twenty-eight of us there; twenty-seven humans plus Pirindiel.",
+          "source_span": "source/chapters/ch006.txt:L87"
+        },
+        {
+          "category": "count",
+          "quote": "only twenty of the humans were up for participating",
+          "source_span": "source/chapters/ch006.txt:L87"
+        }
+      ]
+    },
+    {
+      "key": "richard-nixon",
+      "name": "Richard Nixon",
+      "presence": "on_page (1969)",
+      "lettering": "His swearing appears as '[expletive deleted]' in the source.",
+      "first_appearance": "source/chapters/ch005.txt:L6",
+      "details": [
+        {
+          "category": "state",
+          "quote": "Richard Nixon was confused and upset.",
+          "source_span": "source/chapters/ch005.txt:L6"
+        },
+        {
+          "category": "voice",
+          "quote": "I’m the [expletive deleted] President, Helms!",
+          "source_span": "source/chapters/ch005.txt:L17"
+        },
+        {
+          "category": "behavior",
+          "quote": "He sat down on the piano bench and performed a flawless rendition of Bach’s Concerto I in D Minor.",
+          "source_span": "source/chapters/ch005.txt:L54"
+        }
+      ]
+    },
+    {
+      "key": "cia-head-helms",
+      "name": "Helms, head of the CIA",
+      "presence": "on_page (1969)",
+      "first_appearance": "source/chapters/ch005.txt:L14",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "The head of the CIA had just stood there, unflappable.",
+          "source_span": "source/chapters/ch005.txt:L14"
+        }
+      ]
+    },
+    {
+      "key": "weather-bureau-head",
+      "name": "Head of the Weather Bureau",
+      "presence": "on_page (1969)",
+      "first_appearance": "source/chapters/ch005.txt:L34",
+      "details": [
+        {
+          "category": "introduction",
+          "quote": "He had been meeting with a man from the Weather Bureau",
+          "source_span": "source/chapters/ch005.txt:L34"
+        },
+        {
+          "category": "behavior",
+          "quote": "The head of the Weather Bureau stared at the president shouting into a toy red telephone",
+          "source_span": "source/chapters/ch005.txt:L50"
+        }
+      ]
+    },
+    {
+      "key": "interpreter",
+      "name": "Russian interpreter",
+      "presence": "on_page (1969)",
+      "first_appearance": "source/chapters/ch005.txt:L33",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "“Allo,” the interpreter had said, then started looking more and more puzzled.",
+          "source_span": "source/chapters/ch005.txt:L33"
+        }
+      ]
+    },
+    {
+      "key": "adrian-teller",
+      "name": "Adrian Teller (Aaron's father)",
+      "presence": "on_page (flashback, Aaron aged thirteen)",
+      "first_appearance": "source/chapters/ch012.txt:L54",
+      "details": [
+        {
+          "category": "background",
+          "quote": "My father Adrian Teller had followed in his footsteps and spent the ’90s conducting unspecified nuclear research at Livermore Laboratories",
+          "source_span": "source/chapters/ch012.txt:L54"
+        },
+        {
+          "category": "prop",
+          "quote": "He gave me a gift – a biography of Edward Teller, what else?",
+          "source_span": "source/chapters/ch012.txt:L57"
+        }
+      ]
+    },
+    {
+      "key": "aaron-mother",
+      "name": "Aaron's mother (unnamed)",
+      "presence": "flashback",
+      "first_appearance": "source/chapters/ch010.txt:L8",
+      "details": [
+        {
+          "category": "background",
+          "quote": "My mother had been a waitress at the cafeteria there.",
+          "source_span": "source/chapters/ch012.txt:L54"
+        },
+        {
+          "category": "physical",
+          "quote": "the same glimmer of greed in their eye",
+          "source_span": "source/chapters/ch012.txt:L55"
+        },
+        {
+          "category": "state",
+          "quote": "she had been depressed and bitter for my entire life",
+          "source_span": "source/chapters/ch012.txt:L57"
+        }
+      ]
+    },
+    {
+      "key": "comet-king",
+      "name": "The Comet King",
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch004.txt:L23",
+      "not_stated_in_source": "No physical description in ch005-ch012.",
+      "details": [
+        {
+          "category": "lore",
+          "quote": "When the Comet King besieged Hell",
+          "source_span": "source/chapters/ch011.txt:L29"
+        },
+        {
+          "category": "lore",
+          "quote": "He was born of the heavens, you were born of ordinary mortal parents.",
+          "source_span": "source/chapters/ch012.txt:L50"
+        },
+        {
+          "category": "lore",
+          "quote": "Somebody has to and no one else will.",
+          "source_span": "source/chapters/ch012.txt:L117"
+        },
+        {
+          "category": "lore",
+          "quote": "after the President and the Comet King worked together to create UNSONG",
+          "source_span": "source/chapters/ch010.txt:L110"
+        }
+      ]
+    },
+    {
+      "key": "thamiel",
+      "name": "Thamiel",
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch009.txt:L63",
+      "continuity": "First physical description is ch022.txt:L89-L92, outside this scope.",
+      "details": [
+        {
+          "category": "lore",
+          "quote": "And Hell. Thamiel and his demons. They’re not indifferent. They’re evil.",
+          "source_span": "source/chapters/ch010.txt:L243"
+        },
+        {
+          "category": "lore",
+          "quote": "Thamiel put a price on his life",
+          "source_span": "source/chapters/ch011.txt:L27"
+        },
+        {
+          "category": "lore",
+          "quote": "Thamiel was a facet of God and couldn’t actually be killed",
+          "source_span": "source/chapters/ch012.txt:L82"
+        }
+      ]
+    },
+    {
+      "key": "raymond-stevens",
+      "name": "Reverend Raymond E. Stevens",
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch006.txt:L11",
+      "details": [
+        {
+          "category": "role",
+          "quote": "Reverend Raymond E. Stevens of the Unitarian Church had written",
+          "source_span": "source/chapters/ch010.txt:L111"
+        },
+        {
+          "category": "lore",
+          "quote": "Stevens saw himself as a modern-day Jeremiah",
+          "source_span": "source/chapters/ch010.txt:L113"
+        },
+        {
+          "category": "lore",
+          "quote": "The cracks in the sky, the death of Reverend Stevens, the Shrouded Constitution",
+          "source_span": "source/chapters/ch006.txt:L11"
+        }
+      ]
+    },
+    {
+      "key": "malia-ngo",
+      "name": "Director-General Ngo",
+      "presence": "mentioned_only",
+      "continuity": "First physical description is ch023.txt:L39, outside this scope.",
+      "first_appearance": "source/chapters/ch006.txt:L59",
+      "details": [
+        {
+          "category": "lore",
+          "quote": "Director-General Ngo is by all accounts terrifying",
+          "source_span": "source/chapters/ch006.txt:L59"
+        }
+      ]
+    },
+    {
+      "key": "peter-singer",
+      "name": "Peter Singer",
+      "presence": "interlude subject",
+      "first_appearance": "source/chapters/ch011.txt:L21",
+      "details": [
+        {
+          "category": "lore",
+          "quote": "an Australian philosopher who explored the depths of moral obligation",
+          "source_span": "source/chapters/ch011.txt:L21"
+        },
+        {
+          "category": "lore",
+          "quote": "He was killed by a car bomb on his way to a talk in Salt Lake City.",
+          "source_span": "source/chapters/ch011.txt:L29"
+        }
+      ]
+    },
+    {
+      "key": "georg-cantor",
+      "name": "Georg Cantor",
+      "presence": "interlude subject",
+      "first_appearance": "source/chapters/ch011.txt:L7",
+      "details": [
+        {
+          "category": "lore",
+          "quote": "the German mathematician who explored the cardinality of infinite sets",
+          "source_span": "source/chapters/ch011.txt:L7"
+        }
+      ]
+    },
+    {
+      "key": "edward-teller",
+      "name": "Edward Teller (Aaron's great-uncle)",
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch012.txt:L54",
+      "details": [
+        {
+          "category": "lore",
+          "quote": "My great-uncle Edward Teller invented the hydrogen bomb.",
+          "source_span": "source/chapters/ch012.txt:L54"
+        },
+        {
+          "category": "lore",
+          "quote": "My great-uncle had written a traditional kabbalistic alphabet poem.",
+          "source_span": "source/chapters/ch012.txt:L63"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "key": "oval-office-1969",
+      "name": "Oval Office, White House",
+      "era": "March 14, 1969",
+      "source_span": "source/chapters/ch005.txt:L29",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The red phone on his desk wasn’t connected to a phone line",
+          "source_span": "source/chapters/ch005.txt:L29"
+        },
+        {
+          "category": "time",
+          "quote": "at 7:38 PM sharp, a red phone on his desk had started ringing",
+          "source_span": "source/chapters/ch005.txt:L25"
+        }
+      ]
+    },
+    {
+      "key": "east-room-1969",
+      "name": "East Room, White House",
+      "era": "March 14, 1969",
+      "source_span": "source/chapters/ch005.txt:L53",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "entered the East Room, where Franklin Roosevelt’s great Steinway piano stood on the hardwood floor",
+          "source_span": "source/chapters/ch005.txt:L53"
+        },
+        {
+          "category": "route",
+          "quote": "He went down the corridor connecting the West Wing to the White House proper",
+          "source_span": "source/chapters/ch005.txt:L53"
+        }
+      ]
+    },
+    {
+      "key": "ithaca-house",
+      "name": "Ithaca group house, San Jose",
+      "era": "2010s; main action May 10-11, 2017",
+      "source_span": "source/chapters/ch006.txt:L8",
+      "details": [
+        {
+          "category": "location",
+          "quote": "Right down the road from Berryessa Station there’s a big house with a hidden basement.",
+          "source_span": "source/chapters/ch006.txt:L8"
+        },
+        {
+          "category": "visual",
+          "quote": "It was a big house, a little old but well-maintained.",
+          "source_span": "source/chapters/ch010.txt:L79"
+        },
+        {
+          "category": "population",
+          "quote": "usually six to eight of us, rarely the same from one month to the next",
+          "source_span": "source/chapters/ch006.txt:L8"
+        }
+      ]
+    },
+    {
+      "key": "ithaca-basement",
+      "name": "Ithaca basement (Unitarian meeting)",
+      "era": "May 10, 2017 (night)",
+      "existing_id": "set-005",
+      "source_span": "source/chapters/ch006.txt:L8",
+      "details": [
+        {
+          "category": "use",
+          "quote": "on Wednesday nights people from all over the Bay Area gather in the basement",
+          "source_span": "source/chapters/ch006.txt:L8"
+        },
+        {
+          "category": "visual",
+          "quote": "One of them stood by the makeshift podium.",
+          "source_span": "source/chapters/ch006.txt:L12"
+        },
+        {
+          "category": "visual",
+          "quote": "her voice reverberated through the crowded basement",
+          "source_span": "source/chapters/ch006.txt:L45"
+        }
+      ]
+    },
+    {
+      "key": "ithaca-dining-room",
+      "name": "Ithaca dining room and kitchen",
+      "era": "Before May 2017 (flashbacks)",
+      "source_span": "source/chapters/ch010.txt:L76",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "they led me downstairs into an expansive dining room",
+          "source_span": "source/chapters/ch010.txt:L76"
+        },
+        {
+          "category": "visual",
+          "quote": "From one wall hung a sort of banner with a big Hebrew letter yud on it.",
+          "source_span": "source/chapters/ch010.txt:L79"
+        },
+        {
+          "category": "visual",
+          "quote": "I turned my attention to the bookshelf on the far wall",
+          "source_span": "source/chapters/ch010.txt:L80"
+        },
+        {
+          "category": "use",
+          "quote": "Every Sunday night, Erica hosted a dinner party.",
+          "source_span": "source/chapters/ch010.txt:L168"
+        }
+      ]
+    },
+    {
+      "key": "ithaca-common-room",
+      "name": "Ithaca common room",
+      "era": "Before May 2017 (flashback)",
+      "source_span": "source/chapters/ch010.txt:L303",
+      "details": [
+        {
+          "category": "use",
+          "quote": "I’d gone into the common room to drink some Gatorade, and found Ana already there reading a book",
+          "source_span": "source/chapters/ch010.txt:L303"
+        }
+      ]
+    },
+    {
+      "key": "ana-bedroom",
+      "name": "Ana's bedroom, Ithaca",
+      "era": "Flashback, then May 10-11, 2017",
+      "continuity": "The first marriage ritual (flashback) burned Hebrew letters into this carpet. The ensoulment (ch009) and the first Names (ch012) happen later in the same room. The source does not say whether the carpet was replaced.",
+      "source_span": "source/chapters/ch009.txt:L8",
+      "details": [
+        {
+          "category": "location",
+          "quote": "up the stairs into my bedroom. I grabbed my laptop from the desk, then knocked on Ana’s door",
+          "source_span": "source/chapters/ch009.txt:L8"
+        },
+        {
+          "category": "visual",
+          "quote": "She sat down on the bed. I sat down on the floor.",
+          "source_span": "source/chapters/ch009.txt:L9"
+        },
+        {
+          "category": "visual",
+          "quote": "she had arranged four candles in an approximate square",
+          "source_span": "source/chapters/ch010.txt:L370"
+        },
+        {
+          "category": "visual",
+          "quote": "ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET",
+          "source_span": "source/chapters/ch010.txt:L403"
+        },
+        {
+          "category": "visual",
+          "quote": "We were still in her room. She was in bed. The lights were off. I was sitting on the floor",
+          "source_span": "source/chapters/ch012.txt:L13"
+        }
+      ]
+    },
+    {
+      "key": "ithaca-outside",
+      "name": "Outside Ithaca (second marriage ritual)",
+      "era": "Before May 2017 (flashback)",
+      "source_span": "source/chapters/ch010.txt:L421",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "after numerous fits and starts due to the sand blowing away in the wind, that the two of us stood amidst the candles",
+          "source_span": "source/chapters/ch010.txt:L421"
+        }
+      ]
+    },
+    {
+      "key": "cash-for-gold",
+      "name": "Cash For Gold shop, Briar Street",
+      "era": "Before May 2017 (flashback)",
+      "source_span": "source/chapters/ch010.txt:L14",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "It read CASH OR GOD",
+          "source_span": "source/chapters/ch010.txt:L14"
+        },
+        {
+          "category": "visual",
+          "quote": "She was holding two big yellow letters. I looked up at our sign.",
+          "source_span": "source/chapters/ch010.txt:L11"
+        },
+        {
+          "category": "visual",
+          "quote": "I sat behind a register and studied Talmud and Zohar most of the day",
+          "source_span": "source/chapters/ch010.txt:L8"
+        },
+        {
+          "category": "time",
+          "quote": "still there at eleven or so one night",
+          "source_span": "source/chapters/ch010.txt:L9"
+        }
+      ]
+    },
+    {
+      "key": "bar",
+      "name": "Bar (rabbinical students)",
+      "era": "Before May 2017 (flashback)",
+      "source_span": "source/chapters/ch010.txt:L32",
+      "details": [
+        {
+          "category": "time",
+          "quote": "It was a cold autumn night",
+          "source_span": "source/chapters/ch010.txt:L32"
+        },
+        {
+          "category": "visual",
+          "quote": "sitting in a corner and not talking to anybody",
+          "source_span": "source/chapters/ch010.txt:L32"
+        }
+      ]
+    },
+    {
+      "key": "uriel-hurricane",
+      "name": "Uriel's hurricane, Gulf of Mexico",
+      "era": "September 29, 1990",
+      "source_span": "source/chapters/ch008.txt:L5",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "there has been a hurricane off the coast of Louisiana that never moves or decays. In its eye stands the Archangel Uriel.",
+          "source_span": "source/chapters/ch008.txt:L5"
+        },
+        {
+          "category": "location",
+          "quote": "a giant hurricane three hundred miles off the coast of Louisiana",
+          "source_span": "source/chapters/ch006.txt:L11"
+        },
+        {
+          "category": "visual",
+          "quote": "making subtle and complex geometric patterns before they disappear in bursts of rainbow light",
+          "source_span": "source/chapters/ch008.txt:L5"
+        },
+        {
+          "category": "visual",
+          "quote": "Sometimes two strings would collide in silent flashes.",
+          "source_span": "source/chapters/ch008.txt:L46"
+        },
+        {
+          "category": "visual",
+          "quote": "His great fingers spun the streams of colorful letters around him into a cloud, upon which he gingerly deposited girl and kayak.",
+          "source_span": "source/chapters/ch008.txt:L96"
+        }
+      ]
+    },
+    {
+      "key": "burger-king",
+      "name": "Burger King, Berkeley",
+      "era": "When Aaron was thirteen (flashback)",
+      "source_span": "source/chapters/ch012.txt:L57",
+      "details": [
+        {
+          "category": "location",
+          "quote": "We met at a Burger King in Berkeley. It was just the two of us.",
+          "source_span": "source/chapters/ch012.txt:L57"
+        }
+      ]
+    },
+    {
+      "key": "denver-raid",
+      "name": "Unitarian home, Denver",
+      "era": "Five days before May 10, 2017 (told in a sermon)",
+      "source_span": "source/chapters/ch006.txt:L47",
+      "details": [
+        {
+          "category": "event",
+          "quote": "he saw the door shatter to splinters and a dozen men pointing guns at him",
+          "source_span": "source/chapters/ch006.txt:L47"
+        },
+        {
+          "category": "event",
+          "quote": "two UNSONG agents and eleven Unitarians were dead",
+          "source_span": "source/chapters/ch006.txt:L47"
+        }
+      ]
+    },
+    {
+      "key": "world-sky",
+      "name": "The sky after Apollo 8",
+      "era": "1969 onward",
+      "source_span": "source/chapters/ch005.txt:L23",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "creating the pattern of glowing, growing spiderweb cracks visible to anybody who looked up into the night sky",
+          "source_span": "source/chapters/ch005.txt:L23"
+        },
+        {
+          "category": "visual",
+          "quote": "starting to develop domes and minarets and flying buttresses",
+          "source_span": "source/chapters/ch005.txt:L37"
+        },
+        {
+          "category": "visual",
+          "quote": "some of the buttresses were starting to look like they might have gargoyles on them",
+          "source_span": "source/chapters/ch005.txt:L37"
+        }
+      ]
+    }
+  ],
+  "props_and_symbols": [
+    {
+      "key": "sky-cracks",
+      "name": "Cracks in the sky",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch005.txt:L23",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "glowing, growing spiderweb cracks",
+          "source_span": "source/chapters/ch005.txt:L23"
+        },
+        {
+          "category": "cause",
+          "quote": "Fifty years ago, Apollo 8 cracked the sky open and people started discovering the Names of God.",
+          "source_span": "source/chapters/ch006.txt:L63"
+        }
+      ]
+    },
+    {
+      "key": "sentinel-tattoos",
+      "name": "Sentinel Name and captive-Name tattoos",
+      "kind": "symbol",
+      "note": "Two separate placements: Sentinel Name above the ears, captive Names on the forehead.",
+      "source_span": "source/chapters/ch006.txt:L54",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "UNSONG agents with the Sentinel Name tattooed above their ear, and the Names involve tattooed on their foreheads",
+          "source_span": "source/chapters/ch006.txt:L54"
+        },
+        {
+          "category": "visual",
+          "quote": "There are people with UNSONG who tattoo the Sentinel Name above their ears, and then other Names, the captive Names belonging to the theonomic corporations, on their foreheads.",
+          "source_span": "source/chapters/ch012.txt:L19"
+        },
+        {
+          "category": "rule",
+          "quote": "Then they can hear pretty much any Name spoken within a couple of miles of them",
+          "source_span": "source/chapters/ch012.txt:L19"
+        },
+        {
+          "category": "rule",
+          "quote": "But they can only tattoo a Name on themselves if they know about it.",
+          "source_span": "source/chapters/ch012.txt:L19"
+        }
+      ]
+    },
+    {
+      "key": "scroll-wheel",
+      "name": "Scroll wheel",
+      "kind": "prop",
+      "note": "Kept in a pocket. Also mentioned at ch004.txt:L41. Outside this scope, ch030.txt:L134 shows a Name being torn off one, so it is a roll of tear-off Name scrolls.",
+      "source_span": "source/chapters/ch010.txt:L298",
+      "details": [
+        {
+          "category": "use",
+          "quote": "pulled out my scroll wheel, and activated the Thunderclap Name. A deafening boom filled the room.",
+          "source_span": "source/chapters/ch010.txt:L298"
+        }
+      ]
+    },
+    {
+      "key": "unsong-uniform",
+      "name": "Black UNSONG uniform",
+      "kind": "wardrobe",
+      "source_span": "source/chapters/ch012.txt:L9",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "webmasters being visited by men in black UNSONG uniforms",
+          "source_span": "source/chapters/ch012.txt:L9"
+        },
+        {
+          "category": "visual",
+          "quote": "the men in black had come for them",
+          "source_span": "source/chapters/ch006.txt:L47"
+        }
+      ]
+    },
+    {
+      "key": "red-phone",
+      "name": "Red telephone prop",
+      "kind": "prop",
+      "source_span": "source/chapters/ch005.txt:L50",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "a toy red telephone used as a prop for reporters and visibly unconnected to any phone line",
+          "source_span": "source/chapters/ch005.txt:L50"
+        }
+      ]
+    },
+    {
+      "key": "yud-symbol",
+      "name": "Hebrew letter yud (Stevensite symbol)",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch010.txt:L79",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "a sort of banner with a big Hebrew letter yud on it",
+          "source_span": "source/chapters/ch010.txt:L79"
+        },
+        {
+          "category": "meaning",
+          "quote": "The big yud was a Stevensite symbol.",
+          "source_span": "source/chapters/ch010.txt:L79"
+        }
+      ]
+    },
+    {
+      "key": "flaming-chalice",
+      "name": "Flaming chalice",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch006.txt:L12",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "the flaming chalice symbol of Unitarianism tattooed on her shoulder",
+          "source_span": "source/chapters/ch006.txt:L12"
+        }
+      ]
+    },
+    {
+      "key": "shop-sign",
+      "name": "CASH FOR GOLD sign, missing F and L",
+      "kind": "prop",
+      "source_span": "source/chapters/ch010.txt:L11",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "It was missing two big yellow letters.",
+          "source_span": "source/chapters/ch010.txt:L11"
+        },
+        {
+          "category": "visual",
+          "quote": "It read CASH OR GOD",
+          "source_span": "source/chapters/ch010.txt:L14"
+        }
+      ]
+    },
+    {
+      "key": "sarah-laptop",
+      "name": "Sarah (Aaron's laptop)",
+      "kind": "prop",
+      "continuity": "Outside this scope, ch018.txt:L26 adds a pattern of scratches on the cover and 'AARON' in black pen on the side.",
+      "source_span": "source/chapters/ch009.txt:L47",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "I had an old NE-1 series Macbook.",
+          "source_span": "source/chapters/ch009.txt:L47"
+        },
+        {
+          "category": "visual",
+          "quote": "The apple symbol on Sarah’s lid glowed balefully.",
+          "source_span": "source/chapters/ch009.txt:L52"
+        },
+        {
+          "category": "visual",
+          "quote": "towering above the white frame of the computer",
+          "source_span": "source/chapters/ch009.txt:L59"
+        },
+        {
+          "category": "visual",
+          "quote": "my desktop wallpaper of Sarah Michelle-Gellar striking a sexy pose",
+          "source_span": "source/chapters/ch009.txt:L47"
+        }
+      ]
+    },
+    {
+      "key": "captain-smith-pc",
+      "name": "Captain Smith (Ana's PC)",
+      "kind": "prop",
+      "source_span": "source/chapters/ch009.txt:L47",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Ana had an even older PC. She’d named it Captain Smith",
+          "source_span": "source/chapters/ch009.txt:L47"
+        }
+      ]
+    },
+    {
+      "key": "llull",
+      "name": "Llull (Name-generating program)",
+      "kind": "prop",
+      "source_span": "source/chapters/ch009.txt:L20",
+      "details": [
+        {
+          "category": "sound",
+          "quote": "until the stream of Names just sounds like a uniform high-pitched hum",
+          "source_span": "source/chapters/ch009.txt:L20"
+        },
+        {
+          "category": "sound",
+          "quote": "Sarah gave a melodic gong",
+          "source_span": "source/chapters/ch012.txt:L18"
+        },
+        {
+          "category": "rule",
+          "quote": "Llull only works on Macs, remember?",
+          "source_span": "source/chapters/ch009.txt:L46"
+        }
+      ]
+    },
+    {
+      "key": "letter-streams",
+      "name": "Uriel's streams of letters",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch008.txt:L27",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The glyphs turned first blue, then purple, then one of the three nameless colors you only see in dreams.",
+          "source_span": "source/chapters/ch008.txt:L27"
+        },
+        {
+          "category": "visual",
+          "quote": "Other times they would switch languages in mid-air, or shatter into their component parts, or swarm like hornets.",
+          "source_span": "source/chapters/ch008.txt:L46"
+        }
+      ]
+    },
+    {
+      "key": "flying-kayak",
+      "name": "Flying kayak and paddle",
+      "kind": "prop",
+      "source_span": "source/chapters/ch008.txt:L10",
+      "details": [
+        {
+          "category": "action",
+          "quote": "A kayak shot out of the walls of cloud at two hundred miles an hour and missed Uriel’s head by half an inch.",
+          "source_span": "source/chapters/ch008.txt:L10"
+        },
+        {
+          "category": "visual",
+          "quote": "gently laid her paddle down across her lap",
+          "source_span": "source/chapters/ch008.txt:L25"
+        }
+      ]
+    },
+    {
+      "key": "book-of-jezuboad",
+      "name": "Book of Jezuboad",
+      "kind": "prop",
+      "source_span": "source/chapters/ch008.txt:L96",
+      "details": [
+        {
+          "category": "action",
+          "quote": "From another stream he formed a book which he presented to her.",
+          "source_span": "source/chapters/ch008.txt:L96"
+        }
+      ]
+    },
+    {
+      "key": "marriage-ritual",
+      "name": "SCABMOM ritual circle",
+      "kind": "symbol",
+      "note": "SCABMOM = 'Sacred kabbalistic marriage of minds' (ch010).",
+      "source_span": "source/chapters/ch010.txt:L370",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "she’d sprinkled colored sand in the shape of Hebrew letters; ten colors, twenty two letters per side",
+          "source_span": "source/chapters/ch010.txt:L370"
+        },
+        {
+          "category": "effect",
+          "quote": "Then all the letters of colored sand glowed red, then green, then white.",
+          "source_span": "source/chapters/ch010.txt:L403"
+        },
+        {
+          "category": "effect",
+          "quote": "the candles laid round made a high-pitched sound and flared up in a burst of light",
+          "source_span": "source/chapters/ch010.txt:L403"
+        }
+      ]
+    },
+    {
+      "key": "telepathy",
+      "name": "Aaron and Ana's telepathic link",
+      "kind": "symbol",
+      "lettering": "Set in [square brackets] in the source.",
+      "source_span": "source/chapters/ch010.txt:L432",
+      "details": [
+        {
+          "category": "origin",
+          "quote": "And I thought: [Ruth and Bowhead]",
+          "source_span": "source/chapters/ch010.txt:L432"
+        },
+        {
+          "category": "example",
+          "quote": "[The Gospel according to Fluke]",
+          "source_span": "source/chapters/ch006.txt:L99"
+        },
+        {
+          "category": "limit",
+          "quote": "The telepathy was weak – Ana had never been able to follow when I started brooding.",
+          "source_span": "source/chapters/ch012.txt:L75"
+        }
+      ]
+    },
+    {
+      "key": "biblical-whale-puns",
+      "name": "Biblical whale puns",
+      "kind": "motif",
+      "source_span": "source/chapters/ch010.txt:L72",
+      "details": [
+        {
+          "category": "origin",
+          "quote": "the widows of Ashur were loud in their whale",
+          "source_span": "source/chapters/ch010.txt:L72"
+        },
+        {
+          "category": "example",
+          "quote": "it is known as the Whaling Wall",
+          "source_span": "source/chapters/ch010.txt:L66"
+        },
+        {
+          "category": "example",
+          "quote": "Epistle to Philemonstro",
+          "source_span": "source/chapters/ch006.txt:L100"
+        }
+      ]
+    },
+    {
+      "key": "euphemism",
+      "name": "Ana says 'euphemism' in place of swearing",
+      "kind": "motif",
+      "source_span": "source/chapters/ch009.txt:L12",
+      "details": [
+        {
+          "category": "example",
+          "quote": "“Euphemism,” said Ana.",
+          "source_span": "source/chapters/ch009.txt:L12"
+        },
+        {
+          "category": "example",
+          "quote": "Go the euphemism to sleep.",
+          "source_span": "source/chapters/ch012.txt:L17"
+        }
+      ]
+    },
+    {
+      "key": "no-coincidence",
+      "name": "'Nothing is ever a coincidence'",
+      "kind": "motif",
+      "source_span": "source/chapters/ch007.txt:L41",
+      "details": [
+        {
+          "category": "example",
+          "quote": "The kabbalistic perspective is that nothing is a coincidence.",
+          "source_span": "source/chapters/ch007.txt:L41"
+        },
+        {
+          "category": "example",
+          "quote": "Nothing is ever a coincidence.",
+          "source_span": "source/chapters/ch011.txt:L18"
+        },
+        {
+          "category": "example",
+          "quote": "Nothing is ever a coincidence.",
+          "source_span": "source/chapters/ch012.txt:L74"
+        }
+      ]
+    },
+    {
+      "key": "comet-king-lore",
+      "name": "Comet King lore",
+      "kind": "motif",
+      "source_span": "source/chapters/ch012.txt:L46",
+      "details": [
+        {
+          "category": "example",
+          "quote": "My dream is to become the new Comet King",
+          "source_span": "source/chapters/ch012.txt:L46"
+        },
+        {
+          "category": "example",
+          "quote": "When the Comet King besieged Hell, some say he brought Singer’s bones as a relic",
+          "source_span": "source/chapters/ch011.txt:L29"
+        }
+      ]
+    },
+    {
+      "key": "unsong-word",
+      "name": "'Unsong' as a word",
+      "kind": "motif",
+      "source_span": "source/chapters/ch010.txt:L247",
+      "details": [
+        {
+          "category": "origin",
+          "quote": "It’s not silence. It’s the opposite of music.",
+          "source_span": "source/chapters/ch010.txt:L247"
+        },
+        {
+          "category": "origin",
+          "quote": "“Yes,” she said. “Unsong.”",
+          "source_span": "source/chapters/ch010.txt:L250"
+        }
+      ]
+    },
+    {
+      "key": "teller-book",
+      "name": "Edward Teller biography and alphabet poem",
+      "kind": "prop",
+      "source_span": "source/chapters/ch012.txt:L57",
+      "details": [
+        {
+          "category": "prop",
+          "quote": "a biography of Edward Teller",
+          "source_span": "source/chapters/ch012.txt:L57"
+        },
+        {
+          "category": "text",
+          "quote": "S stands for secret — you’ll keep it forever Provided there’s nobody else who is clever.",
+          "source_span": "source/chapters/ch012.txt:L72-L73"
+        }
+      ]
+    },
+    {
+      "key": "fire-sword",
+      "name": "Pirindiel's sword of fire",
+      "kind": "prop",
+      "source_span": "source/chapters/ch010.txt:L289",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "sword of fire materializing in his hands",
+          "source_span": "source/chapters/ch010.txt:L289"
+        }
+      ]
+    },
+    {
+      "key": "job-books",
+      "name": "Copies of the Book of Job",
+      "kind": "prop",
+      "source_span": "source/chapters/ch010.txt:L193",
+      "details": [
+        {
+          "category": "count",
+          "quote": "There weren’t enough copies of the Book of Job for all of us",
+          "source_span": "source/chapters/ch010.txt:L193"
+        }
+      ]
+    }
+  ],
+  "divine_names": [
+    {
+      "key": "vital-name",
+      "name": "Vital Name",
+      "source_span": "source/chapters/ch009.txt:L11",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "I accidentally discovered a Name that gives souls to non-living objects.",
+          "source_span": "source/chapters/ch009.txt:L11"
+        },
+        {
+          "category": "spoken",
+          "quote": "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…",
+          "source_span": "source/chapters/ch009.txt:L62"
+        },
+        {
+          "category": "spoken",
+          "quote": "MEH-MEH-MEH-MEH-MEH-MEH!",
+          "source_span": "source/chapters/ch009.txt:L64"
+        }
+      ]
+    },
+    {
+      "key": "vanishing-name",
+      "name": "Vanishing Name",
+      "note": "The choir version is a Pig Latin transformation, not the real Name (ch006.txt:L103-L107).",
+      "source_span": "source/chapters/ch006.txt:L76",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "Speak the Name, and you disappear and reappear somewhere else within a few hundred miles.",
+          "source_span": "source/chapters/ch006.txt:L76"
+        },
+        {
+          "category": "rule",
+          "quote": "the Vanishing Name teleports you to a situation complementary to the one you were trying to get out of",
+          "source_span": "source/chapters/ch006.txt:L77"
+        },
+        {
+          "category": "spoken_disguised",
+          "quote": "ASAT-ZAM-RUS-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN-DAY!",
+          "source_span": "source/chapters/ch006.txt:L102"
+        }
+      ]
+    },
+    {
+      "key": "moon-finding-name",
+      "name": "Moon-Finding Name",
+      "note": "Fourteen Hebrew letters. Called the 'Moon-Finding Name' at ch013.txt:L86.",
+      "source_span": "source/chapters/ch012.txt:L21",
+      "details": [
+        {
+          "category": "spoken",
+          "quote": "KUHU-SHEN-TAR-TAVAL-ANASASI-VA.",
+          "source_span": "source/chapters/ch012.txt:L21"
+        },
+        {
+          "category": "effect",
+          "quote": "A bright light appeared a couple of feet in front of my face. From the light sprung a beam, pointing up and a little to the west.",
+          "source_span": "source/chapters/ch012.txt:L22"
+        }
+      ]
+    },
+    {
+      "key": "vision-name",
+      "name": "Name that corrects eyesight (unnamed)",
+      "source_span": "source/chapters/ch012.txt:L34",
+      "details": [
+        {
+          "category": "spoken",
+          "quote": "HANAPHOR-KOTA-SALUSI-NAI-AVORA-STE-KORUSA",
+          "source_span": "source/chapters/ch012.txt:L34"
+        },
+        {
+          "category": "effect",
+          "quote": "I had perfect 20-20 vision.",
+          "source_span": "source/chapters/ch012.txt:L34"
+        }
+      ]
+    },
+    {
+      "key": "scabmom-name",
+      "name": "Marriage Name (SCABMOM)",
+      "source_span": "source/chapters/ch010.txt:L392",
+      "details": [
+        {
+          "category": "spoken",
+          "quote": "And so we invoke the Holy Name, IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT",
+          "source_span": "source/chapters/ch010.txt:L392"
+        }
+      ]
+    },
+    {
+      "key": "thunderclap-name",
+      "name": "Thunderclap Name",
+      "source_span": "source/chapters/ch010.txt:L298",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "activated the Thunderclap Name. A deafening boom filled the room.",
+          "source_span": "source/chapters/ch010.txt:L298"
+        }
+      ]
+    },
+    {
+      "key": "tempestuous-name",
+      "name": "Tempestuous Name",
+      "source_span": "source/chapters/ch006.txt:L103",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "summoning a tempest",
+          "source_span": "source/chapters/ch006.txt:L103"
+        },
+        {
+          "category": "event",
+          "quote": "He spoke the Tempestuous Name, and then the guns started shooting",
+          "source_span": "source/chapters/ch006.txt:L47"
+        }
+      ]
+    },
+    {
+      "key": "confounding-name",
+      "name": "Confounding Name",
+      "source_span": "source/chapters/ch006.txt:L58",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "sing yourself the Confounding Name and forget all about us",
+          "source_span": "source/chapters/ch006.txt:L58"
+        }
+      ]
+    },
+    {
+      "key": "wakening-name",
+      "name": "Wakening Name",
+      "source_span": "source/chapters/ch006.txt:L50",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "using a Divine Name to wake me up because the coffee pot was empty",
+          "source_span": "source/chapters/ch006.txt:L50"
+        }
+      ]
+    },
+    {
+      "key": "luminous-name",
+      "name": "Luminous Name",
+      "source_span": "source/chapters/ch010.txt:L109",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "to produce lights of dizzying shapes and colors",
+          "source_span": "source/chapters/ch010.txt:L109"
+        }
+      ]
+    },
+    {
+      "key": "kinetic-name",
+      "name": "Kinetic Name",
+      "source_span": "source/chapters/ch010.txt:L109",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "incorporated the Kinetic Name into all sorts of little gadgets and doodads",
+          "source_span": "source/chapters/ch010.txt:L109"
+        }
+      ]
+    },
+    {
+      "key": "fertile-name",
+      "name": "Fertile Name",
+      "source_span": "source/chapters/ch010.txt:L126",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "The Fertile Name brings forth grain from the earth",
+          "source_span": "source/chapters/ch010.txt:L126"
+        }
+      ]
+    },
+    {
+      "key": "purifying-name",
+      "name": "Purifying Name",
+      "source_span": "source/chapters/ch010.txt:L127",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "The Purifying Name instantly kills eighteen species of harmful bacteria",
+          "source_span": "source/chapters/ch010.txt:L127"
+        }
+      ]
+    }
+  ],
+  "lettering_notes": [
+    {
+      "note": "Letter 'Untied States' as written. The source uses it at ch006.txt:L48 and again in ch010, ch023 and ch024, but uses 'United States' in ch005 (1969) and ch014 (2001).",
+      "category": "spelling",
+      "quote": "how enraged we were as Untied States citizens",
+      "source_span": "source/chapters/ch006.txt:L48"
+    }
+  ],
+  "story_bible_conflicts": [
+    {
+      "file": "story-bible/characters.json (char-002)",
+      "current_text": "Dark hair",
+      "finding": "Contradicts the source: Ana is a short blonde with pale blue eyes.",
+      "evidence": [
+        {
+          "category": "physical",
+          "quote": "my short blonde girl with the pale blue eyes, the girl with the ladder",
+          "source_span": "source/chapters/ch010.txt:L55"
+        },
+        {
+          "category": "physical",
+          "quote": "ran her fingers through her pale blonde hair",
+          "source_span": "source/chapters/ch010.txt:L63"
+        }
+      ]
+    },
+    {
+      "file": "story-bible/characters.json (char-001)",
+      "current_text": "No mention of glasses",
+      "finding": "Omission: Aaron wears glasses until the early morning of May 11, 2017.",
+      "evidence": [
+        {
+          "category": "prop",
+          "quote": "then took off my glasses",
+          "source_span": "source/chapters/ch012.txt:L34"
+        }
+      ]
+    },
+    {
+      "file": "story-bible/characters.json (char-004)",
+      "current_text": "No height or hair colour",
+      "finding": "Omission: Erica is tall and dark-haired.",
+      "evidence": [
+        {
+          "category": "physical",
+          "quote": "a tall girl with dark hair",
+          "source_span": "source/chapters/ch010.txt:L33"
+        }
+      ]
+    },
+    {
+      "file": "story-bible/characters.json (char-005)",
+      "current_text": "Wings marked adaptation_added",
+      "finding": "Wings are in the source, so the marker can be dropped.",
+      "evidence": [
+        {
+          "category": "physical",
+          "quote": "fit his tall winged form through the door",
+          "source_span": "source/chapters/ch010.txt:L178"
+        }
+      ]
+    },
+    {
+      "file": "story-bible/characters.json (char-005)",
+      "current_text": "source_span ch006.txt:L27, L80",
+      "finding": "Those lines don't mention Pirindiel. The correct lines are cited here.",
+      "evidence": [
+        {
+          "category": "physical",
+          "quote": "Pirindiel was certainly tall and beautiful",
+          "source_span": "source/chapters/ch006.txt:L33"
+        },
+        {
+          "category": "count",
+          "quote": "twenty-seven humans plus Pirindiel",
+          "source_span": "source/chapters/ch006.txt:L87"
+        }
+      ]
+    }
+  ]
+}

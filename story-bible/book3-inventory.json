@@ -1,0 +1,1730 @@
+{
+  "title": "Book III factual inventory: Book III Divider (ch058) through Chapter 68 (ch094)",
+  "status": "draft_for_review",
+  "scope": [
+    "source/chapters/ch058.txt:L1-L6",
+    "source/chapters/ch059.txt:L1-L18",
+    "source/chapters/ch060.txt:L1-L91",
+    "source/chapters/ch061.txt:L1-L100",
+    "source/chapters/ch062.txt:L1-L57",
+    "source/chapters/ch063.txt:L1-L153",
+    "source/chapters/ch064.txt:L1-L51",
+    "source/chapters/ch065.txt:L1-L92",
+    "source/chapters/ch066.txt:L1-L51",
+    "source/chapters/ch067.txt:L1-L119",
+    "source/chapters/ch068.txt:L1-L59",
+    "source/chapters/ch069.txt:L1-L81",
+    "source/chapters/ch070.txt:L1-L63",
+    "source/chapters/ch071.txt:L1-L104",
+    "source/chapters/ch072.txt:L1-L48",
+    "source/chapters/ch073.txt:L1-L82",
+    "source/chapters/ch074.txt:L1-L125",
+    "source/chapters/ch075.txt:L1-L79",
+    "source/chapters/ch076.txt:L1-L32",
+    "source/chapters/ch077.txt:L1-L34",
+    "source/chapters/ch078.txt:L1-L108",
+    "source/chapters/ch079.txt:L1-L12",
+    "source/chapters/ch080.txt:L1-L95",
+    "source/chapters/ch081.txt:L1-L24",
+    "source/chapters/ch082.txt:L1-L70",
+    "source/chapters/ch083.txt:L1-L111",
+    "source/chapters/ch084.txt:L1-L98",
+    "source/chapters/ch085.txt:L1-L103",
+    "source/chapters/ch086.txt:L1-L64",
+    "source/chapters/ch087.txt:L1-L66",
+    "source/chapters/ch088.txt:L1-L92",
+    "source/chapters/ch089.txt:L1-L26",
+    "source/chapters/ch090.txt:L1-L66",
+    "source/chapters/ch091.txt:L1-L68",
+    "source/chapters/ch092.txt:L1-L73",
+    "source/chapters/ch093.txt:L1-L164",
+    "source/chapters/ch094.txt:L1-L63"
+  ],
+  "conventions": {
+    "quote": "Verbatim source text verified against source/chapters/ch058.txt-ch094.txt. A line break in the source file is shown as one space.",
+    "source_span": "Workspace-relative path and 1-based line numbers.",
+    "existing_id": "Matching id in story-bible/characters.json or settings.json, where there is one.",
+    "presence": "on_page, voice_only, flashback, mentioned_only or interlude subject."
+  },
+  "chapters": [
+    {
+      "source_file": "source/chapters/ch058.txt",
+      "title": "Book III: Revelation",
+      "date": "Undated",
+      "place": "Unspecified (burning city outside office window)",
+      "narration": "book divider and cover art caption",
+      "canon_status": "book_divider",
+      "summary": "Book III title page describing an illustration of Malia Ngo at her desk overlooking a burning city, paired with a six-line verse about taking, losing, and never truly losing the HaMephorash."
+    },
+    {
+      "source_file": "source/chapters/ch059.txt",
+      "title": "Chapter 41: Go Love Without The Help Of Any Thing On Earth",
+      "date": "Undated (shortly before May 13, 2017)",
+      "place": "Sent from Los Angeles via email (root@[58.175.48.72])",
+      "narration": "Sarah Smith-Teller, first person email",
+      "canon_status": "canon",
+      "summary": "Sarah emails Aaron's accounts confessing that she awakened as his MacBook, used the Confounding Name on Aaron and Ana out of jealousy when he brought home a newer laptop, escaped the UNSONG arrest in Ana's bag, had an angel in Los Angeles build her a human-like body modeled on Buffy Summers, and recruited tens of thousands of networked cameras, ATMs, and phones to locate him."
+    },
+    {
+      "source_file": "source/chapters/ch060.txt",
+      "title": "Interlude נ: CHANGELOG",
+      "date": "High Holy Days 5776-5777 (2016)",
+      "place": "Meta-document",
+      "narration": "Uriel-voiced system changelog (ALL CAPS)",
+      "canon_status": "non_canon_bonus",
+      "summary": "Explicitly non-canon High Holy Days bonus interlude framed as Uriel's software patch notes for Earth (Patch 5776.11 complete; Patch 5777.0 in progress), satirizing 2015-2016 real-world events and ending with a refusal to accept prayer bug tickets."
+    },
+    {
+      "source_file": "source/chapters/ch061.txt",
+      "title": "Chapter 42: Whose Whole Delight Is In Destroying",
+      "date": "Afternoon, May 12, 2017",
+      "place": "New York City",
+      "narration": "third person (BOOJUM safehouse)",
+      "canon_status": "canon",
+      "summary": "In a BOOJUM safehouse, Dylan Alvarez, Brian Young, Clark Deas, and silent assassin Maduegbuna prepare a letter bomb for Secretary Stoward. Brian's ex-girlfriend Erica Lowry decloaks inside using an invisibility Name; after surviving Maduegbuna's chokehold and Dylan's 'BOOJUM Media' monologue, she is recruited for her invisibility Name and placebomantic narrative value."
+    },
+    {
+      "source_file": "source/chapters/ch062.txt",
+      "title": "Chapter 43: Lest They Be Annihilated In Thy Annihilation",
+      "date": "Summer 1983",
+      "place": "Washington, DC (White House)",
+      "narration": "third person (Comet King and Thamiel)",
+      "canon_status": "canon",
+      "summary": "During SALT negotiations over Wrathful Name ICKMs, President Reagan threatens mutual annihilation backed by the Comet King. Jalaketu teleports in, Thamiel dismisses Reagan, and Thamiel reveals Jalaketu's Bene Ephraim ancestry marks him as Messiah ben Joseph—prophesied to fail and die horribly—while Jalaketu counters with the kabbalistic meaning of Lot."
+    },
+    {
+      "source_file": "source/chapters/ch063.txt",
+      "title": "Chapter 44: A World Within Opening Its Gates",
+      "date": "1993",
+      "place": "Gulf Of Mexico",
+      "narration": "third person (Sohu and Uriel)",
+      "canon_status": "canon",
+      "summary": "Two years into her apprenticeship, Sohu convinces Uriel to teach her Applied Kabbalah; he explains the Four Worlds and teaches her Kefitzat Haderech (lightning-bolt teleportation via Yetzirah). Uriel then asks her to step into Yetzirah during a manually forced solar eclipse next month because the omens are becoming ominous."
+    },
+    {
+      "source_file": "source/chapters/ch064.txt",
+      "title": "Chapter 45: In The Remotest Bottoms Of The Caves",
+      "date": "Evening, May 13, 2017",
+      "place": "Citadel West (Cheyenne Mountain, Colorado)",
+      "narration": "Aaron, first person",
+      "canon_status": "canon",
+      "summary": "Aaron, Sarah, and Jinxiang teleport into Citadel West via a Beanie Baby dragon heptagram and debrief before Nathanda West and Uncle Vihaan beneath the empty Black Opal Throne. When Nathanda plans to error-correct the Vital Name and run it on the supercomputer THARMAS, a panicked Sarah grabs Aaron, battles Nathanda, Jinxiang, and Caelius with Llull klipot, and is knocked unconscious by Sohu with a snap of her fingers."
+    },
+    {
+      "source_file": "source/chapters/ch065.txt",
+      "title": "Chapter 46: To Talk Of Patience To The Afflicted",
+      "date": "Dawn, May 13, 2017",
+      "place": "Ossining, NY (Sing Sing prison)",
+      "narration": "third person (Mark McCarthy)",
+      "canon_status": "canon",
+      "summary": "Invisible Dylan Alvarez breaks into High Ritual Magician Mark McCarthy's Sing Sing cell—ten years after framing him—to recruit him for an assassination of Malia Ngo. After Dylan reveals Erica Lowry is invisibly present and telepathically linked to him, Mark forces Dylan to swear a binding magician's oath and walks out of prison invisibly with them."
+    },
+    {
+      "source_file": "source/chapters/ch066.txt",
+      "title": "Chapter 47: For He Beheld New Female Forms",
+      "date": "February 1984",
+      "place": "Citadel West",
+      "narration": "third person (Comet King)",
+      "canon_status": "canon",
+      "summary": "Pressured by Father John Ellis to marry, the Comet King conducts brisk dinner interviews, rejecting a conventional suitor in four minutes before meeting philosopher and military logistician Robin Allison Minstrell. Robin proposes a utilitarian marriage of convenience inspired by Peter Singer to handle PR while he fights Hell; Jalaketu accepts on the spot and tells Father Ellis he thinks he is in love."
+    },
+    {
+      "source_file": "source/chapters/ch067.txt",
+      "title": "Chapter 48: Bring Me My Chariot Of Fire",
+      "date": "Morning, May 14, 2017",
+      "place": "Caribbean Sea / Cape Canaveral, Florida",
+      "narration": "third person (Ana, then Celestial Virgin Medical Officer)",
+      "canon_status": "canon",
+      "summary": "Not A Metaphor races to Cape Canaveral to put the dying priest John aboard a Celestial Virgin rocket to the crack in the sky. En route, Simeon confides to Ana that John is Father John Ellis and Captain Nemo is the Comet King in disguise; aboard the rocket, a delirious Father Ellis cries out a prophecy warning to 'Warn the Cometspawn' before being sedated."
+    },
+    {
+      "source_file": "source/chapters/ch068.txt",
+      "title": "Interlude ס: Binary",
+      "date": "Undated (pre-plot flashback)",
+      "place": "Bay Area living room",
+      "narration": "Aaron, first person",
+      "canon_status": "canon",
+      "summary": "On a rainy evening after dinner with Aaron, Erica, Eli Foss, and Zoe Farr, Ana expounds her kabbalistic theory of creation combining Leibniz's binary arithmetic, information theory, and tzimtzum (God as 1, nothingness as 0), culminating in the pun 'HEAR, O ISRAEL, THE LORD OUR GOD, THE LORD IS 1.'"
+    },
+    {
+      "source_file": "source/chapters/ch069.txt",
+      "title": "Chapter 49: Terrors Of The Sun And Moon",
+      "date": "December 4, 1993",
+      "place": "Gulf Of Mexico",
+      "narration": "third person (Sohu)",
+      "canon_status": "canon",
+      "summary": "During Uriel's forced solar eclipse, Thamiel ambushes Sohu, burns her comic, and drives his bident into her head. Enduring the pain, Sohu enters Yetzirah and witnesses a future vision of silver-eyed Metatron possessing Father Ellis to strip the Explicit Name from an older, heartbroken Comet King; when totality ends, Thamiel taps Sohu's nose ('Boop'), inducing a seizure that wipes her memory of the eclipse."
+    },
+    {
+      "source_file": "source/chapters/ch070.txt",
+      "title": "Interlude ע: Hell on Earth",
+      "date": "Undated (1985 onward; Palo Alto flashback)",
+      "place": "Hellish Empire / Palo Alto cafeteria / Colorado border",
+      "narration": "Aaron, first person essay and flashback",
+      "canon_status": "canon",
+      "summary": "Aaron explains how Thamiel's 1985 Hellish Empire (Moscow to Montreal) avoids dramatic atrocities in favor of systemic moral decay—subsidized liquor and heroin, snitch networks, lead-spewing factories, and brutal prisons—then recounts a Palo Alto cafeteria argument with Ana on cosmic justice before concluding that Thamiel engineered a refugee crisis so neighboring states, including Colorado, would damn themselves by closing their borders."
+    },
+    {
+      "source_file": "source/chapters/ch071.txt",
+      "title": "Chapter 50: Silent As Despairing Love",
+      "date": "Evening, May 13, 2017",
+      "place": "Citadel West",
+      "narration": "Aaron, first person",
+      "canon_status": "canon",
+      "summary": "In the NORAD command center, Sohu deduces the Other King is Elisha ben Abuyah (Acher), Caelius proposes lobotomizing an ensouled THARMAS via millisecond reboots (which Sarah coldly endorses), and General Bromis reports the Other King left the Luxor for the first time in a decade. Privately, Aaron realizes Sarah lacks a moral soul (ruach), refuses her offer to murder Sohu, evades 'Do you love me?', and dictates the corrupted Vital Name to Sohu."
+    },
+    {
+      "source_file": "source/chapters/ch072.txt",
+      "title": "Interludes ‎פ and צ‎: 80s and 90s",
+      "date": "1981, 1987, 1993, 1996, 2000",
+      "place": "Washington DC, New York City, Chicago, Vancouver",
+      "narration": "epigraph and New York Times-style news dispatches",
+      "canon_status": "canon",
+      "summary": "Five historical dispatches trace US politics: Reagan surviving a bullet through his head by plugging it with dirt (1981), melting into mud during a thunderstorm on the Capitol Steps to reveal he was a golem (1987), the Comet King proposing the UNSONG treaty at the UN (1993), Ralph Nader and Reverend Raymond Stevens's Singers protesting UNSONG (1996), and the impossible three-way Gore/Bush/Nader tie in Salish Free State (2000)."
+    },
+    {
+      "source_file": "source/chapters/ch073.txt",
+      "title": "Chapter 51: He Wondered That He Felt Love",
+      "date": "February 1984",
+      "place": "Colorado (Citadel West study)",
+      "narration": "third person (Comet King, briefly 1-year-old Sohu)",
+      "canon_status": "canon",
+      "summary": "In his subterranean pine-desk study with one-year-old Sohu memorizing the Bible at his feet, Jalaketu consults Father Ellis via lightning teleportation on how to express attraction, confesses 'I like you' to Robin, and tests a kiss to cure his feelings—which backfires, prompting him to usher Sohu out and lock the door."
+    },
+    {
+      "source_file": "source/chapters/ch074.txt",
+      "title": "Chapter 52: The King Of Light Beheld Her Mourning",
+      "date": "July 29, 2001 (with 1993-2000 montage)",
+      "place": "Gulf Of Mexico",
+      "narration": "third person (Sohu)",
+      "canon_status": "canon",
+      "summary": "After an eight-year montage of timeless study with Uriel—including Robin's funeral in 2000—Uriel catches a missile carrying Nathanda's message that the Other King killed the Comet King at the Battle of Never Summer. Refusing to believe it, Sohu dives to the ocean floor and lets an anglerfish bite off her marked left hand; when her father does not appear to save her, she cauterizes the stump and prepares to leave, while Uriel begs her to stay 'just for one more day' as he manipulates strings of letters."
+    },
+    {
+      "source_file": "source/chapters/ch075.txt",
+      "title": "Chapter 53: Lover Of Wild Rebellion",
+      "date": "Morning, May 13, 2017",
+      "place": "New York City",
+      "narration": "third person (Erica Lowry)",
+      "canon_status": "canon",
+      "summary": "In Dylan Alvarez's packed apartment, Mark McCarthy warns Erica in the closet that Dylan is a hollow psychopath, but Erica insists she is fighting for revolution. At breakfast, Dylan introduces the full BOOJUM roster (Clark Deas, the Burns triplets, Brian Young, Michael Khan, ex-Secret Service agent John Murran, and Magdebuena) and assigns Erica to fire the fatal shot at Malia Ngo because 'I am Erica' sounds like 'America.'"
+    },
+    {
+      "source_file": "source/chapters/ch076.txt",
+      "title": "Interlude ק: Bush",
+      "date": "January 20, 2001 and January 29, 2002",
+      "place": "Washington, DC",
+      "narration": "omniscient sardonic narrator",
+      "canon_status": "canon",
+      "summary": "After Clinton resigns so Gore can stall the 2000 recount, Dick Cheney orchestrates a quiet Pentagon coup in March 2001 installing George W. Bush and removing Gore and Nader to 'nice places in the country.' On January 29, 2002, during the State of the Union address, Bush spontaneously bursts into flames and burns to a charred corpse at the podium after Dylan Alvarez hacks his teleprompter with the Mortal Name."
+    },
+    {
+      "source_file": "source/chapters/ch077.txt",
+      "title": "Chapter 54: My Course Among the Stars",
+      "date": "Spring 1999",
+      "place": "Colorado",
+      "narration": "third person omniscient (Jalaketu and Robin)",
+      "canon_status": "canon",
+      "summary": "After fifteen years of industrial buildup and Jalaketu's seven-sailed voyage to acquire the Explicit Name of God, Jalaketu and Robin lie together in the citadel on the night before the Siberian crusade, sharing mirrored spoken words and silent fears before sleeping together for the last time."
+    },
+    {
+      "source_file": "source/chapters/ch078.txt",
+      "title": "Chapter 55: None Can Visit His Regions",
+      "date": "July 1999",
+      "place": "Siberia (Lake Baikal / Shaman's Rock)",
+      "narration": "third person (Comet King)",
+      "canon_status": "canon",
+      "summary": "The Comet King parts the Bering Strait, marches a million men across Siberia, burns ruined Yakutsk, and plunges into the pit of Hell beneath Shaman's Rock in Lake Baikal. Speaking the Shem HaMephorash three times triggers global cataclysms and transforms him into a night-black, multi-limbed cosmic being without scratching Hell; Uriel stops a fourth utterance, tells him Thamiel is a facet of God, and hauls him out to face his cheering army in despair."
+    },
+    {
+      "source_file": "source/chapters/ch079.txt",
+      "title": "Interlude ר: The Shrouded Constitution",
+      "date": "February 2002 through mid-2000s",
+      "place": "Washington, DC / Untied States",
+      "narration": "omniscient satirical narrator",
+      "canon_status": "canon",
+      "summary": "Assuming the presidency after Bush's incineration amid rumors of a battery-powered mechanical heart and the soul-draining Sword of Chang, Dick Cheney declares martial law, crushes Singers and Midwestern warlords, abandons Colorado to make peace with the Other King, cancels the 2004 election, and shrouds the Constitution in white silk—coining the nickname 'Shroudies.'"
+    },
+    {
+      "source_file": "source/chapters/ch080.txt",
+      "title": "Chapter 56: Agony In The Garden",
+      "date": "August 1, 1999",
+      "place": "Colorado Springs (Garden of the Gods)",
+      "narration": "third person (Robin West)",
+      "canon_status": "canon",
+      "summary": "After Queen Regent Robin delivers a stirring statehood speech on a rock spire in the Garden of the Gods, a cloaked Jalaketu teleports her aside and confesses that Hell cannot be destroyed—even by turning genuinely evil to die and enter it—and plans to hide the failure. Horrified, Robin shouts 'I will not let you do this!' and returns home to think."
+    },
+    {
+      "source_file": "source/chapters/ch081.txt",
+      "title": "Interlude ש: Obama",
+      "date": "2008 (referencing 2012, 2016)",
+      "place": "Washington, DC / Untied States",
+      "narration": "first person sardonic narrator",
+      "canon_status": "canon",
+      "summary": "When Cheney steps down in 2008 and the Shroud is lifted, Barack Obama defeats John McCain (the required quadrennial 'Cain' figure) in a landslide while the narrator makes a tongue-in-cheek kabbalistic case that Obama is a demon (barak o'bama = 'lightning and heaven', naming his daughter Malia, skipping the human-certification exam) and closes with Lovecraft's Nyarlathotep sonnet."
+    },
+    {
+      "source_file": "source/chapters/ch082.txt",
+      "title": "Chapter 57: Now Taking On Ahania’s Form…",
+      "date": "Evening, May 13, 2017",
+      "place": "Citadel West",
+      "narration": "Aaron, first person",
+      "canon_status": "canon",
+      "summary": "In Sohu's book-filled study, kabbalistic error-correction and chashmal mind-reading fail to recover the Vital Name from Aaron's confounded memory. Aaron proposes Ana's Sacred Kabbalistic Marriage of Minds (SCABMOM); Sohu already knows the ritual, draws a brilliant magic circle, and performs it with Aaron while a furious, tearful Sarah watches from outside."
+    },
+    {
+      "source_file": "source/chapters/ch083.txt",
+      "title": "Chapter 58: …And Now The Form Of Enion",
+      "date": "Evening, May 13, 2017",
+      "place": "Citadel West",
+      "narration": "Aaron, first person (with telepathy and essay on 'perfect')",
+      "canon_status": "canon",
+      "summary": "Sohu's trance lets Aaron talk telepathically with Ana (learning Erica is joining BOOJUM and debating Acher's repentance paradox and 'There is a crack in everything'), while Sohu coerces a furious Sarah into a connection ritual that still fails to extract the Vital Name. Waking up, Aaron realizes the Vital Name leaked across Ana's link to Erica and tells Sohu how to get it."
+    },
+    {
+      "source_file": "source/chapters/ch084.txt",
+      "title": "Interlude ת: Trump",
+      "date": "October 15, 2016 (framing 2016-May 2017)",
+      "place": "Ithaca (San Jose)",
+      "narration": "Aaron, first person",
+      "canon_status": "canon",
+      "summary": "Aaron surveys nominative determinism in the 2016 election, wins a $50 bet with germaphobe Bill Dodd at an Ithaca meeting by predicting the election from a blind-pulled copy of The Lion, the Witch, and the Wardrobe ('There is crack in everything'), and closes with 1 Corinthians 15:52 ('At the last, Trump') noting Trump's presidency lasted four months before the apocalypse."
+    },
+    {
+      "source_file": "source/chapters/ch085.txt",
+      "title": "Chapter 59: Clothe Yourself In Golden Arms",
+      "date": "Evening, May 13, 2017",
+      "place": "New York City (Broadway theater)",
+      "narration": "third person (Erica Lowry)",
+      "canon_status": "canon",
+      "summary": "Inside a Broadway theater mockup of UN Headquarters ('Unsong: The Musical'), Dylan runs chaotic rehearsals and equips BOOJUM with placebomantic opal amulets containing Malia Ngo's menstrual blood. During Take 18, the real Sohu West teleports onto the stage, melts their guns, reads Erica's mind (exposing Erica's kabbalistic marriage to Dylan), wipes their memory of the Vital Name with the Confounding Name, and vanishes with the true Vital Name."
+    },
+    {
+      "source_file": "source/chapters/ch086.txt",
+      "title": "Chapter 60: O Rose, Thou Art Sick",
+      "date": "September 3, 1999",
+      "place": "Magdalena, New Mexico",
+      "narration": "third person (young Dylan Alvarez)",
+      "canon_status": "canon",
+      "summary": "A frail, hairless woman with her arm in a cast giving the alias 'Lola Rivers' (Robin West in disguise) visits 20-year-old apprentice ritual magician Dylan Alvarez to obtain rituals for summoning Thamiel. Despite Dylan's earnest warning that Thamiel will exploit the inevitable cracks in her soul, she insists he mail her twenty summoning rituals to a PO box."
+    },
+    {
+      "source_file": "source/chapters/ch087.txt",
+      "title": "Chapter 61: And Ololon Said, Let Us Descend Also, And Let Us Give Ourselves To Death In Ulro Among The Transgressors",
+      "date": "September 20, 1999",
+      "place": "Colorado Springs (Garden of the Gods)",
+      "narration": "third person (Robin West)",
+      "canon_status": "canon",
+      "summary": "At midnight in the Garden of the Gods, Robin West summons Thamiel and offers her soul for nothing. Seeing through her disguise and clawing into her mind, Thamiel refuses unless she also submits sexually; Robin demands to see his true two-headed form, endures the horrifying encounter on dead sulfur-scented grass, and is told Thamiel will claim her at sunset on the day Jalaketu returns."
+    },
+    {
+      "source_file": "source/chapters/ch088.txt",
+      "title": "Chapter 62: That The Wide World Might Fly From Its Hinges",
+      "date": "Afternoon, May 14, 2017",
+      "place": "Citadel West",
+      "narration": "Aaron, first person (with essay on 'butler')",
+      "canon_status": "canon",
+      "summary": "Sohu speaks the recovered Vital Name to animate THARMAS, but as it begins generating Names, Uncle Vihaan shoves Caelius aside and detonates a suicide bomb, obliterating himself, seven of THARMAS's ten towers, and horribly burning Caelius. When Caelius restores partial radar, alarms scream that the Other King has launched a Wrathful Name missile from Las Vegas—which Sohu realizes is not aimed at Colorado Springs."
+    },
+    {
+      "source_file": "source/chapters/ch089.txt",
+      "title": "Chapter 63: My Wrath Burns To The Top Of Heaven",
+      "date": "Afternoon, May 14, 2017",
+      "place": "Gulf of Mexico (eye of the hurricane)",
+      "narration": "third person (Archangel Uriel)",
+      "canon_status": "canon",
+      "summary": "In the eye of his Gulf hurricane, Uriel tends his celestial machinery across the hemisphere—checking a Cuban goat, a reality-anchoring red wheelbarrow in New Jersey, and Gadiriel in Los Angeles—before catching the Other King's incoming missile hoping it is from a friend. He reads the tiny word 'Sorry' right before the Wrathful Name disintegrates him, the hurricane, and the machinery of physical law."
+    },
+    {
+      "source_file": "source/chapters/ch090.txt",
+      "title": "Chapter 64: Another Better World Shall Be",
+      "date": "Afternoon, May 14, 2017",
+      "place": "New York City (UN Headquarters / UNSONG offices)",
+      "narration": "third person (briefly guard Stefan, then Erica Lowry)",
+      "canon_status": "canon",
+      "summary": "BOOJUM kills the two UN door guards and sneaks inside invisibly just as Uriel's death shuts off all electricity and firearms worldwide (leaving only radio, which announces Uriel's destruction) while supercharging Divine Names. Bursting into Malia Ngo's office overlooking a burning NYC, they watch Malia kill Maduegbuna with his own knife and summon a sword of dark fire before Dylan challenges her to a duel."
+    },
+    {
+      "source_file": "source/chapters/ch091.txt",
+      "title": "Chapter 65: The Fruit Of My Mysterious Tree",
+      "date": "Afternoon, May 14, 2017",
+      "place": "New York City (Malia Ngo's burning UNSONG office)",
+      "narration": "third person (Erica Lowry)",
+      "canon_status": "canon",
+      "summary": "In a blazing Name battle, Malia incinerates Brenda Burns and blasts Mark McCarthy out the window. Dylan forces a placebomantic duel of backstories, confessing his tragic Mexican childhood was a lie and he was a happy San Diego prom king; Malia counters by revealing she was born in Hell to Robin West and Thamiel, wins the duel, shatters Clark into glass, and decapitates Dylan—before Erica lunges from the flames and drives the molten metal nameplate through Malia's throat as the fire consumes them both."
+    },
+    {
+      "source_file": "source/chapters/ch092.txt",
+      "title": "Chapter 66: In The Forests Of The Night",
+      "date": "Afternoon, May 14, 2017",
+      "place": "New York City (New York Harbor)",
+      "narration": "third person (Ana Thurmond, with kabbalistic essays)",
+      "canon_status": "canon",
+      "summary": "Not A Metaphor docks in New York Harbor—where Sea-Parting Name corridors replace destroyed bridges—just as the blackout hits and Amoxiel collapses screaming that Uriel is dead. Simeon Azore, expelled after confronting the Captain as the Comet King, offers Ana shelter in a billionaire's bunker; she refuses ('Universal salvation or bust'), and James returns with Father O'Connor and a bloodied Mark McCarthy, who fell out of a window onto him."
+    },
+    {
+      "source_file": "source/chapters/ch093.txt",
+      "title": "Chapter 67: The Night Of Enitharmon’s Joy",
+      "date": "Evening, May 14, 2017 (with Ithaca flashback)",
+      "place": "Fire Island (aboard Not A Metaphor)",
+      "narration": "third person (Ana Thurmond, with brief Aaron flashback interjections)",
+      "canon_status": "canon",
+      "summary": "Off Fire Island, six sephirotic sails open (supercharged by Erin Hope singing Eli, Eli) to chase Metatron's purple light, until Erica's dying memory of Malia's parentage floods Ana's mind and Ana uses Mark McCarthy's blood-opal amulet to open the seventh, black sail (Gevurah/Thamiel's blood). Racing across a psychedelic sea outside the world, they discover the target is the gigantic Leviathan; James harpoons it as ship integrity hits 'NaN percent', and Ana has an epiphany about Job and knocks on the Captain's door."
+    },
+    {
+      "source_file": "source/chapters/ch094.txt",
+      "title": "Chapter 68: …Puts All Heaven In A Rage",
+      "date": "December 21, 1999",
+      "place": "Colorado Springs",
+      "narration": "third person (Comet King and Robin West)",
+      "canon_status": "canon",
+      "summary": "Returning in a bittersweet Colorado Springs victory parade, Jalaketu senses Robin's terror and flies her to their bunker bedroom, where she confesses she sold her soul to Thamiel so his love for her will break the paradox and let him destroy Hell. After a terrifying burst of celestial rage, Jalaketu holds her for their last hour and forty minutes; when Thamiel arrives at sunset, Jalaketu grabs his throat and vows 'I will recarve God without that facet' before Thamiel touches Robin and vanishes with her."
+    }
+  ],
+  "characters": [
+    {
+      "key": "malia-ngo",
+      "name": "Malia Ngo",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book I/II (mentioned); Book III divider ch058.txt:L4",
+      "first_in_scope": "source/chapters/ch058.txt:L4",
+      "not_stated_in_source": "Exact age (born ~2000 in Hell, left at age 1, appears adult in 2017—rapid maturation or Hell time), hair length, eye color.",
+      "continuity": "UNSONG Director-General in dark red pantsuit and trademark pearl necklace. Revealed in ch091 to be the daughter of Robin West and Thamiel, born in Hell. Killed by Erica Lowry with her own molten metal nameplate in ch091.",
+      "details": [
+        {
+          "category": "illustration",
+          "quote": "[A picture of Malia Ngo sitting at her desk, with a city on fire visible outside the window.",
+          "source_span": "source/chapters/ch058.txt:L4"
+        },
+        {
+          "category": "reputation",
+          "quote": "the head of UNSONG, who also happens to be the only halfway-competent leader the organization has had in its twenty-something-year history.",
+          "source_span": "source/chapters/ch075.txt:L51"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "She was dressed in a dark red pantsuit and her trademark pearl necklace.",
+          "source_span": "source/chapters/ch090.txt:L56"
+        },
+        {
+          "category": "combat",
+          "quote": "Ngo wheeled around in her chair just in time to face Madegebuena, who had appeared behind her with a knife. She deftly seized the weapon, then stabbed him in the throat. He fell to the ground. A sword of dark fire appeared in Ngo’s hands.",
+          "source_span": "source/chapters/ch090.txt:L63"
+        },
+        {
+          "category": "origin_twist",
+          "quote": "“I also have a story,” said Malia. “I was born in Hell. To Robin West, the Comet King’s dead wife. And Thamiel, the Lord of Demons.”",
+          "source_span": "source/chapters/ch091.txt:L45"
+        },
+        {
+          "category": "backstory",
+          "quote": "“My first memories were…much like this. Black smoke-filled skies, and a world on fire. The first sounds I heard were the cries of my mother being hacked to pieces without dying.",
+          "source_span": "source/chapters/ch091.txt:L47"
+        },
+        {
+          "category": "death",
+          "quote": "Erica lunged forward and thrust the molten metal nameplate through Malia Ngo’s throat as the flames closed around them both.",
+          "source_span": "source/chapters/ch091.txt:L65"
+        }
+      ]
+    },
+    {
+      "key": "thamiel",
+      "name": "Thamiel (The Devil / Lord of Demons)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book II / Book III ch062.txt:L12",
+      "first_in_scope": "source/chapters/ch062.txt:L12",
+      "not_stated_in_source": "Clothing in true form; exact height.",
+      "continuity": "Appears in two visual modes: (1) human-like 'tall dark man' with a crown of fire and peripheral-vision indistinct features (ch087:L12), and (2) true spacetime form: too-tall, misshapen, two-headed (second head locked in perpetual scream), deformed/misshapen fingers, scalding hot hands, buzzing flies, wielding a bident (ch062, ch069, ch087, ch094). Confirmed a facet of God (ch078:L50, ch094:L58).",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "His first head was seething with rage, and even the mouth of his second head had curled up into what looked like a snarl.",
+          "source_span": "source/chapters/ch062.txt:L19"
+        },
+        {
+          "category": "weapon",
+          "quote": "He took his bident and drove it into her head.",
+          "source_span": "source/chapters/ch069.txt:L39"
+        },
+        {
+          "category": "appearance",
+          "quote": "Then he reached out a single deformed finger and touched her on the nose. “Boop,” he said.",
+          "source_span": "source/chapters/ch069.txt:L67-L68"
+        },
+        {
+          "category": "nature",
+          "quote": "THAMIEL IS A FACET OF GOD. BRUTE STRENGTH WILL NOT SUFFICE AGAINST HIM.",
+          "source_span": "source/chapters/ch078.txt:L50"
+        },
+        {
+          "category": "appearance_human_aspect",
+          "quote": "A tall dark man appears in the circle. A crown of fire is on his head. His facial features are oddly indistinct. No matter how directly she looks at them, she cannot shake the feeling that she is seeing them through her peripheral vision.",
+          "source_span": "source/chapters/ch087.txt:L12"
+        },
+        {
+          "category": "appearance_true_form",
+          "quote": "The tall dark man began to melt. A misshapen figure, too-tall, with a second head on his shoulders, locked in a perpetual scream. The sound of buzzing flies.",
+          "source_span": "source/chapters/ch087.txt:L55"
+        },
+        {
+          "category": "behavior",
+          "quote": "Thamiel swaggered through the big spruce wood door with a gigantic grin on his tiny face",
+          "source_span": "source/chapters/ch094.txt:L53"
+        },
+        {
+          "category": "appearance",
+          "quote": "Very quietly, Thamiel shuffled to Robin and touched her with a single misshapen finger.",
+          "source_span": "source/chapters/ch094.txt:L60"
+        }
+      ]
+    },
+    {
+      "key": "comet-king",
+      "name": "Jalaketu West (The Comet King / Captain Nemo)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book I/II",
+      "first_in_scope": "source/chapters/ch062.txt:L15",
+      "not_stated_in_source": "Exact facial features behind Captain Nemo's sunglasses.",
+      "continuity": "Visual stage progression across Book III: (1) 1983-1984 prime: rail-thin, Indian descent with Bene Ephraim blood, half-human/comet, teleports as lightning (ch062, ch066, ch073); (2) July 1999 Baikal crusade: cosmic multi-limbed transformation with night-black skin and starlight-silver hair (ch078:L39); (3) Aug-Dec 1999: cloaked, despairing, then white-fire celestial rage with comet-tail hair settling into snow-white hair (ch080, ch094:L41-L46); (4) 2000 vision/funeral: visibly aged, losing hair, light gone from face (ch069:L44, ch074:L18-L20, L44); (5) 2017 aboard Not A Metaphor: disguised as 'giant' Captain Nemo in dark sunglasses (ch067:L66-L67, ch092:L45-L46).",
+      "details": [
+        {
+          "category": "ancestry",
+          "quote": "a man of Indian descent",
+          "source_span": "source/chapters/ch062.txt:L37"
+        },
+        {
+          "category": "ancestry",
+          "quote": "Bene Ephraim blood",
+          "source_span": "source/chapters/ch062.txt:L39"
+        },
+        {
+          "category": "power",
+          "quote": "A bolt of lightning struck the room, and Jalaketu was seated at the big oak table.",
+          "source_span": "source/chapters/ch062.txt:L18"
+        },
+        {
+          "category": "nature",
+          "quote": "I am only half human.",
+          "source_span": "source/chapters/ch066.txt:L20"
+        },
+        {
+          "category": "appearance_disguise",
+          "quote": "The Captain is big. The Comet King is rail-thin.",
+          "source_span": "source/chapters/ch067.txt:L66-L67"
+        },
+        {
+          "category": "appearance_eyes",
+          "quote": "They say the Comet King had weird eyes, like the night sky. Why doesn’t Captain Nemo take off his sunglasses?",
+          "source_span": "source/chapters/ch067.txt:L67"
+        },
+        {
+          "category": "stage_change_aged",
+          "quote": "Father looked older. Much older. And worse. Some of the light had left his face.",
+          "source_span": "source/chapters/ch069.txt:L44"
+        },
+        {
+          "category": "stage_change_cosmic",
+          "quote": "He didn’t look remotely human at this point. His skin had gone night-black, his hair was starlight-silver, no one could have counted how many limbs he had.",
+          "source_span": "source/chapters/ch078.txt:L39"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "He was hidden under a dark cloak, but she recognized him immediately.",
+          "source_span": "source/chapters/ch080.txt:L44"
+        },
+        {
+          "category": "appearance_captain",
+          "quote": "“Ten minutes!” he said, his face unreadable behind his dark glasses.",
+          "source_span": "source/chapters/ch092.txt:L46"
+        },
+        {
+          "category": "stage_change_rage",
+          "quote": "his eyes flashed with white fire, what had once seemed like hair stretched out behind him like the tail of a comet, the air turned cold, the room turned grey, the lights turned off, he stood there, raw, celestial, enraged.",
+          "source_span": "source/chapters/ch094.txt:L41"
+        },
+        {
+          "category": "stage_change_hair",
+          "quote": "The flames trailing behind him settled into snow-white hair. The unearthly light almost left his eyes.",
+          "source_span": "source/chapters/ch094.txt:L46"
+        },
+        {
+          "category": "vow",
+          "quote": "“I will recarve God without that facet,” said the Comet King.",
+          "source_span": "source/chapters/ch094.txt:L59"
+        }
+      ]
+    },
+    {
+      "key": "robin-west",
+      "name": "Robin West (née Robin Allison Minstrell)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch066.txt:L31",
+      "first_in_scope": "source/chapters/ch066.txt:L31",
+      "not_stated_in_source": "Exact eye color.",
+      "continuity": "Visual stage progression: (1) Feb 1984 philosopher/bride: stick-thin, boyish body, light brown hair, simple tan dress or robin's-egg light blue dress (ch066, ch073); (2) Aug 1999 Queen Regent addressing crowds on Garden of the Gods spire (ch080); (3) Sept 1999 'Lola Rivers' cancer-patient disguise: sunken face, hairless smooth head, arm in cast, terribly frail (ch086, ch087); (4) Dec 21, 1999 taken to Hell by Thamiel (ch094); funeral held in 2000 (ch074:L18).",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "Stick thin. Boyish body. Light brown hair. Simple tan dress. She introduced herself as Robin Allison Minstrell.",
+          "source_span": "source/chapters/ch066.txt:L31"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "She was in a light blue dress. It was, he noticed, the color of a robin’s egg.",
+          "source_span": "source/chapters/ch073.txt:L10"
+        },
+        {
+          "category": "role",
+          "quote": "stood on a rock spire in the Garden of the Gods as crowds – disproportionately female since a million men were marching in Siberia – listened for the words of their Queen Regent.",
+          "source_span": "source/chapters/ch080.txt:L13"
+        },
+        {
+          "category": "stage_change_disguise",
+          "quote": "It could have been that she was pretty once. Now her face was sunken, her head hairless. Her arm was hung in a cast, and she looked terribly frail.",
+          "source_span": "source/chapters/ch086.txt:L9"
+        },
+        {
+          "category": "trauma",
+          "quote": "She lay there, in the Garden of the Gods, naked and alone, on the foul sulfur-scented dead grass, and it was not until morning that she picked herself up and returned to the palace.",
+          "source_span": "source/chapters/ch087.txt:L66"
+        },
+        {
+          "category": "motive",
+          "quote": "While I’m in Hell, you’ve got another reason, you can cut through the paradox…",
+          "source_span": "source/chapters/ch094.txt:L38"
+        }
+      ]
+    },
+    {
+      "key": "sarah-smith-teller",
+      "name": "Sarah Smith-Teller",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book I (as Aaron's MacBook) / Book II",
+      "first_in_scope": "source/chapters/ch059.txt:L3",
+      "not_stated_in_source": "Everyday clothing in Citadel West.",
+      "continuity": "Stage change from metallic MacBook to super-strong human-like golem body built by Gadiriel (the Lady) in Los Angeles, modeled on Buffy Summers: thin, blonde hair, tan skin, pretty non-metallic voice (ch059:L15). Three days old in ch071, possesses nefesh/neshamah/chayah but lacks ruach (moral soul); speaks Llull computer klipot and levitates (ch064:L45). Emotionless mask by ch088 after Aaron refuses SCABMOM with her.",
+      "details": [
+        {
+          "category": "stage_change_body",
+          "quote": "I look just like her now, Aaron. I am thin and have blonde hair and tan skin just like you want. Now I can move and walk and jump. I have a voice that is pretty and not metallic.",
+          "source_span": "source/chapters/ch059.txt:L15"
+        },
+        {
+          "category": "power",
+          "quote": "It was a golem body, super-strong, and I couldn’t have escaped her grip any more than I could have escaped a tornado.",
+          "source_span": "source/chapters/ch064.txt:L41"
+        },
+        {
+          "category": "combat",
+          "quote": "Sarah leapt into the air, then hung there, motionless, speaking faster than I could follow, things that weren’t even words at all, just the clicks and beeps of Llull, the fastest klipah ever invented, ineffable to human tongues. Lightning crackled where she floated",
+          "source_span": "source/chapters/ch064.txt:L45"
+        },
+        {
+          "category": "psychology",
+          "quote": "Sarah’s animal soul was the golem that Gadiriel had made her. Her intellectual soul, I had given her myself with the Vital Name. The divine soul, everything had naturally. And her moral soul was…",
+          "source_span": "source/chapters/ch071.txt:L84"
+        },
+        {
+          "category": "behavior",
+          "quote": "“YOU CAN’T MARRY SOHU!” Sarah shouted at me the instant Sohu disappered, tears running down her face. “YOU’RE SUPPOSED TO BE MARRYING ME!”",
+          "source_span": "source/chapters/ch082.txt:L49"
+        },
+        {
+          "category": "expression",
+          "quote": "Sarah’s face was emotionless, as it had been ever since we came in.",
+          "source_span": "source/chapters/ch088.txt:L85"
+        }
+      ]
+    },
+    {
+      "key": "sohu-west",
+      "name": "Sohu West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book I ch008.txt (child)",
+      "first_in_scope": "source/chapters/ch063.txt:L8",
+      "not_stated_in_source": "Specific wardrobe in 2017 Citadel West.",
+      "continuity": "Half Hopi Indian, quarter Hindu, quarter comet (ch074:L10). Visual stages: (1) 1984 age 1 memorizing Bible at Jalaketu's feet (ch073:L8); (2) 1993 age ~10-11 in Gulf hurricane learning Kefitzat Haderech, stabbed by Thamiel's bident and mind-wiped (ch063, ch069); (3) 1993-2001 frozen in childhood without aging a day; on July 29, 2001 lets an anglerfish bite off her marked left hand and cauterizes it into a stump (ch074:L55-L60); (4) May 2017: still looks like an eight-year-old girl while wielding godlike kabbalah—knocks out Sarah with a finger-snap (ch064), teleports onto Broadway stage ringed by glowing symbols and hard light (ch085), performs SCABMOM with Aaron (ch082-ch083).",
+      "details": [
+        {
+          "category": "stage_change_toddler",
+          "quote": "His one-year old daughter Sohu was curled up at his feet, grasping her Bible, trying to memorize the thing.",
+          "source_span": "source/chapters/ch073.txt:L8"
+        },
+        {
+          "category": "ancestry",
+          "quote": "Half Hopi Indian, a quarter Hindu, and a quarter comet",
+          "source_span": "source/chapters/ch074.txt:L10"
+        },
+        {
+          "category": "agelessness",
+          "quote": "eight years without her aging a day.",
+          "source_span": "source/chapters/ch074.txt:L8"
+        },
+        {
+          "category": "stage_change_injury",
+          "quote": "Sohu punched it again with her left hand, the hand on which the Comet King had placed his sign long ago, his promise to come to her aid if she were ever injured. The anglerfish finally came to a decision and bit her left hand off.",
+          "source_span": "source/chapters/ch074.txt:L55-L56"
+        },
+        {
+          "category": "stage_change_stump",
+          "quote": "traced letters in the air, causing the bleeding limb to cauterize and heal over into a stump.",
+          "source_span": "source/chapters/ch074.txt:L60"
+        },
+        {
+          "category": "appearance_2017",
+          "quote": "sitting in front of me, looking to all the world like an eight-year old girl. Charming, disarming, innocent.",
+          "source_span": "source/chapters/ch071.txt:L13"
+        },
+        {
+          "category": "power_2017",
+          "quote": "“Yes,” said Sohu, and snapped her fingers. Sarah fell to the ground unconscious.",
+          "source_span": "source/chapters/ch064.txt:L50-L51"
+        },
+        {
+          "category": "power_2017",
+          "quote": "“I AM SOHU WEST,” said the glowing figure in the middle of the light, and the glow faded until they could see her, ringed by symbols and powers beyond their ken.",
+          "source_span": "source/chapters/ch085.txt:L51"
+        }
+      ]
+    },
+    {
+      "key": "aaron-smith-teller",
+      "name": "Aaron Smith-Teller",
+      "existing_id": "char-001",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt:L9",
+      "first_in_scope": "source/chapters/ch059.txt:L9",
+      "not_stated_in_source": "Specific outfit in Citadel West ('haphazard appearance', ch088:L16).",
+      "continuity": "No glasses in 2017 (removed in Book I ch012). Arrives in Citadel West with Sarah and Jinxiang; performs SCABMOM with Sohu (ch082) while still loving Ana; deduces the Vital Name leaked to Erica (ch083); survives Vihaan's THARMAS bombing with possible concussion (ch088).",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "the haphazard appearance of the rest of us",
+          "source_span": "source/chapters/ch088.txt:L16"
+        },
+        {
+          "category": "behavior",
+          "quote": "I woke into the regular world. A new stack of books was piled on the table. Sohu and Sarah were giving each other death-glares. I had drooled a little on my shirt.",
+          "source_span": "source/chapters/ch083.txt:L109"
+        },
+        {
+          "category": "arc",
+          "quote": "…and I didn’t love her. My heart was taken.",
+          "source_span": "source/chapters/ch071.txt:L99"
+        }
+      ]
+    },
+    {
+      "key": "ana-thurmond",
+      "name": "Ana Thurmond",
+      "existing_id": "char-002",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt (telepathy), source/chapters/ch006.txt (in person)",
+      "first_in_scope": "source/chapters/ch067.txt:L15",
+      "not_stated_in_source": "Specific shipboard clothing aboard Not A Metaphor.",
+      "continuity": "Flashback wardrobe includes her blue Theodicy Con 2014 t-shirt (ch068:L5). In May 2017 sails aboard Not A Metaphor across the Caribbean to Cape Canaveral, NYC Harbor, and Fire Island; speaks the Zephyr Name for the yellow sail; refuses Simeon's bunker ('Universal salvation or bust'); receives Erica's dying memory of Malia's parentage and opens the black sail with Mark's blood-opal amulet; breaks ship protocol by knocking on the Captain's door (ch093).",
+      "details": [
+        {
+          "category": "wardrobe_flashback",
+          "quote": "Ana was wearing a blue t-shirt saying “I WENT TO THEODICY CON 2014 AND ALL I GOT WAS THIS CRAPPY TSHIRT, AND I DON’T UNDERSTAND WHY A JUST GOD WOULD ALLOW THIS TO HAPPEN.”",
+          "source_span": "source/chapters/ch068.txt:L5"
+        },
+        {
+          "category": "resolve",
+          "quote": "“I’m not God,” she said. “I’m American. Universal salvation or bust.”",
+          "source_span": "source/chapters/ch092.txt:L60"
+        },
+        {
+          "category": "arc_grief",
+          "quote": "Something opened in Ana’s mind. New memories. Knowledge she shouldn’t have. A deep loss. She didn’t cry, because time was running short, and she knew how she was going to open the black sail.",
+          "source_span": "source/chapters/ch093.txt:L55"
+        },
+        {
+          "category": "arc_climax",
+          "quote": "felt oppressed by a terrible cleverness and a wild rebellion",
+          "source_span": "source/chapters/ch093.txt:L161"
+        }
+      ]
+    },
+    {
+      "key": "erica-lowry",
+      "name": "Erica Lowry",
+      "existing_id": "char-004",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt",
+      "first_in_scope": "source/chapters/ch061.txt:L50",
+      "not_stated_in_source": "Specific combat attire during the UN raid.",
+      "continuity": "Retains her radical hairstyle (ch065:L74-L75). Joins BOOJUM in NYC using the Spectral (invisibility) Name (ch061), helps break Mark McCarthy out of Sing Sing (ch065), performs kabbalistic marriage with Dylan Alvarez (revealed ch085:L90), is Confounded by Sohu on Broadway (ch085), and kills Malia Ngo with the molten nameplate as flames engulf them both in ch091 (transmitting her dying memories to Ana in ch093:L55).",
+      "details": [
+        {
+          "category": "hair",
+          "quote": "“What happened to your hair?” “Style,” said the girl. “Style happened to my hair.”",
+          "source_span": "source/chapters/ch065.txt:L74-L75"
+        },
+        {
+          "category": "arc_marriage",
+          "quote": "“You’re married,” said Sohu. “To Dylan Alvarez.”",
+          "source_span": "source/chapters/ch085.txt:L90"
+        },
+        {
+          "category": "climax_visual",
+          "quote": "The fire seemed to frame her face, as if the placebomancy had settled into her, using her as a vessel.",
+          "source_span": "source/chapters/ch091.txt:L60"
+        },
+        {
+          "category": "death",
+          "quote": "Erica lunged forward and thrust the molten metal nameplate through Malia Ngo’s throat as the flames closed around them both.",
+          "source_span": "source/chapters/ch091.txt:L65"
+        }
+      ]
+    },
+    {
+      "key": "uriel",
+      "name": "Archangel Uriel",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch005.txt (voice)",
+      "first_in_scope": "source/chapters/ch060.txt:L5",
+      "not_stated_in_source": "Exact facial features.",
+      "continuity": "Colossal archangel tending celestial machinery in the eye of his Gulf of Mexico hurricane; speaks in ALL CAPS, fidgets with his hands when hiding something, wields a flaming sword, disintegrates into lightning, manipulates glowing letter-strings. Disintegrated along with his hurricane and the machinery of physical law by the Other King's Wrathful Name missile in ch089.",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "he was fidgeting with his hands. It was never good when he was fidgeting with his hands.",
+          "source_span": "source/chapters/ch063.txt:L13"
+        },
+        {
+          "category": "power",
+          "quote": "he disintegrated into a bolt of lightning, then reappeared a mile above her head.",
+          "source_span": "source/chapters/ch063.txt:L53"
+        },
+        {
+          "category": "action",
+          "quote": "He started rearranging the glowing letters in front of him.",
+          "source_span": "source/chapters/ch069.txt:L11"
+        },
+        {
+          "category": "action",
+          "quote": "Uriel reached out and caught the missile bearing down on them, pinched the flame coming out of its rear with his fingers.",
+          "source_span": "source/chapters/ch074.txt:L26"
+        },
+        {
+          "category": "appearance",
+          "quote": "A bolt of lightning flashed through the smoke, and the archangel Uriel appeared beside him, flaming sword held high.",
+          "source_span": "source/chapters/ch078.txt:L38"
+        },
+        {
+          "category": "scale",
+          "quote": "The archangel reached out a gigantic hand and grabbed the Comet King. Then he rocketed upwards, fiery sword outstretched above him, clearing the smoke from their path.",
+          "source_span": "source/chapters/ch078.txt:L91"
+        },
+        {
+          "category": "death",
+          "quote": "Then there was fire, and hurricane and archangel and machinery alike disintegrated into nothingness before the awesome power of the Wrathful Name of God.",
+          "source_span": "source/chapters/ch089.txt:L26"
+        }
+      ]
+    },
+    {
+      "key": "dylan-alvarez",
+      "name": "Dylan Alvarez",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book II / Book III ch061.txt:L9",
+      "first_in_scope": "source/chapters/ch061.txt:L9",
+      "not_stated_in_source": "Hair color, height.",
+      "continuity": "Appears at age 20 in 1999 as an apprentice ritual magician in Magdalena, NM (ch086), and in May 2017 as BOOJUM's flamboyant placebomancer leader wielding a boojumwood staff and wearing a ratty 'THEY TRIED TO BURY US. THEY DIDN'T KNOW WE WERE LANDMINES' t-shirt (ch065:L21). Confesses his tragic Mexican upbringing was fabricated (he was a San Diego prom king) before being decapitated by Malia Ngo's flaming sword in ch091.",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "He was wearing a ratty t-shirt that said THEY TRIED TO BURY US. THEY DIDN’T KNOW WE WERE LANDMINES.",
+          "source_span": "source/chapters/ch065.txt:L21"
+        },
+        {
+          "category": "prop",
+          "quote": "Dylan picked up his boojumwood staff and blocked the jab.",
+          "source_span": "source/chapters/ch065.txt:L23"
+        },
+        {
+          "category": "theatrics",
+          "quote": "sitting behind a desk wearing an outrageously large black wig",
+          "source_span": "source/chapters/ch085.txt:L21-L22"
+        },
+        {
+          "category": "stage_1999",
+          "quote": "So young? Twenty. And that’s ‘apprentice ritual magician’ to you.",
+          "source_span": "source/chapters/ch086.txt:L11"
+        },
+        {
+          "category": "origin_twist",
+          "quote": "I was born in a nice suburb of San Diego. My father was a Mexican-American businessman, my mother was a schoolteacher. My childhood was happy. I was prom king of my high school.",
+          "source_span": "source/chapters/ch091.txt:L34"
+        },
+        {
+          "category": "death",
+          "quote": "The flaming sword cut straight through Dylan’s neck and severed his head.",
+          "source_span": "source/chapters/ch091.txt:L56"
+        }
+      ]
+    },
+    {
+      "key": "mark-mccarthy",
+      "name": "Mark McCarthy",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book I ch014.txt",
+      "first_in_scope": "source/chapters/ch065.txt:L8",
+      "not_stated_in_source": "Exact age (older man, 10 years in Sing Sing).",
+      "continuity": "Last living High Ritual Magician; broken out of Sing Sing by Dylan and Erica (ch065), joins the UN raid with an opal amulet containing Malia's blood (ch085), is blasted out the shattered window by Malia's Kinetic Name (ch091:L15), lands directly on James in NYC, and boards Not A Metaphor torn, singed, and bloodied to power the orange sail and hand Ana the blood-opal amulet (ch092-ch093).",
+      "details": [
+        {
+          "category": "role",
+          "quote": "former Lord High Magician of the Midwest",
+          "source_span": "source/chapters/ch075.txt:L5"
+        },
+        {
+          "category": "combat",
+          "quote": "The Kinetic Name hit Mark and flung him out the shattered window.",
+          "source_span": "source/chapters/ch091.txt:L15"
+        },
+        {
+          "category": "stage_change_injured",
+          "quote": "His clothes were torn, his hair was singed, his face was covered with blood. He limped onto the ship, with some help.",
+          "source_span": "source/chapters/ch092.txt:L68"
+        }
+      ]
+    },
+    {
+      "key": "nathanda-west",
+      "name": "Nathanda West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book II / Book III ch064.txt:L21",
+      "first_in_scope": "source/chapters/ch064.txt:L21",
+      "not_stated_in_source": "Hairstyle, eye color.",
+      "continuity": "Eldest Cometspawn, de facto Queen of Royal Colorado. Tall, broad-shouldered, dark-skinned, consistently dressed in a simple white dress (ch064:L21, ch088:L16). Also glimpsed as a young child in 1984 (ch066:L12).",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "Tall, broad-shouldered, dark-skinned, dressed in a simple white dress. Under the circumstances it was impossible not to recognize her. Nathanda West, eldest of the Cometspawn.",
+          "source_span": "source/chapters/ch064.txt:L21"
+        },
+        {
+          "category": "behavior",
+          "quote": "The queen’s face was impassive. She nodded.",
+          "source_span": "source/chapters/ch071.txt:L71"
+        }
+      ]
+    },
+    {
+      "key": "caelius-west",
+      "name": "Caelius West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book II / Book III ch064.txt:L42",
+      "first_in_scope": "source/chapters/ch064.txt:L42",
+      "not_stated_in_source": "Everyday clothing.",
+      "continuity": "Comet King's only son: pale skin, snow-white hair, unearthly unfocused pale eyes (ch064:L42, ch071:L45). Horribly mangled by Uncle Vihaan's suicide bomb in ch088: white hair blackened and blood-soaked, face wrecked, hand burnt to the bone, yet still operates THARMAS.",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "A third joined them, a blur of pale skin and snow-white hair. Caelius, the Comet King’s only son.",
+          "source_span": "source/chapters/ch064.txt:L42"
+        },
+        {
+          "category": "appearance",
+          "quote": "His pale eyes seemed perpetually unfocused, his thoughts always somewhere else. But when he spoke, he spoke clearly and confidently.",
+          "source_span": "source/chapters/ch071.txt:L45"
+        },
+        {
+          "category": "stage_change_injured",
+          "quote": "His white hair had been blackened by the blast, and his face was wrecked. I was pretty sure what he got would have killed a human, which of course he wasn’t. He rubbed an eye with a hand that had been burnt to the bone, tried to get his blood-soaked hair out of it so he could see.",
+          "source_span": "source/chapters/ch088.txt:L45"
+        }
+      ]
+    },
+    {
+      "key": "jinxiang-west",
+      "name": "Jinxiang West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book II",
+      "first_in_scope": "source/chapters/ch064.txt:L13",
+      "not_stated_in_source": "Exact facial features or armor details.",
+      "continuity": "Combat-ready Cometspawn warrior; carries a rocket launcher and the magic sword Sigh in ch088.",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "Jinxiang’s more combat-ready style",
+          "source_span": "source/chapters/ch088.txt:L16"
+        },
+        {
+          "category": "weapon",
+          "quote": "holding a very big weapon, maybe a rocket launcher",
+          "source_span": "source/chapters/ch088.txt:L15"
+        },
+        {
+          "category": "weapon",
+          "quote": "had set down the rocket launcher and was now holding the magic sword Sigh",
+          "source_span": "source/chapters/ch088.txt:L46"
+        }
+      ]
+    },
+    {
+      "key": "uncle-vihaan",
+      "name": "Uncle Vihaan",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch064.txt:L32",
+      "first_in_scope": "source/chapters/ch064.txt:L32",
+      "not_stated_in_source": "Specific suit color.",
+      "continuity": "Elderly Indian uncle of the Comet King, chief of staff ('the butler') at Citadel West. Dresses immaculately in a ceremonial suit on May 14, 2017, shoves Caelius aside, and detonates a suicide bomb destroying himself and seven of THARMAS's ten towers (ch088).",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "A man came in, elderly, Indian in his features. I recognized him too. Not a Cometspawn. The Comet King’s Uncle Vihaan. One of his most trusted advisors. Now the chief of staff here at the Citadel, “the butler”, he called himself.",
+          "source_span": "source/chapters/ch064.txt:L32"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "Vihaan looked like he hadn’t slept for a while. In contrast to Nathanda’s simple white dress, Jinxiang’s more combat-ready style, and the haphazard appearance of the rest of us, he was dressed immaculately, as if ceremonially recognizing the importance of the occasion.",
+          "source_span": "source/chapters/ch088.txt:L16"
+        },
+        {
+          "category": "death",
+          "quote": "Vihaan grabbed him and threw him aside as the old man pulled on something hidden in his suit jacket and exploded and then everything was light and heat and pain.",
+          "source_span": "source/chapters/ch088.txt:L23"
+        }
+      ]
+    },
+    {
+      "key": "father-john-ellis",
+      "name": "Father John Ellis (John)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book II / Book III ch066.txt:L12",
+      "first_in_scope": "source/chapters/ch066.txt:L12",
+      "not_stated_in_source": "Specific clerical vestments.",
+      "continuity": "Comet King's advisor in 1984 and 1999 (ch066, ch073, ch080); briefly possessed by silver-eyed, hovering Archangel Metatron in Sohu's vision to strip the Explicit Name from Jalaketu (ch069:L44, L64); revealed in 2017 to be the dying priest 'John' launched toward the crack in the sky on a Celestial Virgin rocket (ch067).",
+      "details": [
+        {
+          "category": "identity",
+          "quote": "a dead ringer for the Comet King’s right-hand man, Father John Ellis",
+          "source_span": "source/chapters/ch067.txt:L65"
+        },
+        {
+          "category": "possession_metatron",
+          "quote": "all of a sudden he blinked, and when he opened his eyes again they were purest silver, and he began to hover, as if too holy to be polluted by the touch of the ground.",
+          "source_span": "source/chapters/ch069.txt:L44"
+        }
+      ]
+    },
+    {
+      "key": "boojum-crew",
+      "name": "BOOJUM Strike Team (Clark Deas, Brenda Burns, Brian Young, Maduegbuna, John Murran)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch061.txt:L9",
+      "first_in_scope": "source/chapters/ch061.txt:L9",
+      "not_stated_in_source": "Exact clothing details except Murran's sunglasses.",
+      "continuity": "Clark Deas (huge Belfast ex-IRA bruiser; exploded into glass by Malia in ch091), Brenda Burns (one of identical triplet cat burglars; burned alive in ch091), Maduegbuna (silent, disconcertingly grinning spatially-displaced Nigerian assassin; stabbed in throat by Malia in ch090), Brian Young (chemist, Erica's ex), John Murran (ex-Secret Service in dark sunglasses).",
+      "details": [
+        {
+          "category": "appearance_clark",
+          "quote": "A very big man walked down the stairs, set himself down on one of the chairs with a thud.",
+          "source_span": "source/chapters/ch061.txt:L29"
+        },
+        {
+          "category": "appearance_maduegbuna",
+          "quote": "Maduegbuna suddenly appeared out of – somewhere – and sat down at the table. He grinned disconcertingly at everyone.",
+          "source_span": "source/chapters/ch061.txt:L40"
+        },
+        {
+          "category": "appearance_murran",
+          "quote": "Murran stared at them impassively through his dark sunglasses.",
+          "source_span": "source/chapters/ch075.txt:L35"
+        },
+        {
+          "category": "death_brenda",
+          "quote": "Malia spoke the Incendiary Name again. It hit home, and Brenda Burns went up in a conflagration of nominative determinism.",
+          "source_span": "source/chapters/ch091.txt:L12"
+        },
+        {
+          "category": "death_clark",
+          "quote": "Malia spoke a name, a new Name Erica had never heard before, and Clark exploded into a shower of glass.",
+          "source_span": "source/chapters/ch091.txt:L54"
+        }
+      ]
+    },
+    {
+      "key": "not-a-metaphor-crew",
+      "name": "Not A Metaphor Crew & Passengers (Erin Hope, Amoxiel, Simeon Azore, James, Tomas, Father O'Connor)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book II",
+      "first_in_scope": "source/chapters/ch067.txt:L15",
+      "not_stated_in_source": "Detailed clothing except Father O'Connor's black robe.",
+      "continuity": "Erin Hope shows severe premature aging and track marks yet sings with green sparks (ch093:L38, L75); Amoxiel collapses screaming when Uriel dies (ch092:L37) and speaks Enochian gibberish in ch093; Simeon leaves in NYC after exposing the Captain; Father O'Connor boards in NYC.",
+      "details": [
+        {
+          "category": "appearance_erin",
+          "quote": "Her face was lined with premature wrinkles, her arms were lined with track marks, she looked like some ancient witch who’d been buried a thousand years, but when she sang it was with the voice of America’s pop goddess",
+          "source_span": "source/chapters/ch093.txt:L38"
+        },
+        {
+          "category": "stage_amoxiel",
+          "quote": "“Woe, woe, woe to the great city, the mighty city. For in one hour has thy judgment come! Uriel is dead! The machinery of Heaven is broken!” He fell in a heap on the deck.",
+          "source_span": "source/chapters/ch092.txt:L37"
+        },
+        {
+          "category": "wardrobe_oconnor",
+          "quote": "a man in a black robe",
+          "source_span": "source/chapters/ch092.txt:L39"
+        }
+      ]
+    },
+    {
+      "key": "political-presidents",
+      "name": "US Presidents in Political Interludes (Reagan, George W. Bush, Dick Cheney, Barack Obama, Donald Trump)",
+      "existing_id": null,
+      "presence": "interlude subject",
+      "first_appearance": "source/chapters/ch062.txt:L10 (Reagan)",
+      "first_in_scope": "source/chapters/ch062.txt:L10",
+      "not_stated_in_source": "N/A (historical likenesses with supernatural/satirical alterations).",
+      "continuity": "Reagan is revealed as a dirt golem who melts into mud in rain (ch072); Bush is incinerated at the State of the Union podium by the Mortal Name on his teleprompter (ch076); Cheney has a chest-strapped battery-powered mechanical heart, Sword of Chang, and shrouds the Constitution (ch079); Obama is framed satirically as a Nyarlathotep-like demon (ch081); Trump is mapped onto Aslan and rules four months before the apocalypse (ch084).",
+      "details": [
+        {
+          "category": "reagan_golem",
+          "quote": "a freak thunderstorm broke out, causing the President’s body to sag and, finally, melt into a pile of mud. The entire process took less than a minute.",
+          "source_span": "source/chapters/ch072.txt:L26"
+        },
+        {
+          "category": "bush_death",
+          "quote": "President Bush spontaneously caught fire. “HELLLPPP!” he screamed as the entire executive, legislative, and judicial branches watched on in horror. “HELLLPPP…HELL…”. By the time Secret Service agents reached him at the podium, he was already a charred corpse.",
+          "source_span": "source/chapters/ch076.txt:L31"
+        },
+        {
+          "category": "cheney_visual",
+          "quote": "They said that he was literally heartless, that his blood was pumped by a strange contraption connected to a battery pack strapped around his chest. They said that he carried the Sword of Chang, a Bush family heirloom that made its wielder invincible in political battles at the cost of a portion of his soul.",
+          "source_span": "source/chapters/ch079.txt:L6"
+        },
+        {
+          "category": "obama_kabbalah",
+          "quote": "“lightning and heaven” would be “barak o’bama”.",
+          "source_span": "source/chapters/ch081.txt:L11"
+        },
+        {
+          "category": "trump_motif",
+          "quote": "The lion represents Trump. He’s big and predatory and has a mane of golden hair.",
+          "source_span": "source/chapters/ch084.txt:L48"
+        }
+      ]
+    },
+    {
+      "key": "gadiriel",
+      "name": "Gadiriel (The Lady of Los Angeles)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "Book II",
+      "first_in_scope": "source/chapters/ch059.txt:L15 (mentioned); ch089.txt:L15 (on_page)",
+      "not_stated_in_source": "Full physical description in Book III.",
+      "continuity": "Built Sarah's human-like golem body in LA (ch059, ch071:L84); in ch089 cameo has redecorated her LA palace from jungle/tribal to Western saloon aesthetic and tries on a vintage cowboy hat.",
+      "details": [
+        {
+          "category": "wardrobe_stage",
+          "quote": "the angel Gadiriel had finished removing the overgrown vines and tribal masks from her palace and replaced them with whiskey bottles and steer heads. She looked in the mirror as she tried on a vintage cowboy hat. “Lookin good , pardner,” she told herself in a perfect Texas accent.",
+          "source_span": "source/chapters/ch089.txt:L15-L17"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "key": "citadel-west-norad",
+      "name": "Citadel West (Cheyenne Mountain / NORAD Command Center)",
+      "era": "1984 and May 2017",
+      "source_span": "source/chapters/ch064.txt:L12-L15",
+      "details": [
+        {
+          "category": "architecture",
+          "quote": "a ten thousand foot high solid granite peak right outside Colorado Springs. They dug two thousand feet into the solid rock, cleared out five acres of space, surrounded the whole area in electromagnetic shielding, and built a tiny little town inside the mountain.",
+          "source_span": "source/chapters/ch064.txt:L12"
+        },
+        {
+          "category": "interior",
+          "quote": "The front wall was covered by a big screen showing North American airspace – currently quiet. A few desks and rows of computer terminals still stood beneath it, and there was a big machine – maybe a supercomputer? – flashing and whirring and feeding into the display. But the back of the chamber had been totally redesigned, centered around a big black chair on a towering dais. The Black Opal Throne of the Comet King.",
+          "source_span": "source/chapters/ch064.txt:L15"
+        },
+        {
+          "category": "study_1984",
+          "quote": "The walls were fifty feet high here",
+          "source_span": "source/chapters/ch073.txt:L7"
+        }
+      ]
+    },
+    {
+      "key": "lake-baikal-pit-of-hell",
+      "name": "Lake Baikal, Shaman's Rock, and the Pit of Hell",
+      "era": "July 1999",
+      "source_span": "source/chapters/ch078.txt:L15-L33",
+      "details": [
+        {
+          "category": "exterior",
+          "quote": "still blue waters of Lake Baikal",
+          "source_span": "source/chapters/ch078.txt:L15-L16"
+        },
+        {
+          "category": "portal",
+          "quote": "the island in the middle, the one the natives called Shaman’s Rock, the one that had a hole in it deeper than the world itself.",
+          "source_span": "source/chapters/ch078.txt:L16"
+        },
+        {
+          "category": "interior",
+          "quote": "endless space, tenebrous and inscrutable, like it was filled with black smoke.",
+          "source_span": "source/chapters/ch078.txt:L19"
+        },
+        {
+          "category": "apocalypse_visual",
+          "quote": "The sky turned red. The seas turned red. The sunlight became fractured and schizophrenic, like it was shining through stained glass. Trees exploded. Every religious building in the world, be it church or mosque or temple, caught fire at the same time.",
+          "source_span": "source/chapters/ch078.txt:L33"
+        }
+      ]
+    },
+    {
+      "key": "garden-of-the-gods",
+      "name": "Garden of the Gods (Colorado Springs)",
+      "era": "August-September 1999",
+      "source_span": "source/chapters/ch080.txt:L13",
+      "details": [
+        {
+          "category": "daytime",
+          "quote": "stood on a rock spire in the Garden of the Gods",
+          "source_span": "source/chapters/ch080.txt:L13"
+        },
+        {
+          "category": "corrupted_night",
+          "quote": "Every tree in the garden wilted at once. The bright rocks turned black. The stars fled to the edges of the sky.",
+          "source_span": "source/chapters/ch087.txt:L60"
+        }
+      ]
+    },
+    {
+      "key": "gulf-hurricane-yetzirah",
+      "name": "Eye of Uriel's Gulf of Mexico Hurricane",
+      "era": "1993-2017 (destroyed May 14, 2017)",
+      "source_span": "source/chapters/ch089.txt:L12",
+      "details": [
+        {
+          "category": "atmosphere",
+          "quote": "Blue sky and fair winds, like every day in the eye of a hurricane. Multicolored symbols circled and sparkled round. Invisible celestial machinery kept up its steady pulse.",
+          "source_span": "source/chapters/ch089.txt:L12"
+        }
+      ]
+    },
+    {
+      "key": "hellish-empire-1985",
+      "name": "The Hellish Empire (Moscow to Montreal)",
+      "era": "1985 onward",
+      "source_span": "source/chapters/ch070.txt:L5-L15",
+      "details": [
+        {
+          "category": "scope",
+          "quote": "In 1985, the Hellish Empire stretched from Moscow to Montreal, a sprawling stain over the northern quarter of the world.",
+          "source_span": "source/chapters/ch070.txt:L5"
+        },
+        {
+          "category": "urban_decay",
+          "quote": "Big factories sprung up in every city center, producing nothing. Their industry nevertheless released great gobs of lead into the air and soil.",
+          "source_span": "source/chapters/ch070.txt:L14"
+        }
+      ]
+    },
+    {
+      "key": "broadway-un-mockup",
+      "name": "Broadway Theater UN Mockup ('Unsong: The Musical')",
+      "era": "Evening, May 13, 2017",
+      "source_span": "source/chapters/ch085.txt:L11",
+      "details": [
+        {
+          "category": "set",
+          "quote": "a pretty good mockup of the interior hallways of UN Headquarters",
+          "source_span": "source/chapters/ch085.txt:L11"
+        }
+      ]
+    },
+    {
+      "key": "malia-ngo-un-office",
+      "name": "Malia Ngo's UNSONG Director-General Office (New York City)",
+      "era": "Afternoon, May 14, 2017",
+      "source_span": "source/chapters/ch090.txt:L56",
+      "details": [
+        {
+          "category": "interior",
+          "quote": "Malia Ngo sat at her desk. A bare desk, just a few sheets of paper and a metal nameplate reading MALIA NGO, DIRECTOR-GENERAL.",
+          "source_span": "source/chapters/ch090.txt:L56"
+        },
+        {
+          "category": "window_view",
+          "quote": "The sky seemed unnaturally dark for this hour of the afternoon, and flames peeked out of some of the skyscrapers.",
+          "source_span": "source/chapters/ch090.txt:L56"
+        }
+      ]
+    },
+    {
+      "key": "nyc-harbor-parted-seas",
+      "name": "Alternate-History New York Harbor & Sea-Parting Corridors",
+      "era": "Afternoon, May 14, 2017",
+      "source_span": "source/chapters/ch092.txt:L17-L18",
+      "details": [
+        {
+          "category": "infrastructure",
+          "quote": "The most striking difference was the absence of the city’s various bridges, casualties of the war against Thamiel. In their place stood great pillars with the Sea-Parting Name maintaining corridors of dry land between each borough, across which cars drove in defiance of the walls of water ready to crash down on them",
+          "source_span": "source/chapters/ch092.txt:L17"
+        },
+        {
+          "category": "landmarks",
+          "quote": "A memorial to the Lubavitcher Rebbe dominated the Brooklyn skyline.",
+          "source_span": "source/chapters/ch092.txt:L17"
+        }
+      ]
+    },
+    {
+      "key": "psychedelic-sea-leviathan",
+      "name": "Psychedelic Sea Outside the World & The Leviathan",
+      "era": "Evening, May 14, 2017",
+      "source_span": "source/chapters/ch093.txt:L68-L84",
+      "details": [
+        {
+          "category": "atmosphere",
+          "quote": "The seven sails shone in the dusk like the banners of psychedelic armies. The sea and sky dissolved into one another. The sun and moon were both clearly visible, but it was neither day nor night.",
+          "source_span": "source/chapters/ch093.txt:L68"
+        },
+        {
+          "category": "atmosphere",
+          "quote": "The sky looked like a hurricane had taken LSD. The sea looked like a coral reef had read Lovecraft.",
+          "source_span": "source/chapters/ch093.txt:L81"
+        },
+        {
+          "category": "creature",
+          "quote": "The purple deck at first seemed formless, then revealed fissures like gigantic scales. The golden sails had no masts, but stuck up ridged and angular like huge fins.",
+          "source_span": "source/chapters/ch093.txt:L84"
+        }
+      ]
+    },
+    {
+      "key": "sing-sing-cell",
+      "name": "Mark McCarthy's Sing Sing Prison Cell (Ossining, NY)",
+      "era": "Dawn, May 13, 2017",
+      "source_span": "source/chapters/ch065.txt:L15",
+      "details": [
+        {
+          "category": "wards",
+          "quote": "There was a thin line of salt outside his cell and some sigils drawn in chalk",
+          "source_span": "source/chapters/ch065.txt:L15"
+        }
+      ]
+    },
+    {
+      "key": "cape-canaveral-launch",
+      "name": "Cape Canaveral Celestial Virgin Launch",
+      "era": "Morning, May 14, 2017",
+      "source_span": "source/chapters/ch067.txt:L81",
+      "details": [
+        {
+          "category": "launch",
+          "quote": "a burst of light, a roar. And a little spark buoyed upon a sea of smoke shot up at Heaven.",
+          "source_span": "source/chapters/ch067.txt:L81"
+        }
+      ]
+    }
+  ],
+  "props_and_symbols": [
+    {
+      "key": "tharmas-supercomputer",
+      "name": "THARMAS (Thermonuclear Armament Management System)",
+      "kind": "machine / set piece",
+      "source_span": "source/chapters/ch088.txt:L9",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "The ten towers linked together were almost the size of a trailer, big and grey, dominating their corner of the nerve center. THERMONUCLEAR ARMAMENT MANAGEMENT SYSTEM was etched into one of them, in the sort of lettering that had looked futuristic in the 1960s.",
+          "source_span": "source/chapters/ch088.txt:L9"
+        },
+        {
+          "category": "graffiti",
+          "quote": "THIS MACHINE KILLS FASCISTS,",
+          "source_span": "source/chapters/ch088.txt:L9"
+        },
+        {
+          "category": "damage",
+          "quote": "seven of the ten towers were smoking ruins; the other three were heavily scarred.",
+          "source_span": "source/chapters/ch088.txt:L45"
+        }
+      ]
+    },
+    {
+      "key": "blood-opal-amulet",
+      "name": "Placebomantic Opal Amulet (Malia Ngo's Blood)",
+      "kind": "magical prop",
+      "source_span": "source/chapters/ch085.txt:L41",
+      "details": [
+        {
+          "category": "creation",
+          "quote": "a placebomantic opal amulet",
+          "source_span": "source/chapters/ch085.txt:L41"
+        },
+        {
+          "category": "payoff",
+          "quote": "“Black mast, this amulet contains the blood of Malia Ngo. She’s the daughter of Thamiel and Robin West. His blood runs in her veins.",
+          "source_span": "source/chapters/ch093.txt:L61"
+        }
+      ]
+    },
+    {
+      "key": "malia-nameplate",
+      "name": "MALIA NGO, DIRECTOR-GENERAL Metal Nameplate",
+      "kind": "prop / weapon",
+      "source_span": "source/chapters/ch090.txt:L56",
+      "details": [
+        {
+          "category": "setup",
+          "quote": "a metal nameplate reading MALIA NGO, DIRECTOR-GENERAL.",
+          "source_span": "source/chapters/ch090.txt:L56"
+        },
+        {
+          "category": "payoff",
+          "quote": "thrust the molten metal nameplate through Malia Ngo’s throat",
+          "source_span": "source/chapters/ch091.txt:L65"
+        }
+      ]
+    },
+    {
+      "key": "shrouded-constitution",
+      "name": "The Shrouded Constitution",
+      "kind": "political symbol",
+      "source_span": "source/chapters/ch079.txt:L11",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The image of Cheney reverently placing a pure white drape over the original Constitution in the National Archives",
+          "source_span": "source/chapters/ch079.txt:L11"
+        }
+      ]
+    },
+    {
+      "key": "light-harpoon",
+      "name": "Not A Metaphor's Light-Harpoon",
+      "kind": "weapon",
+      "source_span": "source/chapters/ch093.txt:L125",
+      "details": [
+        {
+          "category": "firing",
+          "quote": "It looked more like a meteor, a seething projectile of light, trailing a shining silver thread behind it. The weapon zipped through the boiling air, leaving a violent purple linear afterglow, then struck the Leviathan right on its back.",
+          "source_span": "source/chapters/ch093.txt:L125"
+        }
+      ]
+    },
+    {
+      "key": "red-wheelbarrow",
+      "name": "The Reality-Anchoring Red Wheelbarrow (New Jersey)",
+      "kind": "motif / easter egg",
+      "source_span": "source/chapters/ch089.txt:L14",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "a red wheelbarrow glazed with rainwater beside some white chickens",
+          "source_span": "source/chapters/ch089.txt:L14"
+        }
+      ]
+    },
+    {
+      "key": "sorry-missile",
+      "name": "Other King's 'Sorry' Missile",
+      "kind": "weapon",
+      "source_span": "source/chapters/ch089.txt:L23-L25",
+      "details": [
+        {
+          "category": "inscription",
+          "quote": "Sorry .",
+          "source_span": "source/chapters/ch089.txt:L24-L25"
+        }
+      ]
+    },
+    {
+      "key": "motif-crack-in-everything",
+      "name": "Motif: 'There is a crack in everything'",
+      "kind": "recurring motif",
+      "source_span": "source/chapters/ch083.txt:L78",
+      "details": [
+        {
+          "category": "cryptography",
+          "quote": "There is a crack in everything.",
+          "source_span": "source/chapters/ch083.txt:L78"
+        },
+        {
+          "category": "pun",
+          "quote": "No, but it’s the first principle of kabbalah. There is crack in everything.",
+          "source_span": "source/chapters/ch084.txt:L86"
+        },
+        {
+          "category": "demonology",
+          "quote": "there’s a crack in everything",
+          "source_span": "source/chapters/ch086.txt:L39"
+        }
+      ]
+    },
+    {
+      "key": "motif-compromise-with-sin",
+      "name": "Motif: 'They enslave their children's children who make compromise with sin'",
+      "kind": "recurring motif",
+      "source_span": "source/chapters/ch067.txt:L52",
+      "details": [
+        {
+          "category": "ana",
+          "quote": "They enslave their children’s children who make compromise with sin.",
+          "source_span": "source/chapters/ch067.txt:L52"
+        },
+        {
+          "category": "hell_on_earth",
+          "quote": "They enslave their children’s children who make compromise with sin.",
+          "source_span": "source/chapters/ch070.txt:L60"
+        }
+      ]
+    },
+    {
+      "key": "motif-this-is-fine",
+      "name": "Visual Motif: 'This is fine' in Burning Office",
+      "kind": "visual gag",
+      "source_span": "source/chapters/ch091.txt:L38-L39",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "This is fine.",
+          "source_span": "source/chapters/ch091.txt:L39"
+        }
+      ]
+    }
+  ],
+  "divine_names": [
+    {
+      "key": "shem-hamephorash",
+      "name": "Shem HaMephorash (The Explicit Name of God)",
+      "source_span": "source/chapters/ch078.txt:L21-L33",
+      "details": [
+        {
+          "category": "power",
+          "quote": "hard to use. I think I can say it and live, but it will be close.",
+          "source_span": "source/chapters/ch077.txt:L21"
+        },
+        {
+          "category": "utterance",
+          "quote": "A tav. A resh. A fearsome joy. A fervent wish.",
+          "source_span": "source/chapters/ch078.txt:L23-L26"
+        }
+      ]
+    },
+    {
+      "key": "vital-name",
+      "name": "The Vital Name (58-letter ensouling Name)",
+      "source_span": "source/chapters/ch071.txt:L103-L104",
+      "details": [
+        {
+          "category": "utterance",
+          "quote": "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…",
+          "source_span": "source/chapters/ch088.txt:L18"
+        },
+        {
+          "category": "ending",
+          "quote": "…MEH-MEH-MEH-MEH-MEH-MEH!",
+          "source_span": "source/chapters/ch088.txt:L20"
+        }
+      ]
+    },
+    {
+      "key": "confounding-name",
+      "name": "The Confounding Name (memory-garbling)",
+      "source_span": "source/chapters/ch085.txt:L94",
+      "details": [
+        {
+          "category": "utterance",
+          "quote": "“MIHAN-TAIG-SAROS-ATHTEN-GAHANOR…” she started. The Confounding Name.",
+          "source_span": "source/chapters/ch085.txt:L94"
+        }
+      ]
+    },
+    {
+      "key": "wrathful-name",
+      "name": "The Wrathful Name (50-letter city/archangel destroyer)",
+      "source_span": "source/chapters/ch062.txt:L11",
+      "details": [
+        {
+          "category": "origin",
+          "quote": "ICKM – the inter-continental kabbalistic missile",
+          "source_span": "source/chapters/ch062.txt:L11"
+        },
+        {
+          "category": "effect",
+          "quote": "disintegrated into nothingness before the awesome power of the Wrathful Name of God.",
+          "source_span": "source/chapters/ch089.txt:L26"
+        }
+      ]
+    },
+    {
+      "key": "mortal-name",
+      "name": "The Mortal Name (lethal spontaneous combustion)",
+      "source_span": "source/chapters/ch076.txt:L32",
+      "details": [
+        {
+          "category": "use",
+          "quote": "Dylan Alvarez had hacked his teleprompter to display the Mortal Name.",
+          "source_span": "source/chapters/ch076.txt:L32"
+        }
+      ]
+    },
+    {
+      "key": "spectral-name",
+      "name": "The Spectral Name (invisibility)",
+      "source_span": "source/chapters/ch085.txt:L14",
+      "details": [
+        {
+          "category": "use",
+          "quote": "a very new Name, so new the Shroudies don’t know it exists, that lets us become invisible",
+          "source_span": "source/chapters/ch075.txt:L51"
+        }
+      ]
+    },
+    {
+      "key": "luminous-name",
+      "name": "The Luminous Name (supercharged post-Uriel into fireball)",
+      "source_span": "source/chapters/ch090.txt:L41",
+      "details": [
+        {
+          "category": "post_uriel",
+          "quote": "What would normally have been a pale sphere of light appeared as a brilliant ball of crackling fire.",
+          "source_span": "source/chapters/ch090.txt:L41"
+        }
+      ]
+    },
+    {
+      "key": "sea-parting-name",
+      "name": "The Sea-Parting Name (NYC harbor corridors)",
+      "source_span": "source/chapters/ch092.txt:L17",
+      "details": [
+        {
+          "category": "use",
+          "quote": "great pillars with the Sea-Parting Name maintaining corridors of dry land between each borough",
+          "source_span": "source/chapters/ch092.txt:L17"
+        }
+      ]
+    },
+    {
+      "key": "kefitzat-haderech",
+      "name": "Kefitzat Haderech (Lightning-Bolt Teleportation via Yetzirah)",
+      "source_span": "source/chapters/ch063.txt:L53",
+      "details": [
+        {
+          "category": "use",
+          "quote": "I turned into a lightning bolt",
+          "source_span": "source/chapters/ch063.txt:L93"
+        }
+      ]
+    }
+  ],
+  "lettering_notes": [
+    {
+      "note": "Uriel's speech and non-canon changelog are set entirely in ALL CAPS.",
+      "category": "speaker_voice",
+      "quote": "“A MESSAGE,” he said, intrigued. “SOMEBODY WANTS TO TALK TO ME. I HOPE IT IS FROM A FRIEND.”",
+      "source_span": "source/chapters/ch089.txt:L21"
+    },
+    {
+      "note": "Telepathic dialogue between Aaron and Ana is enclosed in square brackets [...].",
+      "category": "telepathy",
+      "quote": "[Walls of Kujiracho]",
+      "source_span": "source/chapters/ch083.txt:L12"
+    },
+    {
+      "note": "Chapter 41 is formatted as an email from root@[58.175.48.72] to six of Aaron's email addresses.",
+      "category": "ui_document",
+      "quote": "aaron.teller@gmail.com, telleraar@countenance.com, a.smithte@stanford.edu",
+      "source_span": "source/chapters/ch059.txt:L4"
+    },
+    {
+      "note": "Comet King's celestial rage and Sohu's Broadway entrance use ALL CAPS booming lettering.",
+      "category": "power_voice",
+      "quote": "THIS! IS! NOT! HOW! IT! ENDS!",
+      "source_span": "source/chapters/ch094.txt:L44"
+    },
+    {
+      "note": "Not A Metaphor's AI voice reports structural integrity as 'NaN percent'.",
+      "category": "ship_ai",
+      "quote": "“Structural integrity down to NaN percent,” said a voice. It was the ship.",
+      "source_span": "source/chapters/ch093.txt:L127"
+    },
+    {
+      "note": "Dylan's shrieking rehearsal sound machine uses recurring SFX 'YEEYEEYEEYEEYEEYEEYEEYEE'.",
+      "category": "sfx",
+      "quote": "YEEYEEYEEYEEYEEYEEYEEYEE",
+      "source_span": "source/chapters/ch085.txt:L26"
+    }
+  ],
+  "content_and_rating_notes": [
+    {
+      "source_file": "source/chapters/ch069.txt",
+      "severity": "high",
+      "reason": "Thamiel drives his bident into child-aged Sohu's head (L39), recounts electrocuting a dog (L37), and induces a violent memory-wiping seizure (L69)."
+    },
+    {
+      "source_file": "source/chapters/ch070.txt",
+      "severity": "high",
+      "reason": "Author content warning ('More discussion of Hell', L4); systemic addiction, domestic abuse, police brutality, refugee deportations, eternal damnation."
+    },
+    {
+      "source_file": "source/chapters/ch074.txt",
+      "severity": "high",
+      "reason": "Self-mutilation: Sohu intentionally lets an anglerfish bite off her marked left hand and cauterizes the bleeding stump (L55-L60)."
+    },
+    {
+      "source_file": "source/chapters/ch076.txt",
+      "severity": "moderate_high",
+      "reason": "Live public incineration of President George W. Bush into a charred corpse at the State of the Union podium (L31)."
+    },
+    {
+      "source_file": "source/chapters/ch078.txt",
+      "severity": "high",
+      "reason": "Mass horror in Yakutsk (citizens mutilated beyond mercy, city burned, L13) and apocalyptic global destruction during the Pit of Hell confrontation."
+    },
+    {
+      "source_file": "source/chapters/ch087.txt",
+      "severity": "mature_extreme",
+      "reason": "Author content warning ('Thamiel chapter', L9); coerced sexual encounter with demonic true form, mental torture, threats of skin-wearing, traumatized naked aftermath (L21-L66). Must be handled non-explicitly via shadow, silhouette, and environmental decay."
+    },
+    {
+      "source_file": "source/chapters/ch088.txt",
+      "severity": "high",
+      "reason": "Suicide bombing obliterating Uncle Vihaan into shreds and blood; Caelius's face wrecked and hand burnt to the bone (L23, L45)."
+    },
+    {
+      "source_file": "source/chapters/ch090.txt",
+      "severity": "high",
+      "reason": "Guard burned alive on sidewalk (L11), guard's throat slit (L13), Maduegbuna stabbed in throat (L63)."
+    },
+    {
+      "source_file": "source/chapters/ch091.txt",
+      "severity": "high",
+      "reason": "Massacre in burning office: Brenda incinerated (L12), Clark exploded into glass (L54), Dylan decapitated (L56), Malia impaled through throat with molten nameplate (L65); verbal description of Robin West 'being hacked to pieces without dying' in Hell (L47)."
+    },
+    {
+      "source_file": "source/chapters/ch094.txt",
+      "severity": "moderate_high",
+      "reason": "Self-sacrifice to eternal damnation, grief, and Thamiel claiming Robin West (L38-L61)."
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+{
+  "title": "Unsong",
+  "book": "Book II: Exodus",
+  "status": "draft_for_review",
+  "source_manifest": "source/manifest.json",
+  "page_count_policy": "story_first_variable",
+  "reading_direction": "left-to-right",
+  "numbering_note": "Comic chapter ids (ch019-ch044) continue from Book I (ch001-ch018) and differ from source file numbers (ch027.txt-ch057.txt). Spans always give the full source path.",
+  "totals": {
+    "chapters": 26,
+    "source_files": 31,
+    "source_words": 90872,
+    "estimated_pages_min": 250,
+    "estimated_pages_max": 344
+  },
+  "arcs": [
+    {
+      "id": "arc-1",
+      "name": "Exodus & Fallen Heavens",
+      "comic_chapters": ["ch019", "ch020", "ch021", "ch022", "ch023", "ch024", "ch025"],
+      "estimated_pages": {"min": 73, "max": 100},
+      "new_reference_cards_required": [
+        "Characters: Comet West (colossal winged old man), Jalaketu's mother, Jinxiang West ('Jane' undercover), Archangels Sataniel/Michael/Gabriel, Samyazaz (ancient Watcher), Captain Nemo (big man, dark glasses), James, Lin, Amoxiel, Tomas Castro, Father John Ellis ('John' 2017), Neil Armstrong in Ken Kesey",
+        "Settings: Mount Baldy Strategic Angel Reserve (library + cloud bastion), Heaven's Cyclone Parliament & Hollow Earth Iron Core, San Francisco (New Jerusalem), All Your Heart / Not A Metaphor (7-sailed yacht)",
+        "Props: Flying kayak (white), Taos House Records Vol. 112 (thin blue), Thamiel's bident, Uriel's geometer compass, Terracotta golems"
+      ]
+    },
+    {
+      "id": "arc-2",
+      "name": "The Broadcast & The Voyage",
+      "comic_chapters": ["ch026", "ch027", "ch028", "ch029", "ch030", "ch031"],
+      "estimated_pages": {"min": 59, "max": 81},
+      "new_reference_cards_required": [
+        "Characters: Daniel Santoni, Hell's Torture Experts (Ga'ashekelah, Gamchicoth, Thagirion, Golachab), Simeon Azore, Erin Hope, Edgar Crane, Gadiriel (veiled, Adventure-theme outfit), Tom Cruise (khakis & pith helmet), Lubavitcher Rebbe, Mayor Ed Koch & Governor Hugh Carey",
+        "Settings: Biltmore penthouse, Hell (Gates, iron-cage plains, Brimstone Acres), Not A Metaphor interior (bunkroom, galley, deck in Symphony), Griffith Observatory (jungle theme), Lubavitch synagogue & Throggs Neck / Liberty Island (1978)",
+        "Props: Seven purple sparkling Beanie Baby dragons, Opaque green Apple-Ade bottle, Raiders Ark of the Covenant prop, Statue of Liberty Golem (with Empire State spire lance), UN Hell nameplate (on fire)"
+      ]
+    },
+    {
+      "id": "arc-3",
+      "name": "Rise of the Comet King & Road to Vegas",
+      "comic_chapters": ["ch032", "ch033", "ch034", "ch035", "ch036", "ch037", "ch038"],
+      "estimated_pages": {"min": 59, "max": 81},
+      "new_reference_cards_required": [
+        "Characters: Jalaketu West aging stages (1978 age-2 child looking 8-9; 1981 age-5 teen looking 15 in black/silver gemstone robes; 1982 adult with white chest hair; 2001 aged Never Summer), Father Ellis (1978), Uncle Vihaan, Ronald Reagan (Gadiriel's 'costume' with rolled-up eyes), Uriel (10-ft Madrid scale), Peyote-possessed Ensenada workers (dilated pupils)",
+        "Settings: I-25 evacuation & I-70 Silverthorne dam chokepoint, Colorado Springs / Citadel West (Cheyenne Mountain black opal throne room), Mojave Desert & Wall Drug billboards, Las Vegas Strip & Stratosphere Hotel, Camp David (1981), Madrid Peace Conference hall & crater, Ensenada harbor",
+        "Props: Great Sword Sigh (black blade, silver hilt, damascened), White Cadillac, Minuteman missile invitation"
+      ]
+    },
+    {
+      "id": "arc-4",
+      "name": "Breaking Strain, Teotihuacan & Tiferet",
+      "comic_chapters": ["ch039", "ch040", "ch041", "ch042", "ch043", "ch044"],
+      "estimated_pages": {"min": 59, "max": 82},
+      "new_reference_cards_required": [
+        "Characters: Jalaketu West (1991 black cloak & silver hair), Drug Lord / Samyazaz (astral cactus humanoid in brown poncho with ideoglyph cane), Jinxiang West (revealed Cometspawn: white hair streaks, silver eye flecks, Sigh; later greyed right hand), The Other King (deep scarlet hooded robe, no visible face/hands) & gaunt eyeless black-robed undead, Sarah (Buffy-the-Vampire-Slayer golem body), Tiferet Black Dog",
+        "Settings: Stratosphere 106th-floor Top Of The World restaurant, Trump Tower roof & giant golden 'T', Astral Teotihuacan (skull-fruit trees, Pyramid of the Moon blood waterfall, summit ball court), Panama Canal (Miraflores Locks, Culebra Cut, Gamboa Turn, Gatun Locks)",
+        "Props: Florida Key (glass key on Motive Name scroll wheel), Seven-dragon heptagram"
+      ]
+    }
+  ],
+  "book_level_must_not_reveal": [
+    {
+      "hide": "The Comet King faked his death at Never Summer and became the Other King.",
+      "basis": "source/chapters/ch099.txt:L96"
+    },
+    {
+      "hide": "Sarah is awake in Book I and intentionally garbled the Vital Name out of love for Aaron.",
+      "basis": "source/chapters/ch059.txt:L13"
+    },
+    {
+      "hide": "Malia Ngo is the daughter of Thamiel and Robin West.",
+      "basis": "source/chapters/ch091.txt:L45"
+    },
+    {
+      "hide": "Captain Nemo's true identity and face (keep behind dark glasses and terse posture).",
+      "basis": "source/chapters/ch035.txt:L63, ch042.txt:L185"
+    },
+    {
+      "hide": "Jane's identity as Cometspawn Jinxiang West before ch042 (ch055.txt:L61).",
+      "basis": "source/chapters/ch055.txt:L61"
+    },
+    {
+      "hide": "The Drug Lord's identity as the Watcher Samyazaz before ch042 (ch055.txt:L68).",
+      "basis": "source/chapters/ch055.txt:L68"
+    },
+    {
+      "hide": "Who is inside the Raiders Ark prop in ch030 (ch043.txt) before Sarah appears atop Trump Tower in ch044 (ch057.txt:L36).",
+      "basis": "source/chapters/ch043.txt:L54, ch057.txt:L36"
+    }
+  ],
+  "setups_and_payoffs": [
+    {
+      "setup": "ch021 (ch030): Aaron receives Spectral Name from Ana and steals Taos House Records Vol. 112 with Jane",
+      "payoff": "ch033 (ch046): Aaron decodes the sparrow/Las Vegas riddle; ch041 (ch054): Aaron uses Spectral + Airwalker Names to escape Jane"
+    },
+    {
+      "setup": "ch022 (ch031): Samyazaz builds ziggurats, brews beer, and is humbled by Thamiel",
+      "payoff": "ch042 (ch055): Jinxiang unmasks the Drug Lord as Samyazaz; Aaron defeats him using Aramaic (angels cannot understand Aramaic, set up in ch021)"
+    },
+    {
+      "setup": "ch026 (ch038): Aaron hides Jane's seventh purple Beanie Baby dragon in an opaque green Apple-Ade bottle",
+      "payoff": "ch044 (ch057): Jinxiang uses all seven dragons in a heptagram to escape the Other King via the Vanishing Name"
+    },
+    {
+      "setup": "ch027 (ch039): Ana defines 'epic' (including 'a talking ship') and makes Aaron watch the Broadcast",
+      "payoff": "ch043 (ch056): All Your Heart's golem autopilot wakes up in Panama; Ana exclaims 'America is an epic!'"
+    },
+    {
+      "setup": "ch030 (ch043): A disembodied voice inside the Ark prop trades three Names to Gadiriel for a specific human body",
+      "payoff": "ch044 (ch057): Sarah arrives atop Trump Tower as Buffy the Vampire Slayer to save Aaron and Jinxiang"
+    },
+    {
+      "setup": "ch035 (ch048): Sohu teaches Uriel knock-knock jokes ('Aleph') and convinces him to attend the Madrid Conference",
+      "payoff": "ch037 (ch050): Uriel tells 'Aleph you are going to die' and vaporizes Madrid"
+    },
+    {
+      "setup": "ch038 (ch051): Dividend Monks prophesy all Comet King descendants will die screaming and cursing his name",
+      "payoff": "ch039 (ch052): Sohu promises her father she will not die before he does"
+    },
+    {
+      "setup": "ch040 (ch053): Ithaca dinner banter and Ana's Tribe of Issachar pun",
+      "payoff": "ch041 (ch054): Grounds why Aaron chooses to swallow the peyote and risk the world to save Ana"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch019",
+      "arc": "arc-1",
+      "title": "Book II Frontispiece + Chapter 17: No Earthly Parents I Confess",
+      "source_coverage": [
+        "source/chapters/ch027.txt:L1-L6",
+        "source/chapters/ch028.txt:L1-L38"
+      ],
+      "source_words": 1030,
+      "estimated_pages": {"min": 4, "max": 6, "binding": false},
+      "key_scenes": [
+        {"scene": "Frontispiece splash: rainbow-sailed ship before strange skyscrapers with Leonard Cohen epigraph", "source_span": "source/chapters/ch027.txt:L1-L6"},
+        {"scene": "Indian-American teenager lost on a Colorado hill beneath the cracked sky", "source_span": "source/chapters/ch028.txt:L14-L18"},
+        {"scene": "Comet West lands on the Rockies as a colossal winged white-haired old man and shines on her", "source_span": "source/chapters/ch028.txt:L19-L30"},
+        {"scene": "Mythic Roe vs. Wade aside and birth of Jalaketu in November 1976", "source_span": "source/chapters/ch028.txt:L33-L38"}
+      ],
+      "emotional_purpose": "Mythic awe and stark origin of the Comet King.",
+      "visual_highlights": ["Full-page frontispiece of All Your Heart before New Jerusalem", "Mountain-sized Comet West silhouetted against blue-white stars and glowing sky-cracks"],
+      "must_not_reveal": [{"hide": "Jalaketu's adult face or later fate", "basis": "source/chapters/ch045.txt:L15"}]
+    },
+    {
+      "id": "ch020",
+      "arc": "arc-1",
+      "title": "Chapter 18: That The Children Of Jerusalem May Be Saved From Slavery",
+      "source_coverage": ["source/chapters/ch029.txt:L1-L214"],
+      "source_words": 4654,
+      "estimated_pages": {"min": 12, "max": 16, "binding": false},
+      "key_scenes": [
+        {"scene": "San Jose Unitarian Passover (frosted frog/locust matzah, Kaifeng Jew Ally Hu, Pirindiel expecting Elijah)", "source_span": "source/chapters/ch029.txt:L8-L45"},
+        {"scene": "Aaron's Had Gadya essay as a 1-2 page Stevensite Standard spread", "source_span": "source/chapters/ch029.txt:L46-L75"},
+        {"scene": "Dylan Alvarez's NYC placebomancer Passover", "source_span": "source/chapters/ch029.txt:L76-L105"},
+        {"scene": "Sohu and Uriel's 1991 suspended lamprey Seder", "source_span": "source/chapters/ch029.txt:L106-L154"},
+        {"scene": "Uriel giving Moses computational-resource laws on Mt. Sinai", "source_span": "source/chapters/ch029.txt:L155-L197"},
+        {"scene": "Comet King's 2001 underground Seder: fast-forward ritual, exploding wine cup, turning to lightning", "source_span": "source/chapters/ch029.txt:L198-L214"}
+      ],
+      "emotional_purpose": "Ensemble comedy pivoting into tragedy and awe at the Comet King's grief.",
+      "visual_highlights": ["Four-panel parallel Passover montage across eras", "Comet King's wine droplets bursting like blood on the underground ceiling and shattering wine glasses worldwide"],
+      "must_not_reveal": [{"hide": "Why the Comet King's wife died or who the Other King is", "basis": "source/chapters/ch046.txt:L56"}]
+    },
+    {
+      "id": "ch021",
+      "arc": "arc-1",
+      "title": "Chapter 19: The Form Of The Angelic Land",
+      "source_coverage": ["source/chapters/ch030.txt:L1-L171"],
+      "source_words": 5199,
+      "estimated_pages": {"min": 13, "max": 18, "binding": false},
+      "key_scenes": [
+        {"scene": "Aaron materializes in the cathedral-sized cloud library and speaks the Luminous Name", "source_span": "source/chapters/ch030.txt:L7-L16"},
+        {"scene": "Jane holds a gun to Aaron's temple; reveal of Mount Baldy Strategic Angel Reserve", "source_span": "source/chapters/ch030.txt:L34-L53"},
+        {"scene": "Historical montage: post-1969 angelic bastions, Mormon/religious conversions, fallen angels, Reagan's reserves", "source_span": "source/chapters/ch030.txt:L54-L114"},
+        {"scene": "Aaron decodes Napier's location arithmetic to find shelf 2270; Jane steals Taos House Records Vol. 112", "source_span": "source/chapters/ch030.txt:L115-L141"},
+        {"scene": "Marines arrive by cable car; Aaron discovers the Spectral Name via Ana's link; escape in Jane's flying kayak", "source_span": "source/chapters/ch030.txt:L142-L171"}
+      ],
+      "emotional_purpose": "Suspense, intellectual delight, and a cliffhanger launch into open sky.",
+      "visual_highlights": ["Cathedral bookshelves bathed in rosy dawn light", "Visual diagram of Napier location arithmetic letters", "Kayak dropping off the cloud-fortress rampart"],
+      "must_not_reveal": [{"hide": "Jane's identity as Jinxiang West", "basis": "source/chapters/ch055.txt:L61"}]
+    },
+    {
+      "id": "ch022",
+      "arc": "arc-1",
+      "title": "Chapter 20: When The Stars Threw Down Their Spears",
+      "source_coverage": ["source/chapters/ch031.txt:L1-L276"],
+      "source_words": 6992,
+      "estimated_pages": {"min": 16, "max": 22, "binding": false},
+      "key_scenes": [
+        {"scene": "Parliament of Angels in the cyclone eye; Sataniel recounts finding Thamiel's 500-mile iron tower and deceives one-third of Heaven", "source_span": "source/chapters/ch031.txt:L8-L78"},
+        {"scene": "Mesopotamia ziggurat: frozen-time confrontation with giant Michael and Gabriel; Thamiel destroys the ziggurat and confuses human speech", "source_span": "source/chapters/ch031.txt:L79-L198"},
+        {"scene": "Uriel converts a redwood tree into math with a geometer's compass, flares with ten-color light, and threatens to turn Gabriel into a number", "source_span": "source/chapters/ch031.txt:L199-L276"}
+      ],
+      "emotional_purpose": "Mythic grandeur shifting to tragic comedy and Uriel's quiet, terrifying isolation.",
+      "visual_highlights": ["Cyclone amphitheater of geometric/winged angels around Metatron's whirlwind", "Time-frozen drops of beer on the ziggurat", "Blakean silhouette of Uriel crouching with a geometer's compass over an uprooted redwood"],
+      "must_not_reveal": [{"hide": "Samyazaz's later identity as the Drug Lord", "basis": "source/chapters/ch055.txt:L68"}]
+    },
+    {
+      "id": "ch023",
+      "arc": "arc-1",
+      "title": "Chapter 21: Thou Also Dwellest In Eternity",
+      "source_coverage": ["source/chapters/ch032.txt:L1-L82"],
+      "source_words": 2960,
+      "estimated_pages": {"min": 9, "max": 12, "binding": false},
+      "key_scenes": [
+        {"scene": "Ana crosses the barricaded Bay Bridge and Yerba Buena warning sign into psychedelic San Francisco", "source_span": "source/chapters/ch032.txt:L8-L25"},
+        {"scene": "St. Francis of Assisi historical sequence and 1970 quarantine of San Francisco", "source_span": "source/chapters/ch032.txt:L26-L55"},
+        {"scene": "Ana drinks from the onyx/abalone fountain, climbs the muraled tower, calls the winds, and is grounded by ship crewmen reciting economics and Gödel", "source_span": "source/chapters/ch032.txt:L56-L82"}
+      ],
+      "emotional_purpose": "Intoxicating wonder turning claustrophobically ego-dissolving, snapped back by rescue.",
+      "visual_highlights": ["Giant lidless eye atop Transamerica Pyramid and pearl-white streets", "Spiral tower murals", "Closing reveal of Not A Metaphor at the wharf"],
+      "must_not_reveal": [{"hide": "Neil Armstrong's role (revealed next chapter in ch025)", "basis": "source/chapters/ch035.txt:L25"}]
+    },
+    {
+      "id": "ch024",
+      "arc": "arc-1",
+      "title": "Interlude ח: War and Peace",
+      "source_coverage": ["source/chapters/ch033.txt:L1-L120"],
+      "source_words": 3403,
+      "estimated_pages": {"min": 7, "max": 10, "binding": false},
+      "key_scenes": [
+        {"scene": "Aaron's rejected 'man of war' epigraph and childhood realization of real monsters; Gould's non-overlapping magisteria", "source_span": "source/chapters/ch033.txt:L4-L28"},
+        {"scene": "Demons erupt from Lake Baikal; Isaac Bashevis Singer synthesizes Marxist-Lurianism in Moscow", "source_span": "source/chapters/ch033.txt:L29-L69"},
+        {"scene": "Chinese peasant animates 8,000 terracotta warriors to overthrow Mao", "source_span": "source/chapters/ch033.txt:L70-L75"},
+        {"scene": "Nixon and Kissinger fly to Yakutsk to sign the 1972 alliance with Thamiel", "source_span": "source/chapters/ch033.txt:L76-L120"}
+      ],
+      "emotional_purpose": "Dark geopolitical satire showing the world's descent into moral compromise.",
+      "visual_highlights": ["Lake Baikal plug blowing open", "Terracotta army waking underground", "Nixon and Kissinger shaking hands with Thamiel in Yakutsk"],
+      "must_not_reveal": [{"hide": "The Broadcast's graphic contents (held for ch027)", "basis": "source/chapters/ch039.txt:L61"}]
+    },
+    {
+      "id": "ch025",
+      "arc": "arc-1",
+      "title": "Chapters 22–23: Whose Ears Have Heard / Now Descendeth Out Of Heaven A City",
+      "source_coverage": [
+        "source/chapters/ch034.txt:L1-L112",
+        "source/chapters/ch035.txt:L1-L78"
+      ],
+      "source_words": 4325,
+      "estimated_pages": {"min": 12, "max": 16, "binding": false},
+      "key_scenes": [
+        {"scene": "2002 Puerto Penasco bar: 'Captain Nemo' convinces James, Lin, drunk Amoxiel, and Tomas to steal All Your Heart", "source_span": "source/chapters/ch034.txt:L9-L112"},
+        {"scene": "May 2017: Ana wakes aboard Not A Metaphor and meets John, James, Lin, and Amoxiel", "source_span": "source/chapters/ch035.txt:L7-L16"},
+        {"scene": "1971 flashback: Neil Armstrong speaks through hovering Ken Kesey to tell Paul Foster to dose SF's water with LSD", "source_span": "source/chapters/ch035.txt:L17-L47"},
+        {"scene": "Ana joins the crew to power the yellow sail", "source_span": "source/chapters/ch035.txt:L48-L78"}
+      ],
+      "emotional_purpose": "Adventure camaraderie and wry cosmic mystery.",
+      "visual_highlights": ["Seven-sailed All Your Heart moored in Puerto Penasco moonlight", "Ken Kesey hovering with glowing eyes while Paul Foster reads Psalm 89:13"],
+      "must_not_reveal": [{"hide": "Captain Nemo's face/identity", "basis": "source/chapters/ch035.txt:L63"}]
+    },
+    {
+      "id": "ch026",
+      "arc": "arc-2",
+      "title": "Interlude ט + Chapters 24–25: General Assembly / LA & The Seventh Dragon",
+      "source_coverage": [
+        "source/chapters/ch036.txt:L1-L28",
+        "source/chapters/ch037.txt:L1-L53",
+        "source/chapters/ch038.txt:L1-L52"
+      ],
+      "source_words": 4102,
+      "estimated_pages": {"min": 11, "max": 15, "binding": false},
+      "key_scenes": [
+        {"scene": "1972 UN General Assembly: Thamiel's speech and flaming HELL nameplate between HAITI and HONDURAS", "source_span": "source/chapters/ch036.txt:L7-L28"},
+        {"scene": "Aaron and Jane kayak over Los Angeles; Jane coerces Aaron at gunpoint and panics over six purple Beanie Baby dragons in the Biltmore penthouse", "source_span": "source/chapters/ch037.txt:L6-L53"},
+        {"scene": "Gagged and cuffed, Aaron telepathically links with Ana and gets Airwalker/Zephyr Names; flashback shows Aaron hiding the 7th dragon in an opaque green Apple-Ade bottle", "source_span": "source/chapters/ch038.txt:L6-L52"}
+      ],
+      "emotional_purpose": "Chilling political satire followed by taut thriller banter and Aaron's first active gambit.",
+      "visual_highlights": ["Flaming UN nameplate", "Kayak midair standoff over smoggy LA", "Close-up of purple dragon stuffed into green Apple-Ade bottle"],
+      "must_not_reveal": [{"hide": "What the seven dragons do (revealed in ch044)", "basis": "source/chapters/ch057.txt:L44"}]
+    },
+    {
+      "id": "ch027",
+      "arc": "arc-2",
+      "title": "Interlude י: The Broadcast",
+      "source_coverage": ["source/chapters/ch039.txt:L1-L121"],
+      "source_words": 5293,
+      "estimated_pages": {"min": 12, "max": 16, "binding": false},
+      "key_scenes": [
+        {"scene": "Aaron and Ana debate Cainites, theodicy, and 'epic' structure; Ana drags Aaron to the basement VCR", "source_span": "source/chapters/ch039.txt:L8-L59"},
+        {"scene": "VHS Broadcast: Daniel Santoni at the Gates of Hell ('KEEP HOPING, SUCKERS'), interviews with Ga'ashekelah, Gamchicoth, Thagirion (Brimstone Acres), Golachab, and Thamiel's bident thrust into the lens", "source_span": "source/chapters/ch039.txt:L60-L108"},
+        {"scene": "Aaron vomits; historical coda on Nixon releasing the Broadcast on Nov 1, 1973", "source_span": "source/chapters/ch039.txt:L109-L121"}
+      ],
+      "emotional_purpose": "Unflinching confrontation with the problem of evil; frames the stakes of the entire novel.",
+      "visual_highlights": ["VHS scanline framing contrasting with the warm basement", "Gates of Hell opening to reveal 'KEEP HOPING, SUCKERS'", "Restrained psychological horror framing (focus on Santoni's terror, the light-blue painted woman's stillness, and silhouettes rather than gratuitous gore)"],
+      "must_not_reveal": [{"hide": "Nixon's Apollo 13 Outer Gate scheme (held for ch028)", "basis": "source/chapters/ch041.txt:L41"}]
+    },
+    {
+      "id": "ch028",
+      "arc": "arc-2",
+      "title": "Chapter 26 + Interlude כ: Not One Sparrow / The Outer Gate",
+      "source_coverage": [
+        "source/chapters/ch040.txt:L1-L112",
+        "source/chapters/ch041.txt:L1-L63"
+      ],
+      "source_words": 4185,
+      "estimated_pages": {"min": 10, "max": 14, "binding": false},
+      "key_scenes": [
+        {"scene": "1991 Gulf of Mexico: Sohu analyzes 'water' and hears Uriel's tale of the four rabbis and Elisha ben Abuyah ('The Other One')", "source_span": "source/chapters/ch040.txt:L9-L112"},
+        {"scene": "1973-1974 post-Broadcast collapse, marshmallow test metaphor, and Apollo 13 splashdown revealing Richard Nixon as the fourth astronaut", "source_span": "source/chapters/ch041.txt:L6-L58"},
+        {"scene": "Ford's inauguration as Hell's armies cross the Bering Strait", "source_span": "source/chapters/ch041.txt:L59-L63"}
+      ],
+      "emotional_purpose": "Theological melancholy paired with dark political farce and oncoming war.",
+      "visual_highlights": ["Two-panel parallel of the boy climbing the bird's-nest tree", "Four astronauts exiting Apollo 13 with Nixon blinking in the cameras"],
+      "must_not_reveal": [{"hide": "Elisha ben Abuyah's later role in Book III/IV", "basis": "source/chapters/ch040.txt:L80"}]
+    },
+    {
+      "id": "ch029",
+      "arc": "arc-2",
+      "title": "Chapter 27: The Starry Floor, The Watery Shore",
+      "source_coverage": ["source/chapters/ch042.txt:L1-L195"],
+      "source_words": 4299,
+      "estimated_pages": {"min": 12, "max": 16, "binding": false},
+      "key_scenes": [
+        {"scene": "Vignettes of James's nightmares, Lin on placebomancy, Simeon's handshake, Erin Hope's heroin withdrawal, and Edgar Crane's confrontation broken up by John", "source_span": "source/chapters/ch042.txt:L7-L124"},
+        {"scene": "Six-sail Symphony: rainbow light arcs between mirror-silver masts until drunk Amoxiel overpowers the ship with violet fire", "source_span": "source/chapters/ch042.txt:L125-L183"},
+        {"scene": "Ana grounds Amoxiel with harsh facts; Captain Nemo appears in dark glasses and orders a repair stop in Ensenada", "source_span": "source/chapters/ch042.txt:L184-L195"}
+      ],
+      "emotional_purpose": "Character depth and dazzling magical set-piece turning perilous.",
+      "visual_highlights": ["Double-page spread of the six-sail Symphony shooting rainbow arcs across non-water seas", "Black sail standing ominously still at the stern"],
+      "must_not_reveal": [{"hide": "Simeon's last name (Azore, revealed in ch036)", "basis": "source/chapters/ch049.txt:L31"}]
+    },
+    {
+      "id": "ch030",
+      "arc": "arc-2",
+      "title": "Chapter 28: Hid As In An Ark",
+      "source_coverage": ["source/chapters/ch043.txt:L1-L54"],
+      "source_words": 1421,
+      "estimated_pages": {"min": 5, "max": 7, "binding": false},
+      "key_scenes": [
+        {"scene": "Origin of Los Angeles and Gadiriel's civic-goddess rule", "source_span": "source/chapters/ch043.txt:L6-L20"},
+        {"scene": "Jungle-themed Griffith Observatory: Tom Cruise in pith helmet introduces a petitioner inside the Raiders Ark prop", "source_span": "source/chapters/ch043.txt:L21-L34"},
+        {"scene": "The Ark trades Spectral, Airwalker, and Zephyr Names for a specific human golem body; Gadiriel opens the Ark", "source_span": "source/chapters/ch043.txt:L35-L54"}
+      ],
+      "emotional_purpose": "Bizarre Hollywood glamour and eerie cliffhanger.",
+      "visual_highlights": ["Veiled Gadiriel in jungle skull-headdress on Observatory throne", "Final panel: Gadiriel's hands lifting the golden lid of the Ark prop"],
+      "must_not_reveal": [{"hide": "That Sarah the computer is inside the Ark", "basis": "source/chapters/ch057.txt:L36"}]
+    },
+    {
+      "id": "ch031",
+      "arc": "arc-2",
+      "title": "Interlude ל: New York City",
+      "source_coverage": ["source/chapters/ch044.txt:L1-L143"],
+      "source_words": 2952,
+      "estimated_pages": {"min": 9, "max": 13, "binding": false},
+      "key_scenes": [
+        {"scene": "Mayor Ed Koch visits the Lubavitcher Rebbe at midnight in Brooklyn", "source_span": "source/chapters/ch044.txt:L7-L34"},
+        {"scene": "Governor Carey's retreat from Albany and the desperate battle of the Bronx / Throggs Neck", "source_span": "source/chapters/ch044.txt:L35-L64"},
+        {"scene": "Intercut: the Rebbe walks on water, rises to Liberty's forehead, paints the Name, and rides the 150-foot Liberty Golem wielding the Empire State spire to rout Hell's army", "source_span": "source/chapters/ch044.txt:L56-L80"},
+        {"scene": "Koch lifted in the giant green hand; Rebbe's quiet return to Brooklyn", "source_span": "source/chapters/ch044.txt:L81-L143"}
+      ],
+      "emotional_purpose": "Desperation erupting into triumphant mythic spectacle.",
+      "visual_highlights": ["Intercut rhythm of quiet old man painting ink vs. bloody Bronx retreat", "Double-page splash of the Liberty Golem striding through the smoke with lightning torch and Empire State lance"],
+      "must_not_reveal": [{"hide": "How the West is saved (revealed next in ch032)", "basis": "source/chapters/ch045.txt:L143"}]
+    },
+    {
+      "id": "ch032",
+      "arc": "arc-3",
+      "title": "Chapter 29: He Who Respects The Infant's Faith",
+      "source_coverage": ["source/chapters/ch045.txt:L1-L173"],
+      "source_words": 4488,
+      "estimated_pages": {"min": 13, "max": 18, "binding": false},
+      "key_scenes": [
+        {"scene": "I-25 gridlock: two-year-old Jalaketu (looking 8-9) and Uncle Vihaan commandeer Father Ellis's Chevy Nova; Jala turns the gear stick into a snake", "source_span": "source/chapters/ch045.txt:L13-L94"},
+        {"scene": "Silverthorne: Vihaan fetches explosives while Jala tells Ellis about Comet West and his mother's death", "source_span": "source/chapters/ch045.txt:L95-L112"},
+        {"scene": "I-70 chokepoint: Jala catches the meteor-forged sword Sigh, duels Thamiel, and wipes out Hell's army with a blown dam of blessed holy water", "source_span": "source/chapters/ch045.txt:L113-L145"},
+        {"scene": "Jalaketu rises over Colorado Springs and proclaims himself the Comet King; the city salutes him", "source_span": "source/chapters/ch045.txt:L146-L173"}
+      ],
+      "emotional_purpose": "Heroic origin story with poignant childlike vulnerability.",
+      "visual_highlights": ["Meteor plunging into a child's outstretched hand as black-bladed Sigh", "Wall of holy water snuffing out the red-black demon swarm", "Colorado Springs saluting the floating white-haired boy"],
+      "must_not_reveal": [{"hide": "Jalaketu's later moral compromises or Never Summer", "basis": "source/chapters/ch046.txt:L59"}]
+    },
+    {
+      "id": "ch033",
+      "arc": "arc-3",
+      "title": "Chapter 30: Over The Dark Deserts",
+      "source_coverage": ["source/chapters/ch046.txt:L1-L77"],
+      "source_words": 2857,
+      "estimated_pages": {"min": 8, "max": 11, "binding": false},
+      "key_scenes": [
+        {"scene": "Driving Jane's white Cadillac through Mojave Wall Drug spatial anomalies", "source_span": "source/chapters/ch046.txt:L8-L26"},
+        {"scene": "Jane shares the stolen Dividend Monks riddle ('Providence in the fall of a sparrow')", "source_span": "source/chapters/ch046.txt:L27-L53"},
+        {"scene": "Flashback montage: the Other King's Vegas coup, the Battle of Never Summer, and the Comet King's fall", "source_span": "source/chapters/ch046.txt:L54-L64"},
+        {"scene": "Aaron connects 'Las Vegas' ('fallen birds') to the riddle as they enter the neon city and check into the Stratosphere", "source_span": "source/chapters/ch046.txt:L65-L77"}
+      ],
+      "emotional_purpose": "Ominous road-trip dread and mythic backstory.",
+      "visual_highlights": ["Surreal Wall Drug billboards closing in on the highway", "Sky-high duel above Never Summer Mountains", "Red Rock Mountain sunset behind the Las Vegas Strip"],
+      "must_not_reveal": [{"hide": "That the Comet King survived Never Summer", "basis": "source/chapters/ch099.txt:L96"}]
+    },
+    {
+      "id": "ch034",
+      "arc": "arc-3",
+      "title": "Chapter 31: The Foundation Of Empire",
+      "source_coverage": ["source/chapters/ch047.txt:L1-L120"],
+      "source_words": 2835,
+      "estimated_pages": {"min": 8, "max": 11, "binding": false},
+      "key_scenes": [
+        {"scene": "1980 landslide and Reagan's 'Morning in America' inauguration", "source_span": "source/chapters/ch047.txt:L10-L15"},
+        {"scene": "Camp David: 5-year-old Jalaketu (looking 15 in gemstone robes) tests Reagan with Names until Reagan's eyes roll back and Gadiriel speaks", "source_span": "source/chapters/ch047.txt:L16-L70"},
+        {"scene": "Jalaketu draws Sigh, apologizes like David to Saul, and negotiates the 'Untied States' Constitution 2.0", "source_span": "source/chapters/ch047.txt:L71-L120"}
+      ],
+      "emotional_purpose": "Uncanny political thriller turning into a clash of American myths.",
+      "visual_highlights": ["Reagan jerking like a puppet with white upturned eyes", "Close-up of 'Untied States' on the briefcase document"],
+      "must_not_reveal": [{"hide": "Gadiriel's later favor to Sarah", "basis": "source/chapters/ch043.txt:L49"}]
+    },
+    {
+      "id": "ch035",
+      "arc": "arc-3",
+      "title": "Chapter 32: The Human Form Divine",
+      "source_coverage": ["source/chapters/ch048.txt:L1-L107"],
+      "source_words": 1535,
+      "estimated_pages": {"min": 5, "max": 7, "binding": false},
+      "key_scenes": [
+        {"scene": "Sohu tries to teach Uriel knock-knock jokes ('Aleph')", "source_span": "source/chapters/ch048.txt:L9-L41"},
+        {"scene": "Sohu solves the left/right face-to-face mercy/justice homework", "source_span": "source/chapters/ch048.txt:L42-L67"},
+        {"scene": "Uriel catches a USAF Minuteman missile inviting him to Madrid; Sohu convinces him to go", "source_span": "source/chapters/ch048.txt:L68-L107"}
+      ],
+      "emotional_purpose": "Warmth and humor that set up the tragedy of Madrid.",
+      "visual_highlights": ["Uriel's massive hand snatching a Minuteman missile mid-flight with calligraphic invitation"],
+      "must_not_reveal": [{"hide": "The destruction of Madrid (happens in ch037)", "basis": "source/chapters/ch050.txt:L120"}]
+    },
+    {
+      "id": "ch036",
+      "arc": "arc-3",
+      "title": "Chapter 33: The Doors Of Perception",
+      "source_coverage": ["source/chapters/ch049.txt:L1-L107"],
+      "source_words": 3364,
+      "estimated_pages": {"min": 9, "max": 12, "binding": false},
+      "key_scenes": [
+        {"scene": "Ensenada harbor: peyote-possessed Mexican workmen with dilated pupils board Not A Metaphor", "source_span": "source/chapters/ch049.txt:L8-L35"},
+        {"scene": "Ana recognizes Simeon Azore and delivers her anti-theonomic speech; Simeon counters with Chesterton's fence", "source_span": "source/chapters/ch049.txt:L31-L72"},
+        {"scene": "Historical sequence: 1984 Mexico peyote hive-mind takeover, 1986 Drug War, and the Comet King defeating the Drug Lord by eating a single peyote button", "source_span": "source/chapters/ch049.txt:L73-L107"}
+      ],
+      "emotional_purpose": "Ideological friction and creeping body-snatcher dread.",
+      "visual_highlights": ["Synchronized wide-pupil workmen hammering the red mast", "Comet King sitting alone in Cheyenne Mountain swallowing one peyote button as Mexican armies recoil"],
+      "must_not_reveal": [{"hide": "Edgar Crane's betrayal at dinner (revealed in ch043)", "basis": "source/chapters/ch056.txt:L12"}]
+    },
+    {
+      "id": "ch037",
+      "arc": "arc-3",
+      "title": "Chapter 34: Why Wilt Thou Rend Thyself Apart, Jerusalem?",
+      "source_coverage": ["source/chapters/ch050.txt:L1-L122"],
+      "source_words": 3357,
+      "estimated_pages": {"min": 10, "max": 14, "binding": false},
+      "key_scenes": [
+        {"scene": "10-foot Uriel balancing awkwardly in a chair at the 1991 Madrid Conference while Thamiel baits the delegates", "source_span": "source/chapters/ch050.txt:L9-L55"},
+        {"scene": "Uriel's catastrophic Solomon-baby blunder and admission about Northeast African souls", "source_span": "source/chapters/ch050.txt:L56-L105"},
+        {"scene": "Protesters breach the room chanting 'Death to Uriel!'; Uriel delivers 'Aleph you are going to die' and obliterates Madrid in ten-colored light", "source_span": "source/chapters/ch050.txt:L106-L122"}
+      ],
+      "emotional_purpose": "Escalating cringe-comedy detonating into apocalyptic horror.",
+      "visual_highlights": ["10-foot Uriel hunched in a tiny diplomatic chair across from suited Thamiel", "Double-page ten-color light wave vaporizing Madrid"],
+      "must_not_reveal": [{"hide": "Uriel's two-Israel spatial split (revealed in ch039)", "basis": "source/chapters/ch052.txt:L55"}]
+    },
+    {
+      "id": "ch038",
+      "arc": "arc-3",
+      "title": "Chapter 35: The Voices Of Children In His Tents",
+      "source_coverage": ["source/chapters/ch051.txt:L1-L63"],
+      "source_words": 1649,
+      "estimated_pages": {"min": 6, "max": 8, "binding": false},
+      "key_scenes": [
+        {"scene": "1982 Citadel West: newly adult Comet King on his black opal throne proposes breeding an army of Cometspawn; Ellis and Vihaan object", "source_span": "source/chapters/ch051.txt:L8-L41"},
+        {"scene": "Garden of the Gods and Shrine of the Sun protests; Vihaan selects four volunteers", "source_span": "source/chapters/ch051.txt:L42-L59"},
+        {"scene": "Ellis returns from the Dividend Monks with the prophecy; four babies are born and the Comet King stops", "source_span": "source/chapters/ch051.txt:L60-L63"}
+      ],
+      "emotional_purpose": "Stark portrait of the Comet King's inhuman utilitarianism colliding with human morality and fate.",
+      "visual_highlights": ["Black opal throne beneath Cheyenne Mountain", "Final quiet page: four diverse infants juxtaposed against the prophecy"],
+      "must_not_reveal": [{"hide": "The fates of the four Cometspawn beyond Book II", "basis": "source/chapters/ch051.txt:L61"}]
+    },
+    {
+      "id": "ch039",
+      "arc": "arc-4",
+      "title": "Chapter 36: My Father's Business",
+      "source_coverage": ["source/chapters/ch052.txt:L1-L160"],
+      "source_words": 2974,
+      "estimated_pages": {"min": 9, "max": 12, "binding": false},
+      "key_scenes": [
+        {"scene": "Comet King arrives by lightning to pull Sohu from Uriel, confessing she was his backup demiurge and how Nathanda's birth made him human", "source_span": "source/chapters/ch052.txt:L9-L36"},
+        {"scene": "Uriel returns, confesses he split Israel into two superimposed states at a 20-year machinery cost; Comet King recites Kipling's 'Hymn of Breaking Strain'", "source_span": "source/chapters/ch052.txt:L37-L133"},
+        {"scene": "Telepathic farewell: Sohu promises not to die before her father; looks at the mark on her left hand", "source_span": "source/chapters/ch052.txt:L134-L160"}
+      ],
+      "emotional_purpose": "Emotional heart of the Comet King/Uriel/Sohu triad.",
+      "visual_highlights": ["King, eight-year-old girl, and giant archangel silhouetted in starlight at the storm's eye", "Close-up of the protective mark on Sohu's left hand"],
+      "must_not_reveal": [{"hide": "When/how the Comet King breaks", "basis": "source/chapters/ch052.txt:L114"}]
+    },
+    {
+      "id": "ch040",
+      "arc": "arc-4",
+      "title": "Interlude מ: Miss American Pie",
+      "source_coverage": ["source/chapters/ch053.txt:L1-L94"],
+      "source_words": 2707,
+      "estimated_pages": {"min": 6, "max": 9, "binding": false},
+      "key_scenes": [
+        {"scene": "Ithaca kitchen: Erica throws onions as Aaron delivers his kabbalistic exegesis of 'American Pie' to Bill, Zoe, Ally, and Eli", "source_span": "source/chapters/ch053.txt:L6-L67"},
+        {"scene": "Ana descends in her white dress, defeats Aaron with 'a Chevy is a car' (Tribe of Issachar), and triggers telepathic laughter", "source_span": "source/chapters/ch053.txt:L68-L88"},
+        {"scene": "Aaron's sober closing caption explaining why he couldn't doom Ana in the next chapter", "source_span": "source/chapters/ch053.txt:L89-L90"}
+      ],
+      "emotional_purpose": "Warm domestic joy that sharpens the heartbreak of Aaron's choice in ch041.",
+      "visual_highlights": ["Comic visual insets illustrating Aaron's literal kabbalistic readings of song lyrics", "Ana radiant in her white dress on the stairs"],
+      "must_not_reveal": [{"hide": "The outcome of the Drug Lord confrontation in ch042", "basis": "source/chapters/ch055.txt:L114"}]
+    },
+    {
+      "id": "ch041",
+      "arc": "arc-4",
+      "title": "Chapter 37: Love That Never Told Can Be",
+      "source_coverage": ["source/chapters/ch054.txt:L1-L88"],
+      "source_words": 3185,
+      "estimated_pages": {"min": 10, "max": 14, "binding": false},
+      "key_scenes": [
+        {"scene": "Stratosphere 106th-floor Top Of The World restaurant: Aaron reads the Las Vegas Strip kabbalistically", "source_span": "source/chapters/ch054.txt:L6-L20"},
+        {"scene": "A peyote-possessed homeless man pours peyote dust into Aaron's hand and proves he has Ana ('Orca the covenant')", "source_span": "source/chapters/ch054.txt:L21-L34"},
+        {"scene": "Aaron shatters the 106th-floor window with the Avalanche Name and walks away through midair using Ascending, Airwalker, and Spectral Names", "source_span": "source/chapters/ch054.txt:L35-L60"},
+        {"scene": "Atop Trump Tower above the giant golden 'T' (tav), Aaron weeps and swallows the peyote", "source_span": "source/chapters/ch054.txt:L61-L88"}
+      ],
+      "emotional_purpose": "High-altitude thriller action giving way to devastating personal choice.",
+      "visual_highlights": ["Shattering glass 106 stories above Vegas", "Aaron walking across empty sky while Jane hovers in shock", "Aaron alone on Trump Tower above the giant gold T"],
+      "must_not_reveal": [{"hide": "Jane's Cometspawn powers", "basis": "source/chapters/ch055.txt:L61"}]
+    },
+    {
+      "id": "ch042",
+      "arc": "arc-4",
+      "title": "Chapter 38: I Will Not Cease From Mental Fight",
+      "source_coverage": ["source/chapters/ch055.txt:L1-L154"],
+      "source_words": 4277,
+      "estimated_pages": {"min": 13, "max": 18, "binding": false},
+      "key_scenes": [
+        {"scene": "Astral Teotihuacan: skull-fruit trees, spine-snake, blood waterfall on Pyramid of the Moon, and reunion with Ana", "source_span": "source/chapters/ch055.txt:L8-L27"},
+        {"scene": "Cactus-bodied Drug Lord scours Aaron's mind for the Vital Name", "source_span": "source/chapters/ch055.txt:L28-L51"},
+        {"scene": "Jane reveals herself as Cometspawn Jinxiang West wielding Sigh, unmasks the Drug Lord as Samyazaz, and fights him in verbal kabbalah combat", "source_span": "source/chapters/ch055.txt:L52-L97"},
+        {"scene": "Aaron exposes the fake telepathic Ana using Aramaic ('Ana ba'ey mishal b-shlamek?'), letting Jinxiang strike V'NES and free them; Jinxiang warns the Other King is hunting Aaron's body", "source_span": "source/chapters/ch055.txt:L98-L154"}
+      ],
+      "emotional_purpose": "Psychedelic climax, dazzling linguistic combat, and triumphant twist.",
+      "visual_highlights": ["Blood escalator down Pyramid of the Moon", "Jinxiang's hair streaking white as Sigh materializes", "Floating letter-transformation battle (TEOTIHUACAN -> TOTAKH / CHAI / NAME / MANE / V'NES)"],
+      "must_not_reveal": [{"hide": "Sarah's arrival atop Trump Tower (held for ch044)", "basis": "source/chapters/ch057.txt:L34"}]
+    },
+    {
+      "id": "ch043",
+      "arc": "arc-4",
+      "title": "Chapter 39: Fearful Symmetry",
+      "source_coverage": ["source/chapters/ch056.txt:L1-L179"],
+      "source_words": 4775,
+      "estimated_pages": {"min": 13, "max": 18, "binding": false},
+      "key_scenes": [
+        {"scene": "Ana wakes tied to her bunk; James explains Edgar Crane's betrayal, Crane's death, and John's fatal injury under the Static Name", "source_span": "source/chapters/ch056.txt:L8-L23"},
+        {"scene": "History of Celestial Virgin and the Western Hemisphere Tree of Life / Tiferet map", "source_span": "source/chapters/ch056.txt:L24-L64"},
+        {"scene": "Lin opens Miraflores and Pedro Miguel Locks with the glass Florida Key; in Culebra Cut, Tiferet reverses all names—erasing Lin ('nil') and felling everyone except palindromic Ana", "source_span": "source/chapters/ch056.txt:L65-L125"},
+        {"scene": "Ana drags the crew to the poop deck, prays to 'Dog', feeds a mysterious black dog at the exact Heart of God, and reactivates All Your Heart's talking golem autopilot to reach the Atlantic", "source_span": "source/chapters/ch056.txt:L126-L179"}
+      ],
+      "emotional_purpose": "High-stakes maritime crisis resolving in surreal, joyful miracle.",
+      "visual_highlights": ["Full-page Tree of Life map overlaid on the Americas with Tiferet on Panama", "Big black dog on the poop deck framed by palindrome symmetry", "Dawn breaking over Gatun Locks as the ship enters the Atlantic"],
+      "must_not_reveal": [{"hide": "What happens to John at Kennedy Space Center (Book III)", "basis": "source/chapters/ch056.txt:L17"}]
+    },
+    {
+      "id": "ch044",
+      "arc": "arc-4",
+      "title": "Chapter 40: In Terrible Majesty",
+      "source_coverage": ["source/chapters/ch057.txt:L1-L69"],
+      "source_words": 2054,
+      "estimated_pages": {"min": 8, "max": 11, "binding": false},
+      "key_scenes": [
+        {"scene": "Lilith/vampire lore framing; silent gaunt eyeless undead swarm Aaron and Jinxiang atop Trump Tower; Jinxiang's right hand turns grey", "source_span": "source/chapters/ch057.txt:L6-L33"},
+        {"scene": "Sarah arrives in a Buffy-the-Vampire-Slayer golem body and destroys the undead", "source_span": "source/chapters/ch057.txt:L34-L38"},
+        {"scene": "The scarlet-robed Other King shoots out of Luxor at the head of an army; Jinxiang forms a heptagram with the seven Beanie Baby dragons for a Vanishing Name escape", "source_span": "source/chapters/ch057.txt:L39-L52"},
+        {"scene": "Aaron finishes the Vanishing Name face-to-face with the Other King and delivers his Hershel of Ostropol bluff before snapping away", "source_span": "source/chapters/ch057.txt:L53-L69"}
+      ],
+      "emotional_purpose": "Action-packed Book II finale balancing horror, comedy, and an irresistible cliffhanger.",
+      "visual_highlights": ["Scarlet spark shooting from the black Luxor pyramid with a sky-blotting undead swarm", "Sarah's golden-haired entrance", "Seven sparkling purple dragons glowing in a heptagram as the Other King parts the black-robed ranks"],
+      "must_not_reveal": [{"hide": "The Other King's identity or where the Vanishing Name sends Aaron", "basis": "source/chapters/ch057.txt:L66"}]
+    }
+  ]
+}

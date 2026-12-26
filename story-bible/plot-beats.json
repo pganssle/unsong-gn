@@ -1,0 +1,46 @@
+{
+  "beats": [
+    {
+      "id": "beat-001",
+      "chapter": "Prologue",
+      "source_span": "source/chapters/ch002.txt:L3-L23",
+      "summary": "Montage of impossible 1968 omens (uphill rivers, blood-red Minnesota lakes, eagle taking Pope Paul VI's left eye, 'OMEN' seared into desert sand) juxtaposed against Apollo 8's Christmas Eve broadcast reading Genesis."
+    },
+    {
+      "id": "beat-002",
+      "chapter": "Prologue",
+      "source_span": "source/chapters/ch002.txt:L24-L33",
+      "summary": "Mid-sentence during the broadcast ('and God bless all of—'), Apollo 8 slams into the crystal sphere surrounding the world, shattering the sky and ending the age of pure physics."
+    },
+    {
+      "id": "beat-003",
+      "chapter": "Chapter 1",
+      "source_span": "source/chapters/ch004.txt:L6-L33",
+      "summary": "May 10, 2017, Palo Alto. Aaron Smith-Teller (22, expelled from Stanford for corporate encryption meddling) chants brute-force Divine Name candidates in a gray cubicle at Countenance, obsessing over gematria (459 seconds = arei miklat; 4:33 = 273 = absolute zero/silence) because 'nothing is ever a coincidence'."
+    },
+    {
+      "id": "beat-004",
+      "chapter": "Chapter 1",
+      "source_span": "source/chapters/ch004.txt:L34-L48",
+      "summary": "At 59 seconds left, a black-uniformed UNSONG officer (no Hebrew Sentinel tattoos above his ears) pulls Aaron into an empty office, lectures him with faux-therapist concern for speaking the Wakening Name directly when the coffee pot broke, and writes him a $70 ticket."
+    },
+    {
+      "id": "beat-005",
+      "chapter": "Chapter 1",
+      "source_span": "source/chapters/ch004.txt:L49-L56",
+      "summary": "Humiliated and having missed his break, Aaron fails to reach Ana telepathically ('Narwhals of Jericho'), resets his timer, and grinds through his final hour, stewing over his ruined academic career and the $70 setback."
+    },
+    {
+      "id": "beat-006",
+      "chapter": "Chapter 1",
+      "source_span": "source/chapters/ch004.txt:L57-L71",
+      "summary": "With 40 seconds left, the computer feeds a monster 52-letter candidate. Aaron finishes chanting right as the shift ends and sighs 'Meh. Meh. Meh. Meh. Meh. Meh.'—inadvertently completing the 58-letter Name of God that bestows the neshamah (divine spark), flooding him with a vision of Prague golems and Adam's creation in Eden."
+    },
+    {
+      "id": "beat-007",
+      "chapter": "Chapter 1",
+      "source_span": "source/chapters/ch004.txt:L71-L95",
+      "summary": "Realizing Countenance will never find a 58-letter Name, Aaron walks to Palo Alto CalTrain, links telepathically with Ana (whale puns + betting he'll become emperor of the world within a month for a kiss), and hears 'Palo Alto!' ('tall tree', Daniel 4:10) announce his fated rise—and foreboding warning."
+    }
+  ]
+}
