@@ -38,7 +38,7 @@ Portrait 2:3 comic page with warm flashback margins. Four escalating panels, wit
 - The 3D views `visual-bible/staging/ch006-interiors/dining-14/p10-1.png`, `visual-bible/staging/ch006-interiors/dining-14-shirts/p10-2.png`, `visual-bible/staging/ch006-interiors/dining-13/p10-3.png` and `visual-bible/staging/ch006-interiors/dining-13/p10-4.png` are only for checking who is beside whom. Do not copy their cameras, and do not add wall or ceiling to show the room.
 - Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png` and `chapters/ch006/finished-pages/page-001.png`. For framing and energy, match `visual-bible/framing/ch006-page-003-people-first.png`.
 - Show an empty chair only where its owner has just stood up. Any plate that shows has pasta on it.
-- Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`. Erica's shirt is plain and dark. Ally's T-shirt is cream.
+- Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`. Erica's shirt is plain and dark. Ally wears a coral blouse under the teal jacket, as on the card.
 
 ## Text directives
 These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.

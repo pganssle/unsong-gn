@@ -38,6 +38,8 @@ Both come from the novel (Chapter 10, lines 79 and 80), and I left them out of t
 - **South wall:** two windows.
 - **East wall:** the kitchen doorway. **West wall:** the front door and stairs. The stairs have a railing on both sides and turn at a landing up to an inside hallway, clear of the window. The narrowest gap behind Ana's chair is 62 cm. This is the 2026-12-26 version, in `visual-bible/staging/ch006-interiors/entry-05/`. It replaces the older staircase in `dining-13` and `dining-14` on every page. The seats and table are the same in all of them.
 
+- **Front door:** it opens inward. Seen from inside the room, the hinges are on the right (north) and the knob is on the left. Some older 3D views show the closed door with the knob on the right, which is wrong.
+
 ## Who is there when
 - **p2:** Aaron, Ally, Bill and Eli are seated. Erica is at the kitchen doorway. Zoe arrives. Ana's and Pirindiel's chairs are empty.
 - **p3:** Pirindiel arrives at the front door. Ana comes down the stairs.

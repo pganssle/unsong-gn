@@ -28,26 +28,35 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Introduce the Ithaca Sunday dinner guests clearly so every voice is recognizable during the Book of Job debate.*
 
-**Layout**: Wide warm dining-room establishing shot across top; three crisp guest vignettes across the middle; doorbell arrival of Zoe + Ithaca question across bottom.
+**Layout**: Wide view down the table across the top; three tall portraits side by side in the middle, reacting to each other across the gutters; below, Zoe at the front door on the left and Bill and Ally's secret on the right.
 
-**Panel 1.** Warm candle-and-lamp-lit dining room buzzing with conversation. Erica ladles fragrant soup in the kitchen doorway; one chair beside Aaron sits conspicuously empty.
+**Panel 1.** The one view of the whole room. Low camera at the west end of the table, just behind Ana's empty chair, looking along the table to the kitchen. The chair is cropped in the lower left foreground. Aaron, large and nearest on the left, laughs with Ally and Bill beyond. Eli is on the right side of the table. At the far end Erica comes out of the bright kitchen doorway with a big steaming soup pot, grinning, and everybody turns toward the soup.
 
-- CAPTION: Every Sunday night, Erica hosted a dinner party. Every Sunday night, one guest was tasked with giving a presentation. Now it was Ana’s turn, and of course she was going to talk about the Book of Job. *(trimmed)*
+- CAPTION: Every Sunday, Erica hosted a dinner party. She’d poured blood and sweat and tears into our little community, but the secret ingredient had turned out to be soup. *(trimmed)*
+- CAPTION: Tonight was Ana’s turn. *(adapted)*
 
-**Panel 2.** Three-beat character portrait across the table: Bill Dodd gesturing professorially; calm, quiet Eli Foss listening patiently; East Asian Ally Hu smiling politely as she chats with Eli.
+**Panel 2.** Portrait of Bill, chest up, turned to the right and leaning into the next panel, one finger raised, enjoying the sound of his own voice.
 
-- CAPTION: Bill Dodd—washed-up Berkeley physics grad student, instantly recognizable by “As a physicist, I think…” *(trimmed)*
-- CAPTION: Calm, quiet Eliot “Eli” Foss—rumor had it he was actually religious instead of meta-ironically religious. *(trimmed)*
-- CAPTION: Ally Hu, smiling awkwardly in crisp English—her family had fled the Harmonious Jade Dragon Empire. *(trimmed)*
+- CAPTION: Bill Dodd. Washed-up physics grad student. *(trimmed)*
+- BILL (speech): As a physicist, I think…
 
-**Panel 3.** Aaron opens the front door for Zoe Farr in her tight pink t-shirt emblazoned with a bold Hebrew letter yud (י); Erica waves a steaming soup ladle at her in genuine bewilderment that anyone would risk missing dinner.
+**Panel 3.** Portrait of Eli, chest up, turned to the left toward Bill, both hands around a mug, listening with endless patience and the smallest smile.
 
-- CAPTION: Zoe Farr arrived in a tight pink t-shirt with a big yud on it. Erica had poured blood and sweat and tears into building our little community, but the secret ingredient had turned out to be soup. *(trimmed)*
+- CAPTION: Eliot “Eli” Foss. Rumor had it he was actually religious, not meta-ironically. *(trimmed)*
+
+**Panel 4.** Portrait of Ally, chest up, turned to the left toward Eli, sitting very straight, with a polite smile held a moment too long.
+
+- CAPTION: Ally Hu. Her family had fled the Harmonious Jade Dragon Empire. *(trimmed)*
+
+**Panel 5.** Zoe stands in the open front door, thighs up, facing us, breezy and unbothered, the black yud large on her pink T-shirt. Aaron, at the left, holds the door and looks at the shirt with dawning recognition. Erica is large in profile in the right foreground, soup ladle raised, honestly baffled that anyone would risk missing dinner.
+
+- CAPTION: Zoe Farr. Karen Happick had been selling those shirts at cost. I had a white one somewhere, unworn. *(trimmed)*
 - ERICA (speech): You’re late.
 
-**Panel 4.** Bill leans toward Ally quizzically while Ally giggles with a finger to her lips; in the foreground, the empty chair beside Aaron waits as the doorbell chimes again.
+**Panel 6.** Close two-shot. Bill, on the right, leans in to Ally with narrowed, curious eyes. Ally, on the left, giggles with a finger to her lips, properly relaxed for the first time.
 
-- CAPTION: Bill was asking Ally why the house was called Ithaca; Ally was giggling and saying she was sworn to secrecy.
+- BILL (speech): Why’s the house called Ithaca? *(adapted)*
+- ALLY (speech): I’m sworn to secrecy! *(adapted)*
 - SFX: DING-DONG *(added)*
 
 ## Page 3

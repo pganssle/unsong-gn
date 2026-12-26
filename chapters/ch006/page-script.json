@@ -153,51 +153,55 @@
       ],
       "source_lines": {
         "kept": [
-          "Every Sunday night, Erica hosted a dinner party. Every Sunday night, one guest was tasked with giving a presentation. Now it was Ana’s turn, and of course she was going to talk about the Book of Job.",
           "You’re late,",
-          "She’d poured blood and sweat and tears into building our little community, but the secret ingredient had turned out to be soup."
+          "As a physicist, I think…"
         ],
         "adapted": [
-          "Trimmed: Bill Dodd—washed-up Berkeley physics grad student, instantly recognizable by “As a physicist, I think…”",
-          "Trimmed: Calm, quiet Eliot “Eli” Foss—rumor had it he was actually religious instead of meta-ironically religious.",
-          "Trimmed: Ally Hu, smiling awkwardly in crisp English—her family had fled the Harmonious Jade Dragon Empire.",
-          "Trimmed: Zoe Farr arrived in a tight pink t-shirt with a big yud on it. Meanwhile Bill was asking Ally why the house was called Ithaca."
+          "Trimmed: Every Sunday, Erica hosted a dinner party. She’d poured blood and sweat and tears into our little community, but the secret ingredient had turned out to be soup.",
+          "Trimmed: Tonight was Ana’s turn.",
+          "Trimmed: Bill Dodd. Washed-up physics grad student.",
+          "Trimmed: Eliot “Eli” Foss. Rumor had it he was actually religious, not meta-ironically.",
+          "Trimmed: Ally Hu. Her family had fled the Harmonious Jade Dragon Empire.",
+          "Trimmed: Zoe Farr. Karen Happick had been selling those shirts at cost. I had a white one somewhere, unworn.",
+          "Turned from narration into dialogue: Bill asks Ally why the house is called Ithaca, and she is sworn to secrecy."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Sunday night dinner table overview",
-          "visual_brief": "Warm candle-and-lamp-lit dining room buzzing with conversation. Erica ladles fragrant soup in the kitchen doorway; one chair beside Aaron sits conspicuously empty.",
+          "story_function": "The Sunday dinner, and the empty chair",
+          "visual_brief": "The one view of the whole room. Low camera at the west end of the table, just behind Ana's empty chair, looking along the table to the kitchen. The chair is cropped in the lower left foreground. Aaron, large and nearest on the left, laughs with Ally and Bill beyond. Eli is on the right side of the table. At the far end Erica comes out of the bright kitchen doorway with a big steaming soup pot, grinning, and everybody turns toward the soup.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Every Sunday night, Erica hosted a dinner party. Every Sunday night, one guest was tasked with giving a presentation. Now it was Ana’s turn, and of course she was going to talk about the Book of Job.",
-              "purpose": "Set up Sunday tradition",
+              "text": "Every Sunday, Erica hosted a dinner party. She’d poured blood and sweat and tears into our little community, but the secret ingredient had turned out to be soup.",
+              "purpose": "Sunday tradition and Erica's cooking",
               "fidelity": "trimmed"
+            },
+            {
+              "text": "Tonight was Ana’s turn.",
+              "purpose": "Whose chair is empty",
+              "fidelity": "adapted"
             }
           ],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Introduce Bill Dodd, Eli Foss, and Ally Hu",
-          "visual_brief": "Three-beat character portrait across the table: Bill Dodd gesturing professorially; calm, quiet Eli Foss listening patiently; East Asian Ally Hu smiling politely as she chats with Eli.",
-          "dialogue": [],
+          "story_function": "Introduce Bill Dodd",
+          "visual_brief": "Portrait of Bill, chest up, turned to the right and leaning into the next panel, one finger raised, enjoying the sound of his own voice.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "text": "As a physicist, I think…",
+              "purpose": "Bill's catchphrase",
+              "fidelity": "verbatim"
+            }
+          ],
           "captions": [
             {
-              "text": "Bill Dodd—washed-up Berkeley physics grad student, instantly recognizable by “As a physicist, I think…”",
+              "text": "Bill Dodd. Washed-up physics grad student.",
               "purpose": "Introduce Bill",
-              "fidelity": "trimmed"
-            },
-            {
-              "text": "Calm, quiet Eliot “Eli” Foss—rumor had it he was actually religious instead of meta-ironically religious.",
-              "purpose": "Introduce Eli",
-              "fidelity": "trimmed"
-            },
-            {
-              "text": "Ally Hu, smiling awkwardly in crisp English—her family had fled the Harmonious Jade Dragon Empire.",
-              "purpose": "Introduce Ally",
               "fidelity": "trimmed"
             }
           ],
@@ -205,8 +209,36 @@
         },
         {
           "panel": 3,
-          "story_function": "Zoe Farr arrives + Erica's secret weapon is soup",
-          "visual_brief": "Aaron opens the front door for Zoe Farr in her tight pink t-shirt emblazoned with a bold Hebrew letter yud (י); Erica waves a steaming soup ladle at her in genuine bewilderment that anyone would risk missing dinner.",
+          "story_function": "Introduce Eli Foss",
+          "visual_brief": "Portrait of Eli, chest up, turned to the left toward Bill, both hands around a mug, listening with endless patience and the smallest smile.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Eliot “Eli” Foss. Rumor had it he was actually religious, not meta-ironically.",
+              "purpose": "Introduce Eli",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Introduce Ally Hu",
+          "visual_brief": "Portrait of Ally, chest up, turned to the left toward Eli, sitting very straight, with a polite smile held a moment too long.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ally Hu. Her family had fled the Harmonious Jade Dragon Empire.",
+              "purpose": "Introduce Ally",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Zoe Farr arrives late",
+          "visual_brief": "Zoe stands in the open front door, thighs up, facing us, breezy and unbothered, the black yud large on her pink T-shirt. Aaron, at the left, holds the door and looks at the shirt with dawning recognition. Erica is large in profile in the right foreground, soup ladle raised, honestly baffled that anyone would risk missing dinner.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -217,25 +249,32 @@
           ],
           "captions": [
             {
-              "text": "Zoe Farr arrived in a tight pink t-shirt with a big yud on it. Erica had poured blood and sweat and tears into building our little community, but the secret ingredient had turned out to be soup.",
-              "purpose": "Introduce Zoe + Erica's cooking",
+              "text": "Zoe Farr. Karen Happick had been selling those shirts at cost. I had a white one somewhere, unworn.",
+              "purpose": "Introduce Zoe and her shirt",
               "fidelity": "trimmed"
             }
           ],
           "sfx": []
         },
         {
-          "panel": 4,
-          "story_function": "Bill asks why the house is called Ithaca; doorbell rings again",
-          "visual_brief": "Bill leans toward Ally quizzically while Ally giggles with a finger to her lips; in the foreground, the empty chair beside Aaron waits as the doorbell chimes again.",
-          "dialogue": [],
-          "captions": [
+          "panel": 6,
+          "story_function": "Bill asks why the house is called Ithaca; the doorbell rings again",
+          "visual_brief": "Close two-shot. Bill, on the right, leans in to Ally with narrowed, curious eyes. Ally, on the left, giggles with a finger to her lips, properly relaxed for the first time.",
+          "dialogue": [
             {
-              "text": "Bill was asking Ally why the house was called Ithaca; Ally was giggling and saying she was sworn to secrecy.",
-              "purpose": "Plant the Ithaca/theodicy pun payoff",
-              "fidelity": "verbatim"
+              "speaker": "char-010",
+              "text": "Why’s the house called Ithaca?",
+              "purpose": "Plant the Ithaca pun payoff",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-014",
+              "text": "I’m sworn to secrecy!",
+              "purpose": "Plant the Ithaca pun payoff",
+              "fidelity": "adapted"
             }
           ],
+          "captions": [],
           "sfx": [
             {
               "text": "DING-DONG",

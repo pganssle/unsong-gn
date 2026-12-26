@@ -126,13 +126,13 @@
     },
     {
       "page": 2,
-      "layout_intent": "Wide warm dining-room establishing shot across top; three crisp guest vignettes across the middle; doorbell arrival of Zoe + Ithaca question across bottom.",
+      "layout_intent": "Wide view down the table across the top; three tall portraits side by side in the middle, reacting to each other across the gutters; below, Zoe at the front door on the left and Bill and Ally's secret on the right.",
       "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
           "shot": "wide",
-          "angle": "slightly high",
+          "angle": "low",
           "transition": "scene-to-scene",
           "setting_id": "set-016",
           "setting_time": "Flashback — Sunday night",
@@ -140,51 +140,55 @@
             {
               "id": "char-001",
               "outfit": "casual_glasses",
-              "expression": "relaxed",
+              "expression": "laughing",
               "position": "left"
             },
             {
-              "id": "char-004",
-              "outfit": "apron_punk",
-              "expression": "bustling",
-              "position": "right"
+              "id": "char-014",
+              "outfit": "teal_jacket_coral_blouse",
+              "expression": "smiling",
+              "position": "left"
             },
             {
               "id": "char-010",
               "outfit": "rumpled_shirt",
-              "expression": "chatting",
+              "expression": "eager",
               "position": "center"
             },
             {
               "id": "char-013",
-              "outfit": "quiet_sweater",
+              "outfit": "burgundy_cardigan",
               "expression": "calm",
-              "position": "center"
+              "position": "right"
             },
             {
-              "id": "char-014",
-              "outfit": "neat_blouse",
-              "expression": "smiling_awkwardly",
+              "id": "char-004",
+              "outfit": "punk_jacket",
+              "expression": "proud_grin",
               "position": "center"
             }
           ],
-          "visual_description": "Warm candle-and-lamp-lit dining room buzzing with conversation. Erica ladles fragrant soup in the kitchen doorway; one chair beside Aaron sits conspicuously empty.",
+          "visual_description": "The one view of the whole room. Low camera at the west end of the table, just behind Ana's empty chair, looking along the table to the kitchen. The chair is cropped in the lower left foreground. Aaron, large and nearest on the left, laughs with Ally and Bill beyond. Eli is on the right side of the table. At the far end Erica comes out of the bright kitchen doorway with a big steaming soup pot, grinning, and everybody turns toward the soup.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Every Sunday night, Erica hosted a dinner party. Every Sunday night, one guest was tasked with giving a presentation. Now it was Ana’s turn, and of course she was going to talk about the Book of Job.",
+              "text": "Every Sunday, Erica hosted a dinner party. She’d poured blood and sweat and tears into our little community, but the secret ingredient had turned out to be soup.",
               "anchor": "top-left"
+            },
+            {
+              "text": "Tonight was Ana’s turn.",
+              "anchor": "bottom-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch010.txt:L169-L170",
+          "source_span": "source/chapters/ch010.txt:L169-L175",
           "critical_info_ids": [
             "info-602"
           ]
         },
         {
           "panel": 2,
-          "shot": "medium three-shot",
+          "shot": "close-up",
           "angle": "eye-level",
           "transition": "aspect-to-aspect",
           "setting_id": "set-016",
@@ -193,46 +197,91 @@
             {
               "id": "char-010",
               "outfit": "rumpled_shirt",
-              "expression": "lecturing_hand",
-              "position": "left"
-            },
-            {
-              "id": "char-013",
-              "outfit": "quiet_sweater",
-              "expression": "gentle_listening",
+              "expression": "holding_forth",
               "position": "center"
-            },
-            {
-              "id": "char-014",
-              "outfit": "neat_blouse",
-              "expression": "polite_awkward_smile",
-              "position": "right"
             }
           ],
-          "visual_description": "Three-beat character portrait across the table: Bill Dodd gesturing professorially; calm, quiet Eli Foss listening patiently; East Asian Ally Hu smiling politely as she chats with Eli.",
-          "dialogue": [],
+          "visual_description": "Portrait of Bill, chest up, turned to the right and leaning into the next panel, one finger raised, enjoying the sound of his own voice.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "As a physicist, I think…",
+              "anchor": "top-right"
+            }
+          ],
           "captions": [
             {
-              "text": "Bill Dodd—washed-up Berkeley physics grad student, instantly recognizable by “As a physicist, I think…”",
-              "anchor": "top-left"
-            },
-            {
-              "text": "Calm, quiet Eliot “Eli” Foss—rumor had it he was actually religious instead of meta-ironically religious.",
+              "text": "Bill Dodd. Washed-up physics grad student.",
               "anchor": "bottom-left"
-            },
-            {
-              "text": "Ally Hu, smiling awkwardly in crisp English—her family had fled the Harmonious Jade Dragon Empire.",
-              "anchor": "bottom-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch010.txt:L171-L173",
+          "source_span": "source/chapters/ch010.txt:L171",
           "critical_info_ids": [
             "info-602"
           ]
         },
         {
           "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-013",
+              "outfit": "burgundy_cardigan",
+              "expression": "patient_listening",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Portrait of Eli, chest up, turned to the left toward Bill, both hands around a mug, listening with endless patience and the smallest smile.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Eliot “Eli” Foss. Rumor had it he was actually religious, not meta-ironically.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L172",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-014",
+              "outfit": "teal_jacket_coral_blouse",
+              "expression": "polite_awkward_smile",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Portrait of Ally, chest up, turned to the left toward Eli, sitting very straight, with a polite smile held a moment too long.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ally Hu. Her family had fled the Harmonious Jade Dragon Empire.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L173",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        },
+        {
+          "panel": 5,
           "shot": "medium",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -240,19 +289,25 @@
           "setting_time": "Flashback — Sunday night",
           "characters": [
             {
-              "id": "char-015",
-              "outfit": "tight_pink_yud_tshirt",
-              "expression": "breezy",
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "dawning_recognition",
               "position": "left"
             },
             {
+              "id": "char-015",
+              "outfit": "tight_pink_yud_tshirt",
+              "expression": "breezy",
+              "position": "center"
+            },
+            {
               "id": "char-004",
-              "outfit": "apron_punk",
-              "expression": "soup_ladle_confused",
+              "outfit": "punk_jacket",
+              "expression": "baffled",
               "position": "right"
             }
           ],
-          "visual_description": "Aaron opens the front door for Zoe Farr in her tight pink t-shirt emblazoned with a bold Hebrew letter yud (י); Erica waves a steaming soup ladle at her in genuine bewilderment that anyone would risk missing dinner.",
+          "visual_description": "Zoe stands in the open front door, thighs up, facing us, breezy and unbothered, the black yud large on her pink T-shirt. Aaron, at the left, holds the door and looks at the shirt with dawning recognition. Erica is large in profile in the right foreground, soup ladle raised, honestly baffled that anyone would risk missing dinner.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -263,7 +318,7 @@
           ],
           "captions": [
             {
-              "text": "Zoe Farr arrived in a tight pink t-shirt with a big yud on it. Erica had poured blood and sweat and tears into building our little community, but the secret ingredient had turned out to be soup.",
+              "text": "Zoe Farr. Karen Happick had been selling those shirts at cost. I had a white one somewhere, unworn.",
               "anchor": "top-left"
             }
           ],
@@ -274,34 +329,42 @@
           ]
         },
         {
-          "panel": 4,
-          "shot": "medium",
+          "panel": 6,
+          "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-016",
           "setting_time": "Flashback — Sunday night",
           "characters": [
             {
-              "id": "char-010",
-              "outfit": "rumpled_shirt",
-              "expression": "curious",
+              "id": "char-014",
+              "outfit": "teal_jacket_coral_blouse",
+              "expression": "giggling_secretive",
               "position": "left"
             },
             {
-              "id": "char-014",
-              "outfit": "neat_blouse",
-              "expression": "giggling_secretive",
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "curious",
               "position": "right"
             }
           ],
-          "visual_description": "Bill leans toward Ally quizzically while Ally giggles with a finger to her lips; in the foreground, the empty chair beside Aaron waits as the doorbell chimes again.",
-          "dialogue": [],
-          "captions": [
+          "visual_description": "Close two-shot. Bill, on the right, leans in to Ally with narrowed, curious eyes. Ally, on the left, giggles with a finger to her lips, properly relaxed for the first time.",
+          "dialogue": [
             {
-              "text": "Bill was asking Ally why the house was called Ithaca; Ally was giggling and saying she was sworn to secrecy.",
-              "anchor": "top-left"
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "Why’s the house called Ithaca?",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-014",
+              "type": "speech",
+              "text": "I’m sworn to secrecy!",
+              "anchor": "bottom-left"
             }
           ],
+          "captions": [],
           "sfx": [
             {
               "text": "DING-DONG",
