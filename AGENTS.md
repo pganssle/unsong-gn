@@ -6,9 +6,9 @@ Read `STATUS.md` first at the start of a session to see where each chapter stand
 
 ## Paths: skill vs. workspace
 
-The upstream skill scripts and role guides live under `.agents/skills/codex-novel-to-comic-studio/`. Run validators with `python3 .agents/skills/codex-novel-to-comic-studio/TOOLS/<script>.py ...` using workspace-relative paths, and leave the cloned skill repo unmodified so it stays easy to update.
+The upstream skill scripts and role guides are in `.agents/skills/codex-novel-to-comic-studio/`. Run validators with `python3 .agents/skills/codex-novel-to-comic-studio/TOOLS/<script>.py ...` using workspace-relative paths, and leave the cloned skill repo unmodified so it is easy to update.
 
-Project state and outputs live at the workspace root:
+Project state and outputs are at the workspace root:
 
 - `STATUS.md` (live chapter-by-chapter state and open queue)
 - `config/user-preferences.json`
