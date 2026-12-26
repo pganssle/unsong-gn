@@ -23,19 +23,19 @@ books:
 
 letter:
 	@set -e; \
-	for layout in visual-bible/typography/lettering/layouts/ch006-p0*.json visual-bible/typography/lettering/layouts/ch006-p15.json; do \
+	for layout in visual-bible/typography/lettering/layouts/ch[0-9][0-9][0-9]-p[0-9][0-9][0-9].json; do \
 		[ -f "$$layout" ] || continue; \
 		base=$$(basename "$$layout" .json); \
-		num=$$(echo "$$base" | sed -E 's/^ch006-p0*([0-9]+)$$/\1/'); \
-		padded=$$(printf "%03d" "$$num"); \
-		target="chapters/ch006/finished-pages/page-$${padded}.png"; \
-		tmp="chapters/ch006/finished-pages/.page-$${padded}.new.png"; \
+		ch=$$(echo "$$base" | sed -E 's/^(ch[0-9]{3})-p([0-9]{3})$$/\1/'); \
+		padded=$$(echo "$$base" | sed -E 's/^(ch[0-9]{3})-p([0-9]{3})$$/\2/'); \
+		target="chapters/$${ch}/finished-pages/page-$${padded}.png"; \
+		tmp="chapters/$${ch}/finished-pages/.page-$${padded}.new.png"; \
 		rm -f "$$tmp"; \
 		$(PYTHON) visual-bible/typography/lettering/letter_page.py "$$layout" "$$tmp"; \
 		if [ -f "$$target" ]; then \
-			mkdir -p chapters/ch006/archive; \
+			mkdir -p "chapters/$${ch}/archive"; \
 			ts=$$(date +%Y%m%d-%H%M%S); \
-			mv "$$target" "chapters/ch006/archive/page-$${padded}-pre-reletter-$${ts}.png"; \
+			mv "$$target" "chapters/$${ch}/archive/page-$${padded}-pre-reletter-$${ts}.png"; \
 		fi; \
 		mv "$$tmp" "$$target"; \
 	done
