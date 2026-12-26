@@ -91,7 +91,7 @@ make publish                                         # upload it and refresh the
 ```
 
 - Pages come from the current commit, so uncommitted art is never released.
-- Chapters without an `APPROVED` file are skipped. Add `PUBLISH_FLAGS=--include-drafts` to release them, marked as drafts.
+- Chapters without an `APPROVED` file are skipped. Add `PUBLISH_FLAGS=--include-drafts` to release them, marked as drafts. A draft starts at v0, and approving it releases it as the next version.
 - Add `CHAPTERS="ch001 ch003"` to release only some of the changed chapters. The others go into the books as they were last released.
 - After changing how files are rendered, increase `RENDER_VERSION` in `scripts/publish_release.py` to re-release everything.
 

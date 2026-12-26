@@ -154,8 +154,32 @@ def test_unapproved_chapters_need_a_flag(
     assert versions(prepare()) == {"ch001": 1, "ch002": 1, "book-1": 1}
     assert "Skipping unapproved chapters: ch003" in capsys.readouterr().out
     release = prepare(include_drafts=True)
-    assert versions(release) == {"ch003": 1, "book-2": 1, "omnibus": 1}
+    assert versions(release) == {"ch003": 0, "book-2": 0, "omnibus": 0}
     assert release is not None and all(artifact.draft for artifact in release.artifacts)
+
+
+def test_approving_a_draft_releases_version_one(repo: pathlib.Path, prepare: Prepare) -> None:
+    (repo / "chapters/ch003/APPROVED").unlink()
+    commit(repo)
+    prepare(include_drafts=True)
+    assert prepare(include_drafts=True) is None
+    approve(repo, "ch003")
+    commit(repo)
+    assert versions(prepare()) == {"ch003": 1, "book-2": 1, "omnibus": 1}
+
+
+@pytest.mark.parametrize("approved", [True, False])
+def test_only_all_draft_releases_are_prereleases(
+    repo: pathlib.Path, prepare: Prepare, github: pathlib.Path, approved: bool
+) -> None:
+    if not approved:
+        for chapter in ("ch001", "ch002", "ch003"):
+            (repo / f"chapters/{chapter}/APPROVED").unlink()
+        commit(repo)
+    prepare(include_drafts=True)
+    git(repo, "push", "-q", "origin", "main")
+    publish_release.publish(repo)
+    assert ("--prerelease" in github.read_text()) is not approved
 
 
 def test_selecting_an_unchanged_chapter_is_an_error(prepare: Prepare) -> None:

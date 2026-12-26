@@ -154,16 +154,22 @@ def make_plan(
         heading = build_release.chapter_heading(state.chapter_id, chapter_index.get(state.chapter_id))
         return (heading, tuple((page.name, page.blob) for page in state.pages))
 
-    def next_version(artifact_id: str) -> int:
-        return latest[artifact_id][1].version + 1 if artifact_id in latest else 1
+    def next_version(artifact_id: str, draft: bool) -> int:
+        if artifact_id in latest:
+            return latest[artifact_id][1].version + 1
+        return 0 if draft else 1
 
-    def changed(artifact_id: str, new_fingerprint: str) -> bool:
-        return artifact_id not in latest or latest[artifact_id][1].fingerprint != new_fingerprint
+    def changed(artifact_id: str, new_fingerprint: str, draft: bool) -> bool:
+        if artifact_id not in latest:
+            return True
+        previous = latest[artifact_id][1]
+        newly_approved = previous.draft and not draft
+        return newly_approved or previous.fingerprint != new_fingerprint
 
     changes = {
         chapter_id: state
         for chapter_id, state in current.items()
-        if changed(chapter_id, fingerprint(chapter_parts(state)))
+        if changed(chapter_id, fingerprint(chapter_parts(state)), draft=not state.approved)
     }
     if unchanged := sorted(set(only) - changes.keys()):
         raise ReleaseError(f"No committed changes to release for: {', '.join(unchanged)}")
@@ -180,7 +186,7 @@ def make_plan(
         Planned(
             id=chapter_id,
             kind=release_manifest.Kind.CHAPTER,
-            version=next_version(chapter_id),
+            version=next_version(chapter_id, draft=not state.approved),
             fingerprint=fingerprint(chapter_parts(state)),
             draft=not state.approved,
             pages=state.pages,
@@ -209,14 +215,15 @@ def make_plan(
         if not included:
             continue
         volume_fingerprint = fingerprint(volume.title, cover, [chapter_parts(state) for state in included])
-        if changed(volume.slug, volume_fingerprint):
+        draft = not all(state.approved for state in included)
+        if changed(volume.slug, volume_fingerprint, draft):
             planned.append(
                 Planned(
                     id=volume.slug,
                     kind=release_manifest.Kind.OMNIBUS if is_omnibus else release_manifest.Kind.BOOK,
-                    version=next_version(volume.slug),
+                    version=next_version(volume.slug, draft),
                     fingerprint=volume_fingerprint,
-                    draft=not all(state.approved for state in included),
+                    draft=draft,
                     contents=tuple((state.chapter_id, versions[state.chapter_id]) for state in included),
                 )
             )
@@ -409,6 +416,7 @@ def publish(root: pathlib.Path) -> release_manifest.Release:
         release.title,
         "--notes",
         release_body(release),
+        *(("--prerelease",) if all(artifact.draft for artifact in release.artifacts) else ()),
     )
     try:
         run(root, "gh", "workflow", "run", PAGES_WORKFLOW, "--ref", "main")
