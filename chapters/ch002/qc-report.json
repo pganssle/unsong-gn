@@ -1,0 +1,255 @@
+{
+  "chapter": "ch002",
+  "page_count": 14,
+  "reviewer": "claude",
+  "review_round": 3,
+  "method": "Visual review of the finished pages, with enlarged crops, against the script, briefs, character cards, style guide and novel. Pages 1, 3, 5, 9, 10, 11 and 14 were checked closely in this round. The other seven were rechecked for continuity. Severities are judgements, not measured scores.",
+  "status": "needs_fix",
+  "blocking_open_issues": 1,
+  "severity_counts": {
+    "blocking": 0,
+    "high": 1,
+    "medium": 1,
+    "low": 8
+  },
+  "overall_notes": "All 14 pages are drawn, and the chapter reads clearly from start to finish. One page needs a redraw (14) and four need small edits (1, 2, 3 and 10). The page 1 fix is ready and needs no new image. Page size is still waiting for the user's decision.",
+  "page_verdicts": [
+    {
+      "page": 1,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 2,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 3,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 4,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 5,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 6,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 7,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 8,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 9,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 10,
+      "suggested_action": "letter"
+    },
+    {
+      "page": 11,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 12,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 13,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 14,
+      "suggested_action": "accept"
+    }
+  ],
+  "confirmed_ok": [
+    "The captions and balloons on pages 1, 3, 5, 9, 10, 11 and 14 match the page script. The only misspelled words are the calendar headings on page 1.",
+    "Page 3 has its cloud cathedral, and both clocks read about 7:38.",
+    "Page 5 shows a fine web of cracks, with no lightning.",
+    "Page 10 is no longer in capitals, 'tattooed' is spelled correctly, and the imagined balloons have no tails.",
+    "The Hebrew on the forehead in page 10 panel 4 follows ch006.txt:L54.",
+    "The Pig Latin punchline appears only on page 14.",
+    "The chorus on page 14 matches the script exactly, hyphens included.",
+    "The PDF has 14 pages. The CBZ holds the current 14 pages in the right order."
+  ],
+  "issues": [
+    {
+      "page": null,
+      "panel": null,
+      "issue_id": "chapter-page-size",
+      "severity": "high",
+      "category": "image_quality",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "Twelve pages are 832x1248, and pages 6 and 13 are 1024x1536. All are well below the 2048 px short edge in config/user-preferences.json, and their 2:3 shape doesn't match its A4 setting. The PDF and CBZ mix both sizes.",
+      "edit_instruction": "The user needs to choose screen or print, and 2:3 or A4. Then enlarge every page to one size and check the lettering.",
+      "status": "open"
+    },
+    {
+      "page": 14,
+      "panel": 1,
+      "issue_id": "p014-wrong-person-at-podium",
+      "severity": "high",
+      "category": "continuity",
+      "origin": "brief",
+      "suggested_action": "redraw",
+      "description": "Erica stands at the podium and Aaron sings in the crowd. Aaron is the choir director (page 11) and is conducting this same song from the podium at the end of page 13. The brief didn't say who was at the podium, so this is partly the brief's fault.",
+      "edit_instruction": "Archive the page, then redraw it from the corrected brief: Aaron conducts at the podium, with Erica, Ana and Pirindiel in the choir.",
+      "status": "fixed"
+    },
+    {
+      "page": 1,
+      "panel": 3,
+      "issue_id": "p001-calendar-headings",
+      "severity": "medium",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "The calendar still has seven columns, headed SMN MOU WEO WED THU FRI GAT. It should have six correctly spelled columns, with no Tuesday.",
+      "edit_instruction": "Apply the corrected calendar-fix render (only the calendar grid has changed). Archive the current page as page-001-v2.png, then copy the corrected one in. No new image is needed.",
+      "status": "fixed"
+    },
+    {
+      "page": 2,
+      "panel": 5,
+      "issue_id": "p002-sky-looks-like-lightning",
+      "severity": "medium",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "The cracks in the sky look like forked lightning. Pages 1, 5, 6 and 11 now show a fine web around a hole. The earlier review passed this page too easily.",
+      "edit_instruction": "Change only the sky in panel 5, using page 5 panel 3 as the reference. Keep everything else.",
+      "status": "fixed"
+    },
+    {
+      "page": 3,
+      "panel": 4,
+      "issue_id": "p003-daylight-in-evening-scene",
+      "severity": "medium",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "The windows show daylight, but this meeting runs straight into the 7:38 PM call, and pages 4 and 5 show the same meeting at night. The brief asked for dark windows.",
+      "edit_instruction": "Change only the glass in the panel 4 window and door to dark blue evening.",
+      "status": "fixed"
+    },
+    {
+      "page": 10,
+      "panel": null,
+      "issue_id": "p010-lettering-style",
+      "severity": "medium",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "This page is lettered in a rounded comic font. The other 13 pages use a plain humanist sans. The words are all correct.",
+      "edit_instruction": "Letter the page again to match page 7, keeping the art.",
+      "status": "open"
+    },
+    {
+      "page": 3,
+      "panel": 2,
+      "issue_id": "p003-panel-2-daylight",
+      "severity": "low",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "Panel 2 also shows daylight. It isn't tied to a time, so it can stay.",
+      "edit_instruction": "Optional: darken it along with panel 4.",
+      "status": "open"
+    },
+    {
+      "page": 6,
+      "panel": null,
+      "issue_id": "p006-heavier-look",
+      "severity": "low",
+      "category": "style",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "Darker and more heavily inked than its neighbours, with narrower margins and an italic date caption. In panel 2 the men lean forward as if climbing the stairs.",
+      "edit_instruction": "Fix these only if the page is redrawn for another reason.",
+      "status": "open"
+    },
+    {
+      "page": 9,
+      "panel": 5,
+      "issue_id": "p009-two-blonde-buns",
+      "severity": "low",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "Two women with blonde buns sit in the congregation, so it isn't clear which is Ana.",
+      "edit_instruction": "Optional: change one woman's hair.",
+      "status": "open"
+    },
+    {
+      "page": 10,
+      "panel": 1,
+      "issue_id": "p010-basement-lamps",
+      "severity": "low",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "Pages 10 and 12 have glass bowl lamps. The other basement pages have metal shades or bare bulbs.",
+      "edit_instruction": "Leave, unless the page is redrawn.",
+      "status": "open"
+    },
+    {
+      "page": 11,
+      "panel": 1,
+      "issue_id": "p011-balloon-tail",
+      "severity": "low",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "Aaron says 'We will now begin choir', but the tail points towards a man in the 1968 crowd.",
+      "edit_instruction": "Optional: point the tail off the left edge.",
+      "status": "open"
+    },
+    {
+      "page": 11,
+      "panel": 3,
+      "issue_id": "p011-un-officers",
+      "severity": "low",
+      "category": "accuracy",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "US flags stand behind a United Nations force, and the caption covers part of the front officers' faces on the right.",
+      "edit_instruction": "Optional: use UN flags and move the caption up.",
+      "status": "open"
+    },
+    {
+      "page": 13,
+      "panel": 4,
+      "issue_id": "p013-thought-dots",
+      "severity": "low",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "The dots from Ana's thought end near Aaron. The blue frame still shows that it's hers. Pirindiel's upside-down hymn sheet is hard to read as a joke.",
+      "edit_instruction": "Leave, unless the page is redrawn.",
+      "status": "open"
+    },
+    {
+      "page": 14,
+      "panel": 2,
+      "issue_id": "p014-inset-room",
+      "severity": "low",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "The inset has an office ceiling and a plain door, not the basement.",
+      "edit_instruction": "Covered by the corrected brief.",
+      "status": "open"
+    }
+  ],
+  "recheck_notes": "Second check: pages 1, 2, 3 and 14 are fixed. Page 10 still has lettering in a different style. It will be solved when the whole book is lettered again, so it needs no new image."
+}

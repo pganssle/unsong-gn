@@ -1,0 +1,2218 @@
+{
+  "chapter": "ch002",
+  "title": "Interlude א: The Cracks In The Sky + Chapter 2: Arise To Spiritual Strife",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch002/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "A full-bleed night exterior across the top, two uneven panels in the middle, and a wide bedroom panel at the foot.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme wide",
+          "angle": "low",
+          "transition": "chapter opening",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [],
+          "visual_description": "The White House at night, small beneath a vast sky split by glowing spiderweb cracks. One lit window.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "March 14, 1969. Washington, DC.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Richard Nixon was confused and upset.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L3-L6",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "exhausted",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Nixon at the Oval Office desk with his head in one hand, briefing folders stacked in front of him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He'd only been on the job six weeks, but he knew a president had to be ready for anything. “Anything” was supposed to mean economic downturns, or crime waves, or The Russians.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L7",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "insert montage",
+          "angle": "varied",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [],
+          "visual_description": "Montage in one frame: a capsule against cracking glass, clouds curling into shapes, and a desk calendar whose Tuesday column is simply missing.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Instead Apollo 8 had crashed into some kind of weird space glass, the sky was cracking open, the clouds were forming ominous patterns, and Tuesdays had stopped happening.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L8-L9",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "slightly high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "pajamas",
+              "expression": "appalled",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Nixon in pajamas sits on the edge of his bed, phone to his ear. On the nightstand, a wind-up clock and a newspaper headed FRIDAY.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Today was a Friday, and it had happened three times.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Everyone was very upset because it was Friday morning again and how was this happening?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L10-L11",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Two tight confrontation panels, one wide shouting panel, a thin strip of officials, then a tall quiet window panel.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "furious",
+              "position": "left"
+            },
+            {
+              "id": "helms",
+              "outfit": "grey_suit",
+              "expression": "unflappable",
+              "position": "right"
+            }
+          ],
+          "visual_description": "CIA director Helms stands before the desk, hands clasped, perfectly calm. Nixon leans across it at him.",
+          "dialogue": [
+            {
+              "speaker": "helms",
+              "type": "speech",
+              "text": "Mr. President, Roswell was a weather balloon. There was no cover-up. Our organization has no department dedicated to covering up inexplicable events.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L13-L16",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "shouting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Nixon red-faced, finger jabbing. Helms hasn't moved.",
+          "dialogue": [
+            {
+              "speaker": "char-006",
+              "type": "speech",
+              "text": "I'm the [expletive deleted] President, Helms! You don't have to lie to me! Get me your cover-up eggheads immediately!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L17",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "apoplectic",
+              "position": "left"
+            },
+            {
+              "id": "helms",
+              "outfit": "grey_suit",
+              "expression": "unflappable",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Helms at the door, still composed, as a folder flies past his ear.",
+          "dialogue": [
+            {
+              "speaker": "helms",
+              "type": "speech",
+              "text": "I'm sorry Mr. President, there's no such agency.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-006",
+              "type": "speech",
+              "text": "[expletive deleted] [expletive deleted]. Get the [expletive deleted] out of here!",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L18-L19",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "montage strip",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [],
+          "visual_description": "A strip of baffled officials: NASA engineers, a general, and a Bureau of Standards man holding a very accurate clock.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then he'd gone to NASA, the Department of Defense, and even the [expletive deleted] National Bureau of Standards, which was apparently in charge of timekeeping.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "None of them had been any more help than the [expletive deleted] CIA.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L20",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium from behind",
+          "angle": "low",
+          "transition": "moment-to-moment",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "brooding",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Nixon alone at the tall window, small, hands behind his back, lit by the glow of the cracks.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "It was those cracks in the sky. He was sure of it. Apollo 8 had hit something important.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L21-L22",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Two phone details on top, two conversations below, then a full-bleed cloudscape with the ringing phone cut into its lower right corner.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up insert",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [],
+          "visual_description": "The red telephone on the desk, glossy and important. Behind it, a clock reads 7:38.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "For the past three todays, at 7:38 PM sharp, a red phone on his desk had started ringing.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L25",
+          "critical_info_ids": [
+            "info-102"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "low insert",
+          "angle": "low",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [],
+          "visual_description": "Behind the desk: the red phone's cord ends in mid-air, plugged into nothing.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "It was a prop he kept on his desk to show reporters.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The red phone on his desk wasn't connected to a phone line.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L27-L29",
+          "critical_info_ids": [
+            "info-102"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "impatient",
+              "position": "left"
+            },
+            {
+              "id": "interpreter",
+              "outfit": "brown_suit",
+              "expression": "bewildered",
+              "position": "right"
+            }
+          ],
+          "visual_description": "A Russian interpreter with the receiver at arm's length, brow furrowed. Nixon hovers.",
+          "dialogue": [
+            {
+              "speaker": "interpreter",
+              "type": "speech",
+              "text": "This isn't Russian.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "interpreter",
+              "type": "speech",
+              "text": "This isn't related to any language I know.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "interpreter",
+              "type": "speech",
+              "text": "I don't think this is a real language.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The second today, he'd called an interpreter to the Oval Office.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L33",
+          "critical_info_ids": [
+            "info-102"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "scornful",
+              "position": "right"
+            },
+            {
+              "id": "char-007",
+              "outfit": "rumpled_government_suit",
+              "expression": "anxious",
+              "position": "left"
+            }
+          ],
+          "visual_description": "The Weather Bureau man, clutching a folder of photographs, faces a scornful Nixon.",
+          "dialogue": [
+            {
+              "speaker": "char-006",
+              "type": "speech",
+              "text": "I'm the [expletive deleted] President of the United States. Do you want me to [expletive deleted] tell you if it's a cold front or a warm front?",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The clouds were forming ominous patterns.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The man had clarified that he meant really ominous patterns.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L34-L37",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "extreme wide",
+          "angle": "low",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-009",
+          "setting_time": "March 14, 1969",
+          "characters": [],
+          "visual_description": "Full-width: a thunderhead over the Rockies grown into a gothic cathedral, with domes, minarets, flying buttresses, and faint gargoyles.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Some of the buttresses were starting to look like they might have gargoyles on them.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L37",
+          "critical_info_ids": [
+            "info-101"
+          ]
+        },
+        {
+          "panel": 6,
+          "shot": "extreme close-up",
+          "angle": "low",
+          "transition": "moment-to-moment",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [],
+          "visual_description": "Tight on the red phone, shaking in its cradle. Both men stare at it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "It was then, at 7:38 PM, that the red phone started ringing.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "RRRRRING",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch005.txt:L43-L45",
+          "critical_info_ids": [
+            "info-102"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "A full-bleed splash with two small insets stacked at lower right.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "splash",
+          "angle": "low wide",
+          "transition": "page-turn reveal",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "stunned",
+              "position": "bottom-center"
+            },
+            {
+              "id": "char-007",
+              "outfit": "rumpled_government_suit",
+              "expression": "bewildered",
+              "position": "bottom-left"
+            }
+          ],
+          "visual_description": "Nixon holds the red receiver away from his ear. Gold inscribed light pours from it and fills the Oval Office with turning letters from many alphabets. Uriel himself isn't shown.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "HELLO PRESIDENT NIXON. THIS IS THE ARCHANGEL URIEL. I APOLOGIZE FOR RECENT DISRUPTIONS. THE MACHINERY OF THE UNIVERSE HAS BEEN SEVERELY DAMAGED.",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM WORKING TO CONTAIN THE EFFECTS, BUT AT THIS POINT MY POWER IS LIMITED BECAUSE I AM STILL MOSTLY METAPHORICAL.",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "PLEASE INFORM EVERYONE THAT I REGRET THE INCONVENIENCE. AS COMPENSATION FOR YOUR TROUBLE, I HAVE GIVEN EVERY HUMAN THE ABILITY TO PLAY THE PIANO.",
+              "anchor": "middle-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L46-L47",
+          "critical_info_ids": [
+            "info-102",
+            "info-103"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "shouting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The light is gone. Nixon bellows into a dead toy.",
+          "dialogue": [
+            {
+              "speaker": "char-006",
+              "type": "speech",
+              "text": "Wait just a moment here. Wait just an [expletive deleted] moment!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "No response.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L48-L49",
+          "critical_info_ids": [
+            "info-102"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "over-the-shoulder",
+          "angle": "eye-level",
+          "transition": "subject-to-subject",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-007",
+              "outfit": "rumpled_government_suit",
+              "expression": "politely_horrified",
+              "position": "left"
+            },
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "shouting",
+              "position": "right"
+            }
+          ],
+          "visual_description": "From behind the Weather Bureau man: the President, red in the face, and a phone whose cord goes nowhere.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The head of the Weather Bureau stared at the president shouting into a toy red telephone.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L50",
+          "critical_info_ids": [
+            "info-102"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "A slim polite panel, a long silent corridor strip, and a full-bleed ballroom with a small last panel in its lower right corner.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-006",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "composed",
+              "position": "right"
+            },
+            {
+              "id": "char-007",
+              "outfit": "rumpled_government_suit",
+              "expression": "nervous",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Nixon straightens his tie. The Weather Bureau man nods too quickly.",
+          "dialogue": [
+            {
+              "speaker": "char-006",
+              "type": "speech",
+              "text": "Excuse me just a minute.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-007",
+              "type": "speech",
+              "text": "Of course.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L51-L52",
+          "critical_info_ids": [
+            "info-103"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "long shot",
+          "angle": "high",
+          "transition": "moment-to-moment",
+          "setting_id": "set-007",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "blank",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A silent strip: Nixon alone in the long White House corridor, cracked-sky light through each window.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L53",
+          "critical_info_ids": [
+            "info-103"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "high three-quarter",
+          "transition": "action-to-action",
+          "setting_id": "set-007",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "astonished",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The East Room at night: Nixon at Roosevelt's great Steinway, hands flying, eyes wide. Notation streams up through the windows toward the glowing cracks.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He sat down on the piano bench and performed a flawless rendition of Bach's Concerto I in D Minor.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L53-L54",
+          "critical_info_ids": [
+            "info-103"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-007",
+          "setting_time": "March 14, 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "dumbfounded",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close on Nixon's face over his own still hands.",
+          "dialogue": [
+            {
+              "speaker": "char-006",
+              "type": "speech",
+              "text": "[expletive deleted].",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch005.txt:L55",
+          "critical_info_ids": [
+            "info-103"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "A wide street view, a tall narrow staircase beside a low dramatic group shot, then a flat, wide punchline panel.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-010",
+          "setting_time": "May 10, 2017 night",
+          "characters": [],
+          "visual_description": "A big, slightly shabby San Jose house at nightfall, warm windows, bikes on the porch, faint cracks in the sky above the streetlights.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "May 10, 2017. San Jose.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "There's a big house with a hidden basement.",
+              "anchor": "middle-left"
+            },
+            {
+              "text": "We call it Ithaca.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L6-L8",
+          "critical_info_ids": [
+            "info-104"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium-wide",
+          "angle": "high looking down",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "keyed_up",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, glasses and backpack, joins a line of men in hoodies filing down a narrow basement stair.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "On Wednesday nights people from all over the Bay Area gather in the basement to hold the secret rites of a faith banned throughout the civilized world.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L8-L9",
+          "critical_info_ids": [
+            "info-104"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "low group shot",
+          "angle": "low",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [],
+          "visual_description": "Low angle, hard shadow: a row of hooded figures like a terrorist cell. One is holding a juice box.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "These were dangerous men. The enforcers of the Shrouded Constitution have cracked the mobs, cracked the cartels, but these men of the ratty t-shirts and faded jeans they have not cracked.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Fanatical, implacable, deadly.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L9",
+          "critical_info_ids": [
+            "info-104"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [],
+          "visual_description": "Same people, plain light: unfolding metal chairs, a snack table, someone looking for an outlet.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They were the Unitarian Universalist Church.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L10",
+          "critical_info_ids": [
+            "info-104"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Two busy panels on top, a dominant wide panel of Ana, then a doorway strip.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "slightly low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "sleeved_punk_jacket",
+              "expression": "delighted",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Erica at a makeshift podium: tall, dark-haired, with a crested hairstyle well past a mohawk. She breaks off from a man in a leather jacket and lights up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "ERICA LOWRY: our fearless leader, and editor of the Stevensite Standard",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L12-L14",
+          "critical_info_ids": [
+            "info-105"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "sleeved_punk_jacket",
+              "expression": "amused",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "suppressed_grin",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica and Aaron at the foot of the stairs. He's grinning about something he isn't saying.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Aaron! I was worried you wouldn't make it!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Stuff happened at work today. Also, the CalTrain was delayed in Palo Alto for like ten minutes, for kabbalistic reasons.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L15-L16",
+          "critical_info_ids": [
+            "info-105"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium full-figure",
+          "angle": "eye-level",
+          "transition": "subject-to-subject",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "sly_half_smile",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana across the room: short, pale blonde bun, pale blue eyes just lifting from a thick book, half a smile. The crowd blurs around her.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "ANA THURMOND",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Love of my life and partner in Biblical whale pun telepathy.",
+              "anchor": "middle-left"
+            },
+            {
+              "text": "She was reading a book and pretending to ignore everybody.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L18",
+          "critical_info_ids": [
+            "info-105"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-010",
+              "outfit": "jeans_and_jacket",
+              "expression": "smug",
+              "position": "right"
+            },
+            {
+              "id": "char-011",
+              "outfit": "casual",
+              "expression": "happy",
+              "position": "right"
+            },
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "deadpan",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Bill Dodd and Karen Happick come through the door arm in arm. Ana hasn't looked up from her page.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "telepathy",
+              "text": "[Oh no, they've finally started dating. God Most High help them both.]",
+              "anchor": "middle-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Bill Dodd and Karen Happick came through the door arm in arm.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L18",
+          "critical_info_ids": [
+            "info-105"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Erica fills the left side at full height, three reactions stack at right, and her close-up crosses the foot.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium-wide",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "sleeved_punk_jacket",
+              "expression": "commanding",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Erica grips the podium, basement bulbs behind her like a halo, the room gone quiet.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "verse",
+              "text": "Once to every man and nation comes the moment to decide, In the strife of Truth with Falsehood, for the good or evil side;",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "It was “The Present Crisis”, by James Russell Lowell, Unitarian poet of the 1850s.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L19-L25",
+          "critical_info_ids": [
+            "info-105"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide",
+          "angle": "over Erica's shoulder",
+          "transition": "subject-to-subject",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [],
+          "visual_description": "The congregation listening. In the back row someone sits a head taller than everyone else.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "verse",
+              "text": "I see around her throng Troops of beautiful, tall angels, to enshield her from all wrong.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L28-L32",
+          "critical_info_ids": [
+            "info-106"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "subject-to-subject",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-005",
+              "outfit": "plain_oversized_clothes_folded_wings",
+              "expression": "deer_in_headlights",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Pirindiel: beautiful, enormous, wings folded awkwardly under the pipes, frozen like a deer in headlights on a tiny folding chair.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "PIRINDIEL: the lone angel in the room",
+              "anchor": "top-left"
+            },
+            {
+              "text": "He had a kind of awkward deer-in-the-headlights look, as if he was worried somebody was going to ask him to enshield them from all wrong and he wasn't going to know what to do.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L33",
+          "critical_info_ids": [
+            "info-106"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "subject-to-subject",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "pained",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana's eyes over the top of her book. Behind Erica, a painted vision of a scaffold and a throne.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "verse",
+              "text": "Truth forever on the scaffold, Wrong forever on the throne.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Ana was the Augustine Distinguished Scholar in Theodicy at Stanford and she hated this stuff.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L36-L39",
+          "critical_info_ids": [
+            "info-105"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "sleeved_punk_jacket",
+              "expression": "fierce",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tight on Erica, eyes burning.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "verse",
+              "text": "They enslave their children's children who make compromise with sin.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L44-L45",
+          "critical_info_ids": [
+            "info-105"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "A wide room, two violent panels, the same wide room again, then Erica across the foot. The gutters are wider than usual.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-011",
+          "setting_time": "Early May 2017",
+          "characters": [],
+          "visual_description": "A Denver living room much like Ithaca's: a circle of chairs, people mid-song, porch light on.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Just five days ago, a cell of Unitarians much like our own had been meeting peacefully in a home in Denver, and someone had tipped off UNSONG, and the men in black had come for them.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L47",
+          "critical_info_ids": [
+            "info-107"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "low from inside",
+          "transition": "action-to-action",
+          "setting_id": "set-011",
+          "setting_time": "Early May 2017",
+          "characters": [
+            {
+              "id": "unsong-agents",
+              "outfit": "black_uniform",
+              "expression": "faceless",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The front door bursts inward in splinters. Black uniforms and flashlight beams behind it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Someone had spoken the Tempestuous Name.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "One of the congregants? Acting out of shock and self-defense when he saw the door shatter to splinters and a dozen men pointing guns at him?",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "KRAKK",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch006.txt:L47",
+          "critical_info_ids": [
+            "info-107"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "tilted",
+          "transition": "action-to-action",
+          "setting_id": "set-011",
+          "setting_time": "Early May 2017",
+          "characters": [],
+          "visual_description": "As Aaron imagines it, in looser line and muted colour: one man on his feet, mouth open. A storm of inscribed wind tears through the room, sheets of music flying, muzzle flashes in the dark.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He spoke the Tempestuous Name, and then the guns started shooting.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L47",
+          "critical_info_ids": [
+            "info-107"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide, same framing as panel 1",
+          "angle": "high",
+          "transition": "moment-to-moment",
+          "setting_id": "set-011",
+          "setting_time": "Early May 2017",
+          "characters": [],
+          "visual_description": "The same circle of chairs, overturned and empty. Hymn sheets settle on the carpet.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Two UNSONG agents and eleven Unitarians were dead.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L47",
+          "critical_info_ids": [
+            "info-107"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium-wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "sleeved_punk_jacket",
+              "expression": "grave",
+              "position": "center"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "alarmed",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica at the podium, no performance left in her face. The congregation is still.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "All I can say is that they knew what they were getting into. And so do we. We swore to spread the thousand thousand Names of God.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "So a few words about security from our choir director, Brother Aaron.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L49",
+          "critical_info_ids": [
+            "info-107"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "A shallow header, then two mirrored columns of two panels each, then one shared panel at the foot.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium-wide",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "false_confidence",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron strides to the front with enormous confidence. Only we can see his hands.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I was supposed to offer words on security. Me, the guy who had gotten a $70 fine earlier that day for using a Divine Name to wake me up because the coffee pot was empty.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L50-L51",
+          "critical_info_ids": [
+            "info-108"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "reassuring",
+              "position": "left"
+            }
+          ],
+          "visual_description": "LEFT. Aaron at the podium, calm and responsible.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "We are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L52",
+          "critical_info_ids": [
+            "info-108"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "bleakly_honest",
+              "position": "right"
+            }
+          ],
+          "visual_description": "RIGHT, mirrored. The same Aaron, slumped on the podium, talking honestly.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "imagined",
+              "text": "We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L53",
+          "critical_info_ids": [
+            "info-108"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium with diagram inset",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "lecturing",
+              "position": "left"
+            }
+          ],
+          "visual_description": "LEFT. A diagram unrolls beside Aaron: an agent's head in profile, Hebrew letters inked above the ear and more across the forehead.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear can track your location.",
+              "anchor": "middle-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L54",
+          "critical_info_ids": [
+            "info-108"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "sheepish",
+              "position": "right"
+            }
+          ],
+          "visual_description": "RIGHT, mirrored. Behind honest Aaron, a row of small disasters: smoke, a flooded kitchen, a singed eyebrow.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "imagined",
+              "text": "Here are some things I have done multiple times. Used Names I have no idea what they do. Used Names in ways that caused giant catastrophes.",
+              "anchor": "middle-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L57",
+          "critical_info_ids": [
+            "info-108"
+          ]
+        },
+        {
+          "panel": 6,
+          "shot": "medium two-shot of the doubled Aaron",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "earnest",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "withering",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The two Aarons side by side, same pose, one gentle and one withering.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "No Tempestuous Name, please. Better we all get a couple years in jail for criminal copyright infringement than die.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I said the same thing in my imagination, only more condescendingly.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L60-L61",
+          "critical_info_ids": [
+            "info-107",
+            "info-108"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "One continuous stained-glass column divided by lead lines into four tiers, with a plain panel of Aaron beneath it.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "decorative tier",
+          "angle": "flat, stained-glass",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "1968",
+          "characters": [],
+          "visual_description": "Top tier: the cracked sky pours light, and ordinary people reach up as letters fall into their hands.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "We will now begin choir.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Fifty years ago, Apollo 8 cracked the sky open and people started discovering the Names of God.",
+              "anchor": "middle-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L62-L63",
+          "critical_info_ids": [
+            "info-109"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "decorative tier",
+          "angle": "flat, stained-glass",
+          "transition": "moment-to-moment",
+          "setting_id": "set-012",
+          "setting_time": "Late 1970s",
+          "characters": [],
+          "visual_description": "Second tier: the same letters behind glass and velvet rope, tagged with prices. Tiny executives hold the keys.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A decade later, corporations started patenting them, demanding license fees for anyone who wanted to work miracles with them.",
+              "anchor": "middle-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L63",
+          "critical_info_ids": [
+            "info-109"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "decorative tier",
+          "angle": "flat, stained-glass",
+          "transition": "moment-to-moment",
+          "setting_id": "set-012",
+          "setting_time": "Late 1980s",
+          "characters": [],
+          "visual_description": "Third tier: a black seal, an aleph laid over the United Nations globe, with ranks of black uniforms beneath it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A decade after that they codified the whole system into international law and created UNSONG – the United Nations Subcommittee On Names of God – to enforce it.",
+              "anchor": "middle-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L63-L65",
+          "critical_info_ids": [
+            "info-109"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "decorative tier",
+          "angle": "flat, stained-glass",
+          "transition": "moment-to-moment",
+          "setting_id": "set-012",
+          "setting_time": "After Reverend Stevens",
+          "characters": [],
+          "visual_description": "Bottom tier: small groups singing by lantern light, in a forest and in a cellar.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "People started asking: why are we allowing this?",
+              "anchor": "middle-left"
+            },
+            {
+              "text": "There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L66-L70",
+          "critical_info_ids": [
+            "info-109"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "quietly_proud",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Small, plain panel: Aaron at a music stand, quietly pleased, a room of expectant faces.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I was Choir Director and a leading scientific authority. That felt good.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L71",
+          "critical_info_ids": [
+            "info-109"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Aaron beside a larger map across the top, two matching before-and-after strips, then a big stern close-up across the foot.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium-wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "showman",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, conspiratorial. The front row leans in.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Tonight, we're going to practice something very special. This is the Vanishing Name. It was discovered three weeks ago.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "OOOOH",
+              "anchor": "bottom-right"
+            }
+          ],
+          "source_span": "source/chapters/ch006.txt:L72-L74",
+          "critical_info_ids": [
+            "info-110"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "map graphic",
+          "angle": "top-down",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "April 2017",
+          "characters": [],
+          "visual_description": "A map of the Rust Belt. A tiny lab-coated figure pops out of Pittsburgh and into Akron, into an identical laboratory.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Speak the Name, and you disappear and reappear somewhere else within a few hundred miles.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "The Vanishing Name teleports you to a situation complementary to the one you were trying to get out of.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L76-L77",
+          "critical_info_ids": [
+            "info-110"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "twin wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-012",
+          "setting_time": "April 2017",
+          "characters": [],
+          "visual_description": "Mini-comic 1: a choir director in a San Antonio alley, three hooligans. Mini-comic 2: a flash, an Austin alley, three different hooligans in the same poses.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "The choir director of a Unitarian congregation in San Antonio got accosted by hooligans. So she spoke the Vanishing Name.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "It teleported her to the bad part of Austin, where another band of hooligans was looking for someone to accost.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L78-L80",
+          "critical_info_ids": [
+            "info-110"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "twin wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-012",
+          "setting_time": "April 2017",
+          "characters": [],
+          "visual_description": "Mini-comic 3: back in the first alley, the first three hooligans, faintly surprised. Mini-comic 4: pepper spray.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "She used the Name a second time, and ended up back in San Antonio with the first group of hooligans.",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "So she went secular and used her pepper spray.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "PSSSSHT",
+              "anchor": "bottom-center"
+            }
+          ],
+          "source_span": "source/chapters/ch006.txt:L80",
+          "critical_info_ids": [
+            "info-110"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "slightly low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "stern",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron leans over the music stand, suddenly strict. The congregation nods as one.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Unless you're in a situation where it is absolutely vital to your well-being and continued survival that you be accosted by a different band of hooligans than the ones who are currently accosting you,",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "this name should be considered UNSONG-bait and therefore verboten.",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Do you understand?",
+              "anchor": "middle-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The congregation understood.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L82-L85",
+          "critical_info_ids": [
+            "info-110"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout_intent": "A wide choir view, a strip of six alternating beats, a wide telepathy panel, then two closing panels side by side.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "from behind the choir",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "focused",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron raises both hands. Twenty people draw breath.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Let us learn the Vanishing Name.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The Names of God are long and apparently meaningless.",
+              "anchor": "top-right"
+            },
+            {
+              "text": "If you sing them to a melody, they'll stick with you longer.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L86-L88",
+          "critical_info_ids": [
+            "info-111"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "rapid alternating close-ups",
+          "angle": "varied",
+          "transition": "moment-to-moment",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "conducting",
+              "position": "left"
+            },
+            {
+              "id": "char-005",
+              "outfit": "plain_oversized_clothes_folded_wings",
+              "expression": "earnest",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Quick cuts between Aaron's cueing hand and the choir's open mouths. Pirindiel, silent, holds a hymn sheet upside down.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "song",
+              "text": "Asat!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "choir",
+              "type": "song",
+              "text": "ASAT!",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "song",
+              "text": "Zam!",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "choir",
+              "type": "song",
+              "text": "ZAM!",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "song",
+              "text": "Rus!",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "choir",
+              "type": "song",
+              "text": "RUS!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L89-L96",
+          "critical_info_ids": [
+            "info-111"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "subject-to-subject",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "innocent",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "rattled",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana, not singing, turns a page. Her thought-frame floats across the choir to Aaron, whose hand has stopped mid-beat.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "telepathy",
+              "text": "[You're going to finish this quickly, skip the food, and tell me how you'll become World Emperor soon, right?]",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[Shhhh! I'm trying to concentrate!]",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L97-L98",
+          "critical_info_ids": [
+            "info-111"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "twin close-up",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "triumphant",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "cornered",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Close on both faces, side by side in one ornate thought-frame.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "telepathy",
+              "text": "[The Gospel according to Fluke]",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[…um…Epistle to Philemonstro. Also, @#$% you.]",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L99-L100",
+          "critical_info_ids": [
+            "info-111"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "flustered",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, crimson, twenty singers waiting, then diving back in at full speed.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "song",
+              "text": "Asat-zam…sorry…where were we?…Asat-zam-rus-shan-sever-las-kyon-dal-athen-try-kophu-li-mar-tan-day!",
+              "anchor": "center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L101",
+          "critical_info_ids": [
+            "info-111"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout_intent": "A full-bleed splash with one small plain inset at lower right.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "splash",
+          "angle": "high wide",
+          "transition": "page-turn reveal",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "rapt",
+              "position": "center"
+            },
+            {
+              "id": "char-004",
+              "outfit": "sleeved_punk_jacket",
+              "expression": "joyful",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "watching_fondly",
+              "position": "right"
+            },
+            {
+              "id": "char-005",
+              "outfit": "plain_oversized_clothes_folded_wings",
+              "expression": "moved",
+              "position": "back"
+            }
+          ],
+          "visual_description": "Full-bleed: the whole basement in song. Golden ornate lettering winds between the pipes and around Pirindiel's wings. For a moment the room is a cathedral.",
+          "dialogue": [
+            {
+              "speaker": "choir",
+              "type": "song",
+              "text": "ASAT-ZAM-RUS-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN-DAY!",
+              "anchor": "top-center"
+            }
+          ],
+          "captions": [
+            {
+              "text": "This was not the Vanishing Name.",
+              "anchor": "middle-left"
+            },
+            {
+              "text": "In order to communicate a name without activating it, you needed to sing something that was almost, but not quite, the real Name.",
+              "anchor": "lower-middle-left"
+            },
+            {
+              "text": "There was already one such transformation well-known to every red-blooded American.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L102-L105",
+          "critical_info_ids": [
+            "info-111",
+            "info-112"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "solemn",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Small plain panel: Aaron, utterly solemn, turning a page of sheet music.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And that was why every Wednesday night the choir of the Unitarian Church would meet in secret and sing the hidden transcendent Names of God in Pig Latin.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L106-L107",
+          "critical_info_ids": [
+            "info-112"
+          ]
+        }
+      ]
+    }
+  ]
+}
