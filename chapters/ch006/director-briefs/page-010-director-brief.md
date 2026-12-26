@@ -35,8 +35,8 @@ Portrait 2:3 comic page with warm flashback margins. Four escalating panels, wit
 - Panel 2 looks northwest from the south side: Ana on the left, Aaron on the right.
 - Panel 3 looks west from the east end, from the corner nearest Bill: Pirindiel on the left, Ana in the middle, Aaron on the right. Eli stays low at the left, below the wings, and must not be hidden behind Pirindiel.
 - Panel 4 looks north over Eli's shoulder, so Eli stays out of the picture. Pirindiel has stepped out from the table at the left. Ana on the left, Aaron in the middle, Ally on the right. Erica calls from the kitchen, beyond the right border.
-- The 3D views `visual-bible/tests/ch006-interiors/dining-14/p10-1.png`, `visual-bible/tests/ch006-interiors/dining-14-shirts/p10-2.png`, `visual-bible/tests/ch006-interiors/dining-13/p10-3.png` and `visual-bible/tests/ch006-interiors/dining-13/p10-4.png` are only for checking who is beside whom. Do not copy their cameras, and do not add wall or ceiling to show the room.
-- Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png` and `chapters/ch006/finished-pages/page-001.png`. For framing and energy, match `visual-bible/tests/ch006-page-003-style-test/test-2.png`.
+- The 3D views `visual-bible/staging/ch006-interiors/dining-14/p10-1.png`, `visual-bible/staging/ch006-interiors/dining-14-shirts/p10-2.png`, `visual-bible/staging/ch006-interiors/dining-13/p10-3.png` and `visual-bible/staging/ch006-interiors/dining-13/p10-4.png` are only for checking who is beside whom. Do not copy their cameras, and do not add wall or ceiling to show the room.
+- Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png` and `chapters/ch006/finished-pages/page-001.png`. For framing and energy, match `visual-bible/framing/ch006-page-003-people-first.png`.
 - Show an empty chair only where its owner has just stood up. Any plate that shows has pasta on it.
 - Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`. Erica's shirt is plain and dark. Ally's T-shirt is cream.
 

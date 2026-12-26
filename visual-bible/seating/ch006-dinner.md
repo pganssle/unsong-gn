@@ -1,6 +1,6 @@
 # Seating chart: the Chapter 6 dinner (pages 2-11)
 
-**Status: the user is happy with the seating (2026-12-25), and left the rest to Claude and Gemini.** Both agreed on the 3D views in `dining-13` the same day, so it is ready for final art.
+**Status: the project owner is happy with the seating (2026-12-25) and has left the rest of the staging to the two reviewers.** Use the 3D views for where things are, not for framing: the people come first (see `docs/review-checklist.md`). The suggested views below are only a starting point.
 
 ## The table
 One long rectangular wooden table with eight chairs: three on each long side and one at each end. Nobody else is in the room. The table, chairs and people never change between pages.
@@ -30,13 +30,13 @@ One long rectangular wooden table with eight chairs: three on each long side and
 | South 3 | Zoe | 0.86, -0.83 | north | Opposite Bill. |
 | East end | Erica | 1.68, 0 | west | Nearest the kitchen. Her chair is empty whenever she is cooking or in the doorway. |
 
-Coordinates match `visual-bible/tests/ch006-dinner-blocking/dinner.py`: +y is north, and the origin is the middle of the table.
+`visual-bible/staging/ch006-interiors/entry.py` reads this table, so keep its columns and number format. +y is north, and the origin is the middle of the table.
 
 ## The walls
 Both come from the novel (Chapter 10, lines 79 and 80), and I left them out of the first version:
 - **North wall:** a cloth banner with a large Hebrew yud in the middle, and a bookshelf at the east end, near the kitchen. One framed picture at the west end.
 - **South wall:** two windows.
-- **East wall:** the kitchen doorway. **West wall:** the front door and stairs. The stairs have a railing on both sides and turn at a landing up to an inside hallway, clear of the window. The narrowest gap behind Ana's chair is 62 cm. This is the 2026-12-26 version, in `visual-bible/tests/ch006-interiors/entry-05/`. It replaces `dining-13` for page 3 only, until the user has seen the page 3 style test.
+- **East wall:** the kitchen doorway. **West wall:** the front door and stairs. The stairs have a railing on both sides and turn at a landing up to an inside hallway, clear of the window. The narrowest gap behind Ana's chair is 62 cm. This is the 2026-12-26 version, in `visual-bible/staging/ch006-interiors/entry-05/`. It replaces the older staircase in `dining-13` and `dining-14` on every page. The seats and table are the same in all of them.
 
 ## Who is there when
 - **p2:** Aaron, Ally, Bill and Eli are seated. Erica is at the kitchen doorway. Zoe arrives. Ana's and Pirindiel's chairs are empty.

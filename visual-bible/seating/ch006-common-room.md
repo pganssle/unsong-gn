@@ -1,6 +1,6 @@
 # Floor plan: the Ithaca common room (Chapter 6, pages 12 and 13)
 
-**Status: agreed by Claude and Gemini (2026-12-25). Ready for final art.** The user left staging to the two of them (2026-12-25).
+**Status: room layout and seats agreed by both reviewers (2026-12-25).** The project owner has left staging to them. Use the 3D views for where things are, not for framing: the people come first (see `docs/review-checklist.md`). The camera notes below are suggestions.
 
 It follows the current page 12, panel 1, so that panel can probably stay. See `ch006-kitchen.md` for how the rooms connect.
 

@@ -36,10 +36,10 @@ Portrait 2:3 comic page with warm flashback margins. Four balanced ensemble pane
 - Panel 1: Bill is at the far end of the north side, so Ana looks along the table.
 - Panel 2: Aaron on the left, Ally on the right, one shared book.
 - Panel 3: high, from the southeast corner. The table runs on a diagonal, with Zoe and Erica in the foreground.
-- Panel 1 3D view: `visual-bible/tests/ch006-interiors/dining-13/p05-1.png`
-- Panel 2 3D view: `visual-bible/tests/ch006-interiors/dining-13/p05-2.png`
-- Panel 3 3D view: `visual-bible/tests/ch006-interiors/dining-13/p05-3.png`
-- Panel 4 3D view: `visual-bible/tests/ch006-interiors/dining-13/p05-4.png`
+- Panel 1 3D view: `visual-bible/staging/ch006-interiors/dining-13/p05-1.png`
+- Panel 2 3D view: `visual-bible/staging/ch006-interiors/dining-13/p05-2.png`
+- Panel 3 3D view: `visual-bible/staging/ch006-interiors/dining-13/p05-3.png`
+- Panel 4 3D view: `visual-bible/staging/ch006-interiors/dining-13/p05-4.png`
 - Follow the 3D views for the room, furniture, positions and camera, even where another note differs. Faces, hands, clothes and props come from the brief and the character cards.
 - Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`.
 

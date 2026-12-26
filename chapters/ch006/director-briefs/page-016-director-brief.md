@@ -28,10 +28,10 @@ Portrait 2:3 comic page. Two brisk kitchen panels across top (Panel 1 top-left 5
 
 ## Staging (overrides any conflicting placement in this brief)
 - Follow the floor plan in `visual-bible/seating/ch006-kitchen.md` and `visual-bible/seating/ch006-back-yard.md`.
-- Panel 1 3D view: `visual-bible/tests/ch006-interiors/kitchen-04-exit/p16-1.png`
-- Panel 2 3D view: `visual-bible/tests/ch006-interiors/kitchen-04-exit/p16-2.png`
-- Panel 3 3D view: `visual-bible/tests/ch006-interiors/yard-03/p16-3.png`
-- Panel 4 3D view: `visual-bible/tests/ch006-interiors/yard-03/p16-4.png`
+- Panel 1 3D view: `visual-bible/staging/ch006-interiors/kitchen-04-exit/p16-1.png`
+- Panel 2 3D view: `visual-bible/staging/ch006-interiors/kitchen-04-exit/p16-2.png`
+- Panel 3 3D view: `visual-bible/staging/ch006-interiors/yard-03/p16-3.png`
+- Panel 4 3D view: `visual-bible/staging/ch006-interiors/yard-03/p16-4.png`
 - Follow the 3D views for the room, furniture, positions and camera, even where another note differs. Faces, hands, clothes and props come from the brief and the character cards.
 
 ## Text directives

@@ -29,8 +29,8 @@ Portrait 2:3 comic page. Tight forceful close-up of Ana across top (28% height),
 - Eight chairs, eight people, nobody else. North side from the left: Aaron, Ally, Bill. South side from the left: Pirindiel, Eli, Zoe.
 - Panel 1: low, from beside Eli. Ana leans over the west end.
 - Panel 3: over Zoe's shoulder, looking northwest. Ana and Aaron face each other across the corner. Everyone laughs except Ana. Pirindiel laughs a little late and unsure. Aaron has a small wry smile.
-- Panel 1 3D view: `visual-bible/tests/ch006-interiors/dining-13/p08-1.png`
-- Panel 3 3D view: `visual-bible/tests/ch006-interiors/dining-13/p08-3.png`
+- Panel 1 3D view: `visual-bible/staging/ch006-interiors/dining-13/p08-1.png`
+- Panel 3 3D view: `visual-bible/staging/ch006-interiors/dining-13/p08-3.png`
 - Follow the 3D views for the room, furniture, positions and camera, even where another note differs. Faces, hands, clothes and props come from the brief and the character cards.
 - Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`.
 

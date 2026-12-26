@@ -28,8 +28,8 @@ Portrait 2:3 comic page with warm flashback margins. Tall doorway panel of winge
 
 ## Staging (overrides any conflicting placement in this brief)
 - The people are the subject of every panel. The room only needs to be recognizable.
-- Framing and acting: follow `chapters/ch006/archive/pre-3d-finished/page-003.png`, with the changes in the panel directives.
-- Room facts only: `visual-bible/tests/ch006-interiors/entry-05/` shows where the front door, stairs, landing, window, picture and banner are. Do not copy its cameras, and do not add wall or ceiling to show the room.
+- Framing and acting: follow `visual-bible/framing/ch006-page-003-original.png`, with the changes in the panel directives.
+- Room facts only: `visual-bible/staging/ch006-interiors/entry-05/` shows where the front door, stairs, landing, window, picture and banner are. Do not copy its cameras, and do not add wall or ceiling to show the room.
 - The front door is to the right of the stairs, seen from inside the room. The stairs have a wooden railing on both sides.
 - It is night. The window and the view outside are dark blue. The light comes from lamps and candles.
 - Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png` and `chapters/ch006/finished-pages/page-001.png`: worn plaster, visible wood grain, directional light, muted color, fine ink lines and adult faces.

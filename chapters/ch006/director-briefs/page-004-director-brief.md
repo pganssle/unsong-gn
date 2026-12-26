@@ -30,9 +30,9 @@ Portrait 2:3 comic page. Two grounded table panels across the top (Panel 1 top-l
 - Eight chairs, eight people, nobody else. North side from the left: Aaron, Ally, Bill. South side from the left: Pirindiel, Eli, Zoe.
 - Panel 1: over Zoe's shoulder, looking northwest. Ana is at the head, with Aaron and Ally sharing one book. Erica is at the stove, so that chair is empty.
 - Panel 3: Ana is still at the west end of the same table.
-- Panel 1 3D view: `visual-bible/tests/ch006-interiors/dining-13/p04-1.png`
-- Panel 2 3D view: `visual-bible/tests/ch006-interiors/dining-13/p04-2.png`
-- Panel 3 3D view: `visual-bible/tests/ch006-interiors/dining-13/p04-3.png`
+- Panel 1 3D view: `visual-bible/staging/ch006-interiors/dining-13/p04-1.png`
+- Panel 2 3D view: `visual-bible/staging/ch006-interiors/dining-13/p04-2.png`
+- Panel 3 3D view: `visual-bible/staging/ch006-interiors/dining-13/p04-3.png`
 - Follow the 3D views for the room, furniture, positions and camera, even where another note differs. Faces, hands, clothes and props come from the brief and the character cards.
 - Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`.
 
