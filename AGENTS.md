@@ -1,37 +1,43 @@
-# Antigravity Adapter for `novel-to-comic`
+# Workspace workflow and agent guidelines
 
-This workspace uses the `novel-to-comic` skill installed at `.agents/skills/codex-novel-to-comic-studio/`. Follow that skill's workflow and quality gates with the Antigravity-specific overrides below (leaving the cloned skill repo unmodified so it can be updated cleanly via `git pull`).
+This workspace adapts *Unsong* (by Scott Alexander) into a private, non-commercial graphic novel using the `novel-to-comic` workflow from `github.com/lhfer/codex-novel-to-comic-studio` at commit `7c64ef9`, installed locally under `.agents/skills/codex-novel-to-comic-studio/`.
 
-## 1. Paths: Skill vs. Project Workspace
+Read `STATUS.md` first at the start of a session to see where each chapter stands, what is finalized, and what is queued next.
 
-- **Skill scripts & role contracts** live under `.agents/skills/codex-novel-to-comic-studio/`:
-  - Run validators and utilities via `python3 .agents/skills/codex-novel-to-comic-studio/TOOLS/<script>.py ...` (passing `.` or workspace-relative paths for project files).
-  - Read role guides from `.agents/skills/codex-novel-to-comic-studio/SKILLS/*/SKILL.md`.
-- **Project state and outputs** live at the **workspace root** (not inside `.agents/skills/`):
-  - `config/user-preferences.json`
-  - `rights/PROJECT_RIGHTS.md`
-  - `source/`
-  - `story-bible/`
-  - `visual-bible/`
-  - `comic-plan.json` / `comic-plan.md`
-  - `chapters/`
-  - `output/`
-  - `logs/`
+## Paths: skill vs. workspace
 
-## 2. Image Generation (`image2` → `image-generator` Subagent)
+The upstream skill scripts and role guides live under `.agents/skills/codex-novel-to-comic-studio/`. Run validators with `python3 .agents/skills/codex-novel-to-comic-studio/TOOLS/<script>.py ...` using workspace-relative paths, and leave the cloned skill repo unmodified so it stays easy to update.
 
-- Whenever the skill or role guides refer to `image2` or `codex_image2`, use Antigravity's built-in **`image-generator` subagent** (`invoke_subagent` with `TypeName: "image-generator"`).
-- Pass all locked reference image paths (style previews, character reference cards, setting/prop cards) and the exact target output path in the subagent prompt.
-- **Parallel page generation**: Keep story, script, storyboard, and director-brief gates serial. Once `check_director_briefs.py` passes for a chapter, fan out `image-generator` subagents in parallel across disjoint pages, each owning only its assigned `chapters/chNN/finished-pages/page-NNN.png`.
-- **Validator compatibility**: Keep the literal `Image2 prompt` heading in `page-NNN-director-brief.md` files so `.agents/skills/codex-novel-to-comic-studio/TOOLS/check_director_briefs.py` passes unmodified.
+Project state and outputs live at the workspace root:
 
-## 3. Language & Preferences
+- `STATUS.md` (live chapter-by-chapter state and open queue)
+- `config/user-preferences.json`
+- `rights/PROJECT_RIGHTS.md`
+- `story-bible/`, `comic-plan.json`, `comic-plan.md`, `plans/`
+- `visual-bible/` (`style.md`, `covers/`, `seating/`, `staging/`, `characters/`, `settings/`, `reference-cards/`, `typography/`)
+- `chapters/chNNN/` (`chapter-plan.md`, `script.md`, `storyboard.json`, `director-briefs/`, `clean-art/`, `finished-pages/`)
+- `scripts/build_release.py` and `Makefile`
+- `output/` (gitignored release builds)
 
-- Always follow `config/user-preferences.json` for `project.target_language`, `comic.reading_direction`, `visuals.style_family`, and `visuals.color_mode`.
-- Ignore the stray "exact Chinese dialogue/captions/SFX" note in the upstream `SKILL.md` unless `project.target_language` is explicitly set to Chinese.
+## Splitting work by capability
 
-## 4. Never Delete Old Renders (Archive Rule)
+One person or agent can run the entire workflow sequentially, or you can split it by capability depending on the machine and tools available:
 
-- Whenever a character/setting reference card or finished comic page is redrawn or replaced, **never delete or overwrite it without archiving first**.
-- Archive superseded reference cards to `visual-bible/archive/reference-cards/` and superseded chapter pages to `chapters/chNN/archive/` before writing the new version.
+- Writing and storyboarding: draft chapter plans, scripts (show-don't-tell, <= 80 caption words per page), storyboards, and director briefs. Keep story, script, storyboard, and director-brief checks serial.
+- 3D staging (Blender): build reusable 3D rooms and adult-proportioned (`~6.7` heads excluding hair) camera views in `visual-bible/staging/` for recurring interiors and ensemble scenes.
+- Illustration: generate wordless `2048 × 3072` clean art into `chapters/chNNN/clean-art/page-NNN.png`, anchored directly to the original style benchmark pages rather than chaining newly generated pages as style refs. Parallel page generation is safe once director briefs pass `check_director_briefs.py` and each worker owns a disjoint page. Keep the literal `Image2 prompt` heading in `page-NNN-director-brief.md` because `check_director_briefs.py` expects it verbatim.
+- Programmatic lettering and independent review: measure text fit with `visual-bible/typography/lettering/plan_page.py`, render final lettered pages into `chapters/chNNN/finished-pages/page-NNN.png` via `letter_page.py`, and check them against `docs/review-checklist.md`. Assign one owner per page so concurrent lettering runs do not overwrite each other.
 
+## Review gates and approvals
+
+- Scripts: do not block on human review unless explicitly asked (check `STATUS.md` for any open hold on new chapters); run an internal canon and pacing check at <= 80 caption words per page and show-don't-tell before moving on.
+- 3D staging: staging can move to illustration once two independent checks, or one thorough self-check against the floor plan and camera tightness, agree on geometry and clearance.
+- Finished pages and chapters: the human project owner approves finished pages and chapters. `chapters/chNNN/APPROVED` is created only by the user.
+
+## Archiving old renders
+
+Whenever a character or setting reference card, clean-art page, layout, or finished comic page is redrawn or replaced, archive the old version first instead of deleting or overwriting it. Move superseded reference cards to `visual-bible/archive/reference-cards/` and superseded chapter files to `chapters/chNNN/archive/` before writing the new file.
+
+## Language, paths, and hygiene
+
+Follow `config/user-preferences.json` for `target_language`, `reading_direction`, `page_size_px` (`2048 × 3072`), and `forbid_text_in_finished_pages: true`. Never commit absolute paths or absolute symlinks, and verify with `make check`.

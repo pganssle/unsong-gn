@@ -1,12 +1,16 @@
 {
   "project": {
     "mode": "private_experiment",
-    "rights_status": "user_uploaded_source_for_private_testing",
+    "rights_status": "unofficial_private_noncommercial_derivative_of_unsong_by_scott_alexander",
     "target_language": "en",
     "target_format": "graphic_novel_page",
     "automation_level": 3,
-    "chapter_scope": "single_chapter_pilot",
-    "human_review": true
+    "chapter_scope": "full_series",
+    "human_review": {
+      "scripts": false,
+      "staging_peer_agreement": true,
+      "finished_pages_and_chapters": true
+    }
   },
   "input": {
     "supported_formats": [
@@ -15,8 +19,8 @@
     ]
   },
   "visuals": {
-    "style_family": "Monstress-first composition × bright Blacksad watercolor palette",
-    "style_notes": "Monstress-first cinematic camera angles, full-bleed anchor panels, refined character faces, and ornate filigree reserved for magic/celestial geometry/telepathy thought frames; painted in bright colorful Blacksad European watercolor with contemporary modern clothing and warm parchment narration boxes",
+    "style_family": "Monstress-first composition × muted earthy Blacksad European watercolor",
+    "style_notes": "People-first graphic novel framing anchored directly to chapters/ch002/finished-pages/page-008.png, chapters/ch005/finished-pages/page-006.png, and chapters/ch006/finished-pages/page-001.png. Refined semi-realistic adult faces (~6.7 heads tall excluding hair), aged textured plaster and wood grain, contemporary clothing (Erica wears a plain dark shirt under her studded jacket), and subtle 3D scene blocking used as a quiet continuity guardrail rather than an architectural showcase.",
     "color_mode": "color",
     "content_rating": "teen"
   },
@@ -24,10 +28,10 @@
     "compression_mode": "standard",
     "page_count_policy": "story_first_variable",
     "target_pages": 200,
-    "trim_size": "A4",
+    "trim_size": "screen_2x3",
     "page_size_px": {
-      "width": 2480,
-      "height": 3508
+      "width": 2048,
+      "height": 3072
     },
     "minimum_short_edge_px": 2048,
     "reading_direction": "left-to-right",
@@ -36,21 +40,22 @@
   "approvals": {
     "visual_bible_required": true,
     "first_chapter_required": true,
-    "after_first_chapter": "chapter",
+    "after_first_chapter": "finished_chapter",
     "notify_via": "chat"
   },
   "image_generation": {
     "mode": "half_manual",
-    "tool": "antigravity_image_generator",
     "require_reference_images": true,
-    "finished_page_text": "image2_embedded",
-    "forbid_text_in_finished_pages": false,
+    "finished_page_text": "programmatic_lettering",
+    "forbid_text_in_finished_pages": true,
     "fallback_page_art_forbids_text": true,
     "thumbnail_pass": true
   },
   "outputs": {
     "pdf": true,
     "cbz": true,
+    "epub": true,
+    "spoiler_free_default": true,
     "web_reader": false,
     "print_ready": false
   }

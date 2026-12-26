@@ -1,0 +1,53 @@
+# Reviewing a page
+
+Check each page in this order. Look at it both at full size and scaled down, and zoom in on faces, hands, and props.
+
+## 1. Story and acting
+
+- The people are the subject of every panel, and the room only needs to be recognizable. A page that shows off its room has failed even if the room is accurate.
+- Show the whole room about once per scene. Frame dialogue, comedy, and emotional beats close on faces, gestures, and important props, letting the background stay cropped or drop into a plain wash.
+- Nothing in the foreground should block a character's entrance or main action.
+- Expressions have to match the dialogue. Read the storyboard line, then look at the face.
+- Compare the page against every earlier version of it, because an older draft may have had stronger framing worth keeping.
+- Do not line people up along one side of a table facing the reader.
+
+## 2. Style
+
+Put the page beside the three benchmark pages that set the look of the book:
+
+- `chapters/ch002/finished-pages/page-008.png`
+- `chapters/ch005/finished-pages/page-006.png`
+- `chapters/ch006/finished-pages/page-001.png`
+
+Look for worn plaster, visible wood grain, light with a clear direction, muted color, fine ink lines, and adult faces. Never use a 3D view, or a page painted from one, as a style reference; always go back to the three pages above, because copying from page to page makes the style drift.
+
+## 3. People
+
+- Check each person against their reference card: hair length, clothes, shoes, glasses, and facial hair.
+- Adults are about `6.7` heads tall excluding hair. Seated adults need a full-length torso or they read as children.
+- Count hands and fingers, and verify who is holding what.
+
+## 4. Place
+
+- Compare the page with the floor plan in `visual-bible/seating/` for seats, doors, windows, stairs, appliances, and props.
+- 3D views show where things are, how big they are, and who sits next to whom; they do not set the style or the framing.
+- Compare panels with each other so fixtures and furniture do not shift between shots.
+- Check the time of day in every window.
+- Scan for stray writing on appliances or clothes, and verify every Hebrew letter.
+
+## 5. Words
+
+- Follow show-don't-tell and cut captions that repeat what the picture already shows. Keep to about 80 caption words per page in fresh wording rather than long runs copied from the novel.
+- Copy quotations from real people verbatim.
+- Balloons must read in spoken order: top to bottom, then left to right.
+- End each tail beside the speaker's mouth on the side the face is turned toward. If a balloon sits straight above a head, stop just short of the hair.
+- Balloons must not cover faces, hands, or important props.
+- Check the rest of the lettering rules in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`.
+
+## 6. Files
+
+- Plan the lettering before the art is painted so the page has quiet space for it.
+- New art is `2048 × 3072` pixels, has no lettering, and goes in `chapters/chNNN/clean-art/`. Lettered pages go in `finished-pages/`.
+- Archive the old file before replacing it; never delete an older version.
+- Each lettered page has one layout file at `visual-bible/typography/lettering/layouts/chNNN-pNNN.json`, which has to be redone whenever the art changes.
+- Give each file one owner at a time so concurrent edits do not overwrite each other.
