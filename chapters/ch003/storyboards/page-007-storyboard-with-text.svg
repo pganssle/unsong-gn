@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="3072" viewBox="0 0 2048 3072">
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#8FA4B5"/>
+    <stop offset="100%" stop-color="#C8D4DB"/>
+  </linearGradient>
+  <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4A727A"/>
+    <stop offset="100%" stop-color="#2D4F59"/>
+  </linearGradient>
+  <clipPath id="clipP1"><rect x="109" y="112" width="1830" height="710"/></clipPath>
+  <clipPath id="clipP2"><rect x="0" y="858" width="2048" height="340"/></clipPath>
+  <clipPath id="clipP3"><rect x="109" y="1234" width="690" height="920"/></clipPath>
+  <clipPath id="clipP4"><rect x="835" y="1234" width="1104" height="920"/></clipPath>
+  <clipPath id="clipP5"><rect x="109" y="2190" width="1830" height="770"/></clipPath>
+</defs>
+<rect width="2048" height="3072" fill="#F6F1E6"/>
+<g clip-path="url(#clipP1)">
+  <rect x="109" y="112" width="1830" height="710" fill="url(#sky)"/>
+  <rect x="109" y="580" width="1830" height="250" fill="url(#sea)"/>
+<g transform="translate(1330,210) scale(1.250)">
+  <path d="M-45,110 C-210,-40 -310,60 -280,380 C-210,330 -120,300 -55,260 Z" fill="#D4AF5A" stroke="#4D3914" stroke-width="5"/>
+  <path d="M45,110 C210,-40 310,60 280,380 C210,330 120,300 55,260 Z" fill="#D4AF5A" stroke="#4D3914" stroke-width="5"/>
+  <path d="M-95,120 L-135,430 L135,430 L95,120 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="5"/>
+  <rect x="-108" y="335" width="216" height="44" fill="#D4AF5A" stroke="#4D3914" stroke-width="4"/>
+  <circle cx="0" cy="357" r="28" fill="#E6C775" stroke="#4D3914" stroke-width="4"/>
+  <ellipse cx="0" cy="60" rx="76" ry="86" fill="#E6E2DA" stroke="#3A342B" stroke-width="4.5"/>
+  <ellipse cx="0" cy="65" rx="52" ry="66" fill="#F2EFEA" stroke="#3A342B" stroke-width="4.5"/>
+  <path d="M-54,32 Q0,8 54,32" fill="none" stroke="#C79F3D" stroke-width="8"/>
+  <ellipse cx="-20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <ellipse cx="20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <path d="M-95,155 L-240,255 L-220,295 L-85,220 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="4.5"/>
+</g>
+<g transform="translate(960,505) scale(1.250)">
+  <path d="M-125,18 Q0,52 125,18 Q95,-10 -95,-10 Z" fill="#3B8D99" stroke="#1E3F47" stroke-width="4.5"/>
+  <rect x="-28" y="-58" width="56" height="58" rx="10" fill="#E67A35" stroke="#3D200E" stroke-width="4"/>
+  <circle cx="0" cy="-84" r="24" fill="#D9A882" stroke="#2D1E14" stroke-width="4"/>
+  <path d="M-24,-88 Q0,-116 24,-88" fill="#1F1916"/>
+  <line x1="-95" y1="25" x2="95" y2="-45" stroke="#D9A83B" stroke-width="7"/>
+</g>
+</g>
+<rect x="109" y="112" width="1830" height="710" fill="none" stroke="#181614" stroke-width="6"/>
+<g clip-path="url(#clipP2)">
+  <rect x="0" y="858" width="2048" height="340" fill="url(#sky)"/>
+  <rect x="0" y="1095" width="2048" height="120" fill="url(#sea)"/>
+<g transform="translate(1420,895) scale(0.620)">
+  <path d="M-45,110 C-210,-40 -310,60 -280,380 C-210,330 -120,300 -55,260 Z" fill="#D4AF5A" stroke="#4D3914" stroke-width="5"/>
+  <path d="M45,110 C210,-40 310,60 280,380 C210,330 120,300 55,260 Z" fill="#D4AF5A" stroke="#4D3914" stroke-width="5"/>
+  <path d="M-95,120 L-135,430 L135,430 L95,120 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="5"/>
+  <rect x="-108" y="335" width="216" height="44" fill="#D4AF5A" stroke="#4D3914" stroke-width="4"/>
+  <circle cx="0" cy="357" r="28" fill="#E6C775" stroke="#4D3914" stroke-width="4"/>
+  <ellipse cx="0" cy="60" rx="76" ry="86" fill="#E6E2DA" stroke="#3A342B" stroke-width="4.5"/>
+  <ellipse cx="0" cy="65" rx="52" ry="66" fill="#F2EFEA" stroke="#3A342B" stroke-width="4.5"/>
+  <path d="M-54,32 Q0,8 54,32" fill="none" stroke="#C79F3D" stroke-width="8"/>
+  <ellipse cx="-20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <ellipse cx="20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <path d="M-95,155 L-240,255 L-220,295 L-85,220 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="4.5"/>
+</g>
+<g transform="translate(1220,1055) scale(0.650)">
+  <path d="M-125,18 Q0,52 125,18 Q95,-10 -95,-10 Z" fill="#3B8D99" stroke="#1E3F47" stroke-width="4.5"/>
+  <rect x="-28" y="-58" width="56" height="58" rx="10" fill="#E67A35" stroke="#3D200E" stroke-width="4"/>
+  <circle cx="0" cy="-84" r="24" fill="#D9A882" stroke="#2D1E14" stroke-width="4"/>
+  <path d="M-24,-88 Q0,-116 24,-88" fill="#1F1916"/>
+  <line x1="-95" y1="25" x2="95" y2="-45" stroke="#D9A83B" stroke-width="7"/>
+</g>
+</g>
+<line x1="0" y1="858" x2="2048" y2="858" stroke="#181614" stroke-width="6"/>
+<line x1="0" y1="1198" x2="2048" y2="1198" stroke="#181614" stroke-width="6"/>
+<g clip-path="url(#clipP3)">
+  <rect x="109" y="1234" width="690" height="920" fill="url(#sky)"/>
+  <rect x="109" y="1910" width="690" height="260" fill="url(#sea)"/>
+<g transform="translate(745,1465) scale(1.550)">
+  <path d="M-95,120 L-135,430 L135,430 L95,120 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="5"/>
+  <rect x="-108" y="335" width="216" height="44" fill="#D4AF5A" stroke="#4D3914" stroke-width="4"/>
+  <circle cx="0" cy="357" r="28" fill="#E6C775" stroke="#4D3914" stroke-width="4"/>
+  <ellipse cx="0" cy="60" rx="76" ry="86" fill="#E6E2DA" stroke="#3A342B" stroke-width="4.5"/>
+  <ellipse cx="0" cy="65" rx="52" ry="66" fill="#F2EFEA" stroke="#3A342B" stroke-width="4.5"/>
+  <path d="M-54,32 Q0,8 54,32" fill="none" stroke="#C79F3D" stroke-width="8"/>
+  <ellipse cx="-20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <ellipse cx="20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+</g>
+<g transform="translate(385,1875) scale(1.100)">
+  <path d="M-125,18 Q0,52 125,18 Q95,-10 -95,-10 Z" fill="#3B8D99" stroke="#1E3F47" stroke-width="4.5"/>
+  <rect x="-28" y="-58" width="56" height="58" rx="10" fill="#E67A35" stroke="#3D200E" stroke-width="4"/>
+  <circle cx="0" cy="-84" r="24" fill="#D9A882" stroke="#2D1E14" stroke-width="4"/>
+  <path d="M-24,-88 Q0,-116 24,-88" fill="#1F1916"/>
+  <line x1="-95" y1="25" x2="95" y2="-45" stroke="#D9A83B" stroke-width="7"/>
+</g>
+</g>
+<rect x="109" y="1234" width="690" height="920" fill="none" stroke="#181614" stroke-width="6"/>
+<g clip-path="url(#clipP4)">
+  <rect x="835" y="1234" width="1104" height="920" fill="url(#sky)"/>
+  <rect x="835" y="1950" width="1104" height="220" fill="url(#sea)"/>
+<g transform="translate(1555,1345) scale(1.180)">
+  <path d="M-45,110 C-210,-40 -310,60 -280,380 C-210,330 -120,300 -55,260 Z" fill="#D4AF5A" stroke="#4D3914" stroke-width="5"/>
+  <path d="M45,110 C210,-40 310,60 280,380 C210,330 120,300 55,260 Z" fill="#D4AF5A" stroke="#4D3914" stroke-width="5"/>
+  <path d="M-95,120 L-135,430 L135,430 L95,120 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="5"/>
+  <rect x="-108" y="335" width="216" height="44" fill="#D4AF5A" stroke="#4D3914" stroke-width="4"/>
+  <circle cx="0" cy="357" r="28" fill="#E6C775" stroke="#4D3914" stroke-width="4"/>
+  <ellipse cx="0" cy="60" rx="76" ry="86" fill="#E6E2DA" stroke="#3A342B" stroke-width="4.5"/>
+  <ellipse cx="0" cy="65" rx="52" ry="66" fill="#F2EFEA" stroke="#3A342B" stroke-width="4.5"/>
+  <path d="M-54,32 Q0,8 54,32" fill="none" stroke="#C79F3D" stroke-width="8"/>
+  <ellipse cx="-20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <ellipse cx="20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <path d="M-95,155 L-240,255 L-220,295 L-85,220 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="4.5"/>
+</g>
+  <path d="M1060,1740 L1115,1695 L1145,1750 L1085,1800 Z" fill="#E6C775" stroke="#8C6B23" stroke-width="4"/>
+  <path d="M1010,1830 L1070,1790 L1095,1850 L1025,1890 Z" fill="#E6C775" stroke="#8C6B23" stroke-width="4"/>
+  <path d="M900,1920 Q1240,1760 1560,1640" fill="none" stroke="#FFE78A" stroke-width="14" opacity="0.8"/>
+  <ellipse cx="955" cy="2045" rx="68" ry="44" fill="#D4C7B2" stroke="#3D342B" stroke-width="4"/>
+  <circle cx="1015" cy="2000" r="28" fill="#D4C7B2" stroke="#3D342B" stroke-width="4"/>
+</g>
+<rect x="835" y="1234" width="1104" height="920" fill="none" stroke="#181614" stroke-width="6"/>
+<g clip-path="url(#clipP5)">
+  <rect x="109" y="2190" width="1830" height="770" fill="url(#sky)"/>
+  <rect x="109" y="2640" width="1830" height="340" fill="url(#sea)"/>
+<g transform="translate(985,2285) scale(1.220)">
+  <path d="M-45,110 C-210,-40 -310,60 -280,380 C-210,330 -120,300 -55,260 Z" fill="#D4AF5A" stroke="#4D3914" stroke-width="5"/>
+  <path d="M45,110 C210,-40 310,60 280,380 C210,330 120,300 55,260 Z" fill="#D4AF5A" stroke="#4D3914" stroke-width="5"/>
+  <path d="M-95,120 L-135,430 L135,430 L95,120 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="5"/>
+  <rect x="-108" y="335" width="216" height="44" fill="#D4AF5A" stroke="#4D3914" stroke-width="4"/>
+  <circle cx="0" cy="357" r="28" fill="#E6C775" stroke="#4D3914" stroke-width="4"/>
+  <ellipse cx="0" cy="60" rx="76" ry="86" fill="#E6E2DA" stroke="#3A342B" stroke-width="4.5"/>
+  <ellipse cx="0" cy="65" rx="52" ry="66" fill="#F2EFEA" stroke="#3A342B" stroke-width="4.5"/>
+  <path d="M-54,32 Q0,8 54,32" fill="none" stroke="#C79F3D" stroke-width="8"/>
+  <ellipse cx="-20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <ellipse cx="20" cy="56" rx="11" ry="6" fill="#FFF3A8" stroke="#A6822E" stroke-width="2"/>
+  <path d="M-95,155 L-240,255 L-220,295 L-85,220 Z" fill="#F2ECE0" stroke="#3A342B" stroke-width="4.5"/>
+</g>
+  <path d="M460,2475 C590,2365 730,2560 880,2465 C960,2415 1030,2505 1105,2480" fill="none" stroke="#FFE78A" stroke-width="20" opacity="0.85"/>
+<g transform="translate(445,2755) scale(1.650)">
+  <path d="M-125,18 Q0,52 125,18 Q95,-10 -95,-10 Z" fill="#3B8D99" stroke="#1E3F47" stroke-width="4.5"/>
+  <rect x="-28" y="-58" width="56" height="58" rx="10" fill="#E67A35" stroke="#3D200E" stroke-width="4"/>
+  <circle cx="0" cy="-84" r="24" fill="#D9A882" stroke="#2D1E14" stroke-width="4"/>
+  <path d="M-24,-88 Q0,-116 24,-88" fill="#1F1916"/>
+  <line x1="-115" y1="-2" x2="115" y2="-2" stroke="#D9A83B" stroke-width="7"/>
+</g>
+</g>
+<rect x="109" y="2190" width="1830" height="770" fill="none" stroke="#181614" stroke-width="6"/>
+<rect x="130" y="132" width="650" height="290" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="455" y="277" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">URIEL P1: UM. THAT IS NOT REALLY...</text>
+<rect x="170" y="680" width="320" height="120" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="330" y="740" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">SOHU: FATHER SAID...</text>
+<rect x="1560" y="680" width="355" height="120" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="1738" y="740" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">URIEL: I AM BUSY.</text>
+<rect x="128" y="1254" width="210" height="95" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="233" y="1302" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">SOHU: PLEASE?</text>
+<rect x="128" y="1378" width="410" height="355" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="333" y="1556" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">URIEL: I AM BUSY. FIX CONTINENTAL DRIFT.</text>
+<rect x="128" y="2005" width="330" height="125" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="293" y="2068" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">SOHU: DIDN'T KNOW...</text>
+<rect x="855" y="1254" width="635" height="395" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="1172" y="1452" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">URIEL: BROKEN FIVE WEEKS... NEW ZEALAND</text>
+<rect x="1365" y="1825" width="550" height="305" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="1640" y="1978" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">URIEL: BOILED A GOAT...</text>
+<rect x="1215" y="2210" width="700" height="350" fill="#FFFDF7" fill-opacity="0.92" stroke="#B68B30" stroke-width="4"/>
+<text x="1565" y="2385" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="20" fill="#181614">URIEL: IF YOU TRIED TO TOUCH THE EMANATIONS...</text>
+</svg>
