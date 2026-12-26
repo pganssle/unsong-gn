@@ -1,0 +1,840 @@
+{
+  "chapter": "ch004",
+  "title": "Chapter 4: Tools Were Made And Born Were Hands",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch004/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Full-bleed top establishing panel of the upstairs hallway and Ana's doorway, two intimate bedroom panels in the middle, and a wide reaction panel at the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "over-the-shoulder",
+          "transition": "chapter opening",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "eager",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "expectant",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Full-bleed warm watercolor view from behind Aaron (glasses on, white Macbook tucked under his arm) as Ana opens her bedroom door, warm lamplight spilling out into the Ithaca hallway. Subtle epigraph box at top.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“And ye shall be sorrowful, but your sorrow shall be turned into effective devices for computing in any direction.” — kingjamesprogramming.tumblr.com",
+              "anchor": "top-left"
+            },
+            {
+              "text": "May 10, 2017. San Jose.",
+              "anchor": "top-right"
+            },
+            {
+              "text": "Even before Erica finished adjourning the meeting, I grabbed my laptop and knocked on Ana’s door.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L3-L8",
+          "critical_info_ids": [
+            "info-401"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "curious",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "tense",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Inside Ana's cozy cluttered bedroom. Short pale-blonde Ana sits cross-legged on the bed stretching her neck; Aaron sits on the floor with his white laptop beside him. Faint scorched Hebrew letters are visible in the carpet weave near his knees.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Now, what is all this about the world?",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L9-L10",
+          "critical_info_ids": [
+            "info-401"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "slightly low",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "intense",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close three-quarter angle on Aaron leaning forward, eyes bright behind his glasses, gesturing quietly so nobody downstairs hears.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Today at work, I accidentally discovered a Name that gives souls to non-living objects. Like, not just turns them into golems. But actual souls. Nobody knows. Wasn’t a work Name.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L11",
+          "critical_info_ids": [
+            "info-401"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "wide-eyed_realization",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana freezes mid-stretch, her pale blue eyes going wide as the math clicks in an instant, leaning forward off the edge of the bed.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Euphemism.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Wait, a month? You should be world emperor within a week!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L12-L16",
+          "critical_info_ids": [
+            "info-401"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Four-panel editorial-explainer grid: sweatshop vs. automation strip across top, Llull computer-and-speaker diagram in the middle, dead silicon close-up at bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-002",
+          "setting_time": "Explanatory visual",
+          "characters": [],
+          "visual_description": "Split-composition watercolor illustration: left side shows endless cool-gray rows of cubicles with headset workers chanting Names; right side shows bright mechanical silhouettes of a sewing machine, bulldozer, and industrial robot arm.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The basis of the Information Age was brute-force generation of kabbalistic Names.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Every other field had been revolutionized by automation. So thirty years ago, someone had the bright idea: why not automate the generation of Divine Names?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L17-L18",
+          "critical_info_ids": [
+            "info-402"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-002",
+          "setting_time": "Explanatory visual",
+          "characters": [],
+          "visual_description": "Stylized kabbalistic-infographic watercolor: a clock face ticking one human syllable every 20 seconds contrasted against a torrent of tiny glowing Hebrew-syllable waveforms pouring out of a desktop speaker.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A factory with a hundred workers, each testing one Name every twenty seconds, all working eight hour days – discovers a new Name of ten letters or more about once a month. If a computer could test a thousand names a second, twenty-four hours a day, it could discover a new Name almost every hour.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L19",
+          "critical_info_ids": [
+            "info-402"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "three-quarter",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-013",
+          "setting_time": "Explanatory visual",
+          "characters": [],
+          "visual_description": "A vintage computer wired to a speaker on a workbench, emitting crisp concentric Art Deco sound-rings labeled with a dense stream of tiny syllables.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A Name must be spoken. So connect the computer up to a speaker, have it speak a thousand times faster than any human, until the stream of Names sounds like a uniform high-pitched hum.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "That program was Llull. A terrible and wonderful thing.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "EEEEEEE—",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch009.txt:L20-L21",
+          "critical_info_ids": [
+            "info-402"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "high",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-013",
+          "setting_time": "Explanatory visual",
+          "characters": [],
+          "visual_description": "Cool-toned close-up of a green silicon circuit board and blinking LEDs, completely dark of any celestial light—inert, ticking, oblivious.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And in the end, useless. Computers cannot speak the hidden transcendent names of God.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Or, well, they can. But nothing happens. No wave of light crashes through their silicon brains. No revelation fries their integrated circuits. They just keep on beeping and clicking, oblivious. And theoretical kabbalah has only one good explanation: computers must lack the divine spark.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L22-L28",
+          "critical_info_ids": [
+            "info-402"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Two building panels on top, then a massive full-bleed bottom splash of the liquid-nitrogen Cray supercomputer radiating Art Deco celestial geometry.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-013",
+          "setting_time": "Explanatory visual",
+          "characters": [],
+          "visual_description": "A golden scale balancing a single glowing white laptop on the left against a towering pile of gray sweatshop cubicles and coins on the right.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But if someone were to come up with a way to give a computer the divine spark, to ensoul it…",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Well, that person would have something producing Names thousand times as fast as the average sweatshop. Since there are about a thousand sweatshops seeking Divine Names all over the world, that one person with his single computer would have a magical discovery rate equal to the rest of the world combined. The very least he could expect would be to become stupendously rich.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L30-L32",
+          "critical_info_ids": [
+            "info-403"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-013",
+          "setting_time": "Explanatory visual",
+          "characters": [],
+          "visual_description": "Full-bleed dramatic watercolor splash: a colossal cylindrical Cray supercomputer frosted in steaming cyan liquid-nitrogen pipes, ringed by hundreds of speakers blasting radiant gold-and-cyan Art Deco kabbalistic geometry up toward a cracked firmament.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And what if, with all that money, he bought a second computer? A third? A giant Cray supercomputer cooled by liquid nitrogen, hooked up to hundreds of speakers in parallel, testing millions of Names per second? Hire a clever mathematician to narrow the search space, and you’d be within reach of the Shem haMephorash itself, with the power to remake worlds.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "I hadn’t just discovered an especially long Name. I had discovered the key to the royal road. No, don’t mock me. This is worth mixing metaphors for.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L33-L34",
+          "critical_info_ids": [
+            "info-403"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Five-panel dialogue rhythm: two tight shot/reverse-shots, one wide telepathic pluck panel, two laptop-intro panels at the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "over-the-shoulder",
+          "transition": "scene-to-scene",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "pragmatic",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "emphatic",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Back in the warm bedroom. Over Ana's shoulder as Aaron shakes his head firmly, glancing toward the closed door.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Are you going to tell Erica?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "If I tell Erica, half the Unitarians in California will know within an hour. Erica’s great, but she’s not exactly the best person at keeping her mouth shut. I trust nobody with this. Nobody.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L35-L38",
+          "critical_info_ids": [
+            "info-404"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "sly_smile",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "exasperated",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana raises an eyebrow with a teasing half-smile; Aaron throws up a hand.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "You trusted me.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I didn’t have a choice!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L39-L42",
+          "critical_info_ids": [
+            "info-404"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "focused_pleased",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "mildly_startled",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana tilts her head and gently taps her temple; a delicate thread of pale-gold Art Deco filigree shimmers briefly through the air from Aaron's temple to hers as she copies the Name.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Oh. Right. Gotcha. So, you want to give our laptops souls?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Ana plucked the Vital Name out of my head.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L43",
+          "critical_info_ids": [
+            "info-404"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "matter-of-fact",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron sets his sleek white NE-1 Macbook open on the floor (screen angled away from the reader so only a sliver of light shows); on Ana's desk in the background sits a chunky, dusty old PC tower/laptop.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I want to give my laptop a soul. Llull only works on Macs, remember?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I had an old NE-1 series Macbook named Sarah. Ana had an even older PC named Captain Smith, because of its tendency to crash and freeze.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L44-L47",
+          "critical_info_ids": [
+            "info-405"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "annoyed",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "deadpan",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana groans, throwing her hands up; Aaron gives a dry deadpan shrug.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "They still haven’t euphemism come out with the Windows version?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Of course not. It wouldn’t be kabbalistically appropriate.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L48-L49",
+          "critical_info_ids": [
+            "info-405"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "Wide mythic triptych across top, crisp close-up of the backlit apple logo in the middle, two quiet human panels at the bottom.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-013",
+          "setting_time": "Mythic aside",
+          "characters": [],
+          "visual_description": "Three flowing hand-painted watercolor vignettes joined by a winding golden bough: a red apple offered beneath a glowing tree in Eden; a falling apple striking a silhouette under a starry orchard; a half-bitten apple beside a cold mid-century desk.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Apples and knowledge have always had a special relationship. Adam tasted knowledge and was thrust from Eden. Newton had knowledge strike him suddenly out of the blue. Turing’s knowledge was bitter and led him to an early grave.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L50",
+          "critical_info_ids": [
+            "info-405"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-013",
+          "setting_time": "Mythic aside",
+          "characters": [],
+          "visual_description": "Botanical watercolor diagram of an ancient Anatolian apple tree branching into neat rows of identical glossy commercial apples.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Knowledge was first domesticated in southern Turkey or northern Mesopotamia, from which it spread to the rest of the world.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Although knowledge originally reproduced through cross-pollination, modern industrial growers have taken to grafting—leading some to opine that a once vast diversity in varieties of knowledge has been irrecoverably lost.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L51",
+          "critical_info_ids": [
+            "info-405"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [],
+          "visual_description": "Quiet close-up of the back of the white Macbook lid resting on the bedroom carpet: the ordinary white backlit Apple logo shines steadily in the dim warm room—completely inanimate, just eerily stark against the shadows.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The apple symbol on Sarah’s lid glowed balefully.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L52",
+          "critical_info_ids": [
+            "info-405"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "gentle_serious",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "sober",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana kneels beside Aaron and rests a steady hand on his shoulder. Warm bedside lamplight softens both their faces.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "You okay?",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Sorry.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Big step we’re about to take.",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "The biggest.",
+              "anchor": "bottom-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "You want to do the honors?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Ana couldn’t quite follow my thoughts, but she got the gist of them, put her hand on my shoulder.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L53-L55",
+          "critical_info_ids": [
+            "info-405"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "Two setup panels on top, a tall dramatic benediction panel on the left paired with Erica's hallway interruption on the right, and a wide, quiet full-bleed final panel of the laptop.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "over-the-shoulder",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "focused",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Close-up of Aaron's finger tapping the trackpad on the white Macbook. Faint wavy sound lines rise from the speaker grilles—no magic, just a flat mechanical hum.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I double-clicked on the little icon for Llull, loaded it up, set it on autopilot.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The computer made strange noises at the limit of human hearing. Names, spoken faster than the ear could follow. Lifelessly now, running through by rote. That would change.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "zzzzzeeeeeee—",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch009.txt:L56",
+          "critical_info_ids": [
+            "info-406"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium full",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "beatific_smile",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "radiant_watching",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Low-angle Monstress-style composition: Aaron stands over the small white laptop on the scorched carpet, raising his hand in a solemn papal blessing with a beatific smile. Behind him, Ana sits on the bed watching warmly, a soft golden-filigree aura hinting at their quiet telepathic bond.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I stood up, towering above the white frame of the computer, hand raised in benediction. In the background, I could feel Ana’s presence, telepathically bound to me, happy, radiant.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L57-L60",
+          "critical_info_ids": [
+            "info-406"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [],
+          "visual_description": "Cut to the closed bedroom door vibrating slightly as Erica's voice booms through from the hallway, jagged off-panel speech balloon bursting from the doorframe.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "off_panel",
+              "text": "Are you doing dark rituals in the bedroom again?! If you burn that carpet, I swear, you can summon Thamiel himself and all of his terrors will be as nothing compared to what I will put you through if…",
+              "anchor": "center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L61",
+          "critical_info_ids": [
+            "info-406"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 10, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "expectant",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "watchful",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Full-bleed final panel looking down past Aaron and Ana at the white Macbook on the carpet. No flash, no sparks, no supernatural glow on the laptop—just an ordinary white computer humming quietly in the lamplight as Aaron finishes the last syllables.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "MEH-MEH-MEH-MEH-MEH-MEH!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch009.txt:L62-L64",
+          "critical_info_ids": [
+            "info-406"
+          ]
+        }
+      ]
+    }
+  ]
+}
