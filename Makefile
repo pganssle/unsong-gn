@@ -1,7 +1,8 @@
 PYTHON ?= python3
+PORT ?= 8765
 FORMATS ?= pdf,cbz,epub
 
-.PHONY: help release chapters books publish-plan publish-prepare publish site test letter check clean
+.PHONY: help release chapters books publish-plan publish-prepare publish site test letter editor check clean
 
 help:
 	@echo "Targets:"
@@ -12,8 +13,9 @@ help:
 	@echo "  make publish-prepare NOTES='...'  Build that release and record it in releases.json"
 	@echo "  make publish          Upload the prepared release and refresh the index site"
 	@echo "  make site      Preview the index site and RSS feeds in output/site/"
-	@echo "  make test      Run the release tests"
+	@echo "  make test      Run the release and lettering editor tests"
 	@echo "  make letter    Regenerate programmatic lettering pages from clean-art/ + layouts/"
+	@echo "  make editor    Fix balloon tails by hand in the browser (PORT=8765)"
 	@echo "  make check     Run repository hygiene checks (absolute paths, symlinks, briefs)"
 	@echo "  make clean     Remove generated output/ artifacts"
 
@@ -41,7 +43,7 @@ site:
 	$(PYTHON) scripts/build_site.py
 
 test:
-	uv run --with pytest --with pillow python -m pytest tests
+	uv run --with pytest --with pillow --with numpy --with fonttools python -m pytest tests
 
 letter:
 	@set -e; \
@@ -61,6 +63,9 @@ letter:
 		fi; \
 		mv "$$tmp" "$$target"; \
 	done
+
+editor:
+	$(PYTHON) visual-bible/typography/lettering/editor.py --port $(PORT)
 
 check:
 	@echo "Checking tracked files for absolute paths..."
