@@ -35,3 +35,7 @@
 *.blend1
 .DS_Store
 *.tmp
+
+# Fonts whose licenses do not allow redistribution (see visual-bible/typography/fonts/README.md)
+/visual-bible/typography/fonts/anime_ace/
+/visual-bible/typography/fonts/digitalstrip2/
