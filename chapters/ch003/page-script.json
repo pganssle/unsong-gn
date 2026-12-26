@@ -1,0 +1,1612 @@
+{
+  "chapter": "ch003",
+  "title": "Interlude ב: The Code of the World + Chapter 3: On A Cloud I Saw A Child",
+  "status": "draft_for_review",
+  "source_page_story_plan": "chapters/ch003/page-story-plan.json",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 13,
+  "script_strategy": "Clarity before word count. The essay becomes three illuminated pages that show the pattern before naming it. The hurricane scene keeps the novel's dialogue nearly intact and uses scale, silence and page turns for timing.",
+  "critical_information": [
+    {
+      "id": "info-201",
+      "description": "The Torah was written before the world, yet it's mostly about Moses.",
+      "source_span": "source/chapters/ch007.txt:L10-L19"
+    },
+    {
+      "id": "info-202",
+      "description": "Five kinds of history share a turning point marked M-S-S, followed by a code of laws.",
+      "source_span": "source/chapters/ch007.txt:L22-L36"
+    },
+    {
+      "id": "info-203",
+      "description": "Nothing is a coincidence: the universe is a fractal of smaller copies of Adam Kadmon.",
+      "source_span": "source/chapters/ch007.txt:L40-L62"
+    },
+    {
+      "id": "info-204",
+      "description": "Uriel maintains the world by rearranging streams of letters from inside a permanent hurricane.",
+      "source_span": "source/chapters/ch008.txt:L5-L24"
+    },
+    {
+      "id": "info-205",
+      "description": "Uriel reads the letters KUF YUD KUF and deduces a kayak.",
+      "source_span": "source/chapters/ch008.txt:L6-L9"
+    },
+    {
+      "id": "info-206",
+      "description": "Sohu, about eight, has been sent by her unnamed father to learn kabbalah from Uriel.",
+      "source_span": "source/chapters/ch008.txt:L10-L40"
+    },
+    {
+      "id": "info-207",
+      "description": "Sohu can touch celestial letters, which should be impossible. She briefly reverses every river.",
+      "source_span": "source/chapters/ch008.txt:L26-L35"
+    },
+    {
+      "id": "info-208",
+      "description": "Sohu can wiggle her ears, and Uriel can't.",
+      "source_span": "source/chapters/ch008.txt:L43-L50"
+    },
+    {
+      "id": "info-209",
+      "description": "Sohu knows the Bible by heart. Uriel forgot to give mankind the Book of Jezuboad.",
+      "source_span": "source/chapters/ch008.txt:L58-L73"
+    },
+    {
+      "id": "info-210",
+      "description": "Uriel considers dropping Sohu, because both training her and refusing her are dangerous.",
+      "source_span": "source/chapters/ch008.txt:L77-L83"
+    },
+    {
+      "id": "info-211",
+      "description": "Uriel has killed many people without much thought, but he can't kill her.",
+      "source_span": "source/chapters/ch008.txt:L83-L88"
+    },
+    {
+      "id": "info-212",
+      "description": "Uriel takes Sohu on and tells her the world's system is slowly decaying.",
+      "source_span": "source/chapters/ch008.txt:L89-L98"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch007.txt:L3-L19",
+      "story_job": "Ask the essay's question as a joke: why would God write Moses's biography before making the world?",
+      "required_information": [
+        "info-201"
+      ],
+      "reader_state": {
+        "known_before": "Aaron is a kabbalist who writes for Erica's newspaper.",
+        "new_information": "The Torah is older than the world, yet it's mostly about one man. That needs explaining.",
+        "open_question": "What is the Torah really about?"
+      },
+      "information_density_goal": "Medium: one question, one comic scene.",
+      "non_omittable_causality": [
+        "The oddity of a pre-written biography is what the M-S-S pattern sets out to explain."
+      ],
+      "source_lines": {
+        "kept": [
+          "“The Code Of The World”, by Aaron Smith-Teller",
+          "Published in the March 2017 issue of the Stevensite Standard.",
+          "The Talmud says that God created the Torah nine hundred seventy-four generations before He created the world. Generations of who, I don't know. The Talmud is kind of crazy.",
+          "Why would God care so much about one Israelite guy that He would lovingly sketch out his story long before the first day rose upon the universe in which that guy was to live?",
+          "Who's he? Some random mortal nobody! We're angels! Give it to us!",
+          "Uh, guys, have you even read the Torah? Four of the five books are totally about me, personally.",
+          "Moses doesn't say:"
+        ],
+        "adapted": [
+          "The 'legal Torah' argument (L20) and all footnotes (L63-L93) are cut.",
+          "Moses's unspoken comeback is lettered as an imagined line."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Title page",
+          "visual_brief": "A cheaply printed alternative newspaper lies open on a cluttered desk. Its article illustration has begun to spill off the page in gold and ink.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“The Code Of The World”, by Aaron Smith-Teller",
+              "purpose": "Essay title",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Published in the March 2017 issue of the Stevensite Standard.",
+              "purpose": "Source and date",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Before the world",
+          "visual_brief": "Blackness before creation. A single shining scroll unrolls through it, crowded with tiny scenes from one man's life.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Talmud says that God created the Torah nine hundred seventy-four generations before He created the world. Generations of who, I don't know. The Talmud is kind of crazy.",
+              "purpose": "Premise",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Why would God care so much about one Israelite guy that He would lovingly sketch out his story long before the first day rose upon the universe in which that guy was to live?",
+              "purpose": "The question",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The angels object",
+          "visual_brief": "Mount Sinai: a crowd of splendid, indignant angels looms over one small, dusty Moses.",
+          "dialogue": [
+            {
+              "speaker": "angels",
+              "text": "Who's he? Some random mortal nobody! We're angels! Give it to us!",
+              "purpose": "Objection",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "What Moses doesn't say",
+          "visual_brief": "Close on Moses, one eyebrow raised, politely holding something back.",
+          "dialogue": [
+            {
+              "speaker": "moses",
+              "text": "Uh, guys, have you even read the Torah? Four of the five books are totally about me, personally.",
+              "purpose": "The joke",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Moses doesn't say:",
+              "purpose": "Sets up the imagined line",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch007.txt:L21-L36",
+      "story_job": "Let the reader see the M-S-S pattern before being told what it is.",
+      "required_information": [
+        "info-202"
+      ],
+      "reader_state": {
+        "known_before": "Something odd is hidden in Moses's story.",
+        "new_information": "Mass, mitosis, Mesopotamians, Massachusetts, Moses: one pattern at every scale.",
+        "open_question": "Why would history repeat a pattern of letters?"
+      },
+      "information_density_goal": "High but strictly parallel, so it reads as a list.",
+      "non_omittable_causality": [
+        "The repeated pattern is Aaron's evidence that nothing is a coincidence."
+      ],
+      "source_lines": {
+        "kept": [
+          "Shortly after the Big Bang the universe cooled down long enough to allow mass.",
+          "Natural history begins deep in the past, but goes into high gear billions of years ago with the appearance of mitosis.",
+          "Human history begins deep in the past, but goes into high gear after the rise of the Mesopotamians.",
+          "The Bible begins with the creation of the world, but experiences a phase change marked by a man named Moses.",
+          "Each of these apparently unrelated forms of history starts deep in the past, but experiences a sudden phase change marked by the letters M-S-S in that order, followed shortly by the establishment of a code of laws."
+        ],
+        "adapted": [
+          "M, S and S are picked out in gold in each keyword.",
+          "'Massachusetts' corrects the source's misspelling (L32), as agy asked."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Mass",
+          "visual_brief": "First arch: a young, blazing universe condenses into the first solid particles. Keyword MASS.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Shortly after the Big Bang the universe cooled down long enough to allow mass.",
+              "purpose": "Cosmic history",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Mitosis",
+          "visual_brief": "Second arch: a cell divides, its chromosomes drawn like Hebrew letters. Keyword MITOSIS.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Natural history begins deep in the past, but goes into high gear billions of years ago with the appearance of mitosis.",
+              "purpose": "Natural history",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Mesopotamians",
+          "visual_brief": "Third arch: a ziggurat, and a black pillar of cuneiform law. Keyword MESOPOTAMIANS.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Human history begins deep in the past, but goes into high gear after the rise of the Mesopotamians.",
+              "purpose": "Human history",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Massachusetts",
+          "visual_brief": "Fourth arch: minutemen on a village green beneath an unrolling constitution. Keyword MASSACHUSETTS.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "American history begins deep in the past, but goes into high gear after the American Revolution starts in Massachusetts.",
+              "purpose": "American history",
+              "fidelity": "spelling_corrected"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Moses",
+          "visual_brief": "Fifth and largest arch: the same small Moses, stone tablets in his arms. Keyword MOSES.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Bible begins with the creation of the world, but experiences a phase change marked by a man named Moses.",
+              "purpose": "Biblical history",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Each of these apparently unrelated forms of history starts deep in the past, but experiences a sudden phase change marked by the letters M-S-S in that order, followed shortly by the establishment of a code of laws.",
+              "purpose": "The pattern stated",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch007.txt:L40-L62",
+      "story_job": "Give the book's central idea one unforgettable image: the world as copies of one shape.",
+      "required_information": [
+        "info-203"
+      ],
+      "reader_state": {
+        "known_before": "The same pattern turns up everywhere.",
+        "new_information": "Everything is a smaller copy of Adam Kadmon, and the Torah is the seed.",
+        "open_question": "Who works with that structure directly?"
+      },
+      "information_density_goal": "Sparse text on a very rich image.",
+      "non_omittable_causality": [
+        "If the world is made of this structure, someone who can move its letters can move the world. That is the next scene."
+      ],
+      "source_lines": {
+        "kept": [
+          "Gebron and Eleazar define kabbalah as “hidden unity made manifest through patterns of symbols”.",
+          "Understand the seed, and you understand everything that grows from it. This is the kabbalah. The rest is just commentary."
+        ],
+        "adapted": [
+          "Trimmed: The kabbalistic perspective is that nothing is a coincidence. We believe that the universe is fractal. It has a general shape called Adam Kadmon, and each smaller part of it is a smaller self-similar copy of that whole.",
+          "Confucius, Washington, Zipporah and the cell analogy (L42-L59) are cut.",
+          "The match cut to the hurricane is added."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Adam Kadmon",
+          "visual_brief": "A vast human figure made of light, composed of smaller copies of itself, down to cities, cells and letters.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Gebron and Eleazar define kabbalah as “hidden unity made manifest through patterns of symbols”.",
+              "purpose": "Definition of kabbalah",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The kabbalistic perspective is that nothing is a coincidence. We believe that the universe is fractal. It has a general shape called Adam Kadmon, and each smaller part of it is a smaller self-similar copy of that whole.",
+              "purpose": "The core idea",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The seed and the eye",
+          "visual_brief": "Round inset: the figure's calm eye, its iris a slow spiral of letters.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Understand the seed, and you understand everything that grows from it. This is the kabbalah. The rest is just commentary.",
+              "purpose": "Closing line",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch008.txt:L3-L5",
+      "story_job": "Reveal Uriel at full scale, running the world by hand.",
+      "required_information": [
+        "info-204"
+      ],
+      "reader_state": {
+        "known_before": "Uriel was a voice on Nixon's phone who apologized for the machinery.",
+        "new_information": "He is five hundred feet tall, stands in a hurricane, and edits reality letter by letter.",
+        "open_question": "What is he looking at?"
+      },
+      "information_density_goal": "One splash, one block of narration broken in three.",
+      "non_omittable_causality": [
+        "Moving a letter changes the world, which is why Sohu's touch will matter."
+      ],
+      "source_lines": {
+        "kept": [
+          "Ever since the sky cracked there has been a hurricane off the coast of Louisiana that never moves or decays. In its eye stands the Archangel Uriel.",
+          "Occasionally he reaches out and snatches one with his colossal hand and inserts it elsewhere in the stream, and then rain falls, or empires crumble, or new islands rise from the deep."
+        ],
+        "adapted": [
+          "Trimmed: September 29, 1990. Gulf of Mexico.",
+          "The narration is trimmed to three captions."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The eye of the hurricane",
+          "visual_brief": "Looking down into the calm eye of an enormous hurricane, walls of cloud on every side. Uriel stands waist-deep in the sea in luminous white, golden wings half open, eyes glowing gold. Ribbons of coloured letters from every alphabet wheel around him in geometric patterns and burst into rainbow light.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "September 29, 1990. Gulf of Mexico.",
+              "purpose": "Place and date",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "Ever since the sky cracked there has been a hurricane off the coast of Louisiana that never moves or decays. In its eye stands the Archangel Uriel.",
+              "purpose": "Introduction",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Occasionally he reaches out and snatches one with his colossal hand and inserts it elsewhere in the stream, and then rain falls, or empires crumble, or new islands rise from the deep.",
+              "purpose": "What he does",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch008.txt:L5-L9",
+      "story_job": "Show kabbalistic reasoning at work, with total solemnity, on the word 'kayak'.",
+      "required_information": [
+        "info-205"
+      ],
+      "reader_state": {
+        "known_before": "Uriel is watching something invisible.",
+        "new_information": "He has deduced that something important involves a kayak.",
+        "open_question": "Which kayak?"
+      },
+      "information_density_goal": "Medium-high: the diagram and his words build the answer together.",
+      "non_omittable_causality": [
+        "The letters really do foretell events: the kayak is real and is about to arrive."
+      ],
+      "source_lines": {
+        "kept": [
+          "THE LETTER KUF. BUT DOUBLED. REFLECTED.",
+          "TWO KUFS REFLECTED ABOUT A YUD.",
+          "KUF. YUD. KUF. A KAYAK. SOMETHING IMPORTANT IS HAPPENING INVOLVING A KAYAK.",
+          "Is it a prophet being carried down a river in Asia? A future king traversing an ocean in Europe? Is the kayak metaphorical?",
+          "Might it…"
+        ],
+        "adapted": [
+          "Trimmed: TIFERET. THE SUN, BEAUTY, MIRACLES. BUT ALSO REVERSAL. A MIRROR SET AT THE CENTER OF THE TREE, REFLECTING WHATEVER IT SEES.",
+          "The Tree of Life diagram draws itself in light as he names each part."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Tiferet",
+          "visual_brief": "Close on Uriel's huge, intent face. Points of light join into the Tree of Life before him, its centre shining like a mirror.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "TIFERET. THE SUN, BEAUTY, MIRACLES. BUT ALSO REVERSAL. A MIRROR SET AT THE CENTER OF THE TREE, REFLECTING WHATEVER IT SEES.",
+              "purpose": "Step one",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The letters form",
+          "visual_brief": "The letter ק blazes on one side of the mirror and again on the other. A small י drops in between them.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE LETTER KUF. BUT DOUBLED. REFLECTED.",
+              "purpose": "Step two",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "TWO KUFS REFLECTED ABOUT A YUD.",
+              "purpose": "Step three",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The answer",
+          "visual_brief": "Three letters, ק י ק, tower over the sea. The ribbons whirl in agitation. Uriel's wings snap open.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "KUF. YUD. KUF. A KAYAK. SOMETHING IMPORTANT IS HAPPENING INVOLVING A KAYAK.",
+              "purpose": "The deduction",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Which kayak?",
+          "visual_brief": "Three jewel-like vignettes: a prophet on a jungle river, a crowned youth on a cold sea, a ghostly boat on a river of clocks.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Is it a prophet being carried down a river in Asia? A future king traversing an ocean in Europe? Is the kayak metaphorical?",
+              "purpose": "Lofty guesses",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Might it",
+          "visual_brief": "Uriel's face in calm profile, finger to his chin. Far behind his head, a small bulge in the wall of cloud.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Might it…",
+              "purpose": "Interrupted by the page turn",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch008.txt:L10-L15",
+      "story_job": "Interrupt cosmic contemplation with a screaming child.",
+      "required_information": [
+        "info-206"
+      ],
+      "reader_state": {
+        "known_before": "Something important involves a kayak.",
+        "new_information": "The something is Sohu, about eight, sent by her father to learn kabbalah.",
+        "open_question": "Will he teach her?"
+      },
+      "information_density_goal": "Light. Speed first, then stillness.",
+      "non_omittable_causality": [
+        "Her father sent her to Uriel in particular."
+      ],
+      "source_lines": {
+        "kept": [
+          "Oh God help I don't know how to steer help help help somebody help I can't steer!",
+          "HELLO.",
+          "Oh god I'm so sorry I'm so sorry I didn't mean to do that I couldn't steer.",
+          "My name is Sohu. My father said I should ask you to teach me the kabbalah."
+        ],
+        "adapted": [
+          "She has no intro box because she gives her own name. Her father stays unnamed.",
+          "The narration of the kayak's arrival is dropped at the user's request. The picture shows it instead."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Impact, nearly",
+          "visual_brief": "Uriel stands waist-deep in the sea in front of the hurricane's towering cloud wall. A crisp vapour trail bursts out of the wall behind him, and at its tip a tiny kayak shoots past his temple, missing it by an inch. In it, a small girl in a life jacket, braids flying, clutching a paddle.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Oh God help I don't know how to steer help help help somebody help I can't steer!",
+              "purpose": "Panic",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "FWOOOSH",
+              "purpose": "Kayak",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "Caught",
+          "visual_brief": "One enormous, careful hand closes around the kayak in mid-air.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Hello",
+          "visual_brief": "Sohu's view: a golden eye bigger than her boat fills the panel.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "HELLO.",
+              "purpose": "Anticlimax",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Sohu",
+          "visual_brief": "Uriel's view: a tiny, soaked girl of seven or eight in his palm, light brown skin, dark brown eyes, braided black hair. She is terrified, but her chin is up.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Oh god I'm so sorry I'm so sorry I didn't mean to do that I couldn't steer.",
+              "purpose": "Apology",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "My name is Sohu. My father said I should ask you to teach me the kabbalah.",
+              "purpose": "The request",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch008.txt:L16-L26",
+      "story_job": "Establish the double act: a harried engineer and a polite, immovable child.",
+      "required_information": [
+        "info-204",
+        "info-206",
+        "info-207"
+      ],
+      "reader_state": {
+        "known_before": "Sohu has asked to be taught.",
+        "new_information": "He says no human can touch the letters, so there's no point.",
+        "open_question": "Is he right about that?"
+      },
+      "information_density_goal": "Medium-high dialogue, with one rant.",
+      "non_omittable_causality": [
+        "His certainty that humans can't touch the letters makes the next page a shock."
+      ],
+      "source_lines": {
+        "kept": [
+          "UM. THAT IS NOT REALLY THE KIND OF THING THAT I DO. THERE ARE HUMANS WHO DO THAT, I THINK.",
+          "Father said it had to be you.",
+          "I AM BUSY.",
+          "Please?",
+          "I AM BUSY. I AM TRYING TO FIX CONTINENTAL DRIFT.",
+          "I…didn't know it was broken.",
+          "IT HAS BEEN BROKEN FOR FIVE WEEKS AND FIVE DAYS. I THINK IT BROKE WHEN I RELOADED NEW ZEALAND FROM A BACKUP COPY.",
+          "I THINK SOMEBODY BOILED A GOAT IN ITS MOTHER'S MILK. IT IS ALWAYS THAT.",
+          "IF YOU TRIED TO TOUCH THE EMANATIONS OF THE HIGHER WORLDS, THEY WOULD PASS THROUGH YOUR HANDS LIKE SHADOWS."
+        ],
+        "adapted": [
+          "The New Zealand rant is trimmed."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Not my job",
+          "visual_brief": "Uriel, awkward, tries to look official. Sohu sits very straight in the kayak on his palm.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "UM. THAT IS NOT REALLY THE KIND OF THING THAT I DO. THERE ARE HUMANS WHO DO THAT, I THINK.",
+              "purpose": "Deflection",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "Father said it had to be you.",
+              "purpose": "Immovable",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "I AM BUSY.",
+              "purpose": "Refusal",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The stare",
+          "visual_brief": "Silent wide panel: a dripping child and a colossus of light, eye to eye.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Continental drift",
+          "visual_brief": "High above the sea, Sohu sits in the kayak on Uriel's raised palm and tilts her head. Uriel's mouth has already opened to explain.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Please?",
+              "purpose": "Persistence",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "I AM BUSY. I AM TRYING TO FIX CONTINENTAL DRIFT.",
+              "purpose": "Absurd excuse",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I…didn't know it was broken.",
+              "purpose": "Straight line",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The rant",
+          "visual_brief": "Uriel in full flow, hands sketching tectonic plates in letters. An island shaped like New Zealand flickers beside him. A small goat glares from a corner of the diagram.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "IT HAS BEEN BROKEN FOR FIVE WEEKS AND FIVE DAYS. I THINK IT BROKE WHEN I RELOADED NEW ZEALAND FROM A BACKUP COPY.",
+              "purpose": "Sysadmin complaint",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "I THINK SOMEBODY BOILED A GOAT IN ITS MOTHER'S MILK. IT IS ALWAYS THAT.",
+              "purpose": "Running gag planted",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Like shadows",
+          "visual_brief": "High above the sea, Uriel passes one hand in front of a ribbon of light. In the kayak on his other palm, unnoticed, Sohu has laid her paddle across her lap and is looking at the letters.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "IF YOU TRIED TO TOUCH THE EMANATIONS OF THE HIGHER WORLDS, THEY WOULD PASS THROUGH YOUR HANDS LIKE SHADOWS.",
+              "purpose": "The claim about to fail",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch008.txt:L27-L32",
+      "story_job": "Sohu does the impossible and nearly wrecks the world.",
+      "required_information": [
+        "info-207"
+      ],
+      "reader_state": {
+        "known_before": "No human can touch the letters.",
+        "new_information": "She can, and every river on Earth ran backwards for a moment.",
+        "open_question": "What is she?"
+      },
+      "information_density_goal": "Few words until the last panel.",
+      "non_omittable_causality": [
+        "Her power is real and untrained, so sending her away is as dangerous as keeping her."
+      ],
+      "source_lines": {
+        "kept": [
+          "Sohu reached up and plucked one of the letters from the cloud whirling around them.",
+          "The glyphs turned first blue, then purple, then one of the three nameless colors you only see in dreams.",
+          "Sorry sorry sorry what did I do what did I do?",
+          "YOU MIGHT HAVE SORT OF MADE ALL OF THE RIVERS IN THE WORLD RUN IN REVERSE.",
+          "I'm so sorry really I didn't mean to.",
+          "IT IS OKAY. I FIXED THEM."
+        ],
+        "adapted": [
+          "The river barge is an added image for the reversed rivers."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "She takes one",
+          "visual_brief": "The kayak rests on Uriel's open palm, high above the sea. Sohu, on tiptoe in it, has a glowing letter between finger and thumb. A string of others follows it like thread, blue to purple to a colour that shouldn't exist.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Sohu reached up and plucked one of the letters from the cloud whirling around them.",
+              "purpose": "The act",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The glyphs turned first blue, then purple, then one of the three nameless colors you only see in dreams.",
+              "purpose": "The effect",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The rivers",
+          "visual_brief": "A great river in reverse: a waterfall pours upward, and an astonished bargeman is carried backwards.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Emergency repair",
+          "visual_brief": "Uriel with a dozen blurred hands, sewing light. Kayak and girl tumble out of the frame below.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "AAIIIEEEE",
+              "purpose": "Uriel's shriek",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "The catch",
+          "visual_brief": "A huge marble-white hand sweeps in just above the waves and catches girl and kayak.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Sort of",
+          "visual_brief": "Eye level again. Sohu is a wet, horrified bundle. Uriel is composed, a stray letter stuck in his hair.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Sorry sorry sorry what did I do what did I do?",
+              "purpose": "Panic",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "YOU MIGHT HAVE SORT OF MADE ALL OF THE RIVERS IN THE WORLD RUN IN REVERSE.",
+              "purpose": "Understatement",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I'm so sorry really I didn't mean to.",
+              "purpose": "Remorse",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "IT IS OKAY. I FIXED THEM.",
+              "purpose": "Kindness",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch008.txt:L32-L50",
+      "story_job": "Turn alarm into fascination, through her family and her ears.",
+      "required_information": [
+        "info-206",
+        "info-207",
+        "info-208"
+      ],
+      "reader_state": {
+        "known_before": "Sohu can touch the letters.",
+        "new_information": "Uriel has heard of her. She finds him odd, and he finds her very interesting.",
+        "open_question": "Who is her father, that an archangel knows the name Sohu?"
+      },
+      "information_density_goal": "Light dialogue with silent beats for timing.",
+      "non_omittable_causality": [
+        "The ear-wiggling makes her a person to him, which is what saves her on page 12."
+      ],
+      "source_lines": {
+        "kept": [
+          "WAIT, HOW DID YOU DO THAT?",
+          "I just reached out and grabbed one of those letters.",
+          "I saw a letter like those, and I grabbed it, and flowers started growing all over, and then Father got a very stern look on his face.",
+          "WAIT, ARE YOU THAT SOHU?",
+          "I think I might be the only person named Sohu.",
+          "OH.",
+          "DO OTHERS IN YOUR FAMILY HAVE THIS GIFT?",
+          "NO ONE CAN WIGGLE THEIR EARS.",
+          "Are you all right?",
+          "I WAS TRYING TO WIGGLE MY EARS.",
+          "YOU ARE VERY INTERESTING."
+        ],
+        "adapted": [
+          "Trimmed: No, I asked them. But they can't wiggle their ears either.",
+          "Her flashback shows her father only as a tall shadow across the flowers."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "How?",
+          "visual_brief": "Uriel, standing waist-deep in the sea, leans down over the kayak on his raised palm until his face fills the sky above Sohu.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "WAIT, HOW DID YOU DO THAT?",
+              "purpose": "It lands",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I just reached out and grabbed one of those letters.",
+              "purpose": "Matter of fact",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Flowers",
+          "visual_brief": "Flashback in soft gold: Sohu in a courtyard, pinching one glowing Hebrew letter, ש, made of golden light, with flowers exploding around her. She holds no paper. A tall man's shadow falls across them.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "I saw a letter like those, and I grabbed it, and flowers started growing all over, and then Father got a very stern look on his face.",
+              "purpose": "Backstory without a name",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "That Sohu",
+          "visual_brief": "Uriel, standing waist-deep in the sea, draws back, wary, with the kayak still on his raised palm. Sohu considers the question seriously.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "WAIT, ARE YOU THAT SOHU?",
+              "purpose": "Mystery",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I think I might be the only person named Sohu.",
+              "purpose": "Literal answer",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "OH.",
+              "purpose": "Beat",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ears, one",
+          "visual_brief": "Strip panel 1: Uriel stands waist-deep in the sea, firm, with the kayak on his raised palm. Sohu explains.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "DO OTHERS IN YOUR FAMILY HAVE THIS GIFT?",
+              "purpose": "Sets up 'either'",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "No, I asked them. But they can't wiggle their ears either.",
+              "purpose": "Non sequitur",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-008",
+              "text": "NO ONE CAN WIGGLE THEIR EARS.",
+              "purpose": "Certainty, again",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Ears, two",
+          "visual_brief": "Strip panel 2: Sohu wiggles her ears.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "wiggle wiggle",
+              "purpose": "Ears",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 6,
+          "story_function": "Ears, three",
+          "visual_brief": "Strip panel 3: Uriel motionless, brow faintly creased with effort. Letters swarm and collide around his perfectly still ears.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 7,
+          "story_function": "Ears, four",
+          "visual_brief": "Strip panel 4: the same view as strip panel 1. Sohu, concerned. Uriel, dignified.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Are you all right?",
+              "purpose": "Concern",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "I WAS TRYING TO WIGGLE MY EARS.",
+              "purpose": "Punchline",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "YOU ARE VERY INTERESTING.",
+              "purpose": "The turn",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch008.txt:L51-L73",
+      "story_job": "Uriel sets an impossible test, she passes, and he finds his own mistake.",
+      "required_information": [
+        "info-206",
+        "info-209"
+      ],
+      "reader_state": {
+        "known_before": "He likes her but still says no.",
+        "new_information": "She knows the whole Bible. He forgot to publish part of it.",
+        "open_question": "Has he run out of excuses?"
+      },
+      "information_density_goal": "High dialogue in short lines.",
+      "non_omittable_causality": [
+        "Sohu is qualified, so the only objection left is the danger."
+      ],
+      "source_lines": {
+        "kept": [
+          "So will you teach me the kabbalah?",
+          "YOU WOULD PROBABLY DESTROY THE WORLD.",
+          "YOU WOULD HAVE TO MEMORIZE THE ENTIRE BIBLE.",
+          "I know the Bible.",
+          "JOSHUA 1:8.",
+          "Let this book of the law be ever on your lips and in your thoughts day and night, so that you may keep with care everything in it.",
+          "JEZUBOAD 4:33.",
+          "There's no Book of Jezuboad.",
+          "YES THERE IS.",
+          "No there isn't.",
+          "YES TH…UH OH.",
+          "He said a very un-angelic word.",
+          "I THINK I FORGOT TO GIVE MANKIND THE BOOK OF JEZUBOAD.",
+          "Was it important?",
+          "UM.",
+          "NO?"
+        ],
+        "adapted": [
+          "Trimmed: Would not. I like the world.",
+          "Exodus 31:3 (L63-L64) is cut so the quiz turns faster.",
+          "The 'very un-angelic word' is a scribbled glyph."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Destroy the world",
+          "visual_brief": "Uriel, standing waist-deep in the sea, folds his arms, with the kayak perched on his forearm. Sohu folds hers.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "So will you teach me the kabbalah?",
+              "purpose": "Again",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "YOU WOULD PROBABLY DESTROY THE WORLD.",
+              "purpose": "Real objection",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "Would not. I like the world.",
+              "purpose": "Her whole ethics",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The requirement",
+          "visual_brief": "Uriel stands waist-deep in the sea with the kayak on one palm. With his other hand he conjures an avalanche of glowing correspondences. Sohu is unmoved.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "YOU WOULD HAVE TO MEMORIZE THE ENTIRE BIBLE.",
+              "purpose": "Final hurdle",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I know the Bible.",
+              "purpose": "Cleared",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Joshua",
+          "visual_brief": "Uriel's eyes narrow to gold slits. Sohu's eyes are shut, and small, neat scripture unspools around her.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "JOSHUA 1:8.",
+              "purpose": "Test",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "Let this book of the law be ever on your lips and in your thoughts day and night, so that you may keep with care everything in it.",
+              "purpose": "Pass",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Jezuboad",
+          "visual_brief": "Noses almost touching across a vast difference in scale.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "JEZUBOAD 4:33.",
+              "purpose": "Trap",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "There's no Book of Jezuboad.",
+              "purpose": "She's right",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "YES THERE IS.",
+              "purpose": "Rally",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "No there isn't.",
+              "purpose": "Rally",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "YES TH…UH OH.",
+              "purpose": "Collapse",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Everything stops",
+          "visual_brief": "All the ribbons of letters hang frozen. Uriel stands waist-deep in a motionless sea, with the kayak on his palm, and stares straight out at us.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He said a very un-angelic word.",
+              "purpose": "Discretion",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 6,
+          "story_function": "Was it important?",
+          "visual_brief": "Uriel stands waist-deep in the sea, with the kayak on his raised palm. With his free hand he fidgets with the edge of his robe, like a schoolboy the size of a skyscraper.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "I THINK I FORGOT TO GIVE MANKIND THE BOOK OF JEZUBOAD.",
+              "purpose": "Confession",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "Was it important?",
+              "purpose": "Innocent",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "UM.",
+              "purpose": "Stall",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "NO?",
+              "purpose": "Punchline",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch008.txt:L74-L83",
+      "story_job": "Chill the comedy: an angel calmly works out how easily he could drop her.",
+      "required_information": [
+        "info-206",
+        "info-210"
+      ],
+      "reader_state": {
+        "known_before": "He has no excuses left.",
+        "new_information": "Teaching her and refusing her could both end the world, and there is a third option.",
+        "open_question": "Will he do it?"
+      },
+      "information_density_goal": "Medium: thoughts in narrow captions, no balloons after the first panel.",
+      "non_omittable_causality": [
+        "He weighs dropping her because her power is a real danger, not from cruelty."
+      ],
+      "source_lines": {
+        "kept": [
+          "I want to learn about Jezuboad and all the others.",
+          "NO.",
+          "Pleeeeeease?",
+          "A quick calculation. If he dropped her, it would take 4.9 seconds for her to hit the ocean surface.",
+          "The girl's father wouldn't even be angry. What had he expected, sending her to him, flaunting a gift no human should be able to have?",
+          "But if he trained her, then she could boil the oceans whenever she wanted.",
+          "4.9 seconds and his problem could be over.",
+          "The thing was, he had never killed anybody before."
+        ],
+        "adapted": [
+          "Trimmed: If he sent her off, sooner or later she would try something innocuous-looking and make all the rivers in the world run uphill again.",
+          "The arithmetic is drawn as thin gold lines. No fall is shown."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Pleeeeeease",
+          "visual_brief": "Sohu, hands clasped, enormous eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "I want to learn about Jezuboad and all the others.",
+              "purpose": "Sincere",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "NO.",
+              "purpose": "Reflex",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "Pleeeeeease?",
+              "purpose": "The big gun",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "A quick calculation",
+          "visual_brief": "Tall vertical panel: Uriel's open palm at the top with the kayak tiny upon it, and a long emptiness down to the sea, ruled with fine gold measuring lines.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A quick calculation. If he dropped her, it would take 4.9 seconds for her to hit the ocean surface.",
+              "purpose": "The thought",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The girl's father wouldn't even be angry. What had he expected, sending her to him, flaunting a gift no human should be able to have?",
+              "purpose": "Rationalization",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Both ways lead to boiling",
+          "visual_brief": "Two mirrored visions in his irises: an ocean boiling by accident, and an ocean boiling at the will of a grown silhouette.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If he sent her off, sooner or later she would try something innocuous-looking and make all the rivers in the world run uphill again.",
+              "purpose": "Risk one",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "But if he trained her, then she could boil the oceans whenever she wanted.",
+              "purpose": "Risk two",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "4.9 seconds",
+          "visual_brief": "Close on the great hand. The fingers have shifted very slightly. Sohu is still smiling hopefully.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "4.9 seconds and his problem could be over.",
+              "purpose": "Temptation",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The thing was, he had never killed anybody before.",
+              "purpose": "Page-turn line",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch008.txt:L84-L88",
+      "story_job": "Correct the record at length, then find the one line he won't cross.",
+      "required_information": [
+        "info-208",
+        "info-211"
+      ],
+      "reader_state": {
+        "known_before": "He has never killed anybody before.",
+        "new_information": "That is spectacularly untrue. But he has never killed her.",
+        "open_question": "What does he say to her?"
+      },
+      "information_density_goal": "High in the mosaic, almost nothing in the last panel.",
+      "non_omittable_causality": [
+        "What stops him isn't a principle. It's that she can wiggle her ears."
+      ],
+      "source_lines": {
+        "kept": [
+          "Okay, that was completely false.",
+          "He'd erased Taiwan when he couldn't figure out how to debug it. There was that whole debacle with the Red Sea.",
+          "He might have sort of kind of created the bubonic plague just to see if it would work (it had).",
+          "But he'd never killed a specific human.",
+          "Wait, no, that was also completely false.",
+          "But he'd never killed an eight year old girl before. Especially not one who could wiggle her ears."
+        ],
+        "adapted": [
+          "Trimmed: And of course people who were boiling goats in their mothers' milk. Or who looked like the sort of people who might do that.",
+          "Disasters are drawn as small, stylized manuscript scenes with no gore, for the teen rating.",
+          "Belgium, the earthquakes and system resources are cut from the lettering."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Completely false",
+          "visual_brief": "Mosaic one: a map with a tidy blank where an island was, a parted sea closing over tiny chariots, and a rat with an ornate halo of fleas.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Okay, that was completely false.",
+              "purpose": "Punchline to the page turn",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "He'd erased Taiwan when he couldn't figure out how to debug it. There was that whole debacle with the Red Sea.",
+              "purpose": "The list",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "He might have sort of kind of created the bubonic plague just to see if it would work (it had).",
+              "purpose": "The list ends worst",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Also completely false",
+          "visual_brief": "Mosaic two: small robed figures around a cooking pot look up, too late, at a descending beam of light. A goat watches.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But he'd never killed a specific human.",
+              "purpose": "Second attempt",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Wait, no, that was also completely false.",
+              "purpose": "Second correction",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "And of course people who were boiling goats in their mothers' milk. Or who looked like the sort of people who might do that.",
+              "purpose": "Gag pays off",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Her",
+          "visual_brief": "Quiet panel, warm light returning: Sohu in the kayak in the hollow of his hand, looking up, ears mid-wiggle.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But he'd never killed an eight year old girl before. Especially not one who could wiggle her ears.",
+              "purpose": "The line he won't cross",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch008.txt:L89-L98",
+      "story_job": "Seal the apprenticeship, warn of the end of the world, and finish on Jezuboad.",
+      "required_information": [
+        "info-209",
+        "info-212"
+      ],
+      "reader_state": {
+        "known_before": "He won't hurt her, so he must teach her.",
+        "new_information": "The world is slowly failing. Sohu is staying to help hold it together.",
+        "open_question": "How long can the two of them keep it running?"
+      },
+      "information_density_goal": "Medium: a three-beat exchange and one page of scripture.",
+      "non_omittable_causality": [
+        "Uriel states the stakes of the whole series: the system is decaying and someone must maintain it."
+      ],
+      "source_lines": {
+        "kept": [
+          "THIS WILL BE VERY HARD AND NEITHER OF US WILL ENJOY IT.",
+          "I'll enjoy it!",
+          "YOU WILL HAVE TO STAY HERE, IN THE HURRICANE, WITHOUT ANY FRIENDS TO TALK TO.",
+          "I can be friends with you!",
+          "THE SYSTEM OF THE WORLD IS GRADUALLY DECAYING AND ONE DAY SOON IT WILL FALL APART ENTIRELY.",
+          "THE JOB OF MAINTAINING IT UNTIL THAT MOMENT IS THANKLESS AND UNPLEASANT AND YOU CAN NEVER STOP OR ELSE EVERYONE DIES.",
+          "I can help!",
+          "YOU WILL START BY MEMORIZING THE BOOK OF JEZUBOAD WHILE I FIX CONTINENTAL DRIFT.",
+          "READ.",
+          "1) And it came to pass that in the eighth year of Ahab, Jezuboad made a burnt offering in the Temple of the Lord.",
+          "4) Then out of a fiery cloud before him there appeared the Archangel Uriel, whose eyes shone like the sun. 5) And he said with a mighty voice:",
+          "6) “OKAY, LET ME CLEAR ALL OF THIS CONFUSION UP RIGHT NOW, SO NO ONE ELSE EVER HAS TO WORRY ABOUT IT…”"
+        ],
+        "adapted": [
+          "The scripture is trimmed to verses 1, 4, 5 and 6."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Hard",
+          "visual_brief": "Uriel, grave. Sohu, beaming.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THIS WILL BE VERY HARD AND NEITHER OF US WILL ENJOY IT.",
+              "purpose": "Warning one",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I'll enjoy it!",
+              "purpose": "Answer one",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Lonely",
+          "visual_brief": "The storm walls, endless and grey behind them.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "YOU WILL HAVE TO STAY HERE, IN THE HURRICANE, WITHOUT ANY FRIENDS TO TALK TO.",
+              "purpose": "Warning two",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I can be friends with you!",
+              "purpose": "Answer two",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Thankless",
+          "visual_brief": "Behind Uriel, for a moment, the machinery shows through the sky: great wheels of letters, cracked and patched, slowly shedding light.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE SYSTEM OF THE WORLD IS GRADUALLY DECAYING AND ONE DAY SOON IT WILL FALL APART ENTIRELY.",
+              "purpose": "Stakes of the series",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "THE JOB OF MAINTAINING IT UNTIL THAT MOMENT IS THANKLESS AND UNPLEASANT AND YOU CAN NEVER STOP OR ELSE EVERYONE DIES.",
+              "purpose": "Warning three",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I can help!",
+              "purpose": "Answer three",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "First lesson",
+          "visual_brief": "Uriel spins ribbons of letters into a small soft cloud and sets girl and kayak on it with two careful fingers. A glowing book lands in her lap.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "YOU WILL START BY MEMORIZING THE BOOK OF JEZUBOAD WHILE I FIX CONTINENTAL DRIFT.",
+              "purpose": "Acceptance",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "READ.",
+              "purpose": "First command",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "The Book of Jezuboad",
+          "visual_brief": "The open book fills the panel, illuminated in the archangel's own hand. In the margin, a tiny bearded man cowers before a fiery cloud.",
+          "dialogue": [
+            {
+              "speaker": "jezuboad-text",
+              "text": "1) And it came to pass that in the eighth year of Ahab, Jezuboad made a burnt offering in the Temple of the Lord.",
+              "purpose": "Verse 1",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "jezuboad-text",
+              "text": "4) Then out of a fiery cloud before him there appeared the Archangel Uriel, whose eyes shone like the sun. 5) And he said with a mighty voice:",
+              "purpose": "Verses 4 and 5",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "jezuboad-text",
+              "text": "6) “OKAY, LET ME CLEAR ALL OF THIS CONFUSION UP RIGHT NOW, SO NO ONE ELSE EVER HAS TO WORRY ABOUT IT…”",
+              "purpose": "Last line",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "chapter": "ch003",
+  "title": "Interlude ב: The Code of the World + Chapter 3: On A Cloud I Saw A Child",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 13,
+  "reader_promise": "Aaron explains why nothing is a coincidence. Then, in 1990, the overworked archangel who runs the universe meets the eight-year-old girl who can break it by accident.",
+  "must_include": [
+    "The M-S-S pattern across five histories",
+    "Adam Kadmon and the fractal universe",
+    "Uriel is five hundred feet tall and edits reality by moving letters",
+    "KUF YUD KUF: kayak",
+    "Sohu touches the letters and reverses the world's rivers",
+    "Ear-wiggling",
+    "The missing Book of Jezuboad",
+    "The 4.9-second calculation, and why he doesn't",
+    "The system of the world is decaying",
+    "Sohu's father is unnamed and unseen"
+  ],
+  "asset_gaps_before_director_briefs": [
+    {
+      "id": "char-008 (proposed)",
+      "need": "Reference card for Uriel: 500 feet tall, luminous white, golden wings, eyes glowing gold like the sun, plus a scale sheet with Sohu's kayak in his palm",
+      "risk": "He is on ten pages, and his scale will drift without a sheet"
+    },
+    {
+      "id": "char-009 (proposed)",
+      "need": "Reference card for Sohu in 1990: seven or eight, light brown skin, dark brown eyes, braided black hair, life jacket, soaking wet",
+      "risk": "Joint lead of this thread; she must stay the same child throughout"
+    },
+    {
+      "id": "prop: flying kayak and paddle",
+      "need": "One fixed kayak design",
+      "risk": "It returns in later chapters, including source/chapters/ch030.txt"
+    },
+    {
+      "id": "prop: letter streams",
+      "need": "One fixed look for the ribbons of letters: many alphabets, geometric, bursting into rainbow light",
+      "risk": "They are the visual grammar of celestial kabbalah for the rest of the book"
+    },
+    {
+      "id": "set-008 (proposed)",
+      "need": "The eye of the hurricane: walls of cloud, calm sea",
+      "risk": "Setting for ten pages here and the rest of the Uriel and Sohu thread"
+    },
+    {
+      "id": "set-013 (proposed)",
+      "need": "Sohu's courtyard, one inset",
+      "risk": "Must not identify her father or her home"
+    },
+    {
+      "id": "lettering: Hebrew letters",
+      "need": "ק and י must be drawn exactly on page 5. The arrangement ק י ק reads the same in both directions",
+      "risk": "Wrong letters would break the puzzle"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch007.txt:L3-L19",
+      "story_job": "Ask the essay's question as a joke: why would God write Moses's biography before making the world?",
+      "reader_enters_with": "Aaron is a kabbalist who writes for Erica's newspaper.",
+      "reader_leaves_with": "The Torah is older than the world, yet it's mostly about one man. That needs explaining.",
+      "beats": [
+        "Title page",
+        "Before the world",
+        "The angels object",
+        "What Moses doesn't say"
+      ],
+      "tone": "Chatty and irreverent over illuminated-manuscript art",
+      "info_density": "Medium: one question, one comic scene.",
+      "handoff": "Aaron offers evidence from other fields."
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch007.txt:L21-L36",
+      "story_job": "Let the reader see the M-S-S pattern before being told what it is.",
+      "reader_enters_with": "Something odd is hidden in Moses's story.",
+      "reader_leaves_with": "Mass, mitosis, Mesopotamians, Massachusetts, Moses: one pattern at every scale.",
+      "beats": [
+        "Mass",
+        "Mitosis",
+        "Mesopotamians",
+        "Massachusetts",
+        "Moses"
+      ],
+      "tone": "Conspiracy board as cathedral window",
+      "info_density": "High but strictly parallel, so it reads as a list.",
+      "handoff": "The pattern has a shape, and the shape has a name."
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch007.txt:L40-L62",
+      "story_job": "Give the book's central idea one unforgettable image: the world as copies of one shape.",
+      "reader_enters_with": "The same pattern turns up everywhere.",
+      "reader_leaves_with": "Everything is a smaller copy of Adam Kadmon, and the Torah is the seed.",
+      "beats": [
+        "Adam Kadmon",
+        "The seed and the eye"
+      ],
+      "tone": "Awe, with a shrug at the end",
+      "info_density": "Sparse text on a very rich image.",
+      "handoff": "Match cut: the figure's eye becomes the eye of a hurricane over the page turn."
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch008.txt:L3-L5",
+      "story_job": "Reveal Uriel at full scale, running the world by hand.",
+      "reader_enters_with": "Uriel was a voice on Nixon's phone who apologized for the machinery.",
+      "reader_leaves_with": "He is five hundred feet tall, stands in a hurricane, and edits reality letter by letter.",
+      "beats": [
+        "The eye of the hurricane"
+      ],
+      "tone": "Pure wonder",
+      "info_density": "One splash, one block of narration broken in three.",
+      "handoff": "He starts to think aloud."
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch008.txt:L5-L9",
+      "story_job": "Show kabbalistic reasoning at work, with total solemnity, on the word 'kayak'.",
+      "reader_enters_with": "Uriel is watching something invisible.",
+      "reader_leaves_with": "He has deduced that something important involves a kayak.",
+      "beats": [
+        "Tiferet",
+        "The letters form",
+        "The answer",
+        "Which kayak?",
+        "Might it"
+      ],
+      "tone": "Mounting grandeur aimed at a silly word",
+      "info_density": "Medium-high: the diagram and his words build the answer together.",
+      "handoff": "Page turn on the unfinished question."
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch008.txt:L10-L15",
+      "story_job": "Interrupt cosmic contemplation with a screaming child.",
+      "reader_enters_with": "Something important involves a kayak.",
+      "reader_leaves_with": "The something is Sohu, about eight, sent by her father to learn kabbalah.",
+      "beats": [
+        "Impact, nearly",
+        "Caught",
+        "Hello",
+        "Sohu"
+      ],
+      "tone": "Slapstick, then sudden smallness",
+      "info_density": "Light. Speed first, then stillness.",
+      "handoff": "Uriel has never been asked this before."
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch008.txt:L16-L26",
+      "story_job": "Establish the double act: a harried engineer and a polite, immovable child.",
+      "reader_enters_with": "Sohu has asked to be taught.",
+      "reader_leaves_with": "He says no human can touch the letters, so there's no point.",
+      "beats": [
+        "Not my job",
+        "The stare",
+        "Continental drift",
+        "The rant",
+        "Like shadows"
+      ],
+      "tone": "Workplace comedy at mythic scale",
+      "info_density": "Medium-high dialogue, with one rant.",
+      "handoff": "Page turn: she reaches up."
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch008.txt:L27-L32",
+      "story_job": "Sohu does the impossible and nearly wrecks the world.",
+      "reader_enters_with": "No human can touch the letters.",
+      "reader_leaves_with": "She can, and every river on Earth ran backwards for a moment.",
+      "beats": [
+        "She takes one",
+        "The rivers",
+        "Emergency repair",
+        "The catch",
+        "Sort of"
+      ],
+      "tone": "Wonder, panic, sheepishness",
+      "info_density": "Few words until the last panel.",
+      "handoff": "Uriel realizes what he just saw."
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch008.txt:L32-L50",
+      "story_job": "Turn alarm into fascination, through her family and her ears.",
+      "reader_enters_with": "Sohu can touch the letters.",
+      "reader_leaves_with": "Uriel has heard of her. She finds him odd, and he finds her very interesting.",
+      "beats": [
+        "How?",
+        "Flowers",
+        "That Sohu",
+        "Ears, one",
+        "Ears, two",
+        "Ears, three",
+        "Ears, four"
+      ],
+      "tone": "Tender absurdity",
+      "info_density": "Light dialogue with silent beats for timing.",
+      "handoff": "She asks again."
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch008.txt:L51-L73",
+      "story_job": "Uriel sets an impossible test, she passes, and he finds his own mistake.",
+      "reader_enters_with": "He likes her but still says no.",
+      "reader_leaves_with": "She knows the whole Bible. He forgot to publish part of it.",
+      "beats": [
+        "Destroy the world",
+        "The requirement",
+        "Joshua",
+        "Jezuboad",
+        "Everything stops",
+        "Was it important?"
+      ],
+      "tone": "Quick-fire quiz, then embarrassment",
+      "info_density": "High dialogue in short lines.",
+      "handoff": "One more no, and one more please."
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch008.txt:L74-L83",
+      "story_job": "Chill the comedy: an angel calmly works out how easily he could drop her.",
+      "reader_enters_with": "He has no excuses left.",
+      "reader_leaves_with": "Teaching her and refusing her could both end the world, and there is a third option.",
+      "beats": [
+        "Pleeeeeease",
+        "A quick calculation",
+        "Both ways lead to boiling",
+        "4.9 seconds"
+      ],
+      "tone": "Cold, precise and quiet",
+      "info_density": "Medium: thoughts in narrow captions, no balloons after the first panel.",
+      "handoff": "Page turn on 'he had never killed anybody before'."
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch008.txt:L84-L88",
+      "story_job": "Correct the record at length, then find the one line he won't cross.",
+      "reader_enters_with": "He has never killed anybody before.",
+      "reader_leaves_with": "That is spectacularly untrue. But he has never killed her.",
+      "beats": [
+        "Completely false",
+        "Also completely false",
+        "Her"
+      ],
+      "tone": "Black comedy turning gentle",
+      "info_density": "High in the mosaic, almost nothing in the last panel.",
+      "handoff": "He makes up his mind."
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch008.txt:L89-L98",
+      "story_job": "Seal the apprenticeship, warn of the end of the world, and finish on Jezuboad.",
+      "reader_enters_with": "He won't hurt her, so he must teach her.",
+      "reader_leaves_with": "The world is slowly failing. Sohu is staying to help hold it together.",
+      "beats": [
+        "Hard",
+        "Lonely",
+        "Thankless",
+        "First lesson",
+        "The Book of Jezuboad"
+      ],
+      "tone": "Warm, with a shadow, then a last joke",
+      "info_density": "Medium: a three-beat exchange and one page of scripture.",
+      "handoff": "Back to 2017. Aaron finally tells Ana."
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "chapter": "ch003",
+  "page_count": 13,
+  "reviewer": "claude",
+  "review_round": 2,
+  "method": "Visual review of all 13 finished pages, with enlarged crops, against the script, briefs, style guide and novel. Severities are judgements, not measured scores.",
+  "status": "needs_fix",
+  "blocking_open_issues": 2,
+  "severity_counts": {
+    "blocking": 0,
+    "high": 2,
+    "medium": 5,
+    "low": 3
+  },
+  "overall_notes": "A strong chapter. The lettered dialogue and captions are correct on every page, and Uriel and Sohu stay recognisable. The main problem is where Sohu is: in the book Uriel holds her in the air from the catch until he sets her on the cloud, but the briefs didn't say so, and she is often drawn floating on the sea. Fixing pages 7, 8, 9 and 10 is enough. The sea on page 13 can stay, because it reads as if he has lowered her. Pages 1 and 2 have ready-made fixes. After the user's review, page 11 also needs an edit, and pages 5 and 13 need only new lettering.",
+  "page_verdicts": [
+    {
+      "page": 1,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 2,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 3,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 4,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 5,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 6,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 7,
+      "suggested_action": "edit"
+    },
+    {
+      "page": 8,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 9,
+      "suggested_action": "letter"
+    },
+    {
+      "page": 10,
+      "suggested_action": "edit"
+    },
+    {
+      "page": 11,
+      "suggested_action": "edit"
+    },
+    {
+      "page": 12,
+      "suggested_action": "accept"
+    },
+    {
+      "page": 13,
+      "suggested_action": "letter"
+    }
+  ],
+  "confirmed_ok": [
+    "Every caption and balloon matches the page script. The only misspelled words are inside the art on pages 1 and 2.",
+    "Only Uriel speaks in capitals. His words in the Book of Jezuboad are in capitals too.",
+    "Page 5 spells kayak correctly as kuf, yud, kuf.",
+    "Page 9 shows Sohu's father only as a shadow.",
+    "Page 12 shows Taiwan as a blank on the map, and the goat from page 7 returns.",
+    "Page 13 shows the cracks as a fine web, with no lightning.",
+    "The chapter PDF has 13 pages."
+  ],
+  "issues": [
+    {
+      "page": null,
+      "panel": null,
+      "issue_id": "chapter-page-size",
+      "severity": "high",
+      "category": "image_quality",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "All 13 pages are 832x1248, below the 2048 px short edge in config/user-preferences.json, and their 2:3 shape doesn't match its A4 setting.",
+      "edit_instruction": "Wait for the user to choose screen or print, and 2:3 or A4. Then enlarge every page to one size and check the lettering.",
+      "status": "open"
+    },
+    {
+      "page": 8,
+      "panel": 1,
+      "issue_id": "p008-afloat-then-falling",
+      "severity": "high",
+      "category": "continuity",
+      "origin": "brief",
+      "suggested_action": "edit",
+      "description": "Sohu's kayak floats on the sea in panel 1, but in panel 3 she falls because Uriel lets go of her. In the book he is holding her in the air until then (ch008.txt:L12 and L28). The brief didn't say where the kayak was.",
+      "edit_instruction": "Edit panel 1 only, from the corrected brief: the kayak rests on Uriel's open palm, high above the sea.",
+      "status": "fixed"
+    },
+    {
+      "page": 7,
+      "panel": null,
+      "issue_id": "p007-palm-then-sea",
+      "severity": "medium",
+      "category": "continuity",
+      "origin": "brief",
+      "suggested_action": "edit",
+      "description": "Second check: panel 3 is fixed. In panel 5 Sohu is still on the sea, still holding the paddle, and still watching Uriel instead of the letters.",
+      "edit_instruction": "Edit panel 5 only, from the brief.",
+      "status": "open"
+    },
+    {
+      "page": 10,
+      "panel": 6,
+      "issue_id": "p010-sea-before-the-drop",
+      "severity": "medium",
+      "category": "continuity",
+      "origin": "brief",
+      "suggested_action": "edit",
+      "description": "Sohu is floating on the sea here, but on page 11 Uriel works out how long she would take to fall from his hand. The threat works better if he is already holding her. The brief didn't say where she was.",
+      "edit_instruction": "Edit panel 6 only, from the corrected brief: the kayak is on one raised palm, and he fidgets with his robe with the other hand.",
+      "status": "fixed"
+    },
+    {
+      "page": 9,
+      "panel": 2,
+      "issue_id": "p009-letter-drawn-as-paper",
+      "severity": "medium",
+      "category": "accuracy",
+      "origin": "brief",
+      "suggested_action": "edit",
+      "description": "Sohu remembers grabbing a glowing letter of the alphabet, but she is drawn holding a sheet of paper. The brief said only 'a letter in her hand'.",
+      "edit_instruction": "Edit panel 2 from the corrected brief: she pinches a single letter made of light. In the same edit, put the kayak on Uriel's palm in panel 3.",
+      "status": "fixed"
+    },
+    {
+      "page": 6,
+      "panel": 1,
+      "issue_id": "p006-kayak-misses-chest",
+      "severity": "medium",
+      "category": "accuracy",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "The caption says the kayak missed Uriel's head by half an inch, but it passes his chest and is longer than his head. The brief asked for a kayak about a sixth of his head, passing his temple.",
+      "edit_instruction": "Edit panel 1: a much smaller kayak shooting past his temple. Keep the caption, balloon and other panels.",
+      "status": "fixed"
+    },
+    {
+      "page": 1,
+      "panel": 1,
+      "issue_id": "p001-headline",
+      "severity": "medium",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "The newspaper headline reads NEWSBRART NEWSPARR.",
+      "edit_instruction": "Apply the corrected headline-fix render. The headline now reads THE CODE OF THE WORLD, and nothing else has changed. No new image is needed.",
+      "status": "fixed"
+    },
+    {
+      "page": 2,
+      "panel": 4,
+      "issue_id": "p002-constitution",
+      "severity": "low",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "The scroll's title is misspelled, roughly 'Constilatica'.",
+      "edit_instruction": "Apply the corrected constitution-fix render. Nothing else has changed. No new image is needed.",
+      "status": "fixed"
+    },
+    {
+      "page": 6,
+      "panel": 4,
+      "issue_id": "p006-balloon-tail",
+      "severity": "low",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "The tail of 'My name is Sohu' points at the kayak instead of at her.",
+      "edit_instruction": "Fix this in the same edit as panel 1, if possible.",
+      "status": "open"
+    },
+    {
+      "page": null,
+      "panel": null,
+      "issue_id": "uriel-lettering-varies",
+      "severity": "low",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "Uriel's lettering is dark on pages 5, 7, 9, 10 and 13, gold-brown on page 8, and large gold serif for 'HELLO.' on page 6 and 'NO.' on page 11.",
+      "edit_instruction": "The large gold words work as emphasis. Match page 8 to the others when it is edited.",
+      "status": "fixed"
+    },
+    {
+      "page": 12,
+      "panel": 3,
+      "issue_id": "p012-hand-colour",
+      "severity": "low",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "Uriel's hand is a pinkish skin tone. Everywhere else his skin is marble white.",
+      "edit_instruction": "Optional: cool the hand to white.",
+      "status": "open"
+    },
+    {
+      "page": 13,
+      "panel": 5,
+      "issue_id": "p013-sea-behind-book",
+      "severity": "low",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "accept",
+      "description": "Sohu was set on a small cloud in panel 4, but the sea is directly around her here.",
+      "edit_instruction": "Optional: add the edge of the cloud.",
+      "status": "open"
+    },
+    {
+      "page": 9,
+      "panel": 4,
+      "issue_id": "p009-doubled-lettering",
+      "severity": "high",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "letter",
+      "description": "The tops of the words NO ONE CAN show above Uriel's second frame, left over from an earlier lettering pass. In panel 1 a stray pale line crosses the art under his frame.",
+      "edit_instruction": "Letter this page again from the art without lettering.",
+      "status": "open"
+    },
+    {
+      "page": null,
+      "panel": null,
+      "issue_id": "uriel-words-run-together",
+      "severity": "medium",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "letter",
+      "description": "In Uriel's new lettering some words run together, such as THINK IT and FIVE WEEKS on page 7 and OF MADE on page 8. Some letters inside words are too far apart.",
+      "edit_instruction": "Letter at the final page size and keep fractions of a pixel when placing letters. Widen the spaces between words.",
+      "status": "open"
+    },
+    {
+      "page": 10,
+      "panel": 2,
+      "issue_id": "p010-eyes-not-gold",
+      "severity": "medium",
+      "category": "accuracy",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "Uriel's eyes are still dark in panel 2. The user asked for level, glowing gold eyes. Panel 6 and page 8 are fixed.",
+      "edit_instruction": "Edit panel 2: gold eyes, as on his card.",
+      "status": "open"
+    },
+    {
+      "page": 11,
+      "panel": null,
+      "issue_id": "p011-kayak-unchanged",
+      "severity": "medium",
+      "category": "continuity",
+      "origin": "render",
+      "suggested_action": "edit",
+      "description": "The kayak in panels 2 and 4 is the same size as before. The user asked for the proportions of page 8 panel 3.",
+      "edit_instruction": "Edit panels 2 and 4: make the kayak larger beside Sohu.",
+      "status": "open"
+    },
+    {
+      "page": 13,
+      "panel": 5,
+      "issue_id": "p013-scripture-lettering",
+      "severity": "medium",
+      "category": "lettering",
+      "origin": "render",
+      "suggested_action": "letter",
+      "description": "The closing quotation mark faces the wrong way, and the lettering doesn't look like the Garamond that was chosen (B1).",
+      "edit_instruction": "Letter the book again with Garamond and a correct closing mark.",
+      "status": "open"
+    }
+  ],
+  "user_notes": [
+    {
+      "note": "Page 9 panel 2: the letter must be a glowing Hebrew letter.",
+      "handled": "In the brief for page 9."
+    },
+    {
+      "note": "Page 11: the caption about the girl's father is badly aligned.",
+      "handled": "In the brief for page 11."
+    },
+    {
+      "note": "Uriel needs a more intense, monumental font.",
+      "handled": "Waiting for the user's choice. Tests on the real page are in visual-bible/typography/."
+    },
+    {
+      "note": "Pages 9 and 10: Uriel must clearly stand waist-deep in the sea.",
+      "handled": "In the briefs for pages 6, 7, 9 and 10."
+    },
+    {
+      "note": "Page 6 panel 1: drop the narration and use a wider shot, with a vapour trail grazing his temple.",
+      "handled": "Changed in the script, storyboard and brief."
+    },
+    {
+      "note": "Pages 8 and 11: keep Sohu and the kayak in the proportions of page 8 panel 3.",
+      "handled": "In the briefs for pages 6 to 11."
+    },
+    {
+      "note": "Page 8 last panel and page 10 panels 2 and 6: Uriel's eyes are badly drawn.",
+      "handled": "In the briefs for pages 8 and 10. The QC missed this."
+    },
+    {
+      "note": "Page 13: the Book of Jezuboad needs a better font.",
+      "handled": "Waiting for the user's choice. It needs no new image."
+    }
+  ],
+  "recheck_notes": "Second check: the redraws are a clear improvement, and page 6 panel 1 is excellent. Pages 7, 10 and 11 each need one more edit to the art. The lettering faults on pages 7, 8, 9 and 13 can all be solved when the book is lettered at its final size."
+}

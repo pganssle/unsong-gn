@@ -1,0 +1,2084 @@
+{
+  "chapter": "ch003",
+  "title": "Interlude ב: The Code of the World + Chapter 3: On A Cloud I Saw A Child",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch003/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "A newspaper across the top, a wide view of the scroll in darkness, then Sinai beside a close-up of Moses.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "insert",
+          "angle": "top-down",
+          "transition": "chapter opening",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "A cheaply printed alternative newspaper lies open on a cluttered desk. Its article illustration has begun to spill off the page in gold and ink.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“The Code Of The World”, by Aaron Smith-Teller",
+              "anchor": "top-center"
+            },
+            {
+              "text": "Published in the March 2017 issue of the Stevensite Standard.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L7-L9",
+          "critical_info_ids": [
+            "info-201"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide",
+          "angle": "floating",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "Blackness before creation. A single shining scroll unrolls through it, crowded with tiny scenes from one man's life.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Talmud says that God created the Torah nine hundred seventy-four generations before He created the world. Generations of who, I don't know. The Talmud is kind of crazy.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Why would God care so much about one Israelite guy that He would lovingly sketch out his story long before the first day rose upon the universe in which that guy was to live?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L10-L11",
+          "critical_info_ids": [
+            "info-201"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "low from behind Moses",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [
+            {
+              "id": "moses",
+              "outfit": "dusty_robes",
+              "expression": "patient",
+              "position": "bottom-center"
+            }
+          ],
+          "visual_description": "Mount Sinai: a crowd of splendid, indignant angels looms over one small, dusty Moses.",
+          "dialogue": [
+            {
+              "speaker": "angels",
+              "type": "speech",
+              "text": "Who's he? Some random mortal nobody! We're angels! Give it to us!",
+              "anchor": "top-center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L12",
+          "critical_info_ids": [
+            "info-201"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "subject-to-subject",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [
+            {
+              "id": "moses",
+              "outfit": "dusty_robes",
+              "expression": "wry",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close on Moses, one eyebrow raised, politely holding something back.",
+          "dialogue": [
+            {
+              "speaker": "moses",
+              "type": "imagined",
+              "text": "Uh, guys, have you even read the Torah? Four of the five books are totally about me, personally.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Moses doesn't say:",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L13-L17",
+          "critical_info_ids": [
+            "info-201"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Five stacked arched windows, the last one the largest, with a caption band at the very foot.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "arched window",
+          "angle": "flat, ornamental",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "First arch: a young, blazing universe condenses into the first solid particles. Keyword MASS.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Shortly after the Big Bang the universe cooled down long enough to allow mass.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L22-L24",
+          "critical_info_ids": [
+            "info-202"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "arched window",
+          "angle": "flat, ornamental",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "Second arch: a cell divides, its chromosomes drawn like Hebrew letters. Keyword MITOSIS.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Natural history begins deep in the past, but goes into high gear billions of years ago with the appearance of mitosis.",
+              "anchor": "left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L25-L27",
+          "critical_info_ids": [
+            "info-202"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "arched window",
+          "angle": "flat, ornamental",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "Third arch: a ziggurat, and a black pillar of cuneiform law. Keyword MESOPOTAMIANS.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Human history begins deep in the past, but goes into high gear after the rise of the Mesopotamians.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L28-L30",
+          "critical_info_ids": [
+            "info-202"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "arched window",
+          "angle": "flat, ornamental",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "Fourth arch: minutemen on a village green beneath an unrolling constitution. Keyword MASSACHUSETTS.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "American history begins deep in the past, but goes into high gear after the American Revolution starts in Massachusetts.",
+              "anchor": "left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L31-L33",
+          "critical_info_ids": [
+            "info-202"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "arched window",
+          "angle": "flat, ornamental",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [
+            {
+              "id": "moses",
+              "outfit": "dusty_robes",
+              "expression": "calm",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Fifth and largest arch: the same small Moses, stone tablets in his arms. Keyword MOSES.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Bible begins with the creation of the world, but experiences a phase change marked by a man named Moses.",
+              "anchor": "right"
+            },
+            {
+              "text": "Each of these apparently unrelated forms of history starts deep in the past, but experiences a sudden phase change marked by the letters M-S-S in that order, followed shortly by the establishment of a code of laws.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L34-L36",
+          "critical_info_ids": [
+            "info-202"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "A full-bleed splash with one round inset at lower right.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "splash",
+          "angle": "frontal",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "A vast human figure made of light, composed of smaller copies of itself, down to cities, cells and letters.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Gebron and Eleazar define kabbalah as “hidden unity made manifest through patterns of symbols”.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The kabbalistic perspective is that nothing is a coincidence. We believe that the universe is fractal. It has a general shape called Adam Kadmon, and each smaller part of it is a smaller self-similar copy of that whole.",
+              "anchor": "middle-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L40-L41",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "frontal",
+          "transition": "moment-to-moment",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "Round inset: the figure's calm eye, its iris a slow spiral of letters.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Understand the seed, and you understand everything that grows from it. This is the kabbalah. The rest is just commentary.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L62",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "One full-bleed splash.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "splash",
+          "angle": "high three-quarter",
+          "transition": "page-turn reveal (match cut)",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "absorbed",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Looking down into the calm eye of an enormous hurricane, walls of cloud on every side. Uriel stands waist-deep in the sea in luminous white, golden wings half open, eyes glowing gold. Ribbons of coloured letters from every alphabet wheel around him in geometric patterns and burst into rainbow light.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "September 29, 1990. Gulf of Mexico.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Ever since the sky cracked there has been a hurricane off the coast of Louisiana that never moves or decays. In its eye stands the Archangel Uriel.",
+              "anchor": "middle-left"
+            },
+            {
+              "text": "Occasionally he reaches out and snatches one with his colossal hand and inserts it elsewhere in the stream, and then rain falls, or empires crumble, or new islands rise from the deep.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L3-L5",
+          "critical_info_ids": [
+            "info-204"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "Two panels side by side, a full-bleed wide panel, then a triptych beside a narrow panel that is cut off.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "intent",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close on Uriel's huge, intent face. Points of light join into the Tree of Life before him, its centre shining like a mirror.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "TIFERET. THE SUN, BEAUTY, MIRACLES. BUT ALSO REVERSAL. A MIRROR SET AT THE CENTER OF THE TREE, REFLECTING WHATEVER IT SEES.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L6",
+          "critical_info_ids": [
+            "info-205"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "over Uriel's shoulder",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [],
+          "visual_description": "The letter ק blazes on one side of the mirror and again on the other. A small י drops in between them.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE LETTER KUF. BUT DOUBLED. REFLECTED.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "TWO KUFS REFLECTED ABOUT A YUD.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L6",
+          "critical_info_ids": [
+            "info-205"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "alarmed",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Three letters, ק י ק, tower over the sea. The ribbons whirl in agitation. Uriel's wings snap open.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "KUF. YUD. KUF. A KAYAK. SOMETHING IMPORTANT IS HAPPENING INVOLVING A KAYAK.",
+              "anchor": "top-center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L7-L8",
+          "critical_info_ids": [
+            "info-205"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "triptych",
+          "angle": "varied",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [],
+          "visual_description": "Three jewel-like vignettes: a prophet on a jungle river, a crowned youth on a cold sea, a ghostly boat on a river of clocks.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Is it a prophet being carried down a river in Asia? A future king traversing an ocean in Europe? Is the kayak metaphorical?",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L9",
+          "critical_info_ids": [
+            "info-205"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium close-up",
+          "angle": "profile",
+          "transition": "moment-to-moment",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "pondering",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel's face in calm profile, finger to his chin. Far behind his head, a small bulge in the wall of cloud.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Might it…",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L9",
+          "critical_info_ids": [
+            "info-205"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "A full-bleed diagonal action panel, two short panels, then a wide portrait of Sohu.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme wide",
+          "angle": "tilted",
+          "transition": "page-turn reveal",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "screaming",
+              "position": "center"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "startled",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel stands waist-deep in the sea in front of the hurricane's towering cloud wall. A crisp vapour trail bursts out of the wall behind him, and at its tip a tiny kayak shoots past his temple, missing it by an inch. In it, a small girl in a life jacket, braids flying, clutching a paddle.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Oh God help I don't know how to steer help help help somebody help I can't steer!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "FWOOOSH",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch008.txt:L10-L11",
+          "critical_info_ids": [
+            "info-206"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "focused",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "braced",
+              "position": "center"
+            }
+          ],
+          "visual_description": "One enormous, careful hand closes around the kayak in mid-air.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L12",
+          "critical_info_ids": [
+            "info-206"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "point of view",
+          "angle": "frontal",
+          "transition": "subject-to-subject",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "curious",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu's view: a golden eye bigger than her boat fills the panel.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "HELLO.",
+              "anchor": "center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L12-L13",
+          "critical_info_ids": [
+            "info-206"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium full-figure",
+          "angle": "high",
+          "transition": "subject-to-subject",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "terrified_but_determined",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's view: a tiny, soaked girl of seven or eight in his palm, light brown skin, dark brown eyes, braided black hair. She is terrified, but her chin is up.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Oh god I'm so sorry I'm so sorry I didn't mean to do that I couldn't steer.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "My name is Sohu. My father said I should ask you to teach me the kabbalah.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L14-L15",
+          "critical_info_ids": [
+            "info-206"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "A wide two-shot, a thin silent strip, a small panel beside a larger rant, then a wide quiet panel.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "awkward",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "hopeful",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel, awkward, tries to look official. Sohu sits very straight in the kayak on his palm.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM. THAT IS NOT REALLY THE KIND OF THING THAT I DO. THERE ARE HUMANS WHO DO THAT, I THINK.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Father said it had to be you.",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM BUSY.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L16-L18",
+          "critical_info_ids": [
+            "info-206"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme wide",
+          "angle": "side-on",
+          "transition": "moment-to-moment",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "stern",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "shivering",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Silent wide panel: a dripping child and a colossus of light, eye to eye.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L19",
+          "critical_info_ids": [
+            "info-206"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "puzzled",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "weary",
+              "position": "right"
+            }
+          ],
+          "visual_description": "High above the sea, Sohu sits in the kayak on Uriel's raised palm and tilts her head. Uriel's mouth has already opened to explain.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Please?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM BUSY. I AM TRYING TO FIX CONTINENTAL DRIFT.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I…didn't know it was broken.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L20-L22",
+          "critical_info_ids": [
+            "info-204"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium-wide",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "animated",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel in full flow, hands sketching tectonic plates in letters. An island shaped like New Zealand flickers beside him. A small goat glares from a corner of the diagram.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "IT HAS BEEN BROKEN FOR FIVE WEEKS AND FIVE DAYS. I THINK IT BROKE WHEN I RELOADED NEW ZEALAND FROM A BACKUP COPY.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I THINK SOMEBODY BOILED A GOAT IN ITS MOTHER'S MILK. IT IS ALWAYS THAT.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L23-L24",
+          "critical_info_ids": [
+            "info-204"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "over Sohu's shoulder",
+          "transition": "subject-to-subject",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "certain",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "curious",
+              "position": "left"
+            }
+          ],
+          "visual_description": "High above the sea, Uriel passes one hand in front of a ribbon of light. In the kayak on his other palm, unnoticed, Sohu has laid her paddle across her lap and is looking at the letters.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "IF YOU TRIED TO TOUCH THE EMANATIONS OF THE HIGHER WORLDS, THEY WOULD PASS THROUGH YOUR HANDS LIKE SHADOWS.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L25-L26",
+          "critical_info_ids": [
+            "info-206",
+            "info-207"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "A full-bleed glowing panel, three slanted slivers, then a calm wide panel.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "page-turn reveal",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "fascinated",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The kayak rests on Uriel's open palm, high above the sea. Sohu, on tiptoe in it, has a glowing letter between finger and thumb. A string of others follows it like thread, blue to purple to a colour that shouldn't exist.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Sohu reached up and plucked one of the letters from the cloud whirling around them.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The glyphs turned first blue, then purple, then one of the three nameless colors you only see in dreams.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L27",
+          "critical_info_ids": [
+            "info-207"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "sliver",
+          "angle": "tilted",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "September 29, 1990",
+          "characters": [],
+          "visual_description": "A great river in reverse: a waterfall pours upward, and an astonished bargeman is carried backwards.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L27-L30",
+          "critical_info_ids": [
+            "info-207"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "sliver",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "frantic",
+              "position": "center"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "falling",
+              "position": "bottom"
+            }
+          ],
+          "visual_description": "Uriel with a dozen blurred hands, sewing light. Kayak and girl tumble out of the frame below.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "AAIIIEEEE",
+              "anchor": "top-center"
+            }
+          ],
+          "source_span": "source/chapters/ch008.txt:L28",
+          "critical_info_ids": [
+            "info-207"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "sliver",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "eyes_shut",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A huge marble-white hand sweeps in just above the waves and catches girl and kayak.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L28",
+          "critical_info_ids": [
+            "info-207"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "wide two-shot",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "horrified",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "carefully_calm",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Eye level again. Sohu is a wet, horrified bundle. Uriel is composed, a stray letter stuck in his hair.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Sorry sorry sorry what did I do what did I do?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU MIGHT HAVE SORT OF MADE ALL OF THE RIVERS IN THE WORLD RUN IN REVERSE.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I'm so sorry really I didn't mean to.",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "IT IS OKAY. I FIXED THEM.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L29-L32",
+          "critical_info_ids": [
+            "info-207"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "Two panels, a wide panel, then four equal panels in two rows, timed like a newspaper strip.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "astonished",
+              "position": "center"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "small",
+              "position": "bottom-left"
+            }
+          ],
+          "visual_description": "Uriel, standing waist-deep in the sea, leans down over the kayak on his raised palm until his face fills the sky above Sohu.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "WAIT, HOW DID YOU DO THAT?",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I just reached out and grabbed one of those letters.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L32-L34",
+          "critical_info_ids": [
+            "info-207"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide inset",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-013",
+          "setting_time": "A few days earlier",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "play_clothes",
+              "expression": "delighted",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Flashback in soft gold: Sohu in a courtyard, pinching one glowing Hebrew letter, ש, made of golden light, with flowers exploding around her. She holds no paper. A tall man's shadow falls across them.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I saw a letter like those, and I grabbed it, and flowers started growing all over, and then Father got a very stern look on his face.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L35",
+          "critical_info_ids": [
+            "info-206",
+            "info-207"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "wary",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "earnest",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel, standing waist-deep in the sea, draws back, wary, with the kayak still on his raised palm. Sohu considers the question seriously.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "WAIT, ARE YOU THAT SOHU?",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I think I might be the only person named Sohu.",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "OH.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L36-L40",
+          "critical_info_ids": [
+            "info-206"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "helpful",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "firm",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Strip panel 1: Uriel stands waist-deep in the sea, firm, with the kayak on his raised palm. Sohu explains.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "DO OTHERS IN YOUR FAMILY HAVE THIS GIFT?",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "No, I asked them. But they can't wiggle their ears either.",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "NO ONE CAN WIGGLE THEIR EARS.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L42-L44",
+          "critical_info_ids": [
+            "info-208"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "frontal",
+          "transition": "moment-to-moment",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "deadpan",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Strip panel 2: Sohu wiggles her ears.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "wiggle wiggle",
+              "anchor": "both sides"
+            }
+          ],
+          "source_span": "source/chapters/ch008.txt:L45",
+          "critical_info_ids": [
+            "info-208"
+          ]
+        },
+        {
+          "panel": 6,
+          "shot": "close-up",
+          "angle": "frontal",
+          "transition": "moment-to-moment",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "straining",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Strip panel 3: Uriel motionless, brow faintly creased with effort. Letters swarm and collide around his perfectly still ears.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L46",
+          "critical_info_ids": [
+            "info-208"
+          ]
+        },
+        {
+          "panel": 7,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "concerned",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "dignified",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Strip panel 4: the same view as strip panel 1. Sohu, concerned. Uriel, dignified.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Are you all right?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I WAS TRYING TO WIGGLE MY EARS.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU ARE VERY INTERESTING.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L47-L50",
+          "critical_info_ids": [
+            "info-208"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "Two quick panels, a small panel beside a larger argument, a frozen wide strip, then a wide payoff.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "resolute",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "resolute",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel, standing waist-deep in the sea, folds his arms, with the kayak perched on his forearm. Sohu folds hers.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "So will you teach me the kabbalah?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU WOULD PROBABLY DESTROY THE WORLD.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Would not. I like the world.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L51-L55",
+          "critical_info_ids": [
+            "info-206",
+            "info-209"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "lecturing",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "calm",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel stands waist-deep in the sea with the kayak on one palm. With his other hand he conjures an avalanche of glowing correspondences. Sohu is unmoved.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU WOULD HAVE TO MEMORIZE THE ENTIRE BIBLE.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I know the Bible.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L58-L59",
+          "critical_info_ids": [
+            "info-209"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "split close-up",
+          "angle": "eye-level",
+          "transition": "subject-to-subject",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "testing",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "reciting",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel's eyes narrow to gold slits. Sohu's eyes are shut, and small, neat scripture unspools around her.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "JOSHUA 1:8.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Let this book of the law be ever on your lips and in your thoughts day and night, so that you may keep with care everything in it.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L60-L62",
+          "critical_info_ids": [
+            "info-209"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close two-shot",
+          "angle": "profile",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "certain",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "certain",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Noses almost touching across a vast difference in scale.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "JEZUBOAD 4:33.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "There's no Book of Jezuboad.",
+              "anchor": "upper-middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YES THERE IS.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "No there isn't.",
+              "anchor": "lower-middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YES TH…UH OH.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L65-L69",
+          "critical_info_ids": [
+            "info-209"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "wide",
+          "angle": "frontal",
+          "transition": "moment-to-moment",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "frozen",
+              "position": "center"
+            }
+          ],
+          "visual_description": "All the ribbons of letters hang frozen. Uriel stands waist-deep in a motionless sea, with the kayak on his palm, and stares straight out at us.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He said a very un-angelic word.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L70",
+          "critical_info_ids": [
+            "info-209"
+          ]
+        },
+        {
+          "panel": 6,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "mortified",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "innocent",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel stands waist-deep in the sea, with the kayak on his raised palm. With his free hand he fidgets with the edge of his robe, like a schoolboy the size of a skyscraper.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I THINK I FORGOT TO GIVE MANKIND THE BOOK OF JEZUBOAD.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Was it important?",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "NO?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L71-L73",
+          "critical_info_ids": [
+            "info-209"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "A bright strip across the top, then a tall drop down the left with two panels stacked at right.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "pleading",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, hands clasped, enormous eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I want to learn about Jezuboad and all the others.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "NO.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Pleeeeeease?",
+              "anchor": "bottom-center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L74-L76",
+          "critical_info_ids": [
+            "info-206"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme wide vertical",
+          "angle": "side-on",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "expressionless",
+              "position": "top"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "unaware",
+              "position": "top-center"
+            }
+          ],
+          "visual_description": "Tall vertical panel: Uriel's open palm at the top with the kayak tiny upon it, and a long emptiness down to the sea, ruled with fine gold measuring lines.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A quick calculation. If he dropped her, it would take 4.9 seconds for her to hit the ocean surface.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The girl's father wouldn't even be angry. What had he expected, sending her to him, flaunting a gift no human should be able to have?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L77",
+          "critical_info_ids": [
+            "info-210"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "frontal",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "calculating",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Two mirrored visions in his irises: an ocean boiling by accident, and an ocean boiling at the will of a grown silhouette.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If he sent her off, sooner or later she would try something innocuous-looking and make all the rivers in the world run uphill again.",
+              "anchor": "left"
+            },
+            {
+              "text": "But if he trained her, then she could boil the oceans whenever she wanted.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L78-L81",
+          "critical_info_ids": [
+            "info-210"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "hopeful",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close on the great hand. The fingers have shifted very slightly. Sohu is still smiling hopefully.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "4.9 seconds and his problem could be over.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The thing was, he had never killed anybody before.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L82-L83",
+          "critical_info_ids": [
+            "info-210"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Two crowded manuscript bands, then one quiet panel with wide margins.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "mosaic",
+          "angle": "flat, manuscript",
+          "transition": "page-turn reveal",
+          "setting_id": "set-012",
+          "setting_time": "Across history",
+          "characters": [],
+          "visual_description": "Mosaic one: a map with a tidy blank where an island was, a parted sea closing over tiny chariots, and a rat with an ornate halo of fleas.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Okay, that was completely false.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "He'd erased Taiwan when he couldn't figure out how to debug it. There was that whole debacle with the Red Sea.",
+              "anchor": "middle-right"
+            },
+            {
+              "text": "He might have sort of kind of created the bubonic plague just to see if it would work (it had).",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L84",
+          "critical_info_ids": [
+            "info-211"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "mosaic",
+          "angle": "flat, manuscript",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Across history",
+          "characters": [],
+          "visual_description": "Mosaic two: small robed figures around a cooking pot look up, too late, at a descending beam of light. A goat watches.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But he'd never killed a specific human.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Wait, no, that was also completely false.",
+              "anchor": "middle-left"
+            },
+            {
+              "text": "And of course people who were boiling goats in their mothers' milk. Or who looked like the sort of people who might do that.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L84-L87",
+          "critical_info_ids": [
+            "info-211"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "from Uriel's eye level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "trusting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Quiet panel, warm light returning: Sohu in the kayak in the hollow of his hand, looking up, ears mid-wiggle.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But he'd never killed an eight year old girl before. Especially not one who could wiggle her ears.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L88",
+          "critical_info_ids": [
+            "info-208",
+            "info-211"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout_intent": "Two panels side by side, two wide panels, then the open book filling the foot.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "grave",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "beaming",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel, grave. Sohu, beaming.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THIS WILL BE VERY HARD AND NEITHER OF US WILL ENJOY IT.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I'll enjoy it!",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L89-L90",
+          "critical_info_ids": [
+            "info-212"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide two-shot",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "lonely",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "certain",
+              "position": "left"
+            }
+          ],
+          "visual_description": "The storm walls, endless and grey behind them.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU WILL HAVE TO STAY HERE, IN THE HURRICANE, WITHOUT ANY FRIENDS TO TALK TO.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I can be friends with you!",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L91-L92",
+          "critical_info_ids": [
+            "info-212"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "tired",
+              "position": "center"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "resolute",
+              "position": "bottom-left"
+            }
+          ],
+          "visual_description": "Behind Uriel, for a moment, the machinery shows through the sky: great wheels of letters, cracked and patched, slowly shedding light.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE SYSTEM OF THE WORLD IS GRADUALLY DECAYING AND ONE DAY SOON IT WILL FALL APART ENTIRELY.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE JOB OF MAINTAINING IT UNTIL THAT MOMENT IS THANKLESS AND UNPLEASANT AND YOU CAN NEVER STOP OR ELSE EVERYONE DIES.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I can help!",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L93-L94",
+          "critical_info_ids": [
+            "info-212"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "resigned_tenderness",
+              "position": "right"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_soaked",
+              "expression": "delighted",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Uriel spins ribbons of letters into a small soft cloud and sets girl and kayak on it with two careful fingers. A glowing book lands in her lap.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU WILL START BY MEMORIZING THE BOOK OF JEZUBOAD WHILE I FIX CONTINENTAL DRIFT.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "READ.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L95-L97",
+          "critical_info_ids": [
+            "info-212"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "insert",
+          "angle": "over Sohu's shoulder",
+          "transition": "subject-to-subject",
+          "setting_id": "set-008",
+          "setting_time": "September 29, 1990",
+          "characters": [],
+          "visual_description": "The open book fills the panel, illuminated in the archangel's own hand. In the margin, a tiny bearded man cowers before a fiery cloud.",
+          "dialogue": [
+            {
+              "speaker": "jezuboad-text",
+              "type": "scripture",
+              "text": "1) And it came to pass that in the eighth year of Ahab, Jezuboad made a burnt offering in the Temple of the Lord.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "jezuboad-text",
+              "type": "scripture",
+              "text": "4) Then out of a fiery cloud before him there appeared the Archangel Uriel, whose eyes shone like the sun. 5) And he said with a mighty voice:",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "jezuboad-text",
+              "type": "scripture",
+              "text": "6) “OKAY, LET ME CLEAR ALL OF THIS CONFUSION UP RIGHT NOW, SO NO ONE ELSE EVER HAS TO WORRY ABOUT IT…”",
+              "anchor": "bottom-center"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch008.txt:L98",
+          "critical_info_ids": [
+            "info-209",
+            "info-212"
+          ]
+        }
+      ]
+    }
+  ]
+}
