@@ -37,7 +37,8 @@ Under the current approach, people come first: painting style comes directly fro
 | 10 | A people-first test is in `visual-bible/tests/ch006-page-010-people-first/`. Claude and Codex both asked for fixes to the room, the table, the chair and the panel heights. |
 | 2 | The brief and script have been rewritten with six panels and the people first. It has not been painted yet, and its old lettering layout is archived. |
 | 14 | A test has been painted. The style and the kitchen are right, though the people are too small and Ana is in the wrong seat in panel 4. The current file in `clean-art/` is still the older, flat one. |
-| 4-9, 11-13, 15-17 | Old, flat art. Compare each page with its earlier version before repainting, and do not start until the owner approves the approach. |
+| 4, 11 | The briefs have been rewritten with the people first, and are being reviewed. Page 11's script and panels also follow the owner's notes, as passed on by Gemini. Its old lettering layout is archived. |
+| 5-9, 12, 13, 15-17 | Old, flat art. Compare each page with its earlier version before repainting, and do not start until the owner approves the approach. |
 
 Once the art is settled, a few lettering fixes are still queued for `ch006`:
 

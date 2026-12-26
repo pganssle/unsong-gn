@@ -433,8 +433,8 @@
       "panels": [
         {
           "panel": 1,
-          "story_function": "Ana explains why Job is unique and self-aware",
-          "visual_brief": "Ana speaks at the head of the table while Aaron and Ally share one paperback copy, Aaron watching Ana's face more than the page.",
+          "story_function": "Aaron's feelings",
+          "visual_brief": "Close three-shot across the corner of the table. Ana is at the left, waist up and largest, leaning in with one open hand, completely absorbed in what she is saying. Aaron (glasses) is in the middle, chin on his fist and soup spoon forgotten halfway to his mouth, gazing at Ana's face. Ally is at the right, nudging the one slim paperback they share toward Aaron and noticing that Aaron isn't reading it, amused. All three faces are in the lower 60% of the panel. Plain warm wash behind them.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -446,7 +446,7 @@
           "captions": [
             {
               "text": "You didn’t always become interested in what Ana was talking about, but it was hard not to become interested in Ana.",
-              "purpose": "Aaron's tenderness",
+              "purpose": "Aaron's feelings",
               "fidelity": "verbatim"
             }
           ],
@@ -454,13 +454,13 @@
         },
         {
           "panel": 2,
-          "story_function": "Greatest disappointment in literature",
-          "visual_brief": "Tiny, adorable Ana takes a huge theatrical breath, eyes gleaming, lifting her open book.",
+          "story_function": "Set up the whirlwind",
+          "visual_brief": "Ana alone, chest up, short and adorable and about to do something enormous. She has thrown her shoulders back and filled her cheeks with a huge theatrical breath, eyes shining, the open paperback lifted in both hands like a conductor's score. Her loose hair has just begun to lift, and the first cold blue light touches one edge of her face. Plain dark warm wash behind her.",
           "dialogue": [
             {
               "speaker": "char-002",
               "text": "But it’s also the greatest disappointment in the history of literature. Job demands an answer, and God appears in the whirlwind, and God just says…well, open your books.",
-              "purpose": "Lead into whirlwind quote",
+              "purpose": "Set up the whirlwind",
               "fidelity": "trimmed"
             }
           ],
@@ -469,21 +469,19 @@
         },
         {
           "panel": 3,
-          "story_function": "God speaks out of the whirlwind",
-          "visual_brief": "Full-bleed Monstress cosmic watercolor blooming behind Ana at the dining table: swirling indigo-and-gold storm clouds, glowing Art Deco constellations of Pleiades and Orion, and silver lightning bolts cracking across the ceiling.",
+          "story_function": "The whirlwind speech",
+          "visual_brief": "The awe of the whole chapter. Ana stands at the head of the table just left of center, seen from the knees up and about 40% of the panel's height, one arm flung up and the paperback open in the other hand, booming in her best voice of God. Behind and above her the room is gone: a vast whirlwind of indigo and gold cloud spirals out from her, with the Pleiades as a tight cluster of bright stars and Orion clearly recognizable in fine gold lines, and silver lightning forking toward the edges. Along the bottom edge are the near end of the table, candle flames streaming sideways, and the dark shapes of Eli's head and Pirindiel's head and one wing from behind, looking up at her. No walls, no door, no stairs and no zodiac wheel or other symbols.",
           "dialogue": [
             {
               "speaker": "char-002",
-              "style": "verse",
               "text": "“Then the Lord answered Job out of the whirlwind, and said: ‘Where wast thou when I laid the foundations of the earth? … when the morning stars sang together, and all the sons of God shouted for joy?’”",
-              "purpose": "Whirlwind majesty",
+              "purpose": "The whirlwind speech",
               "fidelity": "trimmed"
             },
             {
               "speaker": "char-002",
-              "style": "verse",
               "text": "“Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou send lightnings, that they may go and say unto thee, Here we are?”",
-              "purpose": "Setup for Bill's interruption",
+              "purpose": "Leads to Bill's interruption",
               "fidelity": "trimmed"
             }
           ],
@@ -1182,7 +1180,7 @@
     {
       "page": 11,
       "source_span": "source/chapters/ch010.txt:L288-L301",
-      "story_job": "Unleash the glorious peak-farce climax—flaming sword, three overlapping puns, and Aaron's Thunderclap Name shutting it all down.",
+      "story_job": "Unleash the farce climax: a sword of fire, three overlapping puns with nobody calm, and Aaron's Thunderclap Name shutting it all down.",
       "required_information": [
         "info-605"
       ],
@@ -1208,37 +1206,50 @@
           "Everyone sit down! Pirindiel, sword away! No more theodicy! Time for dessert!"
         ],
         "adapted": [
-          "Trimmed: I reached into my pocket, pulled out my scroll wheel, and activated the Thunderclap Name."
+          "Shown, not narrated: Aaron pulls out the scroll wheel and activates the Thunderclap Name.",
+          "Reordered: Bill's Ithaca line now comes after the two dessert lines, so that Ana answers Erica directly."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Total dining-room pandemonium: flaming sword + three overlapping puns",
-          "visual_brief": "Full-bleed Renaissance-farce watercolor explosion: Erica holds a chocolate cake aloft screaming as towering winged Pirindiel vaults forward wielding a blinding golden-orange SWORD OF FIRE; on the right Ally yanks the Book of Job away from Ana; in the center Bill clutches his head in sudden pun-induced agony; in the foreground Aaron calmly reaches into his pocket.",
+          "story_function": "Sets Pirindiel off",
+          "visual_brief": "Utter chaos, packed edge to edge, with every person caught mid-movement and overlapping someone else. Nobody is calm and nobody sits still. FAR LEFT: Erica, large, waist up, reels back with a chocolate cake on a plate held up in both hands, screaming. LEFT OF CENTER, behind the table: Pirindiel hurtles toward her from the right, already past Zoe, huge wings swept up and trailing back to the right over the diners, thrusting a blazing golden-orange sword of fire to the left, face lit from below with holy panic. BEHIND THE TABLE under the wings: Zoe dives low against the table, hair flying, arms over her chest, and Eli, to her right, is thrown backward in Pirindiel's wake with his chair tipping, clear of Pirindiel's legs. FOREGROUND LEFT OF CENTER: Bill, large, twisted round in his seat toward us, clutches his head with both hands, eyes popping, in agony at a pun. RIGHT: Ally and Ana (at the far right) both haul on one bent paperback, Ana yelling over it with delight and outrage. FOREGROUND RIGHT, ducking under the book between them: Aaron (glasses), teeth gritted, has just yanked a small brass and wood scroll wheel out of a hoodie pocket. In the air: pasta, a mug, a spoon and a toppling candle.",
           "dialogue": [
             {
               "speaker": "char-004",
-              "text": "It’s devil’s food cake! It’s just dessert!",
-              "purpose": "Trigger Pirindiel",
-              "fidelity": "trimmed"
+              "text": "It’s devil’s food cake!",
+              "purpose": "Sets Pirindiel off",
+              "fidelity": "verbatim"
             },
             {
               "speaker": "char-005",
               "text": "NO!",
-              "purpose": "Angelic charge",
+              "purpose": "The charge",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-002",
-              "text": "HELP! IMMIGRANTS ARE STEALING MY JOB! And NO—there are no just deserts!",
-              "purpose": "Double Job pun",
+              "text": "HELP! IMMIGRANTS ARE STEALING MY JOB!",
+              "purpose": "The Job pun",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-004",
+              "text": "It’s just dessert!",
+              "purpose": "Sets up the pun",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "NO! There are no just deserts!",
+              "purpose": "The deserts pun",
               "fidelity": "trimmed"
             },
             {
               "speaker": "char-010",
               "text": "WAIT! I just got it! The house is called Ithaca because it’s where theodicy happens. Fuck fuck fuck fuck fuck.",
-              "purpose": "Ithaca pun payoff",
+              "purpose": "The Ithaca pun",
               "fidelity": "verbatim"
             }
           ],
@@ -1246,46 +1257,48 @@
           "sfx": [
             {
               "text": "FWOOSH!",
-              "purpose": "Flaming sword igniting",
+              "purpose": "Sword of fire",
               "fidelity": "adaptation_added"
             }
           ]
         },
         {
           "panel": 2,
-          "story_function": "Aaron activates the Thunderclap Name on his scroll wheel",
-          "visual_brief": "Close-up of Aaron's hand pulling his brass-and-wood kabbalistic scroll wheel from his pocket and snapping it open—releasing a sharp white-gold Art Deco shockwave ring.",
+          "story_function": "The Thunderclap Name",
+          "visual_brief": "Aaron, waist up, facing us, jaw set and completely fed up, thrusts the open scroll wheel up and forward in both hands so that it is large in the foreground. White-gold light bursts out of it in sharp rings that blow back the hoodie and hair and flash on the glasses. The rings and rays reach the top border of the panel. Dark plain wash behind. The scroll wheel's paper is blank.",
           "dialogue": [],
-          "captions": [
-            {
-              "text": "I reached into my pocket, pulled out my scroll wheel, and activated the Thunderclap Name.",
-              "purpose": "Show the scroll wheel prop",
-              "fidelity": "verbatim"
-            }
-          ],
+          "captions": [],
           "sfx": [
             {
-              "text": "KRA-BOOOOM!",
-              "purpose": "Thunderclap Name",
+              "text": "KA-BOOOOOOOOOOM!",
+              "purpose": "The Thunderclap Name",
               "fidelity": "adaptation_added"
             }
           ]
         },
         {
           "panel": 3,
-          "story_function": "Instant silence; time for dessert",
-          "visual_brief": "Dead quiet, wisps of smoke curling near the ceiling. Pirindiel sheepishly extinguishes his flaming sword; Erica slumps with the cake; everyone freezes.",
+          "story_function": "Everyone is stunned",
+          "visual_brief": "One wide strip split into three tight insets of equal width with thin slanted borders, each a face filling its frame, lit by a white-gold flash. Left: Pirindiel, hands clamped over the ears, eyes squeezed shut, wings up round the head. Middle: Ana, wincing, a finger in each ear. Right: Ally, palms over her ears, mouth a small round O.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Relief",
+          "visual_brief": "Sudden silence, close and tight. Aaron is large at the right, chest up in three-quarter view, still holding up the smoking scroll wheel in one hand and pointing sternly down at the chairs with the other. Erica is at the left, chest up, hair askew, hugging the miraculously intact cake, limp with relief. Between them, smaller, are three ashamed faces in a cluster: Pirindiel with drooping wings, hiding a smoking, burnt-out sword hilt; then Ally, biting her lip; then Ana, looking down, with the crumpled book between Ally and Ana. Thin wisps of smoke. Plain wash behind.",
           "dialogue": [
             {
               "speaker": "char-004",
               "text": "Thanks, Aaron.",
-              "purpose": "Deflated gratitude",
+              "purpose": "Relief",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
               "text": "Everyone sit down! Pirindiel, sword away! No more theodicy! Time for dessert!",
-              "purpose": "Close Part III cleanly",
+              "purpose": "Order restored",
               "fidelity": "verbatim"
             }
           ],

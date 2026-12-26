@@ -56,7 +56,7 @@ The 3D views differ on some of these, so follow this list instead:
 
 ## Camera rules
 1. Never show the whole group in a row facing the reader. For a group shot, look along the table from a corner, or over someone's shoulder.
-2. Keep the camera on the **south** side of the line from Ana to Erica for most of the scene. Then Ana stays on the left and Erica on the right. Three panels look south from the north side, to show the faces of Eli, Zoe and Pirindiel: p7.1, p9.4 and p10.1. In those, Erica's end is on the left and Ana's is on the right. Don't cross the line anywhere else.
+2. Keep the camera on the **south** side of the line from Ana to Erica for most of the scene. Then Ana stays on the left and Erica on the right. Five panels look south from the north side: p7.1, p9.4 and p10.1, to show the faces of Eli, Zoe and Pirindiel, and p11.1 and p11.4, so that Erica's lines are read before Ana's. In those, Erica's end is on the left and Ana's is on the right. Don't cross the line anywhere else.
 3. A long-side shot always has someone's back or profile in the foreground.
 
 ## Suggested views
@@ -69,6 +69,7 @@ The 3D views differ on some of these, so follow this list instead:
 | p8.3 | Over Zoe's shoulder, looking northwest | Ana and Aaron facing each other across the corner. Ally and Bill laugh beside Aaron, and Eli and Pirindiel laugh in profile or from behind |
 | p9.4 | From beside Aaron, looking south | Pirindiel worried, with the wings filling the open side |
 | p10.1 | Over Ally's shoulder, looking south and east | Erica leaning in, then Eli and Pirindiel |
+| p11.1 | From the north side, looking south | Erica at the far left, Pirindiel charging from right to left behind the table, Ana at the far right |
 | p10.3 | Low, from the east end | Ana standing on the chair, with Pirindiel rising beside her |
 
 ## Checked against the novel (Chapter 10)

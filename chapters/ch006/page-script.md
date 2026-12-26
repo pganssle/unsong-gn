@@ -89,21 +89,21 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Have Ana frame Job as the Bible's great self-aware disappointment, then unleash the awe of God's whirlwind speech.*
 
-**Layout**: Two grounded table panels across the top; one sweeping full-bleed cosmic whirlwind splash across the bottom half with tiny Ana booming at its center.
+**Layout**: Two close panels across the top: Ana with Aaron and Ally on the left, and Ana alone on the right. Below, one full-bleed splash of the whirlwind bursting out from behind Ana.
 
-**Panel 1.** Ana speaks at the head of the table while Aaron and Ally share one paperback copy, Aaron watching Ana's face more than the page.
+**Panel 1.** Close three-shot across the corner of the table. Ana is at the left, waist up and largest, leaning in with one open hand, completely absorbed in what she is saying. Aaron (glasses) is in the middle, chin on his fist and soup spoon forgotten halfway to his mouth, gazing at Ana's face. Ally is at the right, nudging the one slim paperback they share toward Aaron and noticing that Aaron isn't reading it, amused. All three faces are in the lower 60% of the panel. Plain warm wash behind them.
 
 - CAPTION: You didn’t always become interested in what Ana was talking about, but it was hard not to become interested in Ana.
 - ANA (speech): The Book of Job. Totally unique among Biblical manuscripts. This thing is old. And Job is…it’s self-aware. If God is good and all-powerful, how come there’s so much evil in the world? Job is the book where someone actually asks God directly. *(trimmed)*
 
-**Panel 2.** Tiny, adorable Ana takes a huge theatrical breath, eyes gleaming, lifting her open book.
+**Panel 2.** Ana alone, chest up, short and adorable and about to do something enormous. She has thrown her shoulders back and filled her cheeks with a huge theatrical breath, eyes shining, the open paperback lifted in both hands like a conductor's score. Her loose hair has just begun to lift, and the first cold blue light touches one edge of her face. Plain dark warm wash behind her.
 
 - ANA (speech): But it’s also the greatest disappointment in the history of literature. Job demands an answer, and God appears in the whirlwind, and God just says…well, open your books. *(trimmed)*
 
-**Panel 3.** Full-bleed Monstress cosmic watercolor blooming behind Ana at the dining table: swirling indigo-and-gold storm clouds, glowing Art Deco constellations of Pleiades and Orion, and silver lightning bolts cracking across the ceiling.
+**Panel 3.** The awe of the whole chapter. Ana stands at the head of the table just left of center, seen from the knees up and about 40% of the panel's height, one arm flung up and the paperback open in the other hand, booming in her best voice of God. Behind and above her the room is gone: a vast whirlwind of indigo and gold cloud spirals out from her, with the Pleiades as a tight cluster of bright stars and Orion clearly recognizable in fine gold lines, and silver lightning forking toward the edges. Along the bottom edge are the near end of the table, candle flames streaming sideways, and the dark shapes of Eli's head and Pirindiel's head and one wing from behind, looking up at her. No walls, no door, no stairs and no zodiac wheel or other symbols.
 
-- ANA (verse): “Then the Lord answered Job out of the whirlwind, and said: ‘Where wast thou when I laid the foundations of the earth? … when the morning stars sang together, and all the sons of God shouted for joy?’” *(trimmed)*
-- ANA (verse): “Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou send lightnings, that they may go and say unto thee, Here we are?” *(trimmed)*
+- ANA (speech): “Then the Lord answered Job out of the whirlwind, and said: ‘Where wast thou when I laid the foundations of the earth? … when the morning stars sang together, and all the sons of God shouted for joy?’” *(trimmed)*
+- ANA (speech): “Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou send lightnings, that they may go and say unto thee, Here we are?” *(trimmed)*
 
 ## Page 5
 
@@ -256,24 +256,28 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 ## Page 11
 
-*Unleash the glorious peak-farce climax—flaming sword, three overlapping puns, and Aaron's Thunderclap Name shutting it all down.*
+*Unleash the farce climax: a sword of fire, three overlapping puns with nobody calm, and Aaron's Thunderclap Name shutting it all down.*
 
-**Layout**: Big explosive full-bleed chaos panel across the top two-thirds (Pirindiel's flaming sword blazing across the dining room while everyone shouts); Thunderclap scroll-wheel flash bottom-left; stunned smoky silence bottom-right.
+**Layout**: Full-bleed chaos across the top half. Below left, a tall panel of Aaron setting off the Thunderclap Name, with its boom bursting out and running along the gutter under the chaos. Below right, a strip of three tight insets of people grabbing their ears, above a close, ashamed aftermath.
 
-**Panel 1.** Full-bleed Renaissance-farce watercolor explosion: Erica holds a chocolate cake aloft screaming as towering winged Pirindiel vaults forward wielding a blinding golden-orange SWORD OF FIRE; on the right Ally yanks the Book of Job away from Ana; in the center Bill clutches his head in sudden pun-induced agony; in the foreground Aaron calmly reaches into his pocket.
+**Panel 1.** Utter chaos, packed edge to edge, with every person caught mid-movement and overlapping someone else. Nobody is calm and nobody sits still. FAR LEFT: Erica, large, waist up, reels back with a chocolate cake on a plate held up in both hands, screaming. LEFT OF CENTER, behind the table: Pirindiel hurtles toward her from the right, already past Zoe, huge wings swept up and trailing back to the right over the diners, thrusting a blazing golden-orange sword of fire to the left, face lit from below with holy panic. BEHIND THE TABLE under the wings: Zoe dives low against the table, hair flying, arms over her chest, and Eli, to her right, is thrown backward in Pirindiel's wake with his chair tipping, clear of Pirindiel's legs. FOREGROUND LEFT OF CENTER: Bill, large, twisted round in his seat toward us, clutches his head with both hands, eyes popping, in agony at a pun. RIGHT: Ally and Ana (at the far right) both haul on one bent paperback, Ana yelling over it with delight and outrage. FOREGROUND RIGHT, ducking under the book between them: Aaron (glasses), teeth gritted, has just yanked a small brass and wood scroll wheel out of a hoodie pocket. In the air: pasta, a mug, a spoon and a toppling candle.
 
-- ERICA (speech): It’s devil’s food cake! It’s just dessert! *(trimmed)*
+- ERICA (speech): It’s devil’s food cake!
 - PIRINDIEL (speech): NO!
-- ANA (speech): HELP! IMMIGRANTS ARE STEALING MY JOB! And NO—there are no just deserts! *(trimmed)*
-- BILL DODD (speech): WAIT! I just got it! The house is called Ithaca because it’s where theodicy happens. Fuck fuck fuck fuck fuck.
 - SFX: FWOOSH! *(added)*
+- ANA (speech): HELP! IMMIGRANTS ARE STEALING MY JOB!
+- ERICA (speech): It’s just dessert!
+- ANA (speech): NO! There are no just deserts! *(trimmed)*
+- BILL DODD (speech): WAIT! I just got it! The house is called Ithaca because it’s where theodicy happens. Fuck fuck fuck fuck fuck.
 
-**Panel 2.** Close-up of Aaron's hand pulling his brass-and-wood kabbalistic scroll wheel from his pocket and snapping it open—releasing a sharp white-gold Art Deco shockwave ring.
+**Panel 2.** Aaron, waist up, facing us, jaw set and completely fed up, thrusts the open scroll wheel up and forward in both hands so that it is large in the foreground. White-gold light bursts out of it in sharp rings that blow back the hoodie and hair and flash on the glasses. The rings and rays reach the top border of the panel. Dark plain wash behind. The scroll wheel's paper is blank.
 
-- CAPTION: I reached into my pocket, pulled out my scroll wheel, and activated the Thunderclap Name.
-- SFX: KRA-BOOOOM! *(added)*
+- SFX: KA-BOOOOOOOOOOM! *(added)*
 
-**Panel 3.** Dead quiet, wisps of smoke curling near the ceiling. Pirindiel sheepishly extinguishes his flaming sword; Erica slumps with the cake; everyone freezes.
+**Panel 3.** One wide strip split into three tight insets of equal width with thin slanted borders, each a face filling its frame, lit by a white-gold flash. Left: Pirindiel, hands clamped over the ears, eyes squeezed shut, wings up round the head. Middle: Ana, wincing, a finger in each ear. Right: Ally, palms over her ears, mouth a small round O.
+
+
+**Panel 4.** Sudden silence, close and tight. Aaron is large at the right, chest up in three-quarter view, still holding up the smoking scroll wheel in one hand and pointing sternly down at the chairs with the other. Erica is at the left, chest up, hair askew, hugging the miraculously intact cake, limp with relief. Between them, smaller, are three ashamed faces in a cluster: Pirindiel with drooping wings, hiding a smoking, burnt-out sword hilt; then Ally, biting her lip; then Ana, looking down, with the crumpled book between Ally and Ana. Thin wisps of smoke. Plain wash behind.
 
 - ERICA (speech): Thanks, Aaron.
 - AARON (speech): Everyone sit down! Pirindiel, sword away! No more theodicy! Time for dessert!

@@ -549,12 +549,12 @@
     },
     {
       "page": 4,
-      "layout_intent": "Two grounded table panels across the top; one sweeping full-bleed cosmic whirlwind splash across the bottom half with tiny Ana booming at its center.",
+      "layout_intent": "Two close panels across the top: Ana with Aaron and Ally on the left, and Ana alone on the right. Below, one full-bleed splash of the whirlwind bursting out from behind Ana.",
       "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
-          "shot": "medium",
+          "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-016",
@@ -563,35 +563,35 @@
             {
               "id": "char-002",
               "outfit": "cardigan_blonde_bun",
-              "expression": "earnest_captivating",
+              "expression": "absorbed_captivating",
               "position": "left"
             },
             {
               "id": "char-001",
               "outfit": "casual_glasses",
               "expression": "enraptured",
-              "position": "right"
+              "position": "center"
             },
             {
               "id": "char-014",
-              "outfit": "neat_blouse",
-              "expression": "sharing_book",
+              "outfit": "teal_jacket_coral_blouse",
+              "expression": "amused_sharing_book",
               "position": "right"
             }
           ],
-          "visual_description": "Ana speaks at the head of the table while Aaron and Ally share one paperback copy, Aaron watching Ana's face more than the page.",
+          "visual_description": "Close three-shot across the corner of the table. Ana is at the left, waist up and largest, leaning in with one open hand, completely absorbed in what she is saying. Aaron (glasses) is in the middle, chin on his fist and soup spoon forgotten halfway to his mouth, gazing at Ana's face. Ally is at the right, nudging the one slim paperback they share toward Aaron and noticing that Aaron isn't reading it, amused. All three faces are in the lower 60% of the panel. Plain warm wash behind them.",
           "dialogue": [
             {
               "speaker": "char-002",
               "type": "speech",
               "text": "The Book of Job. Totally unique among Biblical manuscripts. This thing is old. And Job is…it’s self-aware. If God is good and all-powerful, how come there’s so much evil in the world? Job is the book where someone actually asks God directly.",
-              "anchor": "top-left"
+              "anchor": "top-right"
             }
           ],
           "captions": [
             {
               "text": "You didn’t always become interested in what Ana was talking about, but it was hard not to become interested in Ana.",
-              "anchor": "bottom-right"
+              "anchor": "top-left"
             }
           ],
           "sfx": [],
@@ -602,8 +602,8 @@
         },
         {
           "panel": 2,
-          "shot": "medium close-up",
-          "angle": "eye-level",
+          "shot": "close-up",
+          "angle": "slightly low",
           "transition": "action-to-action",
           "setting_id": "set-016",
           "setting_time": "Flashback — Sunday night",
@@ -611,11 +611,11 @@
             {
               "id": "char-002",
               "outfit": "cardigan_blonde_bun",
-              "expression": "dramatic_inhale",
+              "expression": "huge_theatrical_breath",
               "position": "center"
             }
           ],
-          "visual_description": "Tiny, adorable Ana takes a huge theatrical breath, eyes gleaming, lifting her open book.",
+          "visual_description": "Ana alone, chest up, short and adorable and about to do something enormous. She has thrown her shoulders back and filled her cheeks with a huge theatrical breath, eyes shining, the open paperback lifted in both hands like a conductor's score. Her loose hair has just begun to lift, and the first cold blue light touches one edge of her face. Plain dark warm wash behind her.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -635,30 +635,42 @@
           "panel": 3,
           "shot": "wide",
           "angle": "low",
-          "transition": "aspect-to-aspect",
+          "transition": "action-to-action",
           "setting_id": "set-016",
-          "setting_time": "Flashback — Sunday night (visualized poetry)",
+          "setting_time": "Flashback — Sunday night",
           "characters": [
             {
               "id": "char-002",
               "outfit": "cardigan_blonde_bun",
               "expression": "booming_god_voice",
               "position": "center"
+            },
+            {
+              "id": "char-013",
+              "outfit": "burgundy_cardigan",
+              "expression": "awestruck_from_behind",
+              "position": "center"
+            },
+            {
+              "id": "char-005",
+              "outfit": "denim_jacket_wings",
+              "expression": "awestruck_from_behind",
+              "position": "left"
             }
           ],
-          "visual_description": "Full-bleed Monstress cosmic watercolor blooming behind Ana at the dining table: swirling indigo-and-gold storm clouds, glowing Art Deco constellations of Pleiades and Orion, and silver lightning bolts cracking across the ceiling.",
+          "visual_description": "The awe of the whole chapter. Ana stands at the head of the table just left of center, seen from the knees up and about 40% of the panel's height, one arm flung up and the paperback open in the other hand, booming in her best voice of God. Behind and above her the room is gone: a vast whirlwind of indigo and gold cloud spirals out from her, with the Pleiades as a tight cluster of bright stars and Orion clearly recognizable in fine gold lines, and silver lightning forking toward the edges. Along the bottom edge are the near end of the table, candle flames streaming sideways, and the dark shapes of Eli's head and Pirindiel's head and one wing from behind, looking up at her. No walls, no door, no stairs and no zodiac wheel or other symbols.",
           "dialogue": [
             {
               "speaker": "char-002",
-              "type": "verse",
+              "type": "speech",
               "text": "“Then the Lord answered Job out of the whirlwind, and said: ‘Where wast thou when I laid the foundations of the earth? … when the morning stars sang together, and all the sons of God shouted for joy?’”",
               "anchor": "top-left"
             },
             {
               "speaker": "char-002",
-              "type": "verse",
+              "type": "speech",
               "text": "“Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou send lightnings, that they may go and say unto thee, Here we are?”",
-              "anchor": "bottom-right"
+              "anchor": "right"
             }
           ],
           "captions": [],
@@ -1657,60 +1669,72 @@
     },
     {
       "page": 11,
-      "layout_intent": "Big explosive full-bleed chaos panel across the top two-thirds (Pirindiel's flaming sword blazing across the dining room while everyone shouts); Thunderclap scroll-wheel flash bottom-left; stunned smoky silence bottom-right.",
+      "layout_intent": "Full-bleed chaos across the top half. Below left, a tall panel of Aaron setting off the Thunderclap Name, with its boom bursting out and running along the gutter under the chaos. Below right, a strip of three tight insets of people grabbing their ears, above a close, ashamed aftermath.",
       "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
           "shot": "wide",
-          "angle": "low",
+          "angle": "slightly low, tilted",
           "transition": "action-to-action",
           "setting_id": "set-016",
           "setting_time": "Flashback — Sunday night",
           "characters": [
             {
               "id": "char-004",
-              "outfit": "apron_punk",
-              "expression": "ducking_cake_panicked",
+              "outfit": "punk_jacket",
+              "expression": "screaming_cake_aloft",
               "position": "left"
             },
             {
               "id": "char-005",
-              "outfit": "awkward_wings_tunic",
-              "expression": "blazing_zeal",
+              "outfit": "denim_jacket_wings",
+              "expression": "holy_panic_charging",
               "position": "center"
             },
             {
-              "id": "char-002",
-              "outfit": "cardigan_blonde_bun",
-              "expression": "shouting_gleeful_panic",
-              "position": "right"
+              "id": "char-015",
+              "outfit": "tight_pink_yud_tshirt",
+              "expression": "diving_clear",
+              "position": "center"
             },
             {
-              "id": "char-014",
-              "outfit": "neat_blouse",
-              "expression": "holding_book_triumphant",
-              "position": "right"
+              "id": "char-013",
+              "outfit": "burgundy_cardigan",
+              "expression": "tipping_backward",
+              "position": "center"
             },
             {
               "id": "char-010",
               "outfit": "rumpled_shirt",
-              "expression": "mind_blown_hands_on_head",
+              "expression": "pun_agony_clutching_head",
               "position": "center"
+            },
+            {
+              "id": "char-014",
+              "outfit": "teal_jacket_coral_blouse",
+              "expression": "hauling_on_book",
+              "position": "right"
             },
             {
               "id": "char-001",
               "outfit": "casual_glasses",
-              "expression": "reaching_for_pocket",
-              "position": "left"
+              "expression": "grabbing_scroll_wheel",
+              "position": "right"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "yelling_delighted_outrage",
+              "position": "right"
             }
           ],
-          "visual_description": "Full-bleed Renaissance-farce watercolor explosion: Erica holds a chocolate cake aloft screaming as towering winged Pirindiel vaults forward wielding a blinding golden-orange SWORD OF FIRE; on the right Ally yanks the Book of Job away from Ana; in the center Bill clutches his head in sudden pun-induced agony; in the foreground Aaron calmly reaches into his pocket.",
+          "visual_description": "Utter chaos, packed edge to edge, with every person caught mid-movement and overlapping someone else. Nobody is calm and nobody sits still. FAR LEFT: Erica, large, waist up, reels back with a chocolate cake on a plate held up in both hands, screaming. LEFT OF CENTER, behind the table: Pirindiel hurtles toward her from the right, already past Zoe, huge wings swept up and trailing back to the right over the diners, thrusting a blazing golden-orange sword of fire to the left, face lit from below with holy panic. BEHIND THE TABLE under the wings: Zoe dives low against the table, hair flying, arms over her chest, and Eli, to her right, is thrown backward in Pirindiel's wake with his chair tipping, clear of Pirindiel's legs. FOREGROUND LEFT OF CENTER: Bill, large, twisted round in his seat toward us, clutches his head with both hands, eyes popping, in agony at a pun. RIGHT: Ally and Ana (at the far right) both haul on one bent paperback, Ana yelling over it with delight and outrage. FOREGROUND RIGHT, ducking under the book between them: Aaron (glasses), teeth gritted, has just yanked a small brass and wood scroll wheel out of a hoodie pocket. In the air: pasta, a mug, a spoon and a toppling candle.",
           "dialogue": [
             {
               "speaker": "char-004",
               "type": "speech",
-              "text": "It’s devil’s food cake! It’s just dessert!",
+              "text": "It’s devil’s food cake!",
               "anchor": "top-left"
             },
             {
@@ -1722,8 +1746,20 @@
             {
               "speaker": "char-002",
               "type": "speech",
-              "text": "HELP! IMMIGRANTS ARE STEALING MY JOB! And NO—there are no just deserts!",
+              "text": "HELP! IMMIGRANTS ARE STEALING MY JOB!",
               "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "It’s just dessert!",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "NO! There are no just deserts!",
+              "anchor": "middle-right"
             },
             {
               "speaker": "char-010",
@@ -1746,8 +1782,8 @@
         },
         {
           "panel": 2,
-          "shot": "close-up",
-          "angle": "eye-level",
+          "shot": "medium close-up",
+          "angle": "low",
           "transition": "action-to-action",
           "setting_id": "set-016",
           "setting_time": "Flashback — Sunday night",
@@ -1755,22 +1791,17 @@
             {
               "id": "char-001",
               "outfit": "casual_glasses",
-              "expression": "fed_up",
+              "expression": "fed_up_unleashing",
               "position": "center"
             }
           ],
-          "visual_description": "Close-up of Aaron's hand pulling his brass-and-wood kabbalistic scroll wheel from his pocket and snapping it open—releasing a sharp white-gold Art Deco shockwave ring.",
+          "visual_description": "Aaron, waist up, facing us, jaw set and completely fed up, thrusts the open scroll wheel up and forward in both hands so that it is large in the foreground. White-gold light bursts out of it in sharp rings that blow back the hoodie and hair and flash on the glasses. The rings and rays reach the top border of the panel. Dark plain wash behind. The scroll wheel's paper is blank.",
           "dialogue": [],
-          "captions": [
-            {
-              "text": "I reached into my pocket, pulled out my scroll wheel, and activated the Thunderclap Name.",
-              "anchor": "top-left"
-            }
-          ],
+          "captions": [],
           "sfx": [
             {
-              "text": "KRA-BOOOOM!",
-              "anchor": "center"
+              "text": "KA-BOOOOOOOOOOM!",
+              "anchor": "top, breaking out along the gutter"
             }
           ],
           "source_span": "source/chapters/ch010.txt:L298",
@@ -1780,44 +1811,92 @@
         },
         {
           "panel": 3,
-          "shot": "wide",
+          "shot": "extreme close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-016",
           "setting_time": "Flashback — Sunday night",
           "characters": [
             {
-              "id": "char-001",
-              "outfit": "casual_glasses",
-              "expression": "exasperated_commander",
+              "id": "char-005",
+              "outfit": "denim_jacket_wings",
+              "expression": "ears_covered",
               "position": "left"
             },
             {
-              "id": "char-004",
-              "outfit": "apron_punk",
-              "expression": "defeated_relieved",
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "ears_covered",
               "position": "center"
             },
             {
-              "id": "char-005",
-              "outfit": "awkward_wings_tunic",
-              "expression": "sheepish_extinguishing",
+              "id": "char-014",
+              "outfit": "teal_jacket_coral_blouse",
+              "expression": "ears_covered",
               "position": "right"
             }
           ],
-          "visual_description": "Dead quiet, wisps of smoke curling near the ceiling. Pirindiel sheepishly extinguishes his flaming sword; Erica slumps with the cake; everyone freezes.",
+          "visual_description": "One wide strip split into three tight insets of equal width with thin slanted borders, each a face filling its frame, lit by a white-gold flash. Left: Pirindiel, hands clamped over the ears, eyes squeezed shut, wings up round the head. Middle: Ana, wincing, a finger in each ear. Right: Ally, palms over her ears, mouth a small round O.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L298",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_jacket",
+              "expression": "limp_relief_cake_safe",
+              "position": "left"
+            },
+            {
+              "id": "char-005",
+              "outfit": "denim_jacket_wings",
+              "expression": "ashamed",
+              "position": "center"
+            },
+            {
+              "id": "char-014",
+              "outfit": "teal_jacket_coral_blouse",
+              "expression": "ashamed",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "ashamed",
+              "position": "center"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "stern_in_charge",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sudden silence, close and tight. Aaron is large at the right, chest up in three-quarter view, still holding up the smoking scroll wheel in one hand and pointing sternly down at the chairs with the other. Erica is at the left, chest up, hair askew, hugging the miraculously intact cake, limp with relief. Between them, smaller, are three ashamed faces in a cluster: Pirindiel with drooping wings, hiding a smoking, burnt-out sword hilt; then Ally, biting her lip; then Ana, looking down, with the crumpled book between Ally and Ana. Thin wisps of smoke. Plain wash behind.",
           "dialogue": [
             {
               "speaker": "char-004",
               "type": "speech",
               "text": "Thanks, Aaron.",
-              "anchor": "top-center"
+              "anchor": "top-left"
             },
             {
               "speaker": "char-001",
               "type": "speech",
               "text": "Everyone sit down! Pirindiel, sword away! No more theodicy! Time for dessert!",
-              "anchor": "bottom-right"
+              "anchor": "top-right"
             }
           ],
           "captions": [],
