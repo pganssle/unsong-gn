@@ -1,0 +1,2069 @@
+{
+  "chapter": "ch005",
+  "title": "Chapter 5, part 1: Never Seek To Tell Thy Love (I-II)",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch005/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Flashback palette (slightly warmer golden-amber paper margin). Full-bleed night exterior of Cash For Gold across top, register study panel middle-left, door-burst slapstick fall middle-right, wide low-angle confrontation at bottom.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "chapter opening",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "absorbed",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Full-bleed nostalgic night watercolor of a modest strip-mall 'Cash For Gold' storefront on Briar Street, glowing warmly from within. Through the window, Aaron (glasses on) sits behind the register bent over an open Talmud volume.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“My beloved is like a bit of information that flows in the system.” — kingjamesprogramming.tumblr.com",
+              "anchor": "top-left"
+            },
+            {
+              "text": "I remember the first time I met Ana Thurmond.",
+              "anchor": "top-right"
+            },
+            {
+              "text": "I’d just been kicked out of Stanford. I took the first minimum wage job I could find, a clerk position at Cash For Gold, sitting behind a register studying Talmud and Zohar late into the night.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L3-L9",
+          "critical_info_ids": [
+            "info-501"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "over-the-shoulder",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "startled",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "alarmed",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron pushes the glass shop door outward at 11 PM, clipping a wobbling stepladder—sending a short, pale-blonde girl in a neat bun tumbling onto the sidewalk clutching two big yellow plastic letters (F and L).",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Euphemism!",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I opened the door and caused a stunningly beautiful girl to fall off a stepladder. “Euphemism!” she said. I swear to God she said “Euphemism.”",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "CLATTER!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L10",
+          "critical_info_ids": [
+            "info-501"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "slightly high",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "trying_to_look_stern",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "sheepish",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron stands in the doorway trying to look menacing while tiny 5'4\" Ana sits on the pavement cradling the giant yellow letters F and L, looking thoroughly busted.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Are you okay? What do you think you’re doing?",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Kabbalah.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She was holding two big yellow letters. I looked up at our sign. It was missing two big yellow letters.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L11-L13",
+          "critical_info_ids": [
+            "info-501"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Wide full-bleed banner reveal of CASH OR GOD across the top half; three crisp shot/reverse-shot panels across the bottom half.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "staring_up",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "sheepish_proud",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Full-bleed low-angle watercolor looking up past Aaron and Ana at the glowing neon-yellow strip-mall sign against the deep indigo sky, its empty brackets leaving bold glowing letters: CASH  OR  GO D.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "It’s a kabbalistic protest. Against a society that thinks…",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I looked up at the sign again. It read CASH OR GOD",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L14-L15",
+          "critical_info_ids": [
+            "info-501"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "indignant_nerdy",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Aaron steps forward, finger raised in scholarly indignation, neon signlight reflecting off his glasses.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "You’re not a kabbalist. If you were a kabbalist, you’d have more respect! You can’t just go removing letters from signs like that! Matthew 5:18: ‘Verily I say unto you, not a single letter, nor even a stroke of a letter, shall be removed until all is fulfilled.’",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L16",
+          "critical_info_ids": [
+            "info-502"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "slightly low",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "fierce_amused",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana dusts herself off, stands straight up still hugging the yellow L and F, pale blue eyes gleaming with competitive delight.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Oh, you want to go there? Matthew 16:4: ‘This evil and adulterous generation wants a sign, but no sign shall be given to it.’",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L17",
+          "critical_info_ids": [
+            "info-502"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "smitten_blinking",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close-up on Aaron blinking behind his glasses, totally knocked off balance.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I blinked. Maybe she was a kabbalist.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L18-L20",
+          "critical_info_ids": [
+            "info-502"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Two tight duel panels on top, two sharper gematria close-ups in the middle, and a wide dusk/night street panel at the bottom as she sprints away.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "pointed",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "unflustered",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Profile two-shot under the yellow awning glow, leaning toward each other like fencers.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "But by removing the letter L, you make “God” out of “gold”. But the warning against idolatry in Exodus 20:23 says ‘You shall not make a god out of gold.’",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "But Exodus 25 says that you shall take gold and turn it unto the Lord.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L21-L22",
+          "critical_info_ids": [
+            "info-502"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "three-quarter",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "triumphant_annoyed",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Aaron holds up two fingers as faint gold Art Deco gematria numerals (L + F = 26 = יהוה) shimmer subtly in the night air beside his hand.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "You have taken an L and an F. But if you map the Latin alphabet to Hebrew gematria, L and F sum to twenty-six. The Tetragrammaton also has a gematria value of twenty six. So taking an L and an F is mystically equivalent to taking the Name of God. But the Third Commandment is ‘You shall not take the Name of God in vain.’",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L23-L24",
+          "critical_info_ids": [
+            "info-502"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "three-quarter",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "smug_delight",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana raises the yellow L and F side by side with a bright, triumphant grin; a delicate gold Hebrew aleph (א) glints faintly between them.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "But the sound of L and F together is ‘aleph’, and aleph is silent and represents nothingness. So I have taken nothing.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L25",
+          "critical_info_ids": [
+            "info-502"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "over-the-shoulder",
+          "transition": "action-to-action",
+          "setting_id": "set-014",
+          "setting_time": "Flashback — ~7 months earlier",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "clerk_shirt_glasses",
+              "expression": "dazed_wistful",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "fleeing",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Red-and-blue siren light washes dimly across the street from blocks away. Over Aaron's shoulder, Ana dashes down the sidewalk into the night (still clutching L and F), leaving her aluminum stepladder standing abandoned on the curb.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Tell it to the cops.",
+              "anchor": "middle-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She ran. She didn’t even take the ladder. It wasn’t like I had even called the police. Just a coincidence, if you believe in such things.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "And I got to spend pretty much every waking moment over the next six months wondering who she was.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "WEE-OOO—",
+              "anchor": "top-right"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L26-L30",
+          "critical_info_ids": [
+            "info-502"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Three-beat search strip across the top, wide atmospheric bar interior in the middle, two tight panels of Erica and David at the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-015",
+          "setting_time": "Flashback — 6 months later (Autumn)",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "hoodie_glasses",
+              "expression": "embarrassed_weary",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Horizontal watercolor montage: Aaron awkwardly miming a blonde bun to baffled students under Stanford arches, Berkeley campanile, and a yeshiva doorway—each shaking their head no.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I checked all the universities with kabbalah programs—Stanford, Berkeley, Santa Clara—and moved on to the yeshivas. Nothing.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L31",
+          "critical_info_ids": [
+            "info-503"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide",
+          "angle": "over-the-shoulder",
+          "transition": "scene-to-scene",
+          "setting_id": "set-015",
+          "setting_time": "Flashback — Autumn night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "hoodie_glasses",
+              "expression": "half_paying_attention",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_jacket_wild_hair",
+              "expression": "flirtatious_mischief",
+              "position": "center"
+            },
+            {
+              "id": "char-011",
+              "outfit": "sweater_yarmulke",
+              "expression": "flustered_polite",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Warm golden-lit neighborhood bar. From Aaron's lonely corner booth, we see tall, dark-haired Erica—hair sculpted into an outrageous punk crest—sauntering up to cherubic, curly-haired David at a table of yeshiva guys.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "One cold autumn night, after the last yeshiva, I ended up at a bar with the rabbinical students, sitting in a corner—when a girl walked up to cherubic, curly-haired David and asked him to kiss her.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "It wasn’t my girl. My girl was short and had blond hair in a sort of bun and spoke way too fast. This was a tall girl with dark hair that looked like it had rejected a mohawk as too conformist and set forth with only an ox and a Conestoga wagon into new and exciting realms of weird hairstyles.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L32-L34",
+          "critical_info_ids": [
+            "info-503"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-015",
+          "setting_time": "Flashback — Autumn night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_jacket_wild_hair",
+              "expression": "sly_grin",
+              "position": "left"
+            },
+            {
+              "id": "char-011",
+              "outfit": "sweater_yarmulke",
+              "expression": "amused_confident",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica leans one elbow on the table with a wicked grin; David laughs good-naturedly, completely confident in his years of Torah study.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Wow. A real rabbinical student. Tell you what. If I know something about the Bible that you don’t know, will you kiss me?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-011",
+              "type": "speech",
+              "text": "If you know something about the Bible I don’t know, you can do whatever you want with me.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L35-L38",
+          "critical_info_ids": [
+            "info-503"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "Two tight trap panels on top, wide table-pivot panel in the middle, two rapid-fire punchline panels at the bottom.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-015",
+          "setting_time": "Flashback — Autumn night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_jacket_wild_hair",
+              "expression": "mock_thoughtful",
+              "position": "left"
+            },
+            {
+              "id": "char-011",
+              "outfit": "sweater_yarmulke",
+              "expression": "smug_instant",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica taps her chin innocently; David snaps back the answer before she's even finished smiling.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "I’ve got one. How long did Joseph spend in the belly of the whale?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-011",
+              "type": "speech",
+              "text": "Three days and three nights. I can quote you chapter and verse. Jonah 1:17.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L39-L42",
+          "critical_info_ids": [
+            "info-503"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-015",
+          "setting_time": "Flashback — Autumn night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_jacket_wild_hair",
+              "expression": "wicked_triumph",
+              "position": "left"
+            },
+            {
+              "id": "char-011",
+              "outfit": "sweater_yarmulke",
+              "expression": "beet_red_flustered",
+              "position": "right"
+            }
+          ],
+          "visual_description": "David turns bright red as Erica grins triumphantly across the beer mugs.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "…would be a lovely answer, if I’d asked that. I asked you how long Joseph was in the belly of the whale.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "I’m no rabbi, but I am pretty sure that zero, zilch, nobody in the Bible spent time in a whale except Jonah.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The rabbi trap had been sprung.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L43-L46",
+          "critical_info_ids": [
+            "info-503"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "three-quarter",
+          "transition": "action-to-action",
+          "setting_id": "set-015",
+          "setting_time": "Flashback — Autumn night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "hoodie_glasses",
+              "expression": "deadpan_nerdy",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_jacket_wild_hair",
+              "expression": "eyebrow_raised",
+              "position": "center"
+            },
+            {
+              "id": "char-011",
+              "outfit": "sweater_yarmulke",
+              "expression": "baffled",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Both Erica and David whip their heads toward Aaron in his corner booth as he raises a finger.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "And the wives of the men slain in Sennacherib’s invasion of Jerusalem.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-011",
+              "type": "speech",
+              "text": "The wives of the men slain in Sennacherib’s invasion of Jerusalem did not spend time in a whale.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Oh, they absolutely did. They were very vocal about it. It’s all in Byron: “And the widows of Ashur were loud in their whale.”",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L47-L51",
+          "critical_info_ids": [
+            "info-503"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-015",
+          "setting_time": "Flashback — Autumn night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_jacket_wild_hair",
+              "expression": "horrified_glee",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "hoodie_glasses",
+              "expression": "caught_off_guard",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica blinks twice, then grabs Aaron by the hoodie sleeve and slams a frothy beer mug in front of him.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "I hate you and I hope you die. Wait, no, death would be too good for you. You need to meet my cousin. Drink.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "THUNK!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L52",
+          "critical_info_ids": [
+            "info-503"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "Wide hungover wake-up panel across top, dramatic low-angle POV reveal of Erica and Ana standing over the bed in the middle, two tight banter panels at the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Next morning",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "blanket_glasses_askew",
+              "expression": "hungover_groggy",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Bright morning sunlight streams into a spare bedroom at Ithaca. Aaron sits up clutching the quilt tightly to his chest, hair wild, fumbling his glasses onto his nose.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So, when the thread of my memory resumes, late the next morning, I found myself lying in a strange bed, mostly naked. I silently resolved not to go binge drinking with rabbinical students again.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L53-L54",
+          "critical_info_ids": [
+            "info-504"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Next morning",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "appraising",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "cool_scrutiny",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Low-angle POV from the bed: tall dark-haired Erica and short pale-blonde Ana (pale blue eyes sharp and appraising) stand side-by-side arms crossed, staring down at Aaron like horse-buyers.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "He told a terrible whale joke! And first I wanted him to die, but then I realized that would be too good for him, and I told him he had to meet you instead.",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "What was the joke?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Standing over me, as if scrutinizing a horse for purchase, was Weird Hair Girl. And next to her, with precisely the same expression, was my short blonde girl with the pale blue eyes, the girl with the ladder.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L55-L57",
+          "critical_info_ids": [
+            "info-504"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Next morning",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "blanket_glasses",
+              "expression": "panicked_flustered",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "defensive",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "unimpressed",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica waves her hands defensively while Aaron clutches the blanket, frantically gesturing between them.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Do you know how many beers I had last night? And you want me to remember things? Specific things?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I don’t even know where I am! I don’t even know your names! In my head I’ve been calling her ‘Weird Hair Girl’ and you – How am I supposed to remember a whale joke?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L58-L62",
+          "critical_info_ids": [
+            "info-504"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Next morning",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "intense_deduction",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana runs her fingers through her pale blonde hair in intense scholarly concentration, leaning slightly forward.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Since you came up with it last night, you must be able to come up with it again. You were with rabbinical students, therefore you were talking about the Bible. Biblical whale jokes. What comes to mind?",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L63",
+          "critical_info_ids": [
+            "info-504"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Four dynamic panels: Ahab setup top-left, Whaling Wall giggles top-right, rapid-fire pun volley bottom-left, explosive recognition + Erica facepalm bottom-right.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Next morning",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "blanket_glasses",
+              "expression": "brainstorming_excited",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "calculating_stare",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron gestures wildly with one hand (still holding the blanket with the other) as Ana watches with a dead-serious calculating stare.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Um. Obviously the Biblical king Ahab is a suspect, given his namesake. So…aha!…Ahab was visiting Jerusalem, trying to shoot Moby Dick from there, but it’s so far inland he couldn’t reach the sea with his harpoon, so he ordered the construction of a great rampart to give him a height advantage…",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L64-L65",
+          "critical_info_ids": [
+            "info-504"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Next morning",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "blanket_glasses",
+              "expression": "giggling",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "giggling",
+              "position": "center"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "horrified_regret",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron and Ana crack up giggling together while Erica stares at them in dawning horror.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "…and to this very day, it is known as the Whaling Wall.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Wait. Why did I think introducing the two of you would be a good idea? This is the worst thing that ever happened.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L66-L67",
+          "critical_info_ids": [
+            "info-504"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Next morning",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "gleeful",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "blanket_glasses",
+              "expression": "delighted",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Warm close two-shot as Ana and Aaron volley puns back and forth, completely forgetting Erica exists.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "And then Ahab died and went to Hell, where there was much whaling and gnashing of teeth.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "But it was all in accordance with the whale of God.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Wait. I’ve got one. Why was the sea so noisy after the destruction of Sennacherib’s army?",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L68-L70",
+          "critical_info_ids": [
+            "info-504"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Next morning",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "blanket_glasses",
+              "expression": "mind_blown_pointing",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "smug_amused",
+              "position": "center"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "facepalm_despair",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron points dramatically at Ana from the bed, totally vindicated; Ana smiles warmly; Erica drags both hands down her face in despair.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I got nothing.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Because the widows of Ashur were loud in their whale.",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "WAIT NO THAT WAS IT! THAT WAS MY WHALE JOKE! I SWEAR TO GOD, THAT WAS MY WHALE JOKE!",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "This was the biggest mistake of my life and I hope I die.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L71-L74",
+          "critical_info_ids": [
+            "info-504"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Full-bleed welcoming wide shot of Ithaca's sunlit dining room across the top; bookshelf detail middle-left; Aaron greeting Brian middle-right; wide table shot bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "hungover_groggy",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "bright_welcoming",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "bossy_warm",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Full-bleed bright morning watercolor of Ithaca's big, lived-in wooden dining room. A cloth banner bearing a bold Hebrew letter yud (י) hangs on the far wall. Ana beams as dressed-again hungover Aaron flops his forehead onto the table; Erica marches toward the kitchen.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Welcome to Ithaca!",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "You need food.",
+              "anchor": "middle-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Weird Hair Girl was named Erica. Girl Whom I Will Someday Marry was named Ana. Together they led me downstairs into an expansive dining room.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "From one wall hung a banner with a big Hebrew letter yud—tenth letter, tenth commandment, “Thou shalt not covet.” The big yud was a Stevensite symbol. These were Stevensites. It fit.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L76-L80",
+          "critical_info_ids": [
+            "info-505"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "over-the-shoulder",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "wide_eyed_greedy",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Over Aaron's shoulder at a towering wooden bookcase crammed with brightly colored spines: Tolkien, Asimov, 'Alphanomics', 'Gematria Since Adam', 'Arriving At Aleph', and a thick boxed set of 'Eliezer ben Moshe'.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I stared at the shelf greedily. I didn’t have half of these. I hoped they weren’t too serious about the not coveting.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L81-L83",
+          "critical_info_ids": [
+            "info-505"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "polite",
+              "position": "left"
+            },
+            {
+              "id": "char-012",
+              "outfit": "tshirt_athletic",
+              "expression": "stoic_minimal",
+              "position": "right"
+            }
+          ],
+          "visual_description": "At the far end of the table sits tall, broad-shouldered Brian Young, barely glancing up from his folded newspaper.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Hi. I’m Aaron Smith-Teller. Nice to meet you.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-012",
+              "type": "speech",
+              "text": "Brian Young. Welcome to Ithaca.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "This is some kind of group house?",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-012",
+              "type": "speech",
+              "text": "You could say that.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L84-L89",
+          "critical_info_ids": [
+            "info-505"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "Two cozy dining-table panels across the top; two vivid historical-montage panels across the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "mischievous_shushing",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "curious",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana pours steaming coffee into Aaron's mug, then presses a finger to her lips with mock terror as Erica's voice booms from the kitchen.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Brian’s the strong, silent type. It’s why he and Erica get along so well. He never says anything, she never shuts up.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "off_panel",
+              "text": "I’m standing right here, making your food!",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "So are you guys some kind of Stevensite group, or…",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Shhhhhhhhh. She’ll hear you.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L90-L92",
+          "critical_info_ids": [
+            "info-505"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "three-quarter",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "dangerously_chirpy",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Erica sweeps out of the kitchen balancing plates of buttered toast and snatches a thick paperback titled 'The Temple And The Marketplace' off the shelf with a radiant grin.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "I’m glad you asked! Have you read this?",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L93-L95",
+          "critical_info_ids": [
+            "info-505"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Historical vignette (1970s-1990s)",
+          "characters": [],
+          "visual_description": "Two-tone watercolor vignette: left side shows joyful 1970s garage inventors tinkering with luminous rainbow magic squares and early terminals; right side shows looming corporate skyscrapers stamping heavy black copyright symbols over glowing Names.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The early years after the discovery of the first Names had been a heady time, as would-be-wizards had learned the few known incantations and built exciting new technologies on top of them.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "That ended with the founding of the great theonomic corporations. Suddenly every new Name had a copyright attached to it.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L96-L97",
+          "critical_info_ids": [
+            "info-505"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Historical vignette (1990s)",
+          "characters": [],
+          "visual_description": "Illustrated poster-style vignette of Reverend Raymond E. Stevens clutching his book above a lively collage of bearded old kabbalists, teenage punks, and hippies wearing yud badges.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In this atmosphere, Reverend Raymond E. Stevens of the Unitarian Church wrote The Temple And The Marketplace—arguing Biblical commandments were a schematic for sharing kabbalah’s wealth with everyone, not unrestricted capitalism.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "It went from oddly specific theory to Generic Badge Of The Counterculture.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L98-L108",
+          "critical_info_ids": [
+            "info-505"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "Quick setup panel top-left, tall dramatic panel of Erica climbing onto a dining chair juggling three bright balls on the right, wide illustrated panel of parched Ethiopian fields vs. Amalek patent wall at the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "surprised",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "proud_fiery",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron pauses mid-bite of toast as Erica proudly plants a copy of The Stevensite Standard on the table.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "You guys are Unitarians?",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "We’re the Unitarian hub. For all of North San Jose. And I run the Bay Area Unitarian magazine. The Stevensite Standard. Listen!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "After President Cheney cracked down on the church, what was left of Unitarianism was almost entirely Stevensite—part prayer, part civil disobedience, and part military training.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L109-L121",
+          "critical_info_ids": [
+            "info-506"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "full",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "oratorical_blaze",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "fond_resigned",
+              "position": "left"
+            },
+            {
+              "id": "char-012",
+              "outfit": "tshirt_athletic",
+              "expression": "unfazed",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Low-angle heroic-comic shot: Erica stands tall on a wooden dining chair beneath the yud banner, juggling three bright colored balls in a clean arc while declaiming. Ana sips coffee knowingly; Brian never looks up from his paper.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "God is born free, but everywhere is in chains! The Names, our birthright as children of Adam, the patrimony which should have ensured us an age of plenty like none other in human history, have been stolen from us by corporations and whored out to buy yachts for billionaires.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She stood on a chair, picked up three juggling balls, and launched into The Spiel—her two-minute, seven-second elevator pitch for radical theological anarchism.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L122-L126",
+          "critical_info_ids": [
+            "info-506"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Illustrative visual",
+          "characters": [],
+          "visual_description": "Evocative hand-painted watercolor: sunlit golden stalks of corn bursting from dry Ethiopian soil, cut off by a stark metallic patent seal reading 'AMALEK CORP — $800 LICENSE'.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "voiceover",
+              "text": "The Fertile Name brings forth grain from the earth, speeding the growth of crops by nearly half. Children in Ethiopia starve to death, and Ethiopian farmers cannot use the Fertile Name to grow the corn that would save them. Why not? Because Amalek holds the patent and demands $800 up front from any farmer who wants to take advantage of it.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L127",
+          "critical_info_ids": [
+            "info-506"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "Two panels on top (Purifying Name + dropped balls), one soaring Blake panel in the middle, and Aaron's quiet interruption across the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "intense_compassion",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "listening_seriously",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica's eyes burn with real conviction mid-juggle; even cynical Aaron pauses with his coffee mug halfway to his mouth, genuinely moved.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "The Purifying Name instantly kills eighteen species of harmful bacteria. But two-thirds of American hospitals have no one licensed to use it—because they can’t afford the licensing fees demanded by Gogmagog.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "To feed the hungry or heal the sick no longer requires scarce resources. It requires only a word.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L128-L129",
+          "critical_info_ids": [
+            "info-506"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "scrambling",
+              "position": "center"
+            }
+          ],
+          "visual_description": "All three juggling balls bounce wildly off the table and floor as Erica lunges to scoop them up without breaking stride.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "86% of known Names are held by seven big cor – damn!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Microprosopus. Gogmagog. Amalek. Countenance. Tetragrammaton. ELeshon. And Serpens, the biggest, with $174 billion in assets.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BOK-BOK-BOK",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L130-L132",
+          "critical_info_ids": [
+            "info-506"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "exultant",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Back atop the chair, Erica throws one arm skyward as warm morning light streams through the window behind her like stained glass; ornate verse lettering floats beside her.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "verse",
+              "text": "“I will not cease from mental fight / Nor let my sword sleep in my hand / Till we have built Jerusalem / In England’s green and pleasant land.”",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "And the theonomic corporations will stop at nothing to thwart us. The klipot are…",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L133-L136",
+          "critical_info_ids": [
+            "info-506"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "flat_deadpan",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron calmly sets down his coffee mug, looking up over his glasses.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I know what they are. I was expelled from Stanford for publishing a method for breaking klipot.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L137",
+          "critical_info_ids": [
+            "info-507"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Wide slapstick fall across top; two crisp visual-cipher panels in the middle; Stanford expulsion vignette across the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "starstruck_sprawled",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "amused_impressed",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "awkward",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica tumbles backwards off the dining chair in a shower of juggling balls, pointing up at Aaron from the floor in starstruck delight while Ana raises an impressed eyebrow.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Name! I knew you seemed familiar! I organized a protest for you!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CRASH!",
+              "anchor": "bottom-left"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L138-L139",
+          "critical_info_ids": [
+            "info-507"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Explanatory visual",
+          "characters": [],
+          "visual_description": "Crisp Monstress-infographic watercolor: a golden radiant word 'ABBA' glowing inside a speaker's mind, encased in a dark thorny shell (klipah) so only the garbled cipher 'EZZE' emerges from their lips toward a baffled listener.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In theoretical kabbalah, klipot are demonic scleroses encrusting divine light. In applied kabbalah, they’re cryptographic transformations of Names that let you use them without revealing them to listeners.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Instead of speaking the Name aloud, you apply a cipher to it – if you want, change all the As to Es and all the Bs to Zs, so that ABBA becomes EZZE – and speak the cipher while holding the original fixed in your mind.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L140",
+          "critical_info_ids": [
+            "info-507"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "over-the-shoulder",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — 2 years earlier (Stanford)",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "stanford_hoodie_glasses",
+              "expression": "proud_stubborn",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Younger Aaron at a Stanford desk covered in Maharaj Ranking charts, clicking 'PUBLISH' on a paper titled 'Breaking NEHEMOTH' while a frowning advisor waves him off behind him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Because Names follow numerological rules like the Maharaj Rankings, I came up with a new algorithm for breaking NEHEMOTH, one of the big klipot used by Gogmagog.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "My advisor told me not to publish and I ignored him. Turned out giant evil corporations don’t like having their multi-billion dollar properties rendered useless.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L141",
+          "critical_info_ids": [
+            "info-507"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — 2 years earlier (Stanford)",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "stanford_hoodie_glasses",
+              "expression": "bitter_resigned",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Aaron walks out of Stanford's sandstone archway carrying a cardboard box of books past a gleaming new bronze plaque reading 'Gogmagog Endowed Chair of Applied Kabbalah'.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They pressured Stanford to expel me, endowed a new Applied Kabbalah professorship with Gogmagog money, and I was broke and living with my mother. Not that I’m bitter.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L141-L146",
+          "critical_info_ids": [
+            "info-507"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout_intent": "Two energetic recruitment panels on top, a wide awkward-glances panel across the middle, and a warm closing two-shot of Ana and smitten Aaron at the bottom.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "fervent_recruiting",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "eye_roll_then_alert",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica leans across the table grabbing Aaron's shoulders; Aaron rolls his eyes—then perks right up at the mention of a room.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "You! You need to join us! You’re like, a real-life freedom fighter! A martyr! You fought the law!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "And the law won.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "We need kabbalists. Brian is moving out in a few weeks. There will be a room opening up.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L147-L150",
+          "critical_info_ids": [
+            "info-508"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "laser_focused",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "sly_awkward",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "bashful_glancing",
+              "position": "center"
+            },
+            {
+              "id": "char-012",
+              "outfit": "tshirt_athletic",
+              "expression": "hiding_behind_paper",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Wide shot of the table: Aaron leans in intensely; Ana and Erica trade rapid awkward side-glances while Brian raises his newspaper an inch higher.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "How much is rent?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Oho, suddenly, interest. Five hundred dollars a month.",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "What’s the catch?",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L151-L155",
+          "critical_info_ids": [
+            "info-508"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "breezy",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "sheepish_shrug",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica gestures magnanimously at Ana, who hides slightly behind her coffee mug with a sheepish shrug.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Ana’s family is very wealthy and has kindly albeit unknowingly offered to subsidize the rest of us.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "I’m a grad student at Stanford, and I tell them I need the money for room and board. A few thousand.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L156-L158",
+          "critical_info_ids": [
+            "info-508"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "over-the-shoulder",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Morning at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "rumpled_clothes_glasses",
+              "expression": "utterly_smitten",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "dry_amused",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Full-bleed warm sunlit closing panel: Ana gives a dry, sparkling half-smile across the breakfast table while Aaron stares at her, completely doomed.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "And they believe you?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Well, it is the Bay Area.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She had a point. My mind added: beautiful and witty and rich.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L159-L161",
+          "critical_info_ids": [
+            "info-508"
+          ]
+        }
+      ]
+    }
+  ]
+}
