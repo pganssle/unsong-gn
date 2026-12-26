@@ -470,7 +470,7 @@
         {
           "panel": 3,
           "story_function": "The whirlwind speech",
-          "visual_brief": "The awe of the whole chapter. Ana stands at the head of the table just left of center, seen from the knees up and about 40% of the panel's height, one arm flung up and the paperback open in the other hand, booming in her best voice of God. Behind and above her the room is gone: a vast whirlwind of indigo and gold cloud spirals out from her, with the Pleiades as a tight cluster of bright stars and Orion clearly recognizable in fine gold lines, and silver lightning forking toward the edges. Along the bottom edge are the near end of the table, candle flames streaming sideways, and the dark shapes of Eli's head and Pirindiel's head and one wing from behind, looking up at her. No walls, no door, no stairs and no zodiac wheel or other symbols.",
+          "visual_brief": "The awe of the whole chapter. Ana stands at the head of the table just left of center, seen from the knees up and about 40% of the panel's height, one arm flung up and the paperback open in the other hand, booming in her best voice of God. Behind and above her the room is gone: a vast whirlwind of indigo and gold cloud spirals out from her, with the Pleiades as a tight cluster of bright stars and Orion clearly recognizable in fine gold lines, and silver lightning forking toward the edges. Along the bottom edge are the near end of the table, candle flames streaming sideways, and Eli's head and Pirindiel's blond head and white wings from behind, in shadow, looking up at her. No walls, no door, no stairs and no zodiac wheel or other symbols.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -525,7 +525,7 @@
         {
           "panel": 1,
           "story_function": "Bill interrupts; Ana turns on him with fire in her eyes",
-          "visual_brief": "Bill raises a pedantic finger; Ana whips around toward him with mock-divine fire blazing in her pale blue eyes.",
+          "visual_brief": "Ana, at the left and nearest, has whipped round toward Bill with her open paperback thrust out like a weapon, one eyebrow up, mock-divine fire in her pale blue eyes, enjoying herself enormously. Bill, at the right and a little further back, has one finger still raised and is very pleased with his point, just starting to realize what he has set off. Both chest up.",
           "dialogue": [
             {
               "speaker": "char-010",
@@ -547,7 +547,7 @@
         {
           "panel": 2,
           "story_function": "Ally and Aaron on God's Talmudic Leviathan obsession",
-          "visual_brief": "Ally flips ahead in their shared paperback; Aaron shrugs as everyone stares at him.",
+          "visual_brief": "Ally, at the right, nose almost in the shared paperback, reads ahead with a dismayed grimace and a finger on the page. Aaron (glasses), at the left, shrugs hugely at everyone with palms up and a sheepish half-smile. Both chest up, shoulder to shoulder.",
           "dialogue": [
             {
               "speaker": "char-014",
@@ -568,7 +568,7 @@
         {
           "panel": 3,
           "story_function": "Sea World, plesiosaur, fire-breathing, winning the Bible",
-          "visual_brief": "Lively wide pan across the table as Bill, Zoe, Eli, and Erica toss quips back and forth like a volleyball.",
+          "visual_brief": "Quips flying across the table like a volleyball, seen from low over the tabletop. Bill leans in from the left, arms wide, bragging. Erica is in the center at the far end, grinning wickedly, elbows on the table and soup spoon pointed like a gavel, ready with the punchline. Zoe is right of center, correcting Bill with one hand drawing a long neck in the air. Eli is nearest at the far right, in profile, deadpan, not looking up from his soup. Heads at four different heights, overlapping in depth.",
           "dialogue": [
             {
               "speaker": "char-010",
@@ -601,7 +601,7 @@
         {
           "panel": 4,
           "story_function": "Ana drops the God act and opens the debate",
-          "visual_brief": "Ana drops the booming voice, sets her book down, and leans forward cheerfully.",
+          "visual_brief": "Ana has dropped the act. She is right of center, chest up, leaning over her folded arms on the closed paperback toward us, bright, warm and mischievous, as if she has just opened a trapdoor under the whole table. One blurred shoulder at the right edge. Everything else is plain warm wash.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -650,7 +650,7 @@
         {
           "panel": 1,
           "story_function": "Erica's overbearing-mother impression; Pirindiel confused",
-          "visual_brief": "Erica stands tall waving a wooden spoon like an exasperated parent while everyone laughs—except Pirindiel, who furrows his brow in genuine confusion.",
+          "visual_brief": "Erica towers at the left, standing, one fist on her hip and a wooden spoon wagging, doing a perfect outraged mother with her chin tucked in. At the right, Pirindiel looks up at her, brow furrowed, honestly troubled. Between them, lower, Zoe and Eli are helpless with laughter, Eli's hand over his eyes. Waist up and close together.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -671,7 +671,7 @@
         {
           "panel": 2,
           "story_function": "Zoe's doctor joke and Ana's push",
-          "visual_brief": "Zoe mimics a pompous doctor while Erica snorts; Ana leans in, steering them back to Job's real question.",
+          "visual_brief": "Zoe, center and largest, peers down her nose through a ring made of finger and thumb like a pompous doctor's eyeglass. Erica, at the left, is snorting with laughter, forehead almost on Zoe's shoulder. Ana is large in the right foreground in profile, leaning in with one hand flat out to pull everyone back to the question, half laughing but meaning it.",
           "dialogue": [
             {
               "speaker": "char-015",
@@ -704,7 +704,7 @@
         {
           "panel": 3,
           "story_function": "Ally's quiet memory of fleeing China",
-          "visual_brief": "The room dims slightly into cool watercolor shadows around Ally as she looks down at her folded hands; a faint painterly vignette behind her evokes a frightened child hurried onto a ship at night. Everyone falls silent.",
+          "visual_brief": "The color drains to cool blue and gray. Ally is just left of center, large, waist up, looking down at her own folded hands, very still, her polite smile gone. The candle in front of her is the only warm thing. Out of the dark behind her right shoulder, painted loosely like something half remembered, a small girl with the same dark bob is being hurried by the hand up a ship's gangway at night, looking back at us. At the right edge Bill, softer and smaller, has just realized that this isn't a joke, his mouth still open from his correction. At the left edge Aaron has turned to look at her, saying nothing.",
           "dialogue": [
             {
               "speaker": "char-014",
@@ -725,13 +725,7 @@
               "fidelity": "trimmed"
             }
           ],
-          "captions": [
-            {
-              "text": "Everyone was quiet for a second.",
-              "purpose": "Let Ally's line land",
-              "fidelity": "verbatim"
-            }
-          ],
+          "captions": [],
           "sfx": []
         }
       ]
@@ -768,7 +762,7 @@
         {
           "panel": 1,
           "story_function": "Eli cites Rabbi Akiva & the bandits; Erica counters",
-          "visual_brief": "Eli speaks softly, hands folded; Erica cuts in bluntly from the kitchen doorway.",
+          "visual_brief": "Eli, large at the left in three-quarter view, hands clasped over his soup, speaks gently and seriously. Behind him at the right, Erica leans in the bright kitchen doorway, arms folded, unimpressed.",
           "dialogue": [
             {
               "speaker": "char-013",
@@ -789,7 +783,7 @@
         {
           "panel": 2,
           "story_function": "Aaron gives Akiva's second explanation",
-          "visual_brief": "Aaron gestures with both hands like a balance scale.",
+          "visual_brief": "Aaron (glasses), chest up and alone, eyes alight with a neat argument, both hands open over his soup as if balancing two sides of it. A dark blue window is behind at the right.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -804,7 +798,7 @@
         {
           "panel": 3,
           "story_function": "Bill models it as a distribution",
-          "visual_brief": "Bill traces a bell curve in the air with his fork.",
+          "visual_brief": "Bill, chest up and alone, holds a dripping spoon over his bowl and turns up his other palm, certain of himself. A dark blue window is behind at the left.",
           "dialogue": [
             {
               "speaker": "char-010",
@@ -819,7 +813,7 @@
         {
           "panel": 4,
           "story_function": "Zoe offers the Catholic 'absence of good' view",
-          "visual_brief": "Zoe leans her chin on her hand, speaking calmly—setting up Ana's sudden intensity on the page turn.",
+          "visual_brief": "Zoe is large at the left, chin on her hand, relaxed and half smiling as she remembers. A black yud is on her pink T-shirt. Behind her at the right, smaller but sharp, Ana sits perfectly still, staring at her, all the fun gone from her face.",
           "dialogue": [
             {
               "speaker": "char-015",
@@ -866,7 +860,7 @@
         {
           "panel": 1,
           "story_function": "Ana forcefully rejects indifference",
-          "visual_brief": "Ana plants both palms on the table, abandoning her referee role—pale blue eyes burning with sudden, arresting seriousness.",
+          "visual_brief": "Ana, right of center, large, on her feet and leaning straight at us on both flat palms, pale blue eyes burning, all her playfulness gone. A mug has tipped over by her hand and nobody is picking it up. At the right edge Aaron, cropped, has leaned back, startled. Plain dark warm wash.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -881,7 +875,7 @@
         {
           "panel": 2,
           "story_function": "The summit video: the anthem of Hell (hall & orchestra ONLY)",
-          "visual_brief": "Full-bleed chilling watercolor of a vast cavernous diplomatic hall seen on a glowing screen: a formal orchestra of brass and strings straining at sharp, ugly angles while jagged crimson-and-violet fractured musical staves tear across the air like broken glass. Do NOT show Thamiel.",
+          "visual_brief": "A memory of something terrible, in crimson, violet and black. The musicians of a formal orchestra in a vast dark hall, seen close from among them, are being forced to play. In the right foreground a violinist, large, weeps while sawing at breaking strings. Beside her a trumpeter's cheeks and eyes bulge. Behind them more players bend at wrong, painful angles, and the small conductor's arms are wrenched up like a puppet's. Jagged broken ribbons of crimson sound tear through the air like glass. The far end of the hall is only blackness. There is no devil, no monster and no figure in the dark.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -897,7 +891,7 @@
         {
           "panel": 3,
           "story_function": "The opposite of music -> 'Unsong'",
-          "visual_brief": "Back at the one shared candlelit dinner table seen on pages 7 and 9, with everyone still in their seats. The other guests laugh around Ana and Aaron, and Aaron has a small wry smile. Only Ana is dead serious, her eyes locked on Aaron.",
+          "visual_brief": "Close on the corner of the table. Aaron, at the right, tosses the word out lightly with a small wry smile and one shoulder raised. Around Aaron the others are laughing, cropped and softer: Ally behind with a hand over her mouth, and in the left foreground the backs of Pirindiel, laughing a little late, and Eli, shoulders shaking. In the middle of the laughter Ana, at the left, sits still, looking only at Aaron.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -910,7 +904,16 @@
               "text": "Unsong.",
               "purpose": "Title drop",
               "fidelity": "verbatim"
-            },
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The opposite of music -> 'Unsong'",
+          "visual_brief": "Ana's face alone, filling the panel, lit by one candle against near black. She isn't angry any more. She has just been given the right word, and she looks straight at Aaron, just past us, with complete seriousness.",
+          "dialogue": [
             {
               "speaker": "char-002",
               "text": "Yes. Unsong.",
@@ -959,28 +962,28 @@
         {
           "panel": 1,
           "story_function": "Erica serves garlic angel hair; Pirindiel confused",
-          "visual_brief": "Erica sets down a steaming pot of pasta; Pirindiel blinks in mild alarm and awkwardly drops a forkful of spaghetti into his cup of soup.",
+          "visual_brief": "Erica, standing at the left, plants a huge steaming pot of pasta on the table with a triumphant flourish of tongs. At the right Pirindiel, chest up, very grave and faintly alarmed, lowers a dangling forkful of angel hair into a mug of soup, looking up at her for an answer.",
           "dialogue": [
             {
               "speaker": "char-004",
               "text": "Garlic angel hair!",
               "purpose": "Break the tension",
               "fidelity": "verbatim"
-            }
-          ],
-          "captions": [
+            },
             {
-              "text": "Pirindiel asked where one could find garlic angels, then half-heartedly put pasta in his soup.",
+              "speaker": "char-005",
+              "text": "Where does one find these garlic angels?",
               "purpose": "Angelic comedy beat",
-              "fidelity": "trimmed"
+              "fidelity": "adapted"
             }
           ],
+          "captions": [],
           "sfx": []
         },
         {
           "panel": 2,
           "story_function": "Ana connects theodicy to the Names of God",
-          "visual_brief": "Ana gestures with her fork, tying the whole debate directly to their Unitarian movement.",
+          "visual_brief": "Ana, at the left, chest up, has forgotten that she is eating. A fork of pasta hangs in one hand while the other closes slowly in the air as if around something locked away. She is asking because she truly doesn't know. Aaron (glasses), in the right foreground in profile, has stopped chewing to listen.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -995,7 +998,7 @@
         {
           "panel": 3,
           "story_function": "Bill blames Uriel; Zoe cites Aquinas",
-          "visual_brief": "Bill waves his hand dismissively while a couple of guests snort; Zoe chimes in smoothly.",
+          "visual_brief": "Bill, at the left, tips back in his chair, waving a breadstick like a conductor, smug. Zoe, at the right and nearer, twirls pasta without looking up, one eyebrow raised, about to beat him with a quotation. Ally, cropped at the far left edge, snorts into her mug.",
           "dialogue": [
             {
               "speaker": "char-010",
@@ -1016,7 +1019,7 @@
         {
           "panel": 4,
           "story_function": "Bill calls God dumb; Pirindiel worries about blasphemy",
-          "visual_brief": "Pirindiel's wings twitch nervously as his eyes widen with genuine worry.",
+          "visual_brief": "Pirindiel fills the center, hands gripping the table edge, eyes wide with real fear, wings half opened and feathers on end, a first faint gold light along their edges. Bill is in the left foreground from behind, shrugging, unaware. Ana, at the right, has put a calming hand on Pirindiel's sleeve and looks past us at Bill with a warning smile.",
           "dialogue": [
             {
               "speaker": "char-010",
@@ -1344,7 +1347,7 @@
         {
           "panel": 1,
           "story_function": "Common room setup: Harold vs. Juan begins",
-          "visual_brief": "Cozy afternoon light in Ithaca's cluttered common room. Aaron holds a bottle of Gatorade on one end of the sofa; Ana is curled up on the other end with an open book.",
+          "visual_brief": "The one view of the common room, and still about the two people. On the tan sofa, both large and seen from the knees up, Aaron (glasses) is left of center, damp-haired from moving furniture, pointing at Ana with a half-empty bottle of orange sports drink. Ana is right of center, feet tucked up, an open hardback face down on her knee, already grinning at a better answer. Afternoon sun through the big window behind, bookcases cropped on both sides.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1366,7 +1369,7 @@
               "fidelity": "verbatim"
             },
             {
-              "text": "It was my third week in Ithaca. I’d gone into the common room with some Gatorade, found Ana reading, and somehow we’d gotten onto the Shem haMephorash.",
+              "text": "It was my third week in Ithaca. Somehow we’d gotten onto the Shem haMephorash.",
               "purpose": "Set scene",
               "fidelity": "trimmed"
             }
@@ -1376,7 +1379,7 @@
         {
           "panel": 2,
           "story_function": "Lord's Prayer vs Shema",
-          "visual_brief": "They lean toward each other across the couch cushions, trading puns at light speed.",
+          "visual_brief": "They have both leaned in until they are almost nose to nose. Aaron, at the left, sings the line with one hand on the heart. Ana, at the right, one hand over her eyes as in prayer, peeks through her fingers, delighted with herself.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1397,7 +1400,7 @@
         {
           "panel": 3,
           "story_function": "Jesus H. Christ vs Q period E period D period",
-          "visual_brief": "Ana raises a triumphant finger with a bright grin; Aaron's expression softens into total, defenseless adoration.",
+          "visual_brief": "Ana, at the right and larger, up on her knees on the sofa, both arms thrown up in victory like a prizefighter, laughing with her whole face. Aaron, at the left and lower, has forgotten the argument and is simply looking up at her, mouth slightly open, completely lost.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1424,7 +1427,7 @@
         {
           "panel": 4,
           "story_function": "Aaron asks her out; Ana's face falls",
-          "visual_brief": "The playful glow cools gently. Aaron leans forward hopeful and exposed; Ana's smile fades into quiet, honest seriousness.",
+          "visual_brief": "Quiet. A close two-shot in cooler, paler light, with a wide space between them. Aaron, at the left, leans forward, terrified and hopeful, the sports drink bottle crushed a little in both hands. Ana, at the right, has lowered her arms. Her smile is fading into something kind, serious and sorry, and she looks straight at Aaron.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1479,7 +1482,7 @@
         {
           "panel": 1,
           "story_function": "Not fair / notary public",
-          "visual_brief": "Aaron fidgets, trying to argue; Ana tries to keep it light before seeing how serious he is.",
+          "visual_brief": "Aaron (glasses), at the left and nearest, sits twisted toward Ana, both hands pleading, trying hard not to look hurt, eyes just starting to shine. Ana, at the right, has half raised an invisible rubber stamp for her joke, and is beginning to see that it hasn't landed.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1506,7 +1509,7 @@
         {
           "panel": 2,
           "story_function": "Ana states plainly what she wants",
-          "visual_brief": "Close, warm, completely direct portrait of Ana looking Aaron right in the eyes—kind, steady, zero coyness.",
+          "visual_brief": "Ana alone, chest up, facing us as Aaron sees her. Direct, warm and completely honest, one open hand resting over her heart, eyes steady. There is no pity in her face and no doubt. The blurred edge of Aaron's shoulder and hair is at the left border.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -1521,7 +1524,7 @@
         {
           "panel": 3,
           "story_function": "Ana slams her book: 'innermost garments of Juan!'",
-          "visual_brief": "Ana snaps her hardcover book shut with a loud THWACK; Aaron sits silently, shrinking back, holding back tears.",
+          "visual_brief": "Ana, at the right and large, has just slammed her hardback shut in front of her with both hands, dust and loose paper flying, hair jolted, blazing with scholarly outrage and alive with it. Aaron, at the left, is pressed back into the sofa cushions, chin down, lips tight, eyes wet behind the glasses.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1548,7 +1551,7 @@
         {
           "panel": 4,
           "story_function": "Ana softens with the habanero offer; Aaron leaps up",
-          "visual_brief": "Seeing Aaron's quiet hurt, Ana softens awkwardly and makes an offer; Aaron rockets off the couch toward the kitchen.",
+          "visual_brief": "Aaron launches off the sofa straight toward us and to the right, in mid-air, arms and legs everywhere, one shoe coming off, face transformed by idiotic joy, larger than anything else in the panel. Behind at the left Ana, still seated, one finger raised in the middle of her offer, stares after Aaron, astonished and trying not to laugh.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -1759,7 +1762,7 @@
         {
           "panel": 1,
           "story_function": "Four candles and colored Hebrew sand on Ana's bedroom carpet",
-          "visual_brief": "High-angle view of Ana's bedroom: Ana and Erica stand inside a square of four glowing candles bordered by intricate Hebrew letters poured in ten bright colors of sand directly onto the beige carpet.",
+          "visual_brief": "High angle, close enough to see both faces. Ana, left of center, kneels, shaking the last colored sand from a paper cup with the concentration of a baker icing a cake. Erica, right of center, stands inside the square on tiptoe with her boots together and arms spread, staring down at the carpet in horror. Around them are exactly four lit candles at the corners of a square, joined by lines of letters in brightly colored sand on beige carpet. Only a corner of a bed shows.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -1780,7 +1783,7 @@
         {
           "panel": 2,
           "story_function": "Invoking SCABMOM as the candles darken",
-          "visual_brief": "The candle flames weirdly darken to deep indigo as delicate Art Deco filigree curls up from the colored sand; Ana recites smoothly while Erica stumbles through the syllables.",
+          "visual_brief": "Close two-shot face to face, lit from below. The candle flames have turned dark indigo, and the light on their faces is wrong. Ana, at the left, eyes closed, chin raised, serene, in full flow. Erica, at the right, one eye screwed shut, counting syllables on her fingers, visibly lost. Thin gold filigree of light curls up between them.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -1801,7 +1804,7 @@
         {
           "panel": 3,
           "story_function": "Sand flares red, green, white; carpet scorches",
-          "visual_brief": "Blinding watercolor burst of red, green, and white light erupting from the Hebrew sand letters; smoke rises from scorched black runes burned straight into the carpet as Erica screams.",
+          "visual_brief": "A blinding burst of white, red and green light from the floor. Erica, at the right and large, screams straight at us, hair blown back, pointing down at the carpet. Ana, at the left, is lit white, eyes unfocused and far away, hair floating. Black scorched letter shapes smoke in the carpet along the bottom edge, cropped.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -1822,7 +1825,7 @@
         {
           "panel": 4,
           "story_function": "How do you feel? ANGRY.",
-          "visual_brief": "Smoke curls between them; Ana blinks curiously while Erica radiates comic fury.",
+          "visual_brief": "Tight on two faces in drifting smoke. Ana, at the left, soot on her nose, peers at Erica with bright scientific interest. Erica, at the right, hair smoking at the tips, glares straight ahead in pure volcanic rage.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -1995,7 +1998,7 @@
         {
           "panel": 1,
           "story_function": "Breathless stillness; 'Think something at me.'",
-          "visual_brief": "Quiet, luminous close two-shot in warm twilight candlelight. They stare into each other's eyes, the rest of the world hushed.",
+          "visual_brief": "Very close two-shot at dusk, face to face, warm candlelight from below and deep blue behind. Aaron (glasses), left of center, hardly breathing, hope written all over the face, candle flames reflected in the glasses. Ana, right of center, looks back with her head slightly tilted, curious, listening for something inside her own head.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -2016,7 +2019,7 @@
         {
           "panel": 2,
           "story_function": "The first telepathic transmission in history: [Ruth and Bowhead]",
-          "visual_brief": "Between Aaron and Ana floats a radiant, ornate scalloped Art Deco gold-filigree thought frame connected to Aaron's temple by delicate floating thought-bubble dots (NO speech tail). Ana's pale blue eyes widen in instant, horrified comprehension.",
+          "visual_brief": "The same two, a little wider, chest up. Aaron, at the left, has the smallest, most innocent smile in the world. Ana, at the right, has just received it: eyes huge, mouth falling open, one hand flying to her temple, wonder and horror arriving at the same moment. Fine threads of gold light drift between their foreheads. A clear dark space hangs between and above them.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -2038,7 +2041,7 @@
         {
           "panel": 3,
           "story_function": "Second pun and closing callback to Erica",
-          "visual_brief": "Full-bleed warm twilight closing panel: Aaron grins unabashedly as a second ornate scalloped Art Deco filigree thought frame with thought-bubble dots drifts from his head; Ana claps both hands over her ears, groaning and half-laughing amidst the glowing candles.",
+          "visual_brief": "Low camera from the grass, both seen from the knees up. Aaron, left of center, rocks back on both heels, delighted and shameless, arms spread like a showman. Ana, right of center, is bent sideways with both hands clamped over her ears, howling, furious, and helplessly starting to laugh. Behind them is the vast violet and gold evening sky with its fine web of glowing cracks. Two candles burn low in the foreground, and the dark house roof is only a small shape at one edge.",
           "dialogue": [
             {
               "speaker": "char-001",

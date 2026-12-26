@@ -31,9 +31,9 @@ One tan sofa for the whole scene, 2.4 m wide, centred at -0.3, 1.8 and facing so
 |---|---|---|
 | p12.1 | Both seated | From the south, wide. Aaron on the left, Ana on the right. |
 | p12.2 | Leaning toward each other | From the south, closer. The window is behind them. |
-| p12.3 | Ana raises a finger | From the southwest. Ana's bookcase is behind them. |
+| p12.3 | Ana kneels up, both arms raised | From the southwest. Ana's bookcase is behind them. |
 | p12.4 | Facing each other | From the south, close. The window is behind them, as now. |
-| p13.1 | Both seated | From the southeast. The window and the west bookcase are behind them. |
+| p13.1 | Both seated | From the southwest, with Aaron nearest. The window is behind them. |
 | p13.2 | Ana faces Aaron | Over Aaron's shoulder, looking east. The low bookcase and pictures are behind Ana. |
 | p13.3 | Ana shuts the book | From the south, wide. |
 | p13.4 | Aaron runs from the west seat, past Ana, to the kitchen doorway | From the southwest, wide. **Aaron's empty west seat and the whole sofa must be visible.** Ana hasn't moved from the east seat. |

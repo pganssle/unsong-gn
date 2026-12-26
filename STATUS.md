@@ -20,7 +20,7 @@ Read this first, then `docs/review-checklist.md`, `visual-bible/style.md`, `comi
 |---|---|
 | ch001 | 6 finished pages with baked-in lettering. Waiting for the owner's approval. |
 | ch002-ch005 | 14, 13, 6, and 13 finished pages. Most have baked-in lettering in an older style. |
-| ch006 | 17 lettered pages exist, though most of the art will be redone. See below. |
+| ch006 | All 17 pages have people-first art and lettering, with some fixes open. See below. |
 | ch007 | The script has been reviewed, and nothing after it has been released. `visual-bible/seating/ch007-bedroom.md` is a provisional floor plan that nobody has agreed on. |
 | ch008-ch018 | Planned in `comic-plan.md`. |
 
@@ -33,18 +33,21 @@ Under the current approach, people come first: painting style comes directly fro
 | Page | State |
 |---|---|
 | 1 | Keep. It is one of the three style pages. |
-| 3 | New art is in `clean-art/`, and the owner is reported to like it. Still to fix: the stair landing and banister in panel 4 do not make sense, panel 1 has two doormats, panel 4 has a hallway where there should be a wall and the front door, and the banner in panel 2 is too small and has a fringe. `finished-pages/page-003.png` still shows the old art, and its lettering layout is for the old art too. |
-| 10 | A people-first test is in `visual-bible/tests/ch006-page-010-people-first/`. Claude and Codex both asked for fixes to the room, the table, the chair and the panel heights. |
-| 2 | The brief and script have been rewritten with six panels and the people first. It has not been painted yet, and its old lettering layout is archived. |
-| 14 | A test has been painted. The style and the kitchen are right, though the people are too small and Ana is in the wrong seat in panel 4. The current file in `clean-art/` is still the older, flat one. |
-| 4, 11 | The briefs have been rewritten with the people first, and are being reviewed. Page 11's script and panels also follow the owner's notes, as passed on by Gemini. Its old lettering layout is archived. |
-| 5-9, 12, 13, 15-17 | Old, flat art. Compare each page with its earlier version before repainting, and do not start until the owner approves the approach. |
+| 3 | People-first art is lettered and in place. Still to fix in the art: panel 1 has two doormats, panel 4 has a hallway where there should be a wall and the front door, and the banner in panel 2 is too small. |
+| 10 | People-first art is lettered and in place. Still to fix in the art: Zoe's yud, the chair beside Ana in panel 3, and Ally's shirt, which should be the coral blouse. |
+| 14, 16 | People-first art is lettered and in place. The people on page 14 are still a little small. |
+| 2, 4-9, 11-13, 15, 17 | People-first art is lettered and in place (2026-12-26). Claude has reviewed it, and the fixes below are open. |
 
-Once the art is settled, a few lettering fixes are still queued for `ch006`:
+Open fixes from the review of 2026-12-26:
 
-- Pages 5 (panel 2), 8 (panel 3), and 9 (panel 4) have balloons in the wrong reading order.
-- Pages 4, 5, 6, 8, 12, 16, and 17 have some tails that run into hair or a face, or don't clearly point at the speaker. See the tail rule in `docs/review-checklist.md`.
-- Page 16, panel 1: the third balloon should sit lower.
+- Erica's T-shirt has lettering on pages 11, 15 and 16, copied from the reference card. Fix the card first.
+- Page 8, panel 3: plates and glasses should be soup bowls and mugs, because the pasta arrives on page 9.
+- Page 13, panel 4: the big balloon covers Aaron's hand and hair and runs over the panel border.
+- Page 17, panel 3: Aaron and Ana are kneeling, but they were standing on page 16.
+- Page 2, panel 2 and page 17, panel 2: the tail touches the speaker's face.
+- Smaller: Erica's jacket comes off on page 5, panel 3 and page 9, panel 1. Zoe's yud is missing on pages 5, 6 and 9. Bill's T-shirt is cream on page 6, panel 3.
+
+The owner has not approved the chapter yet.
 
 ## Smaller jobs for later
 
@@ -57,5 +60,4 @@ Once the art is settled, a few lettering fixes are still queued for `ch006`:
 ## Questions for the project owner
 
 1. Should scripts go to them before the storyboard starts?
-2. Is the look of ch006 page 3 right for the rest of the chapter?
-3. The five questions under "Decisions needed" in `comic-plan.md`, including whether 6 pages is enough for ch001.
+2. The five questions under "Decisions needed" in `comic-plan.md`, including whether 6 pages is enough for ch001.

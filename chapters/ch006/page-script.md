@@ -100,7 +100,7 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 - ANA (speech): But it’s also the greatest disappointment in the history of literature. Job demands an answer, and God appears in the whirlwind, and God just says…well, open your books. *(trimmed)*
 
-**Panel 3.** The awe of the whole chapter. Ana stands at the head of the table just left of center, seen from the knees up and about 40% of the panel's height, one arm flung up and the paperback open in the other hand, booming in her best voice of God. Behind and above her the room is gone: a vast whirlwind of indigo and gold cloud spirals out from her, with the Pleiades as a tight cluster of bright stars and Orion clearly recognizable in fine gold lines, and silver lightning forking toward the edges. Along the bottom edge are the near end of the table, candle flames streaming sideways, and the dark shapes of Eli's head and Pirindiel's head and one wing from behind, looking up at her. No walls, no door, no stairs and no zodiac wheel or other symbols.
+**Panel 3.** The awe of the whole chapter. Ana stands at the head of the table just left of center, seen from the knees up and about 40% of the panel's height, one arm flung up and the paperback open in the other hand, booming in her best voice of God. Behind and above her the room is gone: a vast whirlwind of indigo and gold cloud spirals out from her, with the Pleiades as a tight cluster of bright stars and Orion clearly recognizable in fine gold lines, and silver lightning forking toward the edges. Along the bottom edge are the near end of the table, candle flames streaming sideways, and Eli's head and Pirindiel's blond head and white wings from behind, in shadow, looking up at her. No walls, no door, no stairs and no zodiac wheel or other symbols.
 
 - ANA (speech): “Then the Lord answered Job out of the whirlwind, and said: ‘Where wast thou when I laid the foundations of the earth? … when the morning stars sang together, and all the sons of God shouted for joy?’” *(trimmed)*
 - ANA (speech): “Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou send lightnings, that they may go and say unto thee, Here we are?” *(trimmed)*
@@ -109,26 +109,26 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Punctuate the cosmic awe with Bill's physicist interruption and fast, funny Leviathan table banter, then launch the real debate.*
 
-**Layout**: Four balanced ensemble panels showing the table waking up and trading rapid-fire quips.
+**Layout**: Two close two-shots across the top, one lively panel of quips flying across the table, and Ana alone at the bottom.
 
-**Panel 1.** Bill raises a pedantic finger; Ana whips around toward him with mock-divine fire blazing in her pale blue eyes.
+**Panel 1.** Ana, at the left and nearest, has whipped round toward Bill with her open paperback thrust out like a weapon, one eyebrow up, mock-divine fire in her pale blue eyes, enjoying herself enormously. Bill, at the right and a little further back, has one finger still raised and is very pleased with his point, just starting to realize what he has set off. Both chest up.
 
 - BILL DODD (speech): As a physicist, I feel obligated to say that we can send lightnings! All you need is a big van der Graaff generator. *(trimmed)*
 - ANA (verse): “Canst thou draw out Leviathan with a fish-hook? … WILT THOU PLAY WITH HIM AS WITH A BIRD?” *(trimmed)*
 
-**Panel 2.** Ally flips ahead in their shared paperback; Aaron shrugs as everyone stares at him.
+**Panel 2.** Ally, at the right, nose almost in the shared paperback, reads ahead with a dismayed grimace and a finger on the page. Aaron (glasses), at the left, shrugs hugely at everyone with palms up and a sheepish half-smile. Both chest up, shoulder to shoulder.
 
 - ALLY HU (speech): Sheesh. God is so obsessed with this whole Leviathan thing. *(trimmed)*
 - AARON (speech): God is canonically really obsessed with Leviathan. In the Talmud, Rav Yehuda says God spends three hours a day playing with Leviathan. That’s a quarter of God’s time. The Talmud is kind of crazy. *(trimmed)*
 
-**Panel 3.** Lively wide pan across the table as Bill, Zoe, Eli, and Erica toss quips back and forth like a volleyball.
+**Panel 3.** Quips flying across the table like a volleyball, seen from low over the tabletop. Bill leans in from the left, arms wide, bragging. Erica is in the center at the far end, grinning wickedly, elbows on the table and soup spoon pointed like a gavel, ready with the punchline. Zoe is right of center, correcting Bill with one hand drawing a long neck in the air. Eli is nearest at the far right, in profile, deadpan, not looking up from his soup. Heads at four different heights, overlapping in depth.
 
 - BILL DODD (speech): I’ve been to Sea World. We have totally done that. *(trimmed)*
 - ZOE FARR (speech): Leviathan is a giant sea dinosaur thing. Like a plesiosaur. *(trimmed)*
 - ELI FOSS (speech): It also says he breathes fire.
 - ERICA (speech): So if we can find a fire-breathing whale with scales and a neck, and we bring it to Sea World, then we win the Bible?
 
-**Panel 4.** Ana drops the booming voice, sets her book down, and leans forward cheerfully.
+**Panel 4.** Ana has dropped the act. She is right of center, chest up, leaning over her folded arms on the closed paperback toward us, bright, warm and mischievous, as if she has just opened a trapdoor under the whole table. One blurred shoulder at the right edge. Everything else is plain warm wash.
 
 - ANA (speech): Now that we can send lightning through the sky, now that we can capture whales and make them do tricks for us, does that mean we have a right to ask God for an explanation? Discuss! *(trimmed)*
 
@@ -136,23 +136,22 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Move from comic impressions (overbearing mother, condescending doctor) to Ally Hu's sudden, quiet, heartbreaking hypothesis.*
 
-**Layout**: Two lively comic panels across top (Erica's mom act + Zoe's doctor joke), wide quiet emotional panel of Ally remembering her flight across the bottom.
+**Layout**: Two comic close panels across the top, then a wide, quiet, full-bleed panel of Ally that takes the laughter away.
 
-**Panel 1.** Erica stands tall waving a wooden spoon like an exasperated parent while everyone laughs—except Pirindiel, who furrows his brow in genuine confusion.
+**Panel 1.** Erica towers at the left, standing, one fist on her hip and a wooden spoon wagging, doing a perfect outraged mother with her chin tucked in. At the right, Pirindiel looks up at her, brow furrowed, honestly troubled. Between them, lower, Zoe and Eli are helpless with laughter, Eli's hand over his eyes. Waist up and close together.
 
 - ERICA (speech): Who darkeneth counsel with words without knowledge? Canst thou graduate college? When the dishwasher breaketh, is it thou who repairest it? *(trimmed)*
 - PIRINDIEL (speech): Do parents really talk that way?
 
-**Panel 2.** Zoe mimics a pompous doctor while Erica snorts; Ana leans in, steering them back to Job's real question.
+**Panel 2.** Zoe, center and largest, peers down her nose through a ring made of finger and thumb like a pompous doctor's eyeglass. Erica, at the left, is snorting with laughter, forehead almost on Zoe's shoulder. Ana is large in the right foreground in profile, leaning in with one hand flat out to pull everyone back to the question, half laughing but meaning it.
 
 - ZOE FARR (speech): My doctor talks that way: ‘Which one of us went to medical school?’ *(trimmed)*
 - ERICA (speech): The book of Job makes a hell of a lot of sense if you suppose God is a doctor. *(trimmed)*
 - ZOE FARR (speech): And it would explain why doctors think they’re God!
 - ANA (speech): Seriously! God knows the answer—why rub in His omnipotence instead of telling Job? *(trimmed)*
 
-**Panel 3.** The room dims slightly into cool watercolor shadows around Ally as she looks down at her folded hands; a faint painterly vignette behind her evokes a frightened child hurried onto a ship at night. Everyone falls silent.
+**Panel 3.** The color drains to cool blue and gray. Ally is just left of center, large, waist up, looking down at her own folded hands, very still, her polite smile gone. The candle in front of her is the only warm thing. Out of the dark behind her right shoulder, painted loosely like something half remembered, a small girl with the same dark bob is being hurried by the hand up a ship's gangway at night, looking back at us. At the right edge Bill, softer and smaller, has just realized that this isn't a joke, his mouth still open from his correction. At the left edge Aaron has turned to look at her, saying nothing.
 
-- CAPTION: Everyone was quiet for a second.
 - ALLY HU (speech): When we left the Harmonious Jade Dragon Empire, I kept asking my parents, ‘What is happening?’ They got angry and told me I should mind my own beehive. *(trimmed)*
 - BILL DODD (speech): Beeswax.
 - ALLY HU (speech): But they were trying to protect me. Maybe the real reason God allows evil is something terrible. Maybe He is trying to protect us from knowing something. *(trimmed)*
@@ -161,22 +160,22 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Move briskly around the table so Eli, Aaron, Bill, and Zoe each deliver one crisp classical theodicy, setting up Zoe's 'absence of good' for Ana's explosive rebuttal.*
 
-**Layout**: Four clean panels in a 2x2 grid around the candlelit table, each spotlighting one speaker.
+**Layout**: Four tall portraits in two rows of two, each with one speaker who acts out the idea with whatever is on the table. The last one ends on Ana, who has stopped smiling.
 
-**Panel 1.** Eli speaks softly, hands folded; Erica cuts in bluntly from the kitchen doorway.
+**Panel 1.** Eli, large at the left in three-quarter view, hands clasped over his soup, speaks gently and seriously. Behind him at the right, Erica leans in the bright kitchen doorway, arms folded, unimpressed.
 
 - ELI FOSS (speech): In the Talmud, Rabbi Akiva says apparent evil is always for a greater good—like being turned away from an inn that bandits raid that night. *(trimmed)*
 - ERICA (speech): That’s stupid. God could just make there not be bandits.
 
-**Panel 2.** Aaron gestures with both hands like a balance scale.
+**Panel 2.** Aaron (glasses), chest up and alone, eyes alight with a neat argument, both hands open over his soup as if balancing two sides of it. A dark blue window is behind at the right.
 
 - AARON (speech): In a different part of the Talmud, Rabbi Akiva says even the Heaven-bound righteous have a few sins, punished here on Earth—and the Hell-bound wicked have a few virtues, rewarded here on Earth. *(trimmed)*
 
-**Panel 3.** Bill traces a bell curve in the air with his fork.
+**Panel 3.** Bill, chest up and alone, holds a dripping spoon over his bowl and turns up his other palm, certain of himself. A dark blue window is behind at the left.
 
 - BILL DODD (speech): As a physicist, you’d expect a bimodal distribution of suffering. Instead it seems like suffering happens at random regardless of how good a person you are. *(trimmed)*
 
-**Panel 4.** Zoe leans her chin on her hand, speaking calmly—setting up Ana's sudden intensity on the page turn.
+**Panel 4.** Zoe is large at the left, chin on her hand, relaxed and half smiling as she remembers. A black yud is on her pink T-shirt. Behind her at the right, smaller but sharp, Ana sits perfectly still, staring at her, all the fun gone from her face.
 
 - ZOE FARR (speech): I was raised Catholic. We learned evil is just the absence of good—not an active force called Evil, just the world unrestrained by God pouring infinite Good into it. *(trimmed)*
 
@@ -184,43 +183,46 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Deliver the moral centerpiece of the chapter and the novel's title drop: 'Unsong.'*
 
-**Layout**: Tight forceful close-up of Ana top-left; haunting wide watercolor of the summit orchestra hall across the middle (jagged crimson-and-indigo dissonance waves, NO Thamiel); intimate quiet two-shot of Aaron and Ana at the bottom.
+**Layout**: Ana, furious, across the top. A full-bleed nightmare of an orchestra in the middle. Below, Aaron's joke with everyone laughing on the left, and Ana's face alone on the right for the title of the book.
 
-**Panel 1.** Ana plants both palms on the table, abandoning her referee role—pale blue eyes burning with sudden, arresting seriousness.
+**Panel 1.** Ana, right of center, large, on her feet and leaning straight at us on both flat palms, pale blue eyes burning, all her playfulness gone. A mug has tipped over by her hand and nobody is picking it up. At the right edge Aaron, cropped, has leaned back, startled. Plain dark warm wash.
 
 - ANA (speech): No! That’s not right. Elie Wiesel said the opposite of love wasn’t hate, it was indifference. I beg to differ. Sadists, Nanking, Hell—Thamiel and his demons. They’re not indifferent. They’re evil. There’s a difference. *(trimmed)*
 
-**Panel 2.** Full-bleed chilling watercolor of a vast cavernous diplomatic hall seen on a glowing screen: a formal orchestra of brass and strings straining at sharp, ugly angles while jagged crimson-and-violet fractured musical staves tear across the air like broken glass. Do NOT show Thamiel.
+**Panel 2.** A memory of something terrible, in crimson, violet and black. The musicians of a formal orchestra in a vast dark hall, seen close from among them, are being forced to play. In the right foreground a violinist, large, weeps while sawing at breaking strings. Beside her a trumpeter's cheeks and eyes bulge. Behind them more players bend at wrong, painful angles, and the small conductor's arms are wrenched up like a puppet's. Jagged broken ribbons of crimson sound tear through the air like glass. The far end of the hall is only blackness. There is no devil, no monster and no figure in the dark.
 
 - ANA (voiceover): I remember seeing a video of the President’s summit with the Devil. In this big hall. First they played the Star-Spangled Banner. Then the band played…the anthem of Hell. All out of tune, fighting each other at weird intervals that tricked the ear and made me want to pull my hair out. *(trimmed)*
 
-**Panel 3.** Back at the one shared candlelit dinner table seen on pages 7 and 9, with everyone still in their seats. The other guests laugh around Ana and Aaron, and Aaron has a small wry smile. Only Ana is dead serious, her eyes locked on Aaron.
+**Panel 3.** Close on the corner of the table. Aaron, at the right, tosses the word out lightly with a small wry smile and one shoulder raised. Around Aaron the others are laughing, cropped and softer: Ally behind with a hand over her mouth, and in the left foreground the backs of Pirindiel, laughing a little late, and Eli, shoulders shaking. In the middle of the laughter Ana, at the left, sits still, looking only at Aaron.
 
 - ANA (speech): No. There’s good music. And then there’s total silence. And then there’s that. It’s not silence. It’s the opposite of music.
 - AARON (speech): Unsong.
+
+**Panel 4.** Ana's face alone, filling the panel, lit by one candle against near black. She isn't angry any more. She has just been given the right word, and she looks straight at Aaron, just past us, with complete seriousness.
+
 - ANA (speech): Yes. Unsong.
 
 ## Page 9
 
 *Serve pasta (with a Pirindiel gag), let Ana ask why God hid the Names behind klipot, and let Bill's 'God is kind of dumb' alarm Pirindiel.*
 
-**Layout**: Four panels: pasta entrance & Pirindiel confusion top-left, Ana's serious question top-right, Bill & Zoe's Aquinas retort bottom-left, Pirindiel's worried blasphemy warning bottom-right.
+**Layout**: Four tall panels in two rows of two: the pasta arrives, Ana asks the biggest question of the night, Bill and Zoe spar, and Pirindiel starts to worry.
 
-**Panel 1.** Erica sets down a steaming pot of pasta; Pirindiel blinks in mild alarm and awkwardly drops a forkful of spaghetti into his cup of soup.
+**Panel 1.** Erica, standing at the left, plants a huge steaming pot of pasta on the table with a triumphant flourish of tongs. At the right Pirindiel, chest up, very grave and faintly alarmed, lowers a dangling forkful of angel hair into a mug of soup, looking up at her for an answer.
 
-- CAPTION: Pirindiel asked where one could find garlic angels, then half-heartedly put pasta in his soup. *(trimmed)*
 - ERICA (speech): Garlic angel hair!
+- PIRINDIEL (speech): Where does one find these garlic angels? *(adapted)*
 
-**Panel 2.** Ana gestures with her fork, tying the whole debate directly to their Unitarian movement.
+**Panel 2.** Ana, at the left, chest up, has forgotten that she is eating. A fork of pasta hangs in one hand while the other closes slowly in the air as if around something locked away. She is asking because she truly doesn't know. Aaron (glasses), in the right foreground in profile, has stopped chewing to listen.
 
 - ANA (speech): Why does God have these Names that work miracles, but not tell us what they are? Why would He create enough magic to make the world a paradise, then place it somewhere it can be kept in a locked vault to enrich the few? *(trimmed)*
 
-**Panel 3.** Bill waves his hand dismissively while a couple of guests snort; Zoe chimes in smoothly.
+**Panel 3.** Bill, at the left, tips back in his chair, waving a breadstick like a conductor, smug. Zoe, at the right and nearer, twirls pasta without looking up, one eyebrow raised, about to beat him with a quotation. Ally, cropped at the far left edge, snorts into her mug.
 
 - BILL DODD (speech): We all know the Bible was given by Uriel, not God. Job asks a hard question and gets yelled at. Sounds exactly like Uriel on a bad day. *(trimmed)*
 - ZOE FARR (speech): Thomas Aquinas tells us God is not a person, but can be compared to one—like calling the brain a telephone switchboard. *(trimmed)*
 
-**Panel 4.** Pirindiel's wings twitch nervously as his eyes widen with genuine worry.
+**Panel 4.** Pirindiel fills the center, hands gripping the table edge, eyes wide with real fear, wings half opened and feathers on end, a first faint gold light along their edges. Bill is in the left foreground from behind, shrugging, unaware. Ana, at the right, has put a calming hand on Pirindiel's sleeve and looks past us at Bill with a warning smile.
 
 - BILL DODD (speech): Well, whatever it is He is, it’s got to be kind of dumb. *(trimmed)*
 - PIRINDIEL (speech): Oh, oh. You shouldn’t say that. That’s blasphemy.
@@ -286,27 +288,27 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Open Part IV with the hilarious 'Harold vs. Juan' pun duel, then drop the emotional turn when Aaron asks Ana out and she tells him she's asexual.*
 
-**Layout**: Cozy sunlit common-room opener across top, two brisk ping-pong pun panels in the middle, quiet close-up emotional turn at bottom.
+**Layout**: One warm view of the common room across the top, two fast close panels of the pun duel, and a wide, quiet close-up in which everything changes.
 
-**Panel 1.** Cozy afternoon light in Ithaca's cluttered common room. Aaron holds a bottle of Gatorade on one end of the sofa; Ana is curled up on the other end with an open book.
+**Panel 1.** The one view of the common room, and still about the two people. On the tan sofa, both large and seen from the knees up, Aaron (glasses) is left of center, damp-haired from moving furniture, pointing at Ana with a half-empty bottle of orange sports drink. Ana is right of center, feet tucked up, an open hardback face down on her knee, already grinning at a better answer. Afternoon sun through the big window behind, bookcases cropped on both sides.
 
 - CAPTION: I remember the day I asked Ana on a date.
-- CAPTION: It was my third week in Ithaca. I’d gone into the common room with some Gatorade, found Ana reading, and somehow we’d gotten onto the Shem haMephorash. *(trimmed)*
+- CAPTION: It was my third week in Ithaca. Somehow we’d gotten onto the Shem haMephorash. *(trimmed)*
 - AARON (speech): The Explicit Name is ‘Harold’.
 - ANA (speech): No. The Explicit Name is ‘Juan’.
 
-**Panel 2.** They lean toward each other across the couch cushions, trading puns at light speed.
+**Panel 2.** They have both leaned in until they are almost nose to nose. Aaron, at the left, sings the line with one hand on the heart. Ana, at the right, one hand over her eyes as in prayer, peeks through her fingers, delighted with herself.
 
 - AARON (speech): In the Lord’s Prayer: ‘Our Father in Heaven, Harold be thy name.’ And ‘Hark, the Harold angels sing!’ *(trimmed)*
 - ANA (speech): In the Shema: ‘Hear O Israel – the Lord is Juan.’ And the Aleinu ends ‘God is Juan, and His name is Juan.’ *(trimmed)*
 
-**Panel 3.** Ana raises a triumphant finger with a bright grin; Aaron's expression softens into total, defenseless adoration.
+**Panel 3.** Ana, at the right and larger, up on her knees on the sofa, both arms thrown up in victory like a prizefighter, laughing with her whole face. Aaron, at the left and lower, has forgotten the argument and is simply looking up at her, mouth slightly open, completely lost.
 
-- CAPTION: She actually said Q period E period D period. A wave of affection crashed over me, stronger than any I had ever known. *(trimmed)*
 - AARON (speech): Christians say Jesus H. Christ. What might the H stand for? Harold! *(trimmed)*
 - ANA (speech): Who names their kids Jesus? Mexican people! And what kind of names do Mexican people have? Names like Juan! Q period E period D period! *(trimmed)*
+- CAPTION: She actually said Q period E period D period. A wave of affection crashed over me, stronger than any I had ever known. *(trimmed)*
 
-**Panel 4.** The playful glow cools gently. Aaron leans forward hopeful and exposed; Ana's smile fades into quiet, honest seriousness.
+**Panel 4.** Quiet. A close two-shot in cooler, paler light, with a wide space between them. Aaron, at the left, leans forward, terrified and hopeful, the sports drink bottle crushed a little in both hands. Ana, at the right, has lowered her arms. Her smile is fading into something kind, serious and sorry, and she looks straight at Aaron.
 
 - AARON (speech): Ana, would you go on a date with me?
 - ANA (speech): Aaron. I’m asexual.
@@ -315,29 +317,29 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Play Ana's refusal honestly and respectfully, land her passionate 'words are the innermost garments of Juan' speech, and end on the habanero bet.*
 
-**Layout**: Four intimate panels on the sofa: quiet negotiation top-left, Ana's clear boundary top-right, book-slam speech bottom-left, softening + habanero leap bottom-right.
+**Layout**: Four tall panels in two rows of two: an awkward negotiation, Ana's clear answer, the book slammed shut, and Aaron's leap off the sofa.
 
-**Panel 1.** Aaron fidgets, trying to argue; Ana tries to keep it light before seeing how serious he is.
+**Panel 1.** Aaron (glasses), at the left and nearest, sits twisted toward Ana, both hands pleading, trying hard not to look hurt, eyes just starting to shine. Ana, at the right, has half raised an invisible rubber stamp for her joke, and is beginning to see that it hasn't landed.
 
 - AARON (speech): I asked you for a date, not for sex. I want it to be official! *(trimmed)*
 - ANA (speech): I could give you a certificate. I have an uncle who’s a notary public. *(trimmed)*
 - AARON (speech): Ana, this is serious.
 
-**Panel 2.** Close, warm, completely direct portrait of Ana looking Aaron right in the eyes—kind, steady, zero coyness.
+**Panel 2.** Ana alone, chest up, facing us as Aaron sees her. Direct, warm and completely honest, one open hand resting over her heart, eyes steady. There is no pity in her face and no doubt. The blurred edge of Aaron's shoulder and hair is at the left border.
 
 - ANA (speech): I’m serious too. I like you. You’re funny and interesting and you know the mystical secrets of Juan. But everything around romance – the flowers, the silly looks, the candlelight dinners. I am not into these things. I’m happy to talk with you, to live with you, even to grab dinner with you. But I don’t want to date. *(trimmed)*
 
-**Panel 3.** Ana snaps her hardcover book shut with a loud THWACK; Aaron sits silently, shrinking back, holding back tears.
+**Panel 3.** Ana, at the right and large, has just slammed her hardback shut in front of her with both hands, dust and loose paper flying, hair jolted, blazing with scholarly outrage and alive with it. Aaron, at the left, is pressed back into the sofa cushions, chin down, lips tight, eyes wet behind the glasses.
 
 - AARON (speech): If you’re going to grab dinner, why not call it a date? It’s just a word.
 - ANA (speech): Did you really say ‘just a word’? You call yourself a kabbalist! Words have power! Words are the vestment of divinity, the innermost garments of Juan! *(trimmed)*
 - SFX: THWACK! *(added)*
 
-**Panel 4.** Seeing Aaron's quiet hurt, Ana softens awkwardly and makes an offer; Aaron rockets off the couch toward the kitchen.
+**Panel 4.** Aaron launches off the sofa straight toward us and to the right, in mid-air, arms and legs everywhere, one shoe coming off, face transformed by idiotic joy, larger than anything else in the panel. Behind at the left Ana, still seated, one finger raised in the middle of her offer, stares after Aaron, astonished and trying not to laugh.
 
-- CAPTION: I leapt to my feet, because I was a moron. *(trimmed)*
 - ANA (speech): Uh, if it helps, I am totally okay with you writing me flowery love poetry. And…tell you what. Erica’s in the kitchen making curry. If you can eat one of the habanero peppers whole, without drinking water for a whole minute, I’ll give you a kiss. *(trimmed)*
 - AARON (speech): Really?
+- CAPTION: I leapt to my feet, because I was a moron. *(trimmed)*
 
 ## Page 14
 
@@ -374,24 +376,24 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Stage the hilarious failed bedroom test of SCABMOM on Erica—explaining the burned Hebrew letters on Ana's carpet from ch004.*
 
-**Layout**: Wide overhead shot of the candle-and-sand square top; dramatic chanting close-up middle; blinding flare + furious Erica bottom.
+**Layout**: Four full-width panels that speed up: a high view of the ritual square, a tense close-up of the chanting, a blinding flare, and two smoking faces.
 
-**Panel 1.** High-angle view of Ana's bedroom: Ana and Erica stand inside a square of four glowing candles bordered by intricate Hebrew letters poured in ten bright colors of sand directly onto the beige carpet.
+**Panel 1.** High angle, close enough to see both faces. Ana, left of center, kneels, shaking the last colored sand from a paper cup with the concentration of a baker icing a cake. Erica, right of center, stands inside the square on tiptoe with her boots together and arms spread, staring down at the carpet in horror. Around them are exactly four lit candles at the corners of a square, joined by lines of letters in brightly colored sand on beige carpet. Only a corner of a bed shows.
 
 - CAPTION: She’d dragged Erica into her bedroom—four candles in a square, colored sand sprinkled in Hebrew letters around the perimeter. *(trimmed)*
 - ERICA (speech): Love of God, we just had those carpets cleaned!
 
-**Panel 2.** The candle flames weirdly darken to deep indigo as delicate Art Deco filigree curls up from the colored sand; Ana recites smoothly while Erica stumbles through the syllables.
+**Panel 2.** Close two-shot face to face, lit from below. The candle flames have turned dark indigo, and the light on their faces is wrong. Ana, at the left, eyes closed, chin raised, serene, in full flow. Erica, at the right, one eye screwed shut, counting syllables on her fingers, visibly lost. Thin gold filigree of light curls up between them.
 
 - ANA (speech): …to join us at the root, as mountains to the Earth, and rivers to the ocean, and stars to the firmament. And so we invoke the Holy Name, IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT. *(trimmed)*
 - ERICA (speech): IYAR-NA-AVANTE…uh…SHOK-TEHAN…MI? …ZA…NAONE-KHETH-ULAT! …And we are One. And it is done. *(trimmed)*
 
-**Panel 3.** Blinding watercolor burst of red, green, and white light erupting from the Hebrew sand letters; smoke rises from scorched black runes burned straight into the carpet as Erica screams.
+**Panel 3.** A blinding burst of white, red and green light from the floor. Erica, at the right and large, screams straight at us, hair blown back, pointing down at the carpet. Ana, at the left, is lit white, eyes unfocused and far away, hair floating. Black scorched letter shapes smoke in the carpet along the bottom edge, cropped.
 
 - ERICA (speech): ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET YOU ARE IN SO MUCH TROUBLE.
 - SFX: SHRIEEEEK—FZZZT! *(added)*
 
-**Panel 4.** Smoke curls between them; Ana blinks curiously while Erica radiates comic fury.
+**Panel 4.** Tight on two faces in drifting smoke. Ana, at the left, soot on her nose, peers at Erica with bright scientific interest. Erica, at the right, hair smoking at the tips, glares straight ahead in pure volcanic rage.
 
 - ANA (speech): How do you feel?
 - ERICA (speech): ANGRY. NOTHING ELSE CAN GET THROUGH THE HOT FLAMES OF MY ANGER. *(trimmed)*
@@ -426,19 +428,20 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Pay off the entire two-chapter flashback with tender stillness followed by the first telepathic transmission in history: [Ruth and Bowhead].*
 
-**Layout**: Quiet intimate close-up of them staring into each other's eyes top; wide reveal with the ornate Art Deco filigree telepathy frame [Ruth and Bowhead] middle; joyful chaotic comedy closing panel at bottom.
+**Layout**: Two luminous close panels that lean closer and closer, then a full-bleed panel where the tenderness collapses into comedy under the whole evening sky.
 
-**Panel 1.** Quiet, luminous close two-shot in warm twilight candlelight. They stare into each other's eyes, the rest of the world hushed.
+**Panel 1.** Very close two-shot at dusk, face to face, warm candlelight from below and deep blue behind. Aaron (glasses), left of center, hardly breathing, hope written all over the face, candle flames reflected in the glasses. Ana, right of center, looks back with her head slightly tilted, curious, listening for something inside her own head.
 
 - CAPTION: We stared into each other’s eyes for a moment after that. Looking back, I think I secretly hoped that it would fill her with love for me. What she hoped, if anything, I don’t know. *(trimmed)*
 - ANA (speech): Wait. Think something at me.
 
-**Panel 2.** Between Aaron and Ana floats a radiant, ornate scalloped Art Deco gold-filigree thought frame connected to Aaron's temple by delicate floating thought-bubble dots (NO speech tail). Ana's pale blue eyes widen in instant, horrified comprehension.
+**Panel 2.** The same two, a little wider, chest up. Aaron, at the left, has the smallest, most innocent smile in the world. Ana, at the right, has just received it: eyes huge, mouth falling open, one hand flying to her temple, wonder and horror arriving at the same moment. Fine threads of gold light drift between their foreheads. A clear dark space hangs between and above them.
 
 - AARON (telepathy): [Ruth and Bowhead]
 - ANA (speech): Holy euphemism the first thing ever in history communicated telepathically and it’s one of your stupid Biblical whale puns, that wasn’t even a good one, I am so done with this.
 
-**Panel 3.** Full-bleed warm twilight closing panel: Aaron grins unabashedly as a second ornate scalloped Art Deco filigree thought frame with thought-bubble dots drifts from his head; Ana claps both hands over her ears, groaning and half-laughing amidst the glowing candles.
+**Panel 3.** Low camera from the grass, both seen from the knees up. Aaron, left of center, rocks back on both heels, delighted and shameless, arms spread like a showman. Ana, right of center, is bent sideways with both hands clamped over her ears, howling, furious, and helplessly starting to laugh. Behind them is the vast violet and gold evening sky with its fine web of glowing cracks. Two candles burn low in the foreground, and the dark house roof is only a small shape at one edge.
 
 - AARON (telepathy): [Shamu Yisrael, HaShem elokeinu…]
 - ANA (speech): Aaaagh, stop, why did I give you the ability to communicate with me telepathically? Why? WHY? What’s that thing Erica always says? Oh, right. This was the biggest mistake of my life and I hope I die.
+

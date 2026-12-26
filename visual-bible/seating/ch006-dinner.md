@@ -56,21 +56,11 @@ The 3D views differ on some of these, so follow this list instead:
 
 ## Camera rules
 1. Never show the whole group in a row facing the reader. For a group shot, look along the table from a corner, or over someone's shoulder.
-2. Keep the camera on the **south** side of the line from Ana to Erica for most of the scene. Then Ana stays on the left and Erica on the right. Five panels look south from the north side: p7.1, p9.4 and p10.1, to show the faces of Eli, Zoe and Pirindiel, and p11.1 and p11.4, so that Erica's lines are read before Ana's. In those, Erica's end is on the left and Ana's is on the right. Don't cross the line anywhere else.
+2. Keep the camera on the **south** side of the line from Ana to Erica by default, so that Ana is on the left and Erica on the right. Cross the line only when it puts the speakers in reading order or shows faces that would otherwise be hidden: p6.1, p6.2, p7.4, p9.1, p9.4, p10.1, p11.1 and p11.4. In those, Erica's end is on the left and Ana's is on the right. p2.1, p5.3, p7.1 and p9.3 look straight along the table from Ana's end, with the north side on the left.
 3. A long-side shot always has someone's back or profile in the foreground.
 
-## Suggested views
-| Page and panel | Camera | What it shows |
-|---|---|---|
-| p4.1 | Over Zoe's shoulder, looking northwest | Ana at the head, with Aaron and Ally sharing a book |
-| p5.3 | High, from the southeast corner | The whole table on a diagonal, with Zoe and Erica in the foreground |
-| p7.1 | Over Bill's shoulder, looking south and east | Eli across the table, with Erica in the doorway behind |
-| p8.1 | Low, from beside Eli | Ana leaning over the end of the table |
-| p8.3 | Over Zoe's shoulder, looking northwest | Ana and Aaron facing each other across the corner. Ally and Bill laugh beside Aaron, and Eli and Pirindiel laugh in profile or from behind |
-| p9.4 | From beside Aaron, looking south | Pirindiel worried, with the wings filling the open side |
-| p10.1 | Over Ally's shoulder, looking south and east | Erica leaning in, then Eli and Pirindiel |
-| p11.1 | From the north side, looking south | Erica at the far left, Pirindiel charging from right to left behind the table, Ana at the far right |
-| p10.3 | Low, from the east end | Ana standing on the chair, with Pirindiel rising beside her |
+## Views
+Each page's brief gives the camera for every panel. The briefs replace the list of suggested views that used to be here.
 
 ## Checked against the novel (Chapter 10)
 - **Ana, Aaron and Ally** must be next to each other in that order. The empty chair beside Aaron is Ana's, and Aaron shares a book with Ally.
