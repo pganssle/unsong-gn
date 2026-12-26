@@ -1,0 +1,37 @@
+# Generated release binaries
+/output/
+
+# Third-party reference comics and local source novel (copyrighted / large)
+/art_styles/
+/Scott Alexander - Unsong.epub
+/source/
+
+# Cloned upstream skill repo and local tool state
+/.agents/
+/.aws/
+/.codex/
+
+# Superseded local archives (kept intact on disk per AGENTS.md Rule 4)
+**/archive/
+
+# Scratch visual tests, typography bake-offs, and draft renders
+/visual-bible/tests/
+/visual-bible/style-samples/
+/visual-bible/style-bakeoff/*
+!/visual-bible/style-bakeoff/INDEX.md
+!/visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/
+!/visual-bible/style-bakeoff/scene-2-unitarian-choir/
+/visual-bible/style-bakeoff/scene-2-unitarian-choir/*
+!/visual-bible/style-bakeoff/scene-2-unitarian-choir/05-monstress-takeda.png
+/visual-bible/typography/finalists/
+/visual-bible/typography/page16-demos/
+/visual-bible/typography/tests/
+/visual-bible/typography/fonts/dl/
+/chapters/*/lettered-drafts/
+
+# Python, Blender, and OS transient files
+**/__pycache__/
+*.py[cod]
+*.blend1
+.DS_Store
+*.tmp
