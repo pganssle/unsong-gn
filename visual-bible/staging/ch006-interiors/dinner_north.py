@@ -73,7 +73,12 @@ from banner import make_yud
 if args.closer:
     from dinner_close import shots, dress
 
-panels = json.loads(chart.with_name("ch006-dinner-panels.json").read_text())["pages"]
+# These cameras belong to the original panel grid. Revised briefs may split shots.
+plans = Path(__file__).resolve().parent / "plans"
+panels = {
+    f"page-{n:03}": json.loads((plans / f"p{n:02}.json").read_text())["panels"]
+    for n in range(2, 12)
+}
 wood, dark, wall = "be8456", "714632", "ead9b5"
 materials = {}
 
@@ -191,7 +196,7 @@ for j in range(5):
         )
 box((-3.30, 1.55, 1.06), (0.1, 1.04, 2.12), dark)
 box((-3.24, 1.55, 1.03), (0.05, 0.91, 2.05), wood)
-oval((-3.19, 1.91, 0.97), (0.04,) * 3, "f7c463")
+oval((-3.19, 1.19, 0.97), (0.04,) * 3, "f7c463").name = "Front door - closed knob"
 closed = set(scene.objects) - front
 front = set(scene.objects)
 box((-2.81, 2.04, 1.04), (1, 0.085, 2.08), wood)

@@ -32,6 +32,8 @@ for folder, (name, count, subset) in sets.items():
         if sp.type == "FILE_BROWSER" and sp.params
     ), folder
     if name == "dinner":
+        knob = scene.objects["Front door - closed knob"]
+        assert abs(knob.location.y - 1.19) < 0.001, folder
         glyph = scene.objects["Banner - yud"]
         assert (
             glyph.type == "MESH"

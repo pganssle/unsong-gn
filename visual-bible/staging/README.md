@@ -11,6 +11,9 @@ Start with [project status](../../STATUS.md), the [review checklist](../../docs/
 | Kitchen, pages 14 and 16 | [kitchen-04](ch006-interiors/kitchen-04/kitchen.blend) and [kitchen-04-exit](ch006-interiors/kitchen-04-exit/kitchen.blend) | One stove, fixed fixtures, seating and the route outside. |
 | Yard, pages 16–17 | [yard-03](ch006-interiors/yard-03/yard.blend) | Exterior positions and four flames. |
 
+Seen from inside, the west door opens inward on the right. The closed knob belongs on the left (south). The saved models include this correction. Older PNGs may still show the knob on the opposite side.
+
+The original cameras use the panel sizes in the adjacent `plans/` directory. Page 2 now has six panels. Its four older views still show the seats, but use the [current panel grid](../seating/ch006-dinner-panels.json) for new art. Rebuild the lettering plan from the revised script before trying a new overlay.
 The older dinner images still answer seat questions. [dining-13](ch006-interiors/dining-13/) covers 34 shots. [dining-14](ch006-interiors/dining-14/) gives closer views for 6.1–2, 7.1, 9.3–4 and 10.1. [dining-14-shirts](ch006-interiors/dining-14-shirts/) corrects Ana’s shirt on 9.2 and 10.2. Their staircases are obsolete. Follow the current briefs for framing, especially pages 3 and 10. The orchestra in 8.2 and the scroll wheel in 11.2 are separate inserts.
 
 Use [study 04](adult-blocking/study-04/) for standing, seated and cross-legged adults. Only the page 3 shots in entry-05 use the updated figures. The older figures have large heads and short torsos. For new scenes import `actor` from [adults.py](adult-blocking/adults.py). Aaron and Ana measure about 6.7 anatomical heads tall, or 6.2 and 6.1 with hair included. Coordinates are metres, north is +Y, and a 180° turn faces south. Set `glasses=False` after Aaron removes his glasses. [Chapter 7’s bedroom](../seating/ch007-bedroom.md) is provisional.
