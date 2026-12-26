@@ -40,7 +40,7 @@ Look for worn plaster, visible wood grain, light with a clear direction, muted c
 - Follow show-don't-tell and cut captions that repeat what the picture already shows. Keep to about 80 caption words per page in fresh wording rather than long runs copied from the novel.
 - Copy quotations from real people verbatim.
 - Balloons must read in spoken order: top to bottom, then left to right.
-- End each tail beside the speaker's mouth on the side the face is turned toward. If a balloon sits straight above a head, stop just short of the hair.
+- Keep each tail short and unobtrusive, pointing in the general direction of the speaker's head (stopping cleanly outside the head or shoulder outline). Avoid long curved tails reaching down to the neck or mouth, and never run a tail across hair, a face, or a chin.
 - Balloons must not cover faces, hands, or important props.
 - Check the rest of the lettering rules in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`.
 
