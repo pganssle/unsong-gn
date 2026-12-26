@@ -1,6 +1,6 @@
 # *Unsong* graphic novel adaptation
 
-This is an unofficial, non-commercial derivative work adapting Scott Alexander's novel [*Unsong*](https://unsongbook.com/). All rights to the original story, text, and characters belong to Scott Alexander; see [rights/PROJECT_RIGHTS.md](rights/PROJECT_RIGHTS.md) for the rights and distribution policy. Neither the source EPUB nor the extracted novel text is checked into git.
+This is an unofficial, non-commercial derivative work adapting Scott Alexander's novel [*Unsong*](https://unsongbook.com/). All rights to the original story, text, and characters belong to Scott Alexander; see [rights/PROJECT_RIGHTS.md](rights/PROJECT_RIGHTS.md) for the rights and distribution policy.
 
 See [STATUS.md](STATUS.md) before editing or rendering anything — it tracks which chapters and pages are done, what still needs repainting or lettering fixes in `ch006`, and what is queued next.
 
@@ -31,17 +31,7 @@ See [STATUS.md](STATUS.md) before editing or rendering anything — it tracks wh
     └── build_release.py        # PDF, CBZ, and fixed-layout EPUB3 builder
 ```
 
-### Ignored local files
-
-The following files and directories are excluded via `.gitignore`:
-
-- `Scott Alexander - Unsong.epub` and `source/` — the source novel and extracted chapter text.
-- `output/` — generated `.pdf`, `.cbz`, and `.epub` releases.
-- `art_styles/` — third-party reference comics.
-- `.agents/` — the upstream `novel-to-comic` skill checkout (`github.com/lhfer/codex-novel-to-comic-studio`, commit `7c64ef9`).
-- `**/archive/`, `visual-bible/tests/`, and `visual-bible/typography/{finalists,page16-demos,tests}/` — superseded renders and exploratory tests kept locally per `AGENTS.md`.
-
-### Restoring optional local dependencies
+### Optional local dependencies
 
 You only need these on a fresh checkout if you want to run the director-brief validator or draft new chapters from the novel text.
 
