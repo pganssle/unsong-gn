@@ -271,6 +271,131 @@
           }
         }
       ]
+    },
+    {
+      "tag": "2026.12.26.2",
+      "date": "2026-12-26T22:07:10+00:00",
+      "title": "2026.12.26.2: Issues 3, 6",
+      "notes": "Re-rendered Chapter 6 pages 2, 4–9, 11–13, and 15–17 in people-first watercolor art with updated programmatic lettering, redesigned Page 11's climax and Thunderclap spread, and applied manual lettering refinements across Chapter 3 page 13 and Chapter 6 pages 3, 10, and 14.",
+      "artifacts": [
+        {
+          "id": "ch003",
+          "kind": "chapter",
+          "version": 1,
+          "title": "Issue 3: Interlude ב + Chapter 3: On A Cloud I Saw A Child",
+          "fingerprint": "95f56f9768ed8e836dc6a2ff7bb00394f9abb3940ae7b98965026095e90fbd14",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch003-v1.pdf",
+              "size": 7624163,
+              "sha256": "8d06cde9d7929cfeb36ef54dc9fd4c1c4a85405a054302abf9dd158e3572c053"
+            },
+            {
+              "name": "unsong-ch003-v1.cbz",
+              "size": 12002459,
+              "sha256": "4a320c4ab6900416588cc9ca6c439b4e6f0f2505a07c3b621cfd3b67c4cf1702"
+            },
+            {
+              "name": "unsong-ch003-v1.epub",
+              "size": 10972433,
+              "sha256": "2b29f52d212a3197a8f775105b4e2be6c0978111e3ae22501c7355e0a83d8d45"
+            }
+          ],
+          "pages": {
+            "page-001.png": "1f68c12fadd6a9e6259cc1891a015ad4a6486e7f657928d18c24ceff501adc20",
+            "page-002.png": "c93a48ea1f0e495673358ad406264b5cece5c26b9d107e4101ea740e8dd8c27b",
+            "page-003.png": "1ca058f97c388466cf8de688202ccf7d9662a756bc127891b6c5f5b81f2b1193",
+            "page-004.png": "737be9059a36b8d653db715410f3ab938e1eefd26fd893d52e96e4aebe85f3f7",
+            "page-005.png": "6b7361468d1375125ff201bd72b6d7b2f91ee454a3256d70ebe86d39c7487c09",
+            "page-006.png": "6dc0868de7c7735250ecc457552527ee8a30d2951138d76daced1edbbe7e991f",
+            "page-007.png": "433b6511b1ea75491917645573b52dd8147b5a3646fe8abcacfbd137b38f70d0",
+            "page-008.png": "f3f63fb9c0292c76e925ad35b1d19adc36af3eff17e2dd833f1749195226a2c9",
+            "page-009.png": "9268eda6b4f2bb992a486a3c0bed5a1dc4755d921a1607fb8a59024a98a6742b",
+            "page-010.png": "cd79a5650c8894a803d44bc7641a645055264a761c17ea6eff03089a98ee5e92",
+            "page-011.png": "14b1fde10b4b062391b1a2b2b1209e08344d776417aa16ffb491beae0edbebcb",
+            "page-012.png": "fe268d5886e9b2c77652b8150d40b7743975121cd4c13bdcd672d0504fbdbc91",
+            "page-013.png": "3eb8dac6773a3e63fe9913028710d949e21f4f8fbba67c8be6c413dcd6da4421"
+          }
+        },
+        {
+          "id": "ch006",
+          "kind": "chapter",
+          "version": 1,
+          "title": "Issue 6: Chapter 5, part 2: Never Seek To Tell Thy Love (III-V)",
+          "fingerprint": "f80f9d45b933bd082a5a68e2647b1848bcca7eb1544050809efc67707ab97e7c",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch006-v1.pdf",
+              "size": 10033529,
+              "sha256": "b7c59dc7902858fbfa6ce268361dbc7e3f5cdd8ad946c902c71f864d517478de"
+            },
+            {
+              "name": "unsong-ch006-v1.cbz",
+              "size": 15897974,
+              "sha256": "852e0efeba7ec8ff725dc15e43f84a7be58c139a4a528ea2b2b861dde0ead27f"
+            },
+            {
+              "name": "unsong-ch006-v1.epub",
+              "size": 14521517,
+              "sha256": "060d0ef369103cb2ed48961ce0e6dc6147f1e9ec4cf122612ff96be907f326c4"
+            }
+          ],
+          "pages": {
+            "page-001.png": "1a4fa674daaa95b3f86d066af2859f1264624a895c2aa6c75286b7769a9d0ddc",
+            "page-002.png": "c749a3a374979e437cbd4cb886d7f7d640b0905b349345594d2a17ef6b7866af",
+            "page-003.png": "3667478f4c9962fee318dcf09f13785b334507901c069d86b4be1b8977bac35f",
+            "page-004.png": "17bdce624bc449ecd60a37cd864e049ce774f3d3a363412192e31ac0b544d32f",
+            "page-005.png": "9c7de3c82169cea9347d1eb062947c342fb61624be42e94db3e7259179a43588",
+            "page-006.png": "9ab74ac1f383b19b64bb0c7d5e951573ab7c1a3f04e95cbde1fc0cbdd6fcf873",
+            "page-007.png": "87a3310126fd5c11f1a5b81571935b5903d159a19d68542a25fd3b399620f6a2",
+            "page-008.png": "81cafae32a21f5c5c6dd90f16788680ce396c72c6b97e258769a141d3b3b2291",
+            "page-009.png": "2ed587e12734289b9f62783efd0be84179205191a8698385b46cccc2353e58d6",
+            "page-010.png": "0fea185fcfe2d3c597b03594d27230f748d67a3d39063784bb2fda3a3ee27dcc",
+            "page-011.png": "9d5697d6ab391c3607b9a71fa25392d445fe83dd861d0182776db2d86befc9e0",
+            "page-012.png": "deefa3cad9afe78a4f83b5bd418ca0ea86e59059383315ec630b115d1967d9ad",
+            "page-013.png": "cfcacaf31602a3a7acdb55d481c3289f19c70f9a08fd209c89acfad667b1b930",
+            "page-014.png": "be6f0a0b9ca0b625e6e77e027c709dad9998f16814ed2ff74a2bb0a4a3d72209",
+            "page-015.png": "1c7cf6cf52a5a1db51b65be209e3d76e92b48b39ebca176159d3526dfcb22232",
+            "page-016.png": "17c24c514b4ac0958482e2f759d65944841582c42c52f3a728bc8dcf7d7f16e0",
+            "page-017.png": "016f19d8d30ded5a21c66f5ffef920fabb8896d549d0b4dc559ce6caafb5924d"
+          }
+        },
+        {
+          "id": "book-1",
+          "kind": "book",
+          "version": 1,
+          "title": "Book I: Genesis",
+          "fingerprint": "8d0076e79f8833beb74f3d4c70c81574ac70493de74fd1b84fcab2650a785129",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-book-1-v1.pdf",
+              "size": 41737635,
+              "sha256": "08e5cf8de27f431583fb48c2d01ef2a7b1fe74d050afb659bf786e0a92dce65c"
+            },
+            {
+              "name": "unsong-book-1-v1.cbz",
+              "size": 65651827,
+              "sha256": "8d24c214a8abdc698c34cc88ecbf481f70164f4c4b71a8935570959655feba2e"
+            },
+            {
+              "name": "unsong-book-1-v1.epub",
+              "size": 60015280,
+              "sha256": "4f4565bf2265d90e0551bca9b3eed4c3c695c60b1f144c37c4d56ea7ed921148"
+            }
+          ],
+          "contents": {
+            "ch001": 0,
+            "ch002": 0,
+            "ch003": 1,
+            "ch004": 0,
+            "ch005": 0,
+            "ch006": 1
+          }
+        }
+      ]
     }
   ]
 }
