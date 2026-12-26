@@ -21,8 +21,10 @@ from __future__ import annotations
 import argparse
 from collections.abc import Iterable, Mapping, Sequence
 import dataclasses
+import datetime
 import enum
 import io
+import itertools
 import json
 import pathlib
 import re
@@ -49,6 +51,7 @@ BOOK_PLANS: Final[tuple[tuple[str, pathlib.Path], ...]] = (
     ("book-3", REPO_ROOT / "plans/book3-comic-plan.json"),
     ("book-4", REPO_ROOT / "plans/book4-comic-plan.json"),
 )
+EPUB_ID_BASE: Final = "https://github.com/pganssle/unsong-gn/"
 PAGE_NUM_RE: Final = re.compile(r"^page-(\d+)\.png$")
 
 
@@ -82,6 +85,22 @@ class BookPlan:
 
 
 @dataclasses.dataclass(frozen=True)
+class BuildStamp:
+    """When a file was built and, for published files, which version it is.
+
+    Two builds from the same pages with the same stamp are byte-identical.
+    """
+
+    built_at: datetime.datetime
+    version: int | None = None
+    description: str = ""
+
+    @classmethod
+    def now(cls) -> BuildStamp:
+        return cls(datetime.datetime.now(datetime.UTC))
+
+
+@dataclasses.dataclass(frozen=True)
 class RenderedPage:
     label: str
     image: Image.Image
@@ -108,6 +127,22 @@ def resolve_font(pattern: str, explicit: pathlib.Path | None) -> pathlib.Path | 
         if path.is_file():
             return path
     return None
+
+
+def resolve_fonts(
+    latin_bold: pathlib.Path | None = None,
+    latin_regular: pathlib.Path | None = None,
+    hebrew_bold: pathlib.Path | None = None,
+) -> FontConfig:
+    """Find the divider-page fonts, preferring any given explicitly."""
+    return FontConfig(
+        latin_bold=resolve_font("Liberation Serif:style=Bold", latin_bold)
+        or resolve_font("DejaVu Serif:style=Bold", None),
+        latin_regular=resolve_font("Liberation Serif:style=Regular", latin_regular)
+        or resolve_font("DejaVu Serif:style=Book", None),
+        hebrew_bold=resolve_font("Noto Serif Hebrew:style=Bold", hebrew_bold)
+        or resolve_font("Noto Rashi Hebrew:style=Regular", None),
+    )
 
 
 def load_truetype(path: pathlib.Path | None, size: int) -> ImageFont.FreeTypeFont | ImageFont.ImageFont:
@@ -300,38 +335,92 @@ def collect_gallery_pages(repo_root: pathlib.Path, fonts: FontConfig) -> tuple[R
     return tuple(pages)
 
 
-def write_pdf(pages: Sequence[RenderedPage], output_path: pathlib.Path) -> None:
+def display_path(path: pathlib.Path) -> str:
+    """Show a path relative to the repository when it is inside it."""
+    return str(path.relative_to(REPO_ROOT) if path.is_relative_to(REPO_ROOT) else path)
+
+
+def versioned_title(title: str, stamp: BuildStamp) -> str:
+    return title if stamp.version is None else f"{title} [v{stamp.version}]"
+
+
+def add_to_zip(
+    zf: zipfile.ZipFile,
+    name: str,
+    data: str | bytes,
+    stamp: BuildStamp,
+    compress_type: int = zipfile.ZIP_DEFLATED,
+) -> None:
+    """Add a member dated from the stamp instead of the current time."""
+    info = zipfile.ZipInfo(name, date_time=stamp.built_at.astimezone(datetime.UTC).timetuple()[:6])
+    info.external_attr = 0o644 << 16
+    zf.writestr(info, data, compress_type=compress_type)
+
+
+def write_pdf(pages: Sequence[RenderedPage], output_path: pathlib.Path, title: str, stamp: BuildStamp) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
+    built_at = stamp.built_at.astimezone(datetime.UTC).timetuple()
     pages[0].image.save(
         output_path,
         "PDF",
         resolution=150.0,
         save_all=True,
         append_images=[p.image for p in pages[1:]],
+        title=versioned_title(title, stamp),
+        subject=stamp.description,
+        creationDate=built_at,
+        modDate=built_at,
     )
 
 
-def write_cbz(pages: Sequence[RenderedPage], output_path: pathlib.Path) -> None:
+def write_cbz(pages: Sequence[RenderedPage], output_path: pathlib.Path, title: str, stamp: BuildStamp) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(output_path, "w", compression=zipfile.ZIP_DEFLATED) as cbz:
         for idx, page in enumerate(pages, 1):
             buf = io.BytesIO()
             page.image.save(buf, "JPEG", quality=90)
-            cbz.writestr(f"{idx:03d}.jpg", buf.getvalue())
+            add_to_zip(cbz, f"{idx:03d}.jpg", buf.getvalue(), stamp)
+        add_to_zip(
+            cbz,
+            "ComicInfo.xml",
+            '<?xml version="1.0" encoding="UTF-8"?>\n<ComicInfo>\n'
+            f"  <Title>{xml.sax.saxutils.escape(versioned_title(title, stamp))}</Title>\n"
+            "  <Series>Unsong</Series>\n"
+            f"  <Summary>{xml.sax.saxutils.escape(stamp.description)}</Summary>\n"
+            "  <Writer>Scott Alexander (adapted)</Writer>\n"
+            f"  <PageCount>{len(pages)}</PageCount>\n"
+            "</ComicInfo>\n",
+            stamp,
+        )
 
 
-def write_epub(pages: Sequence[RenderedPage], output_path: pathlib.Path, title: str) -> None:
+def write_epub(
+    pages: Sequence[RenderedPage],
+    output_path: pathlib.Path,
+    title: str,
+    identifier: str,
+    stamp: BuildStamp,
+) -> None:
     output_path.parent.mkdir(parents=True, exist_ok=True)
-    escaped_title = xml.sax.saxutils.escape(title)
-    book_id = str(uuid.uuid4())
+    escaped_title = xml.sax.saxutils.escape(versioned_title(title, stamp))
+    # Stable across versions, so e-readers see an update rather than a new book.
+    book_id = uuid.uuid5(uuid.NAMESPACE_URL, EPUB_ID_BASE + identifier)
+    modified = stamp.built_at.astimezone(datetime.UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    description = (
+        f"    <dc:description>{xml.sax.saxutils.escape(stamp.description)}</dc:description>\n"
+        if stamp.description
+        else ""
+    )
     with zipfile.ZipFile(output_path, "w") as zf:
-        zf.writestr("mimetype", "application/epub+zip", compress_type=zipfile.ZIP_STORED)
-        zf.writestr(
+        add_to_zip(zf, "mimetype", "application/epub+zip", stamp, compress_type=zipfile.ZIP_STORED)
+        add_to_zip(
+            zf,
             "META-INF/container.xml",
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container">\n'
             '  <rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles>\n'
             "</container>",
+            stamp,
         )
         manifest_items: list[str] = []
         spine_items: list[str] = []
@@ -342,14 +431,15 @@ def write_epub(pages: Sequence[RenderedPage], output_path: pathlib.Path, title: 
             escaped_label = xml.sax.saxutils.escape(page.label)
             buf = io.BytesIO()
             page.image.save(buf, "JPEG", quality=88)
-            zf.writestr(f"OEBPS/{img_name}", buf.getvalue(), compress_type=zipfile.ZIP_DEFLATED)
+            add_to_zip(zf, f"OEBPS/{img_name}", buf.getvalue(), stamp)
             props = ' properties="cover-image"' if idx == 1 else ""
             manifest_items.append(f'    <item id="img{idx}" href="{img_name}" media-type="image/jpeg"{props}/>')
             manifest_items.append(f'    <item id="p{idx}" href="{xhtml_name}" media-type="application/xhtml+xml"/>')
             spine_items.append(f'    <itemref idref="p{idx}"/>')
             if idx == 1 or "/" not in page.label:
                 nav_items.append(f'      <li><a href="{xhtml_name}">{escaped_label}</a></li>')
-            zf.writestr(
+            add_to_zip(
+                zf,
                 f"OEBPS/{xhtml_name}",
                 f'<?xml version="1.0" encoding="UTF-8"?>\n'
                 f'<html xmlns="http://www.w3.org/1999/xhtml"><head><title>{escaped_label}</title>'
@@ -357,16 +447,20 @@ def write_epub(pages: Sequence[RenderedPage], output_path: pathlib.Path, title: 
                 f"<style>body{{margin:0;padding:0;background:#000;}}"
                 f"img{{width:100%;height:100%;object-fit:contain;display:block;}}</style>"
                 f'</head><body><img src="../{img_name}" alt="{escaped_label}"/></body></html>',
+                stamp,
             )
-        zf.writestr(
+        add_to_zip(
+            zf,
             "OEBPS/nav.xhtml",
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops">'
             f"<head><title>{escaped_title}</title></head><body><nav epub:type=\"toc\"><h1>Contents</h1><ol>\n"
             + "\n".join(nav_items)
             + "\n</ol></nav></body></html>",
+            stamp,
         )
-        zf.writestr(
+        add_to_zip(
+            zf,
             "OEBPS/content.opf",
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<package xmlns="http://www.w3.org/2007/opf" version="3.0" unique-identifier="uid">\n'
@@ -375,6 +469,8 @@ def write_epub(pages: Sequence[RenderedPage], output_path: pathlib.Path, title: 
             f"    <dc:title>{escaped_title}</dc:title>\n"
             "    <dc:creator>Scott Alexander (adapted)</dc:creator>\n"
             "    <dc:language>en</dc:language>\n"
+            f"{description}"
+            f'    <meta property="dcterms:modified">{modified}</meta>\n'
             '    <meta property="rendition:layout">pre-paginated</meta>\n'
             '    <meta property="rendition:orientation">portrait</meta>\n'
             '    <meta property="rendition:spread">auto</meta>\n'
@@ -385,6 +481,7 @@ def write_epub(pages: Sequence[RenderedPage], output_path: pathlib.Path, title: 
             + "\n  </manifest>\n  <spine>\n"
             + "\n".join(spine_items)
             + "\n  </spine>\n</package>",
+            stamp,
         )
 
 
@@ -393,16 +490,17 @@ def write_formats(
     output_stem: pathlib.Path,
     title: str,
     formats: Iterable[OutputFormat],
+    stamp: BuildStamp,
 ) -> tuple[pathlib.Path, ...]:
     written: list[pathlib.Path] = []
     for fmt in formats:
         target = output_stem.with_suffix(f".{fmt.value}")
         if fmt is OutputFormat.PDF:
-            write_pdf(pages, target)
+            write_pdf(pages, target, title, stamp)
         elif fmt is OutputFormat.CBZ:
-            write_cbz(pages, target)
+            write_cbz(pages, target, title, stamp)
         elif fmt is OutputFormat.EPUB:
-            write_epub(pages, target, title)
+            write_epub(pages, target, title, output_stem.name, stamp)
         written.append(target)
     return tuple(written)
 
@@ -423,6 +521,7 @@ def build_chapter_release(
     output_dir: pathlib.Path,
     formats: Sequence[OutputFormat],
     fonts: FontConfig,
+    stamp: BuildStamp,
 ) -> tuple[pathlib.Path, ...]:
     """Build a standalone per-chapter release."""
     page_files = collect_chapter_pages(repo_root, chapter_id)
@@ -434,8 +533,8 @@ def build_chapter_release(
         pages.append(RenderedPage(f"{chapter_id}/page-{num:03d}", fit_on_page(img_path)))
     stem = output_dir / "chapters" / f"unsong-{chapter_id}"
     title = f"Unsong — {heading}: {subtitle}"
-    written = write_formats(pages, stem, title, formats)
-    print(f"Built {chapter_id} ({len(pages)} pages): {', '.join(str(p.relative_to(repo_root)) for p in written)}")
+    written = write_formats(pages, stem, title, formats, stamp)
+    print(f"Built {chapter_id} ({len(pages)} pages): {', '.join(display_path(p) for p in written)}")
     return written
 
 
@@ -447,6 +546,7 @@ def build_book_release(
     fonts: FontConfig,
     cover_path: pathlib.Path | None,
     include_galleries: bool,
+    stamp: BuildStamp,
 ) -> tuple[pathlib.Path, ...]:
     """Build a graphic novel volume containing all completed chapters in a book."""
     completed_meta: list[tuple[ChapterMeta, tuple[tuple[int, pathlib.Path], ...]]] = []
@@ -470,19 +570,22 @@ def build_book_release(
     if include_galleries:
         pages.extend(collect_gallery_pages(repo_root, fonts))
 
-    first_num = completed_meta[0][0].chapter_number
-    last_num = completed_meta[-1][0].chapter_number
-    if first_num is not None and last_num is not None:
-        range_label = f"Chapters {first_num}–{last_num}" if first_num != last_num else f"Chapter {first_num}"
-    else:
+    # Numbering restarts in some books, so a range only makes sense while it keeps rising.
+    numbers = tuple(meta.chapter_number for meta, _ in completed_meta if meta.chapter_number is not None)
+    rising = all(a < b for a, b in itertools.pairwise(numbers))
+    if len(numbers) != len(completed_meta) or not rising:
         range_label = f"{len(completed_meta)} Chapters"
+    elif len(numbers) == 1:
+        range_label = f"Chapter {numbers[0]}"
+    else:
+        range_label = f"Chapters {numbers[0]}–{numbers[-1]}"
 
     stem = output_dir / "books" / f"unsong-{plan.slug}"
     title = f"Unsong — {plan.title} ({range_label})"
-    written = write_formats(pages, stem, title, formats)
+    written = write_formats(pages, stem, title, formats, stamp)
     print(
         f"Built {plan.slug} ({len(completed_meta)} chapters, {len(pages)} pages): "
-        f"{', '.join(str(p.relative_to(repo_root)) for p in written)}"
+        f"{', '.join(display_path(p) for p in written)}"
     )
     return written
 
@@ -557,14 +660,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     if not args.all and args.chapters is None and args.books is None:
         parser.error("Specify at least one of --all, --chapters, or --books.")
 
-    fonts = FontConfig(
-        latin_bold=resolve_font("Liberation Serif:style=Bold", args.latin_bold_font)
-        or resolve_font("DejaVu Serif:style=Bold", None),
-        latin_regular=resolve_font("Liberation Serif:style=Regular", args.latin_regular_font)
-        or resolve_font("DejaVu Serif:style=Book", None),
-        hebrew_bold=resolve_font("Noto Serif Hebrew:style=Bold", args.hebrew_font)
-        or resolve_font("Noto Rashi Hebrew:style=Regular", None),
-    )
+    fonts = resolve_fonts(args.latin_bold_font, args.latin_regular_font, args.hebrew_font)
+    stamp = BuildStamp.now()
 
     book_plans, chapter_index = load_book_plans(REPO_ROOT)
     plan_by_slug = {plan.slug: plan for plan in book_plans}
@@ -594,7 +691,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             )
 
     for chapter_id in target_chapters:
-        build_chapter_release(REPO_ROOT, chapter_id, chapter_index, output_dir, args.formats, fonts)
+        build_chapter_release(REPO_ROOT, chapter_id, chapter_index, output_dir, args.formats, fonts, stamp)
 
     for plan in target_books:
         build_book_release(
@@ -605,6 +702,7 @@ def main(argv: Sequence[str] | None = None) -> int:
             fonts,
             cover_path=cover_path,
             include_galleries=args.include_galleries,
+            stamp=stamp,
         )
 
     return 0
