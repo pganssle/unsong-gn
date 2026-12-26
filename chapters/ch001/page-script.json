@@ -1,0 +1,385 @@
+{
+  "chapter": "ch001",
+  "title": "Prologue + Chapter 1: Dark Satanic Mills",
+  "status": "draft_for_review",
+  "source_page_story_plan": "chapters/ch001/page-story-plan.json",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 6,
+  "script_strategy": "Prioritize story clarity, comedic timing, and cosmic contrast over arbitrary word-count quotas; let visual props (desk timer, bare ears, cracked sky) carry dense worldbuilding alongside razor-sharp captions and dialogue.",
+  "critical_information": [
+    {
+      "id": "info-001",
+      "description": "On Christmas Eve 1968, bizarre omens erupted globally while Apollo 8 read Genesis and crashed into the crystal sphere surrounding Earth.",
+      "source_span": "source/chapters/ch002.txt:L1-L33"
+    },
+    {
+      "id": "info-002",
+      "description": "In 2017 Palo Alto, 22-year-old expelled Stanford kabbalist Aaron Smith-Teller works minimum wage at Countenance chanting brute-force Divine Name candidates.",
+      "source_span": "source/chapters/ch004.txt:L6-L33"
+    },
+    {
+      "id": "info-003",
+      "description": "Aaron interprets numbers and coincidences kabbalistically ('nothing is ever a coincidence').",
+      "source_span": "source/chapters/ch004.txt:L11-L33, L95"
+    },
+    {
+      "id": "info-004",
+      "description": "An UNSONG officer (with no Hebrew Sentinel tattoos above his ears) fines Aaron $70 for speaking the Wakening Name directly instead of buying a licensed scroll.",
+      "source_span": "source/chapters/ch004.txt:L34-L48"
+    },
+    {
+      "id": "info-005",
+      "description": "Humiliated and tired after missing his break, Aaron fails to reach Ana telepathically and grinds through his last hour.",
+      "source_span": "source/chapters/ch004.txt:L49-L56"
+    },
+    {
+      "id": "info-006",
+      "description": "Aaron's six tired 'Meh's after a 52-letter candidate accidentally complete the 58-letter Name that bestows the divine soul (neshamah), triggering a vision of Prague golems and Adam's creation in Eden.",
+      "source_span": "source/chapters/ch004.txt:L57-L71"
+    },
+    {
+      "id": "info-007",
+      "description": "Because it is six syllables longer than Countenance's candidate, the company will never find it; Aaron tells Ana telepathically he bets he can become emperor of the world within a month for a kiss.",
+      "source_span": "source/chapters/ch004.txt:L71-L86"
+    },
+    {
+      "id": "info-008",
+      "description": "The Palo Alto ('tall tree') CalTrain announcement echoes Nebuchadnezzar's dream in Daniel 4:10 ('Cut down the tree!'), foreshadowing hubris and fate.",
+      "source_span": "source/chapters/ch004.txt:L87-L95"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch002.txt:L1-L33",
+      "story_job": "Juxtapose surreal 1968 omens with Apollo 8's Genesis broadcast and shatter the crystal sphere.",
+      "required_information": ["info-001"],
+      "reader_state": {
+        "known_before": "Nothing yet.",
+        "new_information": "Apollo 8 crashed into a literal crystal sphere surrounding Earth on Dec 24, 1968, preceded by surreal biblical omens.",
+        "open_question": "What happened to the world after the sky broke?"
+      },
+      "information_density_goal": "Punchy montage rhythm culminating in a wide breathtaking impact panel.",
+      "non_omittable_causality": ["Apollo 8 breaking the crystal sphere is the root cause of magic/kabbalah returning to the world."],
+      "source_lines": {
+        "kept": ["In retrospect, there had been omens and portents.", "In the beginning, God created the heaven and the earth...", "Good night, good luck, a Merry Christmas — and God bless all of—"],
+        "adapted": ["Compressed omen list into three iconic visual panels (blood lake, Vatican eagle, Sonora desert OMEN) synchronized with Apollo 8's radio transcript."]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Establish surreal deadpan omens",
+          "visual_brief": "Triptych-style narrow top panels: a blood-red Minnesota lake with baffled scientists; a golden eagle delicately plucking Pope Paul VI's glasses on the Vatican balcony; lightning searing 'OMEN' into the Sonora Desert.",
+          "dialogue": [],
+          "captions": [
+            {"text": "In retrospect, there had been omens and portents.", "purpose": "Opening narrative hook"},
+            {"text": "All ten thousand lakes in Minnesota turned to blood. Scientists blamed 'phytoplankton.'", "purpose": "Establish Unsong's deadpan wit"},
+            {"text": "A golden eagle flew onto the Vatican balcony and removed Pope Paul VI's glasses.", "purpose": "Name the Pope and explain the eagle (condensed from source/chapters/ch002.txt:L11)"}
+          ],
+          "sfx": [{"text": "KRAKOOM", "purpose": "Lightning searing OMEN into desert sand"}]
+        },
+        {
+          "panel": 2,
+          "story_function": "Ground the historical broadcast",
+          "visual_brief": "December 24, 1968: a living room television glowing with black-and-white Earthrise footage as silhouettes watch; radio wave motif bridging to lunar orbit.",
+          "dialogue": [],
+          "captions": [
+            {"text": "December 24, 1968. One billion people listened as three astronauts read Genesis from a tiny metal can above the moon.", "purpose": "Set historical stakes and contrast"},
+            {"text": "\"In the beginning, God created the heaven and the earth...\"", "purpose": "Apollo 8 broadcast voiceover"}
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Shatter the crystal sphere (climax of Prologue)",
+          "visual_brief": "Huge lower splash panel: Apollo 8, flying outward from Earth, slams nose-first into the inside of a vast iridescent crystal sphere. Earth and the Moon are both inside it. Blinding golden-cyan spiderweb cracks race across the starfield.",
+          "dialogue": [],
+          "captions": [
+            {"text": "\"...good night, good luck, a Merry Christmas — and God bless all of—\" [STATIC]", "purpose": "Mid-sentence impact beat"},
+            {"text": "Then they crashed into the crystal sphere surrounding the world.", "purpose": "Core premise reveal"}
+          ],
+          "sfx": [{"text": "KRRR-SHAKK", "purpose": "Celestial crystal shattering"}]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch004.txt:L6-L33",
+      "story_job": "Introduce Aaron Smith-Teller at Countenance and his kabbalistic worldview.",
+      "required_information": ["info-002", "info-003"],
+      "reader_state": {
+        "known_before": "Apollo 8 broke the crystal sphere in 1968.",
+        "new_information": "By 2017, Silicon Valley corporations brute-force Names of God with minimum-wage cubicle drones like expelled Stanford prodigy Aaron Smith-Teller.",
+        "open_question": "Why is a man in a black uniform stepping into Aaron's cubicle?"
+      },
+      "information_density_goal": "Visual props (gray cubicle, timer 7:39, Hebrew syllables on monitor) carry worldbuilding without wall-of-text captions.",
+      "non_omittable_causality": ["Aaron's brilliance + expulsion + poverty explain both his resentment and why he understands the 58-letter Name later."],
+      "source_lines": {
+        "kept": ["The apocalypse began in a cubicle.", "None of this was a coincidence because nothing was ever a coincidence."],
+        "adapted": ["Condensed applied kabbalah explanation and Stanford expulsion into tight visual beats."]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Smash-cut establishing shot",
+          "visual_brief": "Wide high-angle shot of endless gray cubicles at Countenance in Palo Alto; fluorescent haze, rows of headset-wearing drones chanting at monitors.",
+          "dialogue": [],
+          "captions": [
+            {"text": "May 10, 2017. Palo Alto.", "purpose": "Time/place anchor"},
+            {"text": "The apocalypse began in a cubicle.", "purpose": "Iconic Chapter 1 opening line"}
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Introduce Aaron and his job",
+          "visual_brief": "Medium shot of Aaron (22, rumpled dark hair, tired sharp eyes, hoodie) fiddling with a rubber band at his desk; monitor displays 'AR-ASH-KON-CHEL-NA-VAN-TSIS'; small desk timer reads '7:39'.",
+          "dialogue": [{"speaker": "char-001", "text": "AR-ASH-KON-CHEL-NA-VAN-TSIS.", "purpose": "Show mechanical chanting"}],
+          "captions": [
+            {"text": "My name is Aaron Smith-Teller. Five hundred thousand words at two cents a word, hunting hidden Names of God for Countenance to copyright.", "purpose": "Establish protagonist and theonomics capitalism"}
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Show Aaron's gematria mind & Stanford backstory",
+          "visual_brief": "Close-up of the desk timer (7:39 -> 459s) overlaid with faint chalk-like kabbalistic annotations ('arei miklat = 459 = cities of refuge') and a quick vignette of Aaron walking out of Stanford gates with a box.",
+          "dialogue": [],
+          "captions": [
+            {"text": "I should've been a theorist. Then Stanford expelled me for poking at corporate encryption. Now I count seconds in gematria to stay functional.", "purpose": "Backstory + character voice"},
+            {"text": "Nothing is ever a coincidence.", "purpose": "Establish recurring thematic refrain"}
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Interrupting hook",
+          "visual_brief": "Timer hits '0:59'. A crisp black uniform sleeve and dark shadow fall across Aaron's cubicle partition; Aaron looks up warily.",
+          "dialogue": [{"speaker": "char-003", "text": "Mr. Smith-Teller. Step into the office, please.", "purpose": "Trigger UNSONG confrontation"}],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch004.txt:L34-L48",
+      "story_job": "Show UNSONG's copyright policing and hit Aaron with the humiliating $70 fine.",
+      "required_information": ["info-004"],
+      "reader_state": {
+        "known_before": "Aaron works at Countenance and just got pulled aside by a man in black.",
+        "new_information": "Speaking Divine Names directly is illegal copyright infringement; UNSONG trackers wear Hebrew tattoos above their ears (this officer doesn't); Aaron is fined $70.",
+        "open_question": "How will Aaron cope with losing a day's pay and being watched?"
+      },
+      "information_density_goal": "Tight two-character interrogation tension with one crucial visual detail panel (bare skin above ears).",
+      "non_omittable_causality": ["The $70 fine and missed break put Aaron in the exact exhausted, resentful headspace that leads to his 'Meh's and reckless ambition."],
+      "source_lines": {
+        "kept": ["Have you been feeling tired lately?", "Right.", "A bitter, hopeless number."],
+        "adapted": ["Visualized Aaron's inspection of the officer's bare temples above the ears."]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Set sterile interrogation mood and check for tattoos",
+          "visual_brief": "Over-the-shoulder from Aaron onto the black-uniformed UNSONG officer smiling like a cop pretending to be a therapist; tight inset close-up on the completely bare skin above the officer's ear.",
+          "dialogue": [{"speaker": "char-003", "text": "Have you been feeling tired lately?", "purpose": "Establish condescending tone"}],
+          "captions": [{"text": "No Hebrew Sentinel tattoos above his ears. He didn't track me—he's just the guy sent to do the dirty work.", "purpose": "Worldbuilding on UNSONG tracking"}],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "State the violation",
+          "visual_brief": "Officer leans forward across the bare table; Aaron slumped, looking apologetic.",
+          "dialogue": [
+            {"speaker": "char-003", "text": "We had a report of someone speaking the Wakening Name directly. No licensed scroll.", "purpose": "Explain Divine Name copyright law"},
+            {"speaker": "char-001", "text": "The coffee machine was broken... I left my scroll wheel at home. I'm sorry.", "purpose": "Show Aaron's relatable human motive"}
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Deliver the $70 fine",
+          "visual_brief": "Close-up of the officer tearing off a crisp '$70.00' UNSONG citation and sliding it across the table.",
+          "dialogue": [{"speaker": "char-003", "text": "It's not fair to the people who own the Names. Right?", "purpose": "Corporate-state hypocrisy"}],
+          "captions": [{"text": "Seventy dollars. A whole day's pay. Seventy nations after Babel. Seventy years of copyright. A bitter, hopeless number.", "purpose": "Gematria + emotional sting"}],
+          "sfx": [{"text": "RIP", "purpose": "Tearing off citation"}]
+        },
+        {
+          "panel": 4,
+          "story_function": "Humiliating dismissal",
+          "visual_brief": "Aaron stiffens as the officer gives him an awkward, heavy paternal pat on the shoulder by the office door.",
+          "dialogue": [{"speaker": "char-001", "text": "...Right.", "purpose": "Suppressed resentment"}],
+          "captions": [{"text": "Worst of all—I'd missed my break.", "purpose": "Relatable pivot back to cubicle"}],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch004.txt:L49-L64",
+      "story_job": "Escalate Aaron's exhaustion through the 52-letter candidate and trigger the accidental 58-letter Name as a cliffhanger.",
+      "required_information": ["info-005", "info-006"],
+      "reader_state": {
+        "known_before": "Aaron is humiliated, fined $70, and missed his break.",
+        "new_information": "Aaron has a telepathic friend he can't reach while stressed; Countenance feeds him a 52-letter monster; six tired 'Meh's trigger something blinding.",
+        "open_question": "What did Aaron just accidentally summon?"
+      },
+      "information_density_goal": "Accelerating panel rhythm toward a dramatic page-turn climax.",
+      "non_omittable_causality": ["Finishing the 52-letter candidate right at 0:00 + sighing 'Meh' six times directly forms the 58-letter Name."],
+      "source_lines": {
+        "kept": ["[Narwhals of Jericho]", "Meh. Meh. Meh. Meh. Meh. Meh.", "That was the part that led to the apocalypse."],
+        "adapted": ["Visualized the 52-letter monster stretching across the monitor as the countdown ticks to zero."]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Seed telepathy and isolation",
+          "visual_brief": "Aaron leans back in his gray chair, eyes squeezed shut, fingers pressed to temples.",
+          "dialogue": [{"speaker": "char-001", "text": "[Narwhals of Jericho]", "purpose": "Telepathy callsign to Ana"}],
+          "captions": [{"text": "No answer. Too wired to telepathy straight. One more hour.", "purpose": "Show frayed nerves"}],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Introduce the 52-letter monster",
+          "visual_brief": "Close-up on the sterile monitor glowing in Aaron's glasses/eyes: 'ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN...' Timer at '0:40'.",
+          "dialogue": [],
+          "captions": [{"text": "Fifty-two letters. Longer than the Wrathful Name that levelled cities. I couldn't believe they'd even bother.", "purpose": "Establish stakes of Name length"}],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Shift ends; the fateful sigh",
+          "visual_brief": "Timer blinks '0:00'. Aaron finishes the last syllable, slumps back utterly drained, and sighs.",
+          "dialogue": [{"speaker": "char-001", "text": "...GALISDO-TAHUN… Meh. Meh. Meh. Meh. Meh. Meh.", "purpose": "The accidental 6-syllable completion"}],
+          "captions": [{"text": "That was the part that led to the apocalypse.", "purpose": "Iconic comedic-ominous pivot"}],
+          "sfx": [{"text": "BEEP", "purpose": "Shift timer hitting zero"}]
+        },
+        {
+          "panel": 4,
+          "story_function": "Page-turn ignition",
+          "visual_brief": "Sudden blinding crack of pure white-gold light splits the ceiling tiles above Aaron's head, his eyes snapping wide.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [{"text": "KRR-HOOOOM", "purpose": "Heavens opening"}]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch004.txt:L65-L71",
+      "story_job": "Reveal the cosmic majesty of the 58-letter neshamah Name and Aaron's realization that it is uniquely his.",
+      "required_information": ["info-006", "info-007"],
+      "reader_state": {
+        "known_before": "Holy light just blasted into Aaron's cubicle.",
+        "new_information": "The 58-letter Name bestows the neshamah (divine spark)—the third Name God spoke over Adam's clay—and Countenance will never find it.",
+        "open_question": "What is Aaron going to do with a godlike Name no corporation owns?"
+      },
+      "information_density_goal": "Awe-first visual spread with clean poetic captions.",
+      "non_omittable_causality": ["Understanding the Name gives a divine soul (neshamah) + realizing Countenance missed it by 6 syllables motivates Aaron's audacious plan."],
+      "source_lines": {
+        "kept": ["My soul rang like a bell.", "And it ended: ...MEH-MEH-MEH-MEH-MEH-MEH.", "This was the royal road. And it was mine."],
+        "adapted": ["Interwove Prague golem and Eden clay imagery as luminous inset panels inside the blinding cubicle light."]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Full-force revelation",
+          "visual_brief": "Tall dramatic panel: a pillar of incandescent gold-white light engulfs Aaron in his gray cubicle, papers drifting upward, luminous Hebrew-inspired geometric rings radiating outward.",
+          "dialogue": [],
+          "captions": [{"text": "The heavens opened and poured into me. My soul rang like a bell.", "purpose": "Emotional awe"}],
+          "sfx": [{"text": "SHIIIIING", "purpose": "Resonant celestial bell"}]
+        },
+        {
+          "panel": 2,
+          "story_function": "Vision of Prague and Eden",
+          "visual_brief": "Twin visionary panels bathed in golden dust: (a) an old rabbi in 16th-century Prague standing beside a silent clay golem; (b) red clay in Eden awakening as a figure of a man opens luminous, wondering eyes.",
+          "dialogue": [],
+          "captions": [
+            {"text": "Four hundred years ago in Prague, they knew you could give a golem animal life, even the moral soul—but never the neshamah, the divine spark.", "purpose": "Explain what the Name does"},
+            {"text": "Six thousand years ago, God spoke a third Name over Eden's clay, and the dust became aware it was dust.", "purpose": "Mythic scale"}
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Quiet triumphant realization",
+          "visual_brief": "Close-up on Aaron's face as the light fades back to dreary gray—his eyes still bright with manic clarity and a slow, dangerous grin.",
+          "dialogue": [],
+          "captions": [
+            {"text": "And that third Name was fifty-eight letters long. Ending in ...MEH-MEH-MEH-MEH-MEH-MEH.", "purpose": "Payoff of the joke"},
+            {"text": "Six syllables longer than anything my computer fed me. Countenance would never find it. It was mine.", "purpose": "Establish Aaron's secret advantage"}
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch004.txt:L71-L95",
+      "story_job": "Introduce Ana via telepathic whale-pun banter, launch Aaron's emperor bet, and close on the ominous Daniel 4:10 omen.",
+      "required_information": ["info-007", "info-008", "info-003"],
+      "reader_state": {
+        "known_before": "Aaron has secretly discovered the 58-letter neshamah Name.",
+        "new_information": "Aaron and Ana share a loving, pun-filled telepathic link; Aaron bets he'll be emperor of the world in a month; they have choir tonight; Palo Alto ('tall tree') echoes Daniel 4:10.",
+        "open_question": "What is 'choir,' what happens when he shows Ana, and will the angel's warning come true?"
+      },
+      "information_density_goal": "Warm conversational pacing that pivots cleanly into a haunting final panel.",
+      "non_omittable_causality": ["The bet establishes Aaron's hubris; 'choir tonight' bridges directly into Chapter 2; Daniel 4:10 foreshadows the entire novel."],
+      "source_lines": {
+        "kept": ["[Baleen shem tov]", "[Moabite Dick]", "[I bet you I can become emperor of the world within a month. If I win, you have to give me a kiss.]", "[Tabarnacle]", "This was not a coincidence, because nothing is ever a coincidence."],
+        "adapted": ["Visualized the Daniel 4:10 tall tree / angel shadow over the Palo Alto CalTrain platform."]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Telepathic link & whale puns",
+          "visual_brief": "Aaron walking briskly toward Palo Alto CalTrain station at dusk; faint glowing cracks shimmer across the California sky overhead. Styled telepathy balloons float cleanly.",
+          "dialogue": [
+            {"speaker": "char-001", "text": "[Baleen shem tov.]", "purpose": "Open telepathy with pun"},
+            {"speaker": "char-002", "text": "[Moabite Dick.]", "purpose": "Introduce Ana's sharp wit"},
+            {"speaker": "char-001", "text": "[I hate you.]", "purpose": "Affectionate banter"}
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The reckless bet",
+          "visual_brief": "Medium close-up of Aaron grinning as he walks onto the platform, backpack slung over one shoulder.",
+          "dialogue": [
+            {"speaker": "char-001", "text": "[Ana. I bet you I can become emperor of the world within a month. If I win, you have to give me a kiss.]", "purpose": "State Aaron's audacious goal & romance"},
+            {"speaker": "char-002", "text": "[What do I get if you can't?]", "purpose": "Ana's playful challenge"},
+            {"speaker": "char-001", "text": "[Um. I'll buy you dinner.]", "purpose": "Comedy"},
+            {"speaker": "char-002", "text": "[You're too stingy for that unless you're sure. Fess up!]", "purpose": "Show how well Ana knows him"}
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Bridge to Chapter 2",
+          "visual_brief": "CalTrain pulls up to the platform; Aaron steps toward the sliding doors with a warm laugh.",
+          "dialogue": [
+            {"speaker": "char-001", "text": "[I'll show you after choir tonight!]", "purpose": "Hook into Ch 2"},
+            {"speaker": "char-002", "text": "[Tabarnacle.]", "purpose": "Ana's winning parting pun"}
+          ],
+          "captions": [],
+          "sfx": [{"text": "PSSHHT", "purpose": "Train doors sliding open"}]
+        },
+        {
+          "panel": 4,
+          "story_function": "Ominous Daniel 4:10 chapter closer",
+          "visual_brief": "Wide dramatic closing panel: Aaron framed in the train doorway as towering dark eucalyptus/redwood trees ('Palo Alto') rise behind the station into the cracked dusk sky, where a faint ghostly silhouette of a descending angel hovers in the clouds.",
+          "dialogue": [{"speaker": "narrator", "text": "PALO ALTO! DOORS CLOSING!", "purpose": "Train loudspeaker"}],
+          "captions": [
+            {"text": "Palo Alto—Spanish for 'tall tree.' Daniel 4:10: an angel descended from heaven and cried, 'Cut down the tree!'", "purpose": "Biblical foreshadowing"},
+            {"text": "This was not a coincidence, because nothing is ever a coincidence.", "purpose": "Chapter 1 closing mic-drop"}
+          ],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}
