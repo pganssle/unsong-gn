@@ -1,0 +1,2011 @@
+{
+  "chapter": "ch006",
+  "title": "Chapter 5, part 2: Never Seek To Tell Thy Love (III-V)",
+  "status": "draft_for_review",
+  "source_page_story_plan": "chapters/ch006/page-story-plan.json",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 17,
+  "script_strategy": "Clarity before word count. Compress the Book of Job dinner firmly so each guest delivers one crisp, verbatim or cleanly trimmed philosophical position leading cleanly to the 'Unsong' title drop and farce climax; treat Ana's asexuality with total respect and clarity; save the ornate Art Deco filigree telepathy frame for the final page-turn payoff.",
+  "critical_information": [
+    {
+      "id": "info-601",
+      "description": "Ana is the Augustine Distinguished Scholar in Theodicy at Stanford, obsessed with reconciling a good God with an evil world.",
+      "source_span": "source/chapters/ch010.txt:L162-L168"
+    },
+    {
+      "id": "info-602",
+      "description": "Sunday dinner introduces Bill Dodd, Eli Foss, Ally Hu, Zoe Farr, and Pirindiel (who brings month-old dead flowers because fallen angels forget decay).",
+      "source_span": "source/chapters/ch010.txt:L169-L193"
+    },
+    {
+      "id": "info-603",
+      "description": "Ana leads a lively debate on the Book of Job and Leviathan, asking how smart humanity must become to deserve an answer from God.",
+      "source_span": "source/chapters/ch010.txt:L194-L242"
+    },
+    {
+      "id": "info-604",
+      "description": "Title drop: Ana argues evil is not mere absence of good, citing the dissonant anthem of Hell—which Aaron names 'Unsong'—and asks why God hides the Names behind klipot.",
+      "source_span": "source/chapters/ch010.txt:L243-L252"
+    },
+    {
+      "id": "info-605",
+      "description": "The theological debate escalates into blasphemy, a tug-of-war over Job, devil's food cake, Pirindiel drawing a sword of fire, Bill realizing 'Ithaca' = theodicy, and Aaron ending the chaos with the Thunderclap Name.",
+      "source_span": "source/chapters/ch010.txt:L253-L301"
+    },
+    {
+      "id": "info-606",
+      "description": "After a 'Harold vs. Juan' pun duel, Aaron asks Ana out; she explains plainly that she is asexual and not into romance, defends the power of words, and offers a kiss if he eats a whole habanero.",
+      "source_span": "source/chapters/ch010.txt:L302-L338"
+    },
+    {
+      "id": "info-607",
+      "description": "Ana reveals she discovered a Name (SCABMOM) from New Testament additions and first tested it on Erica, burning Hebrew sand letters into Ana's bedroom carpet.",
+      "source_span": "source/chapters/ch010.txt:L339-L411"
+    },
+    {
+      "id": "info-608",
+      "description": "Aaron and Ana perform the SCABMOM marriage ritual outside Ithaca, creating their telepathic link—inaugurated by Aaron's [Ruth and Bowhead] and [Shamu Yisrael] whale puns.",
+      "source_span": "source/chapters/ch010.txt:L412-L437"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch010.txt:L162-L168",
+      "story_job": "Open Part III by showing Ana in her intellectual element—passionate, brilliant, and driven by the problem of evil.",
+      "required_information": [
+        "info-601"
+      ],
+      "reader_state": {
+        "known_before": "Aaron moved into Ithaca and is completely smitten with Ana.",
+        "new_information": "Ana is a celebrated Stanford philosophy grad student in theodicy, determined to square God's goodness with a terrible world.",
+        "open_question": "What happens when Ana presents the Book of Job to the Ithaca dinner crowd?"
+      },
+      "information_density_goal": "Medium: intimate character portrait of Ana's passion before the big ensemble dinner.",
+      "non_omittable_causality": [
+        "Ana is the Augustine Distinguished Scholar in Theodicy.",
+        "Her core question: squaring a good God with a terrible universe."
+      ],
+      "source_lines": {
+        "kept": [
+          "I remember the day I first saw Ana in her element.",
+          "Don’t you get it, Aaron? We’re looking at all of this the wrong way. The Divine Names. The laws of physics. We’re asking ‘what’ when we should be asking ‘why’. Why did God create the universe the way He did? If we really understood divine goodness, we would understand everything, past, present, and future.",
+          "That’s exactly the thing! How do we square our knowledge that God wants as good a universe as possible with the terrible universe we ended up with? Square that circle, and literally everything else falls into place."
+        ],
+        "adapted": [
+          "Trimmed: She wasn’t studying kabbalah at Stanford—she was a grad student in philosophy, named the Augustine Distinguished Scholar in Theodicy. It was her passion, her great love, her reason for being.",
+          "Trimmed: I gingerly pointed out that the world was terrible."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana as Stanford theodicy scholar",
+          "visual_brief": "Full-bleed golden watercolor portrait of short pale-blonde Ana surrounded by towering stacks of philosophy journals and notebooks on a sunlit table, pen flying across legal pads.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I remember the day I first saw Ana in her element.",
+              "purpose": "Open Part III",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "She wasn’t studying kabbalah at Stanford—she was a grad student in philosophy, named the Augustine Distinguished Scholar in Theodicy. It was her passion, her great love, her reason for being.",
+              "purpose": "Establish Ana's vocation",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana's passionate thesis: 'why' instead of 'what'",
+          "visual_brief": "Over Aaron's shoulder as Ana leans forward animatedly, hands sketching invisible constellations in the air, pale blue eyes shining.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Don’t you get it, Aaron? We’re looking at all of this the wrong way. The Divine Names. The laws of physics. We’re asking ‘what’ when we should be asking ‘why’. If we really understood divine goodness, we would understand everything, past, present, and future.",
+              "purpose": "Ana's philosophical core",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Squaring the circle of evil",
+          "visual_brief": "Aaron raises a cautious finger; Ana snaps her fingers with bright intensity.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "That’s exactly the thing! How do we square our knowledge that God wants as good a universe as possible with the terrible universe we ended up with? Square that circle, and literally everything else falls into place.",
+              "purpose": "State the book's central theme",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I gingerly pointed out that the world was terrible.",
+              "purpose": "Aaron's dry counter",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch010.txt:L169-L176",
+      "story_job": "Introduce the Ithaca Sunday dinner guests clearly so every voice is recognizable during the Book of Job debate.",
+      "required_information": [
+        "info-602"
+      ],
+      "reader_state": {
+        "known_before": "Ana is about to give a Sunday dinner presentation on the Book of Job.",
+        "new_information": "We meet Bill Dodd, Eli Foss, Ally Hu, and Zoe Farr (in her pink yud t-shirt), and learn Erica recruits people with amazing soup.",
+        "open_question": "Who is the empty chair beside Aaron for?"
+      },
+      "information_density_goal": "Medium-high: clear four-guest cast roll-call with distinct visual silhouettes.",
+      "non_omittable_causality": [
+        "Establish Bill Dodd, Eli Foss, Ally Hu, Zoe Farr, and Bill asking why the house is called Ithaca (pays off on page 11)."
+      ],
+      "source_lines": {
+        "kept": [
+          "Every Sunday night, Erica hosted a dinner party. Every Sunday night, one guest was tasked with giving a presentation. Now it was Ana’s turn, and of course she was going to talk about the Book of Job.",
+          "You’re late,",
+          "She’d poured blood and sweat and tears into building our little community, but the secret ingredient had turned out to be soup."
+        ],
+        "adapted": [
+          "Trimmed: Bill Dodd—washed-up Berkeley physics grad student, instantly recognizable by “As a physicist, I think…”",
+          "Trimmed: Calm, quiet Eliot “Eli” Foss—rumor had it he was actually religious instead of meta-ironically religious.",
+          "Trimmed: Ally Hu, smiling awkwardly in crisp English—her family had fled the Harmonious Jade Dragon Empire.",
+          "Trimmed: Zoe Farr arrived in a tight pink t-shirt with a big yud on it. Meanwhile Bill was asking Ally why the house was called Ithaca."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Sunday night dinner table overview",
+          "visual_brief": "Warm candle-and-lamp-lit dining room buzzing with conversation. Erica ladles fragrant soup in the kitchen doorway; one chair beside Aaron sits conspicuously empty.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Every Sunday night, Erica hosted a dinner party. Every Sunday night, one guest was tasked with giving a presentation. Now it was Ana’s turn, and of course she was going to talk about the Book of Job.",
+              "purpose": "Set up Sunday tradition",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Introduce Bill Dodd, Eli Foss, and Ally Hu",
+          "visual_brief": "Three-beat character portrait across the table: Bill Dodd gesturing professorially; calm, quiet Eli Foss listening patiently; East Asian Ally Hu smiling politely as she chats with Eli.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Bill Dodd—washed-up Berkeley physics grad student, instantly recognizable by “As a physicist, I think…”",
+              "purpose": "Introduce Bill",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "Calm, quiet Eliot “Eli” Foss—rumor had it he was actually religious instead of meta-ironically religious.",
+              "purpose": "Introduce Eli",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "Ally Hu, smiling awkwardly in crisp English—her family had fled the Harmonious Jade Dragon Empire.",
+              "purpose": "Introduce Ally",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Zoe Farr arrives + Erica's secret weapon is soup",
+          "visual_brief": "Aaron opens the front door for Zoe Farr in her tight pink t-shirt emblazoned with a bold Hebrew letter yud (י); Erica waves a steaming soup ladle at her in genuine bewilderment that anyone would risk missing dinner.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "You’re late.",
+              "purpose": "Erica's culinary pride",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Zoe Farr arrived in a tight pink t-shirt with a big yud on it. Erica had poured blood and sweat and tears into building our little community, but the secret ingredient had turned out to be soup.",
+              "purpose": "Introduce Zoe + Erica's cooking",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Bill asks why the house is called Ithaca; doorbell rings again",
+          "visual_brief": "Bill leans toward Ally quizzically while Ally giggles with a finger to her lips; in the foreground, the empty chair beside Aaron waits as the doorbell chimes again.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Bill was asking Ally why the house was called Ithaca; Ally was giggling and saying she was sworn to secrecy.",
+              "purpose": "Plant the Ithaca/theodicy pun payoff",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "DING-DONG",
+              "purpose": "Pirindiel at the door",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch010.txt:L177-L193",
+      "story_job": "Deliver Pirindiel's heartbreakingly funny dead-flowers entrance, then Ana's luminous descent with the Books of Job.",
+      "required_information": [
+        "info-602"
+      ],
+      "reader_state": {
+        "known_before": "The doorbell rang for the final guest.",
+        "new_information": "Pirindiel brings month-old dead flowers because fallen angels forget earthly decay; Ana arrives ethereally with Books of Job.",
+        "open_question": "What is Ana's take on the Book of Job?"
+      },
+      "information_density_goal": "Medium: tender absurd comedy transitioning into luminous focus on Ana.",
+      "non_omittable_causality": [
+        "Pirindiel is present at the table (crucial for his flaming sword later).",
+        "Ana hands out copies of the Book of Job."
+      ],
+      "source_lines": {
+        "kept": [
+          "Hello. I am here. I brought you an offering.",
+          "When did you get those flowers?",
+          "A month ago. The day you invited me. I wanted to make sure that I didn’t forget.",
+          "You do remember that flowers wilt after being dead for too long?",
+          "Fallen angels were always forgetting little things like the tendency of earthly life to decay and die.",
+          "Fellow Singers, the Book of Job."
+        ],
+        "adapted": [
+          "Trimmed: I shot Erica a look: You invited a fallen angel to the dinner party? Really? She shot back: Well, he’s part of The Cause, and also, shut up.",
+          "Trimmed: Ana was the last to arrive, descending the staircase ethereally with a bag of books."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Pirindiel ducks through the doorway with dead flowers",
+          "visual_brief": "Tall, luminous Pirindiel ducks awkwardly to squeeze his large folded wings through the ordinary suburban doorframe, solemnly holding out a crusty brown bouquet of completely dead, shriveled flowers.",
+          "dialogue": [
+            {
+              "speaker": "char-005",
+              "text": "Hello. I am here. I brought you an offering.",
+              "purpose": "Pirindiel's entrance",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Silent look between Aaron and Erica",
+          "visual_brief": "Aaron shoots Erica an incredulous sideways glare; Erica glares right back with hands on her hips.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I shot Erica a look: You invited a fallen angel to the dinner party? Really? She shot back: Well, he’s part of The Cause, and also, shut up.",
+              "purpose": "Silent comedic exchange",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Erica gently explains wilting; Pirindiel's face falls",
+          "visual_brief": "Erica accepts the dead twigs gently; Pirindiel's luminous face falls in genuine embarrassment.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "When did you get those flowers?",
+              "purpose": "Setup",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-005",
+              "text": "A month ago. The day you invited me. I wanted to make sure that I didn’t forget.",
+              "purpose": "Earnest punchline",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-004",
+              "text": "You do remember that flowers wilt after being dead for too long?",
+              "purpose": "Gentle reality check",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Fallen angels were always forgetting little things like the tendency of earthly life to decay and die.",
+              "purpose": "Worldbuilding pathos",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana descends the staircase with Books of Job",
+          "visual_brief": "Warm golden lamplight catches Ana's pale blonde hair as she descends the wooden staircase carrying a canvas tote overflowing with slim paperback copies of the Book of Job.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Fellow Singers, the Book of Job.",
+              "purpose": "Begin presentation",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Ana was the last to arrive, descending the staircase ethereally with a bag of books.",
+              "purpose": "Ana's entrance",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch010.txt:L194-L202",
+      "story_job": "Have Ana frame Job as the Bible's great self-aware disappointment, then unleash the awe of God's whirlwind speech.",
+      "required_information": [
+        "info-603"
+      ],
+      "reader_state": {
+        "known_before": "Everyone has opened their copies of the Book of Job.",
+        "new_information": "Job demands an answer from God about evil, and God replies out of the whirlwind with dazzling cosmic poetry.",
+        "open_question": "How do the dinner guests react to God's flex?"
+      },
+      "information_density_goal": "Medium: quiet scholarly opening exploding into a full-bleed cosmic whirlwind watercolor.",
+      "non_omittable_causality": [
+        "Ana delivers the 'Canst thou send lightnings?' line so Bill can interrupt it on Page 5."
+      ],
+      "source_lines": {
+        "kept": [
+          "The Book of Job. Totally unique among Biblical manuscripts. This thing is old. And Job is…it’s self-aware. If God is good and all-powerful, how come there’s so much evil in the world? Job is the book where someone actually asks God directly.",
+          "You didn’t always become interested in what Ana was talking about, but it was hard not to become interested in Ana.",
+          "But it’s also the greatest disappointment in the history of literature. Job demands an answer, and God appears in the whirlwind, and God just says…well, open your books.",
+          "Then the Lord answered Job out of the whirlwind, and said: ‘Where wast thou when I laid the foundations of the earth? … when the morning stars sang together, and all the sons of God shouted for joy?’",
+          "Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou send lightnings, that they may go and say unto thee, Here we are?"
+        ],
+        "adapted": [
+          "Trimmed: Tightened Job intro and whirlwind verses while preserving exact KJV phrasing."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana explains why Job is unique and self-aware",
+          "visual_brief": "Ana speaks at the head of the table while Aaron and Ally share one paperback copy, Aaron watching Ana's face more than the page.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "The Book of Job. Totally unique among Biblical manuscripts. This thing is old. And Job is…it’s self-aware. If God is good and all-powerful, how come there’s so much evil in the world? Job is the book where someone actually asks God directly.",
+              "purpose": "Frame Job",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [
+            {
+              "text": "You didn’t always become interested in what Ana was talking about, but it was hard not to become interested in Ana.",
+              "purpose": "Aaron's tenderness",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Greatest disappointment in literature",
+          "visual_brief": "Tiny, adorable Ana takes a huge theatrical breath, eyes gleaming, lifting her open book.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "But it’s also the greatest disappointment in the history of literature. Job demands an answer, and God appears in the whirlwind, and God just says…well, open your books.",
+              "purpose": "Lead into whirlwind quote",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "God speaks out of the whirlwind",
+          "visual_brief": "Full-bleed Monstress cosmic watercolor blooming behind Ana at the dining table: swirling indigo-and-gold storm clouds, glowing Art Deco constellations of Pleiades and Orion, and silver lightning bolts cracking across the ceiling.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "style": "verse",
+              "text": "“Then the Lord answered Job out of the whirlwind, and said: ‘Where wast thou when I laid the foundations of the earth? … when the morning stars sang together, and all the sons of God shouted for joy?’”",
+              "purpose": "Whirlwind majesty",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-002",
+              "style": "verse",
+              "text": "“Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou send lightnings, that they may go and say unto thee, Here we are?”",
+              "purpose": "Setup for Bill's interruption",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch010.txt:L203-L216",
+      "story_job": "Punctuate the cosmic awe with Bill's physicist interruption and fast, funny Leviathan table banter, then launch the real debate.",
+      "required_information": [
+        "info-603"
+      ],
+      "reader_state": {
+        "known_before": "Ana just boomed 'Canst thou send lightnings?'",
+        "new_information": "Bill says we CAN send lightning and train whales; Ana asks how smart humanity must be before God owes us an explanation.",
+        "open_question": "Why does God refuse to answer Job?"
+      },
+      "information_density_goal": "Medium-high: rapid ensemble volley across 4 lively panels.",
+      "non_omittable_causality": [
+        "Ana frames the core question: now that we have lightning and Sea World, do we have a right to ask God for an explanation?"
+      ],
+      "source_lines": {
+        "kept": [
+          "As a physicist, I feel obligated to say that we can send lightnings! All you need is a big van der Graaff generator.",
+          "Canst thou draw out Leviathan with a fish-hook? … WILT THOU PLAY WITH HIM AS WITH A BIRD?",
+          "God is canonically really obsessed with Leviathan. In the Talmud, Rav Yehuda says God spends three hours a day playing with Leviathan. That’s a quarter of God’s time.",
+          "I’ve been to Sea World. We have totally done that.",
+          "Leviathan is a giant sea dinosaur thing. Like a plesiosaur.",
+          "It also says he breathes fire.",
+          "So if we can find a fire-breathing whale with scales and a neck, and we bring it to Sea World, then we win the Bible?",
+          "Now that we can send lightning through the sky, now that we can capture whales and make them do tricks for us, does that mean we have a right to ask God for an explanation? Discuss!"
+        ],
+        "adapted": [
+          "Trimmed: Condensed Leviathan exchanges cleanly to preserve every speaker's punchline."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Bill interrupts; Ana turns on him with fire in her eyes",
+          "visual_brief": "Bill raises a pedantic finger; Ana whips around toward him with mock-divine fire blazing in her pale blue eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "text": "As a physicist, I feel obligated to say that we can send lightnings! All you need is a big van der Graaff generator.",
+              "purpose": "Bill's signature line",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-002",
+              "style": "verse",
+              "text": "“Canst thou draw out Leviathan with a fish-hook? … WILT THOU PLAY WITH HIM AS WITH A BIRD?”",
+              "purpose": "Ana doubles down",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ally and Aaron on God's Talmudic Leviathan obsession",
+          "visual_brief": "Ally flips ahead in their shared paperback; Aaron shrugs as everyone stares at him.",
+          "dialogue": [
+            {
+              "speaker": "char-014",
+              "text": "Sheesh. God is so obsessed with this whole Leviathan thing.",
+              "purpose": "Feed Aaron",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-001",
+              "text": "God is canonically really obsessed with Leviathan. In the Talmud, Rav Yehuda says God spends three hours a day playing with Leviathan. That’s a quarter of God’s time. The Talmud is kind of crazy.",
+              "purpose": "Talmud lore gag",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Sea World, plesiosaur, fire-breathing, winning the Bible",
+          "visual_brief": "Lively wide pan across the table as Bill, Zoe, Eli, and Erica toss quips back and forth like a volleyball.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "text": "I’ve been to Sea World. We have totally done that.",
+              "purpose": "Bill's rebuttal",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-015",
+              "text": "Leviathan is a giant sea dinosaur thing. Like a plesiosaur.",
+              "purpose": "Zoe's correction",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-013",
+              "text": "It also says he breathes fire.",
+              "purpose": "Eli's dry add",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-004",
+              "text": "So if we can find a fire-breathing whale with scales and a neck, and we bring it to Sea World, then we win the Bible?",
+              "purpose": "Erica's punchline",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana drops the God act and opens the debate",
+          "visual_brief": "Ana drops the booming voice, sets her book down, and leans forward cheerfully.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Now that we can send lightning through the sky, now that we can capture whales and make them do tricks for us, does that mean we have a right to ask God for an explanation? Discuss!",
+              "purpose": "Launch the theodicy debate",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch010.txt:L217-L234",
+      "story_job": "Move from comic impressions (overbearing mother, condescending doctor) to Ally Hu's sudden, quiet, heartbreaking hypothesis.",
+      "required_information": [
+        "info-603"
+      ],
+      "reader_state": {
+        "known_before": "Ana opened the floor to discuss why God refused to answer Job.",
+        "new_information": "After jokes about parents and doctors, Ally suggests God might be hiding a terrible truth to protect us—just like her parents did when fleeing China.",
+        "open_question": "What other explanations for evil can the table offer?"
+      },
+      "information_density_goal": "Medium-high: comedic rhythm dropping into sudden emotional stillness.",
+      "non_omittable_causality": [
+        "Each guest gets one clean position: Erica (overbearing parent), Zoe (doctor), Ally (protecting us from a terrible truth)."
+      ],
+      "source_lines": {
+        "kept": [
+          "Who darkeneth counsel with words without knowledge? Canst thou graduate college? When the dishwasher breaketh, is it thou who repairest it?",
+          "Do parents really talk that way?",
+          "My doctor talks that way. ‘Which one of us went to medical school?’",
+          "The book of Job actually makes a hell of a lot of sense if you suppose God is a doctor.",
+          "And it would explain why doctors think they’re God!",
+          "When we left the Harmonious Jade Dragon Empire, I kept asking my parents, ‘What is happening?’ They got angry and told me I should mind my own beehive.",
+          "Beeswax.",
+          "But they were trying to protect me. Maybe the real reason God allows evil is something terrible. Maybe He is trying to protect us from knowing something."
+        ],
+        "adapted": [
+          "Trimmed: Compressed Ally/Eli opening lines into the comedy-to-pathos arc."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Erica's overbearing-mother impression; Pirindiel confused",
+          "visual_brief": "Erica stands tall waving a wooden spoon like an exasperated parent while everyone laughs—except Pirindiel, who furrows his brow in genuine confusion.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Who darkeneth counsel with words without knowledge? Canst thou graduate college? When the dishwasher breaketh, is it thou who repairest it?",
+              "purpose": "Erica's comedy beat",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-005",
+              "text": "Do parents really talk that way?",
+              "purpose": "Angelic innocence",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Zoe's doctor joke and Ana's push",
+          "visual_brief": "Zoe mimics a pompous doctor while Erica snorts; Ana leans in, steering them back to Job's real question.",
+          "dialogue": [
+            {
+              "speaker": "char-015",
+              "text": "My doctor talks that way: ‘Which one of us went to medical school?’",
+              "purpose": "Setup",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-004",
+              "text": "The book of Job makes a hell of a lot of sense if you suppose God is a doctor.",
+              "purpose": "Beat",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-015",
+              "text": "And it would explain why doctors think they’re God!",
+              "purpose": "Punchline",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Seriously! God knows the answer—why rub in His omnipotence instead of telling Job?",
+              "purpose": "Re-center question",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ally's quiet memory of fleeing China",
+          "visual_brief": "The room dims slightly into cool watercolor shadows around Ally as she looks down at her folded hands; a faint painterly vignette behind her evokes a frightened child hurried onto a ship at night. Everyone falls silent.",
+          "dialogue": [
+            {
+              "speaker": "char-014",
+              "text": "When we left the Harmonious Jade Dragon Empire, I kept asking my parents, ‘What is happening?’ They got angry and told me I should mind my own beehive.",
+              "purpose": "Personal stakes",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-010",
+              "text": "Beeswax.",
+              "purpose": "Gentle comic grace note",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-014",
+              "text": "But they were trying to protect me. Maybe the real reason God allows evil is something terrible. Maybe He is trying to protect us from knowing something.",
+              "purpose": "Ally's haunting thesis",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Everyone was quiet for a second.",
+              "purpose": "Let Ally's line land",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch010.txt:L235-L242",
+      "story_job": "Move briskly around the table so Eli, Aaron, Bill, and Zoe each deliver one crisp classical theodicy, setting up Zoe's 'absence of good' for Ana's explosive rebuttal.",
+      "required_information": [
+        "info-603"
+      ],
+      "reader_state": {
+        "known_before": "Ally suggested God hides a terrible truth to protect us.",
+        "new_information": "Eli cites Rabbi Akiva's bandits, Aaron cites Earthly balancing, Bill calls suffering random, and Zoe says evil is just the absence of good.",
+        "open_question": "Why does Zoe's 'absence of good' theory make Ana snap?"
+      },
+      "information_density_goal": "Medium-high: four tight panels, one crisp argument each.",
+      "non_omittable_causality": [
+        "End the page on Zoe's Catholic 'absence of good' argument so Page 8 can explode into Ana's 'Unsong' speech."
+      ],
+      "source_lines": {
+        "kept": [
+          "In the Talmud, Rabbi Akiva says that apparent evil is always for a greater good.",
+          "That’s stupid. God could just make there not be bandits.",
+          "In a different part of the Talmud, Rabbi Akiva says that even the Heaven-bound righteous have a few sins, punished here on Earth—and the Hell-bound wicked have a few virtues, rewarded here on Earth.",
+          "As a physicist, it seems more like suffering happens at random regardless of how good a person you are.",
+          "In church school, we always learned that evil is just the absence of good. Not an active force called Evil, just the world unrestrained by God pouring infinite Good into it."
+        ],
+        "adapted": [
+          "Trimmed: Compressed each guest's speech cleanly to one sharp, faithful balloon per panel."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Eli cites Rabbi Akiva & the bandits; Erica counters",
+          "visual_brief": "Eli speaks softly, hands folded; Erica cuts in bluntly from the kitchen doorway.",
+          "dialogue": [
+            {
+              "speaker": "char-013",
+              "text": "In the Talmud, Rabbi Akiva says apparent evil is always for a greater good—like being turned away from an inn that bandits raid that night.",
+              "purpose": "Eli's theodicy",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-004",
+              "text": "That’s stupid. God could just make there not be bandits.",
+              "purpose": "Erica's blunt counter",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron gives Akiva's second explanation",
+          "visual_brief": "Aaron gestures with both hands like a balance scale.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "In a different part of the Talmud, Rabbi Akiva says even the Heaven-bound righteous have a few sins, punished here on Earth—and the Hell-bound wicked have a few virtues, rewarded here on Earth.",
+              "purpose": "Aaron's Talmudic contribution",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Bill models it as a distribution",
+          "visual_brief": "Bill traces a bell curve in the air with his fork.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "text": "As a physicist, you’d expect a bimodal distribution of suffering. Instead it seems like suffering happens at random regardless of how good a person you are.",
+              "purpose": "Bill's empirical critique",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Zoe offers the Catholic 'absence of good' view",
+          "visual_brief": "Zoe leans her chin on her hand, speaking calmly—setting up Ana's sudden intensity on the page turn.",
+          "dialogue": [
+            {
+              "speaker": "char-015",
+              "text": "I was raised Catholic. We learned evil is just the absence of good—not an active force called Evil, just the world unrestrained by God pouring infinite Good into it.",
+              "purpose": "Setup for Ana's 'Unsong' rebuttal",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch010.txt:L243-L250",
+      "story_job": "Deliver the moral centerpiece of the chapter and the novel's title drop: 'Unsong.'",
+      "required_information": [
+        "info-604"
+      ],
+      "reader_state": {
+        "known_before": "Zoe argued evil is merely the absence of good.",
+        "new_information": "Ana passionately rejects that: real evil—like the dissonant anthem of Hell—is not silence, it is the active opposite of music. Aaron calls it 'Unsong.'",
+        "open_question": "What does that mean for their Unitarian crusade?"
+      },
+      "information_density_goal": "Medium: dramatic emotional shift, chilling summit-band visual (NO Thamiel), and a hushed iconic title drop.",
+      "non_omittable_causality": [
+        "MUST NOT REVEAL Thamiel's appearance—show ONLY the grand hall and the dissonant brass/string orchestra.",
+        "Land 'Unsong.' / 'Yes. Unsong.' with maximum weight."
+      ],
+      "source_lines": {
+        "kept": [
+          "No! That’s not right. Elie Wiesel said the opposite of love wasn’t hate, it was indifference. I beg to differ. Thamiel and his demons. They’re not indifferent. They’re evil. There’s a difference.",
+          "I remember seeing a video of the President’s summit with the Devil. It was in this big hall. First they played the Star-Spangled Banner. Then the band played…played the anthem of Hell. It was horrible. They were all out of tune and fighting with each other and going at weird intervals that tricked the ear and made me want to pull my hair out.",
+          "No. There’s good music. And then there’s total silence. And then there’s that. It’s not silence. It’s the opposite of music.",
+          "Unsong.",
+          "Yes. Unsong."
+        ],
+        "adapted": [
+          "Spoiler guardrail: Summit video vignette shows only the grand hall and sweating, contorted orchestra musicians—never Thamiel."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana forcefully rejects indifference",
+          "visual_brief": "Ana plants both palms on the table, abandoning her referee role—pale blue eyes burning with sudden, arresting seriousness.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "No! That’s not right. Elie Wiesel said the opposite of love wasn’t hate, it was indifference. I beg to differ. Sadists, Nanking, Hell—Thamiel and his demons. They’re not indifferent. They’re evil. There’s a difference.",
+              "purpose": "Ana's moral conviction",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The summit video: the anthem of Hell (hall & orchestra ONLY)",
+          "visual_brief": "Full-bleed chilling watercolor of a vast cavernous diplomatic hall seen on a glowing screen: a formal orchestra of brass and strings straining at sharp, ugly angles while jagged crimson-and-violet fractured musical staves tear across the air like broken glass. Do NOT show Thamiel.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "style": "voiceover",
+              "text": "I remember seeing a video of the President’s summit with the Devil. In this big hall. First they played the Star-Spangled Banner. Then the band played…the anthem of Hell. All out of tune, fighting each other at weird intervals that tricked the ear and made me want to pull my hair out.",
+              "purpose": "Define active evil through music",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The opposite of music -> 'Unsong'",
+          "visual_brief": "Back at the one shared candlelit dinner table seen on pages 7 and 9, with everyone still in their seats. The other guests laugh around Ana and Aaron, and Aaron has a small wry smile. Only Ana is dead serious, her eyes locked on Aaron.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "No. There’s good music. And then there’s total silence. And then there’s that. It’s not silence. It’s the opposite of music.",
+              "purpose": "Setup for title drop",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Unsong.",
+              "purpose": "Title drop",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Yes. Unsong.",
+              "purpose": "Land the title with full weight",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch010.txt:L251-L266",
+      "story_job": "Serve pasta (with a Pirindiel gag), let Ana ask why God hid the Names behind klipot, and let Bill's 'God is kind of dumb' alarm Pirindiel.",
+      "required_information": [
+        "info-604",
+        "info-605"
+      ],
+      "reader_state": {
+        "known_before": "Ana just agreed evil is 'Unsong.'",
+        "new_information": "Ana asks why God hid magic in a locked vault; Bill calls God an impersonal, somewhat dumb force—making Pirindiel nervous about blasphemy.",
+        "open_question": "How will Pirindiel react if the blasphemy gets worse?"
+      },
+      "information_density_goal": "Medium-high: comedic relief with pasta, sharp theological thesis, then rising angelic tension.",
+      "non_omittable_causality": [
+        "Ana asks why God hides the Names in a cryptographic namespace behind klipot.",
+        "Pirindiel warns 'That's blasphemy' (foreshadowing his outburst on page 11)."
+      ],
+      "source_lines": {
+        "kept": [
+          "Garlic angel hair!",
+          "Why does God have these Names that work miracles, but not tell us what they are? Why would He create enough magic to make the world a paradise, then place it somewhere it can be kept in a locked vault to enrich the few?",
+          "We all know the Bible was given by Uriel, not God. Job asks a hard question and gets yelled at. Sounds exactly like Uriel on a bad day.",
+          "Thomas Aquinas tells us God is not a person, but can be compared to one—like calling the brain a telephone switchboard.",
+          "Well, whatever it is He is, it’s got to be kind of dumb.",
+          "Oh, oh. You shouldn’t say that. That’s blasphemy.",
+          "Be nice, Bill, there are angels here."
+        ],
+        "adapted": [
+          "Trimmed: Pirindiel asked where one could find garlic angels, then half-heartedly put pasta in his soup."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Erica serves garlic angel hair; Pirindiel confused",
+          "visual_brief": "Erica sets down a steaming pot of pasta; Pirindiel blinks in mild alarm and awkwardly drops a forkful of spaghetti into his cup of soup.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Garlic angel hair!",
+              "purpose": "Break the tension",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Pirindiel asked where one could find garlic angels, then half-heartedly put pasta in his soup.",
+              "purpose": "Angelic comedy beat",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana connects theodicy to the Names of God",
+          "visual_brief": "Ana gestures with her fork, tying the whole debate directly to their Unitarian movement.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Why does God have these Names that work miracles, but not tell us what they are? Why would He create enough magic to make the world a paradise, then place it somewhere it can be kept in a locked vault to enrich the few?",
+              "purpose": "Core theological mystery of Unsong",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Bill blames Uriel; Zoe cites Aquinas",
+          "visual_brief": "Bill waves his hand dismissively while a couple of guests snort; Zoe chimes in smoothly.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "text": "We all know the Bible was given by Uriel, not God. Job asks a hard question and gets yelled at. Sounds exactly like Uriel on a bad day.",
+              "purpose": "Bill's Uriel jab",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-015",
+              "text": "Thomas Aquinas tells us God is not a person, but can be compared to one—like calling the brain a telephone switchboard.",
+              "purpose": "Zoe's Aquinas beat",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Bill calls God dumb; Pirindiel worries about blasphemy",
+          "visual_brief": "Pirindiel's wings twitch nervously as his eyes widen with genuine worry.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "text": "Well, whatever it is He is, it’s got to be kind of dumb.",
+              "purpose": "Escalate",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-005",
+              "text": "Oh, oh. You shouldn’t say that. That’s blasphemy.",
+              "purpose": "First warning",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Be nice, Bill, there are angels here.",
+              "purpose": "Ana tries to cool it",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch010.txt:L267-L286",
+      "story_job": "Ratchet the dinner party from heated dualism and Ana's escalating Job recitations into an absurd tug-of-war while Pirindiel begins to lose it.",
+      "required_information": [
+        "info-605"
+      ],
+      "reader_state": {
+        "known_before": "Pirindiel is already nervous about blasphemy.",
+        "new_information": "Erica suggests God and the Devil are evenly matched, Eli cries blasphemy, Ana chants Job louder and louder, Ally grabs the book, and Pirindiel fixes on 'two gods'.",
+        "open_question": "What happens when Erica brings out dessert?"
+      },
+      "information_density_goal": "Medium-high: escalating chaos across four kinetic panels.",
+      "non_omittable_causality": [
+        "Erica's dualism sets off Pirindiel ('God is one').",
+        "Ally and Ana enter a tug-of-war over the Book of Job."
+      ],
+      "source_lines": {
+        "kept": [
+          "I hate to go all dualist here, but maybe it’s not quite so one-sided that God can just steamroll over Thamiel without a second thought?",
+          "Erica. God is one. That’s the whole point. That’s like saying there are two gods. It’s serious, serious blasphemy.",
+          "Maybe if He didn’t want us saying He’s too weak to save everyone, He should get off His cosmic ass and save them.",
+          "Shall he that contendeth with the Almighty instruct him?",
+          "O thou, who burns with tears for those who burn / In Hell, whose fires will find thee in thy turn / Hope not the Lord thy God to mercy teach / For who art thou to teach, or He to learn?",
+          "Hast thou an arm like God? Cast abroad the rage of thy wrath!",
+          "Is somebody saying there are two gods? Because God is one.",
+          "Okay. That’s enough."
+        ],
+        "adapted": [
+          "Trimmed: Kept the exact escalation rhythm into Ally grabbing the Book of Job."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Erica goes dualist; Eli and Pirindiel recoil",
+          "visual_brief": "Erica leans over the table provocatively; Eli's calm drops away completely; Pirindiel's eyes go wide.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "I hate to go all dualist here, but maybe it’s not quite so one-sided that God can just steamroll over Thamiel without a second thought?",
+              "purpose": "Erica's dualism",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-013",
+              "text": "Erica. God is one. That’s like saying there are two gods. It’s serious, serious blasphemy.",
+              "purpose": "Eli reacts",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-004",
+              "text": "Maybe if He didn’t want us saying He’s too weak to save everyone, He should get off His cosmic ass and save them.",
+              "purpose": "Erica snaps back",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana recites Job; Aaron connects Nixon's Rubaiyat verse",
+          "visual_brief": "Ana reads solemnly; Aaron snaps his fingers in sudden literary recognition.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "style": "verse",
+              "text": "“Shall he that contendeth with the Almighty instruct him? Wilt thou condemn me, that thou mayest be righteous?”",
+              "purpose": "Trigger Aaron's connection",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-001",
+              "style": "verse",
+              "text": "Huh! That verse from the Rubaiyat: “O thou, who burns with tears for those who burn / In Hell, whose fires will find thee in thy turn / Hope not the Lord thy God to mercy teach / For who art thou to teach, or He to learn?” — that’s from Job!",
+              "purpose": "Rubaiyat callback",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana keeps booming Job; Pirindiel bristles",
+          "visual_brief": "Ana stands on her chair declaiming Job at top volume while behind her Pirindiel's wings flare with a faint, ominous golden heat.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "style": "verse",
+              "text": "“Hast thou an arm like God? Cast abroad the rage of thy wrath!”",
+              "purpose": "Ana won't stop",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-005",
+              "text": "Is somebody saying there are two gods? Because God is one.",
+              "purpose": "Pirindiel losing patience",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ally and Ana tug-of-war over Job as Erica calls dessert",
+          "visual_brief": "Ally snatches the Book of Job; Ana grabs it right back in a fierce tug-of-war. Pirindiel rises stiffly to his full towering height as Erica calls cheerfully from the kitchen.",
+          "dialogue": [
+            {
+              "speaker": "char-014",
+              "text": "Okay. That’s enough.",
+              "purpose": "Start tug-of-war",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-005",
+              "text": "God is One and His Name is One. This is very important.",
+              "purpose": "Final fuse",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-004",
+              "style": "off_panel",
+              "text": "Dessert’s ready!",
+              "purpose": "Page-turn cue",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch010.txt:L288-L301",
+      "story_job": "Unleash the glorious peak-farce climax—flaming sword, three overlapping puns, and Aaron's Thunderclap Name shutting it all down.",
+      "required_information": [
+        "info-605"
+      ],
+      "reader_state": {
+        "known_before": "Pirindiel is agitated and Erica is bringing out dessert.",
+        "new_information": "Erica serves devil's food cake, Pirindiel draws a sword of fire, everyone yells overlapping puns ('stealing my Job', 'Ithaca/theodicy', 'no just deserts'), and Aaron stops them with the Thunderclap Name.",
+        "open_question": "What happens when Aaron tries to ask Ana out?"
+      },
+      "information_density_goal": "High kinetic comedy: one explosive full-bleed mayhem panel, then the Thunderclap boom and deadpan silence.",
+      "non_omittable_causality": [
+        "Include all three iconic jokes: 'IMMIGRANTS ARE STEALING MY JOB!', Bill's 'Ithaca / theodicy' realization, and 'There are no just deserts!'",
+        "Aaron pulls his scroll wheel from his pocket and activates the Thunderclap Name."
+      ],
+      "source_lines": {
+        "kept": [
+          "It’s devil’s food cake!",
+          "No!",
+          "HELP! IMMIGRANTS ARE STEALING MY JOB!",
+          "WAIT! I just got it! The house is called Ithaca because it’s where theodicy happens. Fuck fuck fuck fuck fuck.",
+          "It’s just dessert!",
+          "No! That’s the whole point of Job! There are no just deserts!",
+          "Thanks, Aaron.",
+          "Everyone sit down! Pirindiel, sword away! No more theodicy! Time for dessert!"
+        ],
+        "adapted": [
+          "Trimmed: I reached into my pocket, pulled out my scroll wheel, and activated the Thunderclap Name."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Total dining-room pandemonium: flaming sword + three overlapping puns",
+          "visual_brief": "Full-bleed Renaissance-farce watercolor explosion: Erica holds a chocolate cake aloft screaming as towering winged Pirindiel vaults forward wielding a blinding golden-orange SWORD OF FIRE; on the right Ally yanks the Book of Job away from Ana; in the center Bill clutches his head in sudden pun-induced agony; in the foreground Aaron calmly reaches into his pocket.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "It’s devil’s food cake! It’s just dessert!",
+              "purpose": "Trigger Pirindiel",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-005",
+              "text": "NO!",
+              "purpose": "Angelic charge",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "HELP! IMMIGRANTS ARE STEALING MY JOB! And NO—there are no just deserts!",
+              "purpose": "Double Job pun",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-010",
+              "text": "WAIT! I just got it! The house is called Ithaca because it’s where theodicy happens. Fuck fuck fuck fuck fuck.",
+              "purpose": "Ithaca pun payoff",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "FWOOSH!",
+              "purpose": "Flaming sword igniting",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron activates the Thunderclap Name on his scroll wheel",
+          "visual_brief": "Close-up of Aaron's hand pulling his brass-and-wood kabbalistic scroll wheel from his pocket and snapping it open—releasing a sharp white-gold Art Deco shockwave ring.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I reached into my pocket, pulled out my scroll wheel, and activated the Thunderclap Name.",
+              "purpose": "Show the scroll wheel prop",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "KRA-BOOOOM!",
+              "purpose": "Thunderclap Name",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "Instant silence; time for dessert",
+          "visual_brief": "Dead quiet, wisps of smoke curling near the ceiling. Pirindiel sheepishly extinguishes his flaming sword; Erica slumps with the cake; everyone freezes.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Thanks, Aaron.",
+              "purpose": "Deflated gratitude",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Everyone sit down! Pirindiel, sword away! No more theodicy! Time for dessert!",
+              "purpose": "Close Part III cleanly",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch010.txt:L302-L315",
+      "story_job": "Open Part IV with the hilarious 'Harold vs. Juan' pun duel, then drop the emotional turn when Aaron asks Ana out and she tells him she's asexual.",
+      "required_information": [
+        "info-606"
+      ],
+      "reader_state": {
+        "known_before": "Aaron is falling harder and harder for Ana.",
+        "new_information": "After a joyous 'Harold vs. Juan' wordplay duel, Aaron blurts out asking her on a date, and Ana's face falls: 'Aaron. I'm asexual.'",
+        "open_question": "How will Aaron take it, and what does Ana actually want?"
+      },
+      "information_density_goal": "Medium: playful couch banter turning suddenly vulnerable.",
+      "non_omittable_causality": [
+        "Ana states plainly 'I'm asexual'—zero coyness."
+      ],
+      "source_lines": {
+        "kept": [
+          "I remember the day I asked Ana on a date.",
+          "The Explicit Name is ‘Harold’.",
+          "No. The Explicit Name is ‘Juan’.",
+          "In the Lord’s Prayer, we say ‘Our Father in Heaven, Harold be thy name.’",
+          "In the Shema, we say ‘Hear O Israel – the Lord is Juan.’",
+          "Christians say Jesus H. Christ. What might the H stand for? Harold!",
+          "Who names their kids Jesus? Mexican people! And what kind of names do Mexican people have? Names like Juan! Q period E period D period!",
+          "Ana, would you go on a date with me?",
+          "Aaron. I’m asexual."
+        ],
+        "adapted": [
+          "Trimmed: It was my third week in Ithaca. I’d gone into the common room with some Gatorade, found Ana reading, and somehow we’d gotten onto the Shem haMephorash.",
+          "Trimmed: She actually said Q period E period D period. A wave of affection crashed over me, stronger than any I had ever known."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Common room setup: Harold vs. Juan begins",
+          "visual_brief": "Cozy afternoon light in Ithaca's cluttered common room. Aaron holds a bottle of Gatorade on one end of the sofa; Ana is curled up on the other end with an open book.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "The Explicit Name is ‘Harold’.",
+              "purpose": "Start duel",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "No. The Explicit Name is ‘Juan’.",
+              "purpose": "Counter",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I remember the day I asked Ana on a date.",
+              "purpose": "Open Part IV",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "It was my third week in Ithaca. I’d gone into the common room with some Gatorade, found Ana reading, and somehow we’d gotten onto the Shem haMephorash.",
+              "purpose": "Set scene",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Lord's Prayer vs Shema",
+          "visual_brief": "They lean toward each other across the couch cushions, trading puns at light speed.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "In the Lord’s Prayer: ‘Our Father in Heaven, Harold be thy name.’ And ‘Hark, the Harold angels sing!’",
+              "purpose": "Aaron's proofs",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-002",
+              "text": "In the Shema: ‘Hear O Israel – the Lord is Juan.’ And the Aleinu ends ‘God is Juan, and His name is Juan.’",
+              "purpose": "Ana's proofs",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Jesus H. Christ vs Q period E period D period",
+          "visual_brief": "Ana raises a triumphant finger with a bright grin; Aaron's expression softens into total, defenseless adoration.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Christians say Jesus H. Christ. What might the H stand for? Harold!",
+              "purpose": "Setup",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Who names their kids Jesus? Mexican people! And what kind of names do Mexican people have? Names like Juan! Q period E period D period!",
+              "purpose": "Ana's mic-drop",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She actually said Q period E period D period. A wave of affection crashed over me, stronger than any I had ever known.",
+              "purpose": "Motivate Aaron's blurt",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron asks her out; Ana's face falls",
+          "visual_brief": "The playful glow cools gently. Aaron leans forward hopeful and exposed; Ana's smile fades into quiet, honest seriousness.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Ana, would you go on a date with me?",
+              "purpose": "The ask",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Aaron. I’m asexual.",
+              "purpose": "Plain, honest boundary",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch010.txt:L316-L338",
+      "story_job": "Play Ana's refusal honestly and respectfully, land her passionate 'words are the innermost garments of Juan' speech, and end on the habanero bet.",
+      "required_information": [
+        "info-606"
+      ],
+      "reader_state": {
+        "known_before": "Ana just told Aaron she is asexual.",
+        "new_information": "Ana genuinely likes Aaron, clearly does not want romance, fiercely defends the power of words, and offers a kiss if he eats a whole habanero.",
+        "open_question": "If Ana won't even go on a date with him, how on earth did they get married?"
+      },
+      "information_density_goal": "Medium: tender, unhurried emotional honesty ending on a goofy comedic leap.",
+      "non_omittable_causality": [
+        "Take Ana's refusal at face value—clear, warm, non-coy.",
+        "Establish the habanero pepper bet (sets up Part V on page 14)."
+      ],
+      "source_lines": {
+        "kept": [
+          "I’m serious too. I like you. You’re funny and interesting and you know the mystical secrets of Juan. But everything around romance – the flowers, the silly looks, the candlelight dinners. I am not into these things. I’m happy to talk with you, to live with you, even to grab dinner with you if you’re hungry. But I don’t want to date.",
+          "If you’re going to grab dinner, why not call it a date? It’s just a word.",
+          "Did you really say ‘just a word’? You call yourself a kabbalist! Words have power! Words are the vestment of divinity, the innermost garments of Juan!",
+          "Uh, if it helps, I am totally okay with you writing me flowery love poetry.",
+          "And…tell you what. Erica’s in the kitchen making curry. If you can eat one of the habanero peppers whole, without drinking water for a whole minute, I’ll give you a kiss.",
+          "Really?"
+        ],
+        "adapted": [
+          "Trimmed: Kept the World's Fair joke ('NO IT ISN'T') or notary-public joke cleanly; preserved Ana's exact boundary statement.",
+          "Trimmed: I leapt to my feet, because I was a moron."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Not fair / notary public",
+          "visual_brief": "Aaron fidgets, trying to argue; Ana tries to keep it light before seeing how serious he is.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "I asked you for a date, not for sex. I want it to be official!",
+              "purpose": "Aaron's hurt",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-002",
+              "text": "I could give you a certificate. I have an uncle who’s a notary public.",
+              "purpose": "Ana's dry humor",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Ana, this is serious.",
+              "purpose": "Aaron chokes back a tear",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana states plainly what she wants",
+          "visual_brief": "Close, warm, completely direct portrait of Ana looking Aaron right in the eyes—kind, steady, zero coyness.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "I’m serious too. I like you. You’re funny and interesting and you know the mystical secrets of Juan. But everything around romance – the flowers, the silly looks, the candlelight dinners. I am not into these things. I’m happy to talk with you, to live with you, even to grab dinner with you. But I don’t want to date.",
+              "purpose": "Respectful, unambiguous boundary",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana slams her book: 'innermost garments of Juan!'",
+          "visual_brief": "Ana snaps her hardcover book shut with a loud THWACK; Aaron sits silently, shrinking back, holding back tears.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "If you’re going to grab dinner, why not call it a date? It’s just a word.",
+              "purpose": "Aaron slips",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Did you really say ‘just a word’? You call yourself a kabbalist! Words have power! Words are the vestment of divinity, the innermost garments of Juan!",
+              "purpose": "Thematic callback + comic grace",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "THWACK!",
+              "purpose": "Book slamming shut",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana softens with the habanero offer; Aaron leaps up",
+          "visual_brief": "Seeing Aaron's quiet hurt, Ana softens awkwardly and makes an offer; Aaron rockets off the couch toward the kitchen.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Uh, if it helps, I am totally okay with you writing me flowery love poetry. And…tell you what. Erica’s in the kitchen making curry. If you can eat one of the habanero peppers whole, without drinking water for a whole minute, I’ll give you a kiss.",
+              "purpose": "Ana's olive branch + habanero setup",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Really?",
+              "purpose": "Instant moron enthusiasm",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I leapt to my feet, because I was a moron.",
+              "purpose": "Self-deprecating punchline",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "source_span": "source/chapters/ch010.txt:L339-L366",
+      "story_job": "Open Part V with Erica suggesting Aaron and Ana get married—and Ana dashing upstairs to reveal she discovered a kabbalistic marriage Name: SCABMOM.",
+      "required_information": [
+        "info-607"
+      ],
+      "reader_state": {
+        "known_before": "Ana wouldn't go on a date with Aaron, and he ate a whole habanero for a kiss.",
+        "new_information": "Ana discovered a Name (SCABMOM — Sacred Kabbalistic Marriage of Minds) hidden in New Testament additions.",
+        "open_question": "What happened when Ana tested SCABMOM?"
+      },
+      "information_density_goal": "Medium-high: playful kitchen comedy turning into genuine kabbalistic excitement.",
+      "non_omittable_causality": [
+        "Ana discovered SCABMOM by running New Testament additions through Rubenstein's Sieve.",
+        "SCABMOM = Sacred Kabbalistic Marriage of Minds."
+      ],
+      "source_lines": {
+        "kept": [
+          "And I remember the day Ana and I got married.",
+          "Wait! I’ve got it! You should get married.",
+          "Wait. Yes! Erica, you’re brilliant!",
+          "You won’t go on a date with me, but you will marry me?",
+          "What if the later additions to the Bible metaphorically represent later additions to the secret structure of the universe? So I ran them through Rubenstein’s Sieve… and freed a Name from a weak klipah.",
+          "You discovered a Name?",
+          "It marries people. Sacred kabbalistic marriage of minds.",
+          "SCABMOM for short. But I haven’t gotten it to work quite right yet."
+        ],
+        "adapted": [
+          "Trimmed: End of my first month at Ithaca. Erica was making curry, teasing me about the habanero, and I admitted my crush on Ana.",
+          "Trimmed: Not more than a dozen kabbalists alive had discovered Names by genius alone."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Kitchen curry banter; Aaron admits his crush",
+          "visual_brief": "Erica stirs simmering curry while holding up an orange habanero pepper; Aaron winces clutching his throat; Ana sits calmly at the table nearby.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "You’re in love with my cousin!",
+              "purpose": "Erica's delight",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "She’s not interested.",
+              "purpose": "Glum",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "And I remember the day Ana and I got married.",
+              "purpose": "Open Part V",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "End of my first month at Ithaca. Erica was making curry, teasing me about the habanero, and I admitted my crush on Ana.",
+              "purpose": "Set scene cleanly",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Erica suggests marriage; Ana agrees instantly",
+          "visual_brief": "Erica snaps her fingers; Ana suddenly shoots out of her chair with eyes wide; Aaron's jaw drops in complete confusion.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Wait! I’ve got it! You should get married.",
+              "purpose": "Absurd suggestion",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Wait. Yes! Erica, you’re brilliant!",
+              "purpose": "Twist",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "You won’t go on a date with me, but you will marry me?",
+              "purpose": "Confusion",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana returns with her notebook: she discovered a Name!",
+          "visual_brief": "Ana slaps a spiral notebook covered in Hebrew letters and sieve equations onto the table; Aaron stares at her in genuine kabbalistic awe.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "What if later additions to the Bible—like Mark 16—metaphorically represent later additions to the secret structure of the universe? I ran them through Rubenstein’s Sieve and freed a Name from a weak klipah!",
+              "purpose": "Explain discovery",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-001",
+              "text": "You discovered a Name?",
+              "purpose": "Awe",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Not more than a dozen kabbalists alive had discovered Names by genius alone.",
+              "purpose": "Emphasize Ana's brilliance",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Introduce SCABMOM",
+          "visual_brief": "Aaron leans in buzzing with curiosity while Erica and Ana explain it in unison.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Well? What does it do?",
+              "purpose": "Prompt",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-004",
+              "text": "It marries people. Sacred kabbalistic marriage of minds.",
+              "purpose": "Explain Name",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-002",
+              "text": "SCABMOM for short. But I haven’t gotten it to work quite right yet.",
+              "purpose": "Lead into Erica test",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "source_span": "source/chapters/ch010.txt:L367-L404",
+      "story_job": "Stage the hilarious failed bedroom test of SCABMOM on Erica—explaining the burned Hebrew letters on Ana's carpet from ch004.",
+      "required_information": [
+        "info-607"
+      ],
+      "reader_state": {
+        "known_before": "Ana hasn't gotten SCABMOM to work quite right yet.",
+        "new_information": "Ana tested the candle-and-colored-sand ritual on Erica in her bedroom, burning Hebrew letters straight into the carpet.",
+        "open_question": "Why did it barely work on Erica, and will it work with Aaron?"
+      },
+      "information_density_goal": "Medium: atmospheric candlelit ritual bursting into slapstick carpet-burning comedy.",
+      "non_omittable_causality": [
+        "Show the four candles, ten colors of Hebrew sand letters, and the full ritual Name IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT.",
+        "Letters burn into Ana's bedroom carpet (pays off Erica's hallway rant in ch004)."
+      ],
+      "source_lines": {
+        "kept": [
+          "Love of God, we just had those carpets cleaned!",
+          "I, Ana Thurmond… in full knowledge of the consequences, call upon the symbols and angels of the world… to join us at the root, as mountains to the Earth, and rivers to the ocean, and stars to the firmament.",
+          "And so we invoke the Holy Name, IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT.",
+          "For God is One. And His Name is One. And we are One. And it is done.",
+          "ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET YOU ARE IN SO MUCH TROUBLE.",
+          "How do you feel?",
+          "ANGRY. NOTHING ELSE CAN GET THROUGH THE HOT FLAMES OF MY ANGER."
+        ],
+        "adapted": [
+          "Trimmed: She’d dragged Erica into her bedroom—four candles in a square, colored sand sprinkled in Hebrew letters around the perimeter.",
+          "Trimmed: Condensed the call-and-response cleanly while keeping the full Holy Name and Erica's stumbling."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Four candles and colored Hebrew sand on Ana's bedroom carpet",
+          "visual_brief": "High-angle view of Ana's bedroom: Ana and Erica stand inside a square of four glowing candles bordered by intricate Hebrew letters poured in ten bright colors of sand directly onto the beige carpet.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Love of God, we just had those carpets cleaned!",
+              "purpose": "Carpet setup",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She’d dragged Erica into her bedroom—four candles in a square, colored sand sprinkled in Hebrew letters around the perimeter.",
+              "purpose": "Establish ritual geometry",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Invoking SCABMOM as the candles darken",
+          "visual_brief": "The candle flames weirdly darken to deep indigo as delicate Art Deco filigree curls up from the colored sand; Ana recites smoothly while Erica stumbles through the syllables.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "…to join us at the root, as mountains to the Earth, and rivers to the ocean, and stars to the firmament. And so we invoke the Holy Name, IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT.",
+              "purpose": "Full ritual Name",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-004",
+              "text": "IYAR-NA-AVANTE…uh…SHOK-TEHAN…MI? …ZA…NAONE-KHETH-ULAT! …And we are One. And it is done.",
+              "purpose": "Erica fumbling",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Sand flares red, green, white; carpet scorches",
+          "visual_brief": "Blinding watercolor burst of red, green, and white light erupting from the Hebrew sand letters; smoke rises from scorched black runes burned straight into the carpet as Erica screams.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET YOU ARE IN SO MUCH TROUBLE.",
+              "purpose": "Explain ch004 carpet continuity",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "SHRIEEEEK—FZZZT!",
+              "purpose": "Candles flaring & carpet scorching",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "How do you feel? ANGRY.",
+          "visual_brief": "Smoke curls between them; Ana blinks curiously while Erica radiates comic fury.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "How do you feel?",
+              "purpose": "Scientific check",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-004",
+              "text": "ANGRY. NOTHING ELSE CAN GET THROUGH THE HOT FLAMES OF MY ANGER.",
+              "purpose": "Punchline",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "source_span": "source/chapters/ch010.txt:L405-L429",
+      "story_job": "Explain the weak link with Erica, get Erica's 'YOU DO IT OUTSIDE THIS TIME', and build quiet, breathless beauty as Aaron and Ana perform the marriage ritual outdoors at dusk.",
+      "required_information": [
+        "info-608"
+      ],
+      "reader_state": {
+        "known_before": "SCABMOM scorched the carpet and barely worked on Erica.",
+        "new_information": "Ana thinks it needs two non-cousins / a man and a woman; outside Ithaca at dusk, Aaron and Ana complete the ritual together.",
+        "open_question": "Did it work?"
+      },
+      "information_density_goal": "Low-medium: quick kitchen comedy shifting into a hush of twilight candles and sand.",
+      "non_omittable_causality": [
+        "Aaron and Ana perform the full outdoor SCABMOM closing vows together.",
+        "End on 'And it is done.' right before the page turn."
+      ],
+      "source_lines": {
+        "kept": [
+          "Over the next couple of weeks, we’d get these…intimations from each other. I don’t think we did it right. Maybe the marriage is supposed to be between a man and a woman.",
+          "Or at least two people who aren’t cousins.",
+          "No! The Bible is totally in favor of marrying cousins! Jacob married both of his cousins!",
+          "I’ll get the colored sand!",
+          "YOU DO IT OUTSIDE THIS TIME.",
+          "And God is One.",
+          "And His Name is One.",
+          "And we are One.",
+          "And it is done."
+        ],
+        "adapted": [
+          "Trimmed: Half an hour later, after numerous fits and starts due to the sand blowing away in the wind, we stood amidst the candles and spoke the holy Name IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Weak intimations; cousins debate",
+          "visual_brief": "Back in the kitchen. Ana taps her chin; Erica deadpans; Ana objects indignantly on behalf of the patriarchs.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Over the next couple of weeks, we’d get these…intimations from each other. I don’t think we did it right. Maybe the marriage is supposed to be between a man and a woman.",
+              "purpose": "Explain partial result",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-004",
+              "text": "Or at least two people who aren’t cousins.",
+              "purpose": "Erica's dry jab",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "No! The Bible is totally in favor of marrying cousins! Jacob married both of his cousins!",
+              "purpose": "Classic Ana line",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Erica orders them outside",
+          "visual_brief": "Ana springs toward the stairs; Erica points her wooden spoon firmly toward the back door.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "I’ll get the colored sand!",
+              "purpose": "Action",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-004",
+              "text": "YOU DO IT OUTSIDE THIS TIME.",
+              "purpose": "Callback punchline",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Twilight backyard ritual with candles and colored sand",
+          "visual_brief": "Full-bleed luminous dusk watercolor of Ithaca's backyard beneath a deep cerulean-indigo California sky with faint glowing cracks overhead. Aaron and Ana face each other inside a glowing square of four flickering candles and shimmering Hebrew sand letters.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Half an hour later, after numerous fits and starts due to the sand blowing away in the wind, we stood amidst the candles and spoke the holy Name IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT.",
+              "purpose": "Establish the outdoor ritual",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The closing marriage vows",
+          "visual_brief": "Warm candlelight glows on both faces as delicate golden Art Deco kabbalistic light threads gently between them in the twilight air.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "And God is One. And His Name is One. And we are One. And it is done.",
+              "purpose": "Ana's vows",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-001",
+              "text": "And God is One. And His Name is One. And we are One. And it is done.",
+              "purpose": "Aaron's vows",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "source_span": "source/chapters/ch010.txt:L430-L437",
+      "story_job": "Pay off the entire two-chapter flashback with tender stillness followed by the first telepathic transmission in history: [Ruth and Bowhead].",
+      "required_information": [
+        "info-608"
+      ],
+      "reader_state": {
+        "known_before": "Aaron and Ana just completed the SCABMOM marriage ritual.",
+        "new_information": "The ritual worked—linking their minds telepathically—and Aaron immediately ruins the sacred moment with two Biblical whale puns.",
+        "open_question": "Back in the present (ch007), did Aaron's Vital Name actually wake up Sarah?"
+      },
+      "information_density_goal": "Low: let the tender quiet breathe, then land the ornate Art Deco telepathy frame with maximum comedic joy.",
+      "non_omittable_causality": [
+        "Use the locked ornate scalloped Art Deco gold-filigree floating thought frame with delicate thought-bubble dots (NO speech tails) for [Ruth and Bowhead] and [Shamu Yisrael, HaShem elokeinu…].",
+        "Close on Ana echoing Erica's line from ch005: 'This was the biggest mistake of my life and I hope I die.'"
+      ],
+      "source_lines": {
+        "kept": [
+          "We stared into each other’s eyes for a moment after that. Looking back, I think I secretly hoped that it would fill her with love for me. What she hoped, if anything, I don’t know.",
+          "Wait. Think something at me.",
+          "[Ruth and Bowhead]",
+          "Holy euphemism the first thing ever in history communicated telepathically and it’s one of your stupid Biblical whale puns, that wasn’t even a good one, I am so done with this.",
+          "[Shamu Yisrael, HaShem elokeinu…]",
+          "Aaaagh, stop, why did I give you the ability to communicate with me telepathically? Why? WHY? What’s that thing Erica always says? Oh, right. This was the biggest mistake of my life and I hope I die."
+        ],
+        "adapted": [
+          "Ornate scalloped Art Deco gold-filigree thought frames with floating thought-bubble dots (no speech tails) make the birth of their telepathic link unmistakable."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Breathless stillness; 'Think something at me.'",
+          "visual_brief": "Quiet, luminous close two-shot in warm twilight candlelight. They stare into each other's eyes, the rest of the world hushed.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Wait. Think something at me.",
+              "purpose": "Cue the first telepathy",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "We stared into each other’s eyes for a moment after that. Looking back, I think I secretly hoped that it would fill her with love for me. What she hoped, if anything, I don’t know.",
+              "purpose": "Tender emotional vulnerability",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The first telepathic transmission in history: [Ruth and Bowhead]",
+          "visual_brief": "Between Aaron and Ana floats a radiant, ornate scalloped Art Deco gold-filigree thought frame connected to Aaron's temple by delicate floating thought-bubble dots (NO speech tail). Ana's pale blue eyes widen in instant, horrified comprehension.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "telepathy",
+              "text": "[Ruth and Bowhead]",
+              "purpose": "Iconic first telepathic pun",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Holy euphemism the first thing ever in history communicated telepathically and it’s one of your stupid Biblical whale puns, that wasn’t even a good one, I am so done with this.",
+              "purpose": "Explosive comedic payoff",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Second pun and closing callback to Erica",
+          "visual_brief": "Full-bleed warm twilight closing panel: Aaron grins unabashedly as a second ornate scalloped Art Deco filigree thought frame with thought-bubble dots drifts from his head; Ana claps both hands over her ears, groaning and half-laughing amidst the glowing candles.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "telepathy",
+              "text": "[Shamu Yisrael, HaShem elokeinu…]",
+              "purpose": "Double-down whale pun",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Aaaagh, stop, why did I give you the ability to communicate with me telepathically? Why? WHY? What’s that thing Erica always says? Oh, right. This was the biggest mistake of my life and I hope I die.",
+              "purpose": "Full-circle comedic closer",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

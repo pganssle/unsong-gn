@@ -1,0 +1,2864 @@
+{
+  "chapter": "ch006",
+  "title": "Chapter 5, part 2: Never Seek To Tell Thy Love (III-V)",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch006/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Full-bleed sunlit Stanford quad/library establishing panel across top, two lively conversation panels of Ana and Aaron below.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "chapter opening",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Aaron's first month at Ithaca",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "absorbed_radiant",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Full-bleed golden watercolor portrait of short pale-blonde Ana surrounded by towering stacks of philosophy journals and notebooks on a sunlit table, pen flying across legal pads.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I remember the day I first saw Ana in her element.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "She wasn’t studying kabbalah at Stanford—she was a grad student in philosophy, named the Augustine Distinguished Scholar in Theodicy. It was her passion, her great love, her reason for being.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L163-L165",
+          "critical_info_ids": [
+            "info-601"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "over-the-shoulder",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Aaron's first month at Ithaca",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "animated_glowing",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "hoodie_glasses",
+              "expression": "captivated",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Over Aaron's shoulder as Ana leans forward animatedly, hands sketching invisible constellations in the air, pale blue eyes shining.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Don’t you get it, Aaron? We’re looking at all of this the wrong way. The Divine Names. The laws of physics. We’re asking ‘what’ when we should be asking ‘why’. If we really understood divine goodness, we would understand everything, past, present, and future.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L165",
+          "critical_info_ids": [
+            "info-601"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Aaron's first month at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "hoodie_glasses",
+              "expression": "gentle_skeptical",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "fierce_spark",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron raises a cautious finger; Ana snaps her fingers with bright intensity.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "That’s exactly the thing! How do we square our knowledge that God wants as good a universe as possible with the terrible universe we ended up with? Square that circle, and literally everything else falls into place.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I gingerly pointed out that the world was terrible.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L166-L168",
+          "critical_info_ids": [
+            "info-601"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Wide warm dining-room establishing shot across top; three crisp guest vignettes across the middle; doorbell arrival of Zoe + Ithaca question across bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "slightly high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "relaxed",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "bustling",
+              "position": "right"
+            },
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "chatting",
+              "position": "center"
+            },
+            {
+              "id": "char-013",
+              "outfit": "quiet_sweater",
+              "expression": "calm",
+              "position": "center"
+            },
+            {
+              "id": "char-014",
+              "outfit": "neat_blouse",
+              "expression": "smiling_awkwardly",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Warm candle-and-lamp-lit dining room buzzing with conversation. Erica ladles fragrant soup in the kitchen doorway; one chair beside Aaron sits conspicuously empty.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Every Sunday night, Erica hosted a dinner party. Every Sunday night, one guest was tasked with giving a presentation. Now it was Ana’s turn, and of course she was going to talk about the Book of Job.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L169-L170",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "lecturing_hand",
+              "position": "left"
+            },
+            {
+              "id": "char-013",
+              "outfit": "quiet_sweater",
+              "expression": "gentle_listening",
+              "position": "center"
+            },
+            {
+              "id": "char-014",
+              "outfit": "neat_blouse",
+              "expression": "polite_awkward_smile",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Three-beat character portrait across the table: Bill Dodd gesturing professorially; calm, quiet Eli Foss listening patiently; East Asian Ally Hu smiling politely as she chats with Eli.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Bill Dodd—washed-up Berkeley physics grad student, instantly recognizable by “As a physicist, I think…”",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Calm, quiet Eliot “Eli” Foss—rumor had it he was actually religious instead of meta-ironically religious.",
+              "anchor": "bottom-left"
+            },
+            {
+              "text": "Ally Hu, smiling awkwardly in crisp English—her family had fled the Harmonious Jade Dragon Empire.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L171-L173",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-015",
+              "outfit": "tight_pink_yud_tshirt",
+              "expression": "breezy",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "soup_ladle_confused",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron opens the front door for Zoe Farr in her tight pink t-shirt emblazoned with a bold Hebrew letter yud (י); Erica waves a steaming soup ladle at her in genuine bewilderment that anyone would risk missing dinner.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "You’re late.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Zoe Farr arrived in a tight pink t-shirt with a big yud on it. Erica had poured blood and sweat and tears into building our little community, but the secret ingredient had turned out to be soup.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L174-L175",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "curious",
+              "position": "left"
+            },
+            {
+              "id": "char-014",
+              "outfit": "neat_blouse",
+              "expression": "giggling_secretive",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Bill leans toward Ally quizzically while Ally giggles with a finger to her lips; in the foreground, the empty chair beside Aaron waits as the doorbell chimes again.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Bill was asking Ally why the house was called Ithaca; Ally was giggling and saying she was sworn to secrecy.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "DING-DONG",
+              "anchor": "bottom-right"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L176-L177",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Tall doorway panel of winged Pirindiel ducking inside on left, two tight Erica/Pirindiel panels on right, and a luminous wide panel of Ana descending the stairs at the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "full",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "earnest_fidgeting",
+              "position": "center"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "stunned_deadpan",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Tall, luminous Pirindiel ducks awkwardly to squeeze his large folded wings through the ordinary suburban doorframe, solemnly holding out a crusty brown bouquet of completely dead, shriveled flowers.",
+          "dialogue": [
+            {
+              "speaker": "char-005",
+              "type": "speech",
+              "text": "Hello. I am here. I brought you an offering.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L178-L179",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "silent_incredulous",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "defensive_glare",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron shoots Erica an incredulous sideways glare; Erica glares right back with hands on her hips.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I shot Erica a look: You invited a fallen angel to the dinner party? Really? She shot back: Well, he’s part of The Cause, and also, shut up.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L180-L185",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "patient_kind",
+              "position": "left"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "crestfallen",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica accepts the dead twigs gently; Pirindiel's luminous face falls in genuine embarrassment.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "When did you get those flowers?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-005",
+              "type": "speech",
+              "text": "A month ago. The day you invited me. I wanted to make sure that I didn’t forget.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "You do remember that flowers wilt after being dead for too long?",
+              "anchor": "middle-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Fallen angels were always forgetting little things like the tendency of earthly life to decay and die.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L186-L191",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "luminous_poised",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Warm golden lamplight catches Ana's pale blonde hair as she descends the wooden staircase carrying a canvas tote overflowing with slim paperback copies of the Book of Job.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Fellow Singers, the Book of Job.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Ana was the last to arrive, descending the staircase ethereally with a bag of books.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L192-L193",
+          "critical_info_ids": [
+            "info-602"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Two grounded table panels across the top; one sweeping full-bleed cosmic whirlwind splash across the bottom half with tiny Ana booming at its center.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "earnest_captivating",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "enraptured",
+              "position": "right"
+            },
+            {
+              "id": "char-014",
+              "outfit": "neat_blouse",
+              "expression": "sharing_book",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana speaks at the head of the table while Aaron and Ally share one paperback copy, Aaron watching Ana's face more than the page.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "The Book of Job. Totally unique among Biblical manuscripts. This thing is old. And Job is…it’s self-aware. If God is good and all-powerful, how come there’s so much evil in the world? Job is the book where someone actually asks God directly.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "You didn’t always become interested in what Ana was talking about, but it was hard not to become interested in Ana.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L194-L197",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "dramatic_inhale",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tiny, adorable Ana takes a huge theatrical breath, eyes gleaming, lifting her open book.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "But it’s also the greatest disappointment in the history of literature. Job demands an answer, and God appears in the whirlwind, and God just says…well, open your books.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L198-L199",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night (visualized poetry)",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "booming_god_voice",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Full-bleed Monstress cosmic watercolor blooming behind Ana at the dining table: swirling indigo-and-gold storm clouds, glowing Art Deco constellations of Pleiades and Orion, and silver lightning bolts cracking across the ceiling.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "verse",
+              "text": "“Then the Lord answered Job out of the whirlwind, and said: ‘Where wast thou when I laid the foundations of the earth? … when the morning stars sang together, and all the sons of God shouted for joy?’”",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "verse",
+              "text": "“Canst thou bind the sweet influences of Pleiades, or loose the bands of Orion? Canst thou send lightnings, that they may go and say unto thee, Here we are?”",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L200-L202",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "Four balanced ensemble panels showing the table waking up and trading rapid-fire quips.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "akchually_hand",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "fiery_god_impression",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Bill raises a pedantic finger; Ana whips around toward him with mock-divine fire blazing in her pale blue eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "As a physicist, I feel obligated to say that we can send lightnings! All you need is a big van der Graaff generator.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "verse",
+              "text": "“Canst thou draw out Leviathan with a fish-hook? … WILT THOU PLAY WITH HIM AS WITH A BIRD?”",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L203-L205",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-014",
+              "outfit": "neat_blouse",
+              "expression": "amused_flipping_pages",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "shrugging",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ally flips ahead in their shared paperback; Aaron shrugs as everyone stares at him.",
+          "dialogue": [
+            {
+              "speaker": "char-014",
+              "type": "speech",
+              "text": "Sheesh. God is so obsessed with this whole Leviathan thing.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "God is canonically really obsessed with Leviathan. In the Talmud, Rav Yehuda says God spends three hours a day playing with Leviathan. That’s a quarter of God’s time. The Talmud is kind of crazy.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L206-L209",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "confident",
+              "position": "left"
+            },
+            {
+              "id": "char-015",
+              "outfit": "tight_pink_yud_tshirt",
+              "expression": "pointing_at_book",
+              "position": "center"
+            },
+            {
+              "id": "char-013",
+              "outfit": "quiet_sweater",
+              "expression": "dry",
+              "position": "center"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "grinning",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Lively wide pan across the table as Bill, Zoe, Eli, and Erica toss quips back and forth like a volleyball.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "I’ve been to Sea World. We have totally done that.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-015",
+              "type": "speech",
+              "text": "Leviathan is a giant sea dinosaur thing. Like a plesiosaur.",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-013",
+              "type": "speech",
+              "text": "It also says he breathes fire.",
+              "anchor": "bottom-center"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "So if we can find a fire-breathing whale with scales and a neck, and we bring it to Sea World, then we win the Bible?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L210-L215",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "cheerful_sharp",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana drops the booming voice, sets her book down, and leans forward cheerfully.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Now that we can send lightning through the sky, now that we can capture whales and make them do tricks for us, does that mean we have a right to ask God for an explanation? Discuss!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L216",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "Two lively comic panels across top (Erica's mom act + Zoe's doctor joke), wide quiet emotional panel of Ally remembering her flight across the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "hands_on_hips_mock_mom",
+              "position": "left"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "genuinely_puzzled",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica stands tall waving a wooden spoon like an exasperated parent while everyone laughs—except Pirindiel, who furrows his brow in genuine confusion.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Who darkeneth counsel with words without knowledge? Canst thou graduate college? When the dishwasher breaketh, is it thou who repairest it?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-005",
+              "type": "speech",
+              "text": "Do parents really talk that way?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L219-L220",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-015",
+              "outfit": "tight_pink_yud_tshirt",
+              "expression": "eye_roll_grin",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "focused",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Zoe mimics a pompous doctor while Erica snorts; Ana leans in, steering them back to Job's real question.",
+          "dialogue": [
+            {
+              "speaker": "char-015",
+              "type": "speech",
+              "text": "My doctor talks that way: ‘Which one of us went to medical school?’",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "The book of Job makes a hell of a lot of sense if you suppose God is a doctor.",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-015",
+              "type": "speech",
+              "text": "And it would explain why doctors think they’re God!",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Seriously! God knows the answer—why rub in His omnipotence instead of telling Job?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L221-L225",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-014",
+              "outfit": "neat_blouse",
+              "expression": "quiet_haunted",
+              "position": "center"
+            },
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "soft_correcting",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The room dims slightly into cool watercolor shadows around Ally as she looks down at her folded hands; a faint painterly vignette behind her evokes a frightened child hurried onto a ship at night. Everyone falls silent.",
+          "dialogue": [
+            {
+              "speaker": "char-014",
+              "type": "speech",
+              "text": "When we left the Harmonious Jade Dragon Empire, I kept asking my parents, ‘What is happening?’ They got angry and told me I should mind my own beehive.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "Beeswax.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-014",
+              "type": "speech",
+              "text": "But they were trying to protect me. Maybe the real reason God allows evil is something terrible. Maybe He is trying to protect us from knowing something.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Everyone was quiet for a second.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L226-L234",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Four clean panels in a 2x2 grid around the candlelit table, each spotlighting one speaker.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-013",
+              "outfit": "quiet_sweater",
+              "expression": "calm_earnest",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "blunt_dismissive",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Eli speaks softly, hands folded; Erica cuts in bluntly from the kitchen doorway.",
+          "dialogue": [
+            {
+              "speaker": "char-013",
+              "type": "speech",
+              "text": "In the Talmud, Rabbi Akiva says apparent evil is always for a greater good—like being turned away from an inn that bandits raid that night.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "That’s stupid. God could just make there not be bandits.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L235-L237",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "scholarly",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron gestures with both hands like a balance scale.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "In a different part of the Talmud, Rabbi Akiva says even the Heaven-bound righteous have a few sins, punished here on Earth—and the Hell-bound wicked have a few virtues, rewarded here on Earth.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L238",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "sketching_bell_curve",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Bill traces a bell curve in the air with his fork.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "As a physicist, you’d expect a bimodal distribution of suffering. Instead it seems like suffering happens at random regardless of how good a person you are.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L239",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-015",
+              "outfit": "tight_pink_yud_tshirt",
+              "expression": "thoughtful",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Zoe leans her chin on her hand, speaking calmly—setting up Ana's sudden intensity on the page turn.",
+          "dialogue": [
+            {
+              "speaker": "char-015",
+              "type": "speech",
+              "text": "I was raised Catholic. We learned evil is just the absence of good—not an active force called Evil, just the world unrestrained by God pouring infinite Good into it.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L240-L242",
+          "critical_info_ids": [
+            "info-603"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Tight forceful close-up of Ana top-left; haunting wide watercolor of the summit orchestra hall across the middle (jagged crimson-and-indigo dissonance waves, NO Thamiel); intimate quiet two-shot of Aaron and Ana at the bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "slightly low",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "fierce_passionate",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana plants both palms on the table, abandoning her referee role—pale blue eyes burning with sudden, arresting seriousness.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "No! That’s not right. Elie Wiesel said the opposite of love wasn’t hate, it was indifference. I beg to differ. Sadists, Nanking, Hell—Thamiel and his demons. They’re not indifferent. They’re evil. There’s a difference.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L243-L244",
+          "critical_info_ids": [
+            "info-604"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Memory of summit video",
+          "characters": [],
+          "visual_description": "Full-bleed chilling watercolor of a vast cavernous diplomatic hall seen on a glowing screen: a formal orchestra of brass and strings straining at sharp, ugly angles while jagged crimson-and-violet fractured musical staves tear across the air like broken glass. Do NOT show Thamiel.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "voiceover",
+              "text": "I remember seeing a video of the President’s summit with the Devil. In this big hall. First they played the Star-Spangled Banner. Then the band played…the anthem of Hell. All out of tune, fighting each other at weird intervals that tricked the ear and made me want to pull my hair out.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L245-L246",
+          "critical_info_ids": [
+            "info-604"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "solemn_quiet",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "quiet_insight",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Back at the one shared candlelit dinner table seen on pages 7 and 9, with everyone still in their seats. The other guests laugh around Ana and Aaron, and Aaron has a small wry smile. Only Ana is dead serious, her eyes locked on Aaron.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "No. There’s good music. And then there’s total silence. And then there’s that. It’s not silence. It’s the opposite of music.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Unsong.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Yes. Unsong.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L247-L250",
+          "critical_info_ids": [
+            "info-604"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "Four panels: pasta entrance & Pirindiel confusion top-left, Ana's serious question top-right, Bill & Zoe's Aquinas retort bottom-left, Pirindiel's worried blasphemy warning bottom-right.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "triumphant_chef",
+              "position": "left"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "baffled_polite",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica sets down a steaming pot of pasta; Pirindiel blinks in mild alarm and awkwardly drops a forkful of spaghetti into his cup of soup.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Garlic angel hair!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Pirindiel asked where one could find garlic angels, then half-heartedly put pasta in his soup.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L251",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "earnest_probing",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana gestures with her fork, tying the whole debate directly to their Unitarian movement.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Why does God have these Names that work miracles, but not tell us what they are? Why would He create enough magic to make the world a paradise, then place it somewhere it can be kept in a locked vault to enrich the few?",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L252",
+          "critical_info_ids": [
+            "info-604"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "casual_blunt",
+              "position": "left"
+            },
+            {
+              "id": "char-015",
+              "outfit": "tight_pink_yud_tshirt",
+              "expression": "academic",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Bill waves his hand dismissively while a couple of guests snort; Zoe chimes in smoothly.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "We all know the Bible was given by Uriel, not God. Job asks a hard question and gets yelled at. Sounds exactly like Uriel on a bad day.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-015",
+              "type": "speech",
+              "text": "Thomas Aquinas tells us God is not a person, but can be compared to one—like calling the brain a telephone switchboard.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L253-L263",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "shrugging",
+              "position": "left"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "worried_tense",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "warning_smile",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Pirindiel's wings twitch nervously as his eyes widen with genuine worry.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "Well, whatever it is He is, it’s got to be kind of dumb.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-005",
+              "type": "speech",
+              "text": "Oh, oh. You shouldn’t say that. That’s blasphemy.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Be nice, Bill, there are angels here.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L264-L266",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "Tightening panel angles as tempers rise, ending on the chaotic tug-of-war over the Book of Job with Pirindiel rising in the background.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "defiant",
+              "position": "left"
+            },
+            {
+              "id": "char-013",
+              "outfit": "quiet_sweater",
+              "expression": "horrified_serious",
+              "position": "center"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "alarmed",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica leans over the table provocatively; Eli's calm drops away completely; Pirindiel's eyes go wide.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "I hate to go all dualist here, but maybe it’s not quite so one-sided that God can just steamroll over Thamiel without a second thought?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-013",
+              "type": "speech",
+              "text": "Erica. God is one. That’s like saying there are two gods. It’s serious, serious blasphemy.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Maybe if He didn’t want us saying He’s too weak to save everyone, He should get off His cosmic ass and save them.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L267-L270",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "solemn_intense",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "sudden_eureka",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana reads solemnly; Aaron snaps his fingers in sudden literary recognition.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "verse",
+              "text": "“Shall he that contendeth with the Almighty instruct him? Wilt thou condemn me, that thou mayest be righteous?”",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "verse",
+              "text": "Huh! That verse from the Rubaiyat: “O thou, who burns with tears for those who burn / In Hell, whose fires will find thee in thy turn / Hope not the Lord thy God to mercy teach / For who art thou to teach, or He to learn?” — that’s from Job!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L271-L277",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "slightly dutch",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "over_the_top_preaching",
+              "position": "left"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "agitated_glowing",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana stands on her chair declaiming Job at top volume while behind her Pirindiel's wings flare with a faint, ominous golden heat.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "verse",
+              "text": "“Hast thou an arm like God? Cast abroad the rage of thy wrath!”",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-005",
+              "type": "speech",
+              "text": "Is somebody saying there are two gods? Because God is one.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L280-L284",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-014",
+              "outfit": "neat_blouse",
+              "expression": "tugging_firmly",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "tugging_back",
+              "position": "center"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "standing_rigid",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ally snatches the Book of Job; Ana grabs it right back in a fierce tug-of-war. Pirindiel rises stiffly to his full towering height as Erica calls cheerfully from the kitchen.",
+          "dialogue": [
+            {
+              "speaker": "char-014",
+              "type": "speech",
+              "text": "Okay. That’s enough.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-005",
+              "type": "speech",
+              "text": "God is One and His Name is One. This is very important.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "off_panel",
+              "text": "Dessert’s ready!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L285-L287",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "Big explosive full-bleed chaos panel across the top two-thirds (Pirindiel's flaming sword blazing across the dining room while everyone shouts); Thunderclap scroll-wheel flash bottom-left; stunned smoky silence bottom-right.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "ducking_cake_panicked",
+              "position": "left"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "blazing_zeal",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "shouting_gleeful_panic",
+              "position": "right"
+            },
+            {
+              "id": "char-014",
+              "outfit": "neat_blouse",
+              "expression": "holding_book_triumphant",
+              "position": "right"
+            },
+            {
+              "id": "char-010",
+              "outfit": "rumpled_shirt",
+              "expression": "mind_blown_hands_on_head",
+              "position": "center"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "reaching_for_pocket",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Full-bleed Renaissance-farce watercolor explosion: Erica holds a chocolate cake aloft screaming as towering winged Pirindiel vaults forward wielding a blinding golden-orange SWORD OF FIRE; on the right Ally yanks the Book of Job away from Ana; in the center Bill clutches his head in sudden pun-induced agony; in the foreground Aaron calmly reaches into his pocket.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "It’s devil’s food cake! It’s just dessert!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-005",
+              "type": "speech",
+              "text": "NO!",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "HELP! IMMIGRANTS ARE STEALING MY JOB! And NO—there are no just deserts!",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-010",
+              "type": "speech",
+              "text": "WAIT! I just got it! The house is called Ithaca because it’s where theodicy happens. Fuck fuck fuck fuck fuck.",
+              "anchor": "bottom-center"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "FWOOSH!",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L288-L297",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "fed_up",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close-up of Aaron's hand pulling his brass-and-wood kabbalistic scroll wheel from his pocket and snapping it open—releasing a sharp white-gold Art Deco shockwave ring.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I reached into my pocket, pulled out my scroll wheel, and activated the Thunderclap Name.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "KRA-BOOOOM!",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L298",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — Sunday night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "exasperated_commander",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "defeated_relieved",
+              "position": "center"
+            },
+            {
+              "id": "char-005",
+              "outfit": "awkward_wings_tunic",
+              "expression": "sheepish_extinguishing",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Dead quiet, wisps of smoke curling near the ceiling. Pirindiel sheepishly extinguishes his flaming sword; Erica slumps with the cake; everyone freezes.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Thanks, Aaron.",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Everyone sit down! Pirindiel, sword away! No more theodicy! Time for dessert!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L299-L301",
+          "critical_info_ids": [
+            "info-605"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Cozy sunlit common-room opener across top, two brisk ping-pong pun panels in the middle, quiet close-up emotional turn at bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Aaron's third week at Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "tshirt_glasses",
+              "expression": "playful",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "amused_reading",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Cozy afternoon light in Ithaca's cluttered common room. Aaron holds a bottle of Gatorade on one end of the sofa; Ana is curled up on the other end with an open book.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "The Explicit Name is ‘Harold’.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "No. The Explicit Name is ‘Juan’.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I remember the day I asked Ana on a date.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "It was my third week in Ithaca. I’d gone into the common room with some Gatorade, found Ana reading, and somehow we’d gotten onto the Shem haMephorash.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L302-L306",
+          "critical_info_ids": [
+            "info-606"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Third week",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "tshirt_glasses",
+              "expression": "grinning",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "delighted",
+              "position": "right"
+            }
+          ],
+          "visual_description": "They lean toward each other across the couch cushions, trading puns at light speed.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "In the Lord’s Prayer: ‘Our Father in Heaven, Harold be thy name.’ And ‘Hark, the Harold angels sing!’",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "In the Shema: ‘Hear O Israel – the Lord is Juan.’ And the Aleinu ends ‘God is Juan, and His name is Juan.’",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L307-L310",
+          "critical_info_ids": [
+            "info-606"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Third week",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "tshirt_glasses",
+              "expression": "melting_with_affection",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "triumphant_adorable",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana raises a triumphant finger with a bright grin; Aaron's expression softens into total, defenseless adoration.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Christians say Jesus H. Christ. What might the H stand for? Harold!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Who names their kids Jesus? Mexican people! And what kind of names do Mexican people have? Names like Juan! Q period E period D period!",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She actually said Q period E period D period. A wave of affection crashed over me, stronger than any I had ever known.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L311-L313",
+          "critical_info_ids": [
+            "info-606"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Third week",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "tshirt_glasses",
+              "expression": "earnest_vulnerable",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "gentle_sober",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The playful glow cools gently. Aaron leans forward hopeful and exposed; Ana's smile fades into quiet, honest seriousness.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Ana, would you go on a date with me?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Aaron. I’m asexual.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L313-L314",
+          "critical_info_ids": [
+            "info-606"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout_intent": "Four intimate panels on the sofa: quiet negotiation top-left, Ana's clear boundary top-right, book-slam speech bottom-left, softening + habanero leap bottom-right.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Third week",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "tshirt_glasses",
+              "expression": "hurt_pleading",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "dry_gentle",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron fidgets, trying to argue; Ana tries to keep it light before seeing how serious he is.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I asked you for a date, not for sex. I want it to be official!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "I could give you a certificate. I have an uncle who’s a notary public.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Ana, this is serious.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L316-L328",
+          "critical_info_ids": [
+            "info-606"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Third week",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "sincere_direct",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close, warm, completely direct portrait of Ana looking Aaron right in the eyes—kind, steady, zero coyness.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "I’m serious too. I like you. You’re funny and interesting and you know the mystical secrets of Juan. But everything around romance – the flowers, the silly looks, the candlelight dinners. I am not into these things. I’m happy to talk with you, to live with you, even to grab dinner with you. But I don’t want to date.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L329-L331",
+          "critical_info_ids": [
+            "info-606"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Third week",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "tshirt_glasses",
+              "expression": "quiet_holding_tears",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "indignant_passionate",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana snaps her hardcover book shut with a loud THWACK; Aaron sits silently, shrinking back, holding back tears.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "If you’re going to grab dinner, why not call it a date? It’s just a word.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Did you really say ‘just a word’? You call yourself a kabbalist! Words have power! Words are the vestment of divinity, the innermost garments of Juan!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "THWACK!",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L332-L334",
+          "critical_info_ids": [
+            "info-606"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Third week",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "awkward_kind",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "tshirt_glasses",
+              "expression": "leaping_eager",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Seeing Aaron's quiet hurt, Ana softens awkwardly and makes an offer; Aaron rockets off the couch toward the kitchen.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Uh, if it helps, I am totally okay with you writing me flowery love poetry. And…tell you what. Erica’s in the kitchen making curry. If you can eat one of the habanero peppers whole, without drinking water for a whole minute, I’ll give you a kiss.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Really?",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I leapt to my feet, because I was a moron.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L335-L338",
+          "critical_info_ids": [
+            "info-606"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout_intent": "Four dynamic panels: kitchen curry banter top-left, Erica's lightbulb + Ana's sudden 'Yes!' top-right, Ana dashing back with her notebook bottom-left, SCABMOM reveal bottom-right.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — End of Aaron's first month",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "delighted_teasing",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "glum_clutching_throat",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "unbothered_reading",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica stirs simmering curry while holding up an orange habanero pepper; Aaron winces clutching his throat; Ana sits calmly at the table nearby.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "You’re in love with my cousin!",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "She’s not interested.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "And I remember the day Ana and I got married.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "End of my first month at Ithaca. Erica was making curry, teasing me about the habanero, and I admitted my crush on Ana.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L339-L347",
+          "critical_info_ids": [
+            "info-607"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — End of first month",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "lightbulb_grin",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "sudden_eureka",
+              "position": "center"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "total_whiplash",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica snaps her fingers; Ana suddenly shoots out of her chair with eyes wide; Aaron's jaw drops in complete confusion.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Wait! I’ve got it! You should get married.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Wait. Yes! Erica, you’re brilliant!",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "You won’t go on a date with me, but you will marry me?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L348-L352",
+          "critical_info_ids": [
+            "info-607"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — End of first month",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "excited_scholar",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "awestruck",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana slaps a spiral notebook covered in Hebrew letters and sieve equations onto the table; Aaron stares at her in genuine kabbalistic awe.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "What if later additions to the Bible—like Mark 16—metaphorically represent later additions to the secret structure of the universe? I ran them through Rubenstein’s Sieve and freed a Name from a weak klipah!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "You discovered a Name?",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Not more than a dozen kabbalists alive had discovered Names by genius alone.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L353-L357",
+          "critical_info_ids": [
+            "info-607"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — End of first month",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "buzzing",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "deadpan_amused",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "matter_of_fact",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron leans in buzzing with curiosity while Erica and Ana explain it in unison.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Well? What does it do?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "It marries people. Sacred kabbalistic marriage of minds.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "SCABMOM for short. But I haven’t gotten it to work quite right yet.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L358-L366",
+          "critical_info_ids": [
+            "info-607"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "layout_intent": "Wide overhead shot of the candle-and-sand square top; dramatic chanting close-up middle; blinding flare + furious Erica bottom.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-013",
+          "setting_time": "Flashback-within-flashback — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "focused_mystic",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "horrified_at_carpet",
+              "position": "right"
+            }
+          ],
+          "visual_description": "High-angle view of Ana's bedroom: Ana and Erica stand inside a square of four glowing candles bordered by intricate Hebrew letters poured in ten bright colors of sand directly onto the beige carpet.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Love of God, we just had those carpets cleaned!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She’d dragged Erica into her bedroom—four candles in a square, colored sand sprinkled in Hebrew letters around the perimeter.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L368-L369",
+          "critical_info_ids": [
+            "info-607"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "Flashback-within-flashback — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "solemn_chanting",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "stumbling_squinting",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The candle flames weirdly darken to deep indigo as delicate Art Deco filigree curls up from the colored sand; Ana recites smoothly while Erica stumbles through the syllables.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "…to join us at the root, as mountains to the Earth, and rivers to the ocean, and stars to the firmament. And so we invoke the Holy Name, IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "IYAR-NA-AVANTE…uh…SHOK-TEHAN…MI? …ZA…NAONE-KHETH-ULAT! …And we are One. And it is done.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L370-L396",
+          "critical_info_ids": [
+            "info-607"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "Flashback-within-flashback — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "faraway_trance",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "screaming_pointing",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Blinding watercolor burst of red, green, and white light erupting from the Hebrew sand letters; smoke rises from scorched black runes burned straight into the carpet as Erica screams.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET YOU ARE IN SO MUCH TROUBLE.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "SHRIEEEEK—FZZZT!",
+              "anchor": "center"
+            }
+          ],
+          "source_span": "source/chapters/ch010.txt:L397-L398",
+          "critical_info_ids": [
+            "info-607"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "Flashback-within-flashback — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "curious_unbothered",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "punk_casual",
+              "expression": "apoplectic_glare",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Smoke curls between them; Ana blinks curiously while Erica radiates comic fury.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "How do you feel?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "ANGRY. NOTHING ELSE CAN GET THROUGH THE HOT FLAMES OF MY ANGER.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L399-L404",
+          "critical_info_ids": [
+            "info-607"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "layout_intent": "Two brisk kitchen panels across top; wide twilight backyard setup middle; tall intimate candlelit vow panel across bottom leading straight into the page turn.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium three-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — End of first month",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "analytical",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "dry",
+              "position": "center"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "intrigued",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Back in the kitchen. Ana taps her chin; Erica deadpans; Ana objects indignantly on behalf of the patriarchs.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Over the next couple of weeks, we’d get these…intimations from each other. I don’t think we did it right. Maybe the marriage is supposed to be between a man and a woman.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Or at least two people who aren’t cousins.",
+              "anchor": "middle-center"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "No! The Bible is totally in favor of marrying cousins! Jacob married both of his cousins!",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L405-L410",
+          "critical_info_ids": [
+            "info-608"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-016",
+          "setting_time": "Flashback — End of first month",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "eager",
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "apron_punk",
+              "expression": "pointing_wooden_spoon",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana springs toward the stairs; Erica points her wooden spoon firmly toward the back door.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "I’ll get the colored sand!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "YOU DO IT OUTSIDE THIS TIME.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L412-L413",
+          "critical_info_ids": [
+            "info-608"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "slightly high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Dusk outside Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "solemn_hopeful",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "focused_serene",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Full-bleed luminous dusk watercolor of Ithaca's backyard beneath a deep cerulean-indigo California sky with faint glowing cracks overhead. Aaron and Ana face each other inside a glowing square of four flickering candles and shimmering Hebrew sand letters.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Half an hour later, after numerous fits and starts due to the sand blowing away in the wind, we stood amidst the candles and spoke the holy Name IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L414",
+          "critical_info_ids": [
+            "info-608"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Dusk outside Ithaca",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "quiet_radiant",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "quiet_breathless",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Warm candlelight glows on both faces as delicate golden Art Deco kabbalistic light threads gently between them in the twilight air.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "And God is One. And His Name is One. And we are One. And it is done.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "And God is One. And His Name is One. And we are One. And it is done.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L415-L429",
+          "critical_info_ids": [
+            "info-608"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "layout_intent": "Quiet intimate close-up of them staring into each other's eyes top; wide reveal with the ornate Art Deco filigree telepathy frame [Ruth and Bowhead] middle; joyful chaotic comedy closing panel at bottom.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Dusk outside Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "vulnerable_hopeful",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "curious_hushed",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Quiet, luminous close two-shot in warm twilight candlelight. They stare into each other's eyes, the rest of the world hushed.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Wait. Think something at me.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "We stared into each other’s eyes for a moment after that. Looking back, I think I secretly hoped that it would fill her with love for me. What she hoped, if anything, I don’t know.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L430-L431",
+          "critical_info_ids": [
+            "info-608"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Dusk outside Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "innocent_smirk",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "frozen_betrayed_shock",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Between Aaron and Ana floats a radiant, ornate scalloped Art Deco gold-filigree thought frame connected to Aaron's temple by delicate floating thought-bubble dots (NO speech tail). Ana's pale blue eyes widen in instant, horrified comprehension.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[Ruth and Bowhead]",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Holy euphemism the first thing ever in history communicated telepathically and it’s one of your stupid Biblical whale puns, that wasn’t even a good one, I am so done with this.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L432-L434",
+          "critical_info_ids": [
+            "info-608"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback — Dusk outside Ithaca",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_glasses",
+              "expression": "gleeful_grin",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "cardigan_blonde_bun",
+              "expression": "hands_over_ears_laughing_groaning",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Full-bleed warm twilight closing panel: Aaron grins unabashedly as a second ornate scalloped Art Deco filigree thought frame with thought-bubble dots drifts from his head; Ana claps both hands over her ears, groaning and half-laughing amidst the glowing candles.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[Shamu Yisrael, HaShem elokeinu…]",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Aaaagh, stop, why did I give you the ability to communicate with me telepathically? Why? WHY? What’s that thing Erica always says? Oh, right. This was the biggest mistake of my life and I hope I die.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch010.txt:L435-L437",
+          "critical_info_ids": [
+            "info-608"
+          ]
+        }
+      ]
+    }
+  ]
+}

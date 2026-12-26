@@ -1,0 +1,311 @@
+{
+  "chapter": "ch006",
+  "title": "Chapter 5, part 2: Never Seek To Tell Thy Love (III-V)",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 17,
+  "reader_promise": "A Sunday dinner on the Book of Job asks the novel's deepest moral question ('Unsong') before exploding into an angel with a flaming sword—and then Aaron learns both why Ana won't date him and how they ended up telepathically married.",
+  "must_include": [
+    "Ana is the Augustine Distinguished Scholar in Theodicy at Stanford: 'asking why instead of what'",
+    "Sunday dinner guests introduced: Bill Dodd, Eli Foss, Ally Hu, Zoe Farr (tight pink yud t-shirt), and Pirindiel with a bouquet of extremely dead flowers",
+    "Ana presents the Book of Job out of the whirlwind; Leviathan banter (Talmud 3 hours, Sea World, plesiosaur)",
+    "Compressed Job debate: one clear position per guest (Ally's Harmonious Jade Dragon Empire flight, Eli's Rabbi Akiva, Aaron's second Akiva, Bill's distribution/impersonal force, Zoe's absence of good & Aquinas, Erica's dualism)",
+    "The title drop: Ana describes the anthem of Hell from the summit video (show band & hall ONLY—never Thamiel) -> Aaron: 'Unsong' -> Ana: 'Yes. Unsong.'",
+    "Farce climax: garlic angel hair, devil's food cake, Pirindiel's sword of fire, 'IMMIGRANTS ARE STEALING MY JOB!', Bill gets 'Ithaca / theodicy', 'no just deserts', Aaron's Thunderclap Name",
+    "Part IV: 'Harold' vs 'Juan' Shem haMephorash duel -> Aaron asks Ana out -> Ana states plainly she is asexual and not into romance (never coy)",
+    "Words as 'the innermost garments of Juan'; habanero pepper bet for a kiss",
+    "Part V: Ana discovers SCABMOM from New Testament additions; failed bedroom test with Erica that burns Hebrew letters into the carpet",
+    "Outdoor marriage ritual with candles and colored sand: IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT",
+    "Page turn: 'Wait. Think something at me.' -> ornate scalloped Art Deco filigree thought frame: [Ruth and Bowhead] -> [Shamu Yisrael, HaShem elokeinu...]"
+  ],
+  "asset_gaps_before_director_briefs": [
+    {
+      "id": "char-013 (proposed)",
+      "need": "Reference card for Eliot 'Eli' Foss: calm, quiet young man picked up by Erica at an Oakland Unitarian meeting; understated, earnest",
+      "risk": "Multi-page ensemble speaking role across the Sunday dinner"
+    },
+    {
+      "id": "char-014 (proposed)",
+      "need": "Reference card for Ally Hu: East Asian young woman in her 20s, awkward warm smile, family fled Harmonious Jade Dragon Empire",
+      "risk": "Multi-page ensemble speaking role + Book of Job tug-of-war with Ana"
+    },
+    {
+      "id": "char-015 (proposed)",
+      "need": "Reference card for Zoe Farr: young woman wearing a tight pink t-shirt with a big Hebrew letter yud (י) printed on it",
+      "risk": "Multi-page ensemble speaking role across the Sunday dinner"
+    },
+    {
+      "id": "set-017 (proposed)",
+      "need": "Ithaca common room / living room (couches, bookshelves) and backyard/exterior at dusk for the outdoor SCABMOM candle ritual",
+      "risk": "Emotional heart of Parts IV and V"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch010.txt:L162-L168",
+      "story_job": "Open Part III by showing Ana in her intellectual element—passionate, brilliant, and driven by the problem of evil.",
+      "reader_enters_with": "Aaron moved into Ithaca and is completely smitten with Ana.",
+      "reader_leaves_with": "Ana is a celebrated Stanford philosophy grad student in theodicy, determined to square God's goodness with a terrible world.",
+      "beats": [
+        "Ana as Stanford theodicy scholar",
+        "Ana's passionate thesis: 'why' instead of 'what'",
+        "Squaring the circle of evil"
+      ],
+      "tone": "Warm, luminous intellectual passion",
+      "info_density": "Medium: intimate character portrait of Ana's passion before the big ensemble dinner.",
+      "handoff": "Sunday night dinner at Ithaca begins."
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch010.txt:L169-L176",
+      "story_job": "Introduce the Ithaca Sunday dinner guests clearly so every voice is recognizable during the Book of Job debate.",
+      "reader_enters_with": "Ana is about to give a Sunday dinner presentation on the Book of Job.",
+      "reader_leaves_with": "We meet Bill Dodd, Eli Foss, Ally Hu, and Zoe Farr (in her pink yud t-shirt), and learn Erica recruits people with amazing soup.",
+      "beats": [
+        "Sunday night dinner table overview",
+        "Introduce Bill Dodd, Eli Foss, and Ally Hu",
+        "Zoe Farr arrives + Erica's secret weapon is soup",
+        "Bill asks why the house is called Ithaca; doorbell rings again"
+      ],
+      "tone": "Warm, bustling ensemble comedy",
+      "info_density": "Medium-high: clear four-guest cast roll-call with distinct visual silhouettes.",
+      "handoff": "The doorbell rings again—Pirindiel arrives."
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch010.txt:L177-L193",
+      "story_job": "Deliver Pirindiel's heartbreakingly funny dead-flowers entrance, then Ana's luminous descent with the Books of Job.",
+      "reader_enters_with": "The doorbell rang for the final guest.",
+      "reader_leaves_with": "Pirindiel brings month-old dead flowers because fallen angels forget earthly decay; Ana arrives ethereally with Books of Job.",
+      "beats": [
+        "Pirindiel ducks through the doorway with dead flowers",
+        "Silent look between Aaron and Erica",
+        "Erica gently explains wilting; Pirindiel's face falls",
+        "Ana descends the staircase with Books of Job"
+      ],
+      "tone": "Gentle melancholy comedy into quiet radiance",
+      "info_density": "Medium: tender absurd comedy transitioning into luminous focus on Ana.",
+      "handoff": "Ana opens her presentation on the Book of Job."
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch010.txt:L194-L202",
+      "story_job": "Have Ana frame Job as the Bible's great self-aware disappointment, then unleash the awe of God's whirlwind speech.",
+      "reader_enters_with": "Everyone has opened their copies of the Book of Job.",
+      "reader_leaves_with": "Job demands an answer from God about evil, and God replies out of the whirlwind with dazzling cosmic poetry.",
+      "beats": [
+        "Ana explains why Job is unique and self-aware",
+        "Greatest disappointment in literature",
+        "God speaks out of the whirlwind"
+      ],
+      "tone": "Intimate fascination erupting into Biblical grandeur",
+      "info_density": "Medium: quiet scholarly opening exploding into a full-bleed cosmic whirlwind watercolor.",
+      "handoff": "Bill Dodd interrupts with a van der Graaff generator."
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch010.txt:L203-L216",
+      "story_job": "Punctuate the cosmic awe with Bill's physicist interruption and fast, funny Leviathan table banter, then launch the real debate.",
+      "reader_enters_with": "Ana just boomed 'Canst thou send lightnings?'",
+      "reader_leaves_with": "Bill says we CAN send lightning and train whales; Ana asks how smart humanity must be before God owes us an explanation.",
+      "beats": [
+        "Bill interrupts; Ana turns on him with fire in her eyes",
+        "Ally and Aaron on God's Talmudic Leviathan obsession",
+        "Sea World, plesiosaur, fire-breathing, winning the Bible",
+        "Ana drops the God act and opens the debate"
+      ],
+      "tone": "Sparkling nerd comedy",
+      "info_density": "Medium-high: rapid ensemble volley across 4 lively panels.",
+      "handoff": "The guests weigh in on why God wouldn't answer."
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch010.txt:L217-L234",
+      "story_job": "Move from comic impressions (overbearing mother, condescending doctor) to Ally Hu's sudden, quiet, heartbreaking hypothesis.",
+      "reader_enters_with": "Ana opened the floor to discuss why God refused to answer Job.",
+      "reader_leaves_with": "After jokes about parents and doctors, Ally suggests God might be hiding a terrible truth to protect us—just like her parents did when fleeing China.",
+      "beats": [
+        "Erica's overbearing-mother impression; Pirindiel confused",
+        "Zoe's doctor joke and Ana's push",
+        "Ally's quiet memory of fleeing China"
+      ],
+      "tone": "Laughs shifting suddenly into hush",
+      "info_density": "Medium-high: comedic rhythm dropping into sudden emotional stillness.",
+      "handoff": "Eli, Aaron, Bill, and Zoe offer classical theodicies."
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch010.txt:L235-L242",
+      "story_job": "Move briskly around the table so Eli, Aaron, Bill, and Zoe each deliver one crisp classical theodicy, setting up Zoe's 'absence of good' for Ana's explosive rebuttal.",
+      "reader_enters_with": "Ally suggested God hides a terrible truth to protect us.",
+      "reader_leaves_with": "Eli cites Rabbi Akiva's bandits, Aaron cites Earthly balancing, Bill calls suffering random, and Zoe says evil is just the absence of good.",
+      "beats": [
+        "Eli cites Rabbi Akiva & the bandits; Erica counters",
+        "Aaron gives Akiva's second explanation",
+        "Bill models it as a distribution",
+        "Zoe offers the Catholic 'absence of good' view"
+      ],
+      "tone": "Sharp, respectful intellectual sparring",
+      "info_density": "Medium-high: four tight panels, one crisp argument each.",
+      "handoff": "Page turn: Ana rejects indifference and introduces the anthem of Hell — Unsong."
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch010.txt:L243-L250",
+      "story_job": "Deliver the moral centerpiece of the chapter and the novel's title drop: 'Unsong.'",
+      "reader_enters_with": "Zoe argued evil is merely the absence of good.",
+      "reader_leaves_with": "Ana passionately rejects that: real evil—like the dissonant anthem of Hell—is not silence, it is the active opposite of music. Aaron calls it 'Unsong.'",
+      "beats": [
+        "Ana forcefully rejects indifference",
+        "The summit video: the anthem of Hell (hall & orchestra ONLY)",
+        "The opposite of music -> 'Unsong'"
+      ],
+      "tone": "Fierce, chilling moral clarity",
+      "info_density": "Medium: dramatic emotional shift, chilling summit-band visual (NO Thamiel), and a hushed iconic title drop.",
+      "handoff": "Erica breaks the hush with 'Garlic angel hair!'"
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch010.txt:L251-L266",
+      "story_job": "Serve pasta (with a Pirindiel gag), let Ana ask why God hid the Names behind klipot, and let Bill's 'God is kind of dumb' alarm Pirindiel.",
+      "reader_enters_with": "Ana just agreed evil is 'Unsong.'",
+      "reader_leaves_with": "Ana asks why God hid magic in a locked vault; Bill calls God an impersonal, somewhat dumb force—making Pirindiel nervous about blasphemy.",
+      "beats": [
+        "Erica serves garlic angel hair; Pirindiel confused",
+        "Ana connects theodicy to the Names of God",
+        "Bill blames Uriel; Zoe cites Aquinas",
+        "Bill calls God dumb; Pirindiel worries about blasphemy"
+      ],
+      "tone": "Warm domestic comedy tightening back into sharp debate",
+      "info_density": "Medium-high: comedic relief with pasta, sharp theological thesis, then rising angelic tension.",
+      "handoff": "Erica goes full dualist and sparks the fire."
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch010.txt:L267-L286",
+      "story_job": "Ratchet the dinner party from heated dualism and Ana's escalating Job recitations into an absurd tug-of-war while Pirindiel begins to lose it.",
+      "reader_enters_with": "Pirindiel is already nervous about blasphemy.",
+      "reader_leaves_with": "Erica suggests God and the Devil are evenly matched, Eli cries blasphemy, Ana chants Job louder and louder, Ally grabs the book, and Pirindiel fixes on 'two gods'.",
+      "beats": [
+        "Erica goes dualist; Eli and Pirindiel recoil",
+        "Ana recites Job; Aaron connects Nixon's Rubaiyat verse",
+        "Ana keeps booming Job; Pirindiel bristles",
+        "Ally and Ana tug-of-war over Job as Erica calls dessert"
+      ],
+      "tone": "Accelerating theological screwball farce",
+      "info_density": "Medium-high: escalating chaos across four kinetic panels.",
+      "handoff": "Page turn: 'It's devil's food cake!' — and Pirindiel draws a sword of fire."
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch010.txt:L288-L301",
+      "story_job": "Unleash the glorious peak-farce climax—flaming sword, three overlapping puns, and Aaron's Thunderclap Name shutting it all down.",
+      "reader_enters_with": "Pirindiel is agitated and Erica is bringing out dessert.",
+      "reader_leaves_with": "Erica serves devil's food cake, Pirindiel draws a sword of fire, everyone yells overlapping puns ('stealing my Job', 'Ithaca/theodicy', 'no just deserts'), and Aaron stops them with the Thunderclap Name.",
+      "beats": [
+        "Total dining-room pandemonium: flaming sword + three overlapping puns",
+        "Aaron activates the Thunderclap Name on his scroll wheel",
+        "Instant silence; time for dessert"
+      ],
+      "tone": "Glorious slapstick pandemonium into instant silence",
+      "info_density": "High kinetic comedy: one explosive full-bleed mayhem panel, then the Thunderclap boom and deadpan silence.",
+      "handoff": "Part IV: Aaron asks Ana on a date."
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch010.txt:L302-L315",
+      "story_job": "Open Part IV with the hilarious 'Harold vs. Juan' pun duel, then drop the emotional turn when Aaron asks Ana out and she tells him she's asexual.",
+      "reader_enters_with": "Aaron is falling harder and harder for Ana.",
+      "reader_leaves_with": "After a joyous 'Harold vs. Juan' wordplay duel, Aaron blurts out asking her on a date, and Ana's face falls: 'Aaron. I'm asexual.'",
+      "beats": [
+        "Common room setup: Harold vs. Juan begins",
+        "Lord's Prayer vs Shema",
+        "Jesus H. Christ vs Q period E period D period",
+        "Aaron asks her out; Ana's face falls"
+      ],
+      "tone": "Warm, giddy affection turning suddenly quiet and raw",
+      "info_density": "Medium: playful couch banter turning suddenly vulnerable.",
+      "handoff": "Aaron and Ana have an honest talk about romance, words, and a habanero pepper."
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch010.txt:L316-L338",
+      "story_job": "Play Ana's refusal honestly and respectfully, land her passionate 'words are the innermost garments of Juan' speech, and end on the habanero bet.",
+      "reader_enters_with": "Ana just told Aaron she is asexual.",
+      "reader_leaves_with": "Ana genuinely likes Aaron, clearly does not want romance, fiercely defends the power of words, and offers a kiss if he eats a whole habanero.",
+      "beats": [
+        "Not fair / notary public",
+        "Ana states plainly what she wants",
+        "Ana slams her book: 'innermost garments of Juan!'",
+        "Ana softens with the habanero offer; Aaron leaps up"
+      ],
+      "tone": "Tender, honest, bittersweet, then warmly funny",
+      "info_density": "Medium: tender, unhurried emotional honesty ending on a goofy comedic leap.",
+      "handoff": "Part V: The day Aaron and Ana got married."
+    },
+    {
+      "page": 14,
+      "source_span": "source/chapters/ch010.txt:L339-L366",
+      "story_job": "Open Part V with Erica suggesting Aaron and Ana get married—and Ana dashing upstairs to reveal she discovered a kabbalistic marriage Name: SCABMOM.",
+      "reader_enters_with": "Ana wouldn't go on a date with Aaron, and he ate a whole habanero for a kiss.",
+      "reader_leaves_with": "Ana discovered a Name (SCABMOM — Sacred Kabbalistic Marriage of Minds) hidden in New Testament additions.",
+      "beats": [
+        "Kitchen curry banter; Aaron admits his crush",
+        "Erica suggests marriage; Ana agrees instantly",
+        "Ana returns with her notebook: she discovered a Name!",
+        "Introduce SCABMOM"
+      ],
+      "tone": "Zippy, bewildered, then buzzing with discovery",
+      "info_density": "Medium-high: playful kitchen comedy turning into genuine kabbalistic excitement.",
+      "handoff": "Ana tells Aaron how she tested SCABMOM on Erica."
+    },
+    {
+      "page": 15,
+      "source_span": "source/chapters/ch010.txt:L367-L404",
+      "story_job": "Stage the hilarious failed bedroom test of SCABMOM on Erica—explaining the burned Hebrew letters on Ana's carpet from ch004.",
+      "reader_enters_with": "Ana hasn't gotten SCABMOM to work quite right yet.",
+      "reader_leaves_with": "Ana tested the candle-and-colored-sand ritual on Erica in her bedroom, burning Hebrew letters straight into the carpet.",
+      "beats": [
+        "Four candles and colored Hebrew sand on Ana's bedroom carpet",
+        "Invoking SCABMOM as the candles darken",
+        "Sand flares red, green, white; carpet scorches",
+        "How do you feel? ANGRY."
+      ],
+      "tone": "Solemn occult beauty exploding into roommate rage",
+      "info_density": "Medium: atmospheric candlelit ritual bursting into slapstick carpet-burning comedy.",
+      "handoff": "Ana explains why she thinks it needs a man and a woman—and Erica orders them outside."
+    },
+    {
+      "page": 16,
+      "source_span": "source/chapters/ch010.txt:L405-L429",
+      "story_job": "Explain the weak link with Erica, get Erica's 'YOU DO IT OUTSIDE THIS TIME', and build quiet, breathless beauty as Aaron and Ana perform the marriage ritual outdoors at dusk.",
+      "reader_enters_with": "SCABMOM scorched the carpet and barely worked on Erica.",
+      "reader_leaves_with": "Ana thinks it needs two non-cousins / a man and a woman; outside Ithaca at dusk, Aaron and Ana complete the ritual together.",
+      "beats": [
+        "Weak intimations; cousins debate",
+        "Erica orders them outside",
+        "Twilight backyard ritual with candles and colored sand",
+        "The closing marriage vows"
+      ],
+      "tone": "Playful, then quietly sacred and breathless",
+      "info_density": "Low-medium: quick kitchen comedy shifting into a hush of twilight candles and sand.",
+      "handoff": "Page turn: 'Wait. Think something at me.' -> [Ruth and Bowhead]."
+    },
+    {
+      "page": 17,
+      "source_span": "source/chapters/ch010.txt:L430-L437",
+      "story_job": "Pay off the entire two-chapter flashback with tender stillness followed by the first telepathic transmission in history: [Ruth and Bowhead].",
+      "reader_enters_with": "Aaron and Ana just completed the SCABMOM marriage ritual.",
+      "reader_leaves_with": "The ritual worked—linking their minds telepathically—and Aaron immediately ruins the sacred moment with two Biblical whale puns.",
+      "beats": [
+        "Breathless stillness; 'Think something at me.'",
+        "The first telepathic transmission in history: [Ruth and Bowhead]",
+        "Second pun and closing callback to Erica"
+      ],
+      "tone": "Breathless tenderness breaking into pure romantic-comedy joy",
+      "info_density": "Low: let the tender quiet breathe, then land the ornate Art Deco telepathy frame with maximum comedic joy.",
+      "handoff": "End of Chapter 5 flashback; ch007 returns to the night of May 10–11, 2017."
+    }
+  ]
+}
