@@ -23,7 +23,7 @@
   #stage { grid-row: 3; width: 100%; height: 100%; min-height: 0; display: block; cursor: grab; touch-action: none; user-select: none; }
   #stage.panning { cursor: grabbing; }
   #stage text { white-space: pre; text-rendering: geometricPrecision; }
-  #stage .handle { cursor: move; }
+  #stage .handle, #stage .movable { cursor: move; }
   aside { grid-row: 3; overflow-y: auto; padding: 14px; background: var(--bar); border-left: 1px solid var(--line); }
   h2 { font-size: 14px; margin: 0 0 6px; }
   section { margin-bottom: 20px; }
@@ -37,6 +37,10 @@
   #messages li { padding: 6px 9px; margin-bottom: 5px; border-left: 4px solid #7a828e; background: #2d3138; overflow-wrap: anywhere; }
   #messages li.error { border-color: #ff6b6b; background: #46282a; }
   #messages li.good { border-color: #4cc38a; }
+  #checkpoints { list-style: none; margin: 8px 0 0; padding: 0; }
+  #checkpoints li { display: flex; gap: 6px; margin-bottom: 5px; }
+  #checkpoints button:first-child { flex: 1; display: flex; justify-content: space-between; gap: 8px; text-align: left; }
+  #checkpoints .now { border-color: #4cc38a; }
   dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; color: var(--dim); }
   dd { margin: 0; }
   dialog { color: inherit; background: var(--bar); border: 1px solid #5a616c; border-radius: 8px; padding: 20px; }
@@ -73,14 +77,23 @@
     <p id="hint" class="dim"></p>
     <div id="controls">
       <p id="length"></p>
+      <p>Drag the bubble itself to move it.</p>
       <p><span class="key" style="border-color: var(--tip); border-radius: 50%"></span>Tip: drag it to the speaker</p>
       <div id="shaping">
-        <p><span class="key" style="border-color: var(--base)"></span>Base: drag it around the balloon</p>
+        <p><span class="key" style="border-color: var(--base)"></span>Base: drag it around the edge</p>
         <p><span class="key" style="border-color: var(--bend); transform: rotate(45deg)"></span>Bend: drag it sideways</p>
-        <div class="row"><label for="bend">Bend</label><input id="bend" type="range" min="-1" max="1" step="0.01"><output id="amount"></output></div>
-        <div class="row"><button id="autobase">Automatic base</button><button id="autobend">Default bend</button></div>
+        <div class="row"><label for="bend">Bend</label><input id="bend" type="range" min="-1" max="1" step="0.01" list="zero"><output id="amount"></output></div>
+        <datalist id="zero"><option value="0"></option></datalist>
+        <div class="row"><label for="width">Width</label><input id="width" type="range" min="6" max="400" step="1"><output id="wide"></output></div>
+        <div class="row"><button id="straight" class="main" title="S">Straight tail</button><button id="autobend">Default bend</button></div>
+        <div class="row"><button id="autobase">Automatic base</button><button id="autowidth">Default width</button></div>
       </div>
     </div>
+  </section>
+  <section>
+    <h2>Checkpoints</h2>
+    <button id="checkpoint" title="C">Add checkpoint</button>
+    <ul id="checkpoints"></ul>
   </section>
   <section>
     <h2>Preview</h2>
@@ -96,8 +109,12 @@
     <h2>Keys</h2>
     <dl>
       <dt>Wheel</dt><dd>zoom</dd>
-      <dt>Drag page</dt><dd>move around</dd>
-      <dt>Arrows</dt><dd>nudge the last handle (Shift: ×10)</dd>
+      <dt>Drag bubble</dt><dd>move it (its tip stays put)</dd>
+      <dt>Drag page</dt><dd>move around (or use the middle button anywhere)</dd>
+      <dt>Arrows</dt><dd>nudge the last bubble or handle (Shift: ×10)</dd>
+      <dt>S</dt><dd>straight tail</dd>
+      <dt>C</dt><dd>add checkpoint</dd>
+      <dt>Alt</dt><dd>hold while bending, to stop it snapping straight</dd>
       <dt>Esc</dt><dd>cancel a drag</dd>
       <dt>Page Up/Down</dt><dd>change page</dd>
     </dl>
@@ -113,9 +130,9 @@
 // The shapes that letter_page.py draws. Every function here has the name of the Python one it copies, in camel
 // case, and tests/test_lettering_editor.py checks that the two agree. Nothing here may touch the page.
 //
-// An item is {at, radii, box, tail, tail_from, bend}. radii and box are measured by the server.
+// An item is {at, radii, box, tail, tail_from, tail_width, bend}. radii and box are measured by the server.
 const Geometry = (() => {
-  const TAIL_DEPTH = 14, ROUND = 2.7, DEFAULT_BEND = 0.18;
+  const TAIL_DEPTH = 14, ROUND = 2.7, SPEECH_BEND = 0.18;
   const add = (p, q, scale = 1) => [p[0] + q[0] * scale, p[1] + q[1] * scale];
   const minus = (p, q) => add(p, q, -1);
   const dot = (p, q) => p[0] * q[0] + p[1] * q[1];
@@ -126,7 +143,12 @@ const Geometry = (() => {
   /** How far the rim is from the centre, as a multiple of the offset. */
   const reach = (offset, [a, b]) => (Math.abs(offset[0] / a) ** ROUND + Math.abs(offset[1] / b) ** ROUND) ** (-1 / ROUND);
 
+  /** The point on the edge of a balloon or plaque that faces another point. */
   const rimPoint = (item, toward) => {
+    if (!item.radii) {
+      const [x0, y0, x1, y1] = item.box, centre = middle([x0, y0], [x1, y1]), away = minus(toward, centre);
+      return add(centre, away, Math.min((x1 - x0) / 2 / Math.abs(away[0]), (y1 - y0) / 2 / Math.abs(away[1])));
+    }
     const offset = minus(toward, item.at);
     return add(item.at, offset, reach(offset, item.radii));
   };
@@ -146,19 +168,55 @@ const Geometry = (() => {
     return add(at, offset, Math.min(distance, distance * reach(offset, radii) - TAIL_DEPTH) / distance);
   };
 
-  /** The lines that a balloon's tail is built on. */
+  const bendOf = item => item.bend ?? (item.radii ? SPEECH_BEND : 0);
+
+  /** The box that a plaque's tail joins, inside its gold line. */
+  const insetBox = ({box}) => box.map((v, i) => i < 2 ? v + 5 : v - 5);
+
+  /** The length of a balloon's outline up to each of its points, and all the way round. */
+  const outlineLengths = ring => ring.reduce((sums, p, i) => [...sums, sums[i] + length(minus(ring[(i + 1) % ring.length], p))], [0]);
+
+  /** The two points on a balloon's outline that are this far apart, with the root midway between them. */
+  const tailOpening = (item, root, width) => {
+    const ring = balloonOutline(item), along = outlines.get(item.radii.join()) ?? outlineLengths(ring), total = along.at(-1);
+    outlines.set(item.radii.join(), along);
+    const [x, y] = minus(root, item.at).map((v, k) => v / item.radii[k]).map(v => Math.sign(v) * Math.abs(v) ** (ROUND / 2));
+    const turn = (Math.atan2(y, x) + 2 * Math.PI) % (2 * Math.PI), before = Math.min(Math.floor(turn / (2 * Math.PI) * ring.length), ring.length - 1);
+    const start = along[before] + length(minus(root, ring[before]));
+    const at = place => {
+      const wrapped = (place % total + total) % total;
+      let low = 0, high = ring.length;
+      while (high - low > 1) { const mid = (low + high) >> 1; if (along[mid] <= wrapped) low = mid; else high = mid; }
+      return add(ring[low], minus(ring[high % ring.length], ring[low]), (wrapped - along[low]) / (along[high] - along[low]));
+    };
+    let low = 0, high = total / 4;
+    for (let i = 0; i < 40; i++) {
+      const mid = (low + high) / 2;
+      if (length(minus(at(start + mid), at(start - mid))) < width) low = mid; else high = mid;
+    }
+    return [at(start + low), at(start - low)];
+  };
+  const outlines = new Map();
+
+  /** The lines that a tail is built on. "exact" means that left and right are on the outline itself. */
   const tailFrame = item => {
+    if (!item.radii) return plaqueFrame(item, insetBox(item));
     const root = rimPoint(item, item.tail_from ?? item.tail);
     const stem = minus(item.tail, root), size = length(stem);
     const side = [-stem[1] / size, stem[0] / size];
-    const half = Math.min(19, 0.45 * Math.min(...item.radii));
-    const control = add(middle(root, item.tail), side, (item.bend ?? DEFAULT_BEND) * size);
-    const [left, right] = [1, -1].map(way => insideBalloon(add(root, side, half * way), item));
-    return {root, size, side, half, control, left, right};
+    const exact = item.tail_width != null || bendOf(item) === 0, usual = Math.min(19, 0.45 * Math.min(...item.radii));
+    const control = add(middle(root, item.tail), side, bendOf(item) * size);
+    const [left, right] = exact ? tailOpening(item, root, item.tail_width ?? 2 * usual) : [1, -1].map(way => insideBalloon(add(root, side, usual * way), item));
+    const half = exact ? length(minus(left, right)) / 2 : usual;
+    return {root, exact, size, side, half, control, left, right};
   };
 
   const balloonTail = item => {
-    const {side, half, control, left, right} = tailFrame(item);
+    const {root, exact, side, half, control, left, right} = tailFrame(item);
+    if (exact) {
+      const [first, second] = [left, right].map(end => curve(end, add(control, minus(end, root), 0.5), item.tail));
+      return [insideBalloon(left, item), ...first, ...second.reverse(), insideBalloon(right, item)];
+    }
     return [...curve(left, add(control, side, half * 0.45), item.tail), ...curve(right, add(control, side, -half * 0.45), item.tail).reverse()];
   };
 
@@ -168,15 +226,33 @@ const Geometry = (() => {
     return add(add(add([0, 0], middle(left, right), 0.25), control, 0.5), item.tail, 0.25);
   };
 
-  const plaqueTail = ({tail: [tx, ty]}, [x0, y0, x1, y1]) => {
-    if (y0 <= ty && ty <= y1) {
-      const x = tx < x0 ? x0 + 3 : x1 - 3;
-      const y = y1 - y0 > 120 ? clamp(ty, y0 + 60, y1 - 60) : (y0 + y1) / 2;
-      return [[x, y - 20], [x, y + 20], [tx, ty]];
+  const plaqueFrame = (item, [x0, y0, x1, y1]) => {
+    const [tx, ty] = item.tail, [mx, my] = middle([x0, y0], [x1, y1]);
+    let upright, before, along;
+    if (item.tail_from) {
+      const [dx, dy] = minus(item.tail_from, [mx, my]);
+      upright = Math.abs(dx) * (y1 - y0) > Math.abs(dy) * (x1 - x0);
+      before = (upright ? dx : dy) < 0;
+      along = upright ? my + dy * ((x1 - x0) / 2 / Math.abs(dx)) : mx + dx * ((y1 - y0) / 2 / Math.max(Math.abs(dy), 1e-9));
+    } else {
+      upright = y0 <= ty && ty <= y1;
+      before = upright ? tx < x0 : ty < y0;
+      along = !upright ? clamp(tx - 0.35 * (tx - mx), x0 + 46, x1 - 46) : y1 - y0 > 120 ? clamp(ty, y0 + 60, y1 - 60) : my;
     }
-    const y = ty < y0 ? y0 + 3 : y1 - 3;
-    const x = clamp(tx - 0.35 * (tx - (x0 + x1) / 2), x0 + 46, x1 - 46);
-    return [[x - 22, y], [x + 22, y], [tx, ty]];
+    const [low, high] = upright ? [y0 + 10, y1 - 10] : [x0 + 10, x1 - 10];  // clear of the corners
+    const half = Math.min(item.tail_width != null ? item.tail_width / 2 : upright ? 20 : 22, (high - low) / 2);
+    along = clamp(along, low + half, high - half);
+    const root = upright ? [before ? x0 + 3 : x1 - 3, along] : [along, before ? y0 + 3 : y1 - 3];
+    const way = upright ? [0, 1] : [1, 0], stem = minus(item.tail, root), size = length(stem);
+    const side = [-stem[1] / size, stem[0] / size];
+    const control = add(middle(root, item.tail), side, bendOf(item) * size);
+    return {root, way, size, side, half, control, left: add(root, way, -half), right: add(root, way, half)};
+  };
+
+  const plaqueTail = (item, box) => {
+    const {way, half, control, left, right} = plaqueFrame(item, box);
+    if (bendOf(item) === 0) return [left, item.tail, right];
+    return [...curve(left, add(control, way, -half * 0.45), item.tail), ...curve(right, add(control, way, half * 0.45), item.tail).reverse()];
   };
 
   /** The dots that lead from a telepathy frame, as [centre, radius]. */
@@ -189,7 +265,7 @@ const Geometry = (() => {
   /** How long problems() says the tail is. */
   const tailLength = ({tail, box: [x0, y0, x1, y1]}) => length(minus(tail, [clamp(tail[0], x0, x1), clamp(tail[1], y0, y1)]));
 
-  return {add, minus, dot, length, clamp, rimPoint, balloonOutline, tailFrame, balloonTail, tailMiddle, plaqueTail, thoughtDots, tailLength};
+  return {add, minus, dot, length, clamp, rimPoint, balloonOutline, tailFrame, balloonTail, tailMiddle, insetBox, plaqueTail, bendOf, thoughtDots, tailLength};
 })();
 </script>
 
@@ -205,7 +281,8 @@ const G = Geometry;
 //
 // To make another field editable, add it to EDITABLE here and in editor.py. Then change it with edit().
 
-const EDITABLE = ["tail", "tail_from", "bend"];
+const EDITABLE = ["at", "tail", "tail_from", "tail_width", "bend"];
+const SNAP = 0.1;  // bends smaller than this become straight, unless the user holds Alt
 const MERGE_TIME = 800;  // nudges closer together than this, in ms, are undone together
 
 const state = {
@@ -214,6 +291,7 @@ const state = {
   version: null,      // the version of the file that was loaded or saved last
   saved: null,        // the snapshot that is in the file
   history: [], place: 0,
+  checkpoints: [],    // for this page, with the original first
   draft: null,        // the snapshot during a drag
   selected: null, handle: "tip",
   preview: null,      // {snapshot, picture, messages}
@@ -259,10 +337,101 @@ function travel(steps) {
   draw();
 }
 
+// ---- Checkpoints ----
+//
+// A checkpoint keeps the editable fields of every item. The first one is the page as it was before any edits here.
+// They are kept in this browser, so they outlast saving and closing the editor. If another program changes the
+// file, its version becomes the new original, and the old original is kept as an ordinary checkpoint.
+
+const storeName = name => `lettering checkpoints: ${name}`;
+const editableOf = raw => EDITABLE.map(field => raw[field] ?? null);
+const restOf = raw => JSON.stringify(Object.entries(raw).filter(([key]) => !EDITABLE.includes(key)));
+const checkpointOf = (name, snapshot) => ({name, time: Date.now(), items: snapshot.map(raw => ({rest: restOf(raw), fields: editableOf(raw)}))});
+const agrees = (checkpoint, snapshot) => same(checkpoint.items, checkpointOf("", snapshot).items);
+const clock = time => new Date(time).toLocaleString([], {month: "short", day: "numeric", hour: "2-digit", minute: "2-digit"});
+
+function keepCheckpoints() {
+  try {
+    localStorage.setItem(storeName(state.name), JSON.stringify({version: state.version, checkpoints: state.checkpoints}));
+  } catch {
+    complain("The browser couldn't store the checkpoints, so they will be lost when you leave this page.");
+  }
+}
+
+function loadCheckpoints() {
+  let kept = null;
+  try { kept = JSON.parse(localStorage.getItem(storeName(state.name))); } catch { /* start again */ }
+  const original = checkpointOf("Original", state.doc.raw);
+  if (!Array.isArray(kept?.checkpoints) || !kept.checkpoints.length) {
+    state.checkpoints = [original];
+  } else if (kept.version === state.version) {
+    state.checkpoints = kept.checkpoints;
+  } else {
+    const [old, ...others] = kept.checkpoints;
+    const replaced = same(old.items, original.items) ? [] : [{...old, name: "Older original"}];
+    state.checkpoints = [original, ...replaced, ...others];
+  }
+  keepCheckpoints();
+}
+
+function addCheckpoint() {
+  if (!state.doc || state.draft) return;
+  const last = Math.max(0, ...state.checkpoints.map(c => Number(/^Checkpoint (\d+)$/.exec(c.name)?.[1] ?? 0)));
+  state.checkpoints = [...state.checkpoints, checkpointOf(`Checkpoint ${last + 1}`, current())];
+  keepCheckpoints();
+  draw();
+}
+
+/** Go back to a checkpoint. This is an ordinary edit, so it can be undone. */
+function restore(checkpoint) {
+  if (!state.doc || state.draft) return;
+  let skipped = Math.max(0, checkpoint.items.length - current().length);
+  const snapshot = current().map((raw, i) => {
+    const kept = checkpoint.items[i];
+    if (kept?.rest !== restOf(raw)) { skipped++; return raw; }
+    if (same(kept.fields, editableOf(raw))) return raw;
+    const fields = Object.fromEntries(EDITABLE.map((field, k) => [field, kept.fields[k] ?? undefined]));
+    return Object.fromEntries(Object.entries({...raw, ...fields}).filter(([, value]) => value !== undefined));
+  });
+  commit(snapshot);
+  if (skipped) complain(`${skipped} item${skipped > 1 ? "s have" : " has"} been rewritten, added or removed since this checkpoint, and couldn't be restored.`);
+}
+
+function drawCheckpoints() {
+  $("checkpoint").disabled = !state.doc;
+  $("checkpoints").replaceChildren(...(state.doc ? state.checkpoints : []).map((checkpoint, i) => {
+    const row = document.createElement("li"), back = document.createElement("button"), time = document.createElement("span");
+    const now = agrees(checkpoint, current());
+    time.className = "dim";
+    time.textContent = now ? "✓ now" : clock(checkpoint.time);
+    back.append(checkpoint.name, time);
+    back.title = `Return to this checkpoint, from ${clock(checkpoint.time)}`;
+    back.classList.toggle("now", now);
+    back.onclick = () => restore(checkpoint);
+    row.append(back);
+    if (i > 0) {
+      const remove = document.createElement("button");
+      remove.textContent = "×";
+      remove.title = `Delete ${checkpoint.name}`;
+      remove.setAttribute("aria-label", remove.title);
+      remove.onclick = () => { state.checkpoints = state.checkpoints.filter(c => c !== checkpoint); keepCheckpoints(); draw(); };
+      row.append(remove);
+    }
+    return row;
+  }));
+}
+
 // ---- Items and their tails ----
 
+/** What the server measured for an item, moved along with it. */
+function measured(index, raw = current()[index]) {
+  const info = state.doc.items[index], [dx, dy] = G.minus(raw.at, state.doc.raw[index].at);
+  if (!dx && !dy) return info;
+  return {...info, box: info.box.map((v, i) => v + (i % 2 ? dy : dx)), words: info.words.map(w => ({...w, x: w.x + dx, y: w.y + dy}))};
+}
+
 /** Everything Geometry needs to know about an item. */
-const geometry = (index, raw = current()[index]) => ({...raw, radii: state.doc.items[index].radii, box: state.doc.items[index].box});
+const geometry = (index, raw = current()[index]) => ({...raw, radii: state.doc.items[index].radii, box: measured(index, raw).box});
 
 /** What sort of tail an item draws, or null. letter_page.py ignores "tail" on every other kind of item. */
 function tailKind(index) {
@@ -271,36 +440,46 @@ function tailKind(index) {
   return {balloon: "balloon", plaque: "plaque", picture: raw.frame ? "dots" : null}[shape] ?? null;
 }
 
+const SHAPED = ["balloon", "plaque"];  // the kinds with a base, a width and a bend
+
 /** A tail whose tip is exactly on its base, or on the centre, can't be drawn. */
 function usable(index, fields) {
-  if (tailKind(index) !== "balloon") return true;
-  return G.balloonTail(geometry(index, withFields(index, fields)[index])).every(p => p.every(Number.isFinite));
+  if (!SHAPED.includes(tailKind(index))) return true;
+  const {left, right, control} = G.tailFrame(geometry(index, withFields(index, fields)[index]));
+  return [left, right, control].every(p => p.every(Number.isFinite));
 }
 
 const whole = p => p.map(Math.round);
 const hundredths = value => Math.round(value * 100) / 100;
-const bendOf = item => item.bend ?? state.doc.defaultBend;
+const bendOf = item => item.bend ?? state.doc.usualBend[item.voice];
 
 // Each handle says where it is, and which fields change when it is dragged from start to point or nudged.
-// Later ones, such as for "at", belong here too.
 const HANDLES = {
+  // The bubble itself, which isn't drawn as a handle. Its base moves with it, and its tip stays on the speaker.
+  body: {
+    kinds: [],
+    drag: (item, point, start) => moveBy(item, G.minus(point, start)),
+    nudge: (item, step) => moveBy(item, step),
+  },
   bend: {
-    kinds: ["balloon"], colour: "var(--bend)",
+    kinds: SHAPED, colour: "var(--bend)",
     where: item => G.tailMiddle(item),
-    drag: (item, point, start) => {
+    drag: (item, point, start, free) => {
       const {side, size} = G.tailFrame(item);
-      return {bend: hundredths(G.clamp(bendOf(item) + 2 * G.dot(G.minus(point, start), side) / size, -1, 1))};
+      const bend = hundredths(G.clamp(bendOf(item) + 2 * G.dot(G.minus(point, start), side) / size, -1, 1));
+      return {bend: free ? bend : snap(bend)};
     },
     nudge: (item, [x, y]) => ({bend: hundredths(G.clamp(bendOf(item) + (x - y) / 100, -1, 1))}),
   },
   base: {
-    kinds: ["balloon"], colour: "var(--base)",
+    kinds: SHAPED, colour: "var(--base)",
     where: item => G.tailFrame(item).root,
-    drag: (item, point) => same(whole(point), whole(item.at)) ? {} : {tail_from: whole(G.rimPoint(item, point))},
+    // Setting the width too keeps it the same all the way round.
+    drag: (item, point) => same(whole(point), whole(item.at)) ? {} : {tail_from: whole(G.rimPoint(item, point)), ...keepWidth(item)},
     nudge: (item, [x, y]) => {
-      const [dx, dy] = G.minus(G.tailFrame(item).root, item.at), turn = 4 * (x + y) / G.length([dx, dy]);
+      const [dx, dy] = G.minus(item.tail_from ?? G.tailFrame(item).root, item.at), turn = 4 * (x + y) / G.length([dx, dy]);
       const turned = [dx * Math.cos(turn) - dy * Math.sin(turn), dx * Math.sin(turn) + dy * Math.cos(turn)];
-      return {tail_from: whole(G.rimPoint(item, G.add(item.at, turned)))};
+      return {tail_from: whole(G.rimPoint(item, G.add(item.at, turned))), ...keepWidth(item)};
     },
   },
   tip: {
@@ -310,6 +489,19 @@ const HANDLES = {
     nudge: (item, step) => ({tail: onPage(G.add(item.tail, step))}),
   },
 };
+const keepWidth = item => ({tail_width: item.tail_width ?? Math.round(2 * G.tailFrame(item).half)});
+
+/** The widest opening worth offering: most of the longer side. */
+const widestTail = ({box: [x0, y0, x1, y1]}) => Math.round(G.clamp(0.8 * Math.max(x1 - x0, y1 - y0), 60, 400));
+
+const snap = bend => Math.abs(bend) < SNAP ? 0 : bend;
+
+function moveBy(item, step) {
+  if (item.cover) return {};  // its box has to stay over the old one
+  const [x0, y0, x1, y1] = item.box, {width, height} = state.doc;
+  const by = whole([G.clamp(step[0], Math.min(0, -x0), Math.max(0, width - x1)), G.clamp(step[1], Math.min(0, -y0), Math.max(0, height - y1))]);
+  return {at: G.add(item.at, by), ...(item.tail_from && {tail_from: G.add(item.tail_from, by)})};
+}
 const onPage = ([x, y]) => whole([G.clamp(x, 0, state.doc.width), G.clamp(y, 0, state.doc.height)]);
 
 // ---- Drawing ----
@@ -340,11 +532,10 @@ const SHAPES = {
   },
   box: (item, info, {ink}) => [rectangle(info.box, 2, {fill: info.fill, stroke: ink, "stroke-width": 4})],
   plaque(item, info, {gold, thinGold}) {
-    const inset = info.box.map((v, i) => i < 2 ? v + 5 : v - 5);
-    const tail = item.tail ? G.plaqueTail(item, inset) : null;
+    const tail = item.tail ? G.plaqueTail(item, G.insetBox(info)) : null;
     return [
       rectangle(info.box, 0, {fill: gold}),
-      ...(tail ? [svg("polyline", {points: points([tail[0], tail[2], tail[1]]), fill: "none", stroke: gold, "stroke-width": 10, "stroke-linejoin": "round"})] : []),
+      ...(tail ? [svg("polyline", {points: points(tail), fill: "none", stroke: gold, "stroke-width": 10, "stroke-linejoin": "round"})] : []),
       rectangle(info.box, 5, {fill: info.fill}),
       ...(tail ? [svg("polygon", {points: points(tail), fill: info.fill})] : []),
       rectangle(info.box, 13, {fill: "none", stroke: thinGold, "stroke-width": 2}),
@@ -361,8 +552,8 @@ const SHAPES = {
 };
 
 function drawItem(index) {
-  const info = state.doc.items[index];
-  return svg("g", {"data-item": index},
+  const info = measured(index);
+  return svg("g", {"data-item": index, class: current()[index].cover ? "" : "movable"},
     rectangle(info.box, 0, {fill: "transparent"}),
     ...SHAPES[info.shape](geometry(index), info, state.doc),
     ...info.words.map(w => svg("text", {x: w.x, y: w.y, "font-size": w.size, "font-family": w.font, fill: state.doc.ink}, w.text)));
@@ -384,7 +575,11 @@ function drawHandles() {
   const nodes = [];
   if (state.blend === 0) {
     const chosen = state.selected;
-    if (chosen !== null) nodes.push(rectangle(state.doc.items[chosen].box, -9 * px, {fill: "none", stroke: "#1f6feb", "stroke-width": 2.5 * px, "stroke-dasharray": `${7 * px} ${5 * px}`, "pointer-events": "none"}));
+    if (chosen !== null) nodes.push(rectangle(measured(chosen).box, -9 * px, {fill: "none", stroke: "#1f6feb", "stroke-width": 2.5 * px, "stroke-dasharray": `${7 * px} ${5 * px}`, "pointer-events": "none"}));
+    if (chosen !== null && state.handle === "bend" && SHAPED.includes(tailKind(chosen)) && bendOf(current()[chosen]) === 0) {
+      const {root} = G.tailFrame(geometry(chosen)), [x2, y2] = current()[chosen].tail;
+      nodes.push(svg("line", {x1: root[0], y1: root[1], x2, y2, stroke: "#b38f00", "stroke-width": 2 * px, "stroke-dasharray": `${6 * px} ${4 * px}`, "pointer-events": "none"}));
+    }
     const order = [...current().keys()].sort((a, b) => (a === chosen) - (b === chosen));  // the chosen one on top
     for (const i of order) {
       for (const [name, handle] of Object.entries(HANDLES)) {
@@ -402,6 +597,12 @@ function drawHandles() {
   layers.handles.replaceChildren(...nodes);
 }
 
+function noTail({voice, room, cover}) {
+  if (room) return "This telepathy frame and its thought dots are painted into the art, so only the words can move.";
+  if (cover) return "This box hides an old one in the art, so it can't be moved.";
+  return `This ${voice} item has no tail. Drag it to move it.`;
+}
+
 function drawPanel() {
   const {doc, selected, preview} = state, dirty = doc && unsaved();
   $("undo").disabled = !doc || state.place === 0;
@@ -414,18 +615,26 @@ function drawPanel() {
   $("result").hidden = !preview;
   $("stale").hidden = !preview || same(preview.snapshot, doc && current());
   $("blend").value = state.blend;
+  drawCheckpoints();
 
   const kind = doc && selected !== null ? tailKind(selected) : null;
   $("name").textContent = doc && selected !== null ? doc.items[selected].name : "Nothing selected";
-  $("hint").textContent = !doc ? "" : selected === null ? "Click a balloon, or drag a pink ring." : kind ? "" : `This ${doc.items[selected].voice} item has no tail to edit.`;
+  $("hint").textContent = !doc ? "" : selected === null ? "Click or drag a bubble, or drag a pink ring." : kind ? "" : noTail(current()[selected]);
   $("controls").hidden = !kind;
-  $("shaping").hidden = kind !== "balloon";
+  $("shaping").hidden = !SHAPED.includes(kind);
   if (!kind) return;
   const item = geometry(selected), size = Math.round(G.tailLength(item)), limited = kind !== "dots";
   $("length").textContent = `Tail: ${size} px${limited ? ` (limit ${doc.longestTail})` : ""}`;
   $("length").classList.toggle("long", limited && G.tailLength(item) > doc.longestTail);
+  if (!SHAPED.includes(kind)) return;
   $("bend").value = bendOf(item);
-  $("amount").textContent = bendOf(item).toFixed(2);
+  $("amount").textContent = bendOf(item) === 0 ? "straight" : bendOf(item).toFixed(2);
+  $("straight").disabled = bendOf(item) === 0;
+  $("autowidth").disabled = item.tail_width === undefined;
+  const width = Math.round(2 * G.tailFrame(item).half);
+  $("width").max = widestTail(item);
+  $("width").value = width;
+  $("wide").textContent = `${width} px`;
   $("autobase").disabled = !item.tail_from;
   $("autobend").disabled = item.bend === undefined;
 }
@@ -489,7 +698,7 @@ $("stage").addEventListener("pointerdown", event => {
   event.preventDefault();
   document.activeElement?.blur();  // so that the arrow keys go to the handle
   $("stage").setPointerCapture(event.pointerId);
-  const target = event.target.closest("[data-item]"), handle = event.button === 0 ? target?.dataset.handle : undefined;
+  const target = event.target.closest("[data-item]"), handle = event.button === 0 && target ? target.dataset.handle ?? (state.blend === 0 ? "body" : undefined) : undefined;
   drag = {start: pagePoint(event), from: [event.clientX, event.clientY], view: state.view, item: target ? Number(target.dataset.item) : null, handle, moved: false};
   if (handle) {
     state.selected = drag.item;
@@ -507,7 +716,7 @@ $("stage").addEventListener("pointermove", event => {
   if (!drag.moved && G.length(moved) < 3) return;
   drag.moved = true;
   if (drag.handle) {
-    const fields = HANDLES[drag.handle].drag(drag.geometry, pagePoint(event), drag.start);
+    const fields = HANDLES[drag.handle].drag(drag.geometry, pagePoint(event), drag.start, event.altKey);
     if (!usable(drag.item, fields)) return;
     state.draft = withFields(drag.item, fields);
     draw();
@@ -587,6 +796,7 @@ async function load(name) {
     name, doc, version: doc?.version, saved: doc?.raw, history: doc ? [doc.raw] : [], place: 0, draft: null, preview: null, blend: 0,
     selected: samePage && doc && state.selected < doc.raw.length ? state.selected : null, handle: "tip", lastEdit: {tag: null, time: 0},
   });
+  if (doc) loadCheckpoints();
   drawn = [];
   for (const layer of Object.values(layers)) layer.replaceChildren();
   history.replaceState(null, "", `#${encodeURIComponent(name)}`);
@@ -630,7 +840,10 @@ async function save() {
   draw();
   try {
     const {version} = await ask(address("save"), {version: state.version, changes});
-    if (state.name === name) Object.assign(state, {version, saved: snapshot});
+    if (state.name === name) {
+      Object.assign(state, {version, saved: snapshot});
+      keepCheckpoints();
+    }
     $("banner").hidden = true;
     return true;
   } catch (error) {
@@ -698,8 +911,24 @@ $("in").onclick = () => zoom(1.25);
 $("out").onclick = () => zoom(0.8);
 $("preview").onclick = preview;
 $("blend").oninput = event => setBlend(Number(event.target.value));
-$("bend").oninput = event => { state.draft = withFields(state.selected, {bend: Number(event.target.value)}); draw(); };
-$("bend").onchange = () => { if (state.draft) commit(state.draft); };
+
+// Dragging the bend slider snaps to straight. The arrow keys don't, or they could never leave 0.
+let sliding = false;
+$("bend").onpointerdown = () => { sliding = true; };
+$("bend").onkeydown = () => { sliding = false; };
+const slide = fields => { if (usable(state.selected, fields)) { state.draft = withFields(state.selected, fields); draw(); } };
+$("bend").oninput = event => { const bend = Number(event.target.value); slide({bend: sliding && !freehand ? snap(bend) : bend}); };
+$("width").oninput = event => slide({tail_width: Number(event.target.value)});
+for (const id of ["bend", "width"]) $(id).onchange = () => { if (state.draft) commit(state.draft); };
+let freehand = false;
+for (const kind of ["keydown", "keyup"]) window.addEventListener(kind, event => { freehand = event.altKey; });
+
+function straighten() {
+  if (state.doc && state.selected !== null && !state.draft && SHAPED.includes(tailKind(state.selected))) edit(state.selected, {bend: 0});
+}
+$("straight").onclick = straighten;
+$("autowidth").onclick = () => edit(state.selected, {tail_width: undefined});
+$("checkpoint").onclick = addCheckpoint;
 $("autobase").onclick = () => edit(state.selected, {tail_from: undefined});
 $("autobend").onclick = () => edit(state.selected, {bend: undefined});
 $("reload").onclick = () => load(state.name);
@@ -709,13 +938,13 @@ const ARROWS = {ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowD
 const KEYS = {
   PageUp: () => open(neighbour(-1)), PageDown: () => open(neighbour(1)),
   0: fit, "+": () => zoom(1.25), "=": () => zoom(1.25), "-": () => zoom(0.8),
-  p: preview, x: () => setBlend(state.blend > 0.5 ? 0 : 1), Escape: () => endDrag(false),
+  p: preview, s: straighten, c: addCheckpoint, x: () => setBlend(state.blend > 0.5 ? 0 : 1), Escape: () => endDrag(false),
 };
 
 function nudge(step, far) {
-  const kind = state.doc && state.selected !== null && state.blend === 0 && !drag ? tailKind(state.selected) : null;
-  if (!kind) return;
-  const name = HANDLES[state.handle].kinds.includes(kind) ? state.handle : "tip";
+  if (!state.doc || state.selected === null || state.blend !== 0 || drag) return;
+  const kind = tailKind(state.selected);
+  const name = state.handle === "body" || !kind ? "body" : HANDLES[state.handle].kinds.includes(kind) ? state.handle : "tip";
   edit(state.selected, HANDLES[name].nudge(geometry(state.selected), step.map(v => v * (far ? 10 : 1))), `${state.selected} ${name}`);
 }
 

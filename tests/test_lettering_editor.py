@@ -22,6 +22,7 @@ LETTERING = pathlib.Path(__file__).resolve().parents[1] / "visual-bible/typograp
 sys.path.insert(0, str(LETTERING))
 
 import editor  # noqa: E402
+from PIL import Image  # noqa: E402
 import letter_page  # noqa: E402
 
 LAYOUTS = tuple(sorted((LETTERING / "layouts").glob("*.json")))
@@ -64,7 +65,8 @@ def variations(item: letter_page.Item) -> Iterator[letter_page.Item]:
     yield item
     for bend in (-1.0, -0.3, 0.0, 0.18, 0.75):
         for base in (None, (x + 90, y - 35), (x - 10, y + 80), (x - 200, y)):
-            yield dataclasses.replace(item, bend=bend, tail_from=base)
+            for width in (None, 8, 90, 400):
+                yield dataclasses.replace(item, bend=bend, tail_from=base, tail_width=width)
 
 
 def described(item: letter_page.Item) -> Mapping[str, object]:
@@ -73,6 +75,7 @@ def described(item: letter_page.Item) -> Mapping[str, object]:
         "at": item.at,
         "tail": item.tail,
         "tail_from": item.tail_from,
+        "tail_width": item.tail_width,
         "bend": item.bend,
         "frame": item.frame,
         "radii": tuple(map(float, letter_page.balloon_radii(item))) if speech else None,
@@ -96,10 +99,11 @@ def test_shapes_match_letter_page() -> None:
     tailed = tuple(item for path in LAYOUTS for item in loaded(path) if item.tail)
     speech = tuple(v for item in tailed if item.voice == "speech" for v in variations(item))
     plaques = tuple(
-        dataclasses.replace(item, tail=(item.at[0] + dx, item.at[1] + dy))
+        variation
         for item in tailed
         if item.voice == "uriel"
         for dx, dy in ((0, 400), (30, -400), (900, 0), (-900, 5), (900, 900))
+        for variation in variations(dataclasses.replace(item, tail=(item.at[0] + dx, item.at[1] + dy)))
     )
     shapes = in_javascript((*speech, *plaques))
     difference = max(
@@ -109,6 +113,73 @@ def test_shapes_match_letter_page() -> None:
     )
     print(f"{len(speech)} balloons and {len(plaques)} plaques, largest difference {difference:.3g} px")
     assert difference < 1e-6
+
+
+@pytest.fixture
+def balloon() -> letter_page.Item:
+    return letter_page.Item("speech", (600, 400), ("SOME WORDS", "TO SAY"), tail=(700, 640))
+
+
+def distance_from_line(point: letter_page.Point, start: letter_page.Point, end: letter_page.Point) -> float:
+    (px, py), (ax, ay), (bx, by) = point, start, end
+    return abs((bx - ax) * (py - ay) - (by - ay) * (px - ax)) / math.dist(start, end)
+
+
+@pytest.mark.parametrize("width", [None, 8, 90])
+@pytest.mark.parametrize("tail_from", [None, (400, 420)])
+def test_a_tail_without_a_bend_is_a_triangle(balloon: letter_page.Item, width: float | None, tail_from: letter_page.Point | None) -> None:
+    tail = letter_page.balloon_tail(dataclasses.replace(balloon, bend=0, tail_width=width, tail_from=tail_from))
+    left, right = tail[1 : len(tail) // 2], tail[len(tail) // 2 : -1]  # without the corners hidden in the balloon
+    assert max(distance_from_line(p, edge[0], edge[-1]) for edge in (left, right) for p in edge) < 1e-6
+
+
+@pytest.mark.parametrize("width", [10, 38, 120])
+@pytest.mark.parametrize("bend", [0, 0.18, -0.6])
+def test_the_opening_is_as_wide_as_asked_all_the_way_round(balloon: letter_page.Item, width: float, bend: float) -> None:
+    balloon = dataclasses.replace(balloon, lines=("SOME WORDS", "TO SAY") * 3)
+    a, b = letter_page.balloon_radii(balloon)
+    for degrees in range(0, 360, 7):
+        angle = math.radians(degrees)
+        base = balloon.at[0] + 300 * math.cos(angle), balloon.at[1] + 300 * math.sin(angle)
+        tail = letter_page.balloon_tail(dataclasses.replace(balloon, bend=bend, tail_width=width, tail_from=base))
+        ends = tail[1], tail[-2]
+        assert math.dist(*ends) == pytest.approx(width, abs=1e-3)
+        for x, y in ends:
+            rim = abs((x - balloon.at[0]) / a) ** letter_page.ROUND + abs((y - balloon.at[1]) / b) ** letter_page.ROUND
+            assert rim == pytest.approx(1, abs=0.01)
+
+
+@pytest.fixture
+def plaque() -> letter_page.Item:
+    return letter_page.Item("uriel", (600, 400), ("I Am Busy.",), tail=(700, 640))
+
+
+def test_a_plaque_tail_is_a_triangle_until_it_is_bent(plaque: letter_page.Item) -> None:
+    box = letter_page.outer_box(plaque)
+    assert len(letter_page.plaque_tail(plaque, box)) == 3
+    assert letter_page.plaque_tail(dataclasses.replace(plaque, bend=0), box) == letter_page.plaque_tail(plaque, box)
+    assert len(letter_page.plaque_tail(dataclasses.replace(plaque, bend=0.3), box)) > 3
+
+
+@pytest.mark.parametrize(("toward", "axis", "edge"), [((-900, 0), 0, 0), ((900, 0), 0, 2), ((0, -900), 1, 1), ((0, 900), 1, 3), ((900, 890), 1, 3)])
+@pytest.mark.parametrize("width", [None, 10, 60, 400])
+def test_a_plaque_tail_starts_on_the_chosen_edge(plaque: letter_page.Item, toward: letter_page.Point, axis: int, edge: int, width: float | None) -> None:
+    box = letter_page.outer_box(plaque)
+    item = dataclasses.replace(plaque, tail_from=(plaque.at[0] + toward[0], plaque.at[1] + toward[1]), tail_width=width)
+    left, _, right = letter_page.plaque_tail(item, box)
+    assert abs(left[axis] - box[edge]) == abs(right[axis] - box[edge]) == pytest.approx(3)
+    assert all(box[0] <= x <= box[2] and box[1] <= y <= box[3] for x, y in (left, right))
+    if width in (10, 60):
+        assert math.dist(left, right) == pytest.approx(width)
+
+
+def test_a_tail_that_bulges_is_not_cut_off(balloon: letter_page.Item) -> None:
+    item = dataclasses.replace(balloon, tail=(600, 900), bend=1.0)
+    page = Image.new("RGB", (1200, 1000), "red")
+    letter_page.draw_item(page, item)
+    x, y = max(letter_page.balloon_tail(item), key=lambda p: abs(p[0] - 600))
+    assert abs(x - 600) > letter_page.balloon_radii(item)[0] + 12
+    assert page.getpixel((round(x), round(y))) != (255, 0, 0)
 
 
 # --- Changing the text of a layout ---
@@ -144,6 +215,8 @@ def test_one_change_touches_only_its_own_lines(path: pathlib.Path) -> None:
     [
         (editor.Change(1, "tail", (321, 500)), '"voice at lines mystery tail"'),
         (editor.Change(1, "tail_from", (310, 450)), '"voice at lines mystery tail_from tail"'),
+        (editor.Change(1, "at", (310, 410)), '"voice at lines mystery tail"'),
+        (editor.Change(1, "tail_width", 60), '"voice at lines mystery tail_width tail"'),
         (editor.Change(1, "bend", -0.25), '"voice at lines mystery bend tail"'),
         (editor.Change(2, "tail_from", None), '"voice at tail bend"'),
         (editor.Change(2, "bend", None), '"voice at tail tail_from"'),
@@ -177,6 +250,10 @@ def test_adding_and_removing_a_field_restores_the_file() -> None:
         {"item": 0, "field": "bend", "value": True},
         {"item": 0, "field": "bend", "value": 1e99},
         {"item": 0, "field": "bend"},
+        {"item": 0, "field": "at", "value": None},
+        {"item": 0, "field": "tail_width", "value": 0},
+        {"item": 0, "field": "tail_width", "value": 4000},
+        {"item": 0, "field": "tail_width", "value": "40"},
         None,
     ],
 )

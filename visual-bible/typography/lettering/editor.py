@@ -20,7 +20,8 @@ The browser sends changes and never whole layouts. A change is one field of one 
 
 A value of null removes the field. Only the text of that field is replaced in the file, so everything else keeps
 its order and formatting. To make another field editable, add it to EDITABLE here, and give it a handle in
-editor.html. A change to "at", "size", "lead" or "breaks" would also need new measurements from describe().
+editor.html. A change to "size", "lead" or "breaks" would also need new measurements from describe(). The browser
+moves the measurements itself when "at" changes.
 
 Other programs may edit, move or delete the layouts while the editor is open, so nothing about them is cached.
 """
@@ -51,6 +52,7 @@ from PIL import Image
 HERE: Final = pathlib.Path(__file__).resolve().parent
 HOST: Final = "127.0.0.1"
 LONGEST_REQUEST: Final = 1_000_000
+WIDEST_TAIL: Final = 400
 FURTHEST: Final = 10_000  # no position on a page is further out than this
 FRAME_DETAIL: Final = 2  # pictures in the overlay are sent at twice their size, so that they stay sharp
 SECURITY_HEADERS: Final[Mapping[str, str]] = {
@@ -104,13 +106,20 @@ def point(value: object) -> tuple[float, ...]:
     return tuple(map(number, value))
 
 
+def tail_width(value: object) -> float:
+    if not 1 <= (width := number(value)) <= WIDEST_TAIL:
+        raise ValueError(f"A tail can't be {width} px wide")
+    return width
+
+
 # The fields that the browser may change, and how to check each one.
-EDITABLE: Final[Mapping[str, Callable[[object], Value]]] = {"tail": point, "tail_from": point, "bend": number}
+EDITABLE: Final[Mapping[str, Callable[[object], Value]]] = {"at": point, "tail": point, "tail_from": point, "tail_width": tail_width, "bend": number}
+REQUIRED: Final = frozenset({"at"})
 
 
 def parse_change(raw: object) -> Change:
     match raw:
-        case {"item": int(item), "field": str(field), "value": value} if field in EDITABLE and item >= 0:
+        case {"item": int(item), "field": str(field), "value": value} if field in EDITABLE and item >= 0 and not (value is None and field in REQUIRED):
             return Change(item, field, None if value is None else EDITABLE[field](value))
     raise ValueError("This change can't be made here.")
 
@@ -366,7 +375,7 @@ class Editor:
             "gold": css(letter_page.GOLD),
             "thinGold": css(letter_page.THIN_GOLD),
             "longestTail": letter_page.LONGEST_TAIL,
-            "defaultBend": letter_page.Item.bend,
+            "usualBend": letter_page.USUAL_BEND,
         }
 
     def save(self, name: str, version: str, changes: Sequence[Change]) -> Mapping[str, object]:

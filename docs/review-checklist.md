@@ -40,7 +40,9 @@ Look for worn plaster, visible wood grain, light with a clear direction, muted c
 - Follow show-don't-tell and cut captions that repeat what the picture already shows. Keep to about 80 caption words per page in fresh wording rather than long runs copied from the novel.
 - Copy quotations from real people verbatim.
 - Balloons must read in spoken order: top to bottom, then left to right.
-- Keep each tail short and unobtrusive, pointing in the general direction of the speaker's head (stopping cleanly outside the head or shoulder outline). Avoid long curved tails reaching down to the neck or mouth, and never run a tail across hair, a face, or a chin.
+- Keep each tail short and unobtrusive, pointing in the general direction of the speaker's head (stopping cleanly outside the head or shoulder outline). Use straight wedges (`bend: 0`) for short direct drops (< ~140 px), gentle outward curves (`|bend|` around `0.15–0.32`) for longer or sweeping tails, explicit `tail_from` rim anchors, and `tail_width` scaled to the balloon (~22–40 px). Never run a tail across hair, a face, or a chin.
+- Adjacent balloons in a rapid exchange or same-speaker pair may sit close or kiss, and balloons may sit near panel borders when the composition reads better that way.
+- When laying out a new page programmatically, overlay a 200 px coordinate grid on the clean art, reference the canonical layouts (`ch006-p003` for straight wedges and `ch006-p010` for curved/off-center tails), render a first pass, inspect the rendered PNG at high resolution, and refine before finalizing.
 - Balloons must not cover faces, hands, or important props.
 - Check the rest of the lettering rules in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`.
 

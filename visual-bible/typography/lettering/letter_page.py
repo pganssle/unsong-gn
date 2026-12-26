@@ -40,6 +40,9 @@ the scene shown, such as someone describing a memory.
 *Stars* mean bold italic in speech, and _underscores_ mean italic in captions.
 Telepathy needs either "room", the inside of a frame that is already in the art, or "frame", which is
 "cream" for Aaron or "blue" for Ana and draws one. With "frame", "tail" is where the thought dots lead.
+The tail of a speech balloon or one of Uriel's plaques curves by "bend", a share of its length to either side.
+At exactly 0 it is a plain triangle with straight edges, as a plaque's is unless it has a "bend". "tail_width" is how wide the opening in the outline is, in pixels. "tail_from" is a point that the base faces, if
+that isn't the tip.
 "cover" is an old box that the new one must hide completely.
 "elsewhere", next to "items", lists script lines that are lettered in some other way, such as in an open book.
 "panels", next to "items", lists the panel boxes. A box must then stay clear of the panel lines or clearly
@@ -81,6 +84,7 @@ FRAME_INSIDE: Final = (185, 230, 1350, 790)  # the part of each frame drawing th
 FRAME_FILL: Final[Mapping[str, Colour]] = {"cream": (249, 237, 212), "blue": (214, 238, 251)}
 PAGE_WIDTH: Final = 2048
 SOFTNESS: Final = 0.4  # blur in pixels, so that the lettering doesn't look sharper than the painting
+USUAL_BEND: Final[Mapping[str, float]] = {"speech": 0.18, "uriel": 0}
 SS: Final = 4  # everything is drawn at four times the size, then shrunk
 INK: Final[Colour] = (30, 25, 22)
 WHITE: Final[Colour] = (255, 253, 248)
@@ -233,7 +237,8 @@ class Item:
     lines: tuple[str, ...]
     tail: Point | None = None
     tail_from: Point | None = None
-    bend: float = 0.18
+    bend: float | None = None  # None is the usual bend for the voice
+    tail_width: float | None = None
     room: Box | None = None
     cover: Box | None = None
     frame: str | None = None
@@ -275,6 +280,10 @@ def font_at(path: pathlib.Path, size: float) -> ImageFont.FreeTypeFont:
 @functools.cache
 def characters(path: pathlib.Path) -> frozenset[int]:
     return frozenset(ttLib.TTFont(path, lazy=True).getBestCmap())
+
+
+def bend_of(item: Item) -> float:
+    return USUAL_BEND[item.voice] if item.bend is None else item.bend
 
 
 def type_size(item: Item) -> tuple[float, float]:
@@ -487,6 +496,23 @@ def overlap(a: Box, b: Box, gap: float = 0) -> bool:
     return a[0] < b[2] + gap and b[0] < a[2] + gap and a[1] < b[3] + gap and b[1] < a[3] + gap
 
 
+def advisories(layout: Layout, height: float) -> tuple[str, ...]:
+    """Soft layout notes that print in letter() without blocking a save."""
+    notes = []
+    notes.extend(f"{a.name} and {b.name} are too close" for a, b in itertools.combinations(layout.items, 2) if overlap(outer_box(a), outer_box(b), GAP))
+    for item in layout.items:
+        box = outer_box(item)
+        if item.tail and not item.frame:
+            length = math.dist(item.tail, (min(max(item.tail[0], box[0]), box[2]), min(max(item.tail[1], box[1]), box[3])))
+            if length > LONGEST_TAIL:
+                notes.append(f"{item.name}: its tail is {length:.0f} px long, over {LONGEST_TAIL}")
+        middle = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
+        for panel in (q for q in layout.panels if item.voice != "sfx" and q[0] <= middle[0] <= q[2] and q[1] <= middle[1] <= q[3]):
+            gaps = box[0] - panel[0], box[1] - panel[1], panel[2] - box[2], panel[3] - box[3]
+            notes.extend(f"{item.name}: {gap:.0f} px from the {side} panel line" for side, gap in zip(("left", "top", "right", "bottom"), gaps, strict=True) if abs(gap) < BORDER_GAP)
+    return tuple(notes)
+
+
 def problems(layout: Layout, height: float) -> tuple[str, ...]:
     found = []
     for item in layout.items:
@@ -504,17 +530,6 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
         if not (0 <= box[0] and 0 <= box[1] and box[2] <= PAGE_WIDTH and box[3] <= height):
             found.append(f"{item.name}: runs off the page")
         found.extend(f"{item.name}: covers {tuple(round(v) for v in clear)}, which must stay clear" for clear in layout.keep_clear if overlap(box, clear))
-    found.extend(f"{a.name} and {b.name} are too close" for a, b in itertools.combinations(layout.items, 2) if overlap(outer_box(a), outer_box(b), GAP))
-    for item in layout.items:
-        box = outer_box(item)
-        if item.tail and not item.frame:
-            length = math.dist(item.tail, (min(max(item.tail[0], box[0]), box[2]), min(max(item.tail[1], box[1]), box[3])))
-            if length > LONGEST_TAIL:
-                found.append(f"{item.name}: its tail is {length:.0f} px long, over {LONGEST_TAIL}")
-        middle = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
-        for panel in (q for q in layout.panels if item.voice != "sfx" and q[0] <= middle[0] <= q[2] and q[1] <= middle[1] <= q[3]):
-            gaps = box[0] - panel[0], box[1] - panel[1], panel[2] - box[2], panel[3] - box[3]
-            found.extend(f"{item.name}: {gap:.0f} px from the {side} panel line" for side, gap in zip(("left", "top", "right", "bottom"), gaps, strict=True) if abs(gap) < BORDER_GAP)
     for item, other in itertools.permutations(layout.items, 2):
         if item.tail and not item.frame and any(overlap((x, y, x, y), outer_box(other), 4) for x, y in tail_points(item)):
             found.append(f"the tail of {item.name} touches {other.name}")
@@ -548,8 +563,31 @@ def inside_balloon(point: np.ndarray, centre: np.ndarray, a: float, b: float) ->
     return centre + offset / distance * min(distance, edge - TAIL_DEPTH)
 
 
+def tail_opening(item: Item, root: np.ndarray, width: float) -> tuple[np.ndarray, np.ndarray]:
+    """The two points on a balloon's outline that are this far apart, with the root midway between them."""
+    ring = np.array(balloon_outline(item))
+    ring = np.vstack([ring, ring[:1]])
+    along = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(ring, axis=0).T))])
+    x, y = (root - np.array(item.at, float)) / balloon_radii(item)
+    turn = math.atan2(math.copysign(abs(y) ** (ROUND / 2), y), math.copysign(abs(x) ** (ROUND / 2), x)) % (2 * math.pi)
+    before = min(int(turn / (2 * math.pi) * (len(ring) - 1)), len(ring) - 2)
+    start = along[before] + np.linalg.norm(root - ring[before])
+
+    def either_side(distance: float) -> tuple[np.ndarray, np.ndarray]:
+        places = (start + distance) % along[-1], (start - distance) % along[-1]
+        first, second = (np.array([np.interp(place, along, ring[:, k]) for k in (0, 1)]) for place in places)
+        return first, second
+
+    low, high = 0.0, along[-1] / 4
+    for _ in range(40):
+        middle = (low + high) / 2
+        first, second = either_side(middle)
+        low, high = (middle, high) if np.linalg.norm(first - second) < width else (low, middle)
+    return either_side(low)
+
+
 def balloon_tail(item: Item) -> tuple[Point, ...]:
-    """A curved tail that starts inside the balloon and narrows to a point."""
+    """A tail that starts inside the balloon and narrows to a point. Without a bend, its edges are straight."""
     centre, tip = np.array(item.at, float), np.array(item.tail, float)
     a, b = balloon_radii(item)
     anchor = np.array(item.tail_from, float) if item.tail_from else tip
@@ -559,32 +597,65 @@ def balloon_tail(item: Item) -> tuple[Point, ...]:
     stem = tip - root
     direction = stem / np.linalg.norm(stem)
     side = np.array((-direction[1], direction[0]))
-    half = min(19.0, 0.45 * min(a, b))
-    middle = (root + tip) / 2 + side * item.bend * np.linalg.norm(stem)
+    half, bend = min(19.0, 0.45 * min(a, b)), bend_of(item)
+    middle = (root + tip) / 2 + side * bend * np.linalg.norm(stem)
+    if item.tail_width is not None or bend == 0:
+        # The edges start on the outline itself, so the opening is exactly as wide as asked wherever it is.
+        ends = tail_opening(item, root, 2 * half if item.tail_width is None else item.tail_width)
+        first, second = (curve(tuple(end), tuple(middle + (end - root) / 2), tuple(tip)) for end in ends)
+        hidden = tuple(tuple(inside_balloon(end, centre, a, b)) for end in ends)
+        return (hidden[0], *first, *reversed(second), hidden[1])
+    # Tails without a width keep the shape that finished pages were lettered with.
     left, right = (inside_balloon(root + side * half * way, centre, a, b) for way in (1, -1))
     return (*curve(tuple(left), tuple(middle + side * half * 0.45), tuple(tip)), *reversed(curve(tuple(right), tuple(middle - side * half * 0.45), tuple(tip))))
 
 
-def plaque_tail(item: Item, box: Box) -> tuple[Point, Point, Point]:
-    """A straight tail from the side of the plaque that faces the tip."""
+def plaque_base(item: Item, box: Box) -> tuple[Point, Point, float]:
+    """The middle of the tail's base, the direction of the edge it is on, and half its width."""
     x0, y0, x1, y1 = box
     tx, ty = item.tail
-    if y0 <= ty <= y1:
-        x = x0 if tx < x0 else x1
-        y = min(max(ty, y0 + 60), y1 - 60) if y1 - y0 > 120 else (y0 + y1) / 2
-        inward = 3 if tx < x0 else -3
-        return (x + inward, y - 20), (x + inward, y + 20), item.tail
-    y = y0 if ty < y0 else y1
-    x = min(max(tx - 0.35 * (tx - (x0 + x1) / 2), x0 + 46), x1 - 46)
-    inward = 3 if ty < y0 else -3
-    return (x - 22, y + inward), (x + 22, y + inward), item.tail
+    middle_x, middle_y = (x0 + x1) / 2, (y0 + y1) / 2
+    if item.tail_from:
+        dx, dy = item.tail_from[0] - middle_x, item.tail_from[1] - middle_y
+        upright = abs(dx) * (y1 - y0) > abs(dy) * (x1 - x0)
+        before = (dx if upright else dy) < 0
+        stretch = (x1 - x0) / 2 / abs(dx) if upright else (y1 - y0) / 2 / max(abs(dy), 1e-9)
+        along = middle_y + dy * stretch if upright else middle_x + dx * stretch
+    else:
+        upright = y0 <= ty <= y1
+        before = (tx < x0) if upright else (ty < y0)
+        if upright:
+            along = min(max(ty, y0 + 60), y1 - 60) if y1 - y0 > 120 else middle_y
+        else:
+            along = min(max(tx - 0.35 * (tx - middle_x), x0 + 46), x1 - 46)
+    low, high = (y0 + 10, y1 - 10) if upright else (x0 + 10, x1 - 10)  # clear of the corners
+    half = min(item.tail_width / 2 if item.tail_width is not None else 20 if upright else 22, (high - low) / 2)
+    along = min(max(along, low + half), high - half)
+    if upright:
+        return (x0 + 3 if before else x1 - 3, along), (0, 1), half
+    return (along, y0 + 3 if before else y1 - 3), (1, 0), half
+
+
+def plaque_tail(item: Item, box: Box) -> tuple[Point, ...]:
+    """A tail from the edge of a plaque: one corner, the tip and the other corner, with more points if it bends."""
+    base, way, half = plaque_base(item, box)
+    left, right = ((base[0] + way[0] * w, base[1] + way[1] * w) for w in (-half, half))
+    if (bend := bend_of(item)) == 0:
+        return left, item.tail, right
+    stem = item.tail[0] - base[0], item.tail[1] - base[1]
+    middle = (base[0] + item.tail[0]) / 2 - stem[1] * bend, (base[1] + item.tail[1]) / 2 + stem[0] * bend
+    first, second = ((middle[0] + way[0] * w, middle[1] + way[1] * w) for w in (-half * 0.45, half * 0.45))
+    return (*curve(left, first, item.tail), *reversed(curve(right, second, item.tail)))
 
 
 def tail_points(item: Item) -> tuple[Point, ...]:
     """Points along the edges of an item's tail."""
     if item.voice == "speech":
         return balloon_tail(item)
-    left, right, tip = plaque_tail(item, outer_box(item))
+    shape = plaque_tail(item, outer_box(item))
+    if len(shape) > 3:
+        return shape
+    left, tip, right = shape
     return tuple((base[0] + (tip[0] - base[0]) * t, base[1] + (tip[1] - base[1]) * t) for base in (left, right) for t in np.linspace(0, 1, 40))
 
 
@@ -598,6 +669,9 @@ def draw_item(art: Image.Image, item: Item) -> None:
         return
     reach = (*box, *(item.tail or ()))
     area = (math.floor(min(reach[0::2])) - 12, math.floor(min(reach[1::2])) - 12, math.ceil(max(reach[0::2])) + 12, math.ceil(max(reach[1::2])) + 12)
+    if item.voice in USUAL_BEND and item.tail:  # a wide or strongly bent tail can bulge out further than its ends
+        xs, ys = zip(*tail_points(item), strict=True)
+        area = (min(area[0], math.floor(min(xs)) - 5), min(area[1], math.floor(min(ys)) - 5), max(area[2], math.ceil(max(xs)) + 5), max(area[3], math.ceil(max(ys)) + 5))
     big = art.crop(area).resize(((area[2] - area[0]) * SS, (area[3] - area[1]) * SS), Image.Resampling.LANCZOS)
     draw = ImageDraw.Draw(big)
 
@@ -622,7 +696,7 @@ def draw_item(art: Image.Image, item: Item) -> None:
         draw.rectangle([*up(((x0, y0),))[0], *up(((x1, y1),))[0]], fill=GOLD)
         tail = (plaque_tail(item, (x0 + 5, y0 + 5, x1 - 5, y1 - 5)),) if item.tail else ()
         for shape in tail:
-            draw.line(up((shape[0], shape[2], shape[1])), fill=GOLD, width=10 * SS, joint="curve")
+            draw.line(up(shape), fill=GOLD, width=10 * SS, joint="curve")
         for shape in (inset, *tail):
             draw.polygon(up(shape), fill=IVORY)
         draw.rectangle([*up(((x0 + 12, y0 + 12),))[0], *up(((x1 - 12, y1 - 12),))[0]], outline=THIN_GOLD, width=2 * SS)
@@ -697,6 +771,8 @@ def letter(layout: Layout) -> Image.Image:
     for item in layout.items:
         for line in stranded(item.lines):
             print(f"Note: {item.name}: a new sentence starts at the end of the line {line!r}")
+    for note in advisories(layout, page.height):
+        print(f"Note: {note}")
     if found := problems(layout, page.height):
         raise SystemExit("Not saved:\n" + "\n".join(f"- {p}" for p in found))
     lettered = page.copy()
