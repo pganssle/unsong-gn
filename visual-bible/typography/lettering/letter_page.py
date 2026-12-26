@@ -232,6 +232,7 @@ class Item:
     at: Point
     lines: tuple[str, ...]
     tail: Point | None = None
+    tail_from: Point | None = None
     bend: float = 0.18
     room: Box | None = None
     cover: Box | None = None
@@ -551,12 +552,15 @@ def balloon_tail(item: Item) -> tuple[Point, ...]:
     """A curved tail that starts inside the balloon and narrows to a point."""
     centre, tip = np.array(item.at, float), np.array(item.tail, float)
     a, b = balloon_radii(item)
-    away = (tip - centre) / np.linalg.norm(tip - centre)
+    anchor = np.array(item.tail_from, float) if item.tail_from else tip
+    away = (anchor - centre) / np.linalg.norm(anchor - centre)
     reach = (abs(away[0] / a) ** ROUND + abs(away[1] / b) ** ROUND) ** (-1 / ROUND)
     root = centre + away * reach
-    side = np.array((-away[1], away[0]))
+    stem = tip - root
+    direction = stem / np.linalg.norm(stem)
+    side = np.array((-direction[1], direction[0]))
     half = min(19.0, 0.45 * min(a, b))
-    middle = (root + tip) / 2 + side * item.bend * np.linalg.norm(tip - root)
+    middle = (root + tip) / 2 + side * item.bend * np.linalg.norm(stem)
     left, right = (inside_balloon(root + side * half * way, centre, a, b) for way in (1, -1))
     return (*curve(tuple(left), tuple(middle + side * half * 0.45), tuple(tip)), *reversed(curve(tuple(right), tuple(middle - side * half * 0.45), tuple(tip))))
 

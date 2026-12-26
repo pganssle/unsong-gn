@@ -42,7 +42,7 @@ Under the current approach, people come first: painting style comes directly fro
 Once the art is settled, a few lettering fixes are still queued for `ch006`:
 
 - Pages 5 (panel 2), 8 (panel 3), and 9 (panel 4) have balloons in the wrong reading order.
-- Pages 4, 5, 6, 8, 12, 16, and 17 have some tails ending in hair or at a shoulder instead of beside the mouth.
+- Pages 4, 5, 6, 8, 12, 16, and 17 have some tails that run into hair or a face, or don't clearly point at the speaker. See the tail rule in `docs/review-checklist.md`.
 - Page 16, panel 1: the third balloon should sit lower.
 
 ## Smaller jobs for later
