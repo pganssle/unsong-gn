@@ -1,0 +1,597 @@
+{
+  "title": "Unsong",
+  "book": "Book IV: Kings + Epilogue",
+  "status": "draft_for_review",
+  "source_manifest": "source/manifest.json",
+  "page_count_policy": "story_first_variable",
+  "reading_direction": "left-to-right",
+  "numbering_note": "Comic chapter ids (b4-ch00 through b4-ch05) are book-local placeholders pending full-series numbering. Spans always give the full source path. source/chapters/ch101.txt is a non-narrative Table of Contents and is excluded from comic page counts.",
+  "totals": {
+    "chapters": 6,
+    "source_words": 17150,
+    "estimated_pages_min": 65,
+    "estimated_pages_max": 87
+  },
+  "open_questions": [
+    {
+      "question": "Should Chapter 71 (But For Another Gives Its Ease) stay one long chapter (16-22 pages) or split into two?",
+      "detail": "At 5,461 words, Chapter 71 breaks cleanly after Section V (Metatron's reveal) before Section VI-IX (Ithaca flashback, Job's whirlwind vision, and Leviathan's jaws). Keeping it unified preserves the single continuous dialogue with Metatron; splitting gives the Job sequence room to breathe."
+    },
+    {
+      "question": "How should the ten-colored divine light be rendered in print/RGB?",
+      "detail": "Chapter 70 describes 'seven colors of the earthly rainbow and the three extra colors you only get in Heaven' (ch097.txt:L118). Visual direction needs a consistent graphic device (e.g., seven prismatic bands plus iridescent white-gold, ultraviolet/pearlescent, and negative-space luminous ink) that also recurs when Sohu fights the Comet King in ch099."
+    },
+    {
+      "question": "How should the seven-voice merge into Albion in the Epilogue be lettered?",
+      "detail": "Each voice (Ana, Erica, Dylan, Sohu, Uriel, Sarah, Aaron) starts with distinct balloon color/shape/font, then progressively shares borders and typography until lines 40-63 converge into a single unified Albion balloon style."
+    }
+  ],
+  "book_level_must_not_reveal": [
+    {
+      "hide": "The Other King is the Comet King until he pulls back his crimson hood in Chapter 72 Section II.",
+      "basis": "source/chapters/ch099.txt:L61-L62"
+    },
+    {
+      "hide": "Uriel is alive inside Sohu's mind via Kabbalistic marriage until the knock-knock flashback in Chapter 70 Section II-III.",
+      "basis": "source/chapters/ch097.txt:L93-L112"
+    },
+    {
+      "hide": "The Captain / First Mate is Metatron until Ana speaks his True Name in Chapter 71 Section IV.",
+      "basis": "source/chapters/ch098.txt:L57-L58"
+    },
+    {
+      "hide": "Ana and the other dead souls survived inside Aaron's mind until '[Blowhole-y of holies.]' on the final page of Chapter 72.",
+      "basis": "source/chapters/ch099.txt:L123"
+    }
+  ],
+  "setups_and_payoffs": [
+    {
+      "setup": "ch096:L49 Sohu glances at her scarred left-hand stump; her mind feels 'new configurations'",
+      "payoff": "ch097:L20, L93-L118 Sohu faces 'the left hand of God' and unleashes Uriel's ten-colored light"
+    },
+    {
+      "setup": "ch096:L32-L35 Sarah's soul-bearing MacBook is installed in THARMAS",
+      "payoff": "ch100:L36, L61 Sarah and THARMAS enter Sohu then Aaron, giving Albion supercomputer capacity to speak the Explicit Name"
+    },
+    {
+      "setup": "ch098:L135-L196 Metatron gives Ana God's theodicy speech on the summum bonum",
+      "payoff": "ch099:L101-L108 Comet King reads Ana's memory from Aaron as a notarikon for the Shem haMephorash"
+    },
+    {
+      "setup": "ch099:L25-L33 Nathanda's story of Rabbi Meir redeeming unrepentant Acher through hidden rivers of sparks",
+      "payoff": "ch099:L89-L119 Comet King damns himself like Acher to redeem Hell, and ch100:L74 all villains are revealed as unsung heroes"
+    },
+    {
+      "setup": "ch097:L22-L66 Thamiel's bident splits meaning and threatens Sohu",
+      "payoff": "ch100:L67-L76 Thamiel limps on the bident as a crutch; Albion reverses it into a unident and dissolves him"
+    }
+  ],
+  "reference_card_stage_updates": [
+    {
+      "entity": "Comet King / Other King",
+      "stage": "Aged / Hooded Crimson Other King -> Unmasked Aged Comet King (black & silver) -> Skeleton-to-flesh regeneration",
+      "source_span": "source/chapters/ch095.txt:L4, ch099.txt:L46-L79, L112"
+    },
+    {
+      "entity": "Sohu West",
+      "stage": "Left-hand scarred stump; Pike's Peak battle with Sigh; Uriel-possessed solid burning-gold eyes; exhausted return",
+      "source_span": "source/chapters/ch096.txt:L49, ch097.txt:L16-L20, L111, ch099.txt:L17"
+    },
+    {
+      "entity": "Thamiel",
+      "stage": "Two-headed demon king with bident (Pike's Peak) -> Wounded, bleeding ichor, leaning on bident as crutch, second head weeping (Epilogue)",
+      "source_span": "source/chapters/ch097.txt:L22-L64, ch100.txt:L67-L76"
+    },
+    {
+      "entity": "Caelius West",
+      "stage": "Mangled, bloody, barely conscious at THARMAS terminal",
+      "source_span": "source/chapters/ch096.txt:L7, ch099.txt:L24"
+    },
+    {
+      "entity": "Sarah",
+      "stage": "Emotionless golem -> Chest cut open bloodlessly revealing white MacBook -> Crumbling to dust",
+      "source_span": "source/chapters/ch096.txt:L7, L29-L35"
+    },
+    {
+      "entity": "Metatron (The Captain / First Mate)",
+      "stage": "Big man in dark glasses -> Glasses removed revealing the cosmic whirlwind",
+      "source_span": "source/chapters/ch098.txt:L9, L47, L58"
+    },
+    {
+      "entity": "Samyazaz, Gadiriel, Neil Armstrong",
+      "stage": "True angelic ivory-winged Samyazaz + quetzal-crowned spirit band; Cowboy-hat/boots Gadiriel with sun-revolver; NASA-spacesuit Neil Armstrong + San Franciscans on pillars of fire",
+      "source_span": "source/chapters/ch097.txt:L26-L35"
+    },
+    {
+      "entity": "Citadel West Throne Room",
+      "stage": "Blackout lit only by Luminous Name -> Shattered blast door, blue ashes of THARMAS, Black Opal Throne, blood rivulets in total darkness",
+      "source_span": "source/chapters/ch096.txt:L5, ch099.txt:L44-L50, L121"
+    },
+    {
+      "entity": "Pike's Peak",
+      "stage": "Twilight summit overlooking Colorado Springs -> Cracked crater -> Split cleanly in two",
+      "source_span": "source/chapters/ch097.txt:L9-L36, L131"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "b4-ch00",
+      "title": "Book IV Frontispiece: Kings",
+      "source_coverage": [
+        "source/chapters/ch095.txt:L1-L9"
+      ],
+      "source_words": 112,
+      "estimated_pages": {
+        "min": 1,
+        "max": 1,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Full-page title splash: aged, haggard, determined Comet King half-lost in shadow with HaMephorash verse",
+          "source_span": "source/chapters/ch095.txt:L3-L6"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Exact six-line HaMephorash epigraph and aged Comet King visual framing",
+          "source_span": "source/chapters/ch095.txt:L4"
+        }
+      ],
+      "characters": [
+        "Comet King (aged)"
+      ],
+      "settings": [
+        "Shadowed abstract / throne silhouette"
+      ],
+      "emotional_purpose": "Tragic gravity and quiet resolve before the final collapse.",
+      "must_not_reveal": [
+        {
+          "hide": "Do not include scarlet Other King robes on the frontispiece.",
+          "basis": "source/chapters/ch099.txt:L61"
+        }
+      ],
+      "page_turn": "Single right-hand title page opening directly into the blackout of Citadel West.",
+      "reference_card_updates": [
+        "Aged Comet King portrait card"
+      ],
+      "notes": [
+        "Omit blog link to Bayesian Choir from the comic page."
+      ]
+    },
+    {
+      "id": "b4-ch01",
+      "title": "Chapter 69: Love Seeketh Not Itself To Please",
+      "source_coverage": [
+        "source/chapters/ch096.txt:L1-L69"
+      ],
+      "source_words": 1729,
+      "estimated_pages": {
+        "min": 8,
+        "max": 11,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Total blackout in Citadel West; THARMAS arcs blue electricity and dies; Sohu screams 'THEY KILLED URIEL!'",
+          "source_span": "source/chapters/ch096.txt:L5-L9"
+        },
+        {
+          "scene": "Luminous Name lights the mangled, desperate group; Sohu restores radio only and reverses every river on Earth",
+          "source_span": "source/chapters/ch096.txt:L7-L16"
+        },
+        {
+          "scene": "Sarah demands to be put in THARMAS; Nathanda orders 'Do it'",
+          "source_span": "source/chapters/ch096.txt:L18-L28"
+        },
+        {
+          "scene": "Caelius summons Sigh, cuts open Sarah's bloodless chest to reveal Aaron's white MacBook, and she crumbles to dust in Aaron's arms",
+          "source_span": "source/chapters/ch096.txt:L29-L35"
+        },
+        {
+          "scene": "Bromis reports Thamiel's unbound demonic swarm crossing Siberia; Sohu glances at her left-hand stump and volunteers to face Thamiel alone",
+          "source_span": "source/chapters/ch096.txt:L36-L62"
+        },
+        {
+          "scene": "Bromis asks permission to die with his men in the passes; Nathanda sends Aaron for books on Elisha ben Abuyah",
+          "source_span": "source/chapters/ch096.txt:L64-L69"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Sarah's 'I want to know every Name in the cosmos except yours' and 'You said that you would love me if I was good'",
+          "source_span": "source/chapters/ch096.txt:L24, L34"
+        },
+        {
+          "why": "Sohu's left-hand stump and 'I'm never alone... The mountains are still in one piece.'",
+          "source_span": "source/chapters/ch096.txt:L49, L59-L61"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "Sohu West",
+        "Nathanda West",
+        "Jinxiang West",
+        "Caelius West",
+        "Sarah",
+        "General Bromis"
+      ],
+      "settings": [
+        "Citadel West throne room (blackout, Luminous Name lighting)"
+      ],
+      "emotional_purpose": "Sudden catastrophe, bleak sacrifice, and quiet courage as everyone splits to face impossible odds.",
+      "must_not_reveal": [
+        {
+          "hide": "Why Sohu says 'I'm never alone' (Uriel inside her mind).",
+          "basis": "source/chapters/ch097.txt:L102-L112"
+        }
+      ],
+      "page_turn": "Sarah's chest opens bloodlessly on the MacBook at a page turn; close on Sohu's exit line 'The mountains are still in one piece' or Nathanda's assignment on Elisha ben Abuyah.",
+      "reference_card_updates": [
+        "Caelius mangled/bloody",
+        "Sarah MacBook-heart & dust collapse",
+        "Sohu left-hand stump",
+        "Citadel West blackout lighting"
+      ],
+      "notes": [
+        "Use harsh chiaroscuro from the single Luminous Name glow throughout the chapter."
+      ]
+    },
+    {
+      "id": "b4-ch02",
+      "title": "Chapter 70: Nor For Itself Hath Any Care",
+      "source_coverage": [
+        "source/chapters/ch097.txt:L1-L131"
+      ],
+      "source_words": 3254,
+      "estimated_pages": {
+        "min": 14,
+        "max": 18,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Sohu rematerializes on Pike's Peak overlooking twilight Colorado Springs; miles-wide black cloud of demons arrives and Thamiel glides down",
+          "source_span": "source/chapters/ch097.txt:L6-L13"
+        },
+        {
+          "scene": "Sohu summons Sigh, reveals her scarred left-hand stump against 'the left hand of God', and duels Thamiel in Yetzirah (Colorado Springs -> Apokalypto -> Rev 9:3 minus 2 -> Rev 9:1)",
+          "source_span": "source/chapters/ch097.txt:L14-L23"
+        },
+        {
+          "scene": "Three demonic hosts overwhelm Sohu; three-stage cavalry arrival: Samyazaz's quetzal-crowned spirits vs. Adramelech, cowboy Gadiriel vs. Asmodeus, NASA-suited Neil Armstrong & San Franciscans on pillars of fire slaying Rahab in the ionosphere",
+          "source_span": "source/chapters/ch097.txt:L24-L35"
+        },
+        {
+          "scene": "Sohu meteors back to Pike's Peak; P/K wordplay duel (Apep/Kek vs. pikuach/kippah/kayak/kokab -> bakah/616); Thamiel breaks her shield and asks for last words: 'Knock... knock.'",
+          "source_span": "source/chapters/ch097.txt:L36-L66"
+        },
+        {
+          "scene": "Flashback to Uriel's hurricane cottage: Uriel edits Atziluth and performs the Sacred Kabbalistic Marriage of Minds with Sohu in a magic circle",
+          "source_span": "source/chapters/ch097.txt:L67-L104"
+        },
+        {
+          "scene": "Return to Pike's Peak: Sohu opens solid burning-gold eyes ('URIEL'), delivers the punchline, and unleashes ten-colored divine light that vaporizes Thamiel and the swarm, splitting Pike's Peak in two",
+          "source_span": "source/chapters/ch097.txt:L105-L131"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Thamiel's taunt about sending videos of Robin burning and being the left hand of God",
+          "source_span": "source/chapters/ch097.txt:L17-L20"
+        },
+        {
+          "why": "Neil Armstrong fulfilling Psalm 89:10 against Rahab under the cracked sky",
+          "source_span": "source/chapters/ch097.txt:L34-L35"
+        },
+        {
+          "why": "The Sacred Kabbalistic Marriage of Minds vows ('FOR GOD IS ONE / AND HIS NAME IS ONE / AND WE ARE ONE / AND IT IS DONE')",
+          "source_span": "source/chapters/ch097.txt:L93-L101"
+        },
+        {
+          "why": "Sohu's burning-gold eyes, 'URIEL-LY SHOULD HAVE KNOWN BETTER', ten-colored light, and split mountain",
+          "source_span": "source/chapters/ch097.txt:L111-L119, L131"
+        }
+      ],
+      "characters": [
+        "Sohu West",
+        "Thamiel",
+        "Samyazaz",
+        "Gadiriel",
+        "Neil Armstrong",
+        "Uriel (flashback & channeled)",
+        "Adramelech, Asmodeus, Rahab & demonic swarm"
+      ],
+      "settings": [
+        "Pike's Peak & Colorado Springs",
+        "Cirrus clouds & Ionosphere / cracked sky",
+        "Uriel's Hurricane & Cloudstuff Cottage (flashback)"
+      ],
+      "emotional_purpose": "Mythic action spectacle and escalating desperation, broken by tender comedy in the flashback and transcendent catharsis in the ten-colored blast.",
+      "must_not_reveal": [
+        {
+          "hide": "Uriel's presence inside Sohu before the Section II flashback.",
+          "basis": "source/chapters/ch097.txt:L67-L112"
+        }
+      ],
+      "page_turn": "End a right-hand page on Thamiel's 'Who's there?' to turn into the quiet cloudstuff flashback; then turn from 'Who's there?' (repeated) to a full-bleed closeup of Sohu's burning-gold eyes and a double-page spread of the ten-colored blast.",
+      "reference_card_updates": [
+        "Samyazaz true angelic form",
+        "Gadiriel cowboy-seraph",
+        "Neil Armstrong NASA spacesuit",
+        "Sohu burning-gold Uriel eyes",
+        "Pike's Peak split in two"
+      ],
+      "notes": [
+        "Render the Yetzirah wordplay (Colorado/*kel/Apokalypto, Ps & Ks, kayak -> kokab -> bakah) as glowing Hebrew/Latin typographic energy ribbons woven directly into the battle panels.",
+        "Omit Author's Note 10 (L132-L134)."
+      ]
+    },
+    {
+      "id": "b4-ch03",
+      "title": "Chapter 71: But For Another Gives Its Ease",
+      "source_coverage": [
+        "source/chapters/ch098.txt:L1-L203"
+      ],
+      "source_words": 5461,
+      "estimated_pages": {
+        "min": 16,
+        "max": 22,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Ana enters the dark, bare Captain's cabin aboard Not A Metaphor and says 'I know your True Name'",
+          "source_span": "source/chapters/ch098.txt:L9-L10"
+        },
+        {
+          "scene": "Visual essay on Leviathan = Malkuth = 496 (World Serpent, Tiamat, Moby Dick) intercut with flashback aboard All Your Heart where Comet King and Father Ellis realize the First Mate is Metatron and kneel",
+          "source_span": "source/chapters/ch098.txt:L12-L55"
+        },
+        {
+          "scene": "Ana names 'Metatron' and kneels; the Captain removes his dark glasses and reveals the whirlwind",
+          "source_span": "source/chapters/ch098.txt:L56-L64"
+        },
+        {
+          "scene": "Flashback to Ithaca living room: Aaron, Ana, and Erica debate what one question they would ask God (Explicit Name vs. Problem of Evil vs. ordered pair; 'Jonah whale. Noah ark.'); cut back to Ana asking Metatron about the problem of evil",
+          "source_span": "source/chapters/ch098.txt:L65-L133"
+        },
+        {
+          "scene": "God speaks out of the whirlwind and pulls Ana into Job's vision: golden thrones of perfection, the Garden of Universes (Aleph, Bet, and the distant edge where Adam Kadmon grows), Job covered in boils, and the cosmic panorama ('TELL THEM I SAID GO FISH')",
+          "source_span": "source/chapters/ch098.txt:L134-L174"
+        },
+        {
+          "scene": "Ana rejects the answer and indicts God over eternal Hell; God agrees Hell must not be eternal and says 'COME AND SEE'; the Leviathan engulfs and crushes Not A Metaphor",
+          "source_span": "source/chapters/ch098.txt:L175-L203"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Seven-sail sephirot ritual logic aboard All Your Heart and 'He's in all your heart'",
+          "source_span": "source/chapters/ch098.txt:L36-L44"
+        },
+        {
+          "why": "Erica, Ana, and Aaron's three questions (sets up Albion's composite purpose in Epilogue)",
+          "source_span": "source/chapters/ch098.txt:L67-L111"
+        },
+        {
+          "why": "God's Garden of Universes / sum-goodness theodicy and Adam Kadmon as seed",
+          "source_span": "source/chapters/ch098.txt:L136, L151-L157"
+        },
+        {
+          "why": "Ana's accusation over eternal Hell, God's 'WHICH IMPLIES THAT HELL MUST NOT BE ETERNAL', and Leviathan crushing the ship",
+          "source_span": "source/chapters/ch098.txt:L189-L203"
+        }
+      ],
+      "characters": [
+        "char-002 Ana Thurmond",
+        "Metatron (Captain / First Mate)",
+        "Comet King (flashback)",
+        "Father Ellis (flashback)",
+        "char-001 Aaron (flashback)",
+        "char-004 Erica (flashback)",
+        "Job (vision)",
+        "Leviathan"
+      ],
+      "settings": [
+        "Captain's Cabin aboard Not A Metaphor",
+        "All Your Heart (flashback)",
+        "Ithaca Living Room (flashback)",
+        "The Whirlwind & Garden of Universes (vision)"
+      ],
+      "emotional_purpose": "Philosophical awe and intimate warmth giving way to moral defiance and shocking, abrupt mortality.",
+      "must_not_reveal": [
+        {
+          "hide": "Do not hint that Ana or Erica survive the Leviathan's jaws.",
+          "basis": "source/chapters/ch098.txt:L201-L203"
+        }
+      ],
+      "page_turn": "Turn from the Comet King kneeling ('And the Comet King said —') directly onto Ana's 'Metatron.' and the removal of the dark glasses; close on a sudden, silent full-bleed splash of Leviathan's jaws snapping shut on Not A Metaphor.",
+      "reference_card_updates": [
+        "Metatron with dark glasses & whirlwind reveal",
+        "Job in dust/ashes with boils",
+        "Garden of Universes visual motif",
+        "Leviathan colossal maw"
+      ],
+      "notes": [
+        "Omit the Berkeley reading announcement (L204-L216).",
+        "Use distinct visual palettes to separate the four narrative layers: sea-dark ink (Not A Metaphor), warm archival sepia (All Your Heart), cozy golden lamp-light (Ithaca), and Blakean cosmic engraving (Job's whirlwind)."
+      ]
+    },
+    {
+      "id": "b4-ch04",
+      "title": "Chapter 72: And Builds A Heaven In Hell’s Despair",
+      "source_coverage": [
+        "source/chapters/ch099.txt:L1-L125"
+      ],
+      "source_words": 5030,
+      "estimated_pages": {
+        "min": 18,
+        "max": 24,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Exhausted Sohu returns to Citadel West and eats cookies; soldiers report the Other King routed the passes and approaches alone; THARMAS reboots",
+          "source_span": "source/chapters/ch099.txt:L10-L24"
+        },
+        {
+          "scene": "As the mountain shakes, Nathanda tells the story of Rabbi Meir redeeming unrepentant Elisha ben Abuyah through hidden rivers of sparks; Aaron testifies that the Comet King and his children inspired everyone; the blast door shatters",
+          "source_span": "source/chapters/ch099.txt:L25-L44"
+        },
+        {
+          "scene": "Aaron turns invisible; Other King kills Nathanda (Melek -> Moloch) and Caelius + THARMAS (Korban -> Keber, blue flames)",
+          "source_span": "source/chapters/ch099.txt:L45-L50"
+        },
+        {
+          "scene": "Jinxiang charges with Sigh naming Elisha ben Abuyah and misses; '[ELISHA BEN ABUYAH IS NOT MY TRUE NAME]'; Other King pulls back his crimson hood revealing the Comet King; Sigh flies to him and he kills Jinxiang",
+          "source_span": "source/chapters/ch099.txt:L51-L63"
+        },
+        {
+          "scene": "Sohu blasts her father down to a skeleton, but he regenerates; she refuses to curse his name and dies; Comet King looks straight at invisible Aaron: 'Aaron Smith-Teller.'",
+          "source_span": "source/chapters/ch099.txt:L64-L74"
+        },
+        {
+          "scene": "In black and silver on the Black Opal Throne, the Comet King comforts weeping Aaron and confesses his 15-year damnation plan to reach Hell for Robin",
+          "source_span": "source/chapters/ch099.txt:L75-L99"
+        },
+        {
+          "scene": "Aaron remembers Ana's Metatron encounter; Comet King reads it as a notarikon for the Shem haMephorash; seated on the throne with blood-coated Sigh, he mutters 'Somebody has to and no one else will' and plunges Sigh into his heart, intercut with Aaron's vision of Hell blooming into paradise",
+          "source_span": "source/chapters/ch099.txt:L100-L119"
+        },
+        {
+          "scene": "Blood pools, Luminous Name dies into total black silence; Genesis 1:2 narration; a tiny telepathic whisper: '[Blowhole-y of holies.]'",
+          "source_span": "source/chapters/ch099.txt:L120-L123"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Rabbi Meir's rivers of sparks speech and Aaron's 'I wanted to become the next Comet King'",
+          "source_span": "source/chapters/ch099.txt:L25-L43"
+        },
+        {
+          "why": "The crimson hood unmasking, Jinxiang's lack of surprise, and Sohu dying without cursing him",
+          "source_span": "source/chapters/ch099.txt:L61-L71"
+        },
+        {
+          "why": "Comet King's full confession ('I did it to save her') and the notarikon revelation",
+          "source_span": "source/chapters/ch099.txt:L89-L108"
+        },
+        {
+          "why": "'Sohu didn't scream', Rubaiyat verse, vision of Hell redeemed, 'Somebody has to and no one else will', and '[Blowhole-y of holies.]'",
+          "source_span": "source/chapters/ch099.txt:L110-L123"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "Comet King / Other King",
+        "Nathanda West",
+        "Caelius West",
+        "Jinxiang West",
+        "Sohu West",
+        "Rabbi Meir (visualized)",
+        "char-002 Ana (voice only at final panel)"
+      ],
+      "settings": [
+        "Citadel West throne room",
+        "Hell transformed into paradise (Aaron's vision)"
+      ],
+      "emotional_purpose": "Quiet solidarity shattered by devastating betrayal, horrified grief, tragic comprehension, and a single comic spark of hope in total darkness.",
+      "must_not_reveal": [
+        {
+          "hide": "The Other King's face until L61.",
+          "basis": "source/chapters/ch099.txt:L61"
+        },
+        {
+          "hide": "Any hint of Ana's survival before the final black page.",
+          "basis": "source/chapters/ch099.txt:L123"
+        }
+      ],
+      "page_turn": "Three major turns: (1) Hood pulls back to reveal the Comet King; (2) Comet King plunges Sigh into his heart intercut with Hell blooming; (3) All-black final page with one tiny luminous bracketed balloon: '[Blowhole-y of holies.]'.",
+      "reference_card_updates": [
+        "Other King crimson robes -> Unmasked Comet King in black & silver",
+        "Comet King skeleton regeneration",
+        "Hell redeemed vision (pillar, rain, flowers, Robin flying to him)",
+        "Citadel West ruined throne room in total dark"
+      ],
+      "notes": [
+        "Omit blog footer (L124-L125).",
+        "Keep Aaron visually transparent/outlined during Section II while under the Spectral Name, becoming solid again when the Comet King addresses him."
+      ]
+    },
+    {
+      "id": "b4-ch05",
+      "title": "Epilogue",
+      "source_coverage": [
+        "source/chapters/ch100.txt:L1-L80"
+      ],
+      "source_words": 1564,
+      "estimated_pages": {
+        "min": 8,
+        "max": 11,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "In the pitch-black throne room, voices awaken one by one in Aaron's mind via Kabbalistic marriage: Ana, Erica, Dylan, Uriel, Sohu, Sarah, and THARMAS",
+          "source_span": "source/chapters/ch100.txt:L9-L37"
+        },
+        {
+          "scene": "The seven minds destabilize and merge into Adam Kadmon / Albion (complete with Uriel's 'ALBION-EST' pun), realizing they combine supercomputer, kabbalah, revolutionary will, and theodicy to remake Earth",
+          "source_span": "source/chapters/ch100.txt:L38-L64"
+        },
+        {
+          "scene": "Albion speaks 'Thamiel'; the Devil appears wounded, bleeding ichor, leaning on his bident like a crutch, his second head weeping and begging 'Did I do good?'",
+          "source_span": "source/chapters/ch100.txt:L65-L73"
+        },
+        {
+          "scene": "Albion reflects on Ngo, Dylan, and the Other King as unsung heroes, laughs at the hollowness of evil under tzimtzum, says nothing, reverses the bident into a unident, and thrusts it to dissolve Thamiel into smoke",
+          "source_span": "source/chapters/ch100.txt:L74-L76"
+        },
+        {
+          "scene": "Holding the crystal blueprint of the cosmos and the beating heart of Adam Kadmon, Albion speaks the Explicit Name of God as the page erupts into pure light",
+          "source_span": "source/chapters/ch100.txt:L77-L80"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Chain of Kabbalistic marriages bringing Ana, Erica, Dylan, Sohu, Uriel, Sarah, and THARMAS together",
+          "source_span": "source/chapters/ch100.txt:L14-L37"
+        },
+        {
+          "why": "Albion synthesis ('A supercomputer. An encyclopaedic knowledge of kabbalah... A passion for revolution. And an answer to the problem of evil.')",
+          "source_span": "source/chapters/ch100.txt:L62"
+        },
+        {
+          "why": "Thamiel's 'Did I do good?', Albion's silence, the reversed unident, and speaking the Explicit Name of God",
+          "source_span": "source/chapters/ch100.txt:L71-L80"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron / Albion",
+        "char-002 Ana (voice/merged)",
+        "char-004 Erica (voice/merged)",
+        "Dylan Alvarez (voice/merged)",
+        "Sohu West (voice/merged)",
+        "Uriel (voice/merged)",
+        "Sarah & THARMAS (voice/merged)",
+        "Thamiel (wounded)"
+      ],
+      "settings": [
+        "Citadel West throne room (darkness transitioning to cosmic light)"
+      ],
+      "emotional_purpose": "Warm comic reunion rising into mythic synthesis, bittersweet mercy toward a broken adversary, and radiant rebirth.",
+      "must_not_reveal": [],
+      "page_turn": "Start in pure black with multiplying colored speech/thought balloons; turn on Thamiel's dissolution into a double-page crystal-seed cosmic blueprint; end on a wordless/single-line white-gold final page as the Explicit Name is spoken.",
+      "reference_card_updates": [
+        "Thamiel wounded/bleeding ichor leaning on bident as crutch",
+        "Unident (reversed bident)",
+        "Albion luminous aura / crystal blueprint motif"
+      ],
+      "notes": [
+        "Omit Scott Alexander's wrap-up postscript (L81-L100).",
+        "Include Will Godwin's one-word epigraph ('Yes') on the Epilogue title panel."
+      ]
+    }
+  ]
+}

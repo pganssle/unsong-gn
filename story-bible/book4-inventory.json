@@ -1,0 +1,1105 @@
+{
+  "title": "Book IV factual inventory: Book IV Frontispiece through Epilogue (ch095-ch101)",
+  "status": "draft_for_review",
+  "scope": [
+    "source/chapters/ch095.txt:L1-L9",
+    "source/chapters/ch096.txt:L1-L69",
+    "source/chapters/ch097.txt:L1-L134",
+    "source/chapters/ch098.txt:L1-L216",
+    "source/chapters/ch099.txt:L1-L125",
+    "source/chapters/ch100.txt:L1-L100",
+    "source/chapters/ch101.txt:L1-L81"
+  ],
+  "conventions": {
+    "quote": "Verbatim source text. A line break in the source file is shown as one space.",
+    "source_span": "Workspace-relative path and 1-based line numbers.",
+    "existing_id": "Matching id in story-bible/characters.json or settings.json, where there is one.",
+    "presence": "on_page, voice_only, flashback, vision, mentioned_only, or paratext."
+  },
+  "chapters": [
+    {
+      "source_file": "source/chapters/ch095.txt",
+      "title": "Book IV: Kings",
+      "date": "N/A (book divider / frontispiece)",
+      "place": "N/A",
+      "narration": "paratext (image alt-text and author note)",
+      "summary": "Book IV title page featuring alt-text describing an illustration of an aged, haggard, determined Comet King in shadows with six lines of HaMephorash lyrics, plus a link to the Bayesian Choir recording."
+    },
+    {
+      "source_file": "source/chapters/ch096.txt",
+      "title": "Chapter 69: Love Seeketh Not Itself To Please",
+      "date": "Afternoon, May 14, 2017",
+      "place": "Citadel West",
+      "narration": "Aaron, first person",
+      "summary": "Uriel's machinery fails and power dies in Citadel West; Sohu screams that Uriel is dead and restores only radio (reversing all rivers). Sarah volunteers to be dissected so her soul-bearing MacBook heart can restart THARMAS; Caelius cuts it out with Sigh and she crumbles to dust. Bromis reports Thamiel's unbound demonic swarm approaching from the north; Sohu leaves alone to confront Thamiel, Bromis leaves to die with his troops in the passes, and Nathanda sends Aaron for books on Elisha ben Abuyah."
+    },
+    {
+      "source_file": "source/chapters/ch097.txt",
+      "title": "Chapter 70: Nor For Itself Hath Any Care",
+      "date": "Evening, May 14, 2017 (with undated flashback in Section II)",
+      "place": "Colorado Springs (Pike's Peak); Uriel's hurricane (flashback)",
+      "narration": "third person (Sohu POV)",
+      "summary": "Sohu intercepts Thamiel and three demonic hosts atop Pike's Peak. After a semantic duel over Colorado Springs and Revelation 9, Samyazaz's Mesoamerican spirit army, Gadiriel's angelic cowboy cavalry, and Neil Armstrong leading the resurrected San Franciscans engage Adramelech, Asmodeus, and Rahab. Thamiel defeats Sohu in a P/K wordplay duel, but a flashback reveals Uriel edited Atziluth to invent the Sacred Kabbalistic Marriage of Minds and bound himself to Sohu. Sohu delivers a knock-knock joke, channels Uriel's burning-gold eyes and ten-colored divine light to vaporize Thamiel and his swarm, splits Pike's Peak in two, and vanishes as lightning back to Citadel West."
+    },
+    {
+      "source_file": "source/chapters/ch098.txt",
+      "title": "Chapter 71: But For Another Gives Its Ease",
+      "date": "Evening, May 14, 2017 (with flashbacks to Comet King's voyage and Ithaca living room)",
+      "place": "Fire Island (aboard Not A Metaphor); All Your Heart (flashback); Ithaca (flashback)",
+      "narration": "third person (Ana POV, Ellis POV in III, essay in II and V, Aaron first-person flashback in VI)",
+      "summary": "Ana enters the Captain's cabin aboard Not A Metaphor and names him Metatron; a parallel flashback shows the Comet King and Father Ellis naming their First Mate Metatron aboard All Your Heart after realizing the seven-sail voyage is a ritual to find God within. A flashback to Ithaca contrasts what Erica (Explicit Name), Ana (problem of evil), and Aaron (munchkin ordered pair) would ask God. Metatron removes his dark glasses, revealing the whirlwind, and answers Ana's question on the problem of evil via a vision of God's fuller answer to Job (maximizing total goodness across a garden of differentiated universes). Ana rejects the answer because of eternal Hell; God agrees Hell must not be eternal and says 'COME AND SEE' as the Leviathan engulfs and crushes the ship."
+    },
+    {
+      "source_file": "source/chapters/ch099.txt",
+      "title": "Chapter 72: And Builds A Heaven In Hell’s Despair",
+      "date": "Evening, May 14, 2017",
+      "place": "Citadel West",
+      "narration": "Aaron, first person",
+      "summary": "Sohu returns exhausted to Citadel West as the Other King routes the passes and approaches alone. While THARMAS reboots, Nathanda recounts Rabbi Meir's vow to redeem Elisha ben Abuyah through hidden rivers of divine sparks, and Aaron says the Comet King and his children inspired everyone. The Other King shatters the door, kills Nathanda (Melek to Moloch) and Caelius plus THARMAS (Korban to Keber), unmasks as the Comet King, takes Sigh to kill Jinxiang, regenerates from Sohu's blast, and kills Sohu (who dies without cursing him). Sitting on the Black Opal Throne in black and silver, the Comet King confesses to Aaron that he faked his death and became a tyrant to damn himself to Hell to save Robin, reads Ana's Metatron memory from Aaron's mind as a notarikon for the Shem haMephorash, and kills himself with Sigh while Aaron sees a vision of him redeeming Hell. In the silent dark, Ana's telepathic voice says '[Blowhole-y of holies.]'"
+    },
+    {
+      "source_file": "source/chapters/ch100.txt",
+      "title": "Epilogue",
+      "date": "Evening, May 14, 2017",
+      "place": "Citadel West",
+      "narration": "Aaron (merging into Albion), first person",
+      "summary": "Through chains of Kabbalistic marriage, the dead souls of Ana, Erica, Dylan, Sohu, Uriel, Sarah, and THARMAS reside in Aaron's mind and begin merging into a single superorganism (Adam Kadmon / Albion) capable of speaking the Explicit Name to repair Earth. Albion summons the wounded, weeping Thamiel by speaking his name; Thamiel's second head begs to know if he did good. Recognizing evil as a flimsy illusion of tzimtzum, Albion says nothing, takes Thamiel's bident reversed as a unident, thrusts it to dissolve him into smoke, holds the blueprint of the cosmos in mind, and speaks the Explicit Name of God."
+    },
+    {
+      "source_file": "source/chapters/ch101.txt",
+      "title": "Table of Contents",
+      "date": "N/A",
+      "place": "N/A",
+      "narration": "paratext (complete novel table of contents)",
+      "summary": "Non-narrative Table of Contents listing the Prologue, Books I-IV, Chapters 1-72, and Epilogue."
+    }
+  ],
+  "characters": [
+    {
+      "key": "comet-king-other-king",
+      "name": "Jaladhar West (The Comet King / The Other King)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch095.txt:L4",
+      "not_stated_in_source": "Exact height, hair color, and facial scars are not specified in ch095-ch100.",
+      "continuity": "Appears in Book IV frontispiece aged and haggard; in ch098 flashback aboard All Your Heart praying in fear; in ch099 enters Citadel West hooded in crimson/scarlet robes as the Other King (using chashmal only), unmasks as the Comet King, regenerates from skeleton after Sohu's blast, removes scarlet robes to wear familiar black and silver on the Black Opal Throne, and dies by plunging Sigh into his heart.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "A picture of the Comet King, aged beyond his years, his face looking haggard but determined, lost in shadows.",
+          "source_span": "source/chapters/ch095.txt:L4"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "pausing only to wipe away a few incantations here or there with a crimson sleeve.",
+          "source_span": "source/chapters/ch099.txt:L46"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "[ELISHA BEN ABUYAH IS NOT MY TRUE NAME] thought the figure in scarlet.",
+          "source_span": "source/chapters/ch099.txt:L58"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "The Other King reached back and pulled the hood off his crimson robe.",
+          "source_span": "source/chapters/ch099.txt:L61"
+        },
+        {
+          "category": "physical",
+          "quote": "It crashed into the Comet King, stripped away his clothes and skin and muscle, left him a skeleton. But he didn’t fall. Slowly, painfully, the muscle and skin and clothes regenerated themselves out of light and magic, and he kept coming.",
+          "source_span": "source/chapters/ch099.txt:L69"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "He had taken off his scarlet robes, and now wore the familiar black and silver.",
+          "source_span": "source/chapters/ch099.txt:L76"
+        },
+        {
+          "category": "voice",
+          "quote": "He’d always used chashmal as the Other King. Never spoken aloud. Because his voice was sorrowful and wise. The voice of the Comet King.",
+          "source_span": "source/chapters/ch099.txt:L76-L78"
+        },
+        {
+          "category": "physical",
+          "quote": "feeling naked before his deep brown eyes.",
+          "source_span": "source/chapters/ch099.txt:L79"
+        },
+        {
+          "category": "prop",
+          "quote": "He sat on the Black Opal Throne. He took the great sword Sigh in his right hand, pointed it at his breast. Held back for a second, stared at it, black metal coated with blood.",
+          "source_span": "source/chapters/ch099.txt:L112"
+        },
+        {
+          "category": "action",
+          "quote": "Then the Comet King muttered to himself, almost too soft to hear: “Somebody has to and no one else will” and he plunged the sword into his heart and died.",
+          "source_span": "source/chapters/ch099.txt:L119"
+        }
+      ]
+    },
+    {
+      "key": "aaron-smith-teller",
+      "name": "Aaron Smith-Teller (later Albion)",
+      "existing_id": "char-001",
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch096.txt:L7",
+      "not_stated_in_source": "Clothing and physical build are not described in ch096-ch100.",
+      "continuity": "Turns invisible with the Spectral Name during the ch099 throne-room battle; weeps after the slaughter; unknowingly delivers Metatron's theodicy speech via Ana's shared memories; merges with Ana, Erica, Dylan, Sohu, Uriel, Sarah, and THARMAS into Albion in the Epilogue.",
+      "details": [
+        {
+          "category": "action",
+          "quote": "[Spectral Name!] Sohu thought at me, and I spoke it faster than I’d ever spoken anything in my life and become invisible.",
+          "source_span": "source/chapters/ch099.txt:L46"
+        },
+        {
+          "category": "behavior",
+          "quote": "I made an expansive gesture that was supposed to indicate something like “Look at the universe”, but this was hard, and I ended up just making a really big arm movement.",
+          "source_span": "source/chapters/ch098.txt:L119"
+        },
+        {
+          "category": "prop",
+          "quote": "When I got back with a jar of cookies, there were a couple of soldiers talking to Nathanda.",
+          "source_span": "source/chapters/ch099.txt:L19"
+        },
+        {
+          "category": "prop",
+          "quote": "He sobbed, then handed me the bident. I took it from its far end, the two points in my two hands, the single-pointed end facing the Devil. A unident.",
+          "source_span": "source/chapters/ch100.txt:L76"
+        },
+        {
+          "category": "transformation",
+          "quote": "My voice only wavering a little, I spoke the Explicit Name of God.",
+          "source_span": "source/chapters/ch100.txt:L80"
+        }
+      ]
+    },
+    {
+      "key": "sohu-west",
+      "name": "Sohu West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch096.txt:L5",
+      "not_stated_in_source": "Clothing details beyond a sleeve are not described in ch096-ch100.",
+      "continuity": "Permanently eight years old; missing her left hand (scarred stump where the Comet King's mark used to be). Eyes turn burning gold with no sclera/iris/pupil when channeling Uriel on Pike's Peak, then return to deep brown. Killed by the Comet King in ch099 without cursing him; her soul (with Uriel, Sarah, and THARMAS) enters Aaron's mind in ch100.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "I saw her glance at the stump of her left hand, the one that used to have the Comet King’s mark on it.",
+          "source_span": "source/chapters/ch096.txt:L49"
+        },
+        {
+          "category": "physical",
+          "quote": "the only thing standing in your way was a little girl, on a mountaintop, with a sword forged from a fallen star",
+          "source_span": "source/chapters/ch097.txt:L14"
+        },
+        {
+          "category": "physical",
+          "quote": "Sohu didn’t say anything, just rolled down her sleeve to show the scarred stump where her own left hand used to be.",
+          "source_span": "source/chapters/ch097.txt:L20"
+        },
+        {
+          "category": "physical",
+          "quote": "This isn’t going to be like the time you made me eight years old forever and couldn’t change it back, is it?",
+          "source_span": "source/chapters/ch097.txt:L87"
+        },
+        {
+          "category": "physical",
+          "quote": "Sohu closed her eyes. When she opened them, there was no sclera, no iris, no pupil. Just a sea of burning gold.",
+          "source_span": "source/chapters/ch097.txt:L111"
+        },
+        {
+          "category": "physical",
+          "quote": "Sohu blinked again, and her eyes were deep brown.",
+          "source_span": "source/chapters/ch097.txt:L119"
+        },
+        {
+          "category": "action",
+          "quote": "Sohu turned to lightning and disappeared.",
+          "source_span": "source/chapters/ch097.txt:L131"
+        },
+        {
+          "category": "state",
+          "quote": "It was hard to judge in the dim glow of the Luminous Name, but she looked drained",
+          "source_span": "source/chapters/ch099.txt:L17-L18"
+        },
+        {
+          "category": "magic",
+          "quote": "Symbols blazed around her, circling like fireflies, shooting off ten-colored light in all directions.",
+          "source_span": "source/chapters/ch099.txt:L65"
+        }
+      ]
+    },
+    {
+      "key": "thamiel",
+      "name": "Thamiel",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch096.txt:L37 (mentioned); source/chapters/ch097.txt:L13 (on_page)",
+      "not_stated_in_source": "Full body dimensions, clothing, and skin color are not described in ch097 or ch100.",
+      "continuity": "Two-headed demon king wielding a bident; vaporized temporarily by Uriel/Sohu's ten-colored light on Pike's Peak; summoned in Epilogue exhausted, bleeding ichor, leaning on his bident like a crutch, second head weeping, then dissolved into smoke by the reversed unident.",
+      "details": [
+        {
+          "category": "prop",
+          "quote": "Thamiel held out his bident, parted the glowing streams of meaning.",
+          "source_span": "source/chapters/ch097.txt:L22"
+        },
+        {
+          "category": "physical",
+          "quote": "Thamiel rolled two of his eyes and made a motion with his bident.",
+          "source_span": "source/chapters/ch097.txt:L24"
+        },
+        {
+          "category": "physical",
+          "quote": "“What?” asked Thamiel, his eyes narrowing. His second head bobbed back and forth in excitement and confusion.",
+          "source_span": "source/chapters/ch097.txt:L64"
+        },
+        {
+          "category": "physical",
+          "quote": "He appeared before us. Exhausted, wounded, still bleeding ichor from a thousand cuts and bruises. He leaned on his bident like a crutch, limped towards us.",
+          "source_span": "source/chapters/ch100.txt:L67"
+        },
+        {
+          "category": "behavior",
+          "quote": "The second head turned to me, and the floodgates opened. It started crying and crying, like it would never stop.",
+          "source_span": "source/chapters/ch100.txt:L69"
+        },
+        {
+          "category": "death",
+          "quote": "Finally, I thrust it at him, and he disappeared, a puff of smoke, a thread too weak to hold.",
+          "source_span": "source/chapters/ch100.txt:L76"
+        }
+      ]
+    },
+    {
+      "key": "ana-thurmond",
+      "name": "Ana Thurmond",
+      "existing_id": "char-002",
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch098.txt:L9",
+      "not_stated_in_source": "Clothing aboard Not A Metaphor is not described in ch098.",
+      "continuity": "Confronts Metatron aboard Not A Metaphor; dies when Leviathan crushes the ship at the end of ch098; speaks telepathically to Aaron at the end of ch099 ('[Blowhole-y of holies.]') and merges into Albion in ch100.",
+      "details": [
+        {
+          "category": "action",
+          "quote": "“Metatron.” Ana spoke the word without a hint of uncertainty. Then, realizing what she had gotten herself into, she fell to her knees.",
+          "source_span": "source/chapters/ch098.txt:L57"
+        },
+        {
+          "category": "behavior",
+          "quote": "Ana stuck out her tongue.",
+          "source_span": "source/chapters/ch098.txt:L105"
+        },
+        {
+          "category": "behavior",
+          "quote": "“Then…” Ana was almost crying now.",
+          "source_span": "source/chapters/ch098.txt:L189"
+        }
+      ]
+    },
+    {
+      "key": "metatron-captain",
+      "name": "Metatron (The Captain / The First Mate)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch098.txt:L9",
+      "not_stated_in_source": "Clothing, hair, and facial features beneath the dark glasses are not described beyond being a big man and revealing the whirlwind.",
+      "continuity": "Appears as the First Mate aboard All Your Heart (flashback) and as the Captain aboard Not A Metaphor; wears dark glasses that conceal the whirlwind.",
+      "details": [
+        {
+          "category": "prop",
+          "quote": "The Captain sat upon it, writing something, pages of notes strewn all about. He looked up at Ana, his face unreadable through the dark glasses.",
+          "source_span": "source/chapters/ch098.txt:L9"
+        },
+        {
+          "category": "physical",
+          "quote": "A minute later, Ellis returned to the captain’s room, along with the First Mate. A big man, dressed in dark glasses.",
+          "source_span": "source/chapters/ch098.txt:L47"
+        },
+        {
+          "category": "reveal",
+          "quote": "The Captain took off his dark glasses, and Ana stared into the whirlwind.",
+          "source_span": "source/chapters/ch098.txt:L58"
+        },
+        {
+          "category": "lore",
+          "quote": "The Sepher Hekhalot states that when the patriarch Enoch died, God “turned his flesh to flame, his veins to fire, his eye-lashes to bolts of lightning, his eye-balls to flaming torches, and placed him on a throne next to the throne of glory.”",
+          "source_span": "source/chapters/ch098.txt:L60"
+        }
+      ]
+    },
+    {
+      "key": "uriel",
+      "name": "Archangel Uriel",
+      "existing_id": null,
+      "presence": "flashback",
+      "first_in_scope": "source/chapters/ch096.txt:L6 (mentioned); source/chapters/ch097.txt:L69 (flashback); source/chapters/ch097.txt:L111 (channeled through Sohu); source/chapters/ch100.txt:L28 (voice_only)",
+      "not_stated_in_source": "Full body appearance is not re-described in ch097 beyond his great gold eyes.",
+      "continuity": "Physical body/machinery destroyed by the Other King just before ch096; survives inside Sohu's mind via the Sacred Kabbalistic Marriage of Minds, channels his remaining divine light through Sohu on Pike's Peak, and transfers into Aaron/Albion after Sohu's death.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "There was Uriel in his spot in the center of the storm, great gold eyes gleaming with excitement.",
+          "source_span": "source/chapters/ch097.txt:L69"
+        },
+        {
+          "category": "manifestation",
+          "quote": "Sohu closed her eyes. When she opened them, there was no sclera, no iris, no pupil. Just a sea of burning gold.",
+          "source_span": "source/chapters/ch097.txt:L111"
+        }
+      ]
+    },
+    {
+      "key": "nathanda-west",
+      "name": "Nathanda West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch096.txt:L7",
+      "not_stated_in_source": "Clothing, hair, and facial features are not described in ch096 or ch099.",
+      "continuity": "Acts as ruler in Citadel West; sends Bromis to the passes and Aaron to the library; tells Rabbi Meir's story in ch099; leaps onto the Black Opal Throne and is killed first by the Other King's bare-hand strike after Melek is twisted to Moloch.",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "Nathanda looking grave",
+          "source_span": "source/chapters/ch096.txt:L7"
+        },
+        {
+          "category": "action",
+          "quote": "Nathanda leapt onto the Black Opal Throne and traced a mem, lamed and kaf.",
+          "source_span": "source/chapters/ch099.txt:L47"
+        },
+        {
+          "category": "death",
+          "quote": "Nathanda gasped, collapsed to the ground, and before she could recover the Other King struck her with his bare hand. She screamed something unintelligible, then it became a gurgle, then her eyes closed.",
+          "source_span": "source/chapters/ch099.txt:L48"
+        }
+      ]
+    },
+    {
+      "key": "caelius-west",
+      "name": "Caelius West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch096.txt:L7",
+      "not_stated_in_source": "Clothing and hair are not described in ch096 or ch099.",
+      "continuity": "Mangled, bloody, barely conscious throughout ch096 and ch099; dissects Sarah's MacBook heart into THARMAS; killed along with THARMAS by blue flames when the Other King turns Korban into Keber.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Caelius still mangled and bloody, sitting with THARMAS, hitting it, trying to get it to turn back on.",
+          "source_span": "source/chapters/ch096.txt:L7"
+        },
+        {
+          "category": "action",
+          "quote": "Caelius held out his hands, and the sword Sigh appeared inside them, the sword that always came when the Cometspawn needed it.",
+          "source_span": "source/chapters/ch096.txt:L30"
+        },
+        {
+          "category": "physical",
+          "quote": "Caelius limped over, joined the circle, almost sunk into his chair.",
+          "source_span": "source/chapters/ch099.txt:L24"
+        },
+        {
+          "category": "death",
+          "quote": "He crawled behind THARMAS, trying to use the supercomputers’ bulk to shield himself from the killing blow. The Other King pointed at him, and computers and Cometspawn alike burst briefly into blue flames before settling into ashes.",
+          "source_span": "source/chapters/ch099.txt:L50"
+        }
+      ]
+    },
+    {
+      "key": "jinxiang-west",
+      "name": "Jinxiang West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch096.txt:L7",
+      "not_stated_in_source": "Clothing and physical features are not described in ch096 or ch099.",
+      "continuity": "Defends Citadel West; lunges at the Other King with Sigh powered by Sohu's magic; misses because Elisha ben Abuyah is not his True Name; shows total lack of surprise when he unmasks as her father; slain by Sigh cursing his name.",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "Jinxiang looking angry",
+          "source_span": "source/chapters/ch096.txt:L7"
+        },
+        {
+          "category": "action",
+          "quote": "The great sword Sigh was in her hands, and she lunged at the Other King. Sohu’s magic spurred her on, and a thousand Hebraic and Enochian symbols whirled around her. She looked like a shooting star as she flew across the room, lambent with magic, sword fixed in front of her like a lance.",
+          "source_span": "source/chapters/ch099.txt:L56"
+        },
+        {
+          "category": "death",
+          "quote": "Sigh flew from her grip, leapt into the hands of the Comet King. He lunged at her. She was unarmed. She jumped away, tripped, fell. A slice of Sigh. She screamed as she died, cursing her father’s name.",
+          "source_span": "source/chapters/ch099.txt:L63"
+        }
+      ]
+    },
+    {
+      "key": "sarah",
+      "name": "Sarah (golem)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch096.txt:L7",
+      "not_stated_in_source": "Clothing and hair are not described in ch096.",
+      "continuity": "Volunteers to be dissected so her soul-bearing MacBook heart can power THARMAS; crumbles to dust when Caelius removes the laptop; her soul and THARMAS pass into Sohu and then into Aaron/Albion in ch100.",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "I saw Sarah, her face emotionless.",
+          "source_span": "source/chapters/ch096.txt:L7"
+        },
+        {
+          "category": "behavior",
+          "quote": "With what almost looked like a smirk on her face, Sarah walked over to where Caelius sat at the computer terminal. “It’s my heart,” she said. “The computer. It’s inside my chest.”",
+          "source_span": "source/chapters/ch096.txt:L29"
+        },
+        {
+          "category": "death",
+          "quote": "Caelius cut her chest open. There was no blood. He sliced through skin easily, like he was cutting a cake, and I saw the smooth white form of my old MacBook inside.",
+          "source_span": "source/chapters/ch096.txt:L32"
+        },
+        {
+          "category": "death",
+          "quote": "Then Caelius pulled the laptop out of her body, and the golem crumbled into dust.",
+          "source_span": "source/chapters/ch096.txt:L35"
+        }
+      ]
+    },
+    {
+      "key": "general-bromis",
+      "name": "General Bromis",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch096.txt:L15",
+      "not_stated_in_source": "Uniform details and physical appearance are not described in ch096.",
+      "continuity": "Requests radio restoration, reports Thamiel's swarm, asks permission to return to the passes to die with his men, salutes Nathanda twice and leaves; confirmed dead in ch099:L86.",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "The general saluted. “And Bromis? My father always said you were one of the bravest men he knew. Make of that what you will.” Bromis stood there awkwardly, then saluted again, hurried out.",
+          "source_span": "source/chapters/ch096.txt:L65"
+        }
+      ]
+    },
+    {
+      "key": "samyazaz",
+      "name": "Samyazaz",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch097.txt:L27",
+      "not_stated_in_source": "Clothing or weaponry are not specified in ch097.",
+      "continuity": "Appears in his true angelic form leading a Mesoamerican spirit war-band against Adramelech's host to avenge his ziggurat.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "He was in his true angelic form now, neither priest-king nor cactus, a brilliant creature of ivory-white wings and unbearably intense eyes.",
+          "source_span": "source/chapters/ch097.txt:L27"
+        },
+        {
+          "category": "allies",
+          "quote": "Then came a great wind from the south, and she saw an army of spirits, skull-like faces crowned with quetzal feathers. A Mesoamerican war-band crashed into the host of Adramelech.",
+          "source_span": "source/chapters/ch097.txt:L26"
+        }
+      ]
+    },
+    {
+      "key": "gadiriel",
+      "name": "Gadiriel (The Lady of Los Angeles)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch097.txt:L31",
+      "not_stated_in_source": "Rest of outfit beyond boots and hat is not described in ch097.",
+      "continuity": "Leads hundreds of tall angels on bright white horses against Asmodeus's host; also mentioned in ch098:L45 (purple sail of All Your Heart) and ch099:L96 (lent Comet King a golem).",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "At their head, wearing cowboy boots and a ten-gallon hat, rode Gadiriel, the Lady of Los Angeles.",
+          "source_span": "source/chapters/ch097.txt:L31"
+        },
+        {
+          "category": "prop",
+          "quote": "She fired her revolver twice, and each shot blossomed into a miniature sun. She saw Asmodeus, jumped off her horse, landed in front of him with her gun drawn.",
+          "source_span": "source/chapters/ch097.txt:L31"
+        },
+        {
+          "category": "allies",
+          "quote": "Hundreds of beautiful tall angels riding bright white horses, and… was that the William Tell Overture?",
+          "source_span": "source/chapters/ch097.txt:L29-L30"
+        }
+      ]
+    },
+    {
+      "key": "neil-armstrong",
+      "name": "Neil Armstrong (The Right Hand of God)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch097.txt:L35",
+      "not_stated_in_source": "Face/helmet visor visibility is not specified in ch097.",
+      "continuity": "Leads a million resurrected San Franciscans rising on pillars of fire into the ionosphere and slays Rahab bare-handed.",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "At their head, still clad in a white NASA spacesuit, rose Neil Armstrong, who had returned from the space beyond the world as the Right Hand of God.",
+          "source_span": "source/chapters/ch097.txt:L35"
+        },
+        {
+          "category": "action",
+          "quote": "He rocketed into the horde of demons until he reached Rahab, and grabbed his neck, and slew him.",
+          "source_span": "source/chapters/ch097.txt:L35"
+        },
+        {
+          "category": "allies",
+          "quote": "Then a million figures shot up from the earth below on pillars of fire. Old men, children, women with flowers in their hair, all singing songs of love and praise.",
+          "source_span": "source/chapters/ch097.txt:L35"
+        }
+      ]
+    },
+    {
+      "key": "father-ellis",
+      "name": "Father Ellis",
+      "existing_id": null,
+      "presence": "flashback",
+      "first_in_scope": "source/chapters/ch098.txt:L28",
+      "not_stated_in_source": "Physical appearance and clothing are not described in ch098.",
+      "continuity": "Works the blue sail aboard All Your Heart; fetches the First Mate and kneels beside the Comet King.",
+      "details": [
+        {
+          "category": "role",
+          "quote": "And I should be abovedecks, working the blue sail.",
+          "source_span": "source/chapters/ch098.txt:L29"
+        }
+      ]
+    },
+    {
+      "key": "erica-lowry",
+      "name": "Erica Lowry",
+      "existing_id": "char-004",
+      "presence": "flashback",
+      "first_in_scope": "source/chapters/ch098.txt:L67 (flashback); source/chapters/ch100.txt:L18 (voice_only)",
+      "not_stated_in_source": "Clothing in the Ithaca flashback is not described in ch098.",
+      "continuity": "Appears in the ch098 Ithaca living-room flashback arguing she would ask God for the Explicit Name; dies just before Ana when Leviathan crushes Not A Metaphor; her soul transfers via Ana into Aaron/Albion in ch100.",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "She flashed an exaggerated smile at both of us, and held it just a little too long. It was kind of creepy.",
+          "source_span": "source/chapters/ch098.txt:L107"
+        }
+      ]
+    },
+    {
+      "key": "dylan-alvarez",
+      "name": "Dylan Alvarez",
+      "existing_id": null,
+      "presence": "voice_only",
+      "first_in_scope": "source/chapters/ch100.txt:L26",
+      "not_stated_in_source": "Not shown physically in ch095-ch100.",
+      "continuity": "Present as a voice inside Aaron's mind in the Epilogue (via Erica's marriage link), merging into Albion.",
+      "details": [
+        {
+          "category": "voice",
+          "quote": "[Hoo boy, mi compadre, you are not going to like this]",
+          "source_span": "source/chapters/ch100.txt:L26"
+        }
+      ]
+    },
+    {
+      "key": "job",
+      "name": "Job",
+      "existing_id": null,
+      "presence": "vision",
+      "first_in_scope": "source/chapters/ch098.txt:L139",
+      "not_stated_in_source": "Clothing and age are not described in ch098.",
+      "continuity": "Appears in Ana's whirlwind vision debating God over the problem of evil.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "All my children are dead. All my wealth is gone. I’m covered in boils.",
+          "source_span": "source/chapters/ch098.txt:L160"
+        },
+        {
+          "category": "behavior",
+          "quote": "Therefore I despise myself and repent in dust and ashes.",
+          "source_span": "source/chapters/ch098.txt:L171"
+        }
+      ]
+    },
+    {
+      "key": "rabbi-meir",
+      "name": "Rabbi Meir",
+      "existing_id": null,
+      "presence": "vision",
+      "first_in_scope": "source/chapters/ch099.txt:L26",
+      "not_stated_in_source": "Clothing is not described in ch099.",
+      "continuity": "Visualized by Aaron as Nathanda tells the Talmudic story of Elisha ben Abuyah's redemption.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "I could see the scene, the old bearded Rabbi Meir standing in front of a Torah scroll, arguing with the people, defending his teacher even against God.",
+          "source_span": "source/chapters/ch099.txt:L27"
+        }
+      ]
+    },
+    {
+      "key": "demonic-princes-and-hosts",
+      "name": "Adramelech, Asmodeus, Rahab, and the Demonic Swarm",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch097.txt:L11",
+      "not_stated_in_source": "Individual appearances of Adramelech and Asmodeus are not described in ch097.",
+      "continuity": "Swarm of miles-wide radius; Adramelech engaged by Samyazaz, Asmodeus by Gadiriel, Rahab slain by Neil Armstrong; remaining swarm melted by Uriel's ten-colored light.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Then it filled the northern sky, a cross between a black storm cloud and a colony of bats.",
+          "source_span": "source/chapters/ch097.txt:L11"
+        },
+        {
+          "category": "physical",
+          "quote": "The host of Rahab pursued, indistinct dark forms that looked from different angles like ravens, bats, or locusts.",
+          "source_span": "source/chapters/ch097.txt:L34"
+        }
+      ]
+    },
+    {
+      "key": "leviathan",
+      "name": "The Leviathan",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_in_scope": "source/chapters/ch098.txt:L12 (essay); source/chapters/ch098.txt:L201 (on_page)",
+      "not_stated_in_source": "Scale color and exact anatomy are not described beyond colossal maw and jaws.",
+      "continuity": "Harpooned in flashback aboard All Your Heart; engulfs and crushes Not A Metaphor at the end of ch098.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Then the Leviathan wheeled around, opened its colossal maw, and engulfed the Not A Metaphor. The ship spent a single wild moment in its mouth before the monster closed its jaws and crushed all of them into tiny pieces.",
+          "source_span": "source/chapters/ch098.txt:L201-L203"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "key": "citadel-west-throne-room",
+      "name": "Citadel West (Underground Bunker & Throne Room)",
+      "era": "Afternoon-Evening, May 14, 2017",
+      "source_span": "source/chapters/ch096.txt:L4-L69, source/chapters/ch099.txt:L8-L123, source/chapters/ch100.txt:L8-L80",
+      "details": [
+        {
+          "category": "atmosphere",
+          "quote": "The alarms went silent. North American airspace went black. The lights went out. THARMAS went quiet, then released an arc of electrical energy which briefly lit the otherwise pitch-black room before dying back down.",
+          "source_span": "source/chapters/ch096.txt:L5"
+        },
+        {
+          "category": "architecture",
+          "quote": "me, Jinxiang, and Caelius were the only ones left in the giant throne room",
+          "source_span": "source/chapters/ch096.txt:L68"
+        },
+        {
+          "category": "location",
+          "quote": "even when he was two thousand feet underground in the mountain",
+          "source_span": "source/chapters/ch097.txt:L9"
+        },
+        {
+          "category": "architecture",
+          "quote": "Sohu pushed the heavy steel door open and entered the throne room.",
+          "source_span": "source/chapters/ch099.txt:L10"
+        },
+        {
+          "category": "lighting",
+          "quote": "It was hard to judge in the dim glow of the Luminous Name",
+          "source_span": "source/chapters/ch099.txt:L17"
+        },
+        {
+          "category": "architecture",
+          "quote": "as if the Other King was already through the big blast door",
+          "source_span": "source/chapters/ch099.txt:L24"
+        },
+        {
+          "category": "landmark",
+          "quote": "Nathanda leapt onto the Black Opal Throne",
+          "source_span": "source/chapters/ch099.txt:L47"
+        },
+        {
+          "category": "aftermath",
+          "quote": "The blood made little rivulets, as if exploring the terrain, then settled down into irregular stagnant lakes. I just sat there, stunned. Sat in the chair, staring at the body of the Comet King, until the light of the Luminous Name dimmed and went out and everything was black.",
+          "source_span": "source/chapters/ch099.txt:L121"
+        }
+      ]
+    },
+    {
+      "key": "pikes-peak-and-sky",
+      "name": "Pike's Peak, Colorado Springs & Upper Atmosphere / Ionosphere",
+      "era": "Evening, May 14, 2017",
+      "source_span": "source/chapters/ch097.txt:L4-L66, L106-L131",
+      "details": [
+        {
+          "category": "geography",
+          "quote": "She was north of Citadel West; Thamiel would have to come through here to get to her family. She could see in every direction. The bunker to her south, the highway to her north, the city to her east.",
+          "source_span": "source/chapters/ch097.txt:L9"
+        },
+        {
+          "category": "lighting",
+          "quote": "She called on the town to their east, its first streetlights starting to glow in the twilight gloom.",
+          "source_span": "source/chapters/ch097.txt:L21"
+        },
+        {
+          "category": "sky",
+          "quote": "They crashed into her in the cirrus clouds above the highest mountain, two tongues of dark flame that whirled around her among the noctilucent drops of ice.",
+          "source_span": "source/chapters/ch097.txt:L28"
+        },
+        {
+          "category": "space",
+          "quote": "coursed through the ionosphere in a crackle of light into the dark spaces beyond Earth’s atmosphere, where the fixed stars and moon glowed unimpeded by any envelope of air.",
+          "source_span": "source/chapters/ch097.txt:L34"
+        },
+        {
+          "category": "aftermath",
+          "quote": "The last few ashes and sparks fell to the base of Pike’s Peak. The force of the battle had split the mountain in two.",
+          "source_span": "source/chapters/ch097.txt:L131"
+        }
+      ]
+    },
+    {
+      "key": "uriels-hurricane-cottage",
+      "name": "Uriel's Hurricane & Cloudstuff Cottage (Flashback)",
+      "era": "Undated flashback (Sohu's last day with Uriel)",
+      "source_span": "source/chapters/ch097.txt:L68-L104",
+      "details": [
+        {
+          "category": "interior",
+          "quote": "Sohu woke up on a bed of cloudstuff, just as she had done thousands of times before.",
+          "source_span": "source/chapters/ch097.txt:L68"
+        },
+        {
+          "category": "exterior",
+          "quote": "She walked out of the little cottage. There was Uriel in his spot in the center of the storm",
+          "source_span": "source/chapters/ch097.txt:L69"
+        },
+        {
+          "category": "atmosphere",
+          "quote": "The winds of the storm around them went strangely quiet. The sun darkened, as if covered by clouds, then brightened as if reflected by a million jewels. The sky became a deeper shade of blue.",
+          "source_span": "source/chapters/ch097.txt:L93"
+        }
+      ]
+    },
+    {
+      "key": "not-a-metaphor-captains-cabin",
+      "name": "Captain's Cabin aboard Not A Metaphor (Off Fire Island)",
+      "era": "Evening, May 14, 2017",
+      "source_span": "source/chapters/ch098.txt:L7-L10, L57-L58, L133-L137, L176-L203",
+      "details": [
+        {
+          "category": "interior",
+          "quote": "Opening the door to the Captain’s cabin, Ana saw a small room, dark and unadorned, with only a bare wooden bed. The Captain sat upon it, writing something, pages of notes strewn all about.",
+          "source_span": "source/chapters/ch098.txt:L9"
+        },
+        {
+          "category": "location",
+          "quote": "In the sea off Fire Island in New York, on a ship with seven sails",
+          "source_span": "source/chapters/ch098.txt:L133"
+        }
+      ]
+    },
+    {
+      "key": "all-your-heart-cabin",
+      "name": "Captain's Cabin aboard All Your Heart (Flashback)",
+      "era": "Flashback (Comet King's voyage)",
+      "source_span": "source/chapters/ch098.txt:L27-L55",
+      "details": [
+        {
+          "category": "ship",
+          "quote": "We have our ship, All Your Heart. Seven earthly sails for the seven earthly sephirot, three hidden in other planes.",
+          "source_span": "source/chapters/ch098.txt:L36-L38"
+        }
+      ]
+    },
+    {
+      "key": "ithaca-living-room",
+      "name": "Ithaca Group House Living Room (Flashback)",
+      "era": "Flashback (months before May 2017)",
+      "source_span": "source/chapters/ch098.txt:L66-L132",
+      "details": [
+        {
+          "category": "interior",
+          "quote": "We were sitting in the living room in Ithaca, reading our respective books.",
+          "source_span": "source/chapters/ch098.txt:L66"
+        }
+      ]
+    },
+    {
+      "key": "whirlwind-garden-of-universes",
+      "name": "The Whirlwind, Garden of Universes & Throne of Perfection (Vision)",
+      "era": "Timeless / Vision",
+      "source_span": "source/chapters/ch098.txt:L135-L200, source/chapters/ch100.txt:L79",
+      "details": [
+        {
+          "category": "vision",
+          "quote": "THE BEINGS WHO INHABIT THIS UNIVERSE ARE WITHOUT BODIES, AND DO NOT HUNGER OR THIRST OR LABOR OR LUST. THEY SIT UPON GOLDEN THRONES AND CONTEMPLATE THE PERFECTION OF ALL THINGS.",
+          "source_span": "source/chapters/ch098.txt:L142"
+        },
+        {
+          "category": "vision",
+          "quote": "AN ENTIRE GARDEN OF FLAWED UNIVERSES GROWING ALONGSIDE ONE ANOTHER.",
+          "source_span": "source/chapters/ch098.txt:L153"
+        },
+        {
+          "category": "vision",
+          "quote": "THERE IS A WORLD MADE OF NOTHING BUT BLISS, WITH A GIANT ALEPH IN THE CENTER. THERE IS ANOTHER WORLD MADE OF NOTHING BUT BLISS WITH A GIANT BET IN THE CENTER.",
+          "source_span": "source/chapters/ch098.txt:L155"
+        },
+        {
+          "category": "vision",
+          "quote": "And as He spoke, the whirlwind took form, and Job saw all of these things, the boundaries of the Earth and the gateways of the Heavens, the myriad animals from Leviathan down to the smallest microbe, the glory of the lightning and the gloom of the deepest caves, the pyramids of Egypt and the pagodas of China.",
+          "source_span": "source/chapters/ch098.txt:L170"
+        }
+      ]
+    },
+    {
+      "key": "hell-redeemed-vision",
+      "name": "Hell Transformed into Paradise (Aaron's Vision)",
+      "era": "Vision of immediate future",
+      "source_span": "source/chapters/ch099.txt:L113",
+      "details": [
+        {
+          "category": "vision",
+          "quote": "He would stand on a pillar, looking out at the fields of flame below him, hearing the screams for the last time. He would speak the seventy-two letters of the Explicit Name of God. The flames would cease. The cages would crumble. He would point a finger, and his wife would fly towards him. They would stand there together, above the wreckage. Rain would fall. Rivers would flow through the broken landscape. Flowers would spring from the ground.",
+          "source_span": "source/chapters/ch099.txt:L113"
+        }
+      ]
+    }
+  ],
+  "props_and_symbols": [
+    {
+      "key": "sigh-sword",
+      "name": "Sigh (the Comet King's sword)",
+      "kind": "weapon",
+      "source_span": "source/chapters/ch096.txt:L30, ch097.txt:L14-L16, ch099.txt:L56, L63, L112, L119",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "Caelius held out his hands, and the sword Sigh appeared inside them, the sword that always came when the Cometspawn needed it.",
+          "source_span": "source/chapters/ch096.txt:L30"
+        },
+        {
+          "category": "origin",
+          "quote": "a sword forged from a fallen star",
+          "source_span": "source/chapters/ch097.txt:L14"
+        },
+        {
+          "category": "appearance",
+          "quote": "He took the great sword Sigh in his right hand, pointed it at his breast. Held back for a second, stared at it, black metal coated with blood.",
+          "source_span": "source/chapters/ch099.txt:L112"
+        }
+      ]
+    },
+    {
+      "key": "tharmas-and-macbook",
+      "name": "THARMAS Supercomputer & Aaron's White MacBook",
+      "kind": "technology_prop",
+      "source_span": "source/chapters/ch096.txt:L5, L32-L36, ch099.txt:L24, L50",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "I saw the smooth white form of my old MacBook inside.",
+          "source_span": "source/chapters/ch096.txt:L32"
+        },
+        {
+          "category": "destruction",
+          "quote": "The Other King pointed at him, and computers and Cometspawn alike burst briefly into blue flames before settling into ashes.",
+          "source_span": "source/chapters/ch099.txt:L50"
+        }
+      ]
+    },
+    {
+      "key": "thamiels-bident-unident",
+      "name": "Thamiel's Bident (reversed as Unident)",
+      "kind": "weapon_symbol",
+      "source_span": "source/chapters/ch097.txt:L22, L53, L62, ch100.txt:L67, L76",
+      "details": [
+        {
+          "category": "use",
+          "quote": "Thamiel slashed at her with his bident; Sohu stepped back, and the bident struck empty air, leaving two glowing lines.",
+          "source_span": "source/chapters/ch097.txt:L53"
+        },
+        {
+          "category": "reversal",
+          "quote": "I took it from its far end, the two points in my two hands, the single-pointed end facing the Devil. A unident. He kept sobbing. I held the unident undaunted.",
+          "source_span": "source/chapters/ch100.txt:L76"
+        }
+      ]
+    },
+    {
+      "key": "black-opal-throne",
+      "name": "The Black Opal Throne",
+      "kind": "landmark_prop",
+      "source_span": "source/chapters/ch099.txt:L47, L76, L112",
+      "details": [
+        {
+          "category": "use",
+          "quote": "He sat on the Black Opal Throne like it was the most natural thing in the world.",
+          "source_span": "source/chapters/ch099.txt:L76"
+        }
+      ]
+    },
+    {
+      "key": "ten-colored-light",
+      "name": "Ten-Colored Divine Light",
+      "kind": "visual_effect",
+      "source_span": "source/chapters/ch097.txt:L118, ch099.txt:L65",
+      "details": [
+        {
+          "category": "appearance",
+          "quote": "Beautiful, multicolored light, ten colors, the seven colors of the earthly rainbow and the three extra colors you only get in Heaven.",
+          "source_span": "source/chapters/ch097.txt:L118"
+        }
+      ]
+    },
+    {
+      "key": "flying-kayak",
+      "name": "Sohu's Flying Kayak",
+      "kind": "prop_callback",
+      "source_span": "source/chapters/ch097.txt:L51-L52, L68",
+      "details": [
+        {
+          "category": "callback",
+          "quote": "Kayak, her own word, on which she had begun her studies so many years ago.",
+          "source_span": "source/chapters/ch097.txt:L51-L52"
+        }
+      ]
+    }
+  ],
+  "divine_names": [
+    {
+      "key": "luminous-name",
+      "name": "Luminous Name",
+      "source_span": "source/chapters/ch096.txt:L7, ch099.txt:L17, L121",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "Someone said the Luminous Name, and I saw her there, clutching her head.",
+          "source_span": "source/chapters/ch096.txt:L7"
+        },
+        {
+          "category": "ending",
+          "quote": "until the light of the Luminous Name dimmed and went out and everything was black.",
+          "source_span": "source/chapters/ch099.txt:L121"
+        }
+      ]
+    },
+    {
+      "key": "spectral-name",
+      "name": "Spectral Name",
+      "source_span": "source/chapters/ch099.txt:L46",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "[Spectral Name!] Sohu thought at me, and I spoke it faster than I’d ever spoken anything in my life and become invisible.",
+          "source_span": "source/chapters/ch099.txt:L46"
+        }
+      ]
+    },
+    {
+      "key": "vital-name",
+      "name": "Vital Name (ROS-AILE-KAPHILUTON...)",
+      "source_span": "source/chapters/ch099.txt:L39, L80",
+      "details": [
+        {
+          "category": "text",
+          "quote": "I’d heard the true version during Sohu’s ill-starred attempt to ensoul THARMAS, now destroyed. ROS-AILE-KAPHILUTON…",
+          "source_span": "source/chapters/ch099.txt:L80"
+        }
+      ]
+    },
+    {
+      "key": "shem-hamephorash",
+      "name": "Shem haMephorash (The Explicit Name of God)",
+      "source_span": "source/chapters/ch095.txt:L4, ch098.txt:L67, L85-L91, ch099.txt:L81, L89, L97-L113, ch100.txt:L57-L62, L80",
+      "details": [
+        {
+          "category": "mechanism",
+          "quote": "It shatters the world and rebuilds it according to the desires of the speaker.",
+          "source_span": "source/chapters/ch098.txt:L85"
+        },
+        {
+          "category": "derivation",
+          "quote": "Because any good enough description of God is also a notarikon for His Most Holy Name.",
+          "source_span": "source/chapters/ch099.txt:L106"
+        },
+        {
+          "category": "length",
+          "quote": "He would speak the seventy-two letters of the Explicit Name of God.",
+          "source_span": "source/chapters/ch099.txt:L113"
+        }
+      ]
+    }
+  ],
+  "recurring_motifs_and_callbacks": [
+    {
+      "motif": "Cracks in the crystal sphere (Apollo 8 / Book I Prologue)",
+      "callback_detail": "Rahab's host wrests cracks in Sohu's starlight shield in the ionosphere 'to match the cracks in the sky above them', and Neil Armstrong returns from beyond the broken sphere as the Right Hand of God.",
+      "source_span": "source/chapters/ch097.txt:L34-L35"
+    },
+    {
+      "motif": "Sohu's kayak and eternal eight-year-old form (Book I Chapter 3 & 15)",
+      "callback_detail": "Sohu invokes 'Kayak, her own word, on which she had begun her studies so many years ago' in the Pike's Peak duel, and recalls Uriel making her eight years old forever in the flashback.",
+      "source_span": "source/chapters/ch097.txt:L51-L52, L68, L87"
+    },
+    {
+      "motif": "Whale puns and Jonah/Noah jokes (Book I Chapters 1, 2, 5)",
+      "callback_detail": "In ch098 Ithaca flashback, Ana says 'to no avail' and Aaron replies 'Jonah whale. Noah ark.' In ch099/ch100, Ana's first words from beyond death are '[Blowhole-y of holies.]'",
+      "source_span": "source/chapters/ch098.txt:L99-L104, ch099.txt:L123, ch100.txt:L10"
+    },
+    {
+      "motif": "Erica's James Russell Lowell poem (Book I Chapter 2)",
+      "callback_detail": "Aaron recalls 'Truth forever on the scaffold, Wrong forever on the throne' while Citadel West shakes, and 'they enslave their children's children who make compromise with sin' while contemplating the Comet King.",
+      "source_span": "source/chapters/ch099.txt:L34, L100"
+    },
+    {
+      "motif": "Aaron's Vital Name discovery & becoming the next Comet King (Book I Chapter 1 & 4)",
+      "callback_detail": "Aaron tells the Cometspawn that when he first learned the Vital Name he wanted to become the next Comet King; Sarah's MacBook heart is Aaron's old laptop from Book I.",
+      "source_span": "source/chapters/ch096.txt:L32, ch099.txt:L39-L41"
+    },
+    {
+      "motif": "Adam Kadmon as seed of the world (Book I Prologue / throughout)",
+      "callback_detail": "God calls Adam Kadmon 'THE SEED OF YOUR WORLD' in ch098, Sohu channels facets of Adam Kadmon in ch099, and Albion feels 'the heart of Adam Kadmon beating within me' as a crystal seed in ch100.",
+      "source_span": "source/chapters/ch098.txt:L157, L180, L196, ch099.txt:L65, ch100.txt:L47, L79"
+    },
+    {
+      "motif": "William Blake's 'The Clod and the Pebble' (Book IV chapter titles)",
+      "callback_detail": "Chapters 69-72 sequentially quote the final stanza of Blake's poem: 'Love Seeketh Not Itself To Please / Nor For Itself Hath Any Care / But For Another Gives Its Ease / And Builds A Heaven In Hell's Despair.'",
+      "source_span": "source/chapters/ch096.txt:L1, ch097.txt:L1, ch098.txt:L1, ch099.txt:L3"
+    },
+    {
+      "motif": "Genesis 1 creation / uncreation framing (Book I Prologue)",
+      "callback_detail": "After the Comet King dies, Aaron quotes Genesis 1:2 ('In the beginning, the earth was without form and void, and darkness was upon the face of the deep...'), echoing Apollo 8's Genesis reading in the Prologue.",
+      "source_span": "source/chapters/ch099.txt:L121"
+    },
+    {
+      "motif": "Rubaiyat of Omar Khayyam (shattering the world / burning for those in Hell)",
+      "callback_detail": "Aaron quotes 'O Love, could thou and I with Him conspire / to grasp the sorry scheme of things entire' in ch098 and 'Oh, Thou who burns in Heart for those who burn / In Hell' as the Comet King prepares to die in ch099.",
+      "source_span": "source/chapters/ch098.txt:L89, ch099.txt:L115-L118"
+    }
+  ],
+  "lettering_notes": [
+    {
+      "note": "Uriel speaks in ALL CAPS both aloud and in telepathy.",
+      "category": "speaker_style",
+      "quote": "‘URIEL-LY SHOULD HAVE KNOWN BETTER THAN TO THINK I WOULD ABANDON MY FRIEND.'”",
+      "source_span": "source/chapters/ch097.txt:L116"
+    },
+    {
+      "note": "God's voice out of the whirlwind is rendered in ALL CAPS.",
+      "category": "speaker_style",
+      "quote": "“COME AND SEE,” said God.",
+      "source_span": "source/chapters/ch098.txt:L200"
+    },
+    {
+      "note": "The Other King communicates only in ALL CAPS bracketed chashmal until unmasking.",
+      "category": "speaker_style",
+      "quote": "[ELISHA BEN ABUYAH IS NOT MY TRUE NAME]",
+      "source_span": "source/chapters/ch099.txt:L58"
+    },
+    {
+      "note": "Telepathy and internal merged-mind dialogue in ch097, ch099, and ch100 use square brackets [like this]; in ch100, individual voices gradually lose distinct speaker attribution as they merge into Albion.",
+      "category": "telepathy",
+      "quote": "[Which of you said that?] [Wait, which of us said that?]",
+      "source_span": "source/chapters/ch100.txt:L40-L43"
+    }
+  ]
+}

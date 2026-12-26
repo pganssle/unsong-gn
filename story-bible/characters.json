@@ -1,0 +1,128 @@
+{
+  "characters": [
+    {
+      "id": "char-001",
+      "name": "Aaron Smith-Teller",
+      "role": "protagonist",
+      "age": "22",
+      "first_appearance": "source/chapters/ch004.txt",
+      "canonical_facts": [
+        "22-year-old brilliant but expelled ex-Stanford kabbalist working minimum wage at Countenance in Palo Alto.",
+        "Chants brute-force Name candidates in a gray cubicle for 2 cents a word, fidgeting with a rubber band and tracking gematria/coincidences obsessively.",
+        "Fined $70 by an UNSONG officer for speaking the Wakening Name directly when the coffee machine broke.",
+        "Accidentally discovers the 58-letter Name that bestows the neshamah (divine spark) by muttering 'Meh' six times after a 52-letter candidate.",
+        "Choir Director of the underground San Jose Unitarian Universalist cell at Ithaca group house.",
+        "In love with Ana Thurmond; trades Biblical whale puns with her via telepathy."
+      ],
+      "visual_seed": {
+        "invariants": [
+          "Early-20s lean build, slightly rumpled dark hair, sharp observant eyes behind everyday eyeglasses (worn until May 11, 2017; ch012:L34), faint under-eye fatigue",
+          "Expressive, restless hands (fiddling with rubber band, gesturing when excited about kabbalah)",
+          "Smart-but-broke Silicon Valley 20-something silhouette: faded hoodie or untucked button-down over t-shirt, jeans, worn backpack"
+        ],
+        "variables": [
+          "Countenance workwear (crumpled casual shirt, lanyard badge)",
+          "Divine revelation glow (eyes wide, bathed in gold-white light when the 58-letter Name hits)",
+          "Underground choir director posture (confident front-of-room facade hiding internal panic)"
+        ],
+        "source_span": "source/chapters/ch004.txt:L6-L95, source/chapters/ch006.txt:L6-L107"
+      }
+    },
+    {
+      "id": "char-002",
+      "name": "Ana Thurmond",
+      "role": "deuteragonist",
+      "age": "early 20s",
+      "first_appearance": "source/chapters/ch004.txt (telepathy), source/chapters/ch006.txt (in person)",
+      "canonical_facts": [
+        "Augustine Distinguished Scholar in Theodicy at Stanford.",
+        "Erica Lowry's cousin; lives at or frequents the Ithaca group house in San Jose.",
+        "Shares a telepathic link with Aaron; constantly beats him at Biblical whale puns ('Moabite Dick', 'Tabarnacle', 'The Gospel according to Fluke').",
+        "Reads a book while pretending to ignore everyone at Unitarian meetings, slyly sending Aaron psychic commentary.",
+        "Skeptical of simplistic counterculture rhetoric; sharp, warm, perceptive."
+      ],
+      "visual_seed": {
+        "invariants": [
+          "Short (~5'4\"-5'5\"), composed scholarly poise with a sly, amused half-smile (ch010:L12)",
+          "Pale blonde hair worn in a neat bun, pale blue eyes (ch010:L31, L55, L63)",
+          "Grad-student academic casual wardrobe (cardigan/jacket, scarf or layered top, always carrying a dense book)"
+        ],
+        "variables": [
+          "Telepathic presence in Ch 1 (disembodied/stylized thought-link motif before physical reveal in Ch 2)",
+          "Basement Unitarian meeting outfit with book in hand"
+        ],
+        "source_span": "source/chapters/ch004.txt:L72-L85, source/chapters/ch006.txt:L16-L31"
+      }
+    },
+    {
+      "id": "char-003",
+      "name": "UNSONG Enforcement Officer",
+      "role": "antagonist_agent",
+      "age": "30s-40s",
+      "first_appearance": "source/chapters/ch004.txt",
+      "canonical_facts": [
+        "Wears a crisp black uniform.",
+        "Has NO Hebrew tattoos above his ears (meaning he didn't track Aaron himself; a Sentinel-tattooed tracker sent him to do the dirty work).",
+        "Speaks in a condescending 'police officer trying to sound like a therapist' tone.",
+        "Issues Aaron a $70 citation and gives him an uncomfortable paternal pat on the shoulder."
+      ],
+      "visual_seed": {
+        "invariants": [
+          "Sharp black UNSONG enforcement uniform with understated UN/agency insignia",
+          "Clean-shaven, polite-yet-menacing corporate-cop demeanor",
+          "Noticeably bare skin above the ears (important visual detail Aaron checks)"
+        ],
+        "variables": [
+          "Holding electronic/paper citation pad"
+        ],
+        "source_span": "source/chapters/ch004.txt:L34-L48"
+      }
+    },
+    {
+      "id": "char-004",
+      "name": "Erica Lowry",
+      "role": "supporting",
+      "age": "20s",
+      "first_appearance": "source/chapters/ch006.txt",
+      "canonical_facts": [
+        "Fearless leader of the San Jose Unitarian cell, editor of the Stevensite Standard, leaseholder of Ithaca, and Ana's cousin.",
+        "Hair styled in something that makes mohawks look conservative.",
+        "Flaming chalice symbol of Unitarianism tattooed on her shoulder (covered during the Ch 2 meeting).",
+        "Charismatic, fiery orator who secretly likes the revolutionary edge."
+      ],
+      "visual_seed": {
+        "invariants": [
+          "Radical punk-styled hair (beyond a mohawk)",
+          "Fierce, charismatic stance, leather/punk-adjacent Bay Area activist wardrobe",
+          "Flaming chalice shoulder tattoo (hidden when sleeves cover shoulder)"
+        ],
+        "variables": [
+          "At makeshift basement podium delivering sermon"
+        ],
+        "source_span": "source/chapters/ch006.txt:L12-L42"
+      }
+    },
+    {
+      "id": "char-005",
+      "name": "Pirindiel",
+      "role": "supporting",
+      "age": "ageless",
+      "first_appearance": "source/chapters/ch006.txt",
+      "canonical_facts": [
+        "The lone angel attending the San Jose Unitarian basement meeting.",
+        "Tall and beautiful, yet wears an awkward deer-in-the-headlights expression when Lowell's poem mentions angels 'enshielding Truth from all wrong'.",
+        "Angels cannot sing the Names of God."
+      ],
+      "visual_seed": {
+        "invariants": [
+          "Strikingly tall, luminous/ethereal androgynous beauty that feels slightly too grand for a cramped Bay Area basement",
+          "Awkward, polite, slightly overwhelmed body language"
+        ],
+        "variables": [
+          "Subtle angelic aura or folded wings tucked awkwardly near basement rafters (adaptation_added visual cue for clarity)"
+        ],
+        "source_span": "source/chapters/ch006.txt:L27, L80"
+      }
+    }
+  ]
+}

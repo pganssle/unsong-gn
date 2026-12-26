@@ -1,0 +1,39 @@
+{
+  "settings": [
+    {
+      "id": "set-001",
+      "name": "Apollo 8 Lunar Orbit & The Crystal Sphere",
+      "era": "December 24, 1968",
+      "description": "The tiny metallic Apollo 8 command module orbiting a stark, forbidding moon with Earth glowing as a distant green-blue oasis—shattering into an invisible, iridescent Ptolemaic crystal sphere that spiderwebs with blinding celestial cracks.",
+      "source_span": "source/chapters/ch002.txt:L1-L33"
+    },
+    {
+      "id": "set-002",
+      "name": "Countenance Kabbalah Sweatshop (Palo Alto)",
+      "era": "May 10, 2017",
+      "description": "Soul-crushing gray cubicle farm in Palo Alto: gray fabric walls, gray desk, grayish dirty-looking tile floor, rows of minimum-wage drones wearing headsets, staring at sterile monitors feeding Hebrew-syllable Name candidates with a little digital countdown clock on the desk.",
+      "source_span": "source/chapters/ch004.txt:L6-L70"
+    },
+    {
+      "id": "set-003",
+      "name": "Countenance Empty Interview Office",
+      "era": "May 10, 2017",
+      "description": "Sterile, fluorescent-lit empty glass/drywall corporate office where the black-uniformed UNSONG officer lectures and fines Aaron.",
+      "source_span": "source/chapters/ch004.txt:L34-L48"
+    },
+    {
+      "id": "set-004",
+      "name": "Palo Alto CalTrain Station & Commuter Train",
+      "era": "May 10, 2017",
+      "description": "Late-afternoon Bay Area CalTrain platform and commuter car under a California sky where faint, glowing spiderweb cracks of the broken celestial sphere are still visible overhead; tall eucalyptus/redwood trees ('Palo Alto') framing the sky.",
+      "source_span": "source/chapters/ch004.txt:L71-L95"
+    },
+    {
+      "id": "set-005",
+      "name": "Ithaca Group House Basement (San Jose)",
+      "era": "May 10, 2017",
+      "description": "Hidden basement beneath a big Bay Area group house near Berryessa Station: makeshift podium, folding chairs, twenty-something Silicon Valley hoodies and jeans gathered in warm underground lighting for forbidden Unitarian choir practice.",
+      "source_span": "source/chapters/ch006.txt:L6-L107"
+    }
+  ]
+}

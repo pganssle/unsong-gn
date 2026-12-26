@@ -1,0 +1,1711 @@
+{
+  "title": "Book II factual inventory: Book II frontispiece through Chapter 40",
+  "status": "draft_for_review",
+  "scope": [
+    "source/chapters/ch027.txt:L1-L6",
+    "source/chapters/ch028.txt:L1-L38",
+    "source/chapters/ch029.txt:L1-L214",
+    "source/chapters/ch030.txt:L1-L171",
+    "source/chapters/ch031.txt:L1-L276",
+    "source/chapters/ch032.txt:L1-L82",
+    "source/chapters/ch033.txt:L1-L120",
+    "source/chapters/ch034.txt:L1-L112",
+    "source/chapters/ch035.txt:L1-L78",
+    "source/chapters/ch036.txt:L1-L28",
+    "source/chapters/ch037.txt:L1-L53",
+    "source/chapters/ch038.txt:L1-L52",
+    "source/chapters/ch039.txt:L1-L121",
+    "source/chapters/ch040.txt:L1-L112",
+    "source/chapters/ch041.txt:L1-L63",
+    "source/chapters/ch042.txt:L1-L195",
+    "source/chapters/ch043.txt:L1-L54",
+    "source/chapters/ch044.txt:L1-L143",
+    "source/chapters/ch045.txt:L1-L173",
+    "source/chapters/ch046.txt:L1-L77",
+    "source/chapters/ch047.txt:L1-L120",
+    "source/chapters/ch048.txt:L1-L107",
+    "source/chapters/ch049.txt:L1-L107",
+    "source/chapters/ch050.txt:L1-L122",
+    "source/chapters/ch051.txt:L1-L63",
+    "source/chapters/ch052.txt:L1-L160",
+    "source/chapters/ch053.txt:L1-L94",
+    "source/chapters/ch054.txt:L1-L88",
+    "source/chapters/ch055.txt:L1-L154",
+    "source/chapters/ch056.txt:L1-L179",
+    "source/chapters/ch057.txt:L1-L69"
+  ],
+  "conventions": {
+    "quote": "Verbatim source text. A line break in the source file is shown as one space.",
+    "source_span": "Workspace-relative path and 1-based line numbers.",
+    "existing_id": "Matching id in story-bible/characters.json or settings.json, where there is one.",
+    "presence": "on_page, voice_only, flashback, mentioned_only or interlude subject."
+  },
+  "chapters": [
+    {
+      "source_file": "source/chapters/ch027.txt",
+      "title": "Book II: Exodus (Frontispiece)",
+      "date": "Undated",
+      "place": "Frontispiece",
+      "narration": "image caption and epigraph",
+      "summary": "Frontispiece describing a ship with bright multicolored sails before a city of strange skyscrapers, paired with a Leonard Cohen 'HaMephorash' lyric epigraph."
+    },
+    {
+      "source_file": "source/chapters/ch028.txt",
+      "title": "Chapter 17: No Earthly Parents I Confess",
+      "date": "February 25, 1976 (birth November 1976)",
+      "place": "Colorado Springs",
+      "narration": "first-person kabbalist frame / mythic third person",
+      "summary": "An Indian-American teenage girl lost in the Colorado hills encounters Comet West as a giant winged white-haired old man; she conceives and in November 1976 bears Jalaketu."
+    },
+    {
+      "source_file": "source/chapters/ch029.txt",
+      "title": "Chapter 18: That The Children Of Jerusalem May Be Saved From Slavery (Passover Bonus Chapter)",
+      "date": "April 10, 2017; March 30, 1991; ???? BC; April 7, 2001",
+      "place": "San Jose; New York City; Gulf of Mexico; Mt. Sinai; Colorado Springs",
+      "narration": "Aaron first person (I-II); third person (III-VI)",
+      "summary": "Six-part Passover anthology: San Jose Unitarian Seder; Aaron's Had Gadya Lurianic essay; Dylan Alvarez's NYC placebomancer Seder; Sohu and Uriel's lamprey Seder; Uriel giving Moses computational-resource laws on Mt. Sinai; and the Comet King shattering every wine glass in the world at his 2001 Cheyenne Mountain Seder."
+    },
+    {
+      "source_file": "source/chapters/ch030.txt",
+      "title": "Chapter 19: The Form Of The Angelic Land",
+      "date": "Morning, May 12, 2017",
+      "place": "Mount Baldy Strategic Angel Reserve",
+      "narration": "Aaron, first person",
+      "summary": "Aaron's Vanishing Name deposits him in the cathedral library of the Mount Baldy Strategic Angel Reserve; after speaking the Luminous Name he meets 'Jane', decodes Enochian Napier location arithmetic to locate Taos House Records Vol. 112, receives the Spectral Name via his link to Ana, and escapes the Marines in Jane's flying kayak."
+    },
+    {
+      "source_file": "source/chapters/ch031.txt",
+      "title": "Chapter 20: When The Stars Threw Down Their Spears",
+      "date": "3??? BC",
+      "place": "Heaven; Mesopotamia; Gulf of Mexico",
+      "narration": "third person",
+      "summary": "Three-part primordial history: Sataniel discovers Thamiel in the hollow iron core of Earth and deceives one-third of Heaven; Michael and Gabriel try to recruit Samyazaz on his ziggurat before Thamiel collapses it and confuses human speech; Uriel tells Gabriel he is converting the world into math and drives Gabriel off."
+    },
+    {
+      "source_file": "source/chapters/ch032.txt",
+      "title": "Chapter 21: Thou Also Dwellest In Eternity",
+      "date": "Noon, May 12, 2017",
+      "place": "San Francisco",
+      "narration": "third person (Ana POV) + historical essay",
+      "summary": "Ana sneaks across the barricaded Bay Bridge into San Francisco (New Jerusalem), drinks from an onyx-and-abalone water fountain, ascends a muraled tower, and enters a beatific trance using the Zephyr Name until crewmen from a ship pull her back to reality with harsh earthly facts."
+    },
+    {
+      "source_file": "source/chapters/ch033.txt",
+      "title": "Interlude ח: War and Peace",
+      "date": "1969-1972 (frame January 2017)",
+      "place": "USSR; China; Washington, DC; Yakutsk",
+      "narration": "Aaron essay / historical narrative",
+      "summary": "Post-1969 geopolitics: Gould's non-overlapping magisteria, demons erupting from Lake Baikal, Isaac Bashevis Singer founding Marxist-Lurianism, a Chinese peasant animating the terracotta army to become the Harmonious Jade Dragon Emperor, and Nixon and Kissinger allying with Thamiel at Yakutsk."
+    },
+    {
+      "source_file": "source/chapters/ch034.txt",
+      "title": "Chapter 22: Whose Ears Have Heard The Holy Word",
+      "date": "January 30, 2002",
+      "place": "Puerto Penasco, Mexico",
+      "narration": "third person (James POV)",
+      "summary": "Disillusioned by the Other King's crucifixions, 5th platoon soldiers James, Lin, and the angel Amoxiel join bartender Tomas Castro and a nameless big man ('Captain Nemo') to steal the Comet King's seven-sailed yacht All Your Heart."
+    },
+    {
+      "source_file": "source/chapters/ch035.txt",
+      "title": "Chapter 23: Now Descendeth Out Of Heaven A City",
+      "date": "Afternoon, May 12, 2017 (flashback 1971)",
+      "place": "San Francisco",
+      "narration": "third person (Ana POV; Paul Foster flashback)",
+      "summary": "Ana wakes aboard Not A Metaphor (formerly All Your Heart), meets John, James, Lin, and Amoxiel, learns via a 1971 flashback that Neil Armstrong spoke through Ken Kesey to put LSD in San Francisco's water supply, and joins the crew to power the yellow sail."
+    },
+    {
+      "source_file": "source/chapters/ch036.txt",
+      "title": "Interlude ט: The General Assembly",
+      "date": "December 14, 1972",
+      "place": "New York City",
+      "narration": "third person / speech",
+      "summary": "Thamiel addresses the UN General Assembly as Hell's ambassador, arguing that Hell shares every nation's tools and values, then takes his seat between Haiti and Honduras behind a flaming nameplate."
+    },
+    {
+      "source_file": "source/chapters/ch037.txt",
+      "title": "Chapter 24: Why Dost Thou Come To Angels' Eyes?",
+      "date": "Morning, May 12, 2017",
+      "place": "Los Angeles",
+      "narration": "Aaron, first person",
+      "summary": "Aaron and Jane fly into Los Angeles in her white kayak; Jane coerces Aaron at gunpoint to come to Colorado with her, claims to work for the Dividend Monks, and panics in her Biltmore penthouse suite when she finds only six of seven purple sparkling Beanie Baby dragons."
+    },
+    {
+      "source_file": "source/chapters/ch038.txt",
+      "title": "Chapter 25: Lie Down Before My Feet, O Dragon",
+      "date": "Afternoon, May 12, 2017",
+      "place": "Los Angeles",
+      "narration": "Aaron, first person",
+      "summary": "Gagged and cuffed to the Biltmore bed, Aaron contacts Ana telepathically, learns she lacks Sarah and receives the Airwalker and Zephyr Names; Jane returns to drive them to Las Vegas for a replacement dragon, unaware Aaron hid the seventh dragon inside an opaque green Apple-Ade bottle."
+    },
+    {
+      "source_file": "source/chapters/ch039.txt",
+      "title": "Interlude י: The Broadcast",
+      "date": "Flashback ~early 2017; November 1, 1973",
+      "place": "San Jose basement; Hell (VHS); Washington, DC",
+      "narration": "Aaron, first person / historical narrative",
+      "summary": "Ana makes Aaron watch a VHS tape of the 1973 National Geographic Broadcast from Hell hosted by Daniel Santoni, depicting Ga'ashekelah, Gamchicoth, Thagirion, Golachab, and Thamiel; Aaron vomits, followed by the history of how Nixon released the tape after Moscow fell."
+    },
+    {
+      "source_file": "source/chapters/ch040.txt",
+      "title": "Chapter 26: For Not One Sparrow Can Suffer And The Whole Universe Not Suffer Also",
+      "date": "June 26, 1991",
+      "place": "Gulf of Mexico",
+      "narration": "third person (Sohu POV)",
+      "summary": "Sohu studies the kabbalah of the word 'water' with Uriel, who tells her the Talmudic parable of the four rabbis in the orchard and the rebellion of Elisha ben Abuyah ('The Other One')."
+    },
+    {
+      "source_file": "source/chapters/ch041.txt",
+      "title": "Interlude כ: The Outer Gate",
+      "date": "November 1973 - August 9, 1974",
+      "place": "United States; Pacific Ocean; Washington, DC",
+      "narration": "historical essay",
+      "summary": "Aftermath of the Broadcast: societal collapse, vigilante witch hunts, and the Outer Gate scandal when Richard Nixon emerges as an unannounced fourth passenger on Apollo 13 trying to reach Heaven; Nixon resigns, Gerald Ford takes office, and Thamiel's armies cross the Bering Strait."
+    },
+    {
+      "source_file": "source/chapters/ch042.txt",
+      "title": "Chapter 27: The Starry Floor, The Watery Shore",
+      "date": "May 12-13, 2017",
+      "place": "Pacific Ocean",
+      "narration": "third person (Ana POV)",
+      "summary": "Ana learns the crew and passengers aboard Not A Metaphor (James, Lin, Tomas, John, Amoxiel, Captain Nemo, billionaire Simeon, fading pop star Erin Hope, and arrogant Edgar Crane); during a six-sail Symphony, drunk Amoxiel overpowers the ship, forcing Ana to ground him with harsh facts and forcing the Captain to stop in Ensenada for repairs."
+    },
+    {
+      "source_file": "source/chapters/ch043.txt",
+      "title": "Chapter 28: Hid As In An Ark",
+      "date": "May 12, 2017",
+      "place": "Los Angeles",
+      "narration": "third person (Gadiriel POV)",
+      "summary": "At her jungle-themed Griffith Observatory temple, veiled Watcher angel Gadiriel (attended by Tom Cruise) receives a disembodied petitioner inside the Raiders of the Lost Ark prop who trades the Spectral, Airwalker, and Zephyr Names for a specific beautiful human golem body."
+    },
+    {
+      "source_file": "source/chapters/ch044.txt",
+      "title": "Interlude ל: New York City",
+      "date": "September 3, 1978",
+      "place": "New York City",
+      "narration": "third person",
+      "summary": "As Hell's eastern army destroys Albany and traps Mayor Ed Koch's defenders at Throggs Neck, the Lubavitcher Rebbe walks across New York Harbor, paints a copper-animating Name on the Statue of Liberty's forehead, and rides the Liberty Golem into battle to annihilate the demonic army."
+    },
+    {
+      "source_file": "source/chapters/ch045.txt",
+      "title": "Chapter 29: He Who Respects The Infant's Faith",
+      "date": "October 2, 1978",
+      "place": "Colorado",
+      "narration": "third person (Father Ellis POV)",
+      "summary": "Two-year-old Jalaketu (looking eight) and Uncle Vihaan commandeer Father John Ellis's Chevy Nova on I-25; at Silverthorne, Jala catches the falling-star sword Sigh, duels Thamiel, and destroys his army by blowing up a dam of blessed holy water before proclaiming himself the Comet King over Colorado Springs."
+    },
+    {
+      "source_file": "source/chapters/ch046.txt",
+      "title": "Chapter 30: Over The Dark Deserts",
+      "date": "Evening, May 12, 2017",
+      "place": "Mojave Desert",
+      "narration": "Aaron, first person",
+      "summary": "Driving Jane's white Cadillac through Wall Drug spatial anomalies toward Las Vegas, Aaron learns the history of the Other King and the Battle of Never Summer, and connects the Dividend Monks' stolen sparrow/Providence riddle to Las Vegas ('fallen birds') as they check into the Stratosphere Hotel."
+    },
+    {
+      "source_file": "source/chapters/ch047.txt",
+      "title": "Chapter 31: The Foundation Of Empire",
+      "date": "January 30, 1981",
+      "place": "Camp David, Maryland",
+      "narration": "third person (Jalaketu POV)",
+      "summary": "Five-year-old Jalaketu (looking fifteen) meets newly inaugurated President Ronald Reagan at Camp David, exposes Reagan as Gadiriel's golem 'costume', and negotiates a decentralized 'Untied States' union."
+    },
+    {
+      "source_file": "source/chapters/ch048.txt",
+      "title": "Chapter 32: The Human Form Divine",
+      "date": "August 7, 1991",
+      "place": "Gulf of Mexico",
+      "narration": "third person (Sohu POV)",
+      "summary": "Sohu tries to teach Uriel knock-knock jokes, solves his left/right mercy/justice homework, and persuades the reluctant archangel to accept a Minuteman-missile invitation to the Madrid Middle East Peace Conference."
+    },
+    {
+      "source_file": "source/chapters/ch049.txt",
+      "title": "Chapter 33: The Doors Of Perception",
+      "date": "May 13, 2017",
+      "place": "Ensenada, Mexico",
+      "narration": "third person (Ana POV) + historical narrative",
+      "summary": "While peyote-possessed Mexican workmen repair Not A Metaphor, Ana recognizes passenger Simeon Azore (head of Bareketh Capital and Countenance), argues against Name-patenting, and learns the history of the Drug Lord's 1984 takeover of Mexico and 1986 defeat by the Comet King."
+    },
+    {
+      "source_file": "source/chapters/ch050.txt",
+      "title": "Chapter 34: Why Wilt Thou Rend Thyself Apart, Jerusalem?",
+      "date": "October 31, 1991",
+      "place": "Madrid",
+      "narration": "third person (Uriel POV)",
+      "summary": "Shrunk to ten feet tall at the Madrid Conference, Uriel is goaded by Thamiel into blunders over the Promised Land and revealing he removed souls in Northeast Africa; overwhelmed by angry diplomats and protesters, Uriel delivers a knock-knock joke ('Aleph you are going to die') and obliterates Madrid in ten-colored light."
+    },
+    {
+      "source_file": "source/chapters/ch051.txt",
+      "title": "Chapter 35: The Voices Of Children In His Tents",
+      "date": "Spring 1982",
+      "place": "Citadel West, Colorado Springs",
+      "narration": "third person",
+      "summary": "Now abruptly an adult on his black opal throne under Cheyenne Mountain, the Comet King plans to father an army of Cometspawn over Father Ellis's, Uncle Vihaan's, and protesters' objections, stopping at four children after the Dividend Monks prophesy all his descendants will die screaming and cursing his name."
+    },
+    {
+      "source_file": "source/chapters/ch052.txt",
+      "title": "Chapter 36: My Father's Business",
+      "date": "October 31, 1991",
+      "place": "Gulf of Mexico",
+      "narration": "third person (Sohu POV)",
+      "summary": "After Madrid, the Comet King arrives to take Sohu home, admitting he originally sent her as a backup demiurge; Uriel returns, confesses he split Israel into two superimposed spaces at the cost of twenty years of the machinery's lifespan, and Jalaketu recites Kipling's 'Hymn of Breaking Strain' before leaving Sohu in Uriel's care."
+    },
+    {
+      "source_file": "source/chapters/ch053.txt",
+      "title": "Interlude מ: Miss American Pie",
+      "date": "April 22, 2017",
+      "place": "San Jose",
+      "narration": "Aaron, first person",
+      "summary": "Flashback to Ithaca dinner where Aaron delivers an exhaustive kabbalistic exegesis of Don McLean's 'American Pie' until Ana arrives in her white dress and defeats him with a Tribe of Issachar pun, ending in telepathic Tribes-of-Israel laughter."
+    },
+    {
+      "source_file": "source/chapters/ch054.txt",
+      "title": "Chapter 37: Love That Never Told Can Be",
+      "date": "May 13, 2017",
+      "place": "Las Vegas",
+      "narration": "Aaron, first person",
+      "summary": "At the Stratosphere's 106th-floor restaurant, a peyote-possessed homeless man threatens Ana's life unless Aaron takes peyote to yield the Vital Name; Aaron shatters the window, flees Jane via the Ascending, Airwalker, and Spectral Names to the roof of Trump Tower, and swallows the peyote to save Ana."
+    },
+    {
+      "source_file": "source/chapters/ch055.txt",
+      "title": "Chapter 38: I Will Not Cease From Mental Fight",
+      "date": "May 13, 2017",
+      "place": "Astral Teotihuacan",
+      "narration": "Aaron, first person",
+      "summary": "Inside the Drug Lord's astral Teotihuacan, Jane arrives and reveals herself as Cometspawn Jinxiang West wielding Sigh, identifies the Drug Lord as the Watcher Samyazaz, and fights him with verbal kabbalah; Aaron unmasks a fake telepathic Ana using Aramaic, allowing Jinxiang to wound Samyazaz and free them before warning that the Other King is closing in on Aaron's body."
+    },
+    {
+      "source_file": "source/chapters/ch056.txt",
+      "title": "Chapter 39: Fearful Symmetry",
+      "date": "Evening, May 13, 2017",
+      "place": "Panama",
+      "narration": "third person (Ana POV)",
+      "summary": "After Edgar Crane doses the crew and is killed, leaving John dying under the Static Name, Not A Metaphor races through the Panama Canal (Tiferet) to reach Celestial Virgin at Kennedy Space Center; Tiferet reverses all names (erasing Lin into 'nil' and knocking out everyone except palindromic Ana), until Ana prays to 'Dog', meets a black dog, and reactivates the ship's talking golem autopilot to reach the Atlantic."
+    },
+    {
+      "source_file": "source/chapters/ch057.txt",
+      "title": "Chapter 40: In Terrible Majesty",
+      "date": "Evening, May 13, 2017",
+      "place": "Las Vegas",
+      "narration": "Aaron, first person",
+      "summary": "Swarms of silent, gaunt, black-robed undead attack Aaron and Jinxiang atop Trump Tower; Sarah arrives in a Buffy-the-Vampire-Slayer golem body to save them, and as the scarlet-robed Other King flies from Luxor, Jinxiang arranges the seven Beanie Baby dragons in a heptagram for a Vanishing Name escape while Aaron taunts the Other King with a Hershel of Ostropol bluff."
+    }
+  ],
+  "characters": [
+    {
+      "key": "aaron-smith-teller",
+      "name": "Aaron Smith-Teller",
+      "existing_id": "char-001",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt:L9",
+      "first_in_scope": "source/chapters/ch029.txt:L10",
+      "not_stated_in_source": "Hair colour and build remain unstated in Book II.",
+      "continuity": "No glasses in May 2017 (removed in ch012); UNSONG confiscated his scroll wheel before ch030; gagged and handcuffed to Biltmore bed in ch038; Jane gives him clean clothes (ch038:L34) and a backpack (ch054:L8); carries 7th purple Beanie Baby hidden in opaque green Apple-Ade bottle (ch038:L49, ch057:L44); punches and kicks cactus-bodied Drug Lord in ch055.",
+      "details": [
+        {
+          "category": "prop",
+          "quote": "UNSONG had taken away my scroll wheel",
+          "source_span": "source/chapters/ch030.txt:L15"
+        },
+        {
+          "category": "restraint",
+          "quote": "I still had a gag in my mouth to prevent me from speaking any Names, and I still had my hands cuffed to the bedposts",
+          "source_span": "source/chapters/ch038.txt:L14"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "I got you some food,” she said, putting a bag of McDonald’s on the counter, “and some clean clothes.",
+          "source_span": "source/chapters/ch038.txt:L34"
+        },
+        {
+          "category": "prop",
+          "quote": "she’d bought me a backpack",
+          "source_span": "source/chapters/ch054.txt:L8"
+        },
+        {
+          "category": "age",
+          "quote": "I was a scared twenty-two year old boy.",
+          "source_span": "source/chapters/ch054.txt:L79"
+        }
+      ]
+    },
+    {
+      "key": "ana-thurmond",
+      "name": "Ana Thurmond",
+      "existing_id": "char-002",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt:L75",
+      "first_in_scope": "source/chapters/ch029.txt:L33",
+      "not_stated_in_source": "Specific everyday ship clothes not detailed.",
+      "continuity": "Wears white dress in April 22, 2017 Ithaca flashback (ch053:L68); weighs barely over 100 lbs (ch042:L91); drinks LSD water in San Francisco and is doused with water on wharf (ch032); drugged with peyote by Edgar Crane and tied to her bunk (ch056:L10); sole conscious survivor of Panama Canal Tiferet reversal because 'Ana' is a palindrome.",
+      "details": [
+        {
+          "category": "build",
+          "quote": "she was a theology graduate student, and she weighed barely more than a hundred pounds",
+          "source_span": "source/chapters/ch042.txt:L91"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "Just then Ana came downstairs, radiant in her white dress.",
+          "source_span": "source/chapters/ch053.txt:L68"
+        },
+        {
+          "category": "restraint",
+          "quote": "She tried to get up, only to find she was tied to the bed.",
+          "source_span": "source/chapters/ch056.txt:L10"
+        },
+        {
+          "category": "trait",
+          "quote": "Reverse Ana’s name, and nothing happened at all.",
+          "source_span": "source/chapters/ch056.txt:L122"
+        }
+      ]
+    },
+    {
+      "key": "jinxiang-west-jane",
+      "name": "Jinxiang West ('Jane')",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch030.txt:L36",
+      "first_in_scope": "source/chapters/ch030.txt:L36",
+      "not_stated_in_source": "Exact age (born ~1983, looks early-to-mid 20s).",
+      "continuity": "Undercover as 'Jane' in black leather/tactical gear (ch030–ch054); reveals Cometspawn aspect in astral Teotihuacan (white streaks in long black hair, silver flecks in eyes, wielding Sigh; ch055:L61); right hand turns grey and loses fire-casting strength after undead grabs her arm atop Trump Tower (ch057:L31-L32).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "She was young, maybe my age, maybe a little older. Asian features. Dressed in black. Very functional clothing, sort of a cross between a biker’s leather and a SEAL’s combat gear.",
+          "source_span": "source/chapters/ch030.txt:L37"
+        },
+        {
+          "category": "physical",
+          "quote": "Asian-looking. Perfect English. Tall and thin. Very long hair. Fast. Wore a leather jacket and black pants, like some kind of action movie heroine.",
+          "source_span": "source/chapters/ch037.txt:L17"
+        },
+        {
+          "category": "expression",
+          "quote": "Jane looked a little sweatier and dirtier, but the permanent scowl on her face had only deepened.",
+          "source_span": "source/chapters/ch038.txt:L33"
+        },
+        {
+          "category": "transformation",
+          "quote": "She still wore her black leather jacket and black leather pants, but her long black hair had streaks of white in it now, and her eyes had flecks of silver, and her face looked…different?",
+          "source_span": "source/chapters/ch055.txt:L61"
+        },
+        {
+          "category": "injury",
+          "quote": "But her hand had turned grey where the creature’s arm had touched it, and she was shaking it, as if willing away the pain.",
+          "source_span": "source/chapters/ch057.txt:L31"
+        }
+      ]
+    },
+    {
+      "key": "jalaketu-west-comet-king",
+      "name": "Jalaketu West (The Comet King)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch028.txt:L37",
+      "first_in_scope": "source/chapters/ch028.txt:L37",
+      "not_stated_in_source": "Exact adult height.",
+      "continuity": "Rapid aging stages: (1) Born Nov 1976 (ch028:L37); (2) Oct 1978, age 2, looks 8-9, Indian features with blond/comet-white hair (ch045:L15, L23, L171); (3) Jan 1981, age 5, looks 15, wears interwoven black-and-silver gemstone robes (ch047:L20, L30); (4) Spring 1982, abruptly adult with white chest hair and dark skin (ch051:L8, L48); (5) Oct 1991, adult in black cloak with silver hair (ch052:L43, L111); (6) April–July 2001, gaunt, terribly old with white hair and lined face at Never Summer (ch046:L59). Can turn into lightning (ch029:L214, ch052:L153).",
+      "details": [
+        {
+          "category": "physical_stage_1978",
+          "quote": "It was a little boy, eight or nine by the looks of him.",
+          "source_span": "source/chapters/ch045.txt:L15"
+        },
+        {
+          "category": "physical_stage_1978",
+          "quote": "He looked foreign, maybe Indian, not the Native Americans who were so common around this part of Colorado, but Indian from India. But his hair was blond. In this light it even looked white.",
+          "source_span": "source/chapters/ch045.txt:L23"
+        },
+        {
+          "category": "physical_stage_1978",
+          "quote": "his comet-white hair trailing behind him in the wind.",
+          "source_span": "source/chapters/ch045.txt:L171"
+        },
+        {
+          "category": "wardrobe_stage_1981",
+          "quote": "The robes Jalaketu was wearing should have looked ridiculous on him, all interwoven black and silver patterns studded with little gemstones.",
+          "source_span": "source/chapters/ch047.txt:L30"
+        },
+        {
+          "category": "physical_stage_1982",
+          "quote": "One day he was a child; the next, his voice dropped, white hair grew on his chest",
+          "source_span": "source/chapters/ch051.txt:L8"
+        },
+        {
+          "category": "physical_stage_1982",
+          "quote": "a dark-skinned man whose mother came from India",
+          "source_span": "source/chapters/ch051.txt:L48"
+        },
+        {
+          "category": "wardrobe_stage_1991",
+          "quote": "The Comet King stood there on the edge of the cloud, inhumanly perfect, his black cloak and silver hair blowing in the gale.",
+          "source_span": "source/chapters/ch052.txt:L111"
+        },
+        {
+          "category": "physical_stage_2001",
+          "quote": "the Comet King, looking terribly old with his white hair and lined face",
+          "source_span": "source/chapters/ch046.txt:L59"
+        }
+      ]
+    },
+    {
+      "key": "sohu-west",
+      "name": "Sohu West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch008.txt:L7",
+      "first_in_scope": "source/chapters/ch029.txt:L124",
+      "not_stated_in_source": "Clothing details not described in Book II.",
+      "continuity": "Perpetually eight years old after Uriel makes her immortal in Book I; bears her father's protective mark on her left hand (ch052:L158).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "She was the youngest by virtue of being perpetually eight years old.",
+          "source_span": "source/chapters/ch029.txt:L204"
+        },
+        {
+          "category": "mark",
+          "quote": "She looked at her left hand, where Thamiel said her father had placed a mark that would call him in times of danger.",
+          "source_span": "source/chapters/ch052.txt:L158"
+        }
+      ]
+    },
+    {
+      "key": "uriel",
+      "name": "Archangel Uriel",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch005.txt:L30",
+      "first_in_scope": "source/chapters/ch029.txt:L124",
+      "not_stated_in_source": "Specific garments not described.",
+      "continuity": "Normally hundreds of feet tall (ch048:L31) with great golden wings and sun-bright/empty golden eyes (ch029:L160, ch031:L255); shrinks to ten feet tall for the 1991 Madrid Conference, leaning awkwardly back in a human chair (ch050:L9); flares with ten streams of light (seven earthly + three heavenly colors; ch031:L263, ch050:L120).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "a vast entity that towered above him, a humanoid creature with great golden wings protruding from its back and eyes that shone like the sun.",
+          "source_span": "source/chapters/ch029.txt:L160"
+        },
+        {
+          "category": "physical",
+          "quote": "Strange Uriel, with his empty golden eyes, always seeming like they were staring into some other space.",
+          "source_span": "source/chapters/ch031.txt:L255"
+        },
+        {
+          "category": "size_stage_1991",
+          "quote": "In the interests of fitting in the conference room, Uriel had shrunk to a mere ten feet tall.",
+          "source_span": "source/chapters/ch050.txt:L9"
+        },
+        {
+          "category": "power",
+          "quote": "Ten streams of light flowed into him, light in the seven earthly colors and the three colors you only see in Heaven.",
+          "source_span": "source/chapters/ch031.txt:L263"
+        }
+      ]
+    },
+    {
+      "key": "thamiel",
+      "name": "Thamiel (Lord of Demons)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch023.txt:L1",
+      "first_in_scope": "source/chapters/ch031.txt:L153",
+      "not_stated_in_source": "Suit color not specified.",
+      "continuity": "Two-headed demon whose second head is locked in a silent scream; rough skin with cancerous growths; smoke twirling like buzzing flies; wears an impeccable suit on Earth (1972 UN, 1978 I-70, 1991 Madrid); wields two-pointed bident; disincorporated at Madrid (ch052:L19).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "His second head remained locked in its silent scream. Smoke twirled around him like buzzing flies, and his skin seemed rough with cancerous growths in the dim light of the chamber.",
+          "source_span": "source/chapters/ch036.txt:L23"
+        },
+        {
+          "category": "physical",
+          "quote": "Something oily and foul buzzed like a bee",
+          "source_span": "source/chapters/ch031.txt:L157"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "His suit was impeccable and his steps were inhumanly fast",
+          "source_span": "source/chapters/ch045.txt:L120"
+        },
+        {
+          "category": "physical",
+          "quote": "so I could see every hair and wrinkle on both of his horrible faces.",
+          "source_span": "source/chapters/ch039.txt:L102"
+        },
+        {
+          "category": "anatomy",
+          "quote": "a glancing blow on the demon’s stunted forearm.",
+          "source_span": "source/chapters/ch045.txt:L138"
+        }
+      ]
+    },
+    {
+      "key": "other-king",
+      "name": "The Other King",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch034.txt:L11",
+      "first_in_scope": "source/chapters/ch046.txt:L55",
+      "not_stated_in_source": "Face, hands, and body are completely concealed in Book II.",
+      "continuity": "Wears a deep/dark scarlet hooded robe hiding all features; gravely wounded at Never Summer (July 2001) with a non-healing Fisher King wound; resides beneath Luxor pyramid until flying out to Trump Tower in ch057; communicates telepathically without kabbalistic marriage.",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "He wore a deep scarlet robe with a hood covering his head. No one had ever seen his face.",
+          "source_span": "source/chapters/ch046.txt:L55"
+        },
+        {
+          "category": "injury",
+          "quote": "Spies reported that the Other King had been gravely wounded, a Fisher King wound that never healed, his mind intact but his body hopelessly mangled.",
+          "source_span": "source/chapters/ch046.txt:L62"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "Through the opening came the Other King, dressed in scarlet. I couldn’t see any hint of his body, no hands, no face, just that robe.",
+          "source_span": "source/chapters/ch057.txt:L51"
+        }
+      ]
+    },
+    {
+      "key": "sarah-golem",
+      "name": "Sarah (Computer / Golem)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch010.txt:L1",
+      "first_in_scope": "source/chapters/ch043.txt:L29",
+      "not_stated_in_source": "Outfit atop Trump Tower not specified.",
+      "continuity": "Petitions Gadiriel hidden inside the Raiders of the Lost Ark prop in ch043; appears atop Trump Tower in ch057 in a custom golem body modeled on Buffy the Vampire Slayer (blonde hair, bronzed skin, blue eyes, lithe martial artist, fastest Name-speaker).",
+      "details": [
+        {
+          "category": "voice_ark",
+          "quote": "It was a terrible, garbled voice, like something that had dismissed audible sound as a ridiculous form of communication",
+          "source_span": "source/chapters/ch043.txt:L31"
+        },
+        {
+          "category": "physical",
+          "quote": "someone moving so fast I could see only a blaze of gold hair.",
+          "source_span": "source/chapters/ch057.txt:L34"
+        },
+        {
+          "category": "physical",
+          "quote": "There, in the middle of Trump Tower, I saw the same face I had seen in movies and comic books a hundred times – mostly in situations just like this one. The same blonde hair. The same bronzed skin. The same beautiful blue eyes.",
+          "source_span": "source/chapters/ch057.txt:L35"
+        }
+      ]
+    },
+    {
+      "key": "gadiriel-the-lady",
+      "name": "Gadiriel (The Lady / Reina de los Ángeles)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch031.txt:L96",
+      "first_in_scope": "source/chapters/ch031.txt:L96",
+      "not_stated_in_source": "True angelic face is never seen due to her erotic-perception spell.",
+      "continuity": "Watcher angel who adopted female gender (ch031:L141); pilots Ronald Reagan golem 'costume' in 1981 (pupils veer up into skull when she speaks directly in an aristocratic British voice; ch047:L62, L64); in May 2017 wears a veil plus Adventure-themed loincloth, skull headdress, and gold jewelry at Griffith Observatory (ch043:L22-L23).",
+      "details": [
+        {
+          "category": "magic",
+          "quote": "They say that when you see the Lady, she looks like whoever you love most – love in a purely erotic sense",
+          "source_span": "source/chapters/ch043.txt:L19"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "Gadiriel was dressed in a loincloth and a headdress of skulls, like some breathless nineteenth century author’s caricature of an African queen, and her body was weighted down with gold jewelery",
+          "source_span": "source/chapters/ch043.txt:L22"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "She still wore the veil, though. Bad things tended to happen when she wasn’t in the veil.",
+          "source_span": "source/chapters/ch043.txt:L23"
+        },
+        {
+          "category": "avatar_reagan",
+          "quote": "Reagan’s pupils veered up into his head, so that only the whites of his eyes were showing.",
+          "source_span": "source/chapters/ch047.txt:L62"
+        }
+      ]
+    },
+    {
+      "key": "samyazaz-drug-lord",
+      "name": "Samyazaz / The Drug Lord (Pipiltzintzintli)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch031.txt:L81",
+      "first_in_scope": "source/chapters/ch031.txt:L81",
+      "not_stated_in_source": "Exact facial features in ancient Mesopotamia.",
+      "continuity": "In 3??? BC Mesopotamia: giant-armed Watcher angel carrying a belt whip, building ziggurats and brewing beer (ch031:L83, L84); in 2017 real world: manifests through peyote addicts with dilated pupils (ch049:L100, ch054:L26); in astral Teotihuacan (ch055:L29): six-foot pale-green thorny cactus humanoid in a brown poncho with gold-flecked eyes, rocking chair, and ideoglyph-carved wooden cane.",
+      "details": [
+        {
+          "category": "physical_ancient",
+          "quote": "He punctuated his statement with a wave of his gigantic arms.",
+          "source_span": "source/chapters/ch031.txt:L83"
+        },
+        {
+          "category": "physical_astral",
+          "quote": "He stood about six feet tall. His skin was pale green like cactus-flesh, with tiny little thorns sticking out of it. His two arms were big and broad, like the arms of a cactus. His face was big and round like a cactus barrel. He wore a modest brown poncho, but his mien was kingly, and there were gold flecks in his eyes. He was sitting in a rocking chair, rocking back and forth, and in one hand he held a wooden cane.",
+          "source_span": "source/chapters/ch055.txt:L29"
+        },
+        {
+          "category": "prop",
+          "quote": "He placed his cane before him like a weapon, and I saw for the first time the strange ideoglyphs burnt into the surface.",
+          "source_span": "source/chapters/ch055.txt:L65"
+        }
+      ]
+    },
+    {
+      "key": "father-john-ellis",
+      "name": "Father John Ellis ('John')",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch029.txt:L203",
+      "first_in_scope": "source/chapters/ch029.txt:L203",
+      "not_stated_in_source": "Specific priest vestments not described.",
+      "continuity": "1978: older Fort Collins Catholic priest in ordinary clothes driving a beat-up Chevy Nova (ch045:L17, L105); 1982–2001: Comet King's Royal Confessor; 2017 ('John' on Not A Metaphor): retired priest, older grey-haired man with short white beard, powers blue sail; gravely injured during Crane's peyote mutiny and kept alive under Static Name (ch056:L12, L17).",
+      "details": [
+        {
+          "category": "wardrobe_1978",
+          "quote": "He was dressed in perfectly ordinary clothes, and he was from up near Fort Collins",
+          "source_span": "source/chapters/ch045.txt:L17"
+        },
+        {
+          "category": "physical_2017",
+          "quote": "An older man with a short white beard.",
+          "source_span": "source/chapters/ch035.txt:L9"
+        },
+        {
+          "category": "physical_2017",
+          "quote": "aside from Simeon he was the only grey-haired man on a ship full of youngsters.",
+          "source_span": "source/chapters/ch042.txt:L113"
+        }
+      ]
+    },
+    {
+      "key": "captain-nemo",
+      "name": "Captain Nemo (Captain of Not A Metaphor)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch034.txt:L11",
+      "first_in_scope": "source/chapters/ch034.txt:L11",
+      "not_stated_in_source": "True name, hair color, and eye color are never stated.",
+      "continuity": "2002 Puerto Penasco: big man who insists 'I'm nobody'; 2017: very private captain with few facial expressions who always wears big dark glasses.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Big guy. Not a lot of facial expressions. Impossible to miss. He’s a very private man.",
+          "source_span": "source/chapters/ch035.txt:L63"
+        },
+        {
+          "category": "prop",
+          "quote": "The Captain came on deck and looked over the ship through big dark glasses.",
+          "source_span": "source/chapters/ch042.txt:L185"
+        },
+        {
+          "category": "prop",
+          "quote": "The Captain appeared from his cabin, dark glasses on as always, quiet as always",
+          "source_span": "source/chapters/ch056.txt:L170"
+        }
+      ]
+    },
+    {
+      "key": "james-first-mate",
+      "name": "James (First Mate)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch034.txt:L15",
+      "first_in_scope": "source/chapters/ch034.txt:L15",
+      "not_stated_in_source": "Last name and exact age.",
+      "continuity": "Former sergeant in the Other King's 5th platoon (2002); First Mate of Not A Metaphor (2017); military-looking with bright eyes and closely cut hair; haunted by nightmares of victims and the Broadcast.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "A military-looking fellow with bright eyes and closely cut hair.",
+          "source_span": "source/chapters/ch035.txt:L9"
+        },
+        {
+          "category": "background",
+          "quote": "Sergeant in the 5th platoon.",
+          "source_span": "source/chapters/ch034.txt:L28"
+        }
+      ]
+    },
+    {
+      "key": "lin-ritualist",
+      "name": "Lin (Ritual Magician)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch034.txt:L26",
+      "first_in_scope": "source/chapters/ch034.txt:L26",
+      "not_stated_in_source": "Full name and clothing details.",
+      "continuity": "Former 5th platoon ritual magician; Asian man wearing a necklace; powers orange sail with a gingko wood staff; erased into 'nil' during Panama Canal Tiferet reversal (ch056:L93, L122, L172).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "And an Asian man wearing a necklace.",
+          "source_span": "source/chapters/ch035.txt:L9"
+        },
+        {
+          "category": "prop",
+          "quote": "He drew forth apparently out of nowhere a great staff of gingko wood, and held it aloft.",
+          "source_span": "source/chapters/ch042.txt:L143"
+        },
+        {
+          "category": "fate",
+          "quote": "Reverse Lin’s name, and you get nil.",
+          "source_span": "source/chapters/ch056.txt:L122"
+        }
+      ]
+    },
+    {
+      "key": "amoxiel",
+      "name": "Amoxiel",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch034.txt:L26",
+      "first_in_scope": "source/chapters/ch034.txt:L26",
+      "not_stated_in_source": "Hair color and cloak color.",
+      "continuity": "Angel formerly in 5th platoon; wears a billowing cloak, spreads wings to power violet sail, drinks holy water (making eyes glow lambent silver and forcing iambic/King James speech), conjures flaming sword; does not sleep.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Amoxiel’s bottle of holy water was empty, and his eyes were glowing a lambent silver.",
+          "source_span": "source/chapters/ch034.txt:L39"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "Amoxiel was there, his cloak billowing in the wind.",
+          "source_span": "source/chapters/ch042.txt:L54"
+        },
+        {
+          "category": "power",
+          "quote": "The angel spread his wings and glowed with light.",
+          "source_span": "source/chapters/ch042.txt:L152"
+        }
+      ]
+    },
+    {
+      "key": "tomas-castro",
+      "name": "Tomas Castro",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch034.txt:L12",
+      "first_in_scope": "source/chapters/ch034.txt:L12",
+      "not_stated_in_source": "Physical appearance not described.",
+      "continuity": "Former Puerto Penasco bartender and 20-year church choir singer; cook, quartermaster, and green-sail singer on Not A Metaphor; carries a pistol (ch056:L95).",
+      "details": [
+        {
+          "category": "background",
+          "quote": "I sang in a church choir for twenty years,” said the bartender.",
+          "source_span": "source/chapters/ch034.txt:L80"
+        },
+        {
+          "category": "role",
+          "quote": "Now in between singing to the green sail he was the cook and quartermaster of the Not A Metaphor ‘s galley.",
+          "source_span": "source/chapters/ch042.txt:L79"
+        }
+      ]
+    },
+    {
+      "key": "simeon-azore",
+      "name": "Simeon Azore",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch042.txt:L36",
+      "first_in_scope": "source/chapters/ch042.txt:L36",
+      "not_stated_in_source": "Clothing not described.",
+      "continuity": "Billionaire founder of Bareketh Capital and Countenance investor; passenger on Not A Metaphor; at least 70, grey-haired (had darker hair 10 years earlier), commanding handshake.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "He was really old, like at least seventy.",
+          "source_span": "source/chapters/ch042.txt:L39"
+        },
+        {
+          "category": "physical",
+          "quote": "The face she was looking at, minus ten years and with darker hair, could have been the face she’d seen in various magazines",
+          "source_span": "source/chapters/ch049.txt:L32"
+        }
+      ]
+    },
+    {
+      "key": "erin-hope",
+      "name": "Erin Hope",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch042.txt:L55",
+      "first_in_scope": "source/chapters/ch042.txt:L55",
+      "not_stated_in_source": "Hair color and clothing not described.",
+      "continuity": "Early-2000s pop star suffering heroin withdrawal aboard Not A Metaphor; bloodshot eyes, track marks all over arms, lined face that had once been truly beautiful.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "The woman stared at her with bloodshot eyes",
+          "source_span": "source/chapters/ch042.txt:L57"
+        },
+        {
+          "category": "physical",
+          "quote": "And you’ve got marks all over your arms.",
+          "source_span": "source/chapters/ch042.txt:L62"
+        },
+        {
+          "category": "physical",
+          "quote": "before she got quite so many lines on her face, the woman must have been truly beautiful.",
+          "source_span": "source/chapters/ch042.txt:L64"
+        }
+      ]
+    },
+    {
+      "key": "edgar-crane",
+      "name": "Edgar Crane",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch042.txt:L95",
+      "first_in_scope": "source/chapters/ch042.txt:L95",
+      "not_stated_in_source": "Clothing not described.",
+      "continuity": "Son of former Mayor of Reno; tall, dark, young, good-looking; doses ship's dinner soup with peyote in Ensenada and is killed during the fight with Amoxiel and crew (ch056:L12).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "He was tall and dark and young and good-looking.",
+          "source_span": "source/chapters/ch042.txt:L95"
+        },
+        {
+          "category": "fate",
+          "quote": "Now Crane’s dead.",
+          "source_span": "source/chapters/ch056.txt:L12"
+        }
+      ]
+    },
+    {
+      "key": "uncle-vihaan",
+      "name": "Uncle Vihaan",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch029.txt:L206",
+      "first_in_scope": "source/chapters/ch029.txt:L206",
+      "not_stated_in_source": "Facial hair and clothing not described.",
+      "continuity": "Indian mining engineer from Boulder, young and spry in 1978 (ch045:L48); becomes Comet King's Chief of Staff ('the butler') carrying stacks of papers (ch051:L25); still present at 2001 Seder.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Right on cue, an Indian man peered through the window of his car",
+          "source_span": "source/chapters/ch045.txt:L28"
+        },
+        {
+          "category": "prop",
+          "quote": "he came into the throne room disorganized, still carrying a stack of papers.",
+          "source_span": "source/chapters/ch051.txt:L25"
+        }
+      ]
+    },
+    {
+      "key": "lubavitcher-rebbe",
+      "name": "Lubavitcher Rebbe (Rabbi Menachem Mendel Schneerson)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch044.txt:L9",
+      "first_in_scope": "source/chapters/ch044.txt:L9",
+      "not_stated_in_source": "Exact coat cut beyond 18th-century Polish Hasidic dress.",
+      "continuity": "September 1978: short, wizened old man with long white beard, sweet angelic face, unusual light blue eyes, 18th-century Polish attire; carries paintbrush and inkwell; rides in the Statue of Liberty's crown.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "His beard was long and white, and his clothing cut from the same aesthetic mold as his furniture.",
+          "source_span": "source/chapters/ch044.txt:L9"
+        },
+        {
+          "category": "physical",
+          "quote": "He had a sweet face, almost angelic-looking. But his light blue eyes were unusual, very unusual",
+          "source_span": "source/chapters/ch044.txt:L16"
+        },
+        {
+          "category": "prop",
+          "quote": "The short old man took a paintbrush out of his pocket and dipped it in an old-fashioned inkwell he had brought.",
+          "source_span": "source/chapters/ch044.txt:L61"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "the wizened old man, dressed in the clothing of 18th century Poland, seated atop of a golem made from the Statue of Liberty",
+          "source_span": "source/chapters/ch044.txt:L93"
+        }
+      ]
+    },
+    {
+      "key": "comet-west",
+      "name": "Comet West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch028.txt:L19",
+      "first_in_scope": "source/chapters/ch028.txt:L19",
+      "not_stated_in_source": "Clothing or facial details beyond hair and wings.",
+      "continuity": "Appears Feb 25, 1976 atop the Rocky Mountains as a colossal old man larger than the mountain, with long flowing white hair and many wings.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "The Great Comet appeared in the aspect of an old man with long flowing white hair tossed about by the wind, winged with many wings. And though he was larger far than a man, larger even than the mountain that he sat upon",
+          "source_span": "source/chapters/ch028.txt:L20"
+        }
+      ]
+    },
+    {
+      "key": "jalaketu-mother",
+      "name": "Jalaketu's Mother",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch028.txt:L14",
+      "first_in_scope": "source/chapters/ch028.txt:L14",
+      "not_stated_in_source": "Name, hair, and clothing not stated.",
+      "continuity": "Indian-American teenage girl ('maiden') hiking in Colorado hills in Feb 1976; dies in childbirth in Nov 1976 (ch045:L54).",
+      "details": [
+        {
+          "category": "background",
+          "quote": "Because she happened to be an Indian-American girl (a Hindoo maiden?) she and her family rejected the gift of the nine black-robed Destinies.",
+          "source_span": "source/chapters/ch028.txt:L35"
+        }
+      ]
+    },
+    {
+      "key": "sataniel-gabriel-michael",
+      "name": "Archangels Sataniel, Gabriel, and Michael",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch031.txt:L10",
+      "first_in_scope": "source/chapters/ch031.txt:L10",
+      "not_stated_in_source": "Facial features not specified.",
+      "continuity": "3??? BC: Sataniel is amber-hued and holds the golden feather of dominion; Michael and Gabriel manifest as lightning-bolt giants taller than Samyazaz's ziggurat wielding swords of fire; Gabriel later manifests jeweled armor and silver-fire eyes against Uriel.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Sataniel, the morning star, the amber-hued, the bringer of dawn, the beautiful",
+          "source_span": "source/chapters/ch031.txt:L10"
+        },
+        {
+          "category": "physical",
+          "quote": "The two lightning bolts gradually resolved themselves into two gigantic human forms, spanning the distance from the bottom of the clouds to the flood plain below, each taller than the ziggurat.",
+          "source_span": "source/chapters/ch031.txt:L103"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "His flaming sword rekindled. His eyes shone with silver fire. The storm parted around him, beautiful jeweled armor grew upon him like a flower unfolding on a branch.",
+          "source_span": "source/chapters/ch031.txt:L265"
+        }
+      ]
+    },
+    {
+      "key": "broadcast-cast-and-demons",
+      "name": "Daniel Santoni & Hell's Torture Experts",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch039.txt:L61",
+      "first_in_scope": "source/chapters/ch039.txt:L61",
+      "not_stated_in_source": "Santoni's exact clothing.",
+      "continuity": "Santoni begins traumatized with no visible bruises (ch039:L63) and later shows visible bruises on his face (ch039:L78). Demons: Ga'ashekelah (giant with panther head made of snarling mouths), Gamchicoth (burning skull), Thagirion (pitch-black featureless), Golachab (big demon with ram-like horns), tiny green demon with paintbrush.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Ga’ashekelah looked like a giant with the head of a panther, except made entirely of snarling mouths.",
+          "source_span": "source/chapters/ch039.txt:L68"
+        },
+        {
+          "category": "physical",
+          "quote": "we were looking at a burning skull, who was identified as “Gamchicoth, Torture Expert”.",
+          "source_span": "source/chapters/ch039.txt:L85"
+        },
+        {
+          "category": "physical",
+          "quote": "a pitch-black featureless demon whose name was given as “Thagirion, Torture Expert”.",
+          "source_span": "source/chapters/ch039.txt:L90"
+        },
+        {
+          "category": "physical",
+          "quote": "a big demon with ram-like horns – the documentary named him as “Golachab, Bioethicist”",
+          "source_span": "source/chapters/ch039.txt:L93"
+        },
+        {
+          "category": "physical",
+          "quote": "A tiny green demon flitted around her with a tiny paintbrush, painting her skin a surprisingly lovely shade of light blue.",
+          "source_span": "source/chapters/ch039.txt:L99"
+        }
+      ]
+    },
+    {
+      "key": "tom-cruise",
+      "name": "Tom Cruise",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch043.txt:L21",
+      "first_in_scope": "source/chapters/ch043.txt:L21",
+      "not_stated_in_source": "Age styling beyond contemporary actor likeness.",
+      "continuity": "Gadiriel's chamberlain for May 2017; wears Adventure-theme khakis and pith helmet.",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "He was dressed in khakis and a pith helmet. This week’s theme was Adventure.",
+          "source_span": "source/chapters/ch043.txt:L22"
+        }
+      ]
+    },
+    {
+      "key": "neil-armstrong-in-kesey",
+      "name": "Neil Armstrong (in Ken Kesey)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch026.txt:L1",
+      "first_in_scope": "source/chapters/ch035.txt:L18",
+      "not_stated_in_source": "Kesey's clothing in 1971.",
+      "continuity": "Manifests in Ken Kesey's hovering body with altered eye color in 1971 to instruct Paul Foster to dose San Francisco's reservoir with LSD.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Kesey – the thing in Kesey’s body – seemed content to let him. It just stood there, hovering.",
+          "source_span": "source/chapters/ch035.txt:L19"
+        },
+        {
+          "category": "physical",
+          "quote": "A few minutes later, Ken Kesey was on the floor, his eyes were back to their normal color",
+          "source_span": "source/chapters/ch035.txt:L46"
+        }
+      ]
+    },
+    {
+      "key": "erica-lowry",
+      "name": "Erica Lowry",
+      "existing_id": "char-004",
+      "presence": "flashback",
+      "first_appearance": "source/chapters/ch006.txt:L19",
+      "first_in_scope": "source/chapters/ch029.txt:L18",
+      "not_stated_in_source": "April 2017 kitchen attire not detailed.",
+      "continuity": "Hosts San Jose Unitarian Passover (ch029) and throws onion slices at Aaron and Ana during American Pie argument (ch053).",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "A piece of onion flew past my head. This was a common occurrence when I argued with Erica while she was trying to cook.",
+          "source_span": "source/chapters/ch053.txt:L6"
+        }
+      ]
+    },
+    {
+      "key": "pirindiel",
+      "name": "Pirindiel",
+      "existing_id": "char-005",
+      "presence": "flashback",
+      "first_appearance": "source/chapters/ch006.txt:L27",
+      "first_in_scope": "source/chapters/ch029.txt:L40",
+      "not_stated_in_source": "Clothing not described.",
+      "continuity": "Glum after failing as an 'angel investor'; bounces with excitement expecting Elijah at Passover before looking embarrassed.",
+      "details": [
+        {
+          "category": "behavior",
+          "quote": "Now he brightened up, and almost seemed to bounce with excitement. “Elijah!” he exclaimed.",
+          "source_span": "source/chapters/ch029.txt:L40"
+        }
+      ]
+    },
+    {
+      "key": "nathanda-west",
+      "name": "Nathanda West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch029.txt:L202",
+      "first_in_scope": "source/chapters/ch029.txt:L202",
+      "not_stated_in_source": "Physical appearance and clothing not described in Book II.",
+      "continuity": "Comet King's eldest daughter; leads the 2001 Cheyenne Mountain Seder and governs Colorado during her father's quest for Metatron.",
+      "details": [
+        {
+          "category": "role",
+          "quote": "His eldest daughter, Nathanda: “We’re doing this because you made us promise to help you stay human.”",
+          "source_span": "source/chapters/ch029.txt:L202"
+        }
+      ]
+    },
+    {
+      "key": "richard-nixon-and-henry-kissinger",
+      "name": "Richard Nixon & Henry Kissinger",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch005.txt:L6",
+      "first_in_scope": "source/chapters/ch033.txt:L77",
+      "not_stated_in_source": "Specific suits/spacesuit details.",
+      "continuity": "1972 Yakutsk treaty with Thamiel (ch033); 1973 Broadcast release (ch039); 1974 Apollo 13 stowaway Outer Gate scandal and resignation into Yorba Linda exile (ch041).",
+      "details": [
+        {
+          "category": "event",
+          "quote": "they saw not three but four people leave the rescued capsule. John Young, commander. Kenneth Mattingly, pilot. Fred Haise, lunar module pilot. And Richard Nixon, president of the United States.",
+          "source_span": "source/chapters/ch041.txt:L41-L45"
+        }
+      ]
+    },
+    {
+      "key": "other-king-undead",
+      "name": "The Other King's Undead",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch046.txt:L57",
+      "first_in_scope": "source/chapters/ch046.txt:L57",
+      "not_stated_in_source": "Exact weapons.",
+      "continuity": "Black-robed flying figures with gaunt, pale, skull-like eyeless faces; silent even when burning; touch turns flesh grey and saps magic.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Black-robed figures with skeletal faces and inhuman strength",
+          "source_span": "source/chapters/ch046.txt:L57"
+        },
+        {
+          "category": "physical",
+          "quote": "One glance at their faces – not skulls per se, but human faces so gaunt and pale as to look skull-like – and I didn’t doubt their lethality.",
+          "source_span": "source/chapters/ch057.txt:L24"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "key": "mount-baldy-angel-reserve",
+      "name": "Mount Baldy Strategic Angel Reserve",
+      "era": "Morning, May 12, 2017",
+      "source_span": "source/chapters/ch030.txt:L8-L162",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Shelves. Shelves full of books, all the way up, from the immacuately polished marble floor to a ceiling that was too high to see clearly.",
+          "source_span": "source/chapters/ch030.txt:L8"
+        },
+        {
+          "category": "visual",
+          "quote": "corridors carved of cloud, lit by a strange inner glow. I ran through halls so vast and ornate they looked like cathedrals, complete with stained glass windows",
+          "source_span": "source/chapters/ch030.txt:L146"
+        },
+        {
+          "category": "visual",
+          "quote": "In the distance, I could see the cable car that had brought them from their base below",
+          "source_span": "source/chapters/ch030.txt:L147"
+        }
+      ]
+    },
+    {
+      "key": "heaven-parliament-and-hollow-earth",
+      "name": "Parliament of Angels & Hollow Iron Core of Earth",
+      "era": "3??? BC",
+      "source_span": "source/chapters/ch031.txt:L9-L17",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "the parliament of the angels convened in the eye of a great cyclone. The walls of the storm curved in toward the center, so that they formed tier upon tier of seating",
+          "source_span": "source/chapters/ch031.txt:L9"
+        },
+        {
+          "category": "visual",
+          "quote": "In the center of the earth is a hollow space a thousand miles in diameter... iron mountains and iron canyons, split by seas and rivers of glowing lava... And at the south pole of this realm stood an iron tower, five hundred miles in height",
+          "source_span": "source/chapters/ch031.txt:L17"
+        }
+      ]
+    },
+    {
+      "key": "san-francisco-new-jerusalem",
+      "name": "San Francisco (New Jerusalem)",
+      "era": "May 12, 2017",
+      "source_span": "source/chapters/ch032.txt:L14-L70",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "A huge lidless eye opened on the top of the Transamerica Pyramid. Weird structures that seemed to defy gravity were erected, geodesic domes, spiral minarets in every color of the rainbow. Iridescent spheres the size of city blocks that hovered in midair.",
+          "source_span": "source/chapters/ch032.txt:L20"
+        },
+        {
+          "category": "visual",
+          "quote": "The sidewalks were covered with kabbalistic diagrams written in gold chalk... Young children played in car-free streets with asphalt white as pearl.",
+          "source_span": "source/chapters/ch032.txt:L21"
+        },
+        {
+          "category": "visual",
+          "quote": "The bulbs of the streetlights had been replaced with lidless eyes, each ineffably wise and beautiful. The mailboxes were made of jasper, and the parking meters of carnelian.",
+          "source_span": "source/chapters/ch032.txt:L58"
+        }
+      ]
+    },
+    {
+      "key": "all-your-heart-not-a-metaphor",
+      "name": "All Your Heart / Not A Metaphor",
+      "era": "2002 / May 2017",
+      "source_span": "source/chapters/ch034.txt:L65",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "A superfast yacht with seven sails, six from the colors of the rainbow and one jet-black.",
+          "source_span": "source/chapters/ch034.txt:L65"
+        },
+        {
+          "category": "visual",
+          "quote": "The masts became mirror-like, perfectly silver. Colored lights flashed from each to each, until the air seemed full of rainbows darting back and forth.",
+          "source_span": "source/chapters/ch042.txt:L154"
+        },
+        {
+          "category": "visual",
+          "quote": "a ship with bright multicolored sails in front of a city with various strange skyscrapers.",
+          "source_span": "source/chapters/ch027.txt:L4"
+        }
+      ]
+    },
+    {
+      "key": "hell-the-broadcast",
+      "name": "Hell (The Broadcast)",
+      "era": "1972-1973 (viewed ~2017)",
+      "source_span": "source/chapters/ch039.txt:L62-L102",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "a pair of gates, twice the height of a man, made of some metal that had long since tarnished into a uniform black... Written on them in Gothic blackletter were the words ABANDON ALL HOPE, YE WHO ENTER HERE. Above them was also a banner reading WELCOME, NATIONAL GEOGRAPHIC.",
+          "source_span": "source/chapters/ch039.txt:L62"
+        },
+        {
+          "category": "visual",
+          "quote": "a plain of iron spotted with towers of iron cages. There was something plant-like and organic to the way they grew in little clusters.",
+          "source_span": "source/chapters/ch039.txt:L77"
+        },
+        {
+          "category": "visual",
+          "quote": "another dreary grey plain, broken by blocky black buildings. Trees grew here, although the trunks were made of iron and the leaves were dull gray and wept blood.",
+          "source_span": "source/chapters/ch039.txt:L90"
+        }
+      ]
+    },
+    {
+      "key": "griffith-observatory-temple",
+      "name": "Griffith Observatory (Gadiriel's Temple)",
+      "era": "May 12, 2017",
+      "source_span": "source/chapters/ch043.txt:L20-L22",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The Observatory itself was covered in foliage, so that it looked like a jungle, and weird tribal masks gazed maliciously from the walls.",
+          "source_span": "source/chapters/ch043.txt:L22"
+        }
+      ]
+    },
+    {
+      "key": "cheyenne-mountain-citadel-west",
+      "name": "Citadel West (Cheyenne Mountain, Colorado Springs)",
+      "era": "1978-2001",
+      "source_span": "source/chapters/ch051.txt:L12",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "the newly-completed throne room deep beneath Cheyenne Mountain, in the underground fortress that had once housed NORAD. The Comet King sat on a throne covered with black opal.",
+          "source_span": "source/chapters/ch051.txt:L12"
+        },
+        {
+          "category": "visual",
+          "quote": "In a dimly-lit chamber two thousand feet underground, quiet as death, seven people sat at a table. Seven seder plates. Seven cups of wine.",
+          "source_span": "source/chapters/ch029.txt:L200"
+        }
+      ]
+    },
+    {
+      "key": "las-vegas-strip-other-king",
+      "name": "Las Vegas (Capital of the Great Basin)",
+      "era": "May 12-13, 2017",
+      "source_span": "source/chapters/ch046.txt:L75-L76",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Top Of The World observation deck/restaurant on the 106th floor of the Stratosphere Tower in Las Vegas. All around us, floor-to-ceiling glass windows",
+          "source_span": "source/chapters/ch054.txt:L6"
+        },
+        {
+          "category": "visual",
+          "quote": "A big gold monolith gleamed in front of me. Trump Tower.",
+          "source_span": "source/chapters/ch054.txt:L59"
+        },
+        {
+          "category": "visual",
+          "quote": "There on the side of the building was a giant golden ‘T’.",
+          "source_span": "source/chapters/ch054.txt:L74"
+        },
+        {
+          "category": "visual",
+          "quote": "took up residence beneath the great black pyramid of Luxor.",
+          "source_span": "source/chapters/ch046.txt:L57"
+        }
+      ]
+    },
+    {
+      "key": "astral-teotihuacan",
+      "name": "Astral Teotihuacan (Drug Lord's Realm)",
+      "era": "May 13, 2017",
+      "source_span": "source/chapters/ch055.txt:L8-L27",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Blood bubbled up from the ground in little springs. The trees were growing skulls where the fruit should be... The sun had a face locked in a perpetual grimace.",
+          "source_span": "source/chapters/ch055.txt:L8-L9"
+        },
+        {
+          "category": "visual",
+          "quote": "Here they were covered in bright colors and streaming banners. Also, a waterfall of blood was flowing down the southern staircase of the Pyramid of the Moon",
+          "source_span": "source/chapters/ch055.txt:L14"
+        },
+        {
+          "category": "visual",
+          "quote": "Atop the pyramid was a ball court, and in the middle of the court was Ana.",
+          "source_span": "source/chapters/ch055.txt:L27"
+        }
+      ]
+    },
+    {
+      "key": "panama-canal-tiferet",
+      "name": "Panama Canal (Tiferet)",
+      "era": "Evening, May 13, 2017",
+      "source_span": "source/chapters/ch056.txt:L65-L167",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Now its skyscrapers looked like rotting trees in a drought... slipped under the Bridge of the Americas until it was face to face with the Miraflores Locks.",
+          "source_span": "source/chapters/ch056.txt:L65-L66"
+        },
+        {
+          "category": "visual",
+          "quote": "on to the Culebra Cut, an arrow-straight trough where the canal went straight through a mountain range.",
+          "source_span": "source/chapters/ch056.txt:L82"
+        }
+      ]
+    },
+    {
+      "key": "madrid-conference-hall",
+      "name": "Madrid Peace Conference Hall & Crater",
+      "era": "October 31, 1991",
+      "source_span": "source/chapters/ch050.txt:L9-L121",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The wave of light annhilated the conference room, shattered the palace, destroyed Madrid city center",
+          "source_span": "source/chapters/ch050.txt:L120"
+        }
+      ]
+    },
+    {
+      "key": "silverthorne-i70-chokepoint",
+      "name": "Interstate 70 at Silverthorne & Dam",
+      "era": "October 2, 1978",
+      "source_span": "source/chapters/ch045.txt:L114-L143",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Jala West stood alone in the middle of Interstate Highway 70, just outside Silverthorne. The mountains rose on either side of him like walls.",
+          "source_span": "source/chapters/ch045.txt:L114"
+        }
+      ]
+    }
+  ],
+  "props_and_symbols": [
+    {
+      "key": "great-sword-sigh",
+      "name": "Great Sword Sigh",
+      "kind": "weapon",
+      "source_span": "source/chapters/ch045.txt:L126",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "A huge black sword with a silver hilt, almost bigger than he was.",
+          "source_span": "source/chapters/ch045.txt:L126"
+        },
+        {
+          "category": "visual",
+          "quote": "It sizzled on the blade, etching weird damascene patterns into the steel.",
+          "source_span": "source/chapters/ch045.txt:L138"
+        },
+        {
+          "category": "rule",
+          "quote": "the great sword Sigh, the sword his father had made for him, the sword which would always answer the call of him and his descendants wherever they might be.",
+          "source_span": "source/chapters/ch045.txt:L137"
+        }
+      ]
+    },
+    {
+      "key": "thamiels-bident",
+      "name": "Thamiel's Bident",
+      "kind": "weapon",
+      "source_span": "source/chapters/ch031.txt:L128",
+      "details": [
+        {
+          "category": "rule",
+          "quote": "Thamiel wields a two-pointed weapon. Everyone slain by it dies the true death.",
+          "source_span": "source/chapters/ch031.txt:L128"
+        }
+      ]
+    },
+    {
+      "key": "seven-beanie-baby-dragons",
+      "name": "Seven Purple Sparkling Beanie Baby Dragons",
+      "kind": "magical_artifact",
+      "source_span": "source/chapters/ch037.txt:L49",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "opened the third drawer, and retrieved six purple sparkling Beanie Baby dragons.",
+          "source_span": "source/chapters/ch037.txt:L49"
+        },
+        {
+          "category": "use",
+          "quote": "She arranged them on the ground in the shape of a heptagram, started tracing invisible lines between them with her fingers.",
+          "source_span": "source/chapters/ch057.txt:L44"
+        }
+      ]
+    },
+    {
+      "key": "flying-kayak",
+      "name": "Jane's Flying Kayak",
+      "kind": "vehicle",
+      "source_span": "source/chapters/ch030.txt:L164",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The kayak was a bright white, making its bottom almost invisible from the ground.",
+          "source_span": "source/chapters/ch037.txt:L15"
+        }
+      ]
+    },
+    {
+      "key": "taos-house-records-112",
+      "name": "Taos House Records, Volume 112",
+      "kind": "book",
+      "source_span": "source/chapters/ch030.txt:L121",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Taos House Records, volume 112. Should be thin and blue. Shelf 2270, level 36.",
+          "source_span": "source/chapters/ch030.txt:L121"
+        }
+      ]
+    },
+    {
+      "key": "liberty-golem",
+      "name": "Statue of Liberty Golem",
+      "kind": "golem",
+      "source_span": "source/chapters/ch044.txt:L79",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The Liberty Golem lifted her lance, formerly the spire of the Empire State Building. She loosed the imprisoned lightning of her terrible swift torch.",
+          "source_span": "source/chapters/ch044.txt:L79"
+        },
+        {
+          "category": "visual",
+          "quote": "It lowered a giant green hand, picked him up, brought him face to face with the Lubavitcher Rebbe in the crown.",
+          "source_span": "source/chapters/ch044.txt:L82"
+        }
+      ]
+    },
+    {
+      "key": "raiders-ark-prop",
+      "name": "Raiders of the Lost Ark Prop",
+      "kind": "prop",
+      "source_span": "source/chapters/ch043.txt:L29",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Two burly men in loincloths came in, bearing what was very clearly the Ark of the Covenant... The prop from Raiders of the Lost Ark.",
+          "source_span": "source/chapters/ch043.txt:L29"
+        }
+      ]
+    },
+    {
+      "key": "florida-key",
+      "name": "The Florida Key",
+      "kind": "magical_artifact",
+      "source_span": "source/chapters/ch056.txt:L73",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Attached to one side was a big glass key.",
+          "source_span": "source/chapters/ch056.txt:L73"
+        },
+        {
+          "category": "origin",
+          "quote": "This is sand from the Florida Keys, melted into glass and shaped by the locksmiths of San Francisco.",
+          "source_span": "source/chapters/ch056.txt:L77"
+        }
+      ]
+    },
+    {
+      "key": "wall-drug-billboards",
+      "name": "Wall Drug Billboards",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch046.txt:L10-L13",
+      "details": [
+        {
+          "category": "rule",
+          "quote": "You go forward until you see a Wall Drug billboard. Then you hastily switch directions and go back to the previous city",
+          "source_span": "source/chapters/ch046.txt:L13"
+        }
+      ]
+    },
+    {
+      "key": "un-hell-nameplate",
+      "name": "UN Hell Nameplate",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch036.txt:L25-L28",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "On the right, HAITI. On the left, HONDURAS. In the middle: HELL. The nameplate was tastefully on fire.",
+          "source_span": "source/chapters/ch036.txt:L25-L28"
+        }
+      ]
+    },
+    {
+      "key": "minuteman-missile-invitation",
+      "name": "Minuteman Missile Invitation",
+      "kind": "prop",
+      "source_span": "source/chapters/ch048.txt:L75",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "It was a Minuteman missile, the sort used by the United States Air Force. Written on one side, in what was startlingly good calligraphy for a message on a cylindrical surface, was the message: “You are invited to attend the Multilateral Conference On The Middle Eastern Peace Process in Madrid, starting October 30.”",
+          "source_span": "source/chapters/ch048.txt:L75-L76"
+        }
+      ]
+    },
+    {
+      "key": "apple-ade-bottle",
+      "name": "Opaque Green Apple-Ade Bottle",
+      "kind": "prop",
+      "source_span": "source/chapters/ch038.txt:L49",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "in the mini bar was a plastic bottle of Apple-Ade tinted an almost opaque green. I poured the Apple-Ade down the sink, stuffed the seventh Beanie Baby into the bottle",
+          "source_span": "source/chapters/ch038.txt:L49"
+        }
+      ]
+    }
+  ],
+  "divine_names": [
+    {
+      "key": "spectral-name",
+      "name": "Spectral Name",
+      "source_span": "source/chapters/ch030.txt:L151-L159",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "I turned invisible. I emitted a squeal of shock, which instantly turned me visible again.",
+          "source_span": "source/chapters/ch030.txt:L151-L152"
+        }
+      ]
+    },
+    {
+      "key": "airwalker-name",
+      "name": "Airwalker Name",
+      "source_span": "source/chapters/ch038.txt:L26",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "Instead, I spoke the Airwalker Name and started walking away.",
+          "source_span": "source/chapters/ch054.txt:L56"
+        }
+      ]
+    },
+    {
+      "key": "zephyr-mistral-name",
+      "name": "Zephyr / Mistral Name",
+      "source_span": "source/chapters/ch032.txt:L69",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "She spoke the Zephyr Name and called the winds for no reason but exultation.",
+          "source_span": "source/chapters/ch032.txt:L69"
+        },
+        {
+          "category": "variant_name",
+          "quote": "So she spoke the Mistral Name and the winds came to her.",
+          "source_span": "source/chapters/ch042.txt:L32"
+        }
+      ]
+    },
+    {
+      "key": "serpent-staff-name",
+      "name": "Jalaketu's Serpent Name",
+      "source_span": "source/chapters/ch045.txt:L87-L88",
+      "details": [
+        {
+          "category": "spoken",
+          "quote": "Then Jala sang. “KYA-RUN-ATEPH-NAHA-IALA-DEH-VAV-IO-ORAH” The car’s gear stick turned into a snake.",
+          "source_span": "source/chapters/ch045.txt:L87-L88"
+        }
+      ]
+    },
+    {
+      "key": "vanishing-name-full",
+      "name": "Vanishing Name (Full Syllables)",
+      "source_span": "source/chapters/ch057.txt:L50-L63",
+      "details": [
+        {
+          "category": "spoken",
+          "quote": "DASAT-ZAM-RUSH-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN!",
+          "source_span": "source/chapters/ch057.txt:L50-L63"
+        }
+      ]
+    },
+    {
+      "key": "vital-name-partial",
+      "name": "Vital Name (Partial Extraction)",
+      "source_span": "source/chapters/ch055.txt:L42",
+      "details": [
+        {
+          "category": "spoken",
+          "quote": "ROS-AILE-KAPHILUTON... MIRAKOI-KALANIEMI-TSHANA... KAI-KAI-EPHSANDER... GALISDO... TAHUN.",
+          "source_span": "source/chapters/ch055.txt:L42-L50"
+        }
+      ]
+    },
+    {
+      "key": "other-named-spells-book2",
+      "name": "Other Named Spells Used in Book II",
+      "source_span": "source/chapters/ch030.txt:L15",
+      "details": [
+        {
+          "category": "list",
+          "quote": "Luminous (ch030:L15), Tempestuous (ch030:L33, ch057:L24), Ascending (ch030:L138, ch044:L59, ch045:L143, ch054:L55), Fulminant (ch042:L122, ch055:L70), Static (ch056:L17), Motive (ch056:L70), Bulletproof / Sanctifying / Revelatory / Wakening (ch056:L95-L99), Avalanche (ch054:L54, ch055:L95), Purifying (ch049:L45, ch057:L29), Animating (copper ch044:L88; ship ch056:L156), Shem haMephorash (ch034:L60).",
+          "source_span": "source/chapters/ch030.txt:L15"
+        }
+      ]
+    }
+  ],
+  "lettering_notes": [
+    {
+      "note": "Uriel, Gabriel (in power), and Neil Armstrong (in Kesey) speak in ALL CAPS.",
+      "category": "voice",
+      "quote": "NO. I AM NEIL ARMSTRONG.",
+      "source_span": "source/chapters/ch035.txt:L25"
+    },
+    {
+      "note": "Telepathic speech uses [square brackets], including Aaron-Ana, Comet King-Sohu, and Other King-Aaron.",
+      "category": "telepathy",
+      "quote": "[AARON SMITH-TELLER] spoke the Other King, directly into my mind.",
+      "source_span": "source/chapters/ch057.txt:L53"
+    },
+    {
+      "note": "Amoxiel speaks in iambic pentameter / King James blank verse when drunk on holy water.",
+      "category": "voice",
+      "quote": "By legend, each among the seven sails / requires magics hidden to unfurl",
+      "source_span": "source/chapters/ch034.txt:L77"
+    },
+    {
+      "note": "'Untied States' is an intentional pun/spelling confirmed in ch047:L102-L103.",
+      "category": "spelling",
+      "quote": "“Typo in the title,” said the Lady. “No,” said Jalaketu. “There isn’t.”",
+      "source_span": "source/chapters/ch047.txt:L102-L103"
+    },
+    {
+      "note": "Verbal kabbalah combat in ch055 transforms letters visibly on the page: TEOTIHUACAN -> TOTAKH / HACHAN -> NUACH / WAKEN -> TOT / CHAI -> NAME / MANE -> AMEN -> V'NES.",
+      "category": "sfx_lettering",
+      "quote": "Jane somehow took Teotihuacan, lopped off the Teotih, and somehow analogized it to TOTAKH",
+      "source_span": "source/chapters/ch055.txt:L66"
+    },
+    {
+      "note": "Broadcast chyrons and gate inscriptions use documentary/Gothic lettering: 'ABANDON ALL HOPE, YE WHO ENTER HERE', 'WELCOME, NATIONAL GEOGRAPHIC', 'KEEP HOPING, SUCKERS', 'Torture Expert', 'Bioethicist'.",
+      "category": "captions",
+      "quote": "The inside of the gates said “KEEP HOPING, SUCKERS”.",
+      "source_span": "source/chapters/ch039.txt:L66"
+    }
+  ]
+}

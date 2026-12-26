@@ -1,0 +1,2120 @@
+{
+  "title": "Book I factual inventory: Chapter 7 through Interlude ז",
+  "status": "draft_for_review",
+  "scope": [
+    "source/chapters/ch013.txt:L1-L106",
+    "source/chapters/ch014.txt:L1-L189",
+    "source/chapters/ch015.txt:L1-L84",
+    "source/chapters/ch016.txt:L1-L61",
+    "source/chapters/ch017.txt:L1-L25",
+    "source/chapters/ch018.txt:L1-L50",
+    "source/chapters/ch019.txt:L1-L32",
+    "source/chapters/ch020.txt:L1-L78",
+    "source/chapters/ch021.txt:L1-L56",
+    "source/chapters/ch022.txt:L1-L129",
+    "source/chapters/ch023.txt:L1-L109",
+    "source/chapters/ch024.txt:L1-L83",
+    "source/chapters/ch025.txt:L1-L124",
+    "source/chapters/ch026.txt:L1-L125"
+  ],
+  "conventions": {
+    "quote": "Verbatim source text. A line break in the source file is shown as one space.",
+    "source_span": "Workspace-relative path and 1-based line numbers.",
+    "existing_id": "Matching id in story-bible/characters.json or settings.json, where there is one.",
+    "presence": "on_page, voice_only, flashback, mentioned_only, object_or_entity, or interlude subject."
+  },
+  "chapters": [
+    {
+      "source_file": "source/chapters/ch013.txt",
+      "title": "Chapter 7: The Perishing Vegetable Memory",
+      "date": "Early morning, May 11, 2017",
+      "place": "San Jose",
+      "narration": "Aaron, first person",
+      "plot_summary": "Aaron walks at 5 AM to Bill Dodd's apartment, bluffs him in beginner Aramaic to borrow his MacBook gaming laptop, and returns to Ithaca. When Aaron and Ana try to speak the 58-letter Vital Name (which Aaron memorized via the Dominic System) to ensoul Bill's laptop, the Name inexplicably fails while other Names still work. Determined to find Name error-correction books, Aaron takes Ana's Stanford library card and leaves for Stanford while Ana stays behind."
+    },
+    {
+      "source_file": "source/chapters/ch014.txt",
+      "title": "Chapter 8: Laughing To Scorn Thy Laws And Terrors",
+      "date": "March 20, 2001",
+      "place": "Agloe",
+      "narration": "third person",
+      "plot_summary": "The five Archmages of the American Board of Ritual Magic meet at midnight in a mansion outside Agloe, New York to use a pendulum over a US chalk map to locate rogue apprentice Dylan Alvarez. The pendulum tracks Dylan in real physical space rather than on the map until he bursts out of the wine-cellar trapdoor under Wyoming, killing four Archmages with revolvers and his boojumwood staff. Dylan spares his old college friend Mark McCarthy, pitches his rebel group BOOJUM, leaves, and anonymously calls the police to frame Mark for the murders."
+    },
+    {
+      "source_file": "source/chapters/ch015.txt",
+      "title": "Chapter 9: With Art Celestial",
+      "date": "October 3, 1990",
+      "place": "Gulf of Mexico",
+      "narration": "third person",
+      "plot_summary": "On her cloud cottage in the hurricane, Sohu complains of hunger and manna's blandness, prompting Uriel to drop a Jeep-sized grouper, knives, stoves, and ketchup onto the cloud. While Sohu tries to butcher and fry the fish, Uriel teaches her about Adam Kadmon, the 4/10/22/72 kabbalistic correspondences, and the Tree of Life, revealing he hacked God's creation machine to emulate a more predictable system. Uriel abruptly leaves to fix an off-by-one error in the butterfly migration, leaving Sohu eating ketchup straight from the bottle."
+    },
+    {
+      "source_file": "source/chapters/ch016.txt",
+      "title": "Chapter 10: Bring The Swift Arrows Of Light",
+      "date": "May 11, 2017",
+      "place": "San Jose",
+      "narration": "Aaron, first person",
+      "plot_summary": "Aaron returns from Stanford library to find three black UNSONG vans and roughly a dozen uniformed agents raiding Ithaca, realizing UNSONG had retraced Llull's unseeded Maharaj ordering and set sentinels on the Moon-Finding Name. Trying to rescue Ana and Sarah, Aaron collapses the front wall with the Avalanche Name, casts the Tenebrous, Bulletproof, and Ascending Names, takes a bullet, and drops into his bedroom. Ana is already gone, Sarah is still whirring, and five armed UNSONG agents capture, blindfold, gag, cuff, and drive Aaron away."
+    },
+    {
+      "source_file": "source/chapters/ch017.txt",
+      "title": "Interlude ד: N-Grammata",
+      "date": "Undated",
+      "place": "Essay",
+      "narration": "essay by Aaron",
+      "plot_summary": "Aaron discusses the shortest Names of God: the Tetragrammaton (the Mortal Name, which kills the speaker and sounds like 'JA-HO-RAH'), the Digrammaton ('El', beginning and middle, which Ana links to good/neutral/evil and later realizes is the key to the Shem haMephorash), and the Monogrammaton ('he', corresponding to breath, 'Hey!', hay, and H for hydrogen). He closes by reflecting on his great-uncle Edward Teller naming the hydrogen bomb with the letter H."
+    },
+    {
+      "source_file": "source/chapters/ch018.txt",
+      "title": "Chapter 11: Drive The Just Man Into Barren Climes",
+      "date": "May 11, 2017",
+      "place": "San Jose (to Pleasanton)",
+      "narration": "third person (with brief Aaron aside)",
+      "plot_summary": "Ana escapes the UNSONG raid because she had gone to 7-11 for milk and donuts, fleeing via Berryessa BART to Pleasanton and checking into a cheap hotel. She discovers Sarah sitting on the hotel desk, wiped clean except for a README telling her Aaron is held at a secret UNSONG detention facility southwest of Ione and giving her three novel Names: Spectral (invisibility), Airwalker, and Mistral. Testing the Spectral Name, Ana steals $300 and a backpack from the hotel desk while invisible, packs Sarah, and calls a cab to Ione."
+    },
+    {
+      "source_file": "source/chapters/ch019.txt",
+      "title": "Interlude ה: The Right Hand Of God",
+      "date": "June 20, 1970",
+      "place": "San Francisco",
+      "narration": "third person",
+      "plot_summary": "In an unfurnished San Francisco apartment, Ken Kesey takes LSD while his friend Paul trip-sits. Kesey begins hovering a foot above the floor with radiant silver eyes, and an entity speaking through him declares itself 'THE RIGHT HAND OF GOD' bringing Eternity and commands a terrified Paul to kneel."
+    },
+    {
+      "source_file": "source/chapters/ch020.txt",
+      "title": "Chapter 12: Borne On Angels’ Wings",
+      "date": "May 11, 2017",
+      "place": "San Jose (to California Zephyr)",
+      "narration": "third person (with Aaron commentary)",
+      "plot_summary": "While editing the June issue of the Stevensite Standard in bed, Erica hears gunshots and sees the Tenebrous Name darken the street, escaping out her window with her pre-packed emergency UNSONG-fleeing kit. She visits the fallen angel Pirindiel in his bare apartment near the airport and bribes him with a vial of holy water—claiming she needs to reach her boyfriend in DC—so he flies her onto the moving California Zephyr. Safely hidden in a windowless luggage car, Erica plans to get off in Manhattan to find Brian Young and BOOJUM."
+    },
+    {
+      "source_file": "source/chapters/ch021.txt",
+      "title": "Interlude ו: There’s A Hole In My Bucket",
+      "date": "Submitted for June 2017 issue",
+      "place": "Stevensite Standard article",
+      "narration": "essay by Aaron Smith-Teller",
+      "plot_summary": "Aaron's essay analyzes the children's song 'There's a Hole in My Bucket' as a kabbalistic allegory of Rabbi Isaac Luria (Henry/Harry/Ha'Ari) and the seven shattered sephirot (Liza/Elisheba). He maps straw (hay/Monogrammaton), knife (zayin/Messiah/comet), stone, and water (moral law) onto the paradox that the world needs the Messiah to become good but must be good to merit the Messiah. He notes Uriel's failing machinery, the demonic klipot, and Ana's remark that the Messiah may come in the most wicked generation—or one both most righteous and most wicked."
+    },
+    {
+      "source_file": "source/chapters/ch022.txt",
+      "title": "Chapter 13: The Image Of Eternal Death",
+      "date": "October 10, 1990",
+      "place": "Gulf of Mexico",
+      "narration": "third person",
+      "plot_summary": "Uriel attempts knock-knock jokes from an education book and lectures Sohu on the Right and Left Pillars before abruptly hiding her in the hurricane wall when Thamiel arrives. Thamiel and Uriel duel in abstract letter-space until Thamiel detects Sohu's name in the letters, approaches her in human-sized demonic form with a screaming infant second head, and inflicts unbearable metaphysical torment on her with his bident while Uriel refuses to intervene. After Thamiel departs, Sohu tells Uriel she trusts him and asks him to teach her how to fight."
+    },
+    {
+      "source_file": "source/chapters/ch023.txt",
+      "title": "Chapter 14: Cruelty Has A Human Heart",
+      "date": "May 11, 2017",
+      "place": "Ione, California",
+      "narration": "Aaron, first person",
+      "plot_summary": "Aaron wakes gagged in a secret UNSONG detention facility pervaded by an oppressive sense that 'something was horribly wrong', which emanates from UNSONG Director-General Malia Ngo during his interrogation. Terrified of Ngo's nightjar-like eyes and aura, Aaron fabricates a prophetic dream about a computer program and uses his Dominic System mnemonic story as a live klipah to speak the Vanishing Name under her nose. Just as Ana reaches out to him telepathically from inside the base, Aaron finishes the Name and vanishes."
+    },
+    {
+      "source_file": "source/chapters/ch024.txt",
+      "title": "Chapter 15: O Where Shall I Hide My Face?",
+      "date": "May 11-12, 2017",
+      "place": "Ione, California (to Oakland and Bay Bridge)",
+      "narration": "third person",
+      "plot_summary": "Ana baits an UNSONG white van with the Bulletproof and Ascending Names while invisible, follows it on air to the hillside black site south of Ione, and slips inside. Feeling the same oppressive wrongness, she contacts Aaron right before he vanishes and is immediately spotted through her invisibility by Malia Ngo, who chases her outside and attacks with a gun and the Fulminant Name until a mysterious gust of wind knocks Ngo down. After hitching to Sacramento and taking a train to Oakland—where Sarah vanishes from her bag—Ana walks invisible across the Bay Bridge into San Francisco."
+    },
+    {
+      "source_file": "source/chapters/ch025.txt",
+      "title": "Chapter 16: If Perchance With Iron Power He Might Avert His Own Despair",
+      "date": "October 11, 1990",
+      "place": "Gulf of Mexico",
+      "narration": "third person (epigraph by Sohu West)",
+      "plot_summary": "Sohu wakes with dark welts of glowing-fire runes on her skin and learns Uriel has irreversibly made her immortal and permanently eight years old because she asked him not to let her die. Uriel explains he did not kill Thamiel because doing so drains years from his finite ~50-year reservoir of divine light sustaining the mathematical laws of physics, and once it runs out Thamiel will win. Expressing deist skepticism that God actively intervenes, Uriel is challenged by Sohu, who vows to teach him proper knock-knock jokes and faith."
+    },
+    {
+      "source_file": "source/chapters/ch026.txt",
+      "title": "Interlude ז: Man On The Sphere",
+      "date": "March–July 1969 (and childhood flashback)",
+      "place": "Earth / Crystal Sphere",
+      "narration": "third person (Part III: Aaron, first person)",
+      "plot_summary": "Following 71 days of chaotic 'Long March' reality glitches and bizarre cutback messages from Uriel, President Nixon commits NASA to landing on the 250,000-mile-radius crystal sphere. On July 16, 1969, Apollo 11 launches; Neil Armstrong and Buzz Aldrin land the Eagle beside a massive crack, plant the US flag, and lower Armstrong on a cable into the light barrier. Armstrong detaches from the cable and enters Eternity praising God in an endless chant of 'Holy', which a ten-year-old Aaron later hears on his ham radio as a pure endless note on the abandoned NASA frequency."
+    }
+  ],
+  "characters": [
+    {
+      "key": "aaron-smith-teller",
+      "name": "Aaron Smith-Teller",
+      "existing_id": "char-001",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt:L9",
+      "first_in_scope": "source/chapters/ch013.txt:L8",
+      "not_stated_in_source": "Hair colour, eye colour, height, build, and everyday clothing are not stated in ch013-ch026.",
+      "continuity": "No longer wears glasses after ch012. Shot once while speaking the Ascending Name during the Ithaca raid (ch016), then blindfolded, gagged, cuffed, and held at the Ione UNSONG facility (ch016, ch023) before vanishing via a mnemonic klipah (ch023).",
+      "details": [
+        {
+          "category": "prop",
+          "quote": "My watch read 5 AM.",
+          "source_span": "source/chapters/ch013.txt:L8"
+        },
+        {
+          "category": "prop",
+          "quote": "as I stuffed it into my backpack",
+          "source_span": "source/chapters/ch013.txt:L53"
+        },
+        {
+          "category": "skill",
+          "quote": "My extreme measure was a variant of something called the Dominic System.",
+          "source_span": "source/chapters/ch013.txt:L74"
+        },
+        {
+          "category": "skill",
+          "quote": "So we decided to learn Aramaic, so that we could gossip as much as we wanted and the angels couldn’t listen in.",
+          "source_span": "source/chapters/ch013.txt:L49"
+        },
+        {
+          "category": "background",
+          "quote": "Campus library hadn’t changed much since I got expelled.",
+          "source_span": "source/chapters/ch016.txt:L8"
+        },
+        {
+          "category": "injury",
+          "quote": "I spoke it anyway, fast as I could, and got hit by a bullet. It hurt.",
+          "source_span": "source/chapters/ch016.txt:L46"
+        },
+        {
+          "category": "condition",
+          "quote": "An agent came from behind and blindfolded me.",
+          "source_span": "source/chapters/ch016.txt:L58"
+        },
+        {
+          "category": "condition",
+          "quote": "Someone put a gag in my mouth and cuffs on my hands.",
+          "source_span": "source/chapters/ch016.txt:L59"
+        },
+        {
+          "category": "background",
+          "quote": "I had been in a bar fight once and ended up with two black eyes.",
+          "source_span": "source/chapters/ch016.txt:L55"
+        },
+        {
+          "category": "background",
+          "quote": "I was the one who broke NEHEMOTH, I was the one who taught the Singers’ cryptographers half the things they knew",
+          "source_span": "source/chapters/ch023.txt:L90"
+        },
+        {
+          "category": "background",
+          "quote": "When I was ten years old, I got my first ham radio.",
+          "source_span": "source/chapters/ch026.txt:L119"
+        }
+      ]
+    },
+    {
+      "key": "ana-thurmond",
+      "name": "Ana Thurmond",
+      "existing_id": "char-002",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt:L77 (telepathy only)",
+      "first_in_scope": "source/chapters/ch013.txt:L55",
+      "not_stated_in_source": "Exact age is not stated, though Malia Ngo is described as about twenty years older than she (ch024).",
+      "continuity": "Wears the 'WHO WATCHES THE WATCHMAKER?' t-shirt from May 11 morning through her escape to Pleasanton, Ione, and San Francisco; some hair is singed by Malia Ngo's Fulminant Name (ch024); Sarah disappears from her bag in Oakland (ch024).",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "She threw on an old t-shirt – one she had gotten at a theodicy conference a few years ago, with the motto WHO WATCHES THE WATCHMAKER? on the front",
+          "source_span": "source/chapters/ch018.txt:L6"
+        },
+        {
+          "category": "prop",
+          "quote": "her bag of milk and donuts bobbing beside her.",
+          "source_span": "source/chapters/ch018.txt:L9"
+        },
+        {
+          "category": "prop",
+          "quote": "In her wallet she had $105.42 and several credit cards – all traceable. Also a fake ID Erica had made for her once",
+          "source_span": "source/chapters/ch018.txt:L22"
+        },
+        {
+          "category": "title",
+          "quote": "Ana Thurmond, the Augustine Distinguished Scholar in Theodicy",
+          "source_span": "source/chapters/ch018.txt:L34"
+        },
+        {
+          "category": "prop",
+          "quote": "On her way out of the hotel, she took $300 from the cash drawer, right under the clerk’s nose, plus a backpack for the donuts.",
+          "source_span": "source/chapters/ch018.txt:L48"
+        },
+        {
+          "category": "background",
+          "quote": "She couldn’t go to her parents in Redwood City",
+          "source_span": "source/chapters/ch018.txt:L19"
+        },
+        {
+          "category": "injury",
+          "quote": "Ngo, a quick learner after her firearm mishap, used the Fulminant Name. It missed too, but only barely, singing some of her hair.",
+          "source_span": "source/chapters/ch024.txt:L55"
+        },
+        {
+          "category": "age_clue",
+          "quote": "the Director-General couldn’t really run through scrub in that dress, and was about twenty years older than she.",
+          "source_span": "source/chapters/ch024.txt:L56"
+        }
+      ]
+    },
+    {
+      "key": "erica-lowry",
+      "name": "Erica Lowry",
+      "existing_id": "char-004",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L9",
+      "first_in_scope": "source/chapters/ch020.txt:L6",
+      "not_stated_in_source": "Clothing worn during her escape is not described in ch020 (height and dark hair were established in ch010).",
+      "continuity": "Flees Ithaca via her bedroom window and tree during the May 11 raid, bribes Pirindiel with holy water to fly her onto the California Zephyr, and heads to Manhattan (telling Pirindiel DC) to find Brian Young.",
+      "details": [
+        {
+          "category": "role",
+          "quote": "Erica’s Stevensite Standard was one of the most popular magazines of the Bay Area countercultural scene.",
+          "source_span": "source/chapters/ch020.txt:L13-L24"
+        },
+        {
+          "category": "prop",
+          "quote": "Whistling, she reached under her bed and retrieved her emergency UNSONG-fleeing-backpack, taking a couple of seconds to stuff her laptop into the front pocket.",
+          "source_span": "source/chapters/ch020.txt:L28"
+        },
+        {
+          "category": "prop",
+          "quote": "She took her emergency UNSONG-fleeing phone out of the backpack and texted first Ana, then Aaron.",
+          "source_span": "source/chapters/ch020.txt:L32"
+        },
+        {
+          "category": "prop",
+          "quote": "After taking a notebook out of her backpack to make sure she had the right place, she knocked on door 3A.",
+          "source_span": "source/chapters/ch020.txt:L34"
+        },
+        {
+          "category": "prop",
+          "quote": "She took a vial of a clear liquid out of her backpack.",
+          "source_span": "source/chapters/ch020.txt:L58"
+        },
+        {
+          "category": "relationship",
+          "quote": "Erica’s sometime boyfriend, Brian Young, had left Ithaca three months ago",
+          "source_span": "source/chapters/ch020.txt:L69"
+        }
+      ]
+    },
+    {
+      "key": "pirindiel",
+      "name": "Pirindiel",
+      "existing_id": "char-005",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L33",
+      "first_in_scope": "source/chapters/ch020.txt:L35",
+      "not_stated_in_source": "Clothing, hair colour, and wing colour are not stated in ch020.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "A haloed head peeked out, the cracked the door a little wider to reveal an ungainly, winged body.",
+          "source_span": "source/chapters/ch020.txt:L35"
+        },
+        {
+          "category": "nature",
+          "quote": "Pirindiel was a fallen angel. Not a demon, mind you.",
+          "source_span": "source/chapters/ch020.txt:L45"
+        },
+        {
+          "category": "trait",
+          "quote": "Angels weren’t very good at distinguishing human faces, but they never forgot a name.",
+          "source_span": "source/chapters/ch020.txt:L36"
+        },
+        {
+          "category": "ability",
+          "quote": "“I want to help,” he said, “but I’m not very good at flying any more.”",
+          "source_span": "source/chapters/ch020.txt:L54"
+        },
+        {
+          "category": "behavior",
+          "quote": "And then he drank the entire flagon of holy water in one gulp.",
+          "source_span": "source/chapters/ch020.txt:L73"
+        }
+      ]
+    },
+    {
+      "key": "bill-dodd",
+      "name": "Bill Dodd",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch006.txt:L33",
+      "first_in_scope": "source/chapters/ch013.txt:L28",
+      "not_stated_in_source": "Age, hair colour, height, and build are not stated in ch013.",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "It was getting light by the time I reached the apartment and a half-dressed Bill let me in.",
+          "source_span": "source/chapters/ch013.txt:L28"
+        },
+        {
+          "category": "schedule",
+          "quote": "He woke up around six and left at seven for some tutoring job up in the North Bay.",
+          "source_span": "source/chapters/ch013.txt:L8"
+        },
+        {
+          "category": "behavior",
+          "quote": "the most important thing about Bill, which was that he liked to think he was smarter than everybody else, and would pretend to know more than you about everything.",
+          "source_span": "source/chapters/ch013.txt:L33"
+        },
+        {
+          "category": "physical",
+          "quote": "Bill Dodd watched me intently as I spoke, wrinkles forming on his face.",
+          "source_span": "source/chapters/ch013.txt:L52"
+        },
+        {
+          "category": "prop",
+          "quote": "Then he went into his room and handed me his gaming laptop.",
+          "source_span": "source/chapters/ch013.txt:L53"
+        }
+      ]
+    },
+    {
+      "key": "sarah-laptop",
+      "name": "Sarah (ensouled laptop)",
+      "existing_id": null,
+      "presence": "object_or_entity",
+      "first_appearance": "source/chapters/ch012.txt:L69",
+      "first_in_scope": "source/chapters/ch013.txt:L55",
+      "not_stated_in_source": "Case colour is not stated.",
+      "continuity": "Left whirring in Aaron's bedroom when UNSONG captures him (ch016); mysteriously appears wiped clean with a README file on Ana's Pleasanton hotel desk (ch018); vanishes from Ana's bag while she sleeps in an Oakland hotel (ch024).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "The same old NE-1 series machine. The same pattern of scratches on the cover. It even had AARON scrawled in black pen on the side.",
+          "source_span": "source/chapters/ch018.txt:L26"
+        },
+        {
+          "category": "visual",
+          "quote": "The familiar picture of Sarah Michelle-Gellar stared back at her. Llull was gone. The browser was gone. All the desktop icons were gone except one. A text file called README.",
+          "source_span": "source/chapters/ch018.txt:L30"
+        },
+        {
+          "category": "continuity",
+          "quote": "The computer was still there, whirring and grinding.",
+          "source_span": "source/chapters/ch016.txt:L50"
+        },
+        {
+          "category": "continuity",
+          "quote": "She was a little surprised to see that Sarah was no longer in her bag when she woke, but only a little.",
+          "source_span": "source/chapters/ch024.txt:L68"
+        }
+      ]
+    },
+    {
+      "key": "dylan-alvarez",
+      "name": "Dylan Alvarez",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch014.txt:L59",
+      "first_in_scope": "source/chapters/ch014.txt:L59",
+      "not_stated_in_source": "Age, height, hair colour, eye colour, and colour/style of his robes are not stated in ch014.",
+      "details": [
+        {
+          "category": "background",
+          "quote": "Dylan Alvarez, apprentice ritual magician, has broken fellowship with the Board.",
+          "source_span": "source/chapters/ch014.txt:L59"
+        },
+        {
+          "category": "background",
+          "quote": "Dylan Alvarez came from Baja California, and his staff was of boojumwood.",
+          "source_span": "source/chapters/ch014.txt:L106"
+        },
+        {
+          "category": "physical",
+          "quote": "a devilishly handsome rebel with a cause",
+          "source_span": "source/chapters/ch014.txt:L167"
+        },
+        {
+          "category": "voice",
+          "quote": "an anonymous tip by a man with a slight Mexican accent",
+          "source_span": "source/chapters/ch014.txt:L186"
+        },
+        {
+          "category": "prop",
+          "quote": "“SURPRISE, MOTHERFUCKERS” yelled Dylan Alvarez, jumping out of the trap door with a revolver in each hand.",
+          "source_span": "source/chapters/ch014.txt:L103"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "He picked up his guns, a few odd devices, and a bottle of wine, slipped all of them into the pockets of his robes.",
+          "source_span": "source/chapters/ch014.txt:L181"
+        },
+        {
+          "category": "organization",
+          "quote": "I’m putting together a group of…like-minded individuals. We call ourselves BOOJUM.",
+          "source_span": "source/chapters/ch014.txt:L135"
+        },
+        {
+          "category": "ability",
+          "quote": "That was Dylan Alvarez’s secret. He always tried to be the protagonist of whatever story he was in, and the protagonist never dies.",
+          "source_span": "source/chapters/ch014.txt:L170"
+        }
+      ]
+    },
+    {
+      "key": "mark-mccarthy",
+      "name": "Mark McCarthy (Archmage of the West)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch014.txt:L23",
+      "first_in_scope": "source/chapters/ch014.txt:L23",
+      "not_stated_in_source": "Age, hair colour, height, and build are not stated in ch014.",
+      "continuity": "Carries a mesquite wood staff at L20 and L41, though L185 erroneously calls it 'his cottonwood staff' (Carolyn Pace's staff wood). Framed by Dylan and arrested by police at the end of ch014.",
+      "details": [
+        {
+          "category": "role",
+          "quote": "Mark McCarthy, Archmage of the West, stepped into the banquet hall. He leaned upon his staff of mesquite wood",
+          "source_span": "source/chapters/ch014.txt:L23"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "Like himself, they wore grey robes and carried wooden staffs.",
+          "source_span": "source/chapters/ch014.txt:L25"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "Mark McCarthy, Archmage of the West, took off his hood.",
+          "source_span": "source/chapters/ch014.txt:L115"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "Look, I even wore a bulletproof vest.” He opened his robe a little bit to show the Kevlar beneath.",
+          "source_span": "source/chapters/ch014.txt:L115"
+        },
+        {
+          "category": "background",
+          "quote": "“I’ve got a wife now. And kids.",
+          "source_span": "source/chapters/ch014.txt:L172"
+        }
+      ]
+    },
+    {
+      "key": "clara-lowell",
+      "name": "Clara Lowell (Archmage of the Northeast)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch014.txt:L25",
+      "first_in_scope": "source/chapters/ch014.txt:L25",
+      "not_stated_in_source": "Age, hair colour, height, and build are not stated in ch014.",
+      "continuity": "Killed by Dylan Alvarez with his boojumwood staff after the swinging pendulum knocks her down (ch014).",
+      "details": [
+        {
+          "category": "role",
+          "quote": "Clara Lowell, Archmage of the Northeast and current Board President.",
+          "source_span": "source/chapters/ch014.txt:L25"
+        },
+        {
+          "category": "prop",
+          "quote": "she held out her staff of white oak.",
+          "source_span": "source/chapters/ch014.txt:L45"
+        },
+        {
+          "category": "prop",
+          "quote": "Clara’s staff had electronics that controlled the room in various ways, all part of the ambience.",
+          "source_span": "source/chapters/ch014.txt:L56"
+        },
+        {
+          "category": "fate",
+          "quote": "the pendulum – still tracking his movement – smashed into Clara, knocking her off her feet. Dylan drove the staff into her neck and finished her off.",
+          "source_span": "source/chapters/ch014.txt:L113"
+        }
+      ]
+    },
+    {
+      "key": "daniel-lee",
+      "name": "Daniel Lee (Archmage of the South)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch014.txt:L25",
+      "first_in_scope": "source/chapters/ch014.txt:L25",
+      "not_stated_in_source": "Physical features beyond grey robes and magnolia staff are not stated in ch014.",
+      "continuity": "Shot dead by Dylan Alvarez (ch014).",
+      "details": [
+        {
+          "category": "role",
+          "quote": "He recognized Daniel Lee, Archmage of the South",
+          "source_span": "source/chapters/ch014.txt:L25"
+        },
+        {
+          "category": "prop",
+          "quote": "he held out his staff of magnolia.",
+          "source_span": "source/chapters/ch014.txt:L43"
+        },
+        {
+          "category": "fate",
+          "quote": "Bang. Bang. Down went Daniel Lee, Archmage of the South.",
+          "source_span": "source/chapters/ch014.txt:L104"
+        }
+      ]
+    },
+    {
+      "key": "ronald-two-hawks",
+      "name": "Ronald Two Hawks (Archmage of the Pacific Northwest)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch014.txt:L31",
+      "first_in_scope": "source/chapters/ch014.txt:L31",
+      "not_stated_in_source": "Physical features beyond grey robes and Sitka pine staff are not stated in ch014.",
+      "continuity": "Shot dead by Dylan Alvarez (ch014).",
+      "details": [
+        {
+          "category": "role",
+          "quote": "said Ronald Two Hawks, Archmage of the Pacific Northwest, walking in with his staff of Sitka pine.",
+          "source_span": "source/chapters/ch014.txt:L31"
+        },
+        {
+          "category": "background",
+          "quote": "Getting all the way here from Olympia was a mess.",
+          "source_span": "source/chapters/ch014.txt:L31"
+        },
+        {
+          "category": "fate",
+          "quote": "Bang bang bang. Down went Ronald Two Hawks, Archmage of the Pacific Northwest.",
+          "source_span": "source/chapters/ch014.txt:L104"
+        }
+      ]
+    },
+    {
+      "key": "carolyn-pace",
+      "name": "Carolyn Pace (Archmage of the Midwest)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch014.txt:L34",
+      "first_in_scope": "source/chapters/ch014.txt:L34",
+      "not_stated_in_source": "Physical features beyond grey robes and cottonwood staff are not stated in ch014.",
+      "continuity": "Killed by Dylan Alvarez with his boojumwood staff (ch014).",
+      "details": [
+        {
+          "category": "role",
+          "quote": "Carolyn Pace, Archmage of the Midwest, walked into the room.",
+          "source_span": "source/chapters/ch014.txt:L34"
+        },
+        {
+          "category": "prop",
+          "quote": "Carolyn raised up her staff of cottonwood.",
+          "source_span": "source/chapters/ch014.txt:L47"
+        },
+        {
+          "category": "fate",
+          "quote": "Carolyn countered with her own cottonwood staff, but Dylan executed a very precise disengage and smashed her skull straight in.",
+          "source_span": "source/chapters/ch014.txt:L106"
+        }
+      ]
+    },
+    {
+      "key": "uriel",
+      "name": "Archangel Uriel",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch008.txt:L34",
+      "first_in_scope": "source/chapters/ch015.txt:L13",
+      "not_stated_in_source": "Clothing/armor and wing details are not re-described in ch015/ch022/ch025 (established in ch008).",
+      "continuity": "In October 1990, Uriel estimates his reservoir of divine light sustaining mathematical laws will run out in about fifty years (ch025). Grants Sohu irreversible ageless immortality on October 11, 1990 (ch025).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "focusing the attention of his glowing gold eyes on the stream of letters in front of him",
+          "source_span": "source/chapters/ch015.txt:L83"
+        },
+        {
+          "category": "physical",
+          "quote": "She saw the angel’s head leaning over her, filling the sky, his eyes as bright as the sun",
+          "source_span": "source/chapters/ch022.txt:L119"
+        },
+        {
+          "category": "physical",
+          "quote": "The angel scanned her with his flaming golden eyes.",
+          "source_span": "source/chapters/ch025.txt:L14"
+        },
+        {
+          "category": "prop",
+          "quote": "Uriel reached out, his flaming sword now in his hand, and parted the threads.",
+          "source_span": "source/chapters/ch022.txt:L73"
+        },
+        {
+          "category": "ability",
+          "quote": "A spark appeared on Uriel’s finger, and in lines of fire he traced a diagram into the sky in front of him.",
+          "source_span": "source/chapters/ch015.txt:L64"
+        },
+        {
+          "category": "ability",
+          "quote": "Fast as lightning, the archangel rearranged some of the glowing letters in front of him, causing them to pulse and whirl ominously.",
+          "source_span": "source/chapters/ch015.txt:L32"
+        },
+        {
+          "category": "nature",
+          "quote": "“I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY.",
+          "source_span": "source/chapters/ch025.txt:L99"
+        },
+        {
+          "category": "belief",
+          "quote": "“AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE. HIS ROLE SEEMS TO BE ENTIRELY ONTOLOGICAL.”",
+          "source_span": "source/chapters/ch025.txt:L101"
+        }
+      ]
+    },
+    {
+      "key": "sohu-west",
+      "name": "Sohu West",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch008.txt:L12",
+      "first_in_scope": "source/chapters/ch015.txt:L14",
+      "not_stated_in_source": "Hair colour, eye colour, and clothing are not stated in ch015, ch022, or ch025.",
+      "continuity": "Eight years old in October 1990; bears her father's invisible protective sign on her left hand (ch022); made immortal and permanently eight years old by Uriel on October 11, 1990, waking with dark rune welts that will fade in a few days (ch025). Author of The Comet King: A Hagiography (ch025 epigraph).",
+      "details": [
+        {
+          "category": "age",
+          "quote": "“You mean I am going to be eight years old forever ?”",
+          "source_span": "source/chapters/ch025.txt:L23-L34"
+        },
+        {
+          "category": "mark",
+          "quote": "“Your father’s sign is on you.” He pointed to her left hand. To her eyes there was nothing there. It just looked like skin.",
+          "source_span": "source/chapters/ch022.txt:L96"
+        },
+        {
+          "category": "mark",
+          "quote": "Runes of glowing fire troubled Sohu’s dreams, and she woke up the next morning to find them inscribed upon her skin in big dark welts.",
+          "source_span": "source/chapters/ch025.txt:L10"
+        },
+        {
+          "category": "mark",
+          "quote": "“UM. THE WELTS WILL FADE IN A FEW DAYS.”",
+          "source_span": "source/chapters/ch025.txt:L19"
+        },
+        {
+          "category": "behavior",
+          "quote": "she furtively started squirting ketchup from the bottle straight onto her tongue.",
+          "source_span": "source/chapters/ch015.txt:L84"
+        },
+        {
+          "category": "role",
+          "quote": "–Sohu West, The Comet King: A Hagiography",
+          "source_span": "source/chapters/ch025.txt:L1-L7"
+        }
+      ]
+    },
+    {
+      "key": "thamiel",
+      "name": "Thamiel (Lord of Demons / Left Hand of God)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch022.txt:L75",
+      "first_in_scope": "source/chapters/ch022.txt:L75",
+      "not_stated_in_source": "Hair colour (only 'close-cropped hair') and exact height (only 'Human-sized') are not stated in ch022.",
+      "continuity": "Cannot be killed permanently because he is a facet of God (the Left Hand of God); if killed by Uriel, he recoalesces in weeks or months while draining Uriel's finite divine-light reservoir (ch025).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "Human-sized, she thought. His voice carried, cool and emotionless, solid like ice.",
+          "source_span": "source/chapters/ch022.txt:L68"
+        },
+        {
+          "category": "physical",
+          "quote": "He looked like a man. He was dressed in a very black suit.",
+          "source_span": "source/chapters/ch022.txt:L89"
+        },
+        {
+          "category": "physical",
+          "quote": "His face evoked a military officer, or a high-level executive, or a serial killer, or a cop who always had rumors of brutality swirling around him",
+          "source_span": "source/chapters/ch022.txt:L89"
+        },
+        {
+          "category": "physical",
+          "quote": "Gaunt, empty grey eyes, close-cropped hair.",
+          "source_span": "source/chapters/ch022.txt:L89"
+        },
+        {
+          "category": "physical",
+          "quote": "To the right of his head was a second head. It looked like a deformed infant. Its eyes were firmly shut and its mouth was locked into a perpetual silent scream.",
+          "source_span": "source/chapters/ch022.txt:L90"
+        },
+        {
+          "category": "physical",
+          "quote": "He had two bat wings on his back, no bigger than they would have been on a bat. On him they looked ridiculous, vestigial. They held him aloft nonetheless.",
+          "source_span": "source/chapters/ch022.txt:L92"
+        },
+        {
+          "category": "prop",
+          "quote": "In his hand was a bident – like a trident, but with two points instead of three.",
+          "source_span": "source/chapters/ch022.txt:L92"
+        },
+        {
+          "category": "nature",
+          "quote": "Thamiel. The Lord of Demons.",
+          "source_span": "source/chapters/ch022.txt:L76"
+        },
+        {
+          "category": "nature",
+          "quote": "“HE IS THE LEFT HAND OF GOD. THERE ARE MANY THINGS HE CAN DO WITHOUT A CORPOREAL BODY.”",
+          "source_span": "source/chapters/ch025.txt:L83"
+        }
+      ]
+    },
+    {
+      "key": "malia-ngo",
+      "name": "Director-General Malia Ngo",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch023.txt:L43",
+      "first_in_scope": "source/chapters/ch023.txt:L43",
+      "not_stated_in_source": "Hair colour/style, eye colour, and exact age are not stated in ch023-ch024 (only that she is ~20 years older than Ana).",
+      "continuity": "Radiates an oppressive aura of 'something horribly wrong' that affects both Aaron, Ana, and her own guards (ch023, ch024). Can see Ana despite the Spectral Name invisibility (ch024). Incompetent with a handgun (knocked down by recoil) but proficient with the Fulminant Name (ch024).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "a five foot tall woman of ambiguous ethnicity wearing a purple dress and a pearl necklace.",
+          "source_span": "source/chapters/ch023.txt:L39"
+        },
+        {
+          "category": "physical",
+          "quote": "Her face looked like it came from one of those weird nightjar birds whose eyes are in the wrong place and don’t look even look like real eyes.",
+          "source_span": "source/chapters/ch023.txt:L53"
+        },
+        {
+          "category": "role",
+          "quote": "This was Director-General Malia Ngo. The head of UNSONG.",
+          "source_span": "source/chapters/ch023.txt:L44"
+        },
+        {
+          "category": "background",
+          "quote": "replaced by Ms. Ngo, who had joined the organization two years earlier and presided over a famous sting on the medicinal-Name gangs in the Harmonious Jade Dragon Empire.",
+          "source_span": "source/chapters/ch023.txt:L48"
+        },
+        {
+          "category": "aura",
+          "quote": "Something was horribly wrong, and Malia Ngo was that something.",
+          "source_span": "source/chapters/ch024.txt:L50"
+        },
+        {
+          "category": "ability",
+          "quote": "Malia looked her Ana straight in the eye and asked: “Who are you and why are you invisible?”",
+          "source_span": "source/chapters/ch024.txt:L49"
+        },
+        {
+          "category": "combat",
+          "quote": "Ngo grabbed a gun from one of them, and shot at Ana. The woman missed by a mile, and the unexpected recoil knocked her to her feet.",
+          "source_span": "source/chapters/ch024.txt:L53"
+        },
+        {
+          "category": "combat",
+          "quote": "Ngo, a quick learner after her firearm mishap, used the Fulminant Name.",
+          "source_span": "source/chapters/ch024.txt:L55"
+        },
+        {
+          "category": "age_clue",
+          "quote": "the Director-General couldn’t really run through scrub in that dress, and was about twenty years older than she.",
+          "source_span": "source/chapters/ch024.txt:L56"
+        }
+      ]
+    },
+    {
+      "key": "unsong-enforcement-officers",
+      "name": "UNSONG Enforcement Officers / Guards",
+      "existing_id": "char-003",
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch004.txt:L34",
+      "first_in_scope": "source/chapters/ch016.txt:L14",
+      "not_stated_in_source": "Specific insignia on uniforms or individual names are not stated in ch016, ch023, or ch024.",
+      "details": [
+        {
+          "category": "wardrobe",
+          "quote": "There were about a dozen officers? – soldiers? – let’s stick with goons – in black uniforms",
+          "source_span": "source/chapters/ch016.txt:L14"
+        },
+        {
+          "category": "prop",
+          "quote": "They started to fan out, pistols at the ready.",
+          "source_span": "source/chapters/ch016.txt:L38"
+        },
+        {
+          "category": "prop",
+          "quote": "three flashlights clicked on before I’d crawled out from the car.",
+          "source_span": "source/chapters/ch016.txt:L45"
+        },
+        {
+          "category": "appearance",
+          "quote": "I was surprised to see they looked like ordinary people. The one on the left wore a sort of serious expression that reminded me of Eliot Foss for some reason. The one on the right looked a combination of pissed off and scared.",
+          "source_span": "source/chapters/ch023.txt:L22"
+        },
+        {
+          "category": "appearance",
+          "quote": "Two other guards entered, both looking like people who were in severe pain but had been dealing with it for long enough that they could sort of crack a nervous smile",
+          "source_span": "source/chapters/ch023.txt:L39"
+        },
+        {
+          "category": "wardrobe",
+          "quote": "a white van showed up at the gas station where the cab had dropped her off, and some men in black uniforms got out",
+          "source_span": "source/chapters/ch024.txt:L30"
+        }
+      ]
+    },
+    {
+      "key": "ken-kesey-right-hand-of-god",
+      "name": "Ken Kesey / The Right Hand of God",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch019.txt:L13",
+      "first_in_scope": "source/chapters/ch019.txt:L13",
+      "not_stated_in_source": "Clothing, hair, and build are not described in ch019.",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "He was hovering about a foot about the floor. His face was expressionless. His eyes had lost all features, all signs of pupil and iris, and were radiant silver.",
+          "source_span": "source/chapters/ch019.txt:L20"
+        },
+        {
+          "category": "voice",
+          "quote": "“DO NOT BE AFRAID,” said Kesey, but it was not his voice.",
+          "source_span": "source/chapters/ch019.txt:L22"
+        },
+        {
+          "category": "identity",
+          "quote": "“I AM THE RIGHT HAND OF GOD. I BRING YOU ETERNITY. ALL THE WALLS WILL FALL AROUND YOU.”",
+          "source_span": "source/chapters/ch019.txt:L24"
+        },
+        {
+          "category": "behavior",
+          "quote": "“KNEEL,” said the thing in Kesey’s body, somewhat more forcefully.",
+          "source_span": "source/chapters/ch019.txt:L31"
+        }
+      ]
+    },
+    {
+      "key": "paul-trip-sitter",
+      "name": "Paul (Ken Kesey's trip-sitter)",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch019.txt:L13",
+      "first_in_scope": "source/chapters/ch019.txt:L13",
+      "not_stated_in_source": "Physical appearance, age, and clothing are not stated in ch019.",
+      "details": [
+        {
+          "category": "role",
+          "quote": "Beside him, his friend Paul occasionally glanced up from the book he was reading and fulfilled his promised role of trip-sitter.",
+          "source_span": "source/chapters/ch019.txt:L13"
+        },
+        {
+          "category": "behavior",
+          "quote": "Quivering from head to toe, Paul knelt.",
+          "source_span": "source/chapters/ch019.txt:L32"
+        }
+      ]
+    },
+    {
+      "key": "comet-king",
+      "name": "The Comet King (Sohu's father)",
+      "existing_id": null,
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch006.txt:L36",
+      "first_in_scope": "source/chapters/ch013.txt:L20",
+      "not_stated_in_source": "Full physical appearance and clothing are not stated in ch013-ch026 (only his 'fierce smiles' in ch025).",
+      "details": [
+        {
+          "category": "physical",
+          "quote": "He flashed me one of his fierce smiles and I couldn’t tell whether or not he had been joking all along.",
+          "source_span": "source/chapters/ch025.txt:L4"
+        },
+        {
+          "category": "ability",
+          "quote": "some said the Comet King had been able to read minds, but he was dead",
+          "source_span": "source/chapters/ch013.txt:L48"
+        },
+        {
+          "category": "ability",
+          "quote": "Some said the Comet King had known every Name that was or would ever be.",
+          "source_span": "source/chapters/ch018.txt:L38"
+        },
+        {
+          "category": "background",
+          "quote": "meeting with President Bush and Governor Deukmejian back in the late 80s and agreeing to upgrade one of the old Amtrak routes into a true high-speed railroad",
+          "source_span": "source/chapters/ch020.txt:L51"
+        },
+        {
+          "category": "background",
+          "quote": "the Comet King’s capital in Colorado Springs",
+          "source_span": "source/chapters/ch020.txt:L51"
+        },
+        {
+          "category": "background",
+          "quote": "When the President and the Comet King had worked together to convince the United Nations to fund UNSONG",
+          "source_span": "source/chapters/ch023.txt:L47"
+        },
+        {
+          "category": "ability",
+          "quote": "“Your father’s sign is on you.” He pointed to her left hand. To her eyes there was nothing there. It just looked like skin. “If I harm you, it calls him here.”",
+          "source_span": "source/chapters/ch022.txt:L96"
+        },
+        {
+          "category": "behavior",
+          "quote": "He picked up a napkin and started sketching, and was diverted from his trance only when I reminded him that starfish had evolved for life in the intertidal zone",
+          "source_span": "source/chapters/ch025.txt:L4"
+        }
+      ]
+    },
+    {
+      "key": "neil-armstrong",
+      "name": "Commander Neil Armstrong",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch026.txt:L45",
+      "first_in_scope": "source/chapters/ch026.txt:L45",
+      "not_stated_in_source": "Facial features are not described; shown in spacesuit.",
+      "continuity": "Passes through the light barrier in the crystal sphere crack on July 20, 1969, detaches from his cable, and remains beyond time in Eternity chanting 'Holy', audible forever on the abandoned NASA radio frequency.",
+      "details": [
+        {
+          "category": "wardrobe_and_prop",
+          "quote": "Commander Neil Armstrong attached the cable to his spacesuit, took a climbing hook in both hands, and slowly began to descend into the crack",
+          "source_span": "source/chapters/ch026.txt:L58"
+        },
+        {
+          "category": "event",
+          "quote": "Neil Armstrong stepped onto the crystal sphere and planted the flag.",
+          "source_span": "source/chapters/ch026.txt:L53"
+        },
+        {
+          "category": "event",
+          "quote": "“Houston, William Blake was right about everything. ”",
+          "source_span": "source/chapters/ch026.txt:L95-L106"
+        },
+        {
+          "category": "fate",
+          "quote": "My uncle told me it was Neil Armstrong, who had passed beyond time into Eternity, praising God forever.",
+          "source_span": "source/chapters/ch026.txt:L124"
+        }
+      ]
+    },
+    {
+      "key": "buzz-aldrin",
+      "name": "Colonel Buzz Aldrin",
+      "existing_id": null,
+      "presence": "on_page",
+      "first_appearance": "source/chapters/ch026.txt:L45",
+      "first_in_scope": "source/chapters/ch026.txt:L45",
+      "not_stated_in_source": "Physical features are not described in ch026.",
+      "details": [
+        {
+          "category": "role",
+          "quote": "Inside were Neil Armstrong and Buzz Aldrin, who had accepted the task of landing on the crystal sphere",
+          "source_span": "source/chapters/ch026.txt:L45"
+        },
+        {
+          "category": "action",
+          "quote": "while Aldrin peered down from above.",
+          "source_span": "source/chapters/ch026.txt:L58"
+        },
+        {
+          "category": "action",
+          "quote": "“Colonel Aldrin, I repeat, your direct order is to collect the cable and leave the crack.”",
+          "source_span": "source/chapters/ch026.txt:L89"
+        }
+      ]
+    },
+    {
+      "key": "richard-nixon",
+      "name": "President Richard Nixon",
+      "existing_id": null,
+      "presence": "interlude subject",
+      "first_appearance": "source/chapters/ch005.txt:L12",
+      "first_in_scope": "source/chapters/ch026.txt:L22-L33",
+      "not_stated_in_source": "Clothing and appearance are not described in ch026.",
+      "details": [
+        {
+          "category": "action",
+          "quote": "So he appeared on national television – which was working during even-numbered hours only",
+          "source_span": "source/chapters/ch026.txt:L33"
+        },
+        {
+          "category": "speech",
+          "quote": "declared that the country would “commit itself to achieving the goal, before this year is out, of landing a man on the giant crystal sphere surrounding the world, and returning him safely to Earth.”",
+          "source_span": "source/chapters/ch026.txt:L33"
+        },
+        {
+          "category": "action",
+          "quote": "On July 16, 1969, President Nixon travelled to Cape Canaveral, where he met personally with three astronauts",
+          "source_span": "source/chapters/ch026.txt:L41"
+        }
+      ]
+    },
+    {
+      "key": "brian-young",
+      "name": "Brian Young",
+      "existing_id": null,
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch020.txt:L69",
+      "first_in_scope": "source/chapters/ch020.txt:L69",
+      "not_stated_in_source": "Physical appearance and clothing are not stated in ch020.",
+      "details": [
+        {
+          "category": "background",
+          "quote": "Erica’s sometime boyfriend, Brian Young, had left Ithaca three months ago out of annoyance at what he considered to be the excessive pacifism and hippie-ness of the California counterculture.",
+          "source_span": "source/chapters/ch020.txt:L69"
+        },
+        {
+          "category": "goal",
+          "quote": "He’d vowed to find BOOJUM, the terrorist cell that had already killed one President and was supposedly gunning for more, and the East Coast had been his first stop.",
+          "source_span": "source/chapters/ch020.txt:L69"
+        },
+        {
+          "category": "location_clue",
+          "quote": "Brian’s area code said New York.",
+          "source_span": "source/chapters/ch020.txt:L75"
+        }
+      ]
+    },
+    {
+      "key": "edward-teller",
+      "name": "Edward Teller",
+      "existing_id": null,
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch012.txt:L54",
+      "first_in_scope": "source/chapters/ch013.txt:L12",
+      "not_stated_in_source": "Physical appearance is not described in ch013 or ch017.",
+      "details": [
+        {
+          "category": "background",
+          "quote": "One day back in the 50s, Fermi was having lunch out with my great-uncle out in Los Alamos",
+          "source_span": "source/chapters/ch013.txt:L12"
+        },
+        {
+          "category": "background",
+          "quote": "And then there was my crazy great-uncle. Invented a bomb that could destroy the world, the deadliest and most terrifying object any human being has ever produced – and slapped an H in front of the name.",
+          "source_span": "source/chapters/ch017.txt:L21"
+        }
+      ]
+    },
+    {
+      "key": "other-king",
+      "name": "The Other King",
+      "existing_id": null,
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch020.txt:L52",
+      "first_in_scope": "source/chapters/ch020.txt:L52",
+      "not_stated_in_source": "Physical appearance and identity are not stated in ch020.",
+      "details": [
+        {
+          "category": "political",
+          "quote": "The Other King seized Nevada and demanded another toll plus the promise that the train wouldn’t be used to lift the siege of the West children in Colorado.",
+          "source_span": "source/chapters/ch020.txt:L52"
+        }
+      ]
+    },
+    {
+      "key": "metatron",
+      "name": "Metatron",
+      "existing_id": null,
+      "presence": "mentioned_only",
+      "first_appearance": "source/chapters/ch025.txt:L106",
+      "first_in_scope": "source/chapters/ch025.txt:L106",
+      "not_stated_in_source": "Physical appearance is not stated in ch025.",
+      "details": [
+        {
+          "category": "nature",
+          "quote": "“A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL.”",
+          "source_span": "source/chapters/ch025.txt:L107"
+        }
+      ]
+    }
+  ],
+  "settings": [
+    {
+      "key": "san-jose-streets-dawn",
+      "name": "San Jose Residential Streets (5 AM)",
+      "era": "Early morning, May 11, 2017",
+      "source_span": "source/chapters/ch013.txt:L9",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The streets were deserted, the houses dark. The cracks in the sky were barely visible through the hazy glow of the Silicon Valley megalopolis’ united streetlamps. I could see a few stars.",
+          "source_span": "source/chapters/ch013.txt:L9"
+        },
+        {
+          "category": "geography",
+          "quote": "close to the weird morass of swamps and mud flats that passed for the San Francisco Bay in this area.",
+          "source_span": "source/chapters/ch013.txt:L8"
+        }
+      ]
+    },
+    {
+      "key": "bill-dodd-apartment",
+      "name": "Bill Dodd's Apartment (San Jose)",
+      "era": "Early morning, May 11, 2017",
+      "source_span": "source/chapters/ch013.txt:L28",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "plopping myself down on the couch.",
+          "source_span": "source/chapters/ch013.txt:L29"
+        },
+        {
+          "category": "layout",
+          "quote": "Then he went into his room and handed me his gaming laptop.",
+          "source_span": "source/chapters/ch013.txt:L53"
+        }
+      ]
+    },
+    {
+      "key": "ithaca-group-house-raid",
+      "name": "Ithaca Group House (San Jose) — Raid & Escape",
+      "existing_id": "set-005",
+      "era": "May 11, 2017",
+      "source_span": "source/chapters/ch016.txt:L14",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Three big black vans parked in front of Ithaca.",
+          "source_span": "source/chapters/ch016.txt:L14"
+        },
+        {
+          "category": "architecture",
+          "quote": "I blew up the front wall of my house.",
+          "source_span": "source/chapters/ch016.txt:L36"
+        },
+        {
+          "category": "architecture",
+          "quote": "three of the agents had taken to guarding the porch.",
+          "source_span": "source/chapters/ch016.txt:L45"
+        },
+        {
+          "category": "architecture",
+          "quote": "The Ascending Name would send me up to the balcony",
+          "source_span": "source/chapters/ch016.txt:L46"
+        },
+        {
+          "category": "architecture",
+          "quote": "made it into the apartment above ours.",
+          "source_span": "source/chapters/ch016.txt:L46"
+        },
+        {
+          "category": "architecture",
+          "quote": "used the Avalanche Name to punch a hole in the floor and fall into my bedroom.",
+          "source_span": "source/chapters/ch016.txt:L47"
+        },
+        {
+          "category": "architecture",
+          "quote": "She climbed out the window and jumped onto the emergency UNSONG-fleeing tree just outside. From there she jumped down into the neighbors’ yard, ran around the back, jumped the back fence into a different neighbor’s yard, then jumped out the front fence",
+          "source_span": "source/chapters/ch020.txt:L30"
+        }
+      ]
+    },
+    {
+      "key": "agloe-mansion-banquet-hall",
+      "name": "Old Mansion Banquet Hall outside Agloe, New York",
+      "era": "March 20, 2001 (midnight)",
+      "source_span": "source/chapters/ch014.txt:L22",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "All the furniture was gone, and an exquisitely precise map of the United States had been drawn in chalk in the center of the room. There was a long pendulum hanging from the ceiling, currently over the Midwest, and a trap door under Wyoming.",
+          "source_span": "source/chapters/ch014.txt:L23"
+        },
+        {
+          "category": "lighting",
+          "quote": "It was why the room was lit by flickering candles.",
+          "source_span": "source/chapters/ch014.txt:L28"
+        },
+        {
+          "category": "visual",
+          "quote": "A chalk circle had been drawn around the map.",
+          "source_span": "source/chapters/ch014.txt:L37"
+        },
+        {
+          "category": "architecture",
+          "quote": "The only light was moonlight from the high windows.",
+          "source_span": "source/chapters/ch014.txt:L60"
+        },
+        {
+          "category": "architecture",
+          "quote": "reflecting off the hardwood floor and the windows in odd patterns.",
+          "source_span": "source/chapters/ch014.txt:L58"
+        },
+        {
+          "category": "architecture",
+          "quote": "The trapdoor’s to the wine cellar. One of the best collections in this area, I hear.",
+          "source_span": "source/chapters/ch014.txt:L26"
+        }
+      ]
+    },
+    {
+      "key": "gulf-of-mexico-cloud-cottage",
+      "name": "Sohu's Cloud Cottage in the Hurricane (Gulf of Mexico)",
+      "era": "October 3–11, 1990",
+      "source_span": "source/chapters/ch015.txt:L15",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "She was sitting on a little cloud, a dozen or so meters across. In the middle, the cloud-stuff had been piled up into a little amorphous cottage where she slept and stored her books. On the far end of the cloud was the flying kayak, tied down with cloud-ropes.",
+          "source_span": "source/chapters/ch015.txt:L15"
+        },
+        {
+          "category": "scale",
+          "quote": "a view of clear sky, the four hundred foot vertical drop to the ocean below, and a tiny figure suspended in the air at the level of Uriel’s face.",
+          "source_span": "source/chapters/ch022.txt:L66"
+        },
+        {
+          "category": "visual",
+          "quote": "A bulge in the center gradually took shape and developed, bud-like, into her cottage.",
+          "source_span": "source/chapters/ch022.txt:L115"
+        }
+      ]
+    },
+    {
+      "key": "pleasanton-bart-and-hotel",
+      "name": "Berryessa BART, Pleasanton & Cheap Hotel Room",
+      "era": "May 11, 2017",
+      "source_span": "source/chapters/ch018.txt:L10",
+      "details": [
+        {
+          "category": "location",
+          "quote": "stepped off the BART at Pleasanton and started putting distance between herself and the station. After ten minutes’ running through parking lots and subdivisions she sat down in a field by the side of the road",
+          "source_span": "source/chapters/ch018.txt:L10"
+        },
+        {
+          "category": "interior",
+          "quote": "spent $74.99 to get a room at a nearby hotel, where she promptly collapsed on the bed.",
+          "source_span": "source/chapters/ch018.txt:L23"
+        },
+        {
+          "category": "interior",
+          "quote": "the front desk had asked if she wanted a room on the first or second floor – she’d been the one who decided the second.",
+          "source_span": "source/chapters/ch018.txt:L28"
+        },
+        {
+          "category": "interior",
+          "quote": "she noticed that the laptop on the desk was Sarah.",
+          "source_span": "source/chapters/ch018.txt:L24"
+        }
+      ]
+    },
+    {
+      "key": "san-francisco-apartment-1970",
+      "name": "Unfurnished San Francisco Apartment",
+      "era": "June 20, 1970",
+      "source_span": "source/chapters/ch019.txt:L13",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "He lay on the floor of an unfurnished San Francisco apartment, watching the swirling colors gently distort the malleable plane of the ceiling.",
+          "source_span": "source/chapters/ch019.txt:L13"
+        }
+      ]
+    },
+    {
+      "key": "pirindiel-apartment-3a",
+      "name": "Pirindiel's Apartment 3A (near San Jose Airport)",
+      "era": "May 11, 2017",
+      "source_span": "source/chapters/ch020.txt:L34",
+      "details": [
+        {
+          "category": "exterior",
+          "quote": "At one end of an asphalt lot was a shabby apartment building. After taking a notebook out of her backpack to make sure she had the right place, she knocked on door 3A.",
+          "source_span": "source/chapters/ch020.txt:L34"
+        },
+        {
+          "category": "interior",
+          "quote": "Pirindiel’s single room apartment was bare. Very bare. I guess if you didn’t subsist off food, there wasn’t much reason to have a table, a stove, or a refrigerator. But where did he sit ?",
+          "source_span": "source/chapters/ch020.txt:L30-L41"
+        }
+      ]
+    },
+    {
+      "key": "california-zephyr-luggage-car",
+      "name": "California Zephyr High-Speed Train & Luggage Car",
+      "era": "May 11, 2017",
+      "source_span": "source/chapters/ch020.txt:L74",
+      "details": [
+        {
+          "category": "exterior",
+          "quote": "It started in San Francisco, crossed Nevada and Utah, continued on to Denver a hop and a skip from the Comet King’s capital in Colorado Springs, cut straight through the Midwest, and ended up on the Atlantic Coast.",
+          "source_span": "source/chapters/ch020.txt:L51"
+        },
+        {
+          "category": "interior",
+          "quote": "Three hours later, Erica climbed down a hatch into a luggage car and gave a long sigh.",
+          "source_span": "source/chapters/ch020.txt:L74"
+        },
+        {
+          "category": "interior",
+          "quote": "The luggage car didn’t have any windows.",
+          "source_span": "source/chapters/ch020.txt:L76"
+        },
+        {
+          "category": "interior",
+          "quote": "She rested her head against a bag of luggage and fell asleep.",
+          "source_span": "source/chapters/ch020.txt:L78"
+        }
+      ]
+    },
+    {
+      "key": "ione-unsong-detention-facility",
+      "name": "Secret UNSONG Detention Facility (southwest of Ione, California)",
+      "era": "May 11–12, 2017",
+      "source_span": "source/chapters/ch023.txt:L9",
+      "details": [
+        {
+          "category": "exterior",
+          "quote": "A little south of town, the van turned west onto a little country road, went down a couple of miles, and then drove right into a hillside.",
+          "source_span": "source/chapters/ch024.txt:L37"
+        },
+        {
+          "category": "exterior",
+          "quote": "An armored car drove up. The entryway opened to accept it.",
+          "source_span": "source/chapters/ch024.txt:L40"
+        },
+        {
+          "category": "interior",
+          "quote": "The cell was spacious – although to be fair my standards had been set by the sort of rooms I could rent for minimum wage in the Bay Area. It was well-kept",
+          "source_span": "source/chapters/ch023.txt:L13"
+        },
+        {
+          "category": "interior",
+          "quote": "We walked through poorly-lit corridor after poorly-lit corridor.",
+          "source_span": "source/chapters/ch023.txt:L31"
+        },
+        {
+          "category": "interior",
+          "quote": "a couple of locked rooms with the UNSONG seal on the front.",
+          "source_span": "source/chapters/ch023.txt:L31"
+        },
+        {
+          "category": "interior",
+          "quote": "We came to a room. A conference room, it looked like.",
+          "source_span": "source/chapters/ch023.txt:L36"
+        },
+        {
+          "category": "exterior_surroundings",
+          "quote": "Ana jumped off the road, ran into a pile of brush.",
+          "source_span": "source/chapters/ch024.txt:L56"
+        },
+        {
+          "category": "exterior_surroundings",
+          "quote": "She ran through bushes, through a creek",
+          "source_span": "source/chapters/ch024.txt:L56"
+        }
+      ]
+    },
+    {
+      "key": "bay-bridge-to-san-francisco",
+      "name": "Oakland, Bay Bridge & San Francisco Skyline",
+      "era": "May 12, 2017",
+      "source_span": "source/chapters/ch024.txt:L70",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "She walked past the hills, walked past old houses, walked past the lake and the Emeryville Mall, walked past the harbor.",
+          "source_span": "source/chapters/ch024.txt:L70"
+        },
+        {
+          "category": "visual",
+          "quote": "She reached the Bay Bridge, went invisible, walked right past the warning signs, past the barricades and the guard towers.",
+          "source_span": "source/chapters/ch024.txt:L70"
+        },
+        {
+          "category": "visual",
+          "quote": "In front of her, a few towers peeked out of the billowing fog. The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.",
+          "source_span": "source/chapters/ch024.txt:L71"
+        }
+      ]
+    },
+    {
+      "key": "crystal-sphere-and-crack-1969",
+      "name": "The Crystal Sphere & Crack (Apollo 11 Landing Site)",
+      "existing_id": "set-001",
+      "era": "July 20, 1969",
+      "source_span": "source/chapters/ch026.txt:L39",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "about 250,000 miles in radius, centered on the Earth, and made of perfect flawless crystal except in the vicinity of the cracks. The eidolons of stars and planets seemed to be projected on it in some kind of holographic manner",
+          "source_span": "source/chapters/ch026.txt:L39"
+        },
+        {
+          "category": "visual",
+          "quote": "touched down at the chosen landing site right on the edge of one of the humongous cracks.",
+          "source_span": "source/chapters/ch026.txt:L46"
+        },
+        {
+          "category": "visual",
+          "quote": "across the surprisingly smooth crystal a few dozen meters to the edge of the crack.",
+          "source_span": "source/chapters/ch026.txt:L56"
+        },
+        {
+          "category": "visual",
+          "quote": "“It’s very bright, maybe not as bright as the sun but close. I can’t see anything down there. The edge of the cliff is almost perfectly vertical. It seems a couple hundred meters wide",
+          "source_span": "source/chapters/ch026.txt:L57"
+        },
+        {
+          "category": "visual",
+          "quote": "The light source is still uniform throughout the crack.”",
+          "source_span": "source/chapters/ch026.txt:L70"
+        }
+      ]
+    }
+  ],
+  "props_and_symbols": [
+    {
+      "key": "bills-gaming-macbook",
+      "name": "Bill Dodd's MacBook gaming laptop",
+      "kind": "prop",
+      "source_span": "source/chapters/ch013.txt:L56",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "I took the sleek MacBook out of my backpack, plugged it into the outlet, fired it up. I installed Llull.",
+          "source_span": "source/chapters/ch013.txt:L56"
+        }
+      ]
+    },
+    {
+      "key": "sarah-readme-file",
+      "name": "Sarah's mysterious README file",
+      "kind": "artifact",
+      "source_span": "source/chapters/ch018.txt:L30",
+      "details": [
+        {
+          "category": "text",
+          "quote": "AARON SMITH-TELLER IS BEING HELD AT A SECRET UNSONG DETENTION FACILITY A MILE SOUTH WEST OF IONE CALIFORNIA. YOU SHOULD TRY TO RESCUE HIM. USE THE NAMES BELOW. ABSOLUTELY NOTHING WILL GO WRONG. LEAVE NOW. IT IS NOT SAFE HERE.",
+          "source_span": "source/chapters/ch018.txt:L21-L32"
+        }
+      ]
+    },
+    {
+      "key": "boojumwood-staff",
+      "name": "Dylan Alvarez's boojumwood staff",
+      "kind": "prop",
+      "source_span": "source/chapters/ch014.txt:L106",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Boojumwood comes from the boojumtree, a bizarre species of plant that grows only in a tiny part of Baja California. It looks a little like a seventy foot tall upside-down carrot bent at undignified angles. Dylan Alvarez came from Baja California, and his staff was of boojumwood.",
+          "source_span": "source/chapters/ch014.txt:L106"
+        }
+      ]
+    },
+    {
+      "key": "agloe-map-and-pendulum",
+      "name": "Chalk US map, circle & knotted-rope pendulum",
+      "kind": "prop",
+      "source_span": "source/chapters/ch014.txt:L23",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "an exquisitely precise map of the United States had been drawn in chalk in the center of the room. There was a long pendulum hanging from the ceiling, currently over the Midwest, and a trap door under Wyoming.",
+          "source_span": "source/chapters/ch014.txt:L23"
+        },
+        {
+          "category": "visual",
+          "quote": "It hung by a special rope with odd kinks and tangles that gave its motion an unpredictable, chaotic quality and prevented it from ever quite going vertical.",
+          "source_span": "source/chapters/ch014.txt:L68"
+        }
+      ]
+    },
+    {
+      "key": "giant-grouper-and-ketchup",
+      "name": "Jeep-sized grouper, falling kitchenware & ketchup bottles",
+      "kind": "prop",
+      "source_span": "source/chapters/ch015.txt:L23",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "placed a giant grouper the size of a Jeep on Sohu’s cloud. It flailed half-heartedly for a moment, then stared at Sohu with dinner-plate-sized lidless eyes.",
+          "source_span": "source/chapters/ch015.txt:L23"
+        },
+        {
+          "category": "visual",
+          "quote": "A series of knives rained from the sky, barely missing the girl’s head, and embedded themselves point down in the cloud. They were followed by frying pans and entire stoves and bottles of ketchup and, finally, manna.",
+          "source_span": "source/chapters/ch015.txt:L38"
+        },
+        {
+          "category": "visual",
+          "quote": "Even though the stove was unconnected to any source of gas or electricity, it started burning with a thin blue flame.",
+          "source_span": "source/chapters/ch015.txt:L58"
+        }
+      ]
+    },
+    {
+      "key": "tree-of-life-fire-diagram",
+      "name": "Tree of Life diagram traced in fire",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch015.txt:L64",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "A spark appeared on Uriel’s finger, and in lines of fire he traced a diagram into the sky in front of him.",
+          "source_span": "source/chapters/ch015.txt:L64"
+        }
+      ]
+    },
+    {
+      "key": "thamiels-bident",
+      "name": "Thamiel's two-pronged bident",
+      "kind": "prop",
+      "source_span": "source/chapters/ch022.txt:L92",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "In his hand was a bident – like a trident, but with two points instead of three.",
+          "source_span": "source/chapters/ch022.txt:L92"
+        },
+        {
+          "category": "use",
+          "quote": "Very very gingerly, he touched the two points of the bident to Sohu’s forehead.",
+          "source_span": "source/chapters/ch022.txt:L97"
+        }
+      ]
+    },
+    {
+      "key": "unsong-seal",
+      "name": "UNSONG Seal & Motto",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch023.txt:L31",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "An aleph superimposed on the United Nations globe, and around it, the name “United Nations Subcommittee On Names of God” and the motto “I TEGO ARCANA DEI”.",
+          "source_span": "source/chapters/ch023.txt:L31"
+        }
+      ]
+    },
+    {
+      "key": "transamerica-pyramid-eye",
+      "name": "The Eye in the Transamerica Pyramid",
+      "kind": "symbol",
+      "source_span": "source/chapters/ch024.txt:L71",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.",
+          "source_span": "source/chapters/ch024.txt:L71"
+        }
+      ]
+    },
+    {
+      "key": "ericas-holy-water-vial",
+      "name": "Erica's vial/flagon of holy water",
+      "kind": "prop",
+      "source_span": "source/chapters/ch020.txt:L58",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "She took a vial of a clear liquid out of her backpack.",
+          "source_span": "source/chapters/ch020.txt:L58"
+        },
+        {
+          "category": "effect",
+          "quote": "Beer doesn’t work on angels, but holy water has much the same effect.",
+          "source_span": "source/chapters/ch020.txt:L60"
+        }
+      ]
+    },
+    {
+      "key": "comet-king-rocket-napkin",
+      "name": "Comet King's rocket-sketch napkin",
+      "kind": "artifact",
+      "source_span": "source/chapters/ch025.txt:L5",
+      "details": [
+        {
+          "category": "origin",
+          "quote": "An enterprising member of the household staff pocketed the napkin and sold it to Celestial Virgin for an undisclosed sum; the Comet King’s partially-completed sketch became the basis of all modern rocketry.",
+          "source_span": "source/chapters/ch025.txt:L5"
+        }
+      ]
+    },
+    {
+      "key": "apollo-11-flag-and-cable",
+      "name": "American flag, spool of cable & climbing hook on the Crystal Sphere",
+      "kind": "prop",
+      "source_span": "source/chapters/ch026.txt:L53",
+      "details": [
+        {
+          "category": "visual",
+          "quote": "Neil Armstrong stepped onto the crystal sphere and planted the flag.",
+          "source_span": "source/chapters/ch026.txt:L53"
+        },
+        {
+          "category": "visual",
+          "quote": "hauled from their lunar module a great spool of cable, which they wheeled across the surprisingly smooth crystal a few dozen meters to the edge of the crack.",
+          "source_span": "source/chapters/ch026.txt:L56"
+        },
+        {
+          "category": "visual",
+          "quote": "attached the cable to his spacesuit, took a climbing hook in both hands",
+          "source_span": "source/chapters/ch026.txt:L58"
+        }
+      ]
+    },
+    {
+      "key": "ham-radio-nasa-frequency",
+      "name": "Ten-year-old Aaron's ham radio & abandoned NASA frequency",
+      "kind": "prop",
+      "source_span": "source/chapters/ch026.txt:L119",
+      "details": [
+        {
+          "category": "audio",
+          "quote": "I heard a strange sound, a single pure note unlike any I had ever heard before. The sound was: “oooooooooooooooooooooooooooooooo”",
+          "source_span": "source/chapters/ch026.txt:L110-L121"
+        }
+      ]
+    },
+    {
+      "key": "spoiler-vital-name-failure",
+      "name": "Vital Name mysteriously fails on Bill's laptop",
+      "kind": "continuity_spoiler",
+      "must_not_reveal_early": "Do not reveal why the Vital Name failed before later chapters explain it; in ch013 Aaron and Ana only know it stopped working while other Names still function.",
+      "source_span": "source/chapters/ch013.txt:L82",
+      "details": [
+        {
+          "category": "event",
+          "quote": "I spoke the Vital Name. It didn’t work.",
+          "source_span": "source/chapters/ch013.txt:L82"
+        },
+        {
+          "category": "event",
+          "quote": "I could see from Ana’s face that she felt nothing.",
+          "source_span": "source/chapters/ch013.txt:L85"
+        }
+      ]
+    },
+    {
+      "key": "spoiler-sarah-mysterious-benefactor",
+      "name": "Unknown party moves Sarah, wipes it, gives 3 novel Names, and rescues Ana with wind",
+      "kind": "continuity_spoiler",
+      "must_not_reveal_early": "Do not reveal the identity of the party who placed Sarah in Ana's Pleasanton hotel room, gave her the Spectral/Airwalker/Mistral Names, knocked Ngo down with wind, and removed Sarah in Oakland.",
+      "source_span": "source/chapters/ch018.txt:L24",
+      "details": [
+        {
+          "category": "event",
+          "quote": "She was half-asleep when she noticed that the laptop on the desk was Sarah.",
+          "source_span": "source/chapters/ch018.txt:L24"
+        },
+        {
+          "category": "event",
+          "quote": "Then a gust of wind flew all around her, knocked Malia off her feet. The Tempestuous Name. But how?",
+          "source_span": "source/chapters/ch024.txt:L64"
+        },
+        {
+          "category": "event",
+          "quote": "And someone else, someone who could seize Sarah from underneath UNSONG’s nose, was manipulating her in a way she didn’t much like.",
+          "source_span": "source/chapters/ch024.txt:L69"
+        }
+      ]
+    },
+    {
+      "key": "spoiler-malia-ngo-nature",
+      "name": "Malia Ngo's oppressive 'wrongness' aura and ability to see through invisibility",
+      "kind": "continuity_spoiler",
+      "must_not_reveal_early": "Do not explain what Malia Ngo actually is; in ch023-ch024 only portray her nightjar-like eyes, oppressive 'something horribly wrong' aura, and ability to see invisible Ana.",
+      "source_span": "source/chapters/ch024.txt:L50",
+      "details": [
+        {
+          "category": "event",
+          "quote": "The wrongness was subtler than that. It pierced to the bone. It was like hearing your own heartbeat, pounding in your ears, except that it was off",
+          "source_span": "source/chapters/ch023.txt:L11"
+        },
+        {
+          "category": "event",
+          "quote": "Something was horribly wrong, and Malia Ngo was that something.",
+          "source_span": "source/chapters/ch024.txt:L50"
+        }
+      ]
+    },
+    {
+      "key": "spoiler-uriel-50-year-lifespan",
+      "name": "Uriel's celestial machinery will run out of divine light in ~50 years (from 1990)",
+      "kind": "continuity_spoiler",
+      "must_not_reveal_early": "Keep hidden until ch025 (October 11, 1990) when Uriel explains to Sohu why he did not kill Thamiel.",
+      "source_span": "source/chapters/ch025.txt:L75",
+      "details": [
+        {
+          "category": "event",
+          "quote": "“YES. AT THE CURRENT RATE IT WILL RUN OUT IN ABOUT FIFTY YEARS. EACH GREAT MIRACLE I PERFORM BEYOND THE RANGE OF MY ORDINARY POWER DEPLETES IT FURTHER.",
+          "source_span": "source/chapters/ch025.txt:L75"
+        }
+      ]
+    },
+    {
+      "key": "spoiler-digrammaton-key",
+      "name": "Digrammaton ('El') is later realized by Ana to be the key to the Shem haMephorash",
+      "kind": "continuity_spoiler",
+      "must_not_reveal_early": "Foreshadowed only in Interlude ד (ch017); do not reveal the solution early.",
+      "source_span": "source/chapters/ch017.txt:L16",
+      "details": [
+        {
+          "category": "foreshadowing",
+          "quote": "Later, when she heard all of this explained in more detail, she realized it was the key to the whole mystery, that anyone who understood the Digrammaton would understand the Shem haMephorash too, and everything else beside.",
+          "source_span": "source/chapters/ch017.txt:L16"
+        }
+      ]
+    }
+  ],
+  "divine_names": [
+    {
+      "key": "vital-name",
+      "name": "Vital Name",
+      "source_span": "source/chapters/ch013.txt:L66",
+      "details": [
+        {
+          "category": "text",
+          "quote": "“ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…” I began. Then: “MEH-MEH-MEH-MEH-MEH-MEH.”",
+          "source_span": "source/chapters/ch013.txt:L56"
+        },
+        {
+          "category": "length",
+          "quote": "The Vital Name was fifty-eight letters long.",
+          "source_span": "source/chapters/ch013.txt:L66"
+        }
+      ]
+    },
+    {
+      "key": "moon-locating-name",
+      "name": "Moon-Locating / Moon-Finding Name",
+      "source_span": "source/chapters/ch013.txt:L89",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "I tried the Moon-Locating Name from this morning. A big bright arrow appeared pointing toward the western horizon.",
+          "source_span": "source/chapters/ch013.txt:L89"
+        },
+        {
+          "category": "plot",
+          "quote": "UNSONG had handed the Llull Maharaj ordering over to a sweatshop, gotten the first Name out of it – that stupid Moon-Finding Name, no less – and then tattooed it on the ears of their sentinels.",
+          "source_span": "source/chapters/ch016.txt:L17"
+        }
+      ]
+    },
+    {
+      "key": "motive-name",
+      "name": "Motive Name",
+      "source_span": "source/chapters/ch013.txt:L24",
+      "details": [
+        {
+          "category": "use",
+          "quote": "You can still run a car on internal combustion, if for some reason you don’t trust the Motive Name.",
+          "source_span": "source/chapters/ch013.txt:L24"
+        },
+        {
+          "category": "use",
+          "quote": "parts of the route needed costly refitting to use the Motive Name.",
+          "source_span": "source/chapters/ch020.txt:L52"
+        }
+      ]
+    },
+    {
+      "key": "avalanche-name",
+      "name": "Avalanche Name",
+      "source_span": "source/chapters/ch016.txt:L37",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "It was a simple name, the Avalanche Name, only eleven letters, not very good at hurting people but excellent for collapsing buildings.",
+          "source_span": "source/chapters/ch016.txt:L37"
+        }
+      ]
+    },
+    {
+      "key": "tenebrous-name",
+      "name": "Tenebrous Name",
+      "source_span": "source/chapters/ch016.txt:L41",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "I spoke the Tenebrous Name and plunged the street into darkness.",
+          "source_span": "source/chapters/ch016.txt:L41"
+        },
+        {
+          "category": "effect",
+          "quote": "The darkness of the Tenebrous Name was near-absolute",
+          "source_span": "source/chapters/ch016.txt:L45"
+        }
+      ]
+    },
+    {
+      "key": "bulletproof-name",
+      "name": "Bulletproof Name",
+      "source_span": "source/chapters/ch016.txt:L43",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "I spoke the Bulletproof Name, which would protect me from exactly one bullet.",
+          "source_span": "source/chapters/ch016.txt:L43"
+        },
+        {
+          "category": "length",
+          "quote": "The Bulletproof name was forty letters , which meant four to five seconds.",
+          "source_span": "source/chapters/ch016.txt:L43"
+        }
+      ]
+    },
+    {
+      "key": "ascending-name",
+      "name": "Ascending Name",
+      "source_span": "source/chapters/ch016.txt:L46",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "The Ascending Name would send me up to the balcony",
+          "source_span": "source/chapters/ch016.txt:L46"
+        },
+        {
+          "category": "effect",
+          "quote": "she spoke the Ascending Name, then the Spectral Name again.",
+          "source_span": "source/chapters/ch024.txt:L36"
+        },
+        {
+          "category": "effect",
+          "quote": "this time, she was higher than the hills and could see for miles.",
+          "source_span": "source/chapters/ch024.txt:L36"
+        }
+      ]
+    },
+    {
+      "key": "sentinel-name",
+      "name": "Sentinel Name",
+      "source_span": "source/chapters/ch016.txt:L46",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "either through the Sentinel Name or the normal channels.",
+          "source_span": "source/chapters/ch016.txt:L46"
+        }
+      ]
+    },
+    {
+      "key": "vanishing-name",
+      "name": "Vanishing Name",
+      "source_span": "source/chapters/ch023.txt:L106",
+      "details": [
+        {
+          "category": "text",
+          "quote": "DASAT-ZAM-RUSH-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN!",
+          "source_span": "source/chapters/ch023.txt:L106"
+        },
+        {
+          "category": "effect",
+          "quote": "I completed the Name and vanished from right in front of their faces.",
+          "source_span": "source/chapters/ch023.txt:L109"
+        }
+      ]
+    },
+    {
+      "key": "mortal-name-tetragrammaton",
+      "name": "Mortal Name (Tetragrammaton)",
+      "source_span": "source/chapters/ch017.txt:L4",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "We call it the Mortal Name, and it just so happens to be a Name whose power is to kill the speaker.",
+          "source_span": "source/chapters/ch017.txt:L5"
+        },
+        {
+          "category": "pronunciation",
+          "quote": "the true pronunciation, which turned out to sound sort of like “JA-HO-RAH”",
+          "source_span": "source/chapters/ch017.txt:L12"
+        }
+      ]
+    },
+    {
+      "key": "digrammaton",
+      "name": "Digrammaton ('El')",
+      "source_span": "source/chapters/ch017.txt:L13",
+      "details": [
+        {
+          "category": "meaning",
+          "quote": "The Digrammaton is aleph-lamed, or “El”.",
+          "source_span": "source/chapters/ch017.txt:L13"
+        },
+        {
+          "category": "meaning",
+          "quote": "Aleph-lamed, beginning and middle.",
+          "source_span": "source/chapters/ch017.txt:L15"
+        }
+      ]
+    },
+    {
+      "key": "monogrammaton",
+      "name": "Monogrammaton ('He' / H)",
+      "source_span": "source/chapters/ch017.txt:L17",
+      "details": [
+        {
+          "category": "meaning",
+          "quote": "That letter is “he”. It’s the fifth letter, and it makes an hhhhhh sound like English H.",
+          "source_span": "source/chapters/ch017.txt:L17"
+        },
+        {
+          "category": "meaning",
+          "quote": "Straw is a kind of hay. Hay is the Monogrammaton, the shortest Name of God.",
+          "source_span": "source/chapters/ch021.txt:L30"
+        }
+      ]
+    },
+    {
+      "key": "spectral-name",
+      "name": "Spectral Name",
+      "source_span": "source/chapters/ch018.txt:L33",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "The first was the Spectral Name, which granted invisibility.",
+          "source_span": "source/chapters/ch018.txt:L33"
+        },
+        {
+          "category": "limitation",
+          "quote": "“Euphemism!” she said, in shock, and as soon as the word left her mouth she was visible again.",
+          "source_span": "source/chapters/ch018.txt:L36"
+        },
+        {
+          "category": "effect",
+          "quote": "Her clothes were also invisible.",
+          "source_span": "source/chapters/ch018.txt:L43"
+        },
+        {
+          "category": "effect",
+          "quote": "Bag and contents became invisible.",
+          "source_span": "source/chapters/ch018.txt:L45"
+        }
+      ]
+    },
+    {
+      "key": "airwalker-name",
+      "name": "Airwalker Name",
+      "source_span": "source/chapters/ch018.txt:L33",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "The second the Airwalker Name, which granted the power to tread on air as if it were solid ground.",
+          "source_span": "source/chapters/ch018.txt:L33"
+        },
+        {
+          "category": "use",
+          "quote": "Ana Thurmond started walking on air.",
+          "source_span": "source/chapters/ch024.txt:L38"
+        }
+      ]
+    },
+    {
+      "key": "mistral-name",
+      "name": "Mistral Name",
+      "source_span": "source/chapters/ch018.txt:L33",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "And the third the Mistral Name, which according to the document’s somewhat ominous description “called the winds”.",
+          "source_span": "source/chapters/ch018.txt:L33"
+        }
+      ]
+    },
+    {
+      "key": "amnestic-name",
+      "name": "Amnestic Name",
+      "source_span": "source/chapters/ch023.txt:L30",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "I tried to remember exactly how effective the Amnestic Name was and ironically came up blank.",
+          "source_span": "source/chapters/ch023.txt:L30"
+        }
+      ]
+    },
+    {
+      "key": "precious-name",
+      "name": "Precious Name",
+      "source_span": "source/chapters/ch023.txt:L48",
+      "details": [
+        {
+          "category": "mention",
+          "quote": "blockbuster discoveries like the Precious Name and Zahlenquadrat-boxing",
+          "source_span": "source/chapters/ch023.txt:L48"
+        }
+      ]
+    },
+    {
+      "key": "fulminant-name",
+      "name": "Fulminant Name",
+      "source_span": "source/chapters/ch024.txt:L55",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "The Fulminant Name was short range",
+          "source_span": "source/chapters/ch024.txt:L56"
+        },
+        {
+          "category": "effect",
+          "quote": "though the Name was rarely fatal, it would certainly knock her out long enough to be captured.",
+          "source_span": "source/chapters/ch024.txt:L63"
+        }
+      ]
+    },
+    {
+      "key": "tempestuous-name",
+      "name": "Tempestuous Name",
+      "source_span": "source/chapters/ch024.txt:L64",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "Then a gust of wind flew all around her, knocked Malia off her feet. The Tempestuous Name.",
+          "source_span": "source/chapters/ch024.txt:L64"
+        }
+      ]
+    },
+    {
+      "key": "wrathful-name",
+      "name": "Wrathful Name",
+      "source_span": "source/chapters/ch025.txt:L4",
+      "details": [
+        {
+          "category": "effect",
+          "quote": "the Wrathful Name has the power of a hydrogen bomb and can be written on a piece of paper weighing only a fraction of a gram.",
+          "source_span": "source/chapters/ch025.txt:L4"
+        }
+      ]
+    },
+    {
+      "key": "kinetic-name",
+      "name": "Kinetic Name",
+      "source_span": "source/chapters/ch025.txt:L4",
+      "details": [
+        {
+          "category": "use",
+          "quote": "combine a methane/LOX full-flow system with a prayer invoking the Kinetic Name",
+          "source_span": "source/chapters/ch025.txt:L4"
+        }
+      ]
+    }
+  ],
+  "lettering_notes": [
+    {
+      "note": "Letter 'Untied States' as written in 2017 chapters (ch023, ch024), while 2001 (ch014) uses 'United States'.",
+      "category": "spelling",
+      "quote": "legally obligated to turn it over to the Untied States government",
+      "source_span": "source/chapters/ch023.txt:L55"
+    },
+    {
+      "note": "Source continuity error in ch014: Mark McCarthy's staff is mesquite wood (L20, L41), whereas cottonwood is Carolyn Pace's staff (L47, L55, L105); at L185 the text says Mark picked up 'his cottonwood staff'. Keep Mark's staff visually consistent as mesquite.",
+      "category": "continuity_error_in_source",
+      "quote": "He picked up his cottonwood staff and grasped it to him, kneeling, trembling.",
+      "source_span": "source/chapters/ch014.txt:L185"
+    },
+    {
+      "note": "Malia Ngo briefly transposes Aaron's surname to 'Mr. Teller-Smith' at ch023:L55 after calling him 'Mr. Smith-Teller'.",
+      "category": "dialogue_quirk",
+      "quote": "So, Mr. Teller-Smith, and please tell me the truth",
+      "source_span": "source/chapters/ch023.txt:L55"
+    },
+    {
+      "note": "Exact lettering for Ana's t-shirt from ch018 onward.",
+      "category": "wardrobe_text",
+      "quote": "with the motto WHO WATCHES THE WATCHMAKER? on the front",
+      "source_span": "source/chapters/ch018.txt:L6"
+    },
+    {
+      "note": "Uriel's dialogue and sky/livestock communiques are set in ALL CAPS throughout ch015, ch022, ch025, and ch026; the Right Hand of God's dialogue in ch019 is also ALL CAPS.",
+      "category": "typography",
+      "quote": "“sky.smh not found, please repent transgressions and try again”",
+      "source_span": "source/chapters/ch026.txt:L13"
+    }
+  ]
+}

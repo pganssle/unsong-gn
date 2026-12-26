@@ -1,0 +1,1582 @@
+{
+  "title": "Unsong",
+  "book": "Book III: Revelation",
+  "status": "draft_for_review",
+  "source_manifest": "source/manifest.json",
+  "page_count_policy": "story_first_variable",
+  "reading_direction": "left-to-right",
+  "numbering_note": "Book III comic chapter ids (b3-ch01 through b3-ch26) are separate from source file numbers (ch058.txt-ch094.txt). Non-canon Interlude נ (ch060.txt) is tracked separately as optional bonus appendix b3-bonus-01.",
+  "totals": {
+    "canon_chapters": 26,
+    "canon_source_words": 63600,
+    "non_canon_bonus_words": 927,
+    "total_source_words_including_bonus": 64527,
+    "estimated_pages_min": 207,
+    "estimated_pages_max": 296
+  },
+  "optional_non_canon_bonus": {
+    "id": "b3-bonus-01",
+    "title": "Interlude נ: CHANGELOG (High Holy Days Bonus — Non-Canon)",
+    "source_coverage": [
+      "source/chapters/ch060.txt:L1-L91"
+    ],
+    "source_words": 927,
+    "estimated_pages": {
+      "min": 0,
+      "max": 2,
+      "binding": false
+    },
+    "recommendation": "Omit from main narrative flow to preserve momentum between Sarah's email (ch059) and BOOJUM (ch061), or print as a 2-page retro terminal-screen back-matter appendix."
+  },
+  "open_questions": [
+    {
+      "question": "Include or omit non-canon Interlude נ: CHANGELOG (ch060.txt)?",
+      "detail": "The source explicitly labels it '[High Holy Days bonus Interlude. Not exactly canon.]' (ch060.txt:L4). Recommendation: back-matter bonus spread or omit."
+    },
+    {
+      "question": "How should the five political interludes (ch072, ch076, ch079, ch081, ch084) be visually styled?",
+      "detail": "Recommendation: archival newsprint/broadsheet aesthetic for 80s-90s (ch072), broadcast TV/documentary framing for Bush/Cheney/Obama (ch076, ch079, ch081), and warm student-co-op editorial comedy for Trump (ch084)."
+    },
+    {
+      "question": "Confirm non-explicit visual boundary for ch087 (Thamiel & Robin)?",
+      "detail": "Plan specifies silhouette, environmental decay (wilting trees, blackened rocks, fleeing stars), and dawn aftermath with zero explicit sexual depiction."
+    },
+    {
+      "question": "Keep ch089 (Uriel's death) as a short 4-6 page standalone chapter?",
+      "detail": "Standing alone between the Citadel bombing (ch088) and the UN raid (ch090-ch091) maximizes emotional shock and gives the white-out disintegration its own closing beat."
+    }
+  ],
+  "book_level_must_not_reveal": [
+    {
+      "hide": "Definitive confirmation that Captain Nemo is the Comet King (kept as Simeon's unconfirmed theory until Book IV).",
+      "basis": "source/chapters/ch067.txt:L66-L67"
+    },
+    {
+      "hide": "Malia Ngo is the daughter of Robin West and Thamiel (must remain hidden until b3-ch24).",
+      "basis": "source/chapters/ch091.txt:L45"
+    },
+    {
+      "hide": "Robin's motive for selling her soul to Thamiel (must remain hidden until b3-ch26).",
+      "basis": "source/chapters/ch094.txt:L38"
+    },
+    {
+      "hide": "The Other King's missile is aimed at Uriel (must remain hidden until b3-ch23).",
+      "basis": "source/chapters/ch089.txt:L20-L26"
+    }
+  ],
+  "setups_and_payoffs": [
+    {
+      "setup": "b3-ch01 (ch058): Book III splash of Malia Ngo at desk before burning city",
+      "payoff": "b3-ch24 (ch090): Realized verbatim as BOOJUM enters her UN office"
+    },
+    {
+      "setup": "b3-ch02 (ch061): Erica brings the Spectral (invisibility) Name to BOOJUM",
+      "payoff": "b3-ch06 (ch065) & b3-ch24 (ch090): Sing Sing breakout and UN infiltration"
+    },
+    {
+      "setup": "b3-ch04 (ch063): Uriel plans a forced solar eclipse",
+      "payoff": "b3-ch09 (ch069): Thamiel's ambush, Metatron vision, and memory-wiping 'Boop'"
+    },
+    {
+      "setup": "b3-ch05 (ch064) & b3-ch10 (ch071): THARMAS supercomputer + Vital Name recovery",
+      "payoff": "b3-ch22 (ch088): Vihaan's suicide bombing destroys 7 of 10 towers"
+    },
+    {
+      "setup": "b3-ch07 (ch066) & b3-ch12 (ch073): Jalaketu falls in love with Robin",
+      "payoff": "b3-ch16-ch17 & b3-ch26 (ch094): Baikal failure, Robin's pact, and 'recarve God' vow"
+    },
+    {
+      "setup": "b3-ch11 (ch072): 2000 three-way tie & human-certification exam",
+      "payoff": "b3-ch15 (ch076), b3-ch17 (ch079), b3-ch18 (ch081): Cheney coup, Shrouded Constitution, Obama exam skip"
+    },
+    {
+      "setup": "b3-ch19 (ch083): Aaron's 'crack in everything' Vital Name epiphany",
+      "payoff": "b3-ch20 (ch085): Sohu raids Broadway rehearsal and takes Vital Name from Erica"
+    },
+    {
+      "setup": "b3-ch20 (ch085): Dylan gives Mark McCarthy a blood-opal amulet (Malia's blood)",
+      "payoff": "b3-ch25 (ch093): Ana uses it to open Not A Metaphor's black sail"
+    },
+    {
+      "setup": "b3-ch22 (ch088): Missile leaves Las Vegas not aimed at Colorado Springs",
+      "payoff": "b3-ch23 (ch089) & b3-ch24-ch25: Kills Uriel, shuts off electricity/guns worldwide, supercharges Names"
+    },
+    {
+      "setup": "b3-ch24 (ch091): Malia reveals her parentage before dying with Erica",
+      "payoff": "b3-ch25 (ch093): Erica's dying memory floods Ana, letting her unlock Gevurah's black sail"
+    }
+  ],
+  "reference_cards_by_arc": [
+    {
+      "arc": "Arc 1: Citadel West & BOOJUM Setup (b3-ch01 to b3-ch08)",
+      "new_character_cards": [
+        "Sarah Smith-Teller (human-like golem body: thin, blonde, tan, modeled on Buffy Summers; ch059:L15)",
+        "Nathanda West (tall, broad-shouldered, dark-skinned, simple white dress; ch064:L21)",
+        "Caelius West (pale skin, snow-white hair, unfocused pale eyes; ch064:L42, ch071:L45)",
+        "Uncle Vihaan (elderly Indian chief of staff / 'the butler'; ch064:L32)",
+        "Sohu West — 2017 stage (8-year-old appearance wielding godlike kabbalah; ch064:L47-L51, ch071:L13)",
+        "Dylan Alvarez (boojumwood staff, 'THEY TRIED TO BURY US...' t-shirt; ch065:L21-L23)",
+        "BOOJUM roster: Clark Deas, Brian Young, Maduegbuna, Burns triplets, John Murran (ch061, ch075)",
+        "Robin West — 1984 stage (stick-thin, boyish body, light brown hair, tan / robin's-egg blue dress; ch066:L31, ch073:L10)",
+        "Thamiel — two-headed true form & bident (ch062:L19, ch069:L39)",
+        "Father John Ellis (1984 advisor / 2017 dying priest John on rocket; ch066, ch067)"
+      ],
+      "new_setting_prop_cards": [
+        "Citadel West / Cheyenne Mountain underground town, NORAD Command Center, Black Opal Throne, and THARMAS supercomputer (ch064:L12-L15)",
+        "Sing Sing Prison cell with Goetic chalk/salt wards and Somnolent Name scroll wheel (ch065:L11-L15)",
+        "Cape Canaveral Celestial Virgin rocket launch toward the crack in the sky (ch067:L81)"
+      ]
+    },
+    {
+      "arc": "Arc 2: Eclipse, Hell on Earth & Political Interludes (b3-ch09 to b3-ch15)",
+      "new_character_cards": [
+        "Metatron-possessed Father Ellis (purest silver eyes, levitating; ch069:L44)",
+        "Comet King — aged/heartbroken 2000 stage (losing hair, light gone from face; ch069:L44, ch074:L18-L20, L44)",
+        "Sohu West — 1984 toddler (age 1 with Bible; ch073:L8) and 2001 injury stage (missing left hand / cauterized stump; ch074:L55-L60)",
+        "Political interlude caricatures: Golem Reagan melting in rain (ch072), burning George W. Bush (ch076)"
+      ],
+      "new_setting_prop_cards": [
+        "Gulf of Mexico forced solar eclipse & Yetzirah vision space (ch069)",
+        "1985 Hellish Empire urban decay (neon liquor stores, lead-spewing empty factories, deportation trucks; ch070)",
+        "Comet King's 50-foot-tall Colorado pine study (ch073:L6-L7)"
+      ]
+    },
+    {
+      "arc": "Arc 3: The Siberian Crusade, Robin's Fall & THARMAS Sabotage (b3-ch16 to b3-ch23)",
+      "new_character_cards": [
+        "Comet King — cosmic Baikal transformation (night-black skin, starlight-silver hair, uncountable limbs; ch078:L39)",
+        "Dick Cheney (chest-strapped battery mechanical heart, Sword of Chang, white silk shroud; ch079:L6-L11)",
+        "Robin West — 1999 'Lola Rivers' cancer-patient disguise (sunken face, bald, arm in cast; ch086:L9) and Queen Regent on spire (ch080:L13)",
+        "Thamiel — human-like aspect (tall dark man, crown of fire, peripheral-vision face; ch087:L12) melting into screaming two-headed form (ch087:L55)",
+        "Caelius West — post-blast injured stage (blackened blood-soaked hair, wrecked face, hand burnt to bone; ch088:L45)",
+        "Gadiriel — Western saloon/cowboy-hat cameo (ch089:L15-L17)"
+      ],
+      "new_setting_prop_cards": [
+        "Lake Baikal, Shaman's Rock, and smoky Pit of Hell (ch078:L15-L33)",
+        "Garden of the Gods — daytime sunlit red spires (ch080) vs. midnight wilted/blackened sulfur ground (ch087:L60-L66)",
+        "Broadway theater UN mockup ('Unsong: The Musical') & placebomantic blood-opal amulets (ch085:L11, L41)",
+        "THARMAS supercomputer towers with graffiti ('THIS MACHINE KILLS FASCISTS / BUT NOT SELECTIVELY') and blast ruins (ch088:L9, L45)",
+        "Uriel's hurricane eye celestial machinery, NJ red wheelbarrow, and 'Sorry.' missile (ch089)"
+      ]
+    },
+    {
+      "arc": "Arc 4: Apocalypse in New York, Leviathan & The Solstice Finale (b3-ch24 to b3-ch26)",
+      "new_character_cards": [
+        "Malia Ngo (dark red pantsuit, trademark pearl necklace, sword of dark fire; ch090:L56-L63)",
+        "Mark McCarthy — injured post-defenestration stage (torn clothes, singed hair, bloodied face; ch092:L68)",
+        "Erin Hope — gaunt/track-marked pop-goddess stage singing green sparks (ch093:L38, L75)",
+        "Father O'Connor (black clerical robe; ch092:L39)",
+        "Comet King — Dec 1999 celestial rage (white-fire eyes, comet-tail hair settling into snow-white hair; ch094:L41-L46)"
+      ],
+      "new_setting_prop_cards": [
+        "Malia Ngo's UNSONG office overlooking burning NYC + metal nameplate weapon (ch090:L56, ch091:L65)",
+        "Alternate-history NYC Harbor with Sea-Parting Name water-wall corridors and Rebbe memorial (ch092:L17)",
+        "Not A Metaphor with all 7 sephirotic sails glowing (including Escher-like black sail), psychedelic sea, gigantic scaled/golden-finned Leviathan, and light-harpoon (ch093)"
+      ]
+    }
+  ],
+  "content_rating_and_pacing": [
+    {
+      "area": "Thamiel & Coerced Sexual Violence (ch087 / b3-ch21)",
+      "rating_note": "Mature / strict non-explicit visual handling required.",
+      "visual_direction": "Never depict explicit sexual violence. Convey the horror through Thamiel's melting silhouette, the wilting trees, blackened rocks, fleeing stars (ch087:L60), and Robin's resolute eyes, cutting to the quiet wide shot of dead sulfur grass at dawn (ch087:L66)."
+    },
+    {
+      "area": "Hell Imagery & Systemic Decay (ch070 / b3-ch10, ch078 / b3-ch16, ch091 / b3-ch24)",
+      "rating_note": "Heavy psychological horror; avoid gratuitous torture gore.",
+      "visual_direction": "For Interlude ע (ch070), use stark muted-palette documentary panels (neon liquor stores, lead smokestacks, deportation trucks) contrasted against warm Palo Alto cafeteria panels with Ana. For Yakutsk (ch078:L13) and Malia's description of Robin in Hell (ch091:L47), rely on smoke, silhouettes, and facial reaction shots rather than graphic torture."
+    },
+    {
+      "area": "Self-Mutilation & Child-Body Violence (ch069 / b3-ch09, ch074 / b3-ch13)",
+      "rating_note": "High impact; frame with restraint.",
+      "visual_direction": "Sohu's bident stab (ch069:L39) and anglerfish hand-loss (ch074:L55-L60) should use silhouette, stark ink contrast, and immediate cut to glowing cauterizing Hebrew letters rather than anatomical gore."
+    },
+    {
+      "area": "Massacre, Suicide Bombing & Public Incineration (ch076, ch088, ch090-ch091)",
+      "rating_note": "Rated R / 16+ graphic action.",
+      "visual_direction": "Balance dark satire (Bush at podium, ch076; Dylan's 'This is fine' coffee mug, ch091) with genuine shock (Vihaan's blast & Caelius's charred hand, ch088; Malia's office firebattle, ch091). Let the sudden stillness of ch089 (Uriel's death) provide breathing room between the Citadel bombing and the UN massacre."
+    },
+    {
+      "area": "Pacing Across Timelines",
+      "rating_note": "Book III intercuts four distinct visual eras/tracks.",
+      "visual_direction": "Use subtle palette coding to keep readers oriented without heavy captions: cool bunker steel/slate for 2017 Citadel West; warm sepia/ochre/red-rock for 1983-1999 Colorado/Siberia flashbacks; saturated nautical/celestial hues for Not A Metaphor; stark newsprint/archival monochrome accents for political interludes (ch072, ch076, ch079, ch081, ch084)."
+    }
+  ],
+  "chapters": [
+    {
+      "id": "b3-ch01",
+      "title": "Book III Divider + Chapter 41: Go Love Without The Help Of Any Thing On Earth",
+      "source_coverage": [
+        "source/chapters/ch058.txt:L1-L6",
+        "source/chapters/ch059.txt:L1-L18"
+      ],
+      "source_words": 1211,
+      "estimated_pages": {
+        "min": 5,
+        "max": 7,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Book III splash: Malia Ngo at desk before burning city + HaMephorash epigraph",
+          "source_span": "source/chapters/ch058.txt:L3-L5"
+        },
+        {
+          "scene": "Email header from root@[58.175.48.72]; Sarah's awakening and obsession with Aaron's photos",
+          "source_span": "source/chapters/ch059.txt:L3-L12"
+        },
+        {
+          "scene": "Sarah confesses casting the Confounding Name on Aaron and Ana",
+          "source_span": "source/chapters/ch059.txt:L13"
+        },
+        {
+          "scene": "Escape in Ana's bag, LA golem-body transformation, and camera-eye network search",
+          "source_span": "source/chapters/ch059.txt:L14-L18"
+        }
+      ],
+      "characters": [
+        "Malia Ngo (splash)",
+        "Sarah Smith-Teller",
+        "Aaron Smith-Teller (photos/memory)",
+        "Ana Thurmond (memory)",
+        "Gadiriel / The Lady (silhouette)"
+      ],
+      "settings": [
+        "Burning city outside Malia's window",
+        "Email UI / Aaron's bedroom",
+        "LA body-forging studio",
+        "West Coast surveillance grid"
+      ],
+      "emotional_purpose": "Unsettling tonal reset: ominous prophecy of burning cities, then claustrophobic digital obsession and revelation of how Aaron lost the Vital Name.",
+      "visual_highlights": "Opening full-page splash of Malia Ngo at her desk; visual montage of Sarah's transition from metallic MacBook reflection to human-like Buffy-modeled golem; final spread of thousands of ATM/CCTV camera-eyes locking onto Aaron.",
+      "page_turn": "Reveal Sarah's new human face on a page turn after 'I was ugly and I was made of metal' (ch059:L12-L15).",
+      "must_not_reveal": [
+        "Malia Ngo's parentage (saved for b3-ch24 / ch091)."
+      ],
+      "notes": [
+        "Non-canon Interlude נ (ch060.txt) is separated into b3-bonus-01 so Book III opens with unbroken momentum."
+      ]
+    },
+    {
+      "id": "b3-ch02",
+      "title": "Chapter 42: Whose Whole Delight Is In Destroying",
+      "source_coverage": [
+        "source/chapters/ch061.txt:L1-L100"
+      ],
+      "source_words": 2131,
+      "estimated_pages": {
+        "min": 6,
+        "max": 9,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Greeting-card argument over Secretary Stoward's letter bomb",
+          "source_span": "source/chapters/ch061.txt:L6-L31"
+        },
+        {
+          "scene": "Maduegbuna appears from nowhere; Erica decloaks and is put in a chokehold",
+          "source_span": "source/chapters/ch061.txt:L32-L58"
+        },
+        {
+          "scene": "Dylan's 'BOOJUM Media, Ltd.' monologue while tossing the live bomb",
+          "source_span": "source/chapters/ch061.txt:L59-L81"
+        },
+        {
+          "scene": "Erica recruited via placebomancy and coins the condolence card line",
+          "source_span": "source/chapters/ch061.txt:L82-L100"
+        }
+      ],
+      "characters": [
+        "Dylan Alvarez",
+        "Brian Young",
+        "Clark Deas",
+        "Maduegbuna",
+        "Erica Lowry"
+      ],
+      "settings": [
+        "BOOJUM NYC safehouse apartment"
+      ],
+      "emotional_purpose": "Darkly comic thriller energy introducing BOOJUM's lethal eccentricities and Erica's dangerous radicalization.",
+      "visual_highlights": "Clean modern apartment with fruit basket contrasting with the ticking brown-paper bomb; Erica snapping into visibility mid-frame; Dylan casually juggling the package.",
+      "page_turn": "Erica popping into visibility right into Maduegbuna's chokehold (ch061:L50-L51).",
+      "must_not_reveal": [
+        "Dylan's real San Diego prom-king background (saved for b3-ch24 / ch091)."
+      ],
+      "notes": [
+        "Establishes BOOJUM's access to the Spectral (invisibility) Name."
+      ]
+    },
+    {
+      "id": "b3-ch03",
+      "title": "Chapter 43: Lest They Be Annihilated In Thy Annihilation",
+      "source_coverage": [
+        "source/chapters/ch062.txt:L1-L57"
+      ],
+      "source_words": 1867,
+      "estimated_pages": {
+        "min": 6,
+        "max": 9,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Salt/Sodom kabbalah framing and ICKM nuclear-kabbalistic standoff",
+          "source_span": "source/chapters/ch062.txt:L7-L16"
+        },
+        {
+          "scene": "Comet King arrives as lightning; Thamiel snarls with both heads and dismisses Reagan",
+          "source_span": "source/chapters/ch062.txt:L17-L21"
+        },
+        {
+          "scene": "Thamiel reveals Jalaketu's Bene Ephraim lineage (Messiah ben Joseph)",
+          "source_span": "source/chapters/ch062.txt:L22-L39"
+        },
+        {
+          "scene": "Theological duel over Sodom and Lot; Thamiel's threat and lightning exit",
+          "source_span": "source/chapters/ch062.txt:L40-L57"
+        }
+      ],
+      "characters": [
+        "Ronald Reagan",
+        "Thamiel",
+        "Jalaketu West (Comet King)"
+      ],
+      "settings": [
+        "White House conference room (Summer 1983)"
+      ],
+      "emotional_purpose": "Cold War dread elevated to cosmic tragedy: Thamiel's personal grudge and the Messiah ben Joseph death sentence.",
+      "visual_highlights": "Two-headed Thamiel looming across the oak table from Reagan; lightning strike materializing the Comet King in a chair.",
+      "page_turn": "Reveal Thamiel's snarling second head as Jalaketu materializes (ch062:L18-L19).",
+      "must_not_reveal": [
+        "That Reagan is a dirt golem (saved for b3-ch11 / ch072)."
+      ],
+      "notes": [
+        "Keep child human-shield reference (ch062:L12) textual/symbolic rather than graphic."
+      ]
+    },
+    {
+      "id": "b3-ch04",
+      "title": "Chapter 44: A World Within Opening Its Gates",
+      "source_coverage": [
+        "source/chapters/ch063.txt:L1-L153"
+      ],
+      "source_words": 2031,
+      "estimated_pages": {
+        "min": 7,
+        "max": 10,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Kabbalah/kaplan tiger lesson and Uriel quoting William Blake",
+          "source_span": "source/chapters/ch063.txt:L8-L41"
+        },
+        {
+          "scene": "The Four Worlds diagram and Kefitzat Haderech lightning lesson",
+          "source_span": "source/chapters/ch063.txt:L42-L91"
+        },
+        {
+          "scene": "Sohu's literal enlightenment and teleportation celebration",
+          "source_span": "source/chapters/ch063.txt:L92-L110"
+        },
+        {
+          "scene": "Uriel nervous about ominous omens and planning next month's forced solar eclipse",
+          "source_span": "source/chapters/ch063.txt:L111-L153"
+        }
+      ],
+      "characters": [
+        "Sohu West (1993)",
+        "Archangel Uriel"
+      ],
+      "settings": [
+        "Gulf of Mexico storm clouds",
+        "Yetzirah archetypal realm"
+      ],
+      "emotional_purpose": "Whimsical wonder and mentorship undercut by Uriel's rising cosmic anxiety.",
+      "visual_highlights": "Stylized Four Worlds vertical infographic page; Uriel disintegrating into a colossal lightning bolt; Sohu's eyes opening into Yetzirah's glowing metaphor-clouds.",
+      "page_turn": "'Upon hearing this, Sohu was literally enlightened' (ch063:L89-L90).",
+      "must_not_reveal": [
+        "What Thamiel will do during the eclipse (saved for b3-ch09 / ch069)."
+      ],
+      "notes": [
+        "Establishes Uriel's hand-fidgeting tell."
+      ]
+    },
+    {
+      "id": "b3-ch05",
+      "title": "Chapter 45: In The Remotest Bottoms Of The Caves",
+      "source_coverage": [
+        "source/chapters/ch064.txt:L1-L51"
+      ],
+      "source_words": 2220,
+      "estimated_pages": {
+        "min": 8,
+        "max": 12,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Beanie Baby dragon heptagram arrival and walk to the Black Opal Throne",
+          "source_span": "source/chapters/ch064.txt:L8-L16"
+        },
+        {
+          "scene": "Debrief before Nathanda and Vihaan; Aaron apologizes to Sarah",
+          "source_span": "source/chapters/ch064.txt:L17-L22"
+        },
+        {
+          "scene": "THARMAS plan triggers Sarah's panic over obsolescence",
+          "source_span": "source/chapters/ch064.txt:L23-L39"
+        },
+        {
+          "scene": "Sarah abducts Aaron, fights three Cometspawn with Llull klipot, and is knocked out by Sohu's snap",
+          "source_span": "source/chapters/ch064.txt:L40-L51"
+        }
+      ],
+      "characters": [
+        "Aaron Smith-Teller",
+        "Sarah Smith-Teller",
+        "Jinxiang West",
+        "Nathanda West",
+        "Uncle Vihaan",
+        "Caelius West",
+        "Sohu West (2017)"
+      ],
+      "settings": [
+        "Citadel West chapel",
+        "Underground Cheyenne Mountain town",
+        "NORAD Command Center & Black Opal Throne",
+        "Cavern blast door"
+      ],
+      "emotional_purpose": "Awe at Citadel West shifting rapidly into panic, superhuman combat, and a jaw-dropping reveal of Sohu's 2017 power.",
+      "visual_highlights": "Wide cutaway establishing Cheyenne Mountain's subterranean city; Sarah levitating amid crackling Llull clicks/glyphs against geometric Cometspawn fire; tiny Sohu calmly snapping her fingers.",
+      "page_turn": "Sohu's finger-snap dropping Sarah cold (ch064:L50-L51).",
+      "must_not_reveal": [
+        "Why Sohu still looks 8 years old (explained across ch071/ch074).",
+        "Vihaan's eventual sabotage of THARMAS (saved for b3-ch22 / ch088)."
+      ],
+      "notes": [
+        "Introduces THARMAS and all four living Cometspawn in 2017."
+      ]
+    },
+    {
+      "id": "b3-ch06",
+      "title": "Chapter 46: To Talk Of Patience To The Afflicted",
+      "source_coverage": [
+        "source/chapters/ch065.txt:L1-L92"
+      ],
+      "source_words": 3222,
+      "estimated_pages": {
+        "min": 9,
+        "max": 13,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Mark's sleepless cell, Somnolent Name scroll wheel, and Goetic salt wards",
+          "source_span": "source/chapters/ch065.txt:L8-L15"
+        },
+        {
+          "scene": "Salt line breaks; invisible Dylan decloaks and blocks Mark's eye-jab with boojumwood staff",
+          "source_span": "source/chapters/ch065.txt:L16-L30"
+        },
+        {
+          "scene": "Dylan's Baja border monologue and admission of framing Mark",
+          "source_span": "source/chapters/ch065.txt:L31-L59"
+        },
+        {
+          "scene": "Erica decloaks; Mark extracts a binding magician's oath; trio walks out invisible",
+          "source_span": "source/chapters/ch065.txt:L60-L92"
+        }
+      ],
+      "characters": [
+        "Mark McCarthy",
+        "Dylan Alvarez",
+        "Erica Lowry",
+        "Moe (cellmate)"
+      ],
+      "settings": [
+        "Sing Sing prison cell and corridors (Ossining, NY)"
+      ],
+      "emotional_purpose": "Claustrophobic prison tension, bitter moral debate, and uneasy alliance.",
+      "visual_highlights": "Broken salt circle in dim cell light; Dylan's 'LANDMINES' t-shirt; transparent outline motif for the invisible trio walking past guards.",
+      "page_turn": "Erica coughing and decloaking inside the tiny cell (ch065:L67).",
+      "must_not_reveal": [
+        "That Dylan and Erica are already kabbalistically married (revealed in b3-ch20 / ch085).",
+        "That Dylan's Baja story is fabricated (revealed in b3-ch24 / ch091)."
+      ],
+      "notes": [
+        "Mark's magician's oath sets up his suspicion in b3-ch14."
+      ]
+    },
+    {
+      "id": "b3-ch07",
+      "title": "Chapter 47: For He Beheld New Female Forms",
+      "source_coverage": [
+        "source/chapters/ch066.txt:L1-L51"
+      ],
+      "source_words": 1422,
+      "estimated_pages": {
+        "min": 5,
+        "max": 7,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Four-minute dismissal of Jessica and glimpse of young Nathanda & Caelius",
+          "source_span": "source/chapters/ch066.txt:L5-L12"
+        },
+        {
+          "scene": "Father Ellis scolds Jalaketu beside the targeting computers",
+          "source_span": "source/chapters/ch066.txt:L13-L30"
+        },
+        {
+          "scene": "Seven-minute utilitarian proposal from Robin Allison Minstrell with Peter Singer's book",
+          "source_span": "source/chapters/ch066.txt:L31-L42"
+        },
+        {
+          "scene": "'Father, I think I'm in love.'",
+          "source_span": "source/chapters/ch066.txt:L43-L51"
+        }
+      ],
+      "characters": [
+        "Jalaketu West (Comet King)",
+        "Jessica",
+        "Father John Ellis",
+        "Robin Allison Minstrell",
+        "Young Nathanda & Caelius"
+      ],
+      "settings": [
+        "Citadel West dining room and atrium (February 1984)"
+      ],
+      "emotional_purpose": "Dry romantic comedy humanizing the Comet King and planting the emotional core of his tragedy.",
+      "visual_highlights": "Comet King twirling an olive on a fork; deadpan contrast between glamorous Jessica and stick-thin Robin sliding a philosophy book across the table.",
+      "page_turn": "Close on Jalaketu's stunned smile: 'Father, I think I'm in love' (ch066:L51).",
+      "must_not_reveal": [
+        "Robin's 1999 pact with Thamiel (saved for b3-ch21 & b3-ch26)."
+      ],
+      "notes": [
+        "Light palate cleanser between Sing Sing and Cape Canaveral."
+      ]
+    },
+    {
+      "id": "b3-ch08",
+      "title": "Chapter 48: Bring Me My Chariot Of Fire",
+      "source_coverage": [
+        "source/chapters/ch067.txt:L1-L119"
+      ],
+      "source_words": 2993,
+      "estimated_pages": {
+        "min": 9,
+        "max": 13,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Ana and injured Simeon debate Celestial Virgin and 'compromise with sin'",
+          "source_span": "source/chapters/ch067.txt:L8-L58"
+        },
+        {
+          "scene": "Simeon confides John = Father Ellis and Captain Nemo = Comet King",
+          "source_span": "source/chapters/ch067.txt:L59-L79"
+        },
+        {
+          "scene": "Rocket launch at Cape Canaveral; Tomas warns Ana off the Captain",
+          "source_span": "source/chapters/ch067.txt:L80-L109"
+        },
+        {
+          "scene": "Aboard the rocket: delirious Father Ellis cries 'Warn the Cometspawn' before sedation",
+          "source_span": "source/chapters/ch067.txt:L110-L119"
+        }
+      ],
+      "characters": [
+        "Ana Thurmond",
+        "Simeon Azore",
+        "James",
+        "Tomas",
+        "Amoxiel",
+        "John (Father John Ellis)",
+        "Celestial Virgin Medical Officer"
+      ],
+      "settings": [
+        "Not A Metaphor (Caribbean Sea)",
+        "Cape Canaveral launchpad",
+        "Celestial Virgin rocket cabin"
+      ],
+      "emotional_purpose": "Sunlit philosophical debate building to breathless conspiracy suspense and an ominous celestial warning.",
+      "visual_highlights": "Rocket plume piercing toward the spiderwebbed crack in the sky; Father Ellis strapped into his seat staring upward as the sedative hits.",
+      "page_turn": "Cut from peaceful deck conversation to the roaring Cape Canaveral launch (ch067:L81).",
+      "must_not_reveal": [
+        "Definitive confirmation of Captain Nemo's identity (kept unconfirmed until Book IV)."
+      ],
+      "notes": [
+        "Seeds Not A Metaphor's NYC stop for a priest and placebomancer."
+      ]
+    },
+    {
+      "id": "b3-ch09",
+      "title": "Interlude ס: Binary + Chapter 49: Terrors Of The Sun And Moon",
+      "source_coverage": [
+        "source/chapters/ch068.txt:L1-L59",
+        "source/chapters/ch069.txt:L1-L81"
+      ],
+      "source_words": 3137,
+      "estimated_pages": {
+        "min": 9,
+        "max": 13,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Interlude ס: Ana's binary creation theory in her Theodicy Con t-shirt ('THE LORD IS 1')",
+          "source_span": "source/chapters/ch068.txt:L4-L59"
+        },
+        {
+          "scene": "Dec 4, 1993 eclipse begins; Thamiel ambushes Sohu, burns her comic, and drives bident into her head",
+          "source_span": "source/chapters/ch069.txt:L5-L42"
+        },
+        {
+          "scene": "Yetzirah vision: silver-eyed hovering Metatron strips the Explicit Name from aged Comet King",
+          "source_span": "source/chapters/ch069.txt:L43-L64"
+        },
+        {
+          "scene": "Thamiel's 'Boop' induces memory-wiping seizure; Uriel drops the moon",
+          "source_span": "source/chapters/ch069.txt:L65-L81"
+        }
+      ],
+      "characters": [
+        "Ana Thurmond",
+        "Aaron Smith-Teller",
+        "Erica Lowry",
+        "Eli Foss",
+        "Zoe Farr",
+        "Sohu West (1993)",
+        "Archangel Uriel",
+        "Thamiel",
+        "Comet King (vision)",
+        "Father Ellis / Metatron (vision)"
+      ],
+      "settings": [
+        "Bay Area living room (flashback)",
+        "Gulf of Mexico forced solar eclipse",
+        "Yetzirah vision of Comet King's study"
+      ],
+      "emotional_purpose": "Warm rainy-night theological comedy abruptly shattered by Thamiel's cruelty and a chilling prophetic vision.",
+      "visual_highlights": "2-3 page cozy binary-creation visual diagram for Interlude ס; dramatic transition to total solar eclipse; Metatron's blinding silver eyes touching Jalaketu's brow; chilling single-finger 'Boop'.",
+      "page_turn": "Silver-eyed Metatron hovering above the kneeling Comet King (ch069:L44).",
+      "must_not_reveal": [
+        "Why the Comet King is heartbroken in the vision (Robin's fate revealed later)."
+      ],
+      "notes": [
+        "Content note: frame the bident stab (ch069:L39) and seizure (L69) with stark silhouette/lighting restraint."
+      ]
+    },
+    {
+      "id": "b3-ch10",
+      "title": "Interlude ע: Hell on Earth + Chapter 50: Silent As Despairing Love",
+      "source_coverage": [
+        "source/chapters/ch070.txt:L1-L63",
+        "source/chapters/ch071.txt:L1-L104"
+      ],
+      "source_words": 4430,
+      "estimated_pages": {
+        "min": 12,
+        "max": 17,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Interlude ע: Hellish Empire systemic corruption, Palo Alto burger debate, and Colorado closing its border",
+          "source_span": "source/chapters/ch070.txt:L5-L60"
+        },
+        {
+          "scene": "Sohu identifies the Other King as Elisha ben Abuyah (Acher)",
+          "source_span": "source/chapters/ch071.txt:L8-L39"
+        },
+        {
+          "scene": "Caelius proposes millisecond-reboot lobotomy for THARMAS; Sarah whispers 'Do it'; Bromis reports Other King left Luxor",
+          "source_span": "source/chapters/ch071.txt:L40-L64"
+        },
+        {
+          "scene": "Aaron realizes Sarah lacks a ruach (moral soul), refuses to kill Sohu, evades 'Do you love me?', and dictates the corrupted Vital Name",
+          "source_span": "source/chapters/ch071.txt:L65-L104"
+        }
+      ],
+      "characters": [
+        "Aaron Smith-Teller",
+        "Ana Thurmond (flashback)",
+        "Nathanda West",
+        "Sohu West",
+        "Caelius West",
+        "Jinxiang West",
+        "Uncle Vihaan",
+        "Sarah Smith-Teller",
+        "General Bromis"
+      ],
+      "settings": [
+        "1985 Hellish Empire (documentary montage)",
+        "Palo Alto cafeteria (flashback)",
+        "Citadel West NORAD Command Center"
+      ],
+      "emotional_purpose": "Systemic moral horror in the Hellish Empire mirrors the cold utilitarian horror of lobotomizing THARMAS and Aaron's quiet heartbreak with Sarah.",
+      "visual_highlights": "Muted archival spreads for Hell on Earth; empty Black Opal Throne looming over the table; Aaron holding Sarah's hand while thinking of Ana.",
+      "page_turn": "Sarah whispering 'Do it' to THARMAS's lobotomy (ch071:L49).",
+      "must_not_reveal": [
+        "What Acher is actually planning with the Trump Tower / missile strike (saved for b3-ch23)."
+      ],
+      "notes": [
+        "Content note: ch070 carries an author Hell warning; keep imagery focused on systemic bleakness rather than explicit abuse."
+      ]
+    },
+    {
+      "id": "b3-ch11",
+      "title": "Interludes פ and צ: 80s and 90s",
+      "source_coverage": [
+        "source/chapters/ch072.txt:L1-L48"
+      ],
+      "source_words": 1697,
+      "estimated_pages": {
+        "min": 5,
+        "max": 8,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "MENE TEKEL UPHARSIN epigraph and 1981 Reagan dirt-plugging shooting",
+          "source_span": "source/chapters/ch072.txt:L4-L23"
+        },
+        {
+          "scene": "1987 thunderstorm: Reagan melts into mud on Capitol Steps; displayed in National Cathedral",
+          "source_span": "source/chapters/ch072.txt:L24-L30"
+        },
+        {
+          "scene": "1993 UNSONG treaty speech and 1996 Nader/Stevens Singer pyrotechnics",
+          "source_span": "source/chapters/ch072.txt:L31-L42"
+        },
+        {
+          "scene": "2000 impossible exact three-way tie in Salish Free State",
+          "source_span": "source/chapters/ch072.txt:L43-L48"
+        }
+      ],
+      "characters": [
+        "Ronald Reagan",
+        "Larry Speakes",
+        "George H. W. Bush",
+        "Comet King",
+        "Bill Clinton",
+        "Ralph Nader",
+        "Raymond Stevens",
+        "Al Gore",
+        "George W. Bush"
+      ],
+      "settings": [
+        "Washington Hilton (1981)",
+        "US Capitol Steps & National Cathedral (1987)",
+        "UN Assembly (1993)",
+        "Chicago rally (1996)",
+        "Vancouver recount (2000)"
+      ],
+      "emotional_purpose": "Deadpan alt-history newspaper satire explaining Reagan's golem nature, the birth of UNSONG, and the 2000 three-way tie.",
+      "visual_highlights": "Broadsheet newspaper front-page layout motif; surreal panel of a velvet-roped pile of mud lying in state in the National Cathedral.",
+      "page_turn": "Reagan sagging and melting into mud in the Capitol thunderstorm (ch072:L26).",
+      "must_not_reveal": [
+        "The 2001 coup and Bush's assassination (saved for b3-ch15 / ch076)."
+      ],
+      "notes": [
+        "Sets up the human-certification exam amendment paid off in b3-ch17 and b3-ch18."
+      ]
+    },
+    {
+      "id": "b3-ch12",
+      "title": "Chapter 51: He Wondered That He Felt Love",
+      "source_coverage": [
+        "source/chapters/ch073.txt:L1-L82"
+      ],
+      "source_words": 1272,
+      "estimated_pages": {
+        "min": 5,
+        "max": 7,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "50-foot bookshelves, ambassador gifts (Scotch-taped Israeli bug), toddler Sohu memorizing Bible",
+          "source_span": "source/chapters/ch073.txt:L5-L23"
+        },
+        {
+          "scene": "Lightning-bolt consultation with Father Ellis at lunch",
+          "source_span": "source/chapters/ch073.txt:L24-L29"
+        },
+        {
+          "scene": "'Robin, I like you' and the backfiring test kiss",
+          "source_span": "source/chapters/ch073.txt:L30-L58"
+        },
+        {
+          "scene": "Toddler Sohu yells 'DO IT!', gets locked out, and reads Song of Songs",
+          "source_span": "source/chapters/ch073.txt:L59-L82"
+        }
+      ],
+      "characters": [
+        "Jalaketu West (Comet King)",
+        "Robin West",
+        "Sohu West (age 1)",
+        "Father John Ellis",
+        "Young Caelius & Jinxiang"
+      ],
+      "settings": [
+        "Comet King's 50-foot Colorado pine study (February 1984)"
+      ],
+      "emotional_purpose": "Charming domestic comedy deepening Jalaketu and Robin's bond before the looming 1999-2001 heartbreak.",
+      "visual_highlights": "Towering 50-foot vertical library splash with Jalaketu floating via the Ascending Name; tiny toddler Sohu holding a giant Bible yelling 'DO IT!'.",
+      "page_turn": "Jalaketu and Robin's 'scientific' test kiss (ch073:L54-L55).",
+      "must_not_reveal": [
+        "Robin's death and Hell pact."
+      ],
+      "notes": [
+        "Warmest chapter in Book III; deliberately contrasts with b3-ch13 immediately after."
+      ]
+    },
+    {
+      "id": "b3-ch13",
+      "title": "Chapter 52: The King Of Light Beheld Her Mourning",
+      "source_coverage": [
+        "source/chapters/ch074.txt:L1-L125"
+      ],
+      "source_words": 2344,
+      "estimated_pages": {
+        "min": 9,
+        "max": 13,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "1993-2000 montage: Hanukkah, pizza, reversing rivers, 1999 army march, 2000 Robin's funeral",
+          "source_span": "source/chapters/ch074.txt:L8-L20"
+        },
+        {
+          "scene": "July 29, 2001: Uriel catches missile with Nathanda's note ('Father is dead'); copper-rod radio confirms it",
+          "source_span": "source/chapters/ch074.txt:L21-L50"
+        },
+        {
+          "scene": "Sohu dives to abyss, lets anglerfish bite off her marked left hand, and cauterizes stump",
+          "source_span": "source/chapters/ch074.txt:L51-L60"
+        },
+        {
+          "scene": "Uriel's awkward comfort ('A SPIDER' joke) and plea for 'JUST FOR ONE MORE DAY' while weaving letters",
+          "source_span": "source/chapters/ch074.txt:L61-L125"
+        }
+      ],
+      "characters": [
+        "Sohu West (1993-2001)",
+        "Archangel Uriel",
+        "Comet King (montage)"
+      ],
+      "settings": [
+        "Gulf of Mexico hurricane cottage & cloud",
+        "Deep ocean abyss"
+      ],
+      "emotional_purpose": "Devastating grief, brutal self-testing, and poignant tenderness between an immortal child and a lonely archangel.",
+      "visual_highlights": "8-panel rhythmic montage of Sohu never aging across 8 years; stark black-and-bioluminescent underwater sequence; Uriel secretly weaving glowing letter-strings in the final panel.",
+      "page_turn": "Nathanda's blocky handwriting on the missile: 'Father is dead. Other King killed him.' (ch074:L38).",
+      "must_not_reveal": [
+        "What Uriel actually does during that 'one more day' or that Jalaketu survived."
+      ],
+      "notes": [
+        "Content note: frame the anglerfish bite and stump cauterization (ch074:L55-L60) via silhouette and glowing Hebrew runes, avoiding explicit gore."
+      ]
+    },
+    {
+      "id": "b3-ch14",
+      "title": "Chapter 53: Lover Of Wild Rebellion",
+      "source_coverage": [
+        "source/chapters/ch075.txt:L1-L79"
+      ],
+      "source_words": 2172,
+      "estimated_pages": {
+        "min": 7,
+        "max": 10,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Closet warning: Mark tells Erica Dylan is a hollow psychopath",
+          "source_span": "source/chapters/ch075.txt:L5-L23"
+        },
+        {
+          "scene": "Breakfast roll call introducing the full BOOJUM roster",
+          "source_span": "source/chapters/ch075.txt:L24-L49"
+        },
+        {
+          "scene": "Target revealed: UNSONG Director-General Malia Ngo at the UN",
+          "source_span": "source/chapters/ch075.txt:L49-L64"
+        },
+        {
+          "scene": "Dylan's 'I am Erica = America' placebomantic rationale; Broadway tonight",
+          "source_span": "source/chapters/ch075.txt:L65-L79"
+        }
+      ],
+      "characters": [
+        "Erica Lowry",
+        "Mark McCarthy",
+        "Dylan Alvarez",
+        "Clark Deas",
+        "Burns Triplets",
+        "Brian Young",
+        "Michael Khan",
+        "John Murran",
+        "Magdebuena"
+      ],
+      "settings": [
+        "Dylan Alvarez's packed NYC apartment and closet"
+      ],
+      "emotional_purpose": "Cramped revolutionary paranoia and the seduction of ideological theater.",
+      "visual_highlights": "Tight, claustrophobic closet conversation opening into a chaotic, bomb-cluttered kitchen ensemble spread.",
+      "page_turn": "Target reveal: Malia Ngo's dossier photo pinned to the wall (ch075:L51).",
+      "must_not_reveal": [
+        "Malia Ngo's demonic/Cometspawn origin."
+      ],
+      "notes": [
+        "Directly sets up Broadway rehearsal (b3-ch20) and UN raid (b3-ch24)."
+      ]
+    },
+    {
+      "id": "b3-ch15",
+      "title": "Interlude ק: Bush + Chapter 54: My Course Among the Stars",
+      "source_coverage": [
+        "source/chapters/ch076.txt:L1-L32",
+        "source/chapters/ch077.txt:L1-L34"
+      ],
+      "source_words": 2122,
+      "estimated_pages": {
+        "min": 7,
+        "max": 10,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Interlude ק: Cheney's March 2001 quiet coup and Bush's inaugural quote",
+          "source_span": "source/chapters/ch076.txt:L4-L19"
+        },
+        {
+          "scene": "Jan 29, 2002 State of the Union: Bush incinerated by Mortal Name on teleprompter",
+          "source_span": "source/chapters/ch076.txt:L20-L32"
+        },
+        {
+          "scene": "Ch 54: 15-year Colorado industrial buildup and Jalaketu's seven-sailed voyage",
+          "source_span": "source/chapters/ch077.txt:L6-L7"
+        },
+        {
+          "scene": "Final night together: mirrored spoken/silent thoughts and comet-vs-circle metaphor",
+          "source_span": "source/chapters/ch077.txt:L8-L34"
+        }
+      ],
+      "characters": [
+        "Dick Cheney",
+        "George W. Bush",
+        "Bill Clinton",
+        "Al Gore",
+        "Ralph Nader",
+        "Jalaketu West (Comet King)",
+        "Robin West"
+      ],
+      "settings": [
+        "Washington DC / US Capitol (2001-2002)",
+        "Colorado war machine & citadel bedroom (Spring 1999)"
+      ],
+      "emotional_purpose": "Shocking political violence gives way to quiet, aching marital intimacy on the eve of war.",
+      "visual_highlights": "Shocking podium fireburst silhouette in Congress; quiet dual-caption layout for Jalaketu and Robin's mirrored thoughts ('In a world of circles, you are something linear').",
+      "page_turn": "Bush bursting into flames at the podium (ch076:L31); quiet closing panel 'together, for the last time' (ch077:L34).",
+      "must_not_reveal": [
+        "That the seven-sailed ship is Not A Metaphor's predecessor/twin (let readers connect the dots)."
+      ],
+      "notes": [
+        "Content note: render Bush's incineration (ch076:L31) through blinding flame and horrified audience reactions."
+      ]
+    },
+    {
+      "id": "b3-ch16",
+      "title": "Chapter 55: None Can Visit His Regions",
+      "source_coverage": [
+        "source/chapters/ch078.txt:L1-L108"
+      ],
+      "source_words": 2297,
+      "estimated_pages": {
+        "min": 10,
+        "max": 14,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Parting the Bering Strait, walking tanks/airships, and burning Yakutsk",
+          "source_span": "source/chapters/ch078.txt:L8-L14"
+        },
+        {
+          "scene": "Walking on Lake Baikal to Shaman's Rock and plunging into the smoky Pit of Hell",
+          "source_span": "source/chapters/ch078.txt:L15-L21"
+        },
+        {
+          "scene": "Three utterances of Shem HaMephorash: red skies, burning temples, cosmic multi-limbed transformation",
+          "source_span": "source/chapters/ch078.txt:L22-L37"
+        },
+        {
+          "scene": "Uriel intervenes with flaming sword ('THAMIEL IS A FACET OF GOD') and hauls Jalaketu out",
+          "source_span": "source/chapters/ch078.txt:L38-L90"
+        },
+        {
+          "scene": "Army cheers thinking he won; Jalaketu sobs 'What am I going to tell my wife?'",
+          "source_span": "source/chapters/ch078.txt:L91-L108"
+        }
+      ],
+      "characters": [
+        "Jalaketu West (Comet King)",
+        "Archangel Uriel",
+        "Colorado Crusade Army"
+      ],
+      "settings": [
+        "Parted Bering Strait",
+        "Ruined Yakutsk",
+        "Lake Baikal & Shaman's Rock",
+        "The Pit of Hell"
+      ],
+      "emotional_purpose": "Mythic grandeur collapsing into cosmic horror and absolute defeat.",
+      "visual_highlights": "Double-page spreads: parting the Bering Strait; stained-glass red sky with every church/mosque/temple igniting; night-black multi-limbed Comet King confronted by colossal Uriel with flaming sword.",
+      "page_turn": "Jalaketu's inhuman night-black multi-limbed form revealed as Uriel flashes in (ch078:L38-L39).",
+      "must_not_reveal": [
+        "Robin's coming response to the failure (saved for b3-ch17 & b3-ch21)."
+      ],
+      "notes": [
+        "Centerpiece visual spectacle of Book III. Keep Yakutsk horrors (ch078:L13) off-panel/smoke-veiled."
+      ]
+    },
+    {
+      "id": "b3-ch17",
+      "title": "Interlude ר: The Shrouded Constitution + Chapter 56: Agony In The Garden",
+      "source_coverage": [
+        "source/chapters/ch079.txt:L1-L12",
+        "source/chapters/ch080.txt:L1-L95"
+      ],
+      "source_words": 2374,
+      "estimated_pages": {
+        "min": 8,
+        "max": 11,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Interlude ר: Cheney's mechanical heart, Sword of Chang, hovering hand over Bible, shrouding the Constitution",
+          "source_span": "source/chapters/ch079.txt:L4-L12"
+        },
+        {
+          "scene": "Ch 56: Robin's stirring statehood speech on a Garden of the Gods spire",
+          "source_span": "source/chapters/ch080.txt:L13-L43"
+        },
+        {
+          "scene": "Cloaked Jalaketu teleports Robin to a remote spire and confesses Hell cannot be destroyed",
+          "source_span": "source/chapters/ch080.txt:L44-L89"
+        },
+        {
+          "scene": "Robin shouts 'I will not let you do this!', Jalaketu vanishes in reverse lightning, Robin goes home to think",
+          "source_span": "source/chapters/ch080.txt:L88-L95"
+        }
+      ],
+      "characters": [
+        "Dick Cheney",
+        "Robin West",
+        "Jalaketu West (Comet King)",
+        "Father John Ellis",
+        "Nathanda West"
+      ],
+      "settings": [
+        "National Archives (Washington DC)",
+        "Garden of the Gods red rock spires (Colorado Springs, Aug 1, 1999)"
+      ],
+      "emotional_purpose": "Cynical authoritarian exhaustion in Washington followed by Robin's shattering moral refusal in Colorado.",
+      "visual_highlights": "Iconic white silken shroud draped over the Constitution; towering red sandstone spires of Garden of the Gods; reverse lightning bolt leaping upward into the sky.",
+      "page_turn": "Reverse lightning unstrikng the ground as Robin stands tear-streaked alone (ch080:L89-L90).",
+      "must_not_reveal": [
+        "Robin's plan to visit Dylan Alvarez and summon Thamiel (saved for b3-ch21)."
+      ],
+      "notes": [
+        "Plants the 'be genuinely evil, die, and go to Hell' paradox that drives the Book III finale."
+      ]
+    },
+    {
+      "id": "b3-ch18",
+      "title": "Interlude ש: Obama + Chapter 57: Now Taking On Ahania’s Form…",
+      "source_coverage": [
+        "source/chapters/ch081.txt:L1-L24",
+        "source/chapters/ch082.txt:L1-L70"
+      ],
+      "source_words": 2622,
+      "estimated_pages": {
+        "min": 8,
+        "max": 12,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Interlude ש: Lifting the Shroud, Cain-archetype rule, barak o'bama satire, and Lovecraft's Nyarlathotep sonnet",
+          "source_span": "source/chapters/ch081.txt:L4-L24"
+        },
+        {
+          "scene": "Failed error-correction and chashmal mind-reading in Sohu's study",
+          "source_span": "source/chapters/ch082.txt:L9-L36"
+        },
+        {
+          "scene": "Aaron suggests SCABMOM; Sohu vanishes for chalk; Sarah explodes in tears ('YOU CAN'T MARRY SOHU!')",
+          "source_span": "source/chapters/ch082.txt:L37-L57"
+        },
+        {
+          "scene": "Sohu draws a blazing masterwork magic circle and binds minds with Aaron as Sarah watches motionless",
+          "source_span": "source/chapters/ch082.txt:L58-L70"
+        }
+      ],
+      "characters": [
+        "Barack Obama (interlude)",
+        "Aaron Smith-Teller",
+        "Sohu West",
+        "Sarah Smith-Teller"
+      ],
+      "settings": [
+        "National Archives / 2008 Campaign (interlude)",
+        "Sohu's perimeter study in Citadel West"
+      ],
+      "emotional_purpose": "Eldritch political satire shifting into tense intellectual mystery and Sarah's boiling jealousy.",
+      "visual_highlights": "Red-sunset Lovecraftian silhouette framing Interlude ש; blazing geometric SCABMOM circle contrasting with Sarah's frozen, terrifyingly still face outside it.",
+      "page_turn": "The SCABMOM circle flaring ten times brighter than Ana's while Sarah stares motionless (ch082:L69).",
+      "must_not_reveal": [
+        "That Erica also holds the Vital Name (revealed in b3-ch19)."
+      ],
+      "notes": [
+        "Sets up the immediate continuation in b3-ch19."
+      ]
+    },
+    {
+      "id": "b3-ch19",
+      "title": "Chapter 58: …And Now The Form Of Enion + Interlude ת: Trump",
+      "source_coverage": [
+        "source/chapters/ch083.txt:L1-L111",
+        "source/chapters/ch084.txt:L1-L98"
+      ],
+      "source_words": 4672,
+      "estimated_pages": {
+        "min": 11,
+        "max": 15,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Telepathic reunion with Ana: BOOJUM news and Acher's repentance paradox",
+          "source_span": "source/chapters/ch083.txt:L9-L58"
+        },
+        {
+          "scene": "Sohu coerces furious Sarah into a connection ritual; sweat pours from Sohu's face",
+          "source_span": "source/chapters/ch083.txt:L59-L71"
+        },
+        {
+          "scene": "'There is a crack in everything' / Parfit & Cathars; Aaron realizes how to recover the Vital Name",
+          "source_span": "source/chapters/ch083.txt:L72-L111"
+        },
+        {
+          "scene": "Interlude ת: 2016 nominative determinism, $50 Narnia bet at Ithaca ('There is crack in everything'), and 'At the last, Trump' apocalyptic coda",
+          "source_span": "source/chapters/ch084.txt:L7-L95"
+        }
+      ],
+      "characters": [
+        "Aaron Smith-Teller",
+        "Sohu West",
+        "Sarah Smith-Teller",
+        "Ana Thurmond (telepathy + flashback)",
+        "Erica Lowry (flashback)",
+        "Bill Dodd",
+        "Ally Hu",
+        "Eli Foss",
+        "Zoe Farr"
+      ],
+      "settings": [
+        "Citadel West study",
+        "Ithaca editorial room (Oct 15, 2016)"
+      ],
+      "emotional_purpose": "Telepathic warmth, philosophical depth, and a eureka breakthrough followed by the final satirical interlude warning that the apocalypse is here.",
+      "visual_highlights": "Split-panel telepathy [bracketed balloons] between Citadel West and the open sea; C.S. Lewis wardrobe/lion political cartoon collage; stark final black-and-fire panel for 'four months before the apocalypse descended' (ch084:L95).",
+      "page_turn": "Aaron waking with drool on his shirt: 'I think I know how you can get the Vital Name' (ch083:L109-L111).",
+      "must_not_reveal": [
+        "How Sohu will crash BOOJUM's Broadway rehearsal (immediate payoff in b3-ch20)."
+      ],
+      "notes": [
+        "Interlude ת (Tav) closes the Hebrew-alphabet interlude sequence."
+      ]
+    },
+    {
+      "id": "b3-ch20",
+      "title": "Chapter 59: Clothe Yourself In Golden Arms",
+      "source_coverage": [
+        "source/chapters/ch085.txt:L1-L103"
+      ],
+      "source_words": 2451,
+      "estimated_pages": {
+        "min": 8,
+        "max": 11,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Take 17 chaos: harnesses, dog costume, Dylan in giant black wig with AK-47 & shrieking machine",
+          "source_span": "source/chapters/ch085.txt:L8-L35"
+        },
+        {
+          "scene": "RELICS bag and distribution of placebomantic opal amulets with Malia Ngo's blood",
+          "source_span": "source/chapters/ch085.txt:L36-L46"
+        },
+        {
+          "scene": "Take 18 interrupted by real Sohu West melting guns and illuminating invisible forms in hard light",
+          "source_span": "source/chapters/ch085.txt:L47-L87"
+        },
+        {
+          "scene": "Sohu exposes Erica & Dylan's marriage, speaks the Confounding Name, and vanishes with the Vital Name",
+          "source_span": "source/chapters/ch085.txt:L88-L103"
+        }
+      ],
+      "characters": [
+        "Dylan Alvarez",
+        "Erica Lowry",
+        "Mark McCarthy",
+        "Clark Deas",
+        "Brenda Burns",
+        "Maduegbuna",
+        "Sohu West (2017)"
+      ],
+      "settings": [
+        "Broadway theater mockup of UN Headquarters ('Unsong: The Musical')"
+      ],
+      "emotional_purpose": "Manic theatrical farce crashing headlong into terrifying divine power.",
+      "visual_highlights": "Absurd Broadway backstage comedy exploded by Sohu's alien-geometry lightning entrance; close-up on Mark pocketed/wearing the blood-opal amulet (vital visual setup for b3-ch25).",
+      "page_turn": "Lightning strike melting all five weapons as Sohu announces 'I AM SOHU WEST' (ch085:L50-L51).",
+      "must_not_reveal": [
+        "Why Malia's blood is magically potent (paid off in b3-ch24 & b3-ch25)."
+      ],
+      "notes": [
+        "Ensure the opal amulet around Mark McCarthy's neck is clearly visible so its payoff in b3-ch25 lands visually."
+      ]
+    },
+    {
+      "id": "b3-ch21",
+      "title": "Chapter 60: O Rose, Thou Art Sick + Chapter 61: Let Us Give Ourselves To Death In Ulro",
+      "source_coverage": [
+        "source/chapters/ch086.txt:L1-L64",
+        "source/chapters/ch087.txt:L1-L66"
+      ],
+      "source_words": 1900,
+      "estimated_pages": {
+        "min": 8,
+        "max": 12,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Ch 60: Frail, bald 'Lola Rivers' asks 20-year-old Dylan for Thamiel summoning rituals",
+          "source_span": "source/chapters/ch086.txt:L9-L64"
+        },
+        {
+          "scene": "Ch 61: Midnight summoning in Garden of the Gods; Thamiel breaks the circle in human-like fire-crown aspect",
+          "source_span": "source/chapters/ch087.txt:L10-L19"
+        },
+        {
+          "scene": "Robin offers her soul; Thamiel claws her mind and demands her body",
+          "source_span": "source/chapters/ch087.txt:L20-L54"
+        },
+        {
+          "scene": "Thamiel melts into screaming two-headed true form; garden wilts and blackens; silent dawn aftermath",
+          "source_span": "source/chapters/ch087.txt:L55-L66"
+        }
+      ],
+      "characters": [
+        "Robin West (disguised as 'Lola Rivers')",
+        "Young Dylan Alvarez (age 20)",
+        "Thamiel"
+      ],
+      "settings": [
+        "Dylan's Magdalena, NM occult room (Sept 3, 1999)",
+        "Garden of the Gods at midnight (Sept 20, 1999)"
+      ],
+      "emotional_purpose": "Tragic dread escalating into Book III's darkest horror sequence—Robin's harrowing self-sacrifice.",
+      "visual_highlights": "Stark contrast between warm NM shop and pitch-black midnight sandstone spires; Thamiel's peripheral-vision face melting into two-headed horror as trees wilt and stars flee.",
+      "page_turn": "Thamiel melting into his true screaming two-headed form as the garden dies (ch087:L55-L60).",
+      "must_not_reveal": [
+        "That Malia Ngo is conceived here (saved for b3-ch24 / ch091).",
+        "Robin's full explanation of 'cutting through the paradox' (saved for b3-ch26 / ch094)."
+      ],
+      "notes": [
+        "MATURE CONTENT PROTOCOL: Strictly non-explicit. Cut from the wilting landscape/fleeing stars directly to the distant silent dawn wide shot (ch087:L66)."
+      ]
+    },
+    {
+      "id": "b3-ch22",
+      "title": "Chapter 62: That The Wide World Might Fly From Its Hinges",
+      "source_coverage": [
+        "source/chapters/ch088.txt:L1-L92"
+      ],
+      "source_words": 2269,
+      "estimated_pages": {
+        "min": 8,
+        "max": 12,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "THARMAS graffiti, immaculately dressed Vihaan, and Sohu speaking the Vital Name",
+          "source_span": "source/chapters/ch088.txt:L8-L21"
+        },
+        {
+          "scene": "Vihaan throws Caelius clear and detonates a suicide bomb; 'butler' kabbalah interlude",
+          "source_span": "source/chapters/ch088.txt:L22-L34"
+        },
+        {
+          "scene": "Smoldering aftermath: seven towers ruined, Caelius horribly burned yet repairing radar",
+          "source_span": "source/chapters/ch088.txt:L35-L56"
+        },
+        {
+          "scene": "Alarms blare: Other King's Wrathful Name missile leaves Las Vegas—not aimed at Colorado Springs",
+          "source_span": "source/chapters/ch088.txt:L57-L92"
+        }
+      ],
+      "characters": [
+        "Aaron Smith-Teller",
+        "Sohu West",
+        "Caelius West",
+        "Nathanda West",
+        "Jinxiang West",
+        "Uncle Vihaan",
+        "Sarah Smith-Teller",
+        "General Bromis"
+      ],
+      "settings": [
+        "Citadel West NORAD Command Center"
+      ],
+      "emotional_purpose": "Triumphant activation shattered by sudden intimate betrayal, gore, and a ticking nuclear-kabbalistic cliffhanger.",
+      "visual_highlights": "Four gong-flashes as THARMAS prints Names interrupted by a blinding white double-panel blast; Caelius typing with a bone-charred hand; flashing red dot creeping east on the giant map.",
+      "page_turn": "'It's not aimed at Colorado Springs' (ch088:L92).",
+      "must_not_reveal": [
+        "The missile's true target (immediate gut-punch payoff in b3-ch23)."
+      ],
+      "notes": [
+        "Keep Vihaan's remains obscured by smoke/debris while preserving the gravity of Caelius's burns."
+      ]
+    },
+    {
+      "id": "b3-ch23",
+      "title": "Chapter 63: My Wrath Burns To The Top Of Heaven",
+      "source_coverage": [
+        "source/chapters/ch089.txt:L1-L26"
+      ],
+      "source_words": 535,
+      "estimated_pages": {
+        "min": 4,
+        "max": 6,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Uriel's gentle hemisphere check: Cuban goat, NJ red wheelbarrow, cowboy-hat Gadiriel",
+          "source_span": "source/chapters/ch089.txt:L12-L17"
+        },
+        {
+          "scene": "Uriel rebalances Gevurah/Yesod and joyfully catches the incoming missile ('I HOPE IT IS FROM A FRIEND')",
+          "source_span": "source/chapters/ch089.txt:L18-L22"
+        },
+        {
+          "scene": "Close-up on the tiny word 'Sorry.'—and blinding disintegration of archangel, storm, and world-machinery",
+          "source_span": "source/chapters/ch089.txt:L23-L26"
+        }
+      ],
+      "characters": [
+        "Archangel Uriel",
+        "Angel Gadiriel (cameo)"
+      ],
+      "settings": [
+        "Eye of Uriel's Gulf of Mexico hurricane",
+        "Cuba / New Jersey / Los Angeles vignettes"
+      ],
+      "emotional_purpose": "Brief, serene, heartbreaking miniature ending in the death of physics and innocence.",
+      "visual_highlights": "Quiet, luminous blue-sky eye of the hurricane with sparkling celestial gears; tight macro panel of Uriel's giant finger beside the tiny etched word 'Sorry.'; wordless full-page white-out disintegration.",
+      "page_turn": "Turn from 'Sorry.' (ch089:L24-L25) to a silent full-page blinding fire/white-out.",
+      "must_not_reveal": [
+        "Who wrote 'Sorry.' (leaves the Other King/Acher connection resonant)."
+      ],
+      "notes": [
+        "Keep standalone at 4-6 pages so the emotional devastation breathes before the New York apocalypse."
+      ]
+    },
+    {
+      "id": "b3-ch24",
+      "title": "Chapters 64-65: Another Better World Shall Be / The Fruit Of My Mysterious Tree",
+      "source_coverage": [
+        "source/chapters/ch090.txt:L1-L66",
+        "source/chapters/ch091.txt:L1-L68"
+      ],
+      "source_words": 3175,
+      "estimated_pages": {
+        "min": 12,
+        "max": 16,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Guards killed outside UN; blackout strikes mid-corridor; radio announces Uriel's death; Luminous fireball",
+          "source_span": "source/chapters/ch090.txt:L8-L53"
+        },
+        {
+          "scene": "Malia Ngo waiting in red pantsuit & pearls; kills Maduegbuna and summons sword of dark fire",
+          "source_span": "source/chapters/ch090.txt:L54-L66"
+        },
+        {
+          "scene": "Name battle: Brenda incinerated, Mark blasted out window; Dylan's 'This is fine' San Diego confession",
+          "source_span": "source/chapters/ch091.txt:L8-L44"
+        },
+        {
+          "scene": "Malia reveals she is Robin West & Thamiel's daughter; kills Clark & decapitates Dylan; Erica impales Malia with molten nameplate",
+          "source_span": "source/chapters/ch091.txt:L45-L65"
+        }
+      ],
+      "characters": [
+        "Malia Ngo",
+        "Dylan Alvarez",
+        "Erica Lowry",
+        "Mark McCarthy",
+        "Clark Deas",
+        "Brenda Burns",
+        "Maduegbuna",
+        "Guards Stefan & Ben"
+      ],
+      "settings": [
+        "UN Headquarters exterior and blacked-out corridors",
+        "Malia Ngo's burning UNSONG office overlooking NYC"
+      ],
+      "emotional_purpose": "Relentless kinetic thriller collapsing into apocalyptic spectacle, devastating backstory reveals, and mutual fiery destruction.",
+      "visual_highlights": "Pitch-black corridor lit only by Mark's crackling fireball; direct callback to the Book III cover splash of Malia at her desk before burning skyscrapers; Dylan sitting in flames with coffee mug ('This is fine'); fire framing Erica's face as she drives the glowing nameplate home.",
+      "page_turn": "Malia's parentage reveal (ch091:L45); Erica lunging out of the fire with the molten nameplate (ch091:L65).",
+      "must_not_reveal": [
+        "That Mark survived his fall onto James (paid off in b3-ch25)."
+      ],
+      "notes": [
+        "Combine ch090 and ch091 into one continuous uninterrupted action-climax chapter. Content note: stylized fire/silhouette for Brenda, Clark's glass-shatter, and Dylan's decapitation."
+      ]
+    },
+    {
+      "id": "b3-ch25",
+      "title": "Chapters 66-67: In The Forests Of The Night / The Night Of Enitharmon’s Joy",
+      "source_coverage": [
+        "source/chapters/ch092.txt:L1-L73",
+        "source/chapters/ch093.txt:L1-L164"
+      ],
+      "source_words": 5923,
+      "estimated_pages": {
+        "min": 15,
+        "max": 20,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Docking past Sea-Parting Name water-walls and Statue of Liberty; blackout & Amoxiel's breakdown",
+          "source_span": "source/chapters/ch092.txt:L12-L37"
+        },
+        {
+          "scene": "Simeon departs; Ana refuses bunker ('Universal salvation or bust'); battered Mark McCarthy boards",
+          "source_span": "source/chapters/ch092.txt:L38-L73"
+        },
+        {
+          "scene": "Off Fire Island: six sephirotic sails open; Erin Hope sings Eli, Eli with emerald sparks",
+          "source_span": "source/chapters/ch093.txt:L10-L42"
+        },
+        {
+          "scene": "Ana receives Erica's dying memory, takes Mark's blood-opal amulet, and opens the Escher-like black sail",
+          "source_span": "source/chapters/ch093.txt:L43-L62"
+        },
+        {
+          "scene": "Psychedelic sea outside the world; target revealed as gigantic Leviathan; light-harpoon strike ('NaN percent')",
+          "source_span": "source/chapters/ch093.txt:L63-L136"
+        },
+        {
+          "scene": "Ithaca Job/Sea World flashback; Ana's epiphany; Ana knocks on the Captain's door",
+          "source_span": "source/chapters/ch093.txt:L137-L164"
+        }
+      ],
+      "characters": [
+        "Ana Thurmond",
+        "The Captain (Comet King)",
+        "Amoxiel",
+        "Simeon Azore",
+        "James",
+        "Tomas",
+        "Father O'Connor",
+        "Mark McCarthy",
+        "Erin Hope",
+        "Leviathan"
+      ],
+      "settings": [
+        "Alternate-history New York Harbor (Sea-Parting corridors)",
+        "Not A Metaphor off Fire Island",
+        "Psychedelic sea outside the world",
+        "Ithaca dinner table (flashback)"
+      ],
+      "emotional_purpose": "Apocalyptic dread in burning New York soaring into psychedelic mythic awe, silent grief, and rebellious determination.",
+      "visual_highlights": "Cars driving between towering parted harbor walls; double-page psychedelic spread of all seven glowing sails and sun+moon in a single sky; Leviathan's massive golden-finned scaled back breaching; meteor-harpoon trailing a silver thread.",
+      "page_turn": "The seventh black sail opening into 'silence in heaven' (ch093:L62); binoculars revealing the golden-finned Leviathan (ch093:L84); close on Ana's knuckles rapping the Captain's door (ch093:L164).",
+      "must_not_reveal": [
+        "The Captain's face without sunglasses (saved for Book IV)."
+      ],
+      "notes": [
+        "Visual payoff of Book III's entire New York & nautical convergence."
+      ]
+    },
+    {
+      "id": "b3-ch26",
+      "title": "Chapter 68: …Puts All Heaven In A Rage",
+      "source_coverage": [
+        "source/chapters/ch094.txt:L1-L63"
+      ],
+      "source_words": 1111,
+      "estimated_pages": {
+        "min": 6,
+        "max": 9,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Bittersweet winter solstice parade; Jalaketu senses Robin's terror and flies her home as lightning",
+          "source_span": "source/chapters/ch094.txt:L12-L21"
+        },
+        {
+          "scene": "Robin confesses selling her soul so Jalaketu can 'cut through the paradox'",
+          "source_span": "source/chapters/ch094.txt:L22-L40"
+        },
+        {
+          "scene": "Comet King's celestial rage ('THIS! IS! NOT! HOW! IT! ENDS!'), calming into snow-white hair",
+          "source_span": "source/chapters/ch094.txt:L41-L46"
+        },
+        {
+          "scene": "Final hour and forty minutes; sunset arrival of Thamiel; 'I will recarve God without that facet'; Thamiel takes Robin",
+          "source_span": "source/chapters/ch094.txt:L47-L61"
+        }
+      ],
+      "characters": [
+        "Jalaketu West (Comet King)",
+        "Robin West",
+        "Thamiel"
+      ],
+      "settings": [
+        "Colorado Springs victory parade (Dec 21, 1999)",
+        "Citadel West bunker bedroom"
+      ],
+      "emotional_purpose": "Operatic grief, terrifying celestial wrath, and the transcendent vow that launches Book IV.",
+      "visual_highlights": "Jalaketu's hair blazing into a comet tail as room light drains to stark grey; snow-white hair settling in the quiet embrace; Thamiel's grin vanishing in Jalaketu's grip; final silent panel of an empty bedroom.",
+      "page_turn": "'I will recarve God without that facet' (ch094:L59), turning to Thamiel quietly touching Robin and vanishing (ch094:L60-L61).",
+      "must_not_reveal": [
+        "Book IV's resolution of the Comet King's quest."
+      ],
+      "notes": [
+        "Closes Book III on its emotional apex, echoing all 1999 flashbacks into one unified tragedy."
+      ]
+    }
+  ]
+}

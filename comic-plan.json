@@ -1,0 +1,1547 @@
+{
+  "title": "Unsong",
+  "book": "Book I: Genesis",
+  "status": "draft_for_review",
+  "source_manifest": "source/manifest.json",
+  "page_count_policy": "story_first_variable",
+  "reading_direction": "left-to-right",
+  "numbering_note": "Comic chapter ids (ch001-ch018) are not source file numbers. Spans always give the full source path.",
+  "totals": {
+    "chapters": 18,
+    "source_words": 61453,
+    "estimated_pages_min": 167,
+    "estimated_pages_max": 238
+  },
+  "open_questions": [
+    {
+      "question": "Does `target_pages: 200` mean Book I?",
+      "detail": "I assumed so, and the estimate (167-238) centres on it. If it means the whole novel, this plan is far too long."
+    },
+    {
+      "question": "Is 6 pages right for ch001?",
+      "detail": "Its current plan packs 3,630 source words into 6 pages, about 605 per page. The rest of this plan averages about 297. I'd suggest 8-10 so that the opening doesn't read faster than everything after it."
+    },
+    {
+      "question": "Is splitting Chapter 5 in two all right?",
+      "detail": "It has 11,148 words, more than twice any other chapter, and breaks cleanly between its sections II and III."
+    },
+    {
+      "question": "How should the interlude essays be told?",
+      "detail": "I suggest one or two illustrated pages each: Aaron's two articles as spreads from the Stevensite Standard, the others as diagrams or portraits."
+    },
+    {
+      "question": "Which staff does Mark McCarthy carry?",
+      "detail": "The source gives mesquite twice, then cottonwood once (ch009 notes). I suggest mesquite."
+    }
+  ],
+  "book_level_must_not_reveal": [
+    {
+      "hide": "Sarah is awake, loves Aaron, and garbled the Vital Name.",
+      "basis": "source/chapters/ch059.txt:L13"
+    },
+    {
+      "hide": "Malia Ngo is the daughter of Thamiel and Robin West.",
+      "basis": "source/chapters/ch091.txt:L45"
+    },
+    {
+      "hide": "The Comet King faked his death and became the Other King.",
+      "basis": "source/chapters/ch099.txt:L96"
+    },
+    {
+      "hide": "The Right Hand of God in San Francisco is Neil Armstrong.",
+      "basis": "source/chapters/ch035.txt:L50"
+    }
+  ],
+  "setups_and_payoffs": [
+    {
+      "setup": "ch002: the Vanishing Name's complementary-situation rule",
+      "payoff": "ch015: Aaron escapes with it"
+    },
+    {
+      "setup": "ch005: klipot. ch008: the mnemonic system",
+      "payoff": "ch015: the dream that spells a Name"
+    },
+    {
+      "setup": "ch004: Ana takes a copy of the Vital Name",
+      "payoff": "ch008: her copy fails too"
+    },
+    {
+      "setup": "ch007: Aaron speaks the Moon-Finding Name",
+      "payoff": "ch011: UNSONG arrives"
+    },
+    {
+      "setup": "ch010: impossible homework",
+      "payoff": "ch014: 'DID YOU COMPLETE THAT ONE?'"
+    },
+    {
+      "setup": "ch014: 'Please don't let me die'",
+      "payoff": "ch017: Uriel makes Sohu immortal"
+    },
+    {
+      "setup": "ch001: Apollo 8 cracks the sphere",
+      "payoff": "ch018: Apollo 11 lands on it"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch001",
+      "title": "Prologue + Chapter 1: Dark Satanic Mills",
+      "source_coverage": [
+        "source/chapters/ch002.txt:L1-L33",
+        "source/chapters/ch003.txt:L1-L3",
+        "source/chapters/ch004.txt:L1-L95"
+      ],
+      "source_words": 3630,
+      "estimated_pages": {
+        "min": 6,
+        "max": 10,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "1968 omens intercut with the Apollo 8 Genesis broadcast",
+          "source_span": "source/chapters/ch002.txt:L5-L22"
+        },
+        {
+          "scene": "Apollo 8 hits the crystal sphere",
+          "source_span": "source/chapters/ch002.txt:L24-L33"
+        },
+        {
+          "scene": "Aaron chants Name candidates in a gray cubicle",
+          "source_span": "source/chapters/ch004.txt:L8-L35"
+        },
+        {
+          "scene": "An UNSONG officer fines him $70",
+          "source_span": "source/chapters/ch004.txt:L36-L44"
+        },
+        {
+          "scene": "Missed break, failed telepathy, last hour",
+          "source_span": "source/chapters/ch004.txt:L45-L55"
+        },
+        {
+          "scene": "The 52-letter candidate and six 'Meh's",
+          "source_span": "source/chapters/ch004.txt:L56-L61"
+        },
+        {
+          "scene": "The vision of Eden and the 58-letter Name",
+          "source_span": "source/chapters/ch004.txt:L62-L74"
+        },
+        {
+          "scene": "Telepathy with Ana, the bet, and 'Palo Alto!'",
+          "source_span": "source/chapters/ch004.txt:L75-L95"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Scroll wheel and the ban on speaking Names aloud",
+          "source_span": "source/chapters/ch004.txt:L40-L42"
+        },
+        {
+          "why": "The Name has 58 letters and ends in six MEHs",
+          "source_span": "source/chapters/ch004.txt:L71-L74"
+        },
+        {
+          "why": "The one-month emperor bet, with a kiss as the stake",
+          "source_span": "source/chapters/ch004.txt:L81-L87"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "char-002 Ana (telepathy only)",
+        "char-003 UNSONG officer",
+        "Apollo 8 crew (voices)"
+      ],
+      "settings": [
+        "set-001 Apollo 8 / crystal sphere",
+        "set-002 Countenance",
+        "set-003 interview office",
+        "set-004 CalTrain"
+      ],
+      "emotional_purpose": "Awe and dark comedy, then sympathy for Aaron, then the thrill of stolen power.",
+      "must_not_reveal": [
+        {
+          "hide": "The 'eight year old girl' who saw Adam Kadmon is Sohu.",
+          "basis": "source/chapters/ch071.txt:L13"
+        },
+        {
+          "hide": "Ana's face. Her first in-person scene is in ch002.",
+          "basis": "source/chapters/ch006.txt:L18"
+        }
+      ],
+      "page_turn": "The sixth 'Meh' ends a right-hand page; the light breaks on the turn. Close on Daniel 4:10.",
+      "notes": [
+        "A 6-page story plan, script and storyboard already exist and are owned by agy.",
+        "Aaron wears glasses here."
+      ]
+    },
+    {
+      "id": "ch002",
+      "title": "Interlude א + Chapter 2: Arise To Spiritual Strife",
+      "source_coverage": [
+        "source/chapters/ch005.txt:L1-L55",
+        "source/chapters/ch006.txt:L1-L107"
+      ],
+      "source_words": 4557,
+      "estimated_pages": {
+        "min": 10,
+        "max": 15,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Nixon and the repeating Friday",
+          "source_span": "source/chapters/ch005.txt:L6-L24"
+        },
+        {
+          "scene": "The unconnected red phone rings",
+          "source_span": "source/chapters/ch005.txt:L25-L50"
+        },
+        {
+          "scene": "Nixon plays Bach",
+          "source_span": "source/chapters/ch005.txt:L51-L55"
+        },
+        {
+          "scene": "The secret church under Ithaca; Ana in person",
+          "source_span": "source/chapters/ch006.txt:L8-L18"
+        },
+        {
+          "scene": "Erica's Lowell reading and the Denver sermon",
+          "source_span": "source/chapters/ch006.txt:L19-L49"
+        },
+        {
+          "scene": "Aaron's security talk against his inner monologue",
+          "source_span": "source/chapters/ch006.txt:L50-L62"
+        },
+        {
+          "scene": "The Vanishing Name lesson",
+          "source_span": "source/chapters/ch006.txt:L72-L85"
+        },
+        {
+          "scene": "Choir practice in Pig Latin",
+          "source_span": "source/chapters/ch006.txt:L86-L107"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Uriel is keeping broken machinery running",
+          "source_span": "source/chapters/ch005.txt:L47"
+        },
+        {
+          "why": "What UNSONG is and why the Unitarians resist it",
+          "source_span": "source/chapters/ch006.txt:L63-L70"
+        },
+        {
+          "why": "Sentinel tattoos let UNSONG hear Names",
+          "source_span": "source/chapters/ch006.txt:L54"
+        },
+        {
+          "why": "The Vanishing Name sends you to a complementary situation (pays off in ch015)",
+          "source_span": "source/chapters/ch006.txt:L76-L82"
+        }
+      ],
+      "characters": [
+        "Richard Nixon",
+        "Head of the Weather Bureau",
+        "Uriel (voice)",
+        "char-001 Aaron",
+        "char-002 Ana",
+        "char-004 Erica",
+        "char-005 Pirindiel",
+        "Bill Dodd",
+        "Karen Happick",
+        "congregation"
+      ],
+      "settings": [
+        "Oval Office",
+        "White House East Room",
+        "set-005 Ithaca basement"
+      ],
+      "emotional_purpose": "Absurdist comedy, then belonging and unease: these people could be next.",
+      "must_not_reveal": [
+        {
+          "hide": "What Ngo looks like. She is only a name here.",
+          "basis": "source/chapters/ch023.txt:L39-L53"
+        },
+        {
+          "hide": "The Pig Latin punchline, until the last page.",
+          "basis": "source/chapters/ch006.txt:L107"
+        }
+      ],
+      "page_turn": "Phone rings on a right-hand page; Uriel's capitals fill the turn. End on 'Pig Latin'.",
+      "notes": [
+        "Two visual registers for the security talk: spoken balloons and imagined captions side by side."
+      ]
+    },
+    {
+      "id": "ch003",
+      "title": "Interlude ב + Chapter 3: On A Cloud I Saw A Child",
+      "source_coverage": [
+        "source/chapters/ch007.txt:L1-L93",
+        "source/chapters/ch008.txt:L1-L98"
+      ],
+      "source_words": 3753,
+      "estimated_pages": {
+        "min": 9,
+        "max": 13,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Aaron's essay as a Stevensite Standard spread",
+          "source_span": "source/chapters/ch007.txt:L7-L62"
+        },
+        {
+          "scene": "Uriel alone with the letters",
+          "source_span": "source/chapters/ch008.txt:L5-L9"
+        },
+        {
+          "scene": "The kayak arrives at 200 mph",
+          "source_span": "source/chapters/ch008.txt:L10-L19"
+        },
+        {
+          "scene": "Sohu grabs a letter and reverses every river",
+          "source_span": "source/chapters/ch008.txt:L20-L35"
+        },
+        {
+          "scene": "Ear wiggling and the Bible quiz",
+          "source_span": "source/chapters/ch008.txt:L42-L74"
+        },
+        {
+          "scene": "Uriel weighs dropping her: 4.9 seconds",
+          "source_span": "source/chapters/ch008.txt:L77-L88"
+        },
+        {
+          "scene": "He takes her on; the Book of Jezuboad",
+          "source_span": "source/chapters/ch008.txt:L89-L98"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Kabbalah in one image: everything repeats one shape",
+          "source_span": "source/chapters/ch007.txt:L40-L41"
+        },
+        {
+          "why": "Sohu can touch letters no human should reach",
+          "source_span": "source/chapters/ch008.txt:L27-L36"
+        },
+        {
+          "why": "The world is decaying",
+          "source_span": "source/chapters/ch008.txt:L93"
+        }
+      ],
+      "characters": [
+        "Uriel",
+        "Sohu"
+      ],
+      "settings": [
+        "Uriel's hurricane (September 29, 1990)"
+      ],
+      "emotional_purpose": "Wonder and warmth: a lonely, dangerous being gains a pupil.",
+      "must_not_reveal": [
+        {
+          "hide": "Sohu's father is the Comet King. Hint only, as the source does; don't name or show him.",
+          "basis": "source/chapters/ch025.txt:L7"
+        }
+      ],
+      "page_turn": "Uriel musing on a possibly metaphorical kayak; turn; the kayak.",
+      "notes": [
+        "Keep the essay to one or two pages. Cut the footnotes (ch007.txt:L63-L93).",
+        "Scale is the main joke and threat: 500-foot angel, eight-year-old."
+      ]
+    },
+    {
+      "id": "ch004",
+      "title": "Chapter 4: Tools Were Made And Born Were Hands",
+      "source_coverage": [
+        "source/chapters/ch009.txt:L1-L64"
+      ],
+      "source_words": 1303,
+      "estimated_pages": {
+        "min": 5,
+        "max": 8,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Aaron tells Ana what he found",
+          "source_span": "source/chapters/ch009.txt:L8-L16"
+        },
+        {
+          "scene": "Why computers can't speak Names",
+          "source_span": "source/chapters/ch009.txt:L17-L34"
+        },
+        {
+          "scene": "Don't tell Erica; Ana takes the Name from his mind",
+          "source_span": "source/chapters/ch009.txt:L35-L43"
+        },
+        {
+          "scene": "Sarah and Captain Smith",
+          "source_span": "source/chapters/ch009.txt:L44-L52"
+        },
+        {
+          "scene": "Aaron speaks the Vital Name over the laptop",
+          "source_span": "source/chapters/ch009.txt:L53-L64"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Speaking computer + soul = unlimited Names",
+          "source_span": "source/chapters/ch009.txt:L18-L31"
+        },
+        {
+          "why": "Ana now holds the Name too (matters in ch008)",
+          "source_span": "source/chapters/ch009.txt:L43"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "char-002 Ana",
+        "char-004 Erica (voice)"
+      ],
+      "settings": [
+        "Ana's bedroom, Ithaca (May 10, 2017)"
+      ],
+      "emotional_purpose": "Conspiratorial excitement with a small cold note under it.",
+      "must_not_reveal": [
+        {
+          "hide": "Sarah wakes up and is a person. Show nothing beyond the apple's 'baleful' glow.",
+          "basis": "source/chapters/ch059.txt:L9"
+        }
+      ],
+      "page_turn": "Aaron's last MEH closes the final page with no visible result.",
+      "notes": [
+        "Turn the desktop wallpaper of a real actress away from the reader, or show only a sliver.",
+        "Ana's carpet has Hebrew letters burned into it by then (ch010.txt:L403)."
+      ]
+    },
+    {
+      "id": "ch005",
+      "title": "Chapter 5, part 1: Never Seek To Tell Thy Love (I-II)",
+      "source_coverage": [
+        "source/chapters/ch010.txt:L1-L161"
+      ],
+      "source_words": 4216,
+      "estimated_pages": {
+        "min": 12,
+        "max": 16,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "CASH OR GOD: Aaron meets the girl on the ladder",
+          "source_span": "source/chapters/ch010.txt:L7-L30"
+        },
+        {
+          "scene": "Six months of searching; the whale trap in the bar",
+          "source_span": "source/chapters/ch010.txt:L31-L52"
+        },
+        {
+          "scene": "The morning after: whale puns",
+          "source_span": "source/chapters/ch010.txt:L53-L74"
+        },
+        {
+          "scene": "Breakfast at Ithaca and The Spiel",
+          "source_span": "source/chapters/ch010.txt:L75-L137"
+        },
+        {
+          "scene": "Why Aaron was expelled from Stanford",
+          "source_span": "source/chapters/ch010.txt:L138-L146"
+        },
+        {
+          "scene": "A cheap room",
+          "source_span": "source/chapters/ch010.txt:L147-L161"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Aaron and Ana match verse for verse",
+          "source_span": "source/chapters/ch010.txt:L16-L25"
+        },
+        {
+          "why": "The case against the theonomic corporations",
+          "source_span": "source/chapters/ch010.txt:L125-L137"
+        },
+        {
+          "why": "Klipot, explained (pays off in ch015)",
+          "source_span": "source/chapters/ch010.txt:L140-L141"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "char-002 Ana",
+        "char-004 Erica",
+        "David",
+        "Brian Young"
+      ],
+      "settings": [
+        "Cash For Gold",
+        "Bar",
+        "Ithaca dining room"
+      ],
+      "emotional_purpose": "Romantic comedy: loneliness ends when someone gets the joke.",
+      "must_not_reveal": [
+        {
+          "hide": "How the telepathy began. Hold it for the end of ch006.",
+          "basis": "source/chapters/ch010.txt:L421-L437"
+        }
+      ],
+      "page_turn": "The sign reading CASH OR GOD as a full reveal. End on 'beautiful and witty and rich'.",
+      "notes": [
+        "Flashback: use a distinct palette or border.",
+        "Teen rating: play the morning after for whale puns with a blanket, and cut the sexual aside at ch010.txt:L124."
+      ]
+    },
+    {
+      "id": "ch006",
+      "title": "Chapter 5, part 2: Never Seek To Tell Thy Love (III-V)",
+      "source_coverage": [
+        "source/chapters/ch010.txt:L162-L437"
+      ],
+      "source_words": 6932,
+      "estimated_pages": {
+        "min": 16,
+        "max": 22,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Ana and theodicy",
+          "source_span": "source/chapters/ch010.txt:L163-L168"
+        },
+        {
+          "scene": "The dinner guests; Pirindiel's dead flowers",
+          "source_span": "source/chapters/ch010.txt:L171-L193"
+        },
+        {
+          "scene": "The Book of Job debate",
+          "source_span": "source/chapters/ch010.txt:L194-L242"
+        },
+        {
+          "scene": "The anthem of Hell: 'Unsong'",
+          "source_span": "source/chapters/ch010.txt:L243-L250"
+        },
+        {
+          "scene": "Dessert, blasphemy and a sword of fire",
+          "source_span": "source/chapters/ch010.txt:L251-L300"
+        },
+        {
+          "scene": "Aaron asks Ana out; the habanero",
+          "source_span": "source/chapters/ch010.txt:L302-L338"
+        },
+        {
+          "scene": "SCABMOM tested on Erica",
+          "source_span": "source/chapters/ch010.txt:L340-L411"
+        },
+        {
+          "scene": "Aaron and Ana marry; the first telepathic pun",
+          "source_span": "source/chapters/ch010.txt:L413-L437"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "The title drop",
+          "source_span": "source/chapters/ch010.txt:L245-L250"
+        },
+        {
+          "why": "Ana's question: why does God allow evil?",
+          "source_span": "source/chapters/ch010.txt:L231-L252"
+        },
+        {
+          "why": "Ana is asexual and says plainly what she wants",
+          "source_span": "source/chapters/ch010.txt:L313-L335"
+        },
+        {
+          "why": "The ritual and its Name",
+          "source_span": "source/chapters/ch010.txt:L421-L432"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "char-002 Ana",
+        "char-004 Erica",
+        "char-005 Pirindiel",
+        "Bill Dodd",
+        "Eli Foss",
+        "Ally Hu",
+        "Zoe Farr"
+      ],
+      "settings": [
+        "Ithaca dining room",
+        "Ithaca common room",
+        "Ana's bedroom",
+        "Outside Ithaca"
+      ],
+      "emotional_purpose": "The book's moral question inside a farce, then tenderness without romance's usual ending.",
+      "must_not_reveal": [
+        {
+          "hide": "Thamiel's appearance. Show the summit video as band and hall only.",
+          "basis": "source/chapters/ch022.txt:L89-L92"
+        }
+      ],
+      "page_turn": "'Think something at me.' Turn. [Ruth and Bowhead]",
+      "notes": [
+        "Longest source unit. The Job debate needs firm compression: one clear position per guest.",
+        "Take Ana's refusal at face value; don't draw it as coyness."
+      ]
+    },
+    {
+      "id": "ch007",
+      "title": "Interlude ג + Chapter 6: Till We Have Built Jerusalem",
+      "source_coverage": [
+        "source/chapters/ch011.txt:L1-L39",
+        "source/chapters/ch012.txt:L1-L119"
+      ],
+      "source_words": 4681,
+      "estimated_pages": {
+        "min": 10,
+        "max": 14,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Cantor and singer: two portraits",
+          "source_span": "source/chapters/ch011.txt:L4-L24"
+        },
+        {
+          "scene": "'Hell must be destroyed'",
+          "source_span": "source/chapters/ch011.txt:L25-L39"
+        },
+        {
+          "scene": "Waiting for the gong",
+          "source_span": "source/chapters/ch012.txt:L8-L17"
+        },
+        {
+          "scene": "The Moon-Finding Name",
+          "source_span": "source/chapters/ch012.txt:L18-L31"
+        },
+        {
+          "scene": "The Name that fixes Aaron's eyes",
+          "source_span": "source/chapters/ch012.txt:L32-L45"
+        },
+        {
+          "scene": "'My dream is to become the new Comet King'",
+          "source_span": "source/chapters/ch012.txt:L46-L53"
+        },
+        {
+          "scene": "The Teller inheritance",
+          "source_span": "source/chapters/ch012.txt:L54-L79"
+        },
+        {
+          "scene": "Monstrous or arrogant?",
+          "source_span": "source/chapters/ch012.txt:L81-L107"
+        },
+        {
+          "scene": "Aaron leaves for Bill's house",
+          "source_span": "source/chapters/ch012.txt:L108-L119"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Aaron speaks the Moon-Finding Name aloud (causes the raid)",
+          "source_span": "source/chapters/ch012.txt:L19-L25"
+        },
+        {
+          "why": "Aaron takes off his glasses for good",
+          "source_span": "source/chapters/ch012.txt:L34"
+        },
+        {
+          "why": "What each of them wants",
+          "source_span": "source/chapters/ch012.txt:L89-L99"
+        }
+      ],
+      "characters": [
+        "Georg Cantor",
+        "Peter Singer",
+        "char-001 Aaron",
+        "char-002 Ana",
+        "Adrian Teller",
+        "Aaron's mother"
+      ],
+      "settings": [
+        "Ana's bedroom, Ithaca (early May 11, 2017)",
+        "Burger King, Berkeley"
+      ],
+      "emotional_purpose": "Triumph shading into doubt about what Aaron is for.",
+      "must_not_reveal": [
+        {
+          "hide": "The Moon-Finding Name leads UNSONG to them.",
+          "basis": "source/chapters/ch016.txt:L17"
+        },
+        {
+          "hide": "What became of the Comet King.",
+          "basis": "source/chapters/ch099.txt:L96"
+        }
+      ],
+      "page_turn": "The gong sounds at the foot of a right-hand page.",
+      "notes": [
+        "Aaron's glasses come off here and stay off."
+      ]
+    },
+    {
+      "id": "ch008",
+      "title": "Chapter 7: The Perishing Vegetable Memory",
+      "source_coverage": [
+        "source/chapters/ch013.txt:L1-L106"
+      ],
+      "source_words": 3411,
+      "estimated_pages": {
+        "min": 8,
+        "max": 12,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Walking under the cracked sky: Fermi and the false stars",
+          "source_span": "source/chapters/ch013.txt:L8-L27"
+        },
+        {
+          "scene": "Bluffing Bill Dodd in beginner's Aramaic",
+          "source_span": "source/chapters/ch013.txt:L28-L54"
+        },
+        {
+          "scene": "The Vital Name does nothing",
+          "source_span": "source/chapters/ch013.txt:L55-L65"
+        },
+        {
+          "scene": "How Aaron memorizes Names",
+          "source_span": "source/chapters/ch013.txt:L66-L82"
+        },
+        {
+          "scene": "Ana's copy fails too",
+          "source_span": "source/chapters/ch013.txt:L83-L94"
+        },
+        {
+          "scene": "Off to Stanford for error-correction books",
+          "source_span": "source/chapters/ch013.txt:L95-L106"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Breaking the machine let the Devil back in",
+          "source_span": "source/chapters/ch013.txt:L20"
+        },
+        {
+          "why": "The mnemonic system (pays off in ch015)",
+          "source_span": "source/chapters/ch013.txt:L66-L78"
+        },
+        {
+          "why": "Both copies of the Name are broken",
+          "source_span": "source/chapters/ch013.txt:L82-L85"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "char-002 Ana",
+        "Bill Dodd"
+      ],
+      "settings": [
+        "San Jose streets before dawn",
+        "Bill's apartment",
+        "Ana's bedroom"
+      ],
+      "emotional_purpose": "Elegy, then farce, then the floor dropping away.",
+      "must_not_reveal": [
+        {
+          "hide": "Sarah garbled the Name in both their memories.",
+          "basis": "source/chapters/ch059.txt:L13"
+        }
+      ],
+      "page_turn": "MEH-MEH-MEH; turn; 'Nothing happened.'",
+      "notes": [
+        "Fair play: Sarah sits open and running in the room, with no emphasis.",
+        "Draw the mnemonic as an actual absurd scene so ch015 can echo it."
+      ]
+    },
+    {
+      "id": "ch009",
+      "title": "Chapter 8: Laughing To Scorn Thy Laws And Terrors",
+      "source_coverage": [
+        "source/chapters/ch014.txt:L1-L186"
+      ],
+      "source_words": 4720,
+      "estimated_pages": {
+        "min": 14,
+        "max": 18,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Agloe, the town that a map invented",
+          "source_span": "source/chapters/ch014.txt:L7-L22"
+        },
+        {
+          "scene": "The archmages gather: a trap door under Wyoming",
+          "source_span": "source/chapters/ch014.txt:L23-L37"
+        },
+        {
+          "scene": "The pendulum ritual",
+          "source_span": "source/chapters/ch014.txt:L38-L70"
+        },
+        {
+          "scene": "The pendulum won't settle",
+          "source_span": "source/chapters/ch014.txt:L71-L102"
+        },
+        {
+          "scene": "Dylan Alvarez comes out of the trap door",
+          "source_span": "source/chapters/ch014.txt:L103-L113"
+        },
+        {
+          "scene": "Two old college friends",
+          "source_span": "source/chapters/ch014.txt:L114-L139"
+        },
+        {
+          "scene": "Placebomancy: magic runs on story",
+          "source_span": "source/chapters/ch014.txt:L140-L171"
+        },
+        {
+          "scene": "Mark refuses, and is framed",
+          "source_span": "source/chapters/ch014.txt:L172-L186"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "The trap door is seen early",
+          "source_span": "source/chapters/ch014.txt:L23-L29"
+        },
+        {
+          "why": "Placebomancy's rule",
+          "source_span": "source/chapters/ch014.txt:L148-L151"
+        },
+        {
+          "why": "Dylan's rule: the protagonist never dies",
+          "source_span": "source/chapters/ch014.txt:L164-L171"
+        },
+        {
+          "why": "BOOJUM is named",
+          "source_span": "source/chapters/ch014.txt:L135-L137"
+        }
+      ],
+      "characters": [
+        "Mark McCarthy",
+        "Dylan Alvarez",
+        "Clara Lowell",
+        "Daniel Lee",
+        "Ronald Two Hawks",
+        "Carolyn Pace"
+      ],
+      "settings": [
+        "Mansion banquet hall, Agloe (March 20, 2001)"
+      ],
+      "emotional_purpose": "A heist-horror short story with a charming, frightening villain.",
+      "must_not_reveal": [
+        {
+          "hide": "Dylan is under the floor, until he appears.",
+          "basis": "source/chapters/ch014.txt:L103"
+        },
+        {
+          "hide": "Mark's later fate.",
+          "basis": "source/chapters/ch065.txt:L9"
+        },
+        {
+          "hide": "Erica's later link to BOOJUM.",
+          "basis": "source/chapters/ch075.txt:L26"
+        }
+      ],
+      "page_turn": "'...a two-bit hedge wizard who doesn't know anything about-' Turn. Dylan, full page.",
+      "notes": [
+        "Source slip: Mark's staff is mesquite (ch014.txt:L23, L41), but L185 calls it cottonwood, which is Carolyn's (L47). Suggest mesquite throughout.",
+        "Four deaths: teen rating suggests silhouette and impact, not gore.",
+        "Leave out the author's note (ch014.txt:L187-L189)."
+      ]
+    },
+    {
+      "id": "ch010",
+      "title": "Chapter 9: With Art Celestial",
+      "source_coverage": [
+        "source/chapters/ch015.txt:L1-L84"
+      ],
+      "source_words": 1926,
+      "estimated_pages": {
+        "min": 7,
+        "max": 10,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Manna again; a fish the size of a jeep",
+          "source_span": "source/chapters/ch015.txt:L13-L37"
+        },
+        {
+          "scene": "Knives, stoves and ketchup from the sky",
+          "source_span": "source/chapters/ch015.txt:L38-L47"
+        },
+        {
+          "scene": "Fours, tens, twenty-twos, seventy-twos",
+          "source_span": "source/chapters/ch015.txt:L48-L62"
+        },
+        {
+          "scene": "The ten sephirot drawn in fire",
+          "source_span": "source/chapters/ch015.txt:L63-L72"
+        },
+        {
+          "scene": "The butterflies are migrating",
+          "source_span": "source/chapters/ch015.txt:L73-L84"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Adam Kadmon: every part contains the whole",
+          "source_span": "source/chapters/ch015.txt:L41-L46"
+        },
+        {
+          "why": "Uriel hacked God's machine",
+          "source_span": "source/chapters/ch015.txt:L69"
+        },
+        {
+          "why": "The impossible homework (called back in ch014)",
+          "source_span": "source/chapters/ch015.txt:L79-L81"
+        }
+      ],
+      "characters": [
+        "Uriel",
+        "Sohu"
+      ],
+      "settings": [
+        "Sohu's cloud (October 3, 1990)"
+      ],
+      "emotional_purpose": "Domestic comedy that carries the book's hardest exposition.",
+      "must_not_reveal": [
+        {
+          "hide": "Sohu's father is the Comet King. Hint only, as the source does; don't name or show him.",
+          "basis": "source/chapters/ch025.txt:L7"
+        }
+      ],
+      "page_turn": "Uriel reaches into the sea; turn; the fish, staring.",
+      "notes": [
+        "Let the butchered fish be the diagram: four heart chambers, twenty-two organs."
+      ]
+    },
+    {
+      "id": "ch011",
+      "title": "Chapter 10: Bring The Swift Arrows Of Light",
+      "source_coverage": [
+        "source/chapters/ch016.txt:L1-L61"
+      ],
+      "source_words": 1428,
+      "estimated_pages": {
+        "min": 6,
+        "max": 9,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Black vans outside Ithaca",
+          "source_span": "source/chapters/ch016.txt:L8-L18"
+        },
+        {
+          "scene": "Aaron works out his own mistake",
+          "source_span": "source/chapters/ch016.txt:L17-L30"
+        },
+        {
+          "scene": "He blows up the front wall",
+          "source_span": "source/chapters/ch016.txt:L31-L38"
+        },
+        {
+          "scene": "Why magical duels are a terrible idea",
+          "source_span": "source/chapters/ch016.txt:L39-L47"
+        },
+        {
+          "scene": "Caught",
+          "source_span": "source/chapters/ch016.txt:L48-L61"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "How UNSONG found them",
+          "source_span": "source/chapters/ch016.txt:L17"
+        },
+        {
+          "why": "Speaking a Name takes seconds; a trigger doesn't",
+          "source_span": "source/chapters/ch016.txt:L40-L43"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "UNSONG agents"
+      ],
+      "settings": [
+        "Street outside Ithaca",
+        "Ithaca interior, wrecked (May 11, 2017)"
+      ],
+      "emotional_purpose": "Panic, exhilaration, and the comedy of being out of his depth.",
+      "must_not_reveal": [
+        {
+          "hide": "Ana was out buying milk. Aaron's belief that she used the Vanishing Name (ch016.txt:L49) is wrong; keep it as his thought only.",
+          "basis": "source/chapters/ch018.txt:L6"
+        },
+        {
+          "hide": "Sarah has already escaped. Draw one unmarked laptop (Bill's), never Sarah.",
+          "basis": "source/chapters/ch059.txt:L14"
+        }
+      ],
+      "page_turn": "'I blew up the front wall of my house.' Turn. The wall goes.",
+      "notes": [
+        "Vans are black here and in ch023.txt:L9. ch059.txt:L14 later says white. Use black."
+      ]
+    },
+    {
+      "id": "ch012",
+      "title": "Interlude ד + Chapter 11: Drive The Just Man Into Barren Climes",
+      "source_coverage": [
+        "source/chapters/ch017.txt:L1-L25",
+        "source/chapters/ch018.txt:L1-L50"
+      ],
+      "source_words": 3542,
+      "estimated_pages": {
+        "min": 9,
+        "max": 13,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "One-, two- and four-letter Names of God",
+          "source_span": "source/chapters/ch017.txt:L4-L24"
+        },
+        {
+          "scene": "Milk, donuts, and gunshots",
+          "source_span": "source/chapters/ch018.txt:L6-L17"
+        },
+        {
+          "scene": "Ana alone, taking stock",
+          "source_span": "source/chapters/ch018.txt:L18-L23"
+        },
+        {
+          "scene": "The laptop on the hotel desk is Sarah",
+          "source_span": "source/chapters/ch018.txt:L24-L33"
+        },
+        {
+          "scene": "Invisible",
+          "source_span": "source/chapters/ch018.txt:L34-L50"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "The Name that kills whoever speaks it",
+          "source_span": "source/chapters/ch017.txt:L4-L6"
+        },
+        {
+          "why": "Three new Names: Spectral, Airwalker, Mistral",
+          "source_span": "source/chapters/ch018.txt:L31-L33"
+        },
+        {
+          "why": "Speaking breaks invisibility",
+          "source_span": "source/chapters/ch018.txt:L35-L46"
+        }
+      ],
+      "characters": [
+        "char-002 Ana"
+      ],
+      "settings": [
+        "7-11 and street",
+        "BART",
+        "Roadside field, Pleasanton",
+        "Hotel room (May 11, 2017)"
+      ],
+      "emotional_purpose": "Fear and grief, then Ana discovering she is braver than she thought.",
+      "must_not_reveal": [
+        {
+          "hide": "Sarah sent herself and wrote the README. Ana's guess at a conspiracy is wrong.",
+          "basis": "source/chapters/ch059.txt:L14"
+        }
+      ],
+      "page_turn": "Half-asleep, Ana notices the laptop; turn; AARON in black pen on its side.",
+      "notes": [
+        "Outfit: WHO WATCHES THE WATCHMAKER? t-shirt, shopping bag, then backpack.",
+        "Ana's hair and eyes: see story-bible/book1-inventory.json."
+      ]
+    },
+    {
+      "id": "ch013",
+      "title": "Interlude ה + Chapter 12: Borne On Angels' Wings",
+      "source_coverage": [
+        "source/chapters/ch019.txt:L1-L32",
+        "source/chapters/ch020.txt:L1-L78"
+      ],
+      "source_words": 2913,
+      "estimated_pages": {
+        "min": 8,
+        "max": 12,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Ken Kesey's body says 'KNEEL'",
+          "source_span": "source/chapters/ch019.txt:L9-L32"
+        },
+        {
+          "scene": "Erica writes the news",
+          "source_span": "source/chapters/ch020.txt:L6-L25"
+        },
+        {
+          "scene": "The perfect escape",
+          "source_span": "source/chapters/ch020.txt:L26-L33"
+        },
+        {
+          "scene": "Pirindiel's bare apartment",
+          "source_span": "source/chapters/ch020.txt:L34-L50"
+        },
+        {
+          "scene": "The train, and what happened to America",
+          "source_span": "source/chapters/ch020.txt:L51-L53"
+        },
+        {
+          "scene": "Holy water",
+          "source_span": "source/chapters/ch020.txt:L54-L73"
+        },
+        {
+          "scene": "Alone in the luggage car",
+          "source_span": "source/chapters/ch020.txt:L74-L78"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Something calling itself the Right Hand of God",
+          "source_span": "source/chapters/ch019.txt:L22-L32"
+        },
+        {
+          "why": "What a fallen angel is",
+          "source_span": "source/chapters/ch020.txt:L45-L46"
+        },
+        {
+          "why": "Erica is heading for Brian and BOOJUM",
+          "source_span": "source/chapters/ch020.txt:L69-L70"
+        }
+      ],
+      "characters": [
+        "Ken Kesey",
+        "Paul",
+        "char-004 Erica",
+        "char-005 Pirindiel"
+      ],
+      "settings": [
+        "Unfurnished San Francisco apartment (June 20, 1970)",
+        "Erica's room",
+        "Pirindiel's apartment",
+        "California Zephyr"
+      ],
+      "emotional_purpose": "A brief horror, then a caper with a sad aftertaste.",
+      "must_not_reveal": [
+        {
+          "hide": "What speaks through Kesey is Neil Armstrong.",
+          "basis": "source/chapters/ch035.txt:L50"
+        }
+      ],
+      "page_turn": "Kesey hovering, silver-eyed; turn; 'DO NOT BE AFRAID'.",
+      "notes": [
+        "Pirindiel's halo first appears in the text here (ch020.txt:L35).",
+        "Give him real sadness: Erica is using him."
+      ]
+    },
+    {
+      "id": "ch014",
+      "title": "Interlude ו + Chapter 13: The Image Of Eternal Death",
+      "source_coverage": [
+        "source/chapters/ch021.txt:L1-L56",
+        "source/chapters/ch022.txt:L1-L129"
+      ],
+      "source_words": 4921,
+      "estimated_pages": {
+        "min": 12,
+        "max": 16,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "'There's A Hole In My Bucket' as cosmology",
+          "source_span": "source/chapters/ch021.txt:L12-L56"
+        },
+        {
+          "scene": "Knock-knock jokes with an archangel",
+          "source_span": "source/chapters/ch022.txt:L6-L49"
+        },
+        {
+          "scene": "The two pillars; 'HIDE.'",
+          "source_span": "source/chapters/ch022.txt:L50-L66"
+        },
+        {
+          "scene": "Uriel and Thamiel duel with letters",
+          "source_span": "source/chapters/ch022.txt:L68-L88"
+        },
+        {
+          "scene": "Thamiel and Sohu",
+          "source_span": "source/chapters/ch022.txt:L89-L112"
+        },
+        {
+          "scene": "'I trust you to do the right thing'",
+          "source_span": "source/chapters/ch022.txt:L114-L129"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "The broken vessels: why evil exists",
+          "source_span": "source/chapters/ch021.txt:L18-L22"
+        },
+        {
+          "why": "Serpent and Messiah share a number",
+          "source_span": "source/chapters/ch022.txt:L42-L48"
+        },
+        {
+          "why": "Her father's sign on Sohu's left hand",
+          "source_span": "source/chapters/ch022.txt:L96"
+        },
+        {
+          "why": "'Please don't let me die' (causes ch017)",
+          "source_span": "source/chapters/ch022.txt:L121-L124"
+        }
+      ],
+      "characters": [
+        "Uriel",
+        "Sohu",
+        "Thamiel"
+      ],
+      "settings": [
+        "Uriel's hurricane and Sohu's cloud (October 10, 1990)"
+      ],
+      "emotional_purpose": "The comedy stops: evil is real, personal and patient.",
+      "must_not_reveal": [
+        {
+          "hide": "Sohu's father is the Comet King. Hint only, as the source does; don't name or show him.",
+          "basis": "source/chapters/ch025.txt:L7"
+        },
+        {
+          "hide": "Any explanation of Thamiel's second head. The text gives none in Book I.",
+          "basis": "source/chapters/ch022.txt:L90"
+        }
+      ],
+      "page_turn": "'BALANCE. UNION. HIDE.' Later: 'Interesting.' Turn. He is flying at her.",
+      "notes": [
+        "Sohu is a child: show her torment through lost light, colour and order, with no injury.",
+        "The letter duel is the chapter's set piece. Plan it as lettering and art together."
+      ]
+    },
+    {
+      "id": "ch015",
+      "title": "Chapter 14: Cruelty Has A Human Heart",
+      "source_coverage": [
+        "source/chapters/ch023.txt:L1-L109"
+      ],
+      "source_words": 3112,
+      "estimated_pages": {
+        "min": 9,
+        "max": 13,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "A cell, a gag, and something horribly wrong",
+          "source_span": "source/chapters/ch023.txt:L8-L35"
+        },
+        {
+          "scene": "Malia Ngo",
+          "source_span": "source/chapters/ch023.txt:L36-L53"
+        },
+        {
+          "scene": "The interrogation",
+          "source_span": "source/chapters/ch023.txt:L54-L74"
+        },
+        {
+          "scene": "The 'prophetic dream'",
+          "source_span": "source/chapters/ch023.txt:L75-L92"
+        },
+        {
+          "scene": "The dream is a cipher for the Vanishing Name",
+          "source_span": "source/chapters/ch023.txt:L93-L102"
+        },
+        {
+          "scene": "Ana's voice; Aaron vanishes",
+          "source_span": "source/chapters/ch023.txt:L103-L109"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "The wrongness comes with Ngo",
+          "source_span": "source/chapters/ch023.txt:L36-L39"
+        },
+        {
+          "why": "The dream spells the Name",
+          "source_span": "source/chapters/ch023.txt:L85-L106"
+        },
+        {
+          "why": "Ana is in the building as he leaves",
+          "source_span": "source/chapters/ch023.txt:L103-L106"
+        }
+      ],
+      "characters": [
+        "char-001 Aaron",
+        "Malia Ngo",
+        "UNSONG guards",
+        "char-002 Ana (telepathy)"
+      ],
+      "settings": [
+        "UNSONG black site near Ione (May 11, 2017)"
+      ],
+      "emotional_purpose": "Dread, then the giddy payoff of everything Aaron is good at.",
+      "must_not_reveal": [
+        {
+          "hide": "Why Ngo feels wrong: she is Thamiel's daughter.",
+          "basis": "source/chapters/ch091.txt:L45"
+        },
+        {
+          "hide": "The dream is a cipher, until the text says so.",
+          "basis": "source/chapters/ch023.txt:L98-L99"
+        }
+      ],
+      "page_turn": "'Neptune.' Turn. An empty chair.",
+      "notes": [
+        "Repeat one visual distortion each time 'something was horribly wrong' recurs.",
+        "Keep the dog-and-tree line as dialogue; don't illustrate it.",
+        "Ngo's look: ch023.txt:L39 and L53."
+      ]
+    },
+    {
+      "id": "ch016",
+      "title": "Chapter 15: O Where Shall I Hide My Face?",
+      "source_coverage": [
+        "source/chapters/ch024.txt:L1-L73"
+      ],
+      "source_words": 1540,
+      "estimated_pages": {
+        "min": 8,
+        "max": 12,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "Ana lures the dragon from its den",
+          "source_span": "source/chapters/ch024.txt:L16-L38"
+        },
+        {
+          "scene": "Into the hillside",
+          "source_span": "source/chapters/ch024.txt:L39-L48"
+        },
+        {
+          "scene": "Ngo can see her",
+          "source_span": "source/chapters/ch024.txt:L49-L55"
+        },
+        {
+          "scene": "The chase and the wind",
+          "source_span": "source/chapters/ch024.txt:L56-L65"
+        },
+        {
+          "scene": "Across the bridge to San Francisco",
+          "source_span": "source/chapters/ch024.txt:L66-L73"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Ana arrives as Aaron vanishes",
+          "source_span": "source/chapters/ch024.txt:L44-L46"
+        },
+        {
+          "why": "Ngo says they are on the same side",
+          "source_span": "source/chapters/ch024.txt:L57-L61"
+        },
+        {
+          "why": "A wind from nowhere saves Ana",
+          "source_span": "source/chapters/ch024.txt:L63-L65"
+        },
+        {
+          "why": "Sarah is gone from the bag",
+          "source_span": "source/chapters/ch024.txt:L68"
+        }
+      ],
+      "characters": [
+        "char-002 Ana",
+        "Malia Ngo",
+        "UNSONG guards"
+      ],
+      "settings": [
+        "Ione gas station",
+        "UNSONG black site",
+        "Hills at dawn",
+        "Bay Bridge (May 11-12, 2017)"
+      ],
+      "emotional_purpose": "Resourcefulness against terror, ending in a leap out of the known world.",
+      "must_not_reveal": [
+        {
+          "hide": "Who raised the wind. Book I leaves it open.",
+          "basis": "source/chapters/ch024.txt:L64"
+        },
+        {
+          "hide": "That Ngo means what she says. Play her sincerity straight and let readers doubt it.",
+          "basis": "source/chapters/ch100.txt:L74"
+        },
+        {
+          "hide": "What San Francisco is like inside.",
+          "basis": "source/chapters/ch032.txt:L54-L60"
+        }
+      ],
+      "page_turn": "An invisible Ana faces Ngo; turn; Ngo looks her in the eye.",
+      "notes": [
+        "Need one consistent way to draw invisible Ana for the reader.",
+        "'Knocked her to her feet' (ch024.txt:L53) reads as a slip: draw Ngo falling.",
+        "Leave out the author's note (ch024.txt:L74-L83)."
+      ]
+    },
+    {
+      "id": "ch017",
+      "title": "Chapter 16: If Perchance With Iron Power He Might Avert His Own Despair",
+      "source_coverage": [
+        "source/chapters/ch025.txt:L1-L124"
+      ],
+      "source_words": 2184,
+      "estimated_pages": {
+        "min": 8,
+        "max": 11,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "The Comet King and the starfish",
+          "source_span": "source/chapters/ch025.txt:L3-L7"
+        },
+        {
+          "scene": "Runes on Sohu's skin",
+          "source_span": "source/chapters/ch025.txt:L10-L27"
+        },
+        {
+          "scene": "Eight years old forever",
+          "source_span": "source/chapters/ch025.txt:L28-L68"
+        },
+        {
+          "scene": "The war in Heaven and the failing machine",
+          "source_span": "source/chapters/ch025.txt:L69-L95"
+        },
+        {
+          "scene": "An archangel without faith",
+          "source_span": "source/chapters/ch025.txt:L96-L124"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "Sohu will not age",
+          "source_span": "source/chapters/ch025.txt:L27-L53"
+        },
+        {
+          "why": "Fifty years until the light runs out",
+          "source_span": "source/chapters/ch025.txt:L73-L77"
+        },
+        {
+          "why": "Thamiel can't be killed for good",
+          "source_span": "source/chapters/ch025.txt:L75"
+        },
+        {
+          "why": "Sohu's promise to teach Uriel faith",
+          "source_span": "source/chapters/ch025.txt:L122"
+        }
+      ],
+      "characters": [
+        "Uriel",
+        "Sohu",
+        "Comet King (epigraph)"
+      ],
+      "settings": [
+        "Sohu's cloud (October 11, 1990)",
+        "Comet King's household (epigraph)"
+      ],
+      "emotional_purpose": "A terrible gift, forgiven; two friends on a sinking ship.",
+      "must_not_reveal": [
+        {
+          "hide": "Sohu is alive and still looks eight in 2017.",
+          "basis": "source/chapters/ch071.txt:L13"
+        },
+        {
+          "hide": "The Comet King's later choices. In the epigraph, show hands, napkin and silhouette only.",
+          "basis": "source/chapters/ch099.txt:L96"
+        }
+      ],
+      "page_turn": "'Wait. Not grow older at all.' Turn. Her face.",
+      "notes": [
+        "The epigraph names the author 'Sohu West': the strongest hint so far about her father."
+      ]
+    },
+    {
+      "id": "ch018",
+      "title": "Interlude ז: Man On The Sphere",
+      "source_coverage": [
+        "source/chapters/ch026.txt:L1-L125"
+      ],
+      "source_words": 2684,
+      "estimated_pages": {
+        "min": 10,
+        "max": 14,
+        "binding": false
+      },
+      "key_scenes": [
+        {
+          "scene": "The Long March: Uriel's service announcements",
+          "source_span": "source/chapters/ch026.txt:L12-L29"
+        },
+        {
+          "scene": "Nixon aims for the crystal sphere",
+          "source_span": "source/chapters/ch026.txt:L31-L41"
+        },
+        {
+          "scene": "The Eagle lands beside the crack",
+          "source_span": "source/chapters/ch026.txt:L42-L54"
+        },
+        {
+          "scene": "Armstrong climbs down into the light",
+          "source_span": "source/chapters/ch026.txt:L55-L73"
+        },
+        {
+          "scene": "Silence, then his voice",
+          "source_span": "source/chapters/ch026.txt:L74-L107"
+        },
+        {
+          "scene": "'Holy, holy, holy'",
+          "source_span": "source/chapters/ch026.txt:L108-L117"
+        },
+        {
+          "scene": "A boy with a ham radio",
+          "source_span": "source/chapters/ch026.txt:L119-L125"
+        }
+      ],
+      "required_source_spans": [
+        {
+          "why": "The sphere is real and has been walked on",
+          "source_span": "source/chapters/ch026.txt:L39-L53"
+        },
+        {
+          "why": "'William Blake was right about everything'",
+          "source_span": "source/chapters/ch026.txt:L98-L105"
+        },
+        {
+          "why": "The note that never ends",
+          "source_span": "source/chapters/ch026.txt:L119-L124"
+        }
+      ],
+      "characters": [
+        "Richard Nixon",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Mission Control (voice)",
+        "The narrator at ten (unnamed; presumably Aaron)",
+        "His uncle"
+      ],
+      "settings": [
+        "1969 montage",
+        "Cape Canaveral",
+        "Surface of the crystal sphere",
+        "Childhood room (ham radio)"
+      ],
+      "emotional_purpose": "Comedy rising into the sublime. The book closes on wonder, not plot.",
+      "must_not_reveal": [
+        {
+          "hide": "The link between Armstrong and the voice in Kesey.",
+          "basis": "source/chapters/ch035.txt:L50"
+        }
+      ],
+      "page_turn": "Armstrong's cable comes up empty. The final 'holy' runs off the page edge into the coda.",
+      "notes": [
+        "Mirrors ch001: Apollo 8 opens the book and Apollo 11 closes it. Echo the ch001 impact page.",
+        "Let 'oooo' cross panels and pages as a graphic element."
+      ]
+    }
+  ]
+}
