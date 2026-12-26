@@ -1,0 +1,133 @@
+{
+  "chapter": "ch001",
+  "title": "Prologue + Chapter 1: Dark Satanic Mills",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 6,
+  "reader_promise": "Hook the reader with the darkly funny, awe-inspiring moment Apollo 8 shattered the crystal sphere in 1968, then drop them into 2017 Palo Alto where broke ex-Stanford kabbalist Aaron Smith-Teller accidentally discovers the 58-letter Name of God that bestows a divine soul—and bets Ana he'll become emperor of the world.",
+  "must_include": [
+    "1968 Christmas Eve omens intercut with Apollo 8 reading Genesis",
+    "Apollo 8 crashing mid-sentence into the crystal sphere surrounding the world",
+    "Aaron Smith-Teller (22, expelled from Stanford) chanting brute-force Names at Countenance in a gray Palo Alto cubicle",
+    "Gematria / 'nothing is ever a coincidence' mindset (459 seconds = arei miklat, 273 = silence/stillness)",
+    "UNSONG officer in black uniform with NO Hebrew tattoos above his ears fining Aaron $70 for speaking the Wakening Name",
+    "Failed telepathy attempt ('Narwhals of Jericho') and resentment over the $70 setback",
+    "52-letter candidate + six tired 'Meh's accidentally forming the 58-letter neshamah Name",
+    "Vision of Prague golem and God animating Adam from Eden's clay",
+    "Telepathic banter with Ana (Biblical whale puns + emperor-of-the-world bet for a kiss)",
+    "Palo Alto ('tall tree') CalTrain announcement echoing Daniel 4:10"
+  ],
+  "asset_gaps_before_director_briefs": [
+    {
+      "id": "visual-bible/STYLE_APPROVED",
+      "need": "User selection among the 4 modern graphic novel style samples",
+      "risk": "Pages would drift in art direction if generated before locking one style"
+    },
+    {
+      "id": "visual-bible/characters/char-001/reference-card.png",
+      "need": "Approved reference card for Aaron Smith-Teller in the locked style",
+      "risk": "Face, hair, and silhouette inconsistency across Pages 2-6"
+    },
+    {
+      "id": "visual-bible/characters/char-003/reference-card.png",
+      "need": "Approved reference card for the UNSONG Enforcement Officer (emphasizing bare skin above ears)",
+      "risk": "Accidental addition of Hebrew tattoos would contradict Aaron's canonical deduction on Page 3"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch002.txt:L1-L33",
+      "story_job": "Contrast surreal 1968 biblical omens against Apollo 8's Genesis broadcast, culminating in the capsule slamming into the crystal sphere.",
+      "reader_enters_with": "Zero knowledge of Unsong's world; expecting normal historical spaceflight.",
+      "reader_leaves_with": "Shock and delight: the Ptolemaic crystal sphere is real, Apollo 8 broke it in 1968, and reality hasn't obeyed pure physics since.",
+      "beats": [
+        "Rapid surreal omen vignette panels: blood-red Minnesota lake, golden eagle stealing Pope Paul VI's left eye, 'OMEN' seared into desert sand.",
+        "Caption voices of Apollo 8 astronauts reading Genesis 1 over Earthrise.",
+        "Final dramatic wide/splash impact: mid-sentence ('and God bless all of— [STATIC]'), Apollo 8 slams into the invisible crystal sphere, spiderwebbing the sky."
+      ],
+      "tone": "Uncanny, deadpan-surreal escalating into cosmic awe",
+      "info_density": "medium-high visual montage with concise scriptural radio captions",
+      "handoff": "Smash-cut from the shattered heavens of 1968 to a dreary gray cubicle in 2017."
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch004.txt:L6-L33",
+      "story_job": "Introduce Aaron Smith-Teller, the Silicon Valley kabbalah sweatshop at Countenance, and his obsessive gematria worldview.",
+      "reader_enters_with": "Wondering what the post-1968 cracked-sky world looks like today.",
+      "reader_leaves_with": "Understanding that corporations brute-force Names of God with minimum-wage drones, Aaron is a bitter expelled Stanford genius, and 'nothing is ever a coincidence.'",
+      "beats": [
+        "Establish gray Countenance cubicle farm ('The apocalypse began in a cubicle').",
+        "Aaron chanting phonetic syllables at his monitor, fiddling with a rubber band, desk timer at 7:39 (459 seconds = arei miklat).",
+        "Brief visual diagram/aside of applied kabbalah vs. minimum-wage brute force and Aaron's Stanford expulsion.",
+        "Timer drops to 4:33 (273 = absolute zero / John Cage) then double digits (0:59) as a black-uniformed shadow falls across his cubicle."
+      ],
+      "tone": "Dry, witty, claustrophobically mundane",
+      "info_density": "medium (split exposition into visual props, screen readouts, and crisp captions)",
+      "handoff": "Shadow of the UNSONG officer interrupts Aaron right before his break."
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch004.txt:L34-L48",
+      "story_job": "Establish UNSONG copyright enforcement and raise Aaron's financial and emotional frustration via the $70 Wakening Name citation.",
+      "reader_enters_with": "Curious who the black-uniformed man is and what Aaron did wrong.",
+      "reader_leaves_with": "Knowing speaking Divine Names directly is illegal copyright infringement policed by UNSONG, trackers have Hebrew Sentinel tattoos (this guy doesn't), and Aaron just lost a full day's pay and his break.",
+      "beats": [
+        "Empty fluorescent office; close-up of Aaron eyeing the bare skin above the officer's ears (no Hebrew tattoos).",
+        "Officer's faux-therapist lecture about speaking the Wakening Name directly instead of buying a scroll when the coffee pot broke.",
+        "Aaron plays bashful ('Right.') while internal anger simmers.",
+        "Officer hands over a $70 citation (gematria/symbolism of 70) and gives an awkward paternal pat on the shoulder."
+      ],
+      "tone": "Passive-aggressive bureaucratic menace with dry comedic undercurrent",
+      "info_density": "medium",
+      "handoff": "Aaron slumps back into his cubicle having missed his break and $70 poorer."
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch004.txt:L49-L64",
+      "story_job": "Build Aaron's exhaustion and frustration to a breaking point, then trigger the accidental 58-letter Name as a page-turn cliffhanger.",
+      "reader_enters_with": "Sympathizing with Aaron's humiliation and wondering how a mundane cubicle shift starts the apocalypse.",
+      "reader_leaves_with": "Electrified cliffhanger: Aaron's six exhausted 'Meh's after a 52-letter candidate just triggered a blinding wave of holy light.",
+      "beats": [
+        "Aaron leans back, tries telepathy ('[Narwhals of Jericho]')—silence; too wired.",
+        "Resets timer for the final hour, brooding over his ruined academic career and the $70 fine.",
+        "At 0:40 left, the screen displays a monstrous 52-letter candidate ('ROS-AILE-KAPHILUTON...').",
+        "Timer hits 0:00 as he finishes; he sighs 'Meh. Meh. Meh. Meh. Meh. Meh.'—and the ceiling cracks with blinding golden light."
+      ],
+      "tone": "Slow-burn fatigue snapping into sudden supernatural shock",
+      "info_density": "low-medium (accelerate pacing toward the final panel turn)",
+      "handoff": "Page turn into the full-force divine revelation."
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch004.txt:L65-L71",
+      "story_job": "Deliver the awe-inspiring revelation of the 58-letter neshamah Name and why Countenance can never claim it.",
+      "reader_enters_with": "Adrenaline spike from the explosion of holy light.",
+      "reader_leaves_with": "Understanding the immense power of the Name Aaron found (bestowing the divine soul/neshamah, like Adam in Eden) and that it belongs solely to him.",
+      "beats": [
+        "Dominant vertical/splash panel: golden-white light pours through the gray cubicle ceiling onto Aaron ('My soul rang like a bell').",
+        "Inset visionary panels: 16th-century Rabbi of Prague shaping a golem (nefesh, ruach—but never neshamah); God's wind over Eden's red clay breathing the third Name into Adam's awakening eyes.",
+        "Aaron's stunned realization in the quiet aftermath: 58 letters ending in '...MEH-MEH-MEH-MEH-MEH-MEH'—six syllables longer than Countenance's search space. 'And it was mine.'"
+      ],
+      "tone": "Transcendent biblical majesty colliding with triumphant nerdy disbelief",
+      "info_density": "medium (let the art carry the awe)",
+      "handoff": "Aaron walks out of Countenance into the late-afternoon California air, ready to tell Ana."
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch004.txt:L71-L95",
+      "story_job": "Establish Aaron and Ana's warm, witty telepathic bond, launch his reckless ambition, and close Chapter 1 on an ominous biblical coincidence.",
+      "reader_enters_with": "Excited to see what Aaron will do with the 58-letter Name.",
+      "reader_leaves_with": "Invested in Aaron & Ana's relationship, hooked by the 'emperor of the world within a month' bet, and chilled by the Daniel 4:10 omen.",
+      "beats": [
+        "Aaron walking to Palo Alto CalTrain beneath the faintly cracked sky, opening the telepathic link: '[Baleen shem tov]' / '[Moabite Dick]'.",
+        "The reckless bet: '[I bet you I can become emperor of the world within a month. If I win, you have to give me a kiss.]' Ana immediately smells something huge.",
+        "Reminder of tonight's choir practice and Ana's parting pun '[Tabarnacle]'.",
+        "CalTrain doors slide open; loudspeaker calls 'Palo Alto!' ('tall tree') framed against towering trees and a visionary silhouette of Daniel 4:10's angel: 'Cut down the tree!' Final caption: 'Nothing is ever a coincidence.'"
+      ],
+      "tone": "Playful romantic banter pivoting sharply to mythic foreboding",
+      "info_density": "medium",
+      "handoff": "Sets up Chapter 2's underground Unitarian choir meeting with Ana."
+    }
+  ]
+}
