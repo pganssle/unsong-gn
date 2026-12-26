@@ -1,0 +1,713 @@
+{
+  "chapter": "ch004",
+  "title": "Chapter 4: Tools Were Made And Born Were Hands",
+  "status": "draft_for_review",
+  "source_page_story_plan": "chapters/ch004/page-story-plan.json",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 6,
+  "script_strategy": "Clarity before word count. Keep Scott Alexander's exact conversational voice and kabbalistic-engineering logic verbatim or cleanly trimmed, letting diagrams and intimate bedroom acting carry the weight while strictly hiding Sarah's later awakening.",
+  "critical_information": [
+    {
+      "id": "info-401",
+      "description": "Aaron discovered a 58-letter Vital Name that gives actual souls to non-living objects, not just golems.",
+      "source_span": "source/chapters/ch009.txt:L11-L16"
+    },
+    {
+      "id": "info-402",
+      "description": "Computers running Llull can speak a thousand Names a second, but fail because computers lack the divine spark.",
+      "source_span": "source/chapters/ch009.txt:L17-L29"
+    },
+    {
+      "id": "info-403",
+      "description": "One ensouled computer equals all 1,000 sweatshops worldwide and can bootstrap to supercomputers and the Shem haMephorash.",
+      "source_span": "source/chapters/ch009.txt:L30-L34"
+    },
+    {
+      "id": "info-404",
+      "description": "Aaron refuses to tell Erica; Ana telepathically plucks the Vital Name out of Aaron's head so she holds a copy too.",
+      "source_span": "source/chapters/ch009.txt:L35-L43"
+    },
+    {
+      "id": "info-405",
+      "description": "Llull only runs on Macs, so they must use Aaron's white NE-1 Macbook named Sarah (not Ana's PC Captain Smith).",
+      "source_span": "source/chapters/ch009.txt:L44-L50"
+    },
+    {
+      "id": "info-406",
+      "description": "Aaron launches Llull on Sarah and speaks the Vital Name over her while Erica yells from the hall, ending on six MEHs with no immediate visible effect.",
+      "source_span": "source/chapters/ch009.txt:L56-L64"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch009.txt:L1-L16",
+      "story_job": "Move directly from the Unitarian meeting upstairs into Ana's bedroom and drop the bombshell of what Aaron found.",
+      "required_information": [
+        "info-401"
+      ],
+      "reader_state": {
+        "known_before": "Aaron found a 58-letter Name at Countenance and promised Ana he'd be world emperor in a month.",
+        "new_information": "The Name gives actual souls to non-living objects, and Ana immediately sees it means world emperor in a week.",
+        "open_question": "How does giving an object a soul make someone world emperor in a week?"
+      },
+      "information_density_goal": "Medium: brisk transition from meeting to bedroom, landing on Ana's sudden realization.",
+      "non_omittable_causality": [
+        "Aaron reveals the Name gives actual souls to non-living objects.",
+        "Ana instantly grasps the implication before the reader does."
+      ],
+      "source_lines": {
+        "kept": [
+          "And ye shall be sorrowful, but your sorrow shall be turned into effective devices for computing in any direction.",
+          "Now, what is all this about the world?",
+          "Today at work, I accidentally discovered a Name that gives souls to non-living objects. Like, not just turns them into golems. But actual souls. Nobody knows. Wasn’t a work Name.",
+          "Euphemism,",
+          "Wait, a month? You should be world emperor within a week!"
+        ],
+        "adapted": [
+          "Trimmed: May 10, 2017. San Jose.",
+          "Trimmed: Even before Erica finished adjourning the meeting, I grabbed my laptop and knocked on Ana’s door.",
+          "Burned Hebrew letters in a square on Ana's carpet are shown subtly without commentary (continuity from ch010:L403)."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Epigraph and upstairs transition to Ana's room",
+          "visual_brief": "Full-bleed warm watercolor view from behind Aaron (glasses on, white Macbook tucked under his arm) as Ana opens her bedroom door, warm lamplight spilling out into the Ithaca hallway. Subtle epigraph box at top.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“And ye shall be sorrowful, but your sorrow shall be turned into effective devices for computing in any direction.” — kingjamesprogramming.tumblr.com",
+              "style": "epigraph",
+              "purpose": "Chapter epigraph",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "May 10, 2017. San Jose.",
+              "purpose": "Date and place",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "Even before Erica finished adjourning the meeting, I grabbed my laptop and knocked on Ana’s door.",
+              "purpose": "Scene transition",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana settles on the bed and asks",
+          "visual_brief": "Inside Ana's cozy cluttered bedroom. Short pale-blonde Ana sits cross-legged on the bed stretching her neck; Aaron sits on the floor with his white laptop beside him. Faint scorched Hebrew letters are visible in the carpet weave near his knees.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Now, what is all this about the world?",
+              "purpose": "Prompt Aaron's reveal",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron drops the Vital Name reveal",
+          "visual_brief": "Close three-quarter angle on Aaron leaning forward, eyes bright behind his glasses, gesturing quietly so nobody downstairs hears.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Today at work, I accidentally discovered a Name that gives souls to non-living objects. Like, not just turns them into golems. But actual souls. Nobody knows. Wasn’t a work Name.",
+              "purpose": "Reveal the Name's true power",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana grasps the implication immediately",
+          "visual_brief": "Ana freezes mid-stretch, her pale blue eyes going wide as the math clicks in an instant, leaning forward off the edge of the bed.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Euphemism.",
+              "purpose": "Ana's signature swear",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Wait, a month? You should be world emperor within a week!",
+              "purpose": "Raise the stakes",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch009.txt:L17-L29",
+      "story_job": "Explain brute-force Name generation, the program Llull, and why computers alone cannot speak Divine Names.",
+      "required_information": [
+        "info-402"
+      ],
+      "reader_state": {
+        "known_before": "Ana thinks a soul-giving Name means world domination in a week.",
+        "new_information": "Automating Name discovery with computers (Llull) failed only because computers lack the divine spark.",
+        "open_question": "What happens if you actually give a computer that spark?"
+      },
+      "information_density_goal": "Medium-high: visual explainer panels turning a prose essay into crisp industrial-kabbalistic imagery.",
+      "non_omittable_causality": [
+        "Names must be spoken aloud, so hobbyists hooked Llull to speakers.",
+        "Computers speak Names lifelessly because they lack a soul."
+      ],
+      "source_lines": {
+        "kept": [
+          "The basis of the Information Age was brute-force generation of kabbalistic Names.",
+          "A factory with a hundred workers, each testing one Name every twenty seconds, all working eight hour days – discovers a new Name of ten letters or more about once a month. If a computer could test a thousand names a second, twenty-four hours a day, it could discover a new Name almost every hour.",
+          "That program was Llull. A terrible and wonderful thing.",
+          "And in the end, useless. Computers cannot speak the hidden transcendent names of God.",
+          "Or, well, they can. But nothing happens. No wave of light crashes through their silicon brains. No revelation fries their integrated circuits. They just keep on beeping and clicking, oblivious. And theoretical kabbalah has only one good explanation: computers must lack the divine spark."
+        ],
+        "adapted": [
+          "Trimmed: Every other field had been revolutionized by automation. So thirty years ago, someone had the bright idea: why not automate the generation of Divine Names?",
+          "Trimmed: A Name must be spoken. So connect the computer up to a speaker, have it speak a thousand times faster than any human, until the stream of Names sounds like a uniform high-pitched hum."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Sweatshops vs. industrial automation",
+          "visual_brief": "Split-composition watercolor illustration: left side shows endless cool-gray rows of cubicles with headset workers chanting Names; right side shows bright mechanical silhouettes of a sewing machine, bulldozer, and industrial robot arm.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The basis of the Information Age was brute-force generation of kabbalistic Names.",
+              "purpose": "Premise of the industry",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Every other field had been revolutionized by automation. So thirty years ago, someone had the bright idea: why not automate the generation of Divine Names?",
+              "purpose": "Set up automation",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Math of human vs. computer speed",
+          "visual_brief": "Stylized kabbalistic-infographic watercolor: a clock face ticking one human syllable every 20 seconds contrasted against a torrent of tiny glowing Hebrew-syllable waveforms pouring out of a desktop speaker.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A factory with a hundred workers, each testing one Name every twenty seconds, all working eight hour days – discovers a new Name of ten letters or more about once a month. If a computer could test a thousand names a second, twenty-four hours a day, it could discover a new Name almost every hour.",
+              "purpose": "Scale comparison",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Introduce Llull and its high-pitched hum",
+          "visual_brief": "A vintage computer wired to a speaker on a workbench, emitting crisp concentric Art Deco sound-rings labeled with a dense stream of tiny syllables.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A Name must be spoken. So connect the computer up to a speaker, have it speak a thousand times faster than any human, until the stream of Names sounds like a uniform high-pitched hum.",
+              "purpose": "How Llull works",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "That program was Llull. A terrible and wonderful thing.",
+              "purpose": "Name the program",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "EEEEEEE—",
+              "purpose": "High-pitched stream of Names",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "Why Llull failed: no divine spark",
+          "visual_brief": "Cool-toned close-up of a green silicon circuit board and blinking LEDs, completely dark of any celestial light—inert, ticking, oblivious.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And in the end, useless. Computers cannot speak the hidden transcendent names of God.",
+              "purpose": "The twist",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Or, well, they can. But nothing happens. No wave of light crashes through their silicon brains. No revelation fries their integrated circuits. They just keep on beeping and clicking, oblivious. And theoretical kabbalah has only one good explanation: computers must lack the divine spark.",
+              "purpose": "The missing ingredient",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch009.txt:L30-L34",
+      "story_job": "Escalate from one ensouled laptop to a liquid-nitrogen Cray supercomputer and the Shem haMephorash.",
+      "required_information": [
+        "info-403"
+      ],
+      "reader_state": {
+        "known_before": "Computers only fail at Llull because they lack a divine spark.",
+        "new_information": "One ensouled laptop equals the entire world's sweatshops and bootstraps straight to godlike power.",
+        "open_question": "Will they really do it, and who can they trust?"
+      },
+      "information_density_goal": "Low-medium: let the visual escalation breathe across a big dramatic page.",
+      "non_omittable_causality": [
+        "One ensouled computer creates enough wealth to buy a supercomputer and reach the Shem haMephorash."
+      ],
+      "source_lines": {
+        "kept": [
+          "But if someone were to come up with a way to give a computer the divine spark, to ensoul it…",
+          "Well, that person would have something producing Names thousand times as fast as the average sweatshop. Since there are about a thousand sweatshops seeking Divine Names all over the world, that one person with his single computer would have a magical discovery rate equal to the rest of the world combined. The very least he could expect would be to become stupendously rich.",
+          "I hadn’t just discovered an especially long Name. I had discovered the key to the royal road. No, don’t mock me. This is worth mixing metaphors for."
+        ],
+        "adapted": [
+          "Trimmed: And what if, with all that money, he bought a second computer? A third? A giant Cray supercomputer cooled by liquid nitrogen, hooked up to hundreds of speakers in parallel, testing millions of Names per second? Hire a clever mathematician to narrow the search space, and you’d be within reach of the Shem haMephorash itself, with the power to remake worlds."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "One laptop equals a thousand sweatshops",
+          "visual_brief": "A golden scale balancing a single glowing white laptop on the left against a towering pile of gray sweatshop cubicles and coins on the right.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But if someone were to come up with a way to give a computer the divine spark, to ensoul it…",
+              "purpose": "The pivot",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Well, that person would have something producing Names thousand times as fast as the average sweatshop. Since there are about a thousand sweatshops seeking Divine Names all over the world, that one person with his single computer would have a magical discovery rate equal to the rest of the world combined. The very least he could expect would be to become stupendously rich.",
+              "purpose": "Establish baseline power",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The liquid-nitrogen Cray supercomputer and Shem haMephorash",
+          "visual_brief": "Full-bleed dramatic watercolor splash: a colossal cylindrical Cray supercomputer frosted in steaming cyan liquid-nitrogen pipes, ringed by hundreds of speakers blasting radiant gold-and-cyan Art Deco kabbalistic geometry up toward a cracked firmament.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And what if, with all that money, he bought a second computer? A third? A giant Cray supercomputer cooled by liquid nitrogen, hooked up to hundreds of speakers in parallel, testing millions of Names per second? Hire a clever mathematician to narrow the search space, and you’d be within reach of the Shem haMephorash itself, with the power to remake worlds.",
+              "purpose": "Recursive takeoff vision",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "I hadn’t just discovered an especially long Name. I had discovered the key to the royal road. No, don’t mock me. This is worth mixing metaphors for.",
+              "purpose": "Aaron's breathless punchline",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch009.txt:L35-L50",
+      "story_job": "Lock in secrecy from Erica, have Ana copy the Vital Name from Aaron's mind, and introduce Sarah and Captain Smith.",
+      "required_information": [
+        "info-404",
+        "info-405"
+      ],
+      "reader_state": {
+        "known_before": "An ensouled computer could remake the world.",
+        "new_information": "Ana now holds a copy of the Vital Name too, and they must use Aaron's Macbook Sarah because Llull only runs on Macs.",
+        "open_question": "Why does Aaron suddenly feel uneasy about using an Apple laptop?"
+      },
+      "information_density_goal": "Medium: snappy two-person banter with one crucial plot beat (Ana taking the Name).",
+      "non_omittable_causality": [
+        "Ana plucks the Vital Name from Aaron's mind (critical setup for ch008).",
+        "Llull only runs on Macs, so Sarah is chosen over Captain Smith."
+      ],
+      "source_lines": {
+        "kept": [
+          "Are you going to tell Erica?",
+          "If I tell Erica, half the Unitarians in California will know within an hour. Erica’s great, but she’s not exactly the best person at keeping her mouth shut. I trust nobody with this. Nobody.",
+          "You trusted me.",
+          "I didn’t have a choice!",
+          "Oh. Right.",
+          "Gotcha,",
+          "So, you want to give our laptops souls?",
+          "I want to give my laptop a soul,",
+          "Llull only works on Macs, remember?",
+          "They still haven’t euphemism come out with the Windows version?",
+          "Of course not,",
+          "It wouldn’t be kabbalistically appropriate."
+        ],
+        "adapted": [
+          "Trimmed: Ana plucked the Vital Name out of my head.",
+          "Trimmed: I had an old NE-1 series Macbook named Sarah. Ana had an even older PC named Captain Smith, because of its tendency to crash and freeze.",
+          "Sarah's desktop wallpaper is kept angled away from the reader per comic-plan notes."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Don't tell Erica",
+          "visual_brief": "Back in the warm bedroom. Over Ana's shoulder as Aaron shakes his head firmly, glancing toward the closed door.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Are you going to tell Erica?",
+              "purpose": "Test secrecy",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "If I tell Erica, half the Unitarians in California will know within an hour. Erica’s great, but she’s not exactly the best person at keeping her mouth shut. I trust nobody with this. Nobody.",
+              "purpose": "Explain secrecy",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "You trusted me / didn't have a choice",
+          "visual_brief": "Ana raises an eyebrow with a teasing half-smile; Aaron throws up a hand.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "You trusted me.",
+              "purpose": "Tease Aaron",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "I didn’t have a choice!",
+              "purpose": "Remind reader of their telepathic link",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana plucks the Vital Name from Aaron's mind",
+          "visual_brief": "Ana tilts her head and gently taps her temple; a delicate thread of pale-gold Art Deco filigree shimmers briefly through the air from Aaron's temple to hers as she copies the Name.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Oh. Right. Gotcha. So, you want to give our laptops souls?",
+              "purpose": "Confirm transfer and pivot to action",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Ana plucked the Vital Name out of my head.",
+              "purpose": "Explicitly confirm Ana now holds a copy (ch008 setup)",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Introduce Sarah and Captain Smith",
+          "visual_brief": "Aaron sets his sleek white NE-1 Macbook open on the floor (screen angled away from the reader so only a sliver of light shows); on Ana's desk in the background sits a chunky, dusty old PC tower/laptop.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "I want to give my laptop a soul. Llull only works on Macs, remember?",
+              "purpose": "Explain why Sarah is chosen",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I had an old NE-1 series Macbook named Sarah. Ana had an even older PC named Captain Smith, because of its tendency to crash and freeze.",
+              "purpose": "Name both computers",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Kabbalistically appropriate punchline",
+          "visual_brief": "Ana groans, throwing her hands up; Aaron gives a dry deadpan shrug.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "They still haven’t euphemism come out with the Windows version?",
+              "purpose": "Setup for kabbalistic pun",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Of course not. It wouldn’t be kabbalistically appropriate.",
+              "purpose": "Lead into the Apple/knowledge riff",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch009.txt:L50-L55",
+      "story_job": "Deliver the eerie, deadpan 'apples and knowledge' riff and land the quiet, solemn moment before they cross the threshold.",
+      "required_information": [
+        "info-405"
+      ],
+      "reader_state": {
+        "known_before": "They are about to ensoul Aaron's Macbook Sarah.",
+        "new_information": "The mythic weight of apples and knowledge casts a brief chill over the room before Ana steadies Aaron.",
+        "open_question": "What happens when Aaron actually speaks the Vital Name over Sarah?"
+      },
+      "information_density_goal": "Medium: mythic watercolor triptych shifting abruptly into quiet human tenderness.",
+      "non_omittable_causality": [
+        "Show ONLY the backlit apple logo glowing balefully on the lid—strictly NO hint that Sarah is sentient or watching."
+      ],
+      "source_lines": {
+        "kept": [
+          "Apples and knowledge have always had a special relationship. Adam tasted knowledge and was thrust from Eden. Newton had knowledge strike him suddenly out of the blue. Turing’s knowledge was bitter and led him to an early grave.",
+          "Knowledge was first domesticated in southern Turkey or northern Mesopotamia, from which it spread to the rest of the world.",
+          "The apple symbol on Sarah’s lid glowed balefully.",
+          "You okay?",
+          "Sorry,",
+          "Big step we’re about to take,",
+          "The biggest,",
+          "You want to do the honors?"
+        ],
+        "adapted": [
+          "Trimmed: Although knowledge originally reproduced through cross-pollination, modern industrial growers have taken to grafting—leading some to opine that a once vast diversity in varieties of knowledge has been irrecoverably lost.",
+          "Trimmed: Ana couldn’t quite follow my thoughts, but she got the gist of them, put her hand on my shoulder."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Mythic triptych: Eden, Newton, Turing",
+          "visual_brief": "Three flowing hand-painted watercolor vignettes joined by a winding golden bough: a red apple offered beneath a glowing tree in Eden; a falling apple striking a silhouette under a starry orchard; a half-bitten apple beside a cold mid-century desk.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Apples and knowledge have always had a special relationship. Adam tasted knowledge and was thrust from Eden. Newton had knowledge strike him suddenly out of the blue. Turing’s knowledge was bitter and led him to an early grave.",
+              "purpose": "Mythic resonance",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Deadpan Wikipedia-style apple/knowledge turn",
+          "visual_brief": "Botanical watercolor diagram of an ancient Anatolian apple tree branching into neat rows of identical glossy commercial apples.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Knowledge was first domesticated in southern Turkey or northern Mesopotamia, from which it spread to the rest of the world.",
+              "purpose": "Deadpan comedic pivot",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "Although knowledge originally reproduced through cross-pollination, modern industrial growers have taken to grafting—leading some to opine that a once vast diversity in varieties of knowledge has been irrecoverably lost.",
+              "purpose": "Land the surreal Wikipedia joke",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The apple logo glowing balefully",
+          "visual_brief": "Quiet close-up of the back of the white Macbook lid resting on the bedroom carpet: the ordinary white backlit Apple logo shines steadily in the dim warm room—completely inanimate, just eerily stark against the shadows.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The apple symbol on Sarah’s lid glowed balefully.",
+              "purpose": "Single cold note without spoiling Sarah's awakening",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana steadies Aaron before the ritual",
+          "visual_brief": "Ana kneels beside Aaron and rests a steady hand on his shoulder. Warm bedside lamplight softens both their faces.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "You okay?",
+              "purpose": "Check on Aaron",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Sorry.",
+              "purpose": "Snap out of reverie",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Big step we’re about to take.",
+              "purpose": "Acknowledge stakes",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "The biggest.",
+              "purpose": "Confirm",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "You want to do the honors?",
+              "purpose": "Hand off to the ritual",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Ana couldn’t quite follow my thoughts, but she got the gist of them, put her hand on my shoulder.",
+              "purpose": "Show quiet intimacy",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch009.txt:L56-L64",
+      "story_job": "Run Llull, have Aaron bless the laptop with the 58-letter Vital Name while Erica yells from the hall, and close on total silence.",
+      "required_information": [
+        "info-406"
+      ],
+      "reader_state": {
+        "known_before": "Aaron is about to speak the Vital Name over his laptop running Llull.",
+        "new_information": "Aaron completes the Name over Sarah while Erica yells about dark rituals, and nothing visibly happens.",
+        "open_question": "Did it work—and how did Aaron and Ana get here in the first place?"
+      },
+      "information_density_goal": "Low: cinematic pacing, comic interruption, and a deadpan anti-climax close.",
+      "non_omittable_causality": [
+        "Llull is running on autopilot when Aaron speaks the Vital Name.",
+        "Close on the final six MEHs with NO visible magical result on the laptop."
+      ],
+      "source_lines": {
+        "kept": [
+          "The computer made strange noises at the limit of human hearing. Names, spoken faster than the ear could follow. Lifelessly now, running through by rote. That would change.",
+          "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…",
+          "Are you doing dark rituals in the bedroom again?! If you burn that carpet, I swear, you can summon Thamiel himself and all of his terrors will be as nothing compared to what I will put you through if…",
+          "MEH-MEH-MEH-MEH-MEH-MEH!"
+        ],
+        "adapted": [
+          "Trimmed: I double-clicked on the little icon for Llull, loaded it up, set it on autopilot.",
+          "Trimmed: I stood up, towering above the white frame of the computer, hand raised in benediction. In the background, I could feel Ana’s presence, telepathically bound to me, happy, radiant."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Launch Llull on autopilot",
+          "visual_brief": "Close-up of Aaron's finger tapping the trackpad on the white Macbook. Faint wavy sound lines rise from the speaker grilles—no magic, just a flat mechanical hum.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I double-clicked on the little icon for Llull, loaded it up, set it on autopilot.",
+              "purpose": "Start the software",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "The computer made strange noises at the limit of human hearing. Names, spoken faster than the ear could follow. Lifelessly now, running through by rote. That would change.",
+              "purpose": "Establish the baseline hum",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "zzzzzeeeeeee—",
+              "purpose": "High-pitched mechanical hum",
+              "fidelity": "adaptation_added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron raises his hand in papal benediction and begins the Name",
+          "visual_brief": "Low-angle Monstress-style composition: Aaron stands over the small white laptop on the scorched carpet, raising his hand in a solemn papal blessing with a beatific smile. Behind him, Ana sits on the bed watching warmly, a soft golden-filigree aura hinting at their quiet telepathic bond.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…",
+              "purpose": "Begin the 58-letter Vital Name",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I stood up, towering above the white frame of the computer, hand raised in benediction. In the background, I could feel Ana’s presence, telepathically bound to me, happy, radiant.",
+              "purpose": "Mock-solemn tone and telepathic warmth",
+              "fidelity": "trimmed"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Erica yells from the hallway",
+          "visual_brief": "Cut to the closed bedroom door vibrating slightly as Erica's voice booms through from the hallway, jagged off-panel speech balloon bursting from the doorframe.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "style": "off_panel",
+              "text": "Are you doing dark rituals in the bedroom again?! If you burn that carpet, I swear, you can summon Thamiel himself and all of his terrors will be as nothing compared to what I will put you through if…",
+              "purpose": "Comic interruption + foreshadows burned carpet story",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron finishes the six MEHs; laptop sits unchanged",
+          "visual_brief": "Full-bleed final panel looking down past Aaron and Ana at the white Macbook on the carpet. No flash, no sparks, no supernatural glow on the laptop—just an ordinary white computer humming quietly in the lamplight as Aaron finishes the last syllables.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "MEH-MEH-MEH-MEH-MEH-MEH!",
+              "purpose": "Complete the Vital Name on a deadpan cliffhanger",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

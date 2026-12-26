@@ -1,0 +1,127 @@
+{
+  "chapter": "ch004",
+  "title": "Chapter 4: Tools Were Made And Born Were Hands",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 6,
+  "reader_promise": "Behind a closed bedroom door in Ithaca, Aaron and Ana realize that giving a single laptop a soul could break the entire global monopoly on the Names of God—and try it on the spot.",
+  "must_include": [
+    "Aaron tells Ana he discovered a Name that gives actual souls to non-living objects",
+    "Why brute-force automation (Llull) failed: computers lack the divine spark",
+    "Runaway scaling: one laptop -> all 1,000 sweatshops -> Cray supercomputer -> Shem haMephorash",
+    "Don't tell Erica; Ana plucks the Vital Name straight from Aaron's mind (setup for ch008)",
+    "Sarah (white NE-1 Macbook) vs. Captain Smith (old PC); Llull only runs on Macs",
+    "Apples and knowledge riff, ending on the apple logo glowing balefully (NO sentience reveal)",
+    "Erica yells from the hallway about dark rituals and burning the carpet (Hebrew burn marks visible)",
+    "Aaron finishes the Vital Name with 'MEH-MEH-MEH-MEH-MEH-MEH!' over the laptop with no visible result"
+  ],
+  "asset_gaps_before_director_briefs": [
+    {
+      "id": "set-013 (proposed)",
+      "need": "Ana's bedroom in Ithaca (May 10, 2017): bed, bookshelves, carpet with faint burned Hebrew letters in a square from the earlier SCABMOM test, warm bedside lamp",
+      "risk": "Reused in ch006, ch007, and ch008; the burned carpet letters are a continuity detail"
+    },
+    {
+      "id": "prop-001 (proposed)",
+      "need": "Sarah (old white NE-1 Macbook with backlit apple logo on lid; desktop wallpaper turned away from camera) and Captain Smith (clunky older PC)",
+      "risk": "Sarah must look like an ordinary laptop—never sentient or glowing with a face/eyes"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch009.txt:L1-L16",
+      "story_job": "Move directly from the Unitarian meeting upstairs into Ana's bedroom and drop the bombshell of what Aaron found.",
+      "reader_enters_with": "Aaron found a 58-letter Name at Countenance and promised Ana he'd be world emperor in a month.",
+      "reader_leaves_with": "The Name gives actual souls to non-living objects, and Ana immediately sees it means world emperor in a week.",
+      "beats": [
+        "Epigraph and upstairs transition to Ana's room",
+        "Ana settles on the bed and asks",
+        "Aaron drops the Vital Name reveal",
+        "Ana grasps the implication immediately"
+      ],
+      "tone": "Conspiratorial excitement",
+      "info_density": "Medium: brisk transition from meeting to bedroom, landing on Ana's sudden realization.",
+      "handoff": "Aaron explains why ensouling a computer breaks the whole kabbalah industry."
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch009.txt:L17-L29",
+      "story_job": "Explain brute-force Name generation, the program Llull, and why computers alone cannot speak Divine Names.",
+      "reader_enters_with": "Ana thinks a soul-giving Name means world domination in a week.",
+      "reader_leaves_with": "Automating Name discovery with computers (Llull) failed only because computers lack the divine spark.",
+      "beats": [
+        "Sweatshops vs. industrial automation",
+        "Math of human vs. computer speed",
+        "Introduce Llull and its high-pitched hum",
+        "Why Llull failed: no divine spark"
+      ],
+      "tone": "Wry, lucid technical awe",
+      "info_density": "Medium-high: visual explainer panels turning a prose essay into crisp industrial-kabbalistic imagery.",
+      "handoff": "Now imagine giving that machine a soul."
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch009.txt:L30-L34",
+      "story_job": "Escalate from one ensouled laptop to a liquid-nitrogen Cray supercomputer and the Shem haMephorash.",
+      "reader_enters_with": "Computers only fail at Llull because they lack a divine spark.",
+      "reader_leaves_with": "One ensouled laptop equals the entire world's sweatshops and bootstraps straight to godlike power.",
+      "beats": [
+        "One laptop equals a thousand sweatshops",
+        "The liquid-nitrogen Cray supercomputer and Shem haMephorash"
+      ],
+      "tone": "Intoxicating, slightly dizzying ambition",
+      "info_density": "Low-medium: let the visual escalation breathe across a big dramatic page.",
+      "handoff": "Back to the quiet bedroom: Ana asks if Aaron will tell Erica."
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch009.txt:L35-L50",
+      "story_job": "Lock in secrecy from Erica, have Ana copy the Vital Name from Aaron's mind, and introduce Sarah and Captain Smith.",
+      "reader_enters_with": "An ensouled computer could remake the world.",
+      "reader_leaves_with": "Ana now holds a copy of the Vital Name too, and they must use Aaron's Macbook Sarah because Llull only runs on Macs.",
+      "beats": [
+        "Don't tell Erica",
+        "You trusted me / didn't have a choice",
+        "Ana plucks the Vital Name from Aaron's mind",
+        "Introduce Sarah and Captain Smith",
+        "Kabbalistically appropriate punchline"
+      ],
+      "tone": "Dry, warm, conspiratorial banter",
+      "info_density": "Medium: snappy two-person banter with one crucial plot beat (Ana taking the Name).",
+      "handoff": "Aaron's mind wanders to apples and knowledge."
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch009.txt:L50-L55",
+      "story_job": "Deliver the eerie, deadpan 'apples and knowledge' riff and land the quiet, solemn moment before they cross the threshold.",
+      "reader_enters_with": "They are about to ensoul Aaron's Macbook Sarah.",
+      "reader_leaves_with": "The mythic weight of apples and knowledge casts a brief chill over the room before Ana steadies Aaron.",
+      "beats": [
+        "Mythic triptych: Eden, Newton, Turing",
+        "Deadpan Wikipedia-style apple/knowledge turn",
+        "The apple logo glowing balefully",
+        "Ana steadies Aaron before the ritual"
+      ],
+      "tone": "Uncanny lyricism undercut by deadpan encyclopedia humor, then quiet gravity",
+      "info_density": "Medium: mythic watercolor triptych shifting abruptly into quiet human tenderness.",
+      "handoff": "Page turn: Aaron launches Llull and speaks the Vital Name."
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch009.txt:L56-L64",
+      "story_job": "Run Llull, have Aaron bless the laptop with the 58-letter Vital Name while Erica yells from the hall, and close on total silence.",
+      "reader_enters_with": "Aaron is about to speak the Vital Name over his laptop running Llull.",
+      "reader_leaves_with": "Aaron completes the Name over Sarah while Erica yells about dark rituals, and nothing visibly happens.",
+      "beats": [
+        "Launch Llull on autopilot",
+        "Aaron raises his hand in papal benediction and begins the Name",
+        "Erica yells from the hallway",
+        "Aaron finishes the six MEHs; laptop sits unchanged"
+      ],
+      "tone": "Mock-solemn grandeur undercut by roommate comedy, ending on a quiet beat",
+      "info_density": "Low: cinematic pacing, comic interruption, and a deadpan anti-climax close.",
+      "handoff": "Chapter end: transition to the flashback of how Aaron met Ana (ch005)."
+    }
+  ]
+}
