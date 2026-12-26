@@ -1,0 +1,295 @@
+{
+  "chapter": "ch002",
+  "title": "Interlude א: The Cracks In The Sky + Chapter 2: Arise To Spiritual Strife",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 14,
+  "reader_promise": "First, the day an archangel phoned Richard Nixon to apologize for breaking the universe. Then, fifty years on, the least threatening outlaws in America meet in a basement to sing the stolen Names of God.",
+  "must_include": [
+    "Missing Tuesdays and the third repeated Friday",
+    "The red phone is a prop with no line",
+    "Uriel's full apology, including 'STILL MOSTLY METAPHORICAL' and the piano",
+    "Nixon plays Bach perfectly",
+    "Ana in person: short, pale blonde bun, pale blue eyes",
+    "Pirindiel, the lone angel",
+    "The Denver raid: thirteen dead",
+    "Sentinel tattoos track protected Names",
+    "The Vanishing Name leads to a complementary situation",
+    "The Pig Latin punchline as the last words of the chapter"
+  ],
+  "asset_gaps_before_director_briefs": [
+    {
+      "id": "char-006 (proposed)",
+      "need": "Reference card for Richard Nixon, 1969: dark suit, pajamas for page 1",
+      "risk": "Five consecutive pages depend on a stable likeness"
+    },
+    {
+      "id": "char-007 (proposed)",
+      "need": "Light reference for the head of the Weather Bureau: rumpled government suit, folder of cloud photographs",
+      "risk": "He appears on three pages and could drift or be confused with Helms"
+    },
+    {
+      "id": "char-010 (proposed)",
+      "need": "Reference card for Bill Dodd, who returns in ch006 and ch008. The source gives no physical description, so the design is free",
+      "risk": "A throwaway face here would be locked in by accident"
+    },
+    {
+      "id": "char-011 (proposed)",
+      "need": "Light reference for Karen Happick. The source gives no physical description",
+      "risk": "Low: one panel"
+    },
+    {
+      "id": "char-004 height and hair",
+      "need": "Erica's card should be tall and dark-haired (ch010.txt:L33)",
+      "risk": "Contrast with short, blonde Ana would be lost"
+    },
+    {
+      "id": "set-006 / set-007 (proposed)",
+      "need": "Oval Office with the red phone, and the East Room with the Steinway",
+      "risk": "The phone's loose cord must match on pages 3 and 4"
+    },
+    {
+      "id": "set-009 to set-012 (proposed)",
+      "need": "Cloud cathedral over the Rockies; Ithaca exterior; Denver living room; ornate explainer style",
+      "risk": "Ithaca's exterior is destroyed in ch011, so it needs one fixed design"
+    },
+    {
+      "id": "lettering styles",
+      "need": "angelic (Uriel), verse, song, imagined, as well as the approved telepathy frame",
+      "risk": "Five voices share this chapter and must be told apart"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch005.txt:L3-L12",
+      "story_job": "Drop the reader into 1969: the sky is broken, time is misbehaving, and the President is baffled.",
+      "reader_enters_with": "Apollo 8 cracked the sky in 1968.",
+      "reader_leaves_with": "The damage reached time itself: no Tuesdays, and this is the third Friday running.",
+      "beats": [
+        "Establish the broken sky over Washington",
+        "Nixon's expectations",
+        "What he got instead",
+        "Friday, again"
+      ],
+      "tone": "Deadpan political farce under an eerie sky",
+      "info_density": "Medium: one situation, stated plainly, with pictures carrying the strangeness.",
+      "handoff": "Nixon goes looking for someone to blame."
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch005.txt:L13-L24",
+      "story_job": "Exhaust every human authority, so that only something inhuman is left to answer.",
+      "reader_enters_with": "Time is broken and the President wants it fixed.",
+      "reader_leaves_with": "No agency has an answer. Nixon is sure the cracks in the sky are the cause.",
+      "beats": [
+        "Helms denies everything",
+        "Nixon isn't having it",
+        "Helms is thrown out",
+        "Nobody knows",
+        "He looks up"
+      ],
+      "tone": "Rapid-fire bluster",
+      "info_density": "Medium: quick two-man dialogue, then one montage.",
+      "handoff": "Something has been trying to reach him."
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch005.txt:L25-L45",
+      "story_job": "Build the impossible phone, then ring it.",
+      "reader_enters_with": "Human institutions are useless.",
+      "reader_leaves_with": "A phone that connects to nothing has rung three days running at the same minute.",
+      "beats": [
+        "The red phone",
+        "It isn't connected",
+        "The interpreter gives up",
+        "The Weather Bureau reports",
+        "Cathedral clouds",
+        "It rings"
+      ],
+      "tone": "Absurd suspense",
+      "info_density": "Medium-high: the phone's impossibility must be clear before it rings.",
+      "handoff": "Page turn: he picks up."
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch005.txt:L46-L50",
+      "story_job": "Uriel introduces himself: awesome, apologetic and administrative.",
+      "reader_enters_with": "Something is calling on a phone that can't ring.",
+      "reader_leaves_with": "An archangel runs the universe's machinery. It is badly damaged, and he is sorry.",
+      "beats": [
+        "The Archangel Uriel speaks",
+        "Nixon objects",
+        "How it looks from outside"
+      ],
+      "tone": "Cosmic majesty in the voice of a service notice",
+      "info_density": "One long speech given a whole page to breathe.",
+      "handoff": "Nixon has to test it."
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch005.txt:L51-L55",
+      "story_job": "Prove it's all true with one quiet, perfect joke.",
+      "reader_enters_with": "Uriel claims every human can now play the piano.",
+      "reader_leaves_with": "It's true, so everything else he said must be too.",
+      "beats": [
+        "A polite exit",
+        "The walk",
+        "The concerto",
+        "The President comments"
+      ],
+      "tone": "Hushed, elegant, then a punchline",
+      "info_density": "Sparse. Let the walk and the music take the room.",
+      "handoff": "Cut to 2017 and Aaron's side of the world."
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch006.txt:L6-L11",
+      "story_job": "Introduce Ithaca and sell its members as dangerous fanatics, then reveal who they are.",
+      "reader_enters_with": "The world has been strange since 1969. Aaron is on his way home from his discovery.",
+      "reader_leaves_with": "Unitarians are an outlawed resistance, and they look like programmers.",
+      "beats": [
+        "Ithaca from the street",
+        "Down the stairs",
+        "Dangerous men",
+        "The reveal"
+      ],
+      "tone": "Mock-thriller",
+      "info_density": "Medium: narration plays straight against ordinary pictures.",
+      "handoff": "We go down the stairs with Aaron."
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch006.txt:L12-L18",
+      "story_job": "Put faces to Erica and, above all, Ana.",
+      "reader_enters_with": "Ana has been only a voice in Aaron's head.",
+      "reader_leaves_with": "Erica leads the group. Ana is here in person, funny and unimpressed.",
+      "beats": [
+        "Meet Erica",
+        "Aaron's excuse",
+        "Ana, at last",
+        "Commentary"
+      ],
+      "tone": "Warm and quick",
+      "info_density": "Light: greetings and one important first look.",
+      "handoff": "Erica calls the meeting to order."
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch006.txt:L19-L45",
+      "story_job": "Show the faith's fire, and the one real angel who can't live up to it.",
+      "reader_enters_with": "The meeting is starting.",
+      "reader_leaves_with": "These people mean it. Their angel is lost, and Ana distrusts easy righteousness.",
+      "beats": [
+        "Erica recites",
+        "Tall angels",
+        "Meet Pirindiel",
+        "Ana disapproves",
+        "The last line"
+      ],
+      "tone": "Rousing, undercut by embarrassment",
+      "info_density": "Medium: verse in short pieces, each with a reaction.",
+      "handoff": "Erica turns from poetry to news."
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch006.txt:L46-L49",
+      "story_job": "Make the danger real: eleven people like these died five days ago.",
+      "reader_enters_with": "The group seems harmless, even silly.",
+      "reader_leaves_with": "UNSONG raids can kill. The group has chosen to go on.",
+      "beats": [
+        "A house like this one",
+        "The door",
+        "The Tempestuous Name",
+        "After",
+        "Erica's vow"
+      ],
+      "tone": "Grave; the comedy stops",
+      "info_density": "Low text, strong images.",
+      "handoff": "The safety talk falls to Aaron, of all people."
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch006.txt:L50-L62",
+      "story_job": "Two speeches at once: what Aaron says, and what he knows.",
+      "reader_enters_with": "Everyone needs to believe they are safe.",
+      "reader_leaves_with": "How UNSONG tracks people, and that Aaron breaks every rule he teaches.",
+      "beats": [
+        "The wrong man for the job",
+        "Spoken: the plan",
+        "Imagined: the truth",
+        "Spoken: Sentinels",
+        "Imagined: confession",
+        "Both agree on one thing"
+      ],
+      "tone": "Split-screen comedy with a cold floor under it",
+      "info_density": "High but orderly: the left side is spoken, the right side is imagined.",
+      "handoff": "Choir begins."
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch006.txt:L62-L71",
+      "story_job": "Explain UNSONG and the resistance in one image.",
+      "reader_enters_with": "UNSONG is dangerous, but why does it exist?",
+      "reader_leaves_with": "Names were discovered, then owned, then policed. These people steal them back.",
+      "beats": [
+        "1968: the Names appear",
+        "The patents",
+        "UNSONG",
+        "The resistance",
+        "Choir Director"
+      ],
+      "tone": "Mythic history, then a shrug",
+      "info_density": "High information carried by one descending picture.",
+      "handoff": "Aaron begins the lesson."
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch006.txt:L72-L85",
+      "story_job": "Teach the Vanishing Name's rule so clearly that readers remember it in ch015.",
+      "reader_enters_with": "The choir learns stolen Names.",
+      "reader_leaves_with": "The Vanishing Name teleports you, but only into the same kind of trouble.",
+      "beats": [
+        "Fresh meat",
+        "What it does",
+        "First hooligans",
+        "Second try",
+        "The warning"
+      ],
+      "tone": "Showman's patter",
+      "info_density": "Medium-high: one rule, one funny example, one warning.",
+      "handoff": "The choir sings."
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch006.txt:L86-L102",
+      "story_job": "Let us enjoy the choir while Ana wrecks Aaron's concentration.",
+      "reader_enters_with": "The Name is dangerous to speak, and they are about to sing it.",
+      "reader_leaves_with": "Song is how people memorize Names. Ana wants Aaron's news.",
+      "beats": [
+        "Why they sing",
+        "Call and response",
+        "Heckling",
+        "Whale pun",
+        "He loses his place"
+      ],
+      "tone": "Joyful, with heckling",
+      "info_density": "Light: call and response, short beats.",
+      "handoff": "Page turn into the full chorus."
+    },
+    {
+      "page": 14,
+      "source_span": "source/chapters/ch006.txt:L102-L107",
+      "story_job": "Give the choir its glory, then the punchline.",
+      "reader_enters_with": "Singing a real Name should have triggered it.",
+      "reader_leaves_with": "They sing the sacred Names of God in Pig Latin.",
+      "beats": [
+        "The chorus",
+        "Every Wednesday night"
+      ],
+      "tone": "Sublime, then ridiculous",
+      "info_density": "One splash, three captions, one last line.",
+      "handoff": "Ends the chapter. The next opens on Aaron's magazine essay."
+    }
+  ]
+}
