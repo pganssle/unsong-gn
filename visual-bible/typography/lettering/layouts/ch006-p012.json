@@ -1,0 +1,242 @@
+{
+ "art": "chapters/ch006/clean-art/page-012.png",
+ "script": [
+  "ch006",
+  12
+ ],
+ "items": [
+  {
+   "voice": "caption",
+   "at": [
+    137,
+    139
+   ],
+   "from": [
+    1,
+    "captions",
+    0
+   ],
+   "breaks": [
+    5,
+    5
+   ]
+  },
+  {
+   "voice": "caption",
+   "at": [
+    137,
+    279
+   ],
+   "from": [
+    1,
+    "captions",
+    1
+   ],
+   "breaks": [
+    6,
+    5,
+    4,
+    3,
+    3,
+    4,
+    2
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    730,
+    210
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    3
+   ],
+   "tail": [
+    645,
+    410
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1160,
+    240
+   ],
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    3,
+    3
+   ],
+   "tail": [
+    1055,
+    435
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    348,
+    1221
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    4,
+    4,
+    4,
+    3,
+    3
+   ],
+   "tail": [
+    390,
+    1525
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    785,
+    1280
+   ],
+   "from": [
+    2,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "tail": [
+    755,
+    1575
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1232,
+    1216
+   ],
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    3,
+    3,
+    3,
+    1
+   ],
+   "tail": [
+    1315,
+    1480
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1676,
+    1258
+   ],
+   "from": [
+    3,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    2
+   ],
+   "tail": [
+    1695,
+    1515
+   ]
+  },
+  {
+   "voice": "caption",
+   "at": [
+    1067,
+    1920
+   ],
+   "from": [
+    3,
+    "captions",
+    0
+   ],
+   "breaks": [
+    4,
+    5,
+    4,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    290,
+    2380
+   ],
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    4,
+    3
+   ],
+   "tail": [
+    480,
+    2520
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1740,
+    2420
+   ],
+   "from": [
+    4,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    1,
+    2
+   ],
+   "tail": [
+    1540,
+    2580
+   ]
+  }
+ ]
+}

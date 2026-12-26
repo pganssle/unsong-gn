@@ -1,0 +1,190 @@
+{
+ "art": "visual-bible/typography/tests/page16-unlettered-codex.png",
+ "script": [
+  "ch002",
+  7
+ ],
+ "keep_clear": [
+  [
+   427,
+   316,
+   532,
+   461
+  ],
+  [
+   623,
+   350,
+   717,
+   478
+  ],
+  [
+   1186,
+   410,
+   1365,
+   623
+  ],
+  [
+   1556,
+   333,
+   1783,
+   606
+  ],
+  [
+   887,
+   1178,
+   1135,
+   1468
+  ],
+  [
+   751,
+   2261,
+   1024,
+   2534
+  ],
+  [
+   1365,
+   2347,
+   1502,
+   2517
+  ],
+  [
+   1574,
+   2410,
+   1732,
+   2569
+  ]
+ ],
+ "items": [
+  {
+   "voice": "caption",
+   "at": [
+    128,
+    868
+   ],
+   "lines": [
+    "ERICA LOWRY: our fearless",
+    "leader, and editor of the",
+    "_Stevensite Standard_"
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1180,
+    222
+   ],
+   "lines": [
+    "AARON! I WAS",
+    "WORRIED YOU WOULDN’T",
+    "MAKE IT!"
+   ],
+   "tail": [
+    1203,
+    320
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1628,
+    878
+   ],
+   "tail": [
+    1640,
+    640
+   ],
+   "bend": -0.18,
+   "from": [
+    2,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    5,
+    4,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "voice": "caption",
+   "at": [
+    150,
+    1112
+   ],
+   "lines": [
+    "ANA THURMOND"
+   ]
+  },
+  {
+   "voice": "caption",
+   "at": [
+    214,
+    1220
+   ],
+   "lines": [
+    "Love of my life",
+    "and partner in Biblical",
+    "whale pun telepathy."
+   ]
+  },
+  {
+   "voice": "caption",
+   "at": [
+    1590,
+    1958
+   ],
+   "lines": [
+    "She was reading",
+    "a book and pretending",
+    "to ignore everybody."
+   ]
+  },
+  {
+   "voice": "caption",
+   "at": [
+    130,
+    2202
+   ],
+   "lines": [
+    "Bill Dodd and Karen Happick",
+    "came through the door",
+    "arm in arm."
+   ]
+  },
+  {
+   "voice": "telepathy",
+   "at": [
+    413,
+    2587
+   ],
+   "room": [
+    227,
+    2485,
+    600,
+    2690
+   ],
+   "lines": [
+    "Oh no, they’ve",
+    "finally started dating.",
+    "God Most High",
+    "help them both."
+   ]
+  }
+ ],
+ "panels": [
+  [
+   106,
+   108,
+   934,
+   1044
+  ],
+  [
+   968,
+   108,
+   1941,
+   1044
+  ]
+ ]
+}

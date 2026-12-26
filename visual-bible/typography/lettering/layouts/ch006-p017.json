@@ -1,0 +1,148 @@
+{
+ "art": "chapters/ch006/clean-art/page-017.png",
+ "script": [
+  "ch006",
+  17
+ ],
+ "items": [
+  {
+   "voice": "caption",
+   "at": [
+    137,
+    139
+   ],
+   "from": [
+    1,
+    "captions",
+    0
+   ],
+   "breaks": [
+    4,
+    4,
+    3,
+    5,
+    4,
+    6,
+    5,
+    4
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1688,
+    250
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    1,
+    4
+   ],
+   "tail": [
+    1520,
+    450
+   ]
+  },
+  {
+   "voice": "telepathy",
+   "at": [
+    1068,
+    1224
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    1
+   ],
+   "tail": [
+    835,
+    1330
+   ],
+   "frame": "cream"
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1630,
+    1810
+   ],
+   "from": [
+    2,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    4,
+    2,
+    6,
+    4,
+    5,
+    6
+   ],
+   "tail": [
+    1410,
+    1595
+   ]
+  },
+  {
+   "voice": "telepathy",
+   "at": [
+    280,
+    2200
+   ],
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    1,
+    1
+   ],
+   "tail": [
+    575,
+    2285
+   ],
+   "frame": "cream"
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1680,
+    2810
+   ],
+   "from": [
+    3,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    5,
+    5,
+    3,
+    3,
+    4,
+    4,
+    5,
+    8
+   ],
+   "tail": [
+    1435,
+    2550
+   ],
+   "stress": [
+    15
+   ]
+  }
+ ]
+}

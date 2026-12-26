@@ -1,0 +1,157 @@
+{
+ "script": [
+  "ch003",
+  7
+ ],
+ "panels": {
+  "1": [
+   109,
+   112,
+   1939,
+   822
+  ],
+  "2": [
+   0,
+   858,
+   2048,
+   1198
+  ],
+  "3": [
+   109,
+   1234,
+   799,
+   2154
+  ],
+  "4": [
+   835,
+   1234,
+   1939,
+   2154
+  ],
+  "5": [
+   109,
+   2190,
+   1939,
+   2960
+  ]
+ },
+ "place": [
+  {
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "lines": 4,
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "lines": 2,
+   "corner": "bottom-left",
+   "shift": [
+    40,
+    0
+   ]
+  },
+  {
+   "from": [
+    1,
+    "dialogue",
+    2
+   ],
+   "lines": 1,
+   "corner": "bottom-right",
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "lines": 1,
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    3,
+    "dialogue",
+    1
+   ],
+   "lines": 5,
+   "corner": "top-left",
+   "shift": [
+    0,
+    130
+   ]
+  },
+  {
+   "from": [
+    3,
+    "dialogue",
+    2
+   ],
+   "lines": 2,
+   "corner": "bottom-left",
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "lines": 6,
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    4,
+    "dialogue",
+    1
+   ],
+   "lines": 4,
+   "corner": "bottom-right",
+   "shift": [
+    0,
+    0
+   ]
+  },
+  {
+   "from": [
+    5,
+    "dialogue",
+    0
+   ],
+   "lines": 5,
+   "corner": "top-right",
+   "shift": [
+    0,
+    0
+   ]
+  }
+ ]
+}

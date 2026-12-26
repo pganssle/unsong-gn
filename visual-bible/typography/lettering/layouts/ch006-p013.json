@@ -1,0 +1,221 @@
+{
+ "art": "chapters/ch006/clean-art/page-013.png",
+ "script": [
+  "ch006",
+  13
+ ],
+ "items": [
+  {
+   "voice": "speech",
+   "at": [
+    340,
+    260
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    5,
+    4,
+    6
+   ],
+   "tail": [
+    375,
+    570
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    835,
+    395
+   ],
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    5,
+    5,
+    4
+   ],
+   "tail": [
+    835,
+    650
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    555,
+    555
+   ],
+   "from": [
+    1,
+    "dialogue",
+    2
+   ],
+   "breaks": [
+    2,
+    2
+   ],
+   "tail": [
+    440,
+    655
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1521,
+    334
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    6,
+    6,
+    6,
+    7,
+    6,
+    10,
+    9,
+    9
+   ],
+   "tail": [
+    1580,
+    740
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    319,
+    1694
+   ],
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    3,
+    3,
+    3,
+    3,
+    4
+   ],
+   "tail": [
+    345,
+    2050
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    749,
+    1726
+   ],
+   "from": [
+    3,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3
+   ],
+   "tail": [
+    765,
+    2070
+   ]
+  },
+  {
+   "voice": "sfx",
+   "at": [
+    575,
+    2340
+   ],
+   "from": [
+    3,
+    "sfx",
+    0
+   ],
+   "breaks": [
+    1
+   ],
+   "size": 76,
+   "angle": 10
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1486,
+    1785
+   ],
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    10,
+    6,
+    7,
+    9,
+    5,
+    9
+   ],
+   "tail": [
+    1375,
+    2165
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1760,
+    2000
+   ],
+   "from": [
+    4,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    1
+   ],
+   "tail": [
+    1645,
+    2135
+   ]
+  },
+  {
+   "voice": "caption",
+   "at": [
+    1511,
+    2812
+   ],
+   "from": [
+    4,
+    "captions",
+    0
+   ],
+   "breaks": [
+    5,
+    5
+   ]
+  }
+ ]
+}

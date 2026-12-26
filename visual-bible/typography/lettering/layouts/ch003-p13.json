@@ -1,0 +1,172 @@
+{
+ "art": "visual-bible/typography/tests/ch003-p13-book-relettered-base.png",
+ "script": [
+  "ch003",
+  13
+ ],
+ "keep_clear": [
+  [
+   580,
+   420,
+   760,
+   610
+  ],
+  [
+   1000,
+   1800,
+   1180,
+   2020
+  ]
+ ],
+ "items": [
+  {
+   "voice": "uriel",
+   "at": [
+    721,
+    243
+   ],
+   "cover": [
+    512,
+    133,
+    983,
+    345
+   ],
+   "lines": [
+    "This Will Be Very",
+    "Hard And Neither",
+    "Of Us Will Enjoy It."
+   ],
+   "tail": [
+    618,
+    398
+   ]
+  },
+  {
+   "voice": "uriel",
+   "at": [
+    1604,
+    262
+   ],
+   "cover": [
+    1386,
+    135,
+    1913,
+    389
+   ],
+   "lines": [
+    "You Will Have To Stay",
+    "Here, In The Hurricane,",
+    "Without Any Friends",
+    "To Talk To."
+   ]
+  },
+  {
+   "voice": "uriel",
+   "at": [
+    1580,
+    1173
+   ],
+   "cover": [
+    1240,
+    1044,
+    1920,
+    1302
+   ],
+   "lines": [
+    "The System Of The World",
+    "Is Gradually Decaying",
+    "And One Day Soon It Will",
+    "Fall Apart Entirely."
+   ]
+  },
+  {
+   "voice": "uriel",
+   "at": [
+    1580,
+    1494
+   ],
+   "cover": [
+    1240,
+    1333,
+    1920,
+    1644
+   ],
+   "lines": [
+    "The Job Of Maintaining It",
+    "Until That Moment Is",
+    "Thankless And Unpleasant",
+    "And You Can Never Stop",
+    "Or Else Everyone Dies."
+   ]
+  },
+  {
+   "voice": "uriel",
+   "at": [
+    1610,
+    1909
+   ],
+   "cover": [
+    1415,
+    1780,
+    1915,
+    2039
+   ],
+   "lines": [
+    "You Will Start By",
+    "Memorizing The Book",
+    "Of Jezuboad While I Fix",
+    "Continental Drift."
+   ]
+  },
+  {
+   "voice": "uriel",
+   "at": [
+    1757,
+    2134
+   ],
+   "cover": [
+    1667,
+    2074,
+    1847,
+    2191
+   ],
+   "lines": [
+    "Read."
+   ]
+  }
+ ],
+ "elsewhere": [
+  "I'll enjoy it!",
+  "I can be friends with you!",
+  "I can help!",
+  "1) And it came to pass that in the eighth year of Ahab, Jezuboad made a burnt offering in the Temple of the Lord.",
+  "4) Then out of a fiery cloud before him there appeared the Archangel Uriel, whose eyes shone like the sun. 5) And he said with a mighty voice:",
+  "6) “OKAY, LET ME CLEAR ALL OF THIS CONFUSION UP RIGHT NOW, SO NO ONE ELSE EVER HAS TO WORRY ABOUT IT…”"
+ ],
+ "panels": [
+  [
+   104,
+   104,
+   1010,
+   978
+  ],
+  [
+   1038,
+   104,
+   1944,
+   978
+  ],
+  [
+   104,
+   1007,
+   1944,
+   1717
+  ],
+  [
+   104,
+   1746,
+   1944,
+   2345
+  ]
+ ]
+}
