@@ -36,10 +36,10 @@ Portrait 2:3 comic page with warm flashback margins. Four horizontal panels: Pan
 - Panel 2: over Eli's shoulder toward Ally and Bill, with Eli in profile in the foreground.
 - Panel 3: the front door is in the west wall.
 - Panel 4: Ana's empty chair is in the left foreground.
-- Panel 1 3D view: `visual-bible/tests/ch006-interiors/dining-13/p02-1.png`
-- Panel 2 3D view: `visual-bible/tests/ch006-interiors/dining-13/p02-2.png`
-- Panel 3 3D view: `visual-bible/tests/ch006-interiors/dining-13/p02-3.png`
-- Panel 4 3D view: `visual-bible/tests/ch006-interiors/dining-13/p02-4.png`
+- Panel 1 3D view: `visual-bible/staging/ch006-interiors/dining-13/p02-1.png`
+- Panel 2 3D view: `visual-bible/staging/ch006-interiors/dining-13/p02-2.png`
+- Panel 3 3D view: `visual-bible/staging/ch006-interiors/dining-13/p02-3.png`
+- Panel 4 3D view: `visual-bible/staging/ch006-interiors/dining-13/p02-4.png`
 - Follow the 3D views for the room, furniture, positions and camera, even where another note differs. Faces, hands, clothes and props come from the brief and the character cards.
 - Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`.
 

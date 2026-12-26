@@ -34,10 +34,10 @@ Portrait 2:3 comic page with warm flashback margins. Four balanced panels in two
 - Panel 1: over Bill's shoulder. Eli is across the table, with Erica in the kitchen doorway behind.
 - Panels 2 and 3: Aaron and Bill are both on the north side, with Ally between them.
 - Panel 4: Zoe is on the south side, so show a profile or three-quarter view from beside Erica's end.
-- Panel 1 3D view: `visual-bible/tests/ch006-interiors/dining-14/p07-1.png`
-- Panel 2 3D view: `visual-bible/tests/ch006-interiors/dining-13/p07-2.png`
-- Panel 3 3D view: `visual-bible/tests/ch006-interiors/dining-13/p07-3.png`
-- Panel 4 3D view: `visual-bible/tests/ch006-interiors/dining-13/p07-4.png`
+- Panel 1 3D view: `visual-bible/staging/ch006-interiors/dining-14/p07-1.png`
+- Panel 2 3D view: `visual-bible/staging/ch006-interiors/dining-13/p07-2.png`
+- Panel 3 3D view: `visual-bible/staging/ch006-interiors/dining-13/p07-3.png`
+- Panel 4 3D view: `visual-bible/staging/ch006-interiors/dining-13/p07-4.png`
 - Follow the 3D views for the room, furniture, positions and camera, even where another note differs. Faces, hands, clothes and props come from the brief and the character cards.
 - Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`.
 

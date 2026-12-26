@@ -1,6 +1,6 @@
 # Floor plan: the back yard ritual (Chapter 6, page 16 panels 3-4 and page 17)
 
-**Status: agreed by Claude and Gemini (2026-12-25). Ready for final art.** The user left staging to the two of them (2026-12-25).
+**Status: room layout and seats agreed by both reviewers (2026-12-25).** The project owner has left staging to them. Use the 3D views for where things are, not for framing: the people come first (see `docs/review-checklist.md`). The camera notes below are suggestions.
 
 It follows the current page 16, panel 3, so that panel can probably stay.
 

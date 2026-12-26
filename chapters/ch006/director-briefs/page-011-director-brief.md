@@ -32,8 +32,8 @@ Portrait 2:3 comic page. Massive explosive full-bleed Renaissance-farce chaos pa
 - The camera stays south of the table, so Ana's end is on the left and Erica's end, by the kitchen, is on the right.
 - Panel 1: Pirindiel charges from left to right along the open south side, toward Erica at the kitchen doorway with the cake. Ana and Ally pull at the book on the LEFT, in front of Aaron. Bill is between them and Erica.
 - Panel 3: Pirindiel has stopped near Erica, on the right. Aaron stands on the north side, on the left. Everyone else is at their own place.
-- Panel 1 3D view: `visual-bible/tests/ch006-interiors/dining-13/p11-1.png`
-- Panel 3 3D view: `visual-bible/tests/ch006-interiors/dining-13/p11-3.png`
+- Panel 1 3D view: `visual-bible/staging/ch006-interiors/dining-13/p11-1.png`
+- Panel 3 3D view: `visual-bible/staging/ch006-interiors/dining-13/p11-3.png`
 - Follow the 3D views for the room, furniture, positions and camera, even where another note differs. Faces, hands, clothes and props come from the brief and the character cards.
 - Table, windows and clothes: follow "The same on every page" in `visual-bible/seating/ch006-dinner.md`.
 
