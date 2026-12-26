@@ -1,0 +1,36 @@
+name: Index site
+
+# scripts/publish_release.py starts this once a release's files are online, so
+# the index never links to a file that isn't there yet.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Skip the artwork, which is most of the repository.
+          filter: blob:none
+          sparse-checkout: |
+            scripts
+            site
+      - run: python3 scripts/build_site.py --output-dir _site
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v5

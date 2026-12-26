@@ -28,7 +28,10 @@ See [STATUS.md](STATUS.md) before editing or rendering anything — it tracks wh
 ├── chapters/
 │   └── chNNN/                  # Plans, scripts, storyboards, director briefs, clean art, finished pages
 └── scripts/
-    └── build_release.py        # PDF, CBZ, and fixed-layout EPUB3 builder
+    ├── build_release.py        # PDF, CBZ, and fixed-layout EPUB3 builder
+    ├── publish_release.py      # Versioned GitHub releases
+    ├── build_site.py           # Index site and RSS feeds
+    └── release_manifest.py     # Reads and writes releases.json
 ```
 
 ### Optional local dependencies
@@ -75,6 +78,24 @@ python3 scripts/build_release.py --books book-1 --include-galleries  # append re
 ```
 
 Book volumes omit the character and setting reference galleries by default so the reading copy doesn't spoil later chapters.
+
+## Publishing
+
+Each GitHub release is one update. It holds the chapters that changed plus every volume that contains them. That means the book and, once two or more books have released chapters, an omnibus of everything. Files are versioned separately, so one release might hold `unsong-ch001-v2.epub` and `unsong-book-1-v7.epub`.
+
+```bash
+make publish-plan                                    # what would be released
+make publish-prepare NOTES="Redrew chapter 1, page 3"  # build it and record it in releases.json
+git add releases.json site && git commit && git push      # on main
+make publish                                         # upload it and refresh the index site
+```
+
+- Pages come from the current commit, so uncommitted art is never released.
+- Chapters without an `APPROVED` file are skipped. Add `PUBLISH_FLAGS=--include-drafts` to release them, marked as drafts.
+- Add `CHAPTERS="ch001 ch003"` to release only some of the changed chapters. The others go into the books as they were last released.
+- After changing how files are rendered, increase `RENDER_VERSION` in `scripts/publish_release.py` to re-release everything.
+
+`publish-prepare` also saves small copies of the book covers for the index in `site/covers/`. The index site lists the current version of everything and has two RSS feeds, `chapters.xml` and `books.xml`. `make site` previews it in `output/site/`. To deploy it, set the source to "GitHub Actions" under Settings → Pages (once per repository).
 
 ## Programmatic lettering and checks
 

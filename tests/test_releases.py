@@ -1,0 +1,326 @@
+from __future__ import annotations
+
+from collections.abc import Callable, Mapping
+import datetime
+import email.utils
+import json
+import os
+import pathlib
+import subprocess
+import xml.etree.ElementTree as ET
+import zipfile
+
+from PIL import Image
+import pytest
+
+import build_site
+import publish_release
+import release_manifest
+
+NOW = datetime.datetime(2026, 12, 26, 12, tzinfo=datetime.UTC)
+
+
+def git(root: pathlib.Path, *args: str) -> str:
+    return subprocess.run(("git", *args), cwd=root, check=True, capture_output=True, text=True).stdout
+
+
+def draw(root: pathlib.Path, chapter: str, color: str, page: int = 1) -> None:
+    path = root / f"chapters/{chapter}/finished-pages/page-{page:03d}.png"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    Image.new("RGB", (20, 30), color).save(path)
+
+
+def commit(root: pathlib.Path) -> None:
+    git(root, "add", "-A")
+    git(root, "commit", "-qm", "change")
+
+
+def approve(root: pathlib.Path, chapter: str) -> None:
+    (root / f"chapters/{chapter}/APPROVED").touch()
+
+
+@pytest.fixture
+def repo(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Path:
+    for role in ("AUTHOR", "COMMITTER"):
+        monkeypatch.setenv(f"GIT_{role}_NAME", "Test")
+        monkeypatch.setenv(f"GIT_{role}_EMAIL", "test@example.com")
+    root = tmp_path / "repo"
+    root.mkdir()
+    git(root, "init", "-qb", "main")
+    (root / ".gitignore").write_text("output/\n")
+    (root / "plans").mkdir()
+    for path, book, chapters in (
+        ("comic-plan.json", "Book I", ("ch001", "ch002")),
+        ("plans/book2-comic-plan.json", "Book II", ("ch003",)),
+    ):
+        plan = {"book": book, "chapters": [{"id": c, "title": f"<{c}> & more"} for c in chapters]}
+        (root / path).write_text(json.dumps(plan))
+    for chapter in ("ch001", "ch002", "ch003"):
+        draw(root, chapter, "red")
+        approve(root, chapter)
+    commit(root)
+    return root
+
+
+Prepare = Callable[..., release_manifest.Release | None]
+
+
+@pytest.fixture
+def prepare(repo: pathlib.Path) -> Prepare:
+    def inner(*only: str, include_drafts: bool = False, save: bool = True) -> release_manifest.Release | None:
+        release = publish_release.prepare(repo, "Notes <1>", only, include_drafts, NOW)
+        if release is not None and save:
+            commit(repo)
+        return release
+
+    return inner
+
+
+def versions(release: release_manifest.Release | None) -> Mapping[str, int]:
+    assert release is not None
+    return {artifact.id: artifact.version for artifact in release.artifacts}
+
+
+def test_first_release_has_everything(prepare: Prepare) -> None:
+    assert versions(prepare()) == dict.fromkeys(("ch001", "ch002", "ch003", "book-1", "book-2", "omnibus"), 1)
+
+
+def test_update_cascades_only_to_volumes_containing_it(repo: pathlib.Path, prepare: Prepare) -> None:
+    prepare()
+    draw(repo, "ch001", "blue")
+    commit(repo)
+    release = prepare()
+    assert versions(release) == {"ch001": 2, "book-1": 2, "omnibus": 2}
+    assert release is not None and release.tag == "2026.12.26.2"
+    names = {path.name for path in (repo / "output/releases" / release.tag).iterdir()}
+    assert names == {
+        f"unsong-{name}-v2.{suffix}" for name in ("ch001", "book-1", "omnibus") for suffix in ("pdf", "cbz", "epub")
+    }
+
+
+def test_omnibus_starts_with_the_second_book(repo: pathlib.Path, prepare: Prepare) -> None:
+    assert versions(prepare("ch001")) == {"ch001": 1, "book-1": 1}
+    assert versions(prepare("ch002")) == {"ch002": 1, "book-1": 2}
+    release = prepare("ch003")
+    assert versions(release) == {"ch003": 1, "book-2": 1, "omnibus": 1}
+    assert release is not None
+    assert dict(release.artifacts[-1].contents) == {"ch001": 1, "ch002": 1, "ch003": 1}
+
+
+def test_nothing_changed(repo: pathlib.Path, prepare: Prepare) -> None:
+    prepare()
+    before = (repo / "releases.json").read_bytes()
+    assert prepare() is None
+    assert (repo / "releases.json").read_bytes() == before
+
+
+def test_uncommitted_pages_are_ignored(repo: pathlib.Path, prepare: Prepare) -> None:
+    prepare()
+    draw(repo, "ch001", "blue")
+    assert prepare() is None
+
+
+def book_pages(repo: pathlib.Path, release: release_manifest.Release | None) -> tuple[bytes, ...]:
+    assert release is not None
+    with zipfile.ZipFile(next((repo / "output/releases" / release.tag).glob("unsong-book-1-*.cbz"))) as cbz:
+        return tuple(cbz.read(name) for name in sorted(cbz.namelist()) if name.endswith(".jpg"))
+
+
+@pytest.mark.parametrize("approved", [True, False])
+def test_unselected_chapter_keeps_its_released_pages(
+    repo: pathlib.Path, prepare: Prepare, approved: bool
+) -> None:
+    before = book_pages(repo, prepare())
+    draw(repo, "ch001", "blue")
+    draw(repo, "ch002", "green")
+    if not approved:
+        (repo / "chapters/ch002/APPROVED").unlink()
+    commit(repo)
+    release = prepare("ch001")
+    after = book_pages(repo, release)
+    assert [old == new for old, new in zip(before, after, strict=True)] == [True, False, True, True]
+    assert release is not None
+    book = next(artifact for artifact in release.artifacts if artifact.id == "book-1")
+    assert dict(book.contents) == {"ch001": 2, "ch002": 1}
+
+
+def test_unapproved_chapters_need_a_flag(
+    repo: pathlib.Path, prepare: Prepare, capsys: pytest.CaptureFixture[str]
+) -> None:
+    (repo / "chapters/ch003/APPROVED").unlink()
+    commit(repo)
+    with pytest.raises(publish_release.ReleaseError, match="Not approved: ch003"):
+        prepare("ch003")
+    assert versions(prepare()) == {"ch001": 1, "ch002": 1, "book-1": 1}
+    assert "Skipping unapproved chapters: ch003" in capsys.readouterr().out
+    release = prepare(include_drafts=True)
+    assert versions(release) == {"ch003": 1, "book-2": 1, "omnibus": 1}
+    assert release is not None and all(artifact.draft for artifact in release.artifacts)
+
+
+def test_selecting_an_unchanged_chapter_is_an_error(prepare: Prepare) -> None:
+    prepare()
+    with pytest.raises(publish_release.ReleaseError, match="No committed changes"):
+        prepare("ch001")
+
+
+def test_preparing_twice_is_an_error(prepare: Prepare) -> None:
+    prepare(save=False)
+    with pytest.raises(publish_release.ReleaseError, match="already prepared"):
+        prepare()
+
+
+def test_builds_are_repeatable(repo: pathlib.Path, prepare: Prepare) -> None:
+    first = prepare(save=False)
+    (repo / "releases.json").unlink()
+    assert prepare() == first
+
+
+def test_manifest_round_trip(repo: pathlib.Path, prepare: Prepare) -> None:
+    release = prepare()
+    assert release_manifest.load(repo / "releases.json").releases == (release,)
+
+
+@pytest.fixture
+def github(repo: pathlib.Path, tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> pathlib.Path:
+    """Give the repository a local ``origin`` and record calls to a stand-in ``gh``."""
+    origin = tmp_path / "origin.git"
+    git(tmp_path, "init", "-q", "--bare", str(origin))
+    git(repo, "remote", "add", "origin", str(origin))
+    bin_dir = tmp_path / "bin"
+    bin_dir.mkdir()
+    log = tmp_path / "gh.log"
+    log.touch()
+    script = bin_dir / "gh"
+    script.write_text(
+        f'#!/bin/sh\necho "$@" >> "{log}"\n'
+        '[ "$1" = workflow ] && [ -n "$GH_WORKFLOW_FAILS" ] && exit 1\n'
+        '[ "$1" = release ] && git tag "$3" && git push -q origin "$3"\n'
+        "exit 0\n"
+    )
+    script.chmod(0o755)
+    monkeypatch.setenv("PATH", f"{bin_dir}{os.pathsep}{os.environ['PATH']}")
+    return log
+
+
+def test_publish(repo: pathlib.Path, prepare: Prepare, github: pathlib.Path) -> None:
+    release = prepare()
+    assert release is not None
+    git(repo, "push", "-q", "origin", "main")
+    assert publish_release.publish(repo) == release
+    calls = github.read_text()
+    assert calls.count("release create") == 1
+    assert all(file.name in calls for artifact in release.artifacts for file in artifact.files)
+    assert calls.splitlines()[-1] == "workflow run pages.yml --ref main"
+    with pytest.raises(publish_release.ReleaseError, match="already published"):
+        publish_release.publish(repo)
+
+
+def test_publish_says_when_only_the_site_failed(
+    repo: pathlib.Path, prepare: Prepare, github: pathlib.Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    monkeypatch.setenv("GH_WORKFLOW_FAILS", "1")
+    prepare()
+    git(repo, "push", "-q", "origin", "main")
+    with pytest.raises(publish_release.ReleaseError, match="was published, but the index site"):
+        publish_release.publish(repo)
+
+
+@pytest.mark.parametrize(
+    ("problem", "message"),
+    [
+        ("empty", "Nothing has been prepared"),
+        ("uncommitted", "Commit and push"),
+        ("unpushed", "isn't the tip of main"),
+        ("damaged", "isn't the file that was prepared"),
+        ("skipped", "never published"),
+    ],
+)
+def test_publish_refuses(
+    repo: pathlib.Path, prepare: Prepare, github: pathlib.Path, problem: str, message: str
+) -> None:
+    if problem != "empty":
+        release = prepare(save=problem != "uncommitted")
+        assert release is not None
+        if problem == "damaged":
+            next((repo / "output/releases" / release.tag).iterdir()).write_bytes(b"")
+        if problem == "skipped":
+            draw(repo, "ch001", "blue")
+            commit(repo)
+            prepare()
+    if problem not in {"uncommitted", "unpushed"}:
+        git(repo, "push", "-q", "origin", "main")
+    with pytest.raises(publish_release.ReleaseError, match=message):
+        publish_release.publish(repo)
+    assert github.read_text() == ""
+
+
+def test_command_line(repo: pathlib.Path, capsys: pytest.CaptureFixture[str]) -> None:
+    root = ("--root", str(repo))
+    assert publish_release.main((*root, "plan")) == 0
+    assert "book-1-v1: ch001-v1, ch002-v1" in capsys.readouterr().out
+    assert not (repo / "releases.json").exists()
+    assert publish_release.main((*root, "prepare", "--notes", "First")) == 0
+    assert publish_release.main((*root, "publish")) == 1
+    assert "Commit and push" in capsys.readouterr().err
+    commit(repo)
+    assert publish_release.main((*root, "prepare", "--notes", "Again")) == 0
+    assert "Nothing to release" in capsys.readouterr().out
+
+
+def test_site_lists_only_current_versions(repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path) -> None:
+    cover = repo / publish_release.COVER
+    cover.parent.mkdir(parents=True)
+    Image.new("RGB", (20, 30), "navy").save(cover)
+    commit(repo)
+    prepare()
+    draw(repo, "ch001", "blue")
+    commit(repo)
+    prepare()
+    site = tmp_path / "site"
+    assert build_site.main(("--manifest", str(repo / "releases.json"), "--covers", str(repo / "site/covers"), "--output-dir", str(site))) == 0
+
+    index = (site / "index.html").read_text()
+    assert "2026.12.26.2/unsong-ch001-v2.epub" in index
+    assert "2026.12.26/unsong-ch002-v1.epub" in index
+    assert "unsong-ch001-v1" not in index
+    assert "&lt;ch001&gt; &amp; more" in index
+
+    assert index.count("Issues 1–2 ·") == 1
+    assert "Issue ·" not in index
+    assert 'src="covers/omnibus.jpg?v=2"' in index
+    assert index.count("<img") == 1
+    with Image.open(site / "covers/omnibus.jpg") as cover:
+        assert cover.size == (480, 720)
+
+    guids = {}
+    for name in ("chapters", "books"):
+        items = ET.parse(site / f"{name}.xml").findall("./channel/item")
+        guids[name] = {item.findtext("guid", "").split("#")[1] for item in items}
+        for item in items:
+            enclosure = item.find("enclosure")
+            assert enclosure is not None
+            assert enclosure.get("type") == "application/epub+zip"
+            assert int(enclosure.get("length", "0")) > 0
+            assert email.utils.parsedate_to_datetime(item.findtext("pubDate", "")) == NOW
+    assert guids == {"chapters": {"ch001-v2", "ch002-v1", "ch003-v1"}, "books": {"book-1-v2", "book-2-v1", "omnibus-v2"}}
+
+
+@pytest.mark.parametrize(
+    ("ids", "expected"),
+    [
+        (("ch001",), "Issue 1"),
+        (("ch003", "ch001", "ch002"), "Issues 1–3"),
+        (("ch001", "ch003", "ch004"), "Issues 1, 3–4"),
+        (("b3-ch01",), "1 issue"),
+        (("ch001", "b3-ch01"), "2 issues"),
+    ],
+)
+def test_describe_issues(ids: tuple[str, ...], expected: str) -> None:
+    assert release_manifest.describe_issues(ids) == expected
+
+
+def test_empty_site(tmp_path: pathlib.Path) -> None:
+    build_site.build_site(release_manifest.Manifest(), tmp_path)
+    assert "Nothing has been released yet" in (tmp_path / "index.html").read_text()
+    assert ET.parse(tmp_path / "books.xml").findall("./channel/item") == []

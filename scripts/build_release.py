@@ -506,12 +506,13 @@ def write_formats(
 
 
 def chapter_heading(chapter_id: str, meta: ChapterMeta | None) -> tuple[str, str]:
+    """Return the comic's issue number and the title, which names the novel's chapters."""
     if meta is not None and meta.chapter_number is not None:
-        return (f"Chapter {meta.chapter_number}", meta.title)
+        return (f"Issue {meta.chapter_number}", meta.title)
     if meta is not None:
         return (chapter_id.upper(), meta.title)
     num = parse_chapter_number(chapter_id)
-    return (f"Chapter {num}" if num is not None else chapter_id.upper(), chapter_id)
+    return (f"Issue {num}" if num is not None else chapter_id.upper(), chapter_id)
 
 
 def build_chapter_release(
@@ -574,11 +575,11 @@ def build_book_release(
     numbers = tuple(meta.chapter_number for meta, _ in completed_meta if meta.chapter_number is not None)
     rising = all(a < b for a, b in itertools.pairwise(numbers))
     if len(numbers) != len(completed_meta) or not rising:
-        range_label = f"{len(completed_meta)} Chapters"
+        range_label = f"{len(completed_meta)} Issues"
     elif len(numbers) == 1:
-        range_label = f"Chapter {numbers[0]}"
+        range_label = f"Issue {numbers[0]}"
     else:
-        range_label = f"Chapters {numbers[0]}–{numbers[-1]}"
+        range_label = f"Issues {numbers[0]}–{numbers[-1]}"
 
     stem = output_dir / "books" / f"unsong-{plan.slug}"
     title = f"Unsong — {plan.title} ({range_label})"

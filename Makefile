@@ -1,13 +1,18 @@
 PYTHON ?= python3
 FORMATS ?= pdf,cbz,epub
 
-.PHONY: help release chapters books letter check clean
+.PHONY: help release chapters books publish-plan publish-prepare publish site test letter check clean
 
 help:
 	@echo "Targets:"
 	@echo "  make release   Build all per-chapter releases and per-book volumes into output/"
 	@echo "  make chapters  Build per-chapter PDF/CBZ/EPUB releases into output/chapters/"
 	@echo "  make books     Build per-book PDF/CBZ/EPUB volumes into output/books/"
+	@echo "  make publish-plan     Show which chapters and books the next GitHub release would contain"
+	@echo "  make publish-prepare NOTES='...'  Build that release and record it in releases.json"
+	@echo "  make publish          Upload the prepared release and refresh the index site"
+	@echo "  make site      Preview the index site and RSS feeds in output/site/"
+	@echo "  make test      Run the release tests"
 	@echo "  make letter    Regenerate programmatic lettering pages from clean-art/ + layouts/"
 	@echo "  make check     Run repository hygiene checks (absolute paths, symlinks, briefs)"
 	@echo "  make clean     Remove generated output/ artifacts"
@@ -20,6 +25,23 @@ chapters:
 
 books:
 	$(PYTHON) scripts/build_release.py --books --formats $(FORMATS)
+
+publish-plan:
+	$(PYTHON) scripts/publish_release.py plan $(CHAPTERS) $(PUBLISH_FLAGS)
+
+publish-prepare: export RELEASE_NOTES = $(value NOTES)
+publish-prepare:
+	@test -n "$$RELEASE_NOTES" || { echo "Set NOTES='what changed'" >&2; exit 1; }
+	$(PYTHON) scripts/publish_release.py prepare $(CHAPTERS) $(PUBLISH_FLAGS) --notes "$$RELEASE_NOTES"
+
+publish:
+	$(PYTHON) scripts/publish_release.py publish
+
+site:
+	$(PYTHON) scripts/build_site.py
+
+test:
+	uv run --with pytest --with pillow python -m pytest tests
 
 letter:
 	@set -e; \
