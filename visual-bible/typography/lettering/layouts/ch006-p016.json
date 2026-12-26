@@ -1,0 +1,187 @@
+{
+ "art": "chapters/ch006/clean-art/page-016.png",
+ "script": [
+  "ch006",
+  16
+ ],
+ "items": [
+  {
+   "voice": "speech",
+   "at": [
+    375,
+    284
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    4,
+    4,
+    3,
+    7,
+    5,
+    4,
+    5
+   ],
+   "tail": [
+    320,
+    520
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    870,
+    240
+   ],
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    2,
+    2
+   ],
+   "tail": [
+    745,
+    455
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    460,
+    955
+   ],
+   "from": [
+    1,
+    "dialogue",
+    2
+   ],
+   "breaks": [
+    4,
+    4,
+    2,
+    3,
+    3
+   ],
+   "tail": [
+    365,
+    685
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1290,
+    189
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    3,
+    2
+   ],
+   "tail": [
+    1290,
+    465
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1740,
+    240
+   ],
+   "from": [
+    2,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    3,
+    1,
+    2
+   ],
+   "tail": [
+    1615,
+    445
+   ],
+   "shout": true
+  },
+  {
+   "voice": "caption",
+   "at": [
+    26,
+    1146
+   ],
+   "from": [
+    3,
+    "captions",
+    0
+   ],
+   "breaks": [
+    5,
+    5,
+    6,
+    5,
+    5,
+    5,
+    4,
+    4
+   ],
+   "split": true
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1736,
+    2400
+   ],
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    4,
+    5,
+    4,
+    4
+   ],
+   "tail": [
+    1490,
+    2575
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    310,
+    2810
+   ],
+   "from": [
+    4,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    5,
+    4,
+    4
+   ],
+   "tail": [
+    595,
+    2650
+   ]
+  }
+ ]
+}
