@@ -1,0 +1,106 @@
+{
+ "script": [
+  "ch006",
+  2
+ ],
+ "panels": {
+  "1": [
+   109,
+   113,
+   1939,
+   793
+  ],
+  "2": [
+   109,
+   835,
+   1939,
+   1569
+  ],
+  "3": [
+   109,
+   1611,
+   1939,
+   2318
+  ],
+  "4": [
+   109,
+   2360,
+   1939,
+   2958
+  ]
+ },
+ "place": [
+  {
+   "from": [
+    1,
+    "captions",
+    0
+   ],
+   "corner": "top-left",
+   "lines": 7
+  },
+  {
+   "from": [
+    2,
+    "captions",
+    0
+   ],
+   "corner": "top-left",
+   "lines": 4
+  },
+  {
+   "from": [
+    2,
+    "captions",
+    1
+   ],
+   "corner": "top-centre",
+   "lines": 4
+  },
+  {
+   "from": [
+    2,
+    "captions",
+    2
+   ],
+   "corner": "top-right",
+   "lines": 3
+  },
+  {
+   "from": [
+    3,
+    "captions",
+    0
+   ],
+   "corner": "top-left",
+   "lines": 9
+  },
+  {
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "corner": "bottom-right",
+   "lines": 1
+  },
+  {
+   "from": [
+    4,
+    "captions",
+    0
+   ],
+   "corner": "top-left",
+   "lines": 4
+  },
+  {
+   "from": [
+    4,
+    "sfx",
+    0
+   ],
+   "corner": "bottom-right",
+   "lines": 1
+  }
+ ]
+}

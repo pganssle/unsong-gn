@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2048 3072" width="2048" height="3072">
+<rect width="100%" height="100%" fill="#f8f1e2"/>
+<image xlink:href="p03-1.png" x="109" y="113" width="822" height="1738"/>
+<image xlink:href="p03-2.png" x="973" y="113" width="966" height="766"/>
+<image xlink:href="p03-3.png" x="973" y="921" width="966" height="930"/>
+<image xlink:href="p03-4.png" x="0" y="1893" width="2048" height="1179"/>
+<rect x="134.8260870414863" y="139.0" width="330.3478259170274" height="156.0" fill="#faf9ee" fill-opacity=".76" stroke="#a95429" stroke-width="4"/>
+<rect x="999" y="139" width="571.73046875" height="196.25" fill="#faf9ee" fill-opacity=".76" stroke="#a95429" stroke-width="4"/>
+<rect x="999" y="947" width="427.89453125" height="196.25" fill="#faf9ee" fill-opacity=".76" stroke="#a95429" stroke-width="4"/>
+<rect x="1576.5383576474114" y="947.0" width="336.92328470517714" height="110.0" fill="#faf9ee" fill-opacity=".76" stroke="#a95429" stroke-width="4"/>
+<rect x="998.7588045122085" y="1621.0" width="390.48239097558314" height="204.0" fill="#faf9ee" fill-opacity=".76" stroke="#a95429" stroke-width="4"/>
+<rect x="1482.6058155575047" y="1669.0" width="430.78836888499063" height="156.0" fill="#faf9ee" fill-opacity=".76" stroke="#a95429" stroke-width="4"/>
+<rect x="26" y="1919" width="371.67578125" height="196.25" fill="#faf9ee" fill-opacity=".76" stroke="#a95429" stroke-width="4"/>
+<rect x="1693.8942985048539" y="1919.0" width="328.2114029902923" height="110.0" fill="#faf9ee" fill-opacity=".76" stroke="#a95429" stroke-width="4"/>
+</svg>

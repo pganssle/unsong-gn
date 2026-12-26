@@ -1,0 +1,213 @@
+{
+ "script": [
+  "ch006",
+  13
+ ],
+ "panels": {
+  "1": [
+   111,
+   113,
+   1071,
+   1514
+  ],
+  "2": [
+   1110,
+   113,
+   1932,
+   1514
+  ],
+  "3": [
+   111,
+   1556,
+   1002,
+   2956
+  ],
+  "4": [
+   1041,
+   1556,
+   1932,
+   2956
+  ]
+ },
+ "place": [
+  {
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    5,
+    4,
+    6
+   ]
+  },
+  {
+   "corner": "top-right",
+   "shift": [
+    0,
+    180
+   ],
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    5,
+    5,
+    4
+   ]
+  },
+  {
+   "corner": "bottom-left",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    1,
+    "dialogue",
+    2
+   ],
+   "breaks": [
+    2,
+    2
+   ]
+  },
+  {
+   "corner": "top-centre",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    6,
+    6,
+    6,
+    7,
+    6,
+    10,
+    9,
+    9
+   ]
+  },
+  {
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    3,
+    3,
+    3,
+    3,
+    4
+   ]
+  },
+  {
+   "corner": "top-right",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    3,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    5,
+    3,
+    3,
+    4,
+    4,
+    3
+   ]
+  },
+  {
+   "corner": "bottom-right",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    3,
+    "sfx",
+    0
+   ],
+   "breaks": [
+    1
+   ],
+   "angle": 10
+  },
+  {
+   "corner": "top-centre",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    10,
+    6,
+    7,
+    9,
+    5,
+    9
+   ]
+  },
+  {
+   "corner": "top-right",
+   "shift": [
+    0,
+    335
+   ],
+   "from": [
+    4,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    1
+   ]
+  },
+  {
+   "corner": "bottom-right",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    4,
+    "captions",
+    0
+   ],
+   "breaks": [
+    5,
+    5
+   ]
+  }
+ ]
+}

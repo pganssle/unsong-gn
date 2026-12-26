@@ -1,0 +1,159 @@
+{
+ "art": null,
+ "script": [
+  "ch006",
+  16
+ ],
+ "items": [
+  {
+   "voice": "speech",
+   "at": [
+    375,
+    284
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    4,
+    4,
+    3,
+    7,
+    5,
+    4,
+    5
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    896,
+    212
+   ],
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    2,
+    2
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    311,
+    945
+   ],
+   "from": [
+    1,
+    "dialogue",
+    2
+   ],
+   "breaks": [
+    4,
+    4,
+    2,
+    3,
+    3
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1290,
+    189
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    3,
+    2
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1789,
+    205
+   ],
+   "from": [
+    2,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    3,
+    1,
+    2
+   ],
+   "shout": true
+  },
+  {
+   "voice": "caption",
+   "at": [
+    26,
+    1146
+   ],
+   "from": [
+    3,
+    "captions",
+    0
+   ],
+   "breaks": [
+    5,
+    5,
+    6,
+    5,
+    5,
+    5,
+    4,
+    4
+   ],
+   "split": true
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1736,
+    2400
+   ],
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    4,
+    5,
+    4,
+    4
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    310,
+    2845
+   ],
+   "from": [
+    4,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    5,
+    4,
+    4
+   ]
+  }
+ ]
+}

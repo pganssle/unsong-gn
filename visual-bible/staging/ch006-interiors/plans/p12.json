@@ -1,0 +1,228 @@
+{
+ "script": [
+  "ch006",
+  12
+ ],
+ "panels": {
+  "1": [
+   111,
+   113,
+   1932,
+   1034
+  ],
+  "2": [
+   111,
+   1078,
+   1004,
+   2198
+  ],
+  "3": [
+   1041,
+   1078,
+   1932,
+   2198
+  ],
+  "4": [
+   111,
+   2240,
+   1932,
+   2956
+  ]
+ },
+ "place": [
+  {
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    1,
+    "captions",
+    0
+   ],
+   "breaks": [
+    5,
+    5
+   ]
+  },
+  {
+   "corner": "top-left",
+   "shift": [
+    0,
+    140
+   ],
+   "from": [
+    1,
+    "captions",
+    1
+   ],
+   "breaks": [
+    6,
+    5,
+    4,
+    3,
+    3,
+    4,
+    2
+   ]
+  },
+  {
+   "corner": "top-centre",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    1,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    3
+   ]
+  },
+  {
+   "corner": "top-right",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    1,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    3,
+    3
+   ]
+  },
+  {
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    2,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    4,
+    4,
+    4,
+    3,
+    3
+   ]
+  },
+  {
+   "corner": "top-right",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    2,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    3,
+    4,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    3,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    3,
+    3,
+    3,
+    1
+   ]
+  },
+  {
+   "corner": "top-right",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    3,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    4,
+    3,
+    5,
+    4,
+    3,
+    4,
+    2
+   ]
+  },
+  {
+   "corner": "bottom-left",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    3,
+    "captions",
+    0
+   ],
+   "lines": 6
+  },
+  {
+   "corner": "top-left",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    4,
+    "dialogue",
+    0
+   ],
+   "breaks": [
+    2,
+    4,
+    3
+   ]
+  },
+  {
+   "corner": "top-right",
+   "shift": [
+    0,
+    0
+   ],
+   "from": [
+    4,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    1,
+    2
+   ]
+  }
+ ]
+}
