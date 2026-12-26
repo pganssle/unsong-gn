@@ -157,8 +157,9 @@ def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
         ET.SubElement(item, "guid", isPermaLink="false").text = f"{release_manifest.REPOSITORY_URL}#{artifact.label}"
         ET.SubElement(item, "pubDate").text = email.utils.format_datetime(entry.release.date)
         contents = f"<p>{html.escape(entry.contents)}</p>" if entry.contents else ""
+        notes = html.escape(entry.release.notes.strip()).replace("\n", "<br>")
         ET.SubElement(item, "description").text = (
-            f"<p>{html.escape(entry.release.notes)}</p>{contents}<p>{file_links(entry)}</p>"
+            f"<p>{notes}</p>{contents}<p>{file_links(entry)}</p>"
         )
         # RSS allows one attachment per item. The description links to every format.
         preferred = entry.files[0]
