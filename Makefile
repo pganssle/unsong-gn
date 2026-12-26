@@ -60,7 +60,7 @@ check:
 	@if [ -f .agents/skills/codex-novel-to-comic-studio/TOOLS/check_director_briefs.py ]; then \
 		for ch in chapters/ch00*; do \
 			[ -d "$$ch/director-briefs" ] || continue; \
-			$(PYTHON) .agents/skills/codex-novel-to-comic-studio/TOOLS/check_director_briefs.py "$$ch"; \
+			$(PYTHON) .agents/skills/codex-novel-to-comic-studio/TOOLS/check_director_briefs.py "$$ch/director-briefs"; \
 		done; \
 	fi
 	@echo "All repository checks passed."
