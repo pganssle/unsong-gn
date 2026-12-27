@@ -1,0 +1,317 @@
+{
+  "art": "chapters/ch001/clean-art/page-008.png",
+  "panels": [
+    [
+      114,
+      115,
+      1933,
+      963
+    ],
+    [
+      114,
+      1004,
+      1124,
+      1993
+    ],
+    [
+      1167,
+      1004,
+      1933,
+      1993
+    ],
+    [
+      0,
+      2039,
+      2048,
+      3072
+    ]
+  ],
+  "keep_clear": [
+    [
+      635,
+      315,
+      745,
+      440
+    ],
+    [
+      1050,
+      120,
+      1660,
+      325
+    ],
+    [
+      460,
+      1300,
+      645,
+      1515
+    ],
+    [
+      1415,
+      1445,
+      1515,
+      1550
+    ],
+    [
+      415,
+      2715,
+      585,
+      3072
+    ],
+    [
+      990,
+      2080,
+      1620,
+      2655
+    ]
+  ],
+  "items": [
+    {
+      "voice": "telepathy",
+      "frame": "cream",
+      "at": [
+        440,
+        232
+      ],
+      "bubble": [
+        290,
+        194
+      ],
+      "tail": [
+        630,
+        355
+      ],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "Baleen",
+        "shem tov."
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "blue",
+      "at": [
+        895,
+        228
+      ],
+      "bubble": [
+        275,
+        184
+      ],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "Moabite",
+        "Dick."
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "cream",
+      "at": [
+        925,
+        430
+      ],
+      "bubble": [
+        260,
+        174
+      ],
+      "tail": [
+        755,
+        385
+      ],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "I hate",
+        "you."
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "cream",
+      "at": [
+        338,
+        1159
+      ],
+      "bubble": [
+        412,
+        274
+      ],
+      "tail": [
+        505,
+        1325
+      ],
+      "size": 24,
+      "lead": 29,
+      "lines": [
+        "Ana. I bet you I can become",
+        "emperor of the world within",
+        "a month. If I win, you have",
+        "to give me a kiss."
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "blue",
+      "at": [
+        865,
+        1122
+      ],
+      "bubble": [
+        300,
+        200
+      ],
+      "size": 26,
+      "lead": 32,
+      "lines": [
+        "What do I get",
+        "if you can’t?"
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "cream",
+      "at": [
+        875,
+        1352
+      ],
+      "bubble": [
+        320,
+        214
+      ],
+      "tail": [
+        655,
+        1415
+      ],
+      "size": 26,
+      "lead": 32,
+      "lines": [
+        "Um.",
+        "I’ll buy you",
+        "dinner."
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "blue",
+      "at": [
+        915,
+        1605
+      ],
+      "bubble": [
+        360,
+        240
+      ],
+      "size": 25,
+      "lead": 31,
+      "lines": [
+        "You’re too stingy",
+        "for that unless",
+        "you’re sure.",
+        "Fess up!"
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "cream",
+      "at": [
+        1345,
+        1135
+      ],
+      "bubble": [
+        315,
+        210
+      ],
+      "tail": [
+        1445,
+        1435
+      ],
+      "size": 26,
+      "lead": 32,
+      "lines": [
+        "I’ll show you",
+        "after choir",
+        "tonight!"
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "blue",
+      "at": [
+        1745,
+        1195
+      ],
+      "bubble": [
+        270,
+        180
+      ],
+      "size": 27,
+      "lead": 33,
+      "lines": [
+        "Tabarnacle."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1775,
+        1615
+      ],
+      "size": 56,
+      "angle": 14,
+      "colour": "cream",
+      "swell": 0.1,
+      "lines": [
+        "PSSHHT!"
+      ]
+    },
+    {
+      "voice": "speech",
+      "radio": true,
+      "at": [
+        525,
+        2385
+      ],
+      "tail": [
+        455,
+        2705
+      ],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "*PALO ALTO!*",
+        "*DOORS CLOSING!*"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1305,
+        2665
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "Palo Alto—Spanish for “tall tree.”",
+        "Daniel 4:10: an angel descended",
+        "from heaven and cried,",
+        "“Cut down the tree!”"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1465,
+        2875
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "This was not a coincidence,",
+        "because nothing is ever a",
+        "coincidence."
+      ]
+    }
+  ]
+}

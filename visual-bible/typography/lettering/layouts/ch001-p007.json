@@ -1,0 +1,148 @@
+{
+  "art": "chapters/ch001/clean-art/page-007.png",
+  "panels": [
+    [
+      0,
+      0,
+      1047,
+      3072
+    ],
+    [
+      1082,
+      116,
+      2008,
+      1030
+    ],
+    [
+      1082,
+      1062,
+      2008,
+      1944
+    ],
+    [
+      1082,
+      1979,
+      2009,
+      3005
+    ]
+  ],
+  "keep_clear": [
+    [
+      395,
+      1575,
+      625,
+      1830
+    ],
+    [
+      365,
+      660,
+      710,
+      1465
+    ],
+    [
+      1250,
+      495,
+      1415,
+      670
+    ],
+    [
+      1625,
+      310,
+      1785,
+      495
+    ],
+    [
+      1445,
+      1255,
+      1635,
+      1445
+    ],
+    [
+      1285,
+      2135,
+      1795,
+      2655
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        52,
+        68
+      ],
+      "lines": [
+        "The heavens opened",
+        "and poured into me.",
+        "My soul rang like a bell."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        910,
+        960
+      ],
+      "size": 76,
+      "angle": -80,
+      "colour": "gold",
+      "swell": 0.15,
+      "lines": [
+        "SHIIIIING"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1106,
+        138
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Four hundred years ago in Prague, they knew you could",
+        "give a golem animal life, even the moral soul—but",
+        "never the neshamah, the divine spark."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1106,
+        1084
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Six thousand years ago, God spoke a third Name over",
+        "Eden’s clay, and the dust became aware it was dust."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1106,
+        2001
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "And that third Name was fifty-eight letters long.",
+        "Ending in ...MEH-MEH-MEH-MEH-MEH-MEH."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1230,
+        2867
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Six syllables longer than anything my computer",
+        "fed me. Countenance would never find it. It was mine."
+      ]
+    }
+  ]
+}

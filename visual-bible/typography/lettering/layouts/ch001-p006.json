@@ -1,0 +1,182 @@
+{
+  "art": "chapters/ch001/clean-art/page-006.png",
+  "panels": [
+    [
+      82,
+      72,
+      1965,
+      883
+    ],
+    [
+      82,
+      915,
+      1965,
+      1665
+    ],
+    [
+      81,
+      1693,
+      970,
+      3001
+    ],
+    [
+      1005,
+      1693,
+      1970,
+      3002
+    ]
+  ],
+  "keep_clear": [
+    [
+      580,
+      175,
+      1170,
+      560
+    ],
+    [
+      120,
+      915,
+      760,
+      1520
+    ],
+    [
+      795,
+      960,
+      1555,
+      1460
+    ],
+    [
+      1580,
+      1400,
+      1925,
+      1630
+    ],
+    [
+      620,
+      1900,
+      845,
+      2170
+    ],
+    [
+      160,
+      2210,
+      345,
+      2330
+    ],
+    [
+      1310,
+      2210,
+      1710,
+      2730
+    ]
+  ],
+  "items": [
+    {
+      "voice": "telepathy",
+      "at": [
+        345,
+        260
+      ],
+      "frame": "cream",
+      "size": 31,
+      "lead": 37,
+      "tail": [
+        635,
+        310
+      ],
+      "lines": [
+        "_[Narwhals of Jericho]_"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1495,
+        680
+      ],
+      "size": 28,
+      "lead": 36,
+      "lines": [
+        "No answer.",
+        "Too wired to telepathy straight.",
+        "One more hour."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1580,
+        960
+      ],
+      "size": 26,
+      "lead": 34,
+      "lines": [
+        "Fifty-two letters.",
+        "Longer than the Wrathful",
+        "Name that levelled cities.",
+        "I couldn’t believe they’d",
+        "even bother."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        390,
+        1875
+      ],
+      "tail": [
+        605,
+        1990
+      ],
+      "bend": 0.14,
+      "size": 27,
+      "lead": 33,
+      "lines": [
+        "...GALISDO-TAHUN...",
+        "Meh. Meh. Meh.",
+        "Meh. Meh. Meh."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        412,
+        2170
+      ],
+      "size": 50,
+      "angle": -16,
+      "colour": "cream",
+      "swell": 0.12,
+      "lines": [
+        "BEEP"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        535,
+        2840
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "That was the part that",
+        "led to the apocalypse."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1488,
+        2120
+      ],
+      "size": 90,
+      "angle": 4,
+      "colour": "gold",
+      "swell": 0.15,
+      "lines": [
+        "KRR-HOOOOM!"
+      ]
+    }
+  ]
+}

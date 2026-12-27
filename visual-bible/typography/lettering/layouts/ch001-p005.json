@@ -1,0 +1,102 @@
+{
+  "art": "chapters/ch001/clean-art/page-005.png",
+  "panels": [
+    [0, 0, 2048, 1242],
+    [69, 1266, 1976, 2272],
+    [69, 2295, 1042, 3008],
+    [1069, 2295, 1978, 3008]
+  ],
+  "keep_clear": [
+    [240, 390, 610, 770],
+    [980, 395, 1170, 650],
+    [1350, 435, 1985, 1070],
+    [350, 1410, 665, 1755],
+    [1315, 1385, 1600, 1715],
+    [1100, 1710, 1270, 1880],
+    [380, 2680, 660, 2860],
+    [1330, 2380, 1465, 2565],
+    [1575, 2425, 1720, 2610]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [810, 380],
+      "tail": [975, 480],
+      "lines": [
+        "Have you been",
+        "feeling tired",
+        "lately?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [1425, 1082],
+      "size": 25,
+      "lead": 32,
+      "lines": [
+        "No Hebrew Sentinel tattoos above his",
+        "ears. He didn’t track me—he’s just",
+        "the guy sent to do the dirty work."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [1015, 1455],
+      "tail": [1290, 1545],
+      "lines": [
+        "We had a report of",
+        "someone speaking the",
+        "Wakening Name directly.",
+        "No licensed scroll."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [905, 1805],
+      "tail": [675, 1725],
+      "lines": [
+        "The coffee machine",
+        "was broken...",
+        "I left my scroll wheel",
+        "at home. I’m sorry."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [785, 2415],
+      "tail": [1020, 2385],
+      "lines": [
+        "It’s not fair to",
+        "the people who own",
+        "the Names. Right?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [168, 2888],
+      "size": 25,
+      "lead": 32,
+      "lines": [
+        "Seventy dollars. A whole day’s pay. Seventy nations after Babel.",
+        "Seventy years of copyright. A bitter, hopeless number."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [1825, 2410],
+      "tail": [1715, 2475],
+      "lines": [
+        "...Right."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [1390, 2905],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "Worst of all—I’d missed my break."
+      ]
+    }
+  ]
+}
