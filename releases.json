@@ -561,6 +561,206 @@
           }
         }
       ]
+    },
+    {
+      "tag": "2026.12.27.2",
+      "date": "2026-12-27T15:25:33+00:00",
+      "title": "2026.12.27.2: Issues 1, 6–8",
+      "notes": "Expand Chapter 1 with kabbalah and Names pages (alabaster Uriel), restore verbatim prose across Chapters 6-8, and update Chapter 8 p3 Uriel and Apollo 8.",
+      "artifacts": [
+        {
+          "id": "ch001",
+          "kind": "chapter",
+          "version": 1,
+          "title": "Issue 1: Prologue + Chapter 1: Dark Satanic Mills",
+          "fingerprint": "5575334bc3084c7f734b21bba549f67a926684de69859ad5850db5f7a9ad1c87",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch001-v1.pdf",
+              "size": 4751875,
+              "sha256": "6c24ae2a0549d4580134a4d3fa2597d4a0872e483793b882dbae2807a6e4b63d"
+            },
+            {
+              "name": "unsong-ch001-v1.cbz",
+              "size": 7398344,
+              "sha256": "8913e67710bfd3b432a341962f4d4bfed64a7a3fab184754fa803b0423cda1b9"
+            },
+            {
+              "name": "unsong-ch001-v1.epub",
+              "size": 6768029,
+              "sha256": "49c660f804b796f292182f350229779eb419ebca23c2e678a19c3b84a808d32f"
+            }
+          ],
+          "pages": {
+            "page-001.png": "dd50479f0362102aacfa37da71072e3cef73e8d26a4dc68a2c08c14926fbd656",
+            "page-002.png": "c3713b0e48a9830c48ca7abce960c28485bfe30a51cc9674740271e8c6c1cfec",
+            "page-003.png": "83aee19842d2e3b65735ba2e242af81cd549d538f57770edd0dd790c1032a977",
+            "page-004.png": "255eeb3ba91461642ad1ce6c6357e98fa93d79993557b44ec21ce2a01b04d187",
+            "page-005.png": "f79b2a7b0c2d201261dcde9a7145054e36e93627bb5ac4046d7cf1ea89eec15f",
+            "page-006.png": "a43141f2bb5feb35ce249198b90cffbd4d437b3b2a9672ce1e76cb02d7624bb9",
+            "page-007.png": "270a2bcb40c1779d98133954d1e45112c0a17bddd9fd87be2d9e82f0f06d6f3e",
+            "page-008.png": "16fc38ab35a29861542f8e90d36eee0d78cd5caefd3806382d81c2ec38ff0d5a"
+          }
+        },
+        {
+          "id": "ch006",
+          "kind": "chapter",
+          "version": 3,
+          "title": "Issue 6: Chapter 5, part 2: Never Seek To Tell Thy Love (III-V)",
+          "fingerprint": "11b2c18ebaa51d7df0555828914268f6574e32853458e4ef285b9f87d4f4d124",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch006-v3.pdf",
+              "size": 10049149,
+              "sha256": "d97352e686fb735752178e49c99d3982a2e66ae27c9ffa7253dab5964b4b77c7"
+            },
+            {
+              "name": "unsong-ch006-v3.cbz",
+              "size": 15922099,
+              "sha256": "fd8a1b4d1cd162d07eae99955a88d584012683086ff5aace79ce745605eb0aaf"
+            },
+            {
+              "name": "unsong-ch006-v3.epub",
+              "size": 14543872,
+              "sha256": "97947a488a548a4c0d4d76de3940775fc7f0afe50e9c474efb3a4662af86ed2b"
+            }
+          ],
+          "pages": {
+            "page-001.png": "1a4fa674daaa95b3f86d066af2859f1264624a895c2aa6c75286b7769a9d0ddc",
+            "page-002.png": "de36ecb77298590be0c8f9a9366c87df6dede380e951e8f18d6a5344ac7e91a1",
+            "page-003.png": "3667478f4c9962fee318dcf09f13785b334507901c069d86b4be1b8977bac35f",
+            "page-004.png": "17bdce624bc449ecd60a37cd864e049ce774f3d3a363412192e31ac0b544d32f",
+            "page-005.png": "9c7de3c82169cea9347d1eb062947c342fb61624be42e94db3e7259179a43588",
+            "page-006.png": "1c468b363715d40b14cc77df478712c4712b823585e13ae0d40385e1ba109481",
+            "page-007.png": "43f51970160268a6e4da4ca4350a954eff0569c150bad84628b766e27aec53a7",
+            "page-008.png": "2c5e990803344f8bd04990ee944e9e7643dd26aba3d5dfac4ae69f7e260f87e2",
+            "page-009.png": "2ed587e12734289b9f62783efd0be84179205191a8698385b46cccc2353e58d6",
+            "page-010.png": "0fea185fcfe2d3c597b03594d27230f748d67a3d39063784bb2fda3a3ee27dcc",
+            "page-011.png": "9d5697d6ab391c3607b9a71fa25392d445fe83dd861d0182776db2d86befc9e0",
+            "page-012.png": "deefa3cad9afe78a4f83b5bd418ca0ea86e59059383315ec630b115d1967d9ad",
+            "page-013.png": "0b2ee9875ed5841fa8412118f72dd2599886273554fb563ad8d5e07043ac2173",
+            "page-014.png": "be6f0a0b9ca0b625e6e77e027c709dad9998f16814ed2ff74a2bb0a4a3d72209",
+            "page-015.png": "a46cc3c7c040e8bbf890326f40f5ae23b2f472c9249f840d5e481ca0b53eaa43",
+            "page-016.png": "17c24c514b4ac0958482e2f759d65944841582c42c52f3a728bc8dcf7d7f16e0",
+            "page-017.png": "016f19d8d30ded5a21c66f5ffef920fabb8896d549d0b4dc559ce6caafb5924d"
+          }
+        },
+        {
+          "id": "ch007",
+          "kind": "chapter",
+          "version": 1,
+          "title": "Issue 7: Interlude ג + Chapter 6: Till We Have Built Jerusalem",
+          "fingerprint": "eff827883bddb07645658b3c31fd455c4ba0d34a2e75c9b17057dde0788b7b90",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch007-v1.pdf",
+              "size": 6869324,
+              "sha256": "6c896bef29ccea2d064205a89284b4381a646b1c1c723d40d1d8d8a395fabd8f"
+            },
+            {
+              "name": "unsong-ch007-v1.cbz",
+              "size": 11082666,
+              "sha256": "e482142a727f1ce66e0f70ad6fe88d40bf9dc2537be24ade91c7c67fb7e72ba3"
+            },
+            {
+              "name": "unsong-ch007-v1.epub",
+              "size": 10094873,
+              "sha256": "5d0a7dcb700b4b08ed3f7d66f58ca6611a3b943dfda1f5ab825c48fd458f9379"
+            }
+          ],
+          "pages": {
+            "page-001.png": "e69b981107a37b66859f8635a7a9613ee744222202bf7c725dbac5bd0d8b1db4",
+            "page-002.png": "b3e605ac1c04041e3304d1a44a65a107829ced92a12e7e5a1218a90837f6001e",
+            "page-003.png": "0802a69a725cfed26b342373a0403621dd5fad0a250e54a8b5941f4d8581b02c",
+            "page-004.png": "6b6714bf1bca36bab4d4e401eafcdcd8325ae5bea446cfffb51d474b5ce89b7c",
+            "page-005.png": "9940888c3dd284068ce8abe8f49b505f6e27ebd6911409d23ef44b07cbc943ef",
+            "page-006.png": "d8f73f0660dd2eeb6bc7cdda6bb84a708bd6d97ce22dcf10e53cd7bb59d98505",
+            "page-007.png": "b9894542d621d56f2b418dbb6a87f24512cb6194c2f5c59e7e733af81b55fcc5",
+            "page-008.png": "894878d8a81a8f39c3ea0529b22b91a490df83054c591abf123f27241105fae7",
+            "page-009.png": "3287a7b94e38c000fa726062fc578b16bcbb5310645ff70b50fc152a9b121d78",
+            "page-010.png": "e83cefa85e9e16de9274ad040ef3634547ff98d8dc9e5e44ae91e4e3904d2073",
+            "page-011.png": "995c5225535596d38c89bded333f8b798d369794519c3f5703cd55df0d64ccdb",
+            "page-012.png": "fbda0b0651fa140baaba248cacbf94793d7956d80e94db7ddfa124003c5beb72"
+          }
+        },
+        {
+          "id": "ch008",
+          "kind": "chapter",
+          "version": 1,
+          "title": "Issue 8: Chapter 7: The Perishing Vegetable Memory",
+          "fingerprint": "5607d1c45eddef2dde1a7e6d533d258f80552990cf794620c80e057510ee8854",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch008-v1.pdf",
+              "size": 6965612,
+              "sha256": "01a88c7521ed51e6e14f181e1c1657b5c46aff81e7a6dcf74b26bf9dfbd08cea"
+            },
+            {
+              "name": "unsong-ch008-v1.cbz",
+              "size": 11089506,
+              "sha256": "9d7fc8d32a8125a4def04832f9a398b64276c75c2509c0fe9cd3c8bbbef0ccb8"
+            },
+            {
+              "name": "unsong-ch008-v1.epub",
+              "size": 10110987,
+              "sha256": "1530a3f9242516950cefd797d8cc80d7b3d2df0aa51205da4bc5c6d059f7e7b6"
+            }
+          ],
+          "pages": {
+            "page-001.png": "57a3540e33208c3229feee151c177a4a4b711beaa25d52acbac99f584cb0c274",
+            "page-002.png": "97f6e690e1295a9d7ccf3414f14d516e09935f53bcd9062537abec8b487d14bc",
+            "page-003.png": "c4b2d79a78ad3864e09a78d3d0fe0234ea03d5a3936f6e360b4eb7bc6ff36f3f",
+            "page-004.png": "835ad7f187bd36536c6f680ad39041addd6270732210df4370484af740b6aec5",
+            "page-005.png": "3a62403aad98bfa926febfb5110c5dfc9734f8eac759915f5ba3af2241c7c356",
+            "page-006.png": "e45a6a131bbeb04b8602d06882d21e2cbfed5b1090336b740ad787fecca244ff",
+            "page-007.png": "139aa7348ceb7da6cddc4d8ae63fc57b5e63222aeefb0f6d4be0a68b75d850ad",
+            "page-008.png": "db2c83284e036864f89968ed94933ba1ae70a3200f3be577df03722303e4c7f1",
+            "page-009.png": "ce2f90fcdb0f178c9dd33dccce7df207a56e70c179f5b2bc3e08bb14480a2216",
+            "page-010.png": "34546055303dae72da66d2f393f2b448ba4c1aa82d28f98dd2d1e936f8aa7b0e",
+            "page-011.png": "c3cb7a1f4412bfd1feee46d1a22429b7ccc08bbc4e7a2302b0224c86dc4c4868",
+            "page-012.png": "9d65b5ae1467d7f40e37b19329afa44aa148caf695aef21fc50a92c99b44f694"
+          }
+        },
+        {
+          "id": "book-1",
+          "kind": "book",
+          "version": 3,
+          "title": "Book I: Genesis",
+          "fingerprint": "99ef2d9a7d6b59745d6fb1691047cf318de766feb6b10510dc333e3154ebfc78",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-book-1-v3.pdf",
+              "size": 56770369,
+              "sha256": "9a0b99f01b883802955d19a7cd77da9add69f962e0ac7b1df2ca26a9c5be3485"
+            },
+            {
+              "name": "unsong-book-1-v3.cbz",
+              "size": 89733106,
+              "sha256": "f2c0c2153fe0471ece1f9217f29a495fce5e9dcf0bec03d41a0c127885a4f830"
+            },
+            {
+              "name": "unsong-book-1-v3.epub",
+              "size": 81963513,
+              "sha256": "83129da46722f8e565c2e760dfdebaef98799ff9680f91e79ca18a622aefcb9c"
+            }
+          ],
+          "contents": {
+            "ch001": 1,
+            "ch002": 0,
+            "ch003": 1,
+            "ch004": 0,
+            "ch005": 0,
+            "ch006": 3,
+            "ch007": 1,
+            "ch008": 1
+          }
+        }
+      ]
     }
   ]
 }
