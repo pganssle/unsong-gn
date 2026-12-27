@@ -18,3 +18,8 @@ User + QC notes for `ch010` (10-page expanded layout):
 6. **10 Sephirot Tree of Life IN FRONT of Uriel (old Page 7 → new Page 9)**:
    - Match the exact 10-Sephirot / 22-path Tree of Life diagram from `https://unsongbook.com/chapter-9-with-art-celestial/`.
    - Render the glowing sapphire Tree of Life **in front of Uriel** (drawn in the air between Uriel and the viewer/Sohu), NOT behind him.
+7. **Page 1 cloud expanse, house scale, and canoe placement**:
+   - Fix the awkward proportions of the canoe and house on Page 1.
+   - Make the cloud a much wider, larger expanse; place the small cloud-house either further in the distance or at a properly larger scale relative to Sohu; prop the canoe naturally against the side of the house (unless canon puts it beside her — canon only says *"a single cloud... with a little house, a canoe, and a pile of manna"*, so propped against the house fits perfectly).
+8. **Consistent jeep-sized grouper (Pages 2–6)**:
+   - It is the **same giant jeep-sized grouper** throughout Pages 2–6 (Uriel gives it eyelids and kills it on Page 2, never shrinks it). Keep its massive scale consistent across Page 2, Page 3, Page 4, Page 5, and Page 6.
