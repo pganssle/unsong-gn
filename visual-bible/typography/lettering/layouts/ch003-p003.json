@@ -1,0 +1,189 @@
+{
+  "art": "chapters/ch003/clean-art/page-003.png",
+  "panels": [
+    [
+      112,
+      115,
+      1931,
+      1041
+    ],
+    [
+      112,
+      1085,
+      1002,
+      1992
+    ],
+    [
+      1046,
+      1085,
+      1931,
+      1992
+    ],
+    [
+      112,
+      2037,
+      1931,
+      2956
+    ]
+  ],
+  "keep_clear": [
+    [
+      920,
+      180,
+      1130,
+      480
+    ],
+    [
+      280,
+      1380,
+      500,
+      1660
+    ],
+    [
+      660,
+      1390,
+      860,
+      1660
+    ],
+    [
+      1150,
+      1420,
+      1360,
+      1780
+    ],
+    [
+      1600,
+      1410,
+      1790,
+      1740
+    ],
+    [
+      770,
+      2310,
+      960,
+      2520
+    ],
+    [
+      1070,
+      2150,
+      1280,
+      2360
+    ],
+    [
+      1390,
+      2300,
+      1690,
+      2700
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        135
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Anyone who dismisses this as coincidence will soon find",
+        "the coincidences adding up to an implausible level.",
+        "The kabbalistic perspective is that nothing is a",
+        "coincidence. We believe that the universe is fractal."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1347,
+        740
+      ],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "It has a general shape called Adam",
+        "Kadmon, and each smaller part of it is a",
+        "smaller self-similar copy of that whole.",
+        "Sometimes the copies are distorted, like",
+        "wildly different artists interpreting the",
+        "same theme, but they are copies",
+        "nevertheless."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        1105
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "Chinese history starts with a lawgiver named Confucius—no",
+        "M-S-S sound in his name. Has the structure failed? No.",
+        "Confucius gave the laws, but they did not achieve prominence",
+        "until they were recorded by his successor, Mencius."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1066,
+        1105
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Other times two separate people in the Bible get merged",
+        "into a single character. Consider Moses and Adam—",
+        "merged into the person of George Washington."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1066,
+        1825
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "It is Washington who leads the Americans to freedom, destroys",
+        "the British army by crossing the Delaware, gets the Constitution,",
+        "and serves as the first leader of the American people."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        2057
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "But it is also Washington who transgresses his father’s",
+        "command not to touch a fruit tree. Adam tries to deflect",
+        "blame, but Washington humbly accepts it: “I cannot tell a",
+        "lie, Father, I cut down the cherry tree.” Thus Israel is born",
+        "fallen, but America is born pure, a “shining city on a hill.”"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1345,
+        2719
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "Washington’s successor was named",
+        "“Adams” and came from Massachusetts.",
+        "Note that the Biblical Adam was created",
+        "beside the Tree of Knowledge, and John",
+        "Adams was born in Braintree."
+      ]
+    }
+  ]
+}

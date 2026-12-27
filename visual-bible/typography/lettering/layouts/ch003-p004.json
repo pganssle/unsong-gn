@@ -1,0 +1,146 @@
+{
+  "art": "chapters/ch003/clean-art/page-004.png",
+  "panels": [
+    [
+      112,
+      114,
+      1005,
+      1271
+    ],
+    [
+      1042,
+      114,
+      1936,
+      1271
+    ],
+    [
+      112,
+      1311,
+      1936,
+      2143
+    ],
+    [
+      112,
+      2182,
+      1936,
+      2960
+    ]
+  ],
+  "keep_clear": [
+    [
+      295,
+      395,
+      440,
+      545
+    ],
+    [
+      485,
+      395,
+      625,
+      545
+    ],
+    [
+      940,
+      2490,
+      1100,
+      2655
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        134
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "Moses’ wife was named Zipporah, Hebrew for",
+        "“female bird”, but her American counterpart",
+        "doesn’t show up until LBJ."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        1106
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "It took all the way until the turn of the millennium",
+        "before America listened to a bush and then got",
+        "stuck wandering in a desert without an exit strategy."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1062,
+        134
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "Think of the cells in the human body. Every cell has the",
+        "same genes and DNA, but stick one in the brain and it’ll",
+        "become a brain cell; stick it in the skin and it’ll become",
+        "a skin cell. A single code giving rise to infinite variety."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        1331
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "The Torah is the deep structure of the universe, and",
+        "“structure” is exactly the word for it. It’s pure. Utterly formal.",
+        "Meaningless on its own. But stick it in a situation, and its",
+        "underlying logic starts to clothe itself in worldly things."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1073,
+        1975
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Finally, you get a thing. Box turtles. International communism.",
+        "Africa. Whatever. If you’re not looking for the structure,",
+        "you won’t find it. If you are, it’s obvious."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        2202
+      ],
+      "lines": [
+        "If you’re a Biblical Hebrew, then to you that’s the Torah.",
+        "If you’re an angel, the Torah is something different."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        840,
+        2783
+      ],
+      "lines": [
+        "And if you’re God 974 generations before the creation of the world,",
+        "the Torah is all of these things and none, just a set of paths and",
+        "relationships and dependencies pregnant with infinite possibilities. A seed."
+      ]
+    }
+  ]
+}
