@@ -25,7 +25,8 @@
 
 **Panel 1.** Tight on Aaron behind the car, sweating, gnawing a knuckle, eyes darting.
 
-- CAPTION: Bill? No. He wasn’t a Judas. *(adapted)*
+- CAPTION: Bill? No. I didn’t like the guy, but he wasn’t a Judas. *(adapted)*
+- CAPTION: Maybe they were cracking down on Unitarians. Except that would mean that the whole thing with the Vital Name was a coincidence, and nothing was ever a coincidence. *(adapted)*
 
 **Panel 2.** Tight on Aaron. His eyes have stopped moving. It's as if someone had poured cold water down his back.
 
@@ -62,7 +63,7 @@
 
 **Panel 4.** Aaron, center, large, waist up, has stood up in full view behind the car, hood fallen back, one hand stretched toward the house at the right. White wind begins to whirl around his arm and lift his hair. His face is quite calm, and it's the calm of someone about to do something appalling. The ghost of his great-uncle stands at his shoulder, nodding.
 
-- CAPTION: The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.”
+- CAPTION: The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.” This reading we derive from my great-uncle, who also had a bad track record for making reasonable choices and avoiding apocalypses.
 - CAPTION: I blew up the front wall of my house.
 
 ## Page 4
@@ -87,7 +88,7 @@
 
 **Panel 1.** How Aaron imagines it. In billowing midnight robes, magnificent, right of center, with improbable cheekbones, he hurls a comet of blue fire from one hand and shatters a rival wizard's shield of light. Rubble, thunderclouds, a swooning crowd.
 
-- CAPTION: One reason that people become singers is the lure of fighting a magical duel.
+- CAPTION: One reason that people become singers is the lure of fighting a magical duel. You chant terrible warlike Names, your shadowy opponent deflects them with his own arcane knowledge, and at last the most esoterically learned man wins, while onlookers gaze in awe and think “There is a kabbalist”. *(adapted)*
 
 **Panel 2.** The truth. Aaron, chest up, dusty, in his hoodie, opens his mouth to begin.
 

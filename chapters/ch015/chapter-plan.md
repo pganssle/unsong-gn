@@ -2,13 +2,13 @@
 
 - **Chapter ID**: `ch015`
 - **Source**: `source/chapters/ch023.txt`
-- **Length**: 12 pages. Odd pages are on the right.
+- **Length**: 14 pages. Odd pages are on the right.
 - **Approach**: Dread that has no visible cause, then an interrogation played on two faces, then the giddy payoff of everything Aaron is good at.
 
 ## Must not reveal
 
 - Why Malia Ngo feels wrong. She looks entirely human: no glow, no horns, no wings, no red eyes, and nothing that recalls Thamiel.
-- That the dream is a code, until page 10. Before that the reader should think that Aaron is babbling.
+- That the dream is a code, until page 11. Before that the reader should think that Aaron is babbling.
 - Where Ana is. Only her voice is heard, on page 11.
 
 ## Settings
@@ -38,8 +38,10 @@
 | 05 | R | She takes the gag out, and she really does sound sorry. |  |
 | 06 | L | She asks, and he tells the truth, which won't save him. |  |
 | 07 | R | Aaron considers his options, and remembers how the sages broke out of prison. |  |
-| 08 | L | He offers her bait, and starts the dream. |  |
-| 09 | R | The dream gets stranger, and Aaron gets bolder. |  |
-| 10 | L | The dream is a code, and Ngo is starting to doubt it. |  |
-| 11 | R | With one word to go, he hears Ana. | “Neptune.” Turn the page. The chair is empty. |
-| 12 | L | Gone. |  |
+| 08 | L | How the sages broke out of prison. |  |
+| 09 | R | He offers her bait, and starts the dream. |  |
+| 10 | L | The dream gets stranger, and Aaron gets bolder. |  |
+| 11 | R | How to hide a Name in a story. |  |
+| 12 | L | The dream is a code, and Ngo is starting to doubt it. |  |
+| 13 | R | With one word to go, he hears Ana. | “Neptune.” Turn the page. The chair is empty. |
+| 14 | L | Gone. |  |

@@ -3,7 +3,7 @@
   "title": "Interlude ו + Chapter 13: The Image Of Eternal Death",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 17,
+  "actual_page_count": 20,
   "source_page_story_plan": "chapters/ch014/chapter-plan.md",
   "script_strategy": "Clarity before word count. Aaron explains evil as a children's song, and it's funny. Uriel tries to tell jokes, and it's funnier. Then evil arrives in person, and nothing is funny any more.",
   "critical_information": [
@@ -68,7 +68,9 @@
         "adapted": [
           "“There’s A Hole In My Bucket”, by Aaron Smith-Teller. Submitted to the Stevensite Standard.",
           "Then mend it, dear Henry.",
-          "Henry is Harry, and Harry is Ha’Ari, the most famous kabbalist of all time. He asked what so many of us ask. Why would a perfectly good God create a universe filled with so much that is evil?"
+          "“Liza” comes from Elisheba. If you take it entirely literally, it means “God is seven”. Let’s put that one on hold for now.",
+          "“Henry” should be read as “Harry”, an unmistakable reference to the most famous kabbalist of all time: Rabbi Isaac Luria, better known as Ha’Ari.",
+          "He dedicated his life to the same question that consumes so many of us: why would a perfectly good God create a universe filled with so much that is evil?"
         ]
       },
       "panels": [
@@ -120,7 +122,13 @@
               "fidelity": "adapted"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "“Liza” comes from Elisheba. If you take it entirely literally, it means “God is seven”. Let’s put that one on hold for now.",
+              "purpose": "Aaron reads Erica his article about a children's song.",
+              "fidelity": "adapted"
+            }
+          ],
           "sfx": []
         },
         {
@@ -130,7 +138,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Henry is Harry, and Harry is Ha’Ari, the most famous kabbalist of all time. He asked what so many of us ask. Why would a perfectly good God create a universe filled with so much that is evil?",
+              "text": "“Henry” should be read as “Harry”, an unmistakable reference to the most famous kabbalist of all time: Rabbi Isaac Luria, better known as Ha’Ari.",
+              "purpose": "Aaron reads Erica his article about a children's song.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "He dedicated his life to the same question that consumes so many of us: why would a perfectly good God create a universe filled with so much that is evil?",
               "purpose": "Aaron reads Erica his article about a children's song.",
               "fidelity": "adapted"
             }
@@ -141,6 +154,97 @@
     },
     {
       "page": 2,
+      "source_span": "source/chapters/ch021.txt:L17-L19",
+      "story_job": "How to pour God into a universe without breaking it.",
+      "required_information": [
+        "info-1401"
+      ],
+      "reader_state": {
+        "known_before": "Henry's bucket has a hole in it.",
+        "new_information": "How to pour God into a universe without breaking it.",
+        "open_question": "Did it work?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "God's power has to be stepped down."
+      ],
+      "source_lines": {
+        "kept": [
+          "So how does God create the universe?",
+          "If electricity went straight from a nuclear plant to the light bulb in your house, your light bulb would blow up."
+        ],
+        "adapted": [
+          "God is infinite energy, uncontrollable power. If God even touched the Universe for a second with His little finger, it would shatter like a dropped egg.",
+          "Instead it goes to a huge transformer that can make it a little less powerful, then to a smaller one, and so on to your lightbulb.",
+          "Luria didn’t have that metaphor, so he talked about “vessels” instead. Think of those artsy fountains where the water falls into one pot, fills it up, then overflows into another pot lower down."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "How to pour God into a universe without breaking it.",
+          "visual_brief": "One enormous fingertip of white-hot light comes down out of a black sky toward a small blue egg, which is the universe. Henry, large, at the lower left, chest up, holds out both hands under the egg to catch it and shuts his eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "God is infinite energy, uncontrollable power. If God even touched the Universe for a second with His little finger, it would shatter like a dropped egg.",
+              "purpose": "How to pour God into a universe without breaking it.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "So how does God create the universe?",
+              "purpose": "How to pour God into a universe without breaking it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "How to pour God into a universe without breaking it.",
+          "visual_brief": "Aaron, chest up, in glasses, singed, hair on end, holds the smoking stump of a light bulb. Through the kitchen window behind him we can see that he has run a cable straight to a nuclear power station.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If electricity went straight from a nuclear plant to the light bulb in your house, your light bulb would blow up.",
+              "purpose": "How to pour God into a universe without breaking it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "How to pour God into a universe without breaking it.",
+          "visual_brief": "The same scene done properly. A row of humming gray transformers, each smaller than the last, leads over the hill to the same kitchen, where Aaron, in glasses, chest up, hair combed, reads happily under a softly glowing bulb.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Instead it goes to a huge transformer that can make it a little less powerful, then to a smaller one, and so on to your lightbulb.",
+              "purpose": "How to pour God into a universe without breaking it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "How to pour God into a universe without breaking it.",
+          "visual_brief": "In a shopping mall, Henry, at the right, chest up, chin on his folded arms on the rim, gazes at one of those artsy indoor fountains where water spills from pot to pot to pot. A small child beside him has just thrown in a coin.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Luria didn’t have that metaphor, so he talked about “vessels” instead. Think of those artsy fountains where the water falls into one pot, fills it up, then overflows into another pot lower down.",
+              "purpose": "How to pour God into a universe without breaking it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
       "source_span": "source/chapters/ch021.txt:L18-L22",
       "story_job": "The ten vessels, and how they broke.",
       "required_information": [
@@ -157,12 +261,14 @@
       ],
       "source_lines": {
         "kept": [
-          "The fourth was just a little too weak."
+          "That was the plan, anyway.",
+          "The fourth was just a little too weak, couldn’t handle the sheer nuclear blast of divinity, and exploded.",
+          "The reason evil exists is that we’re living in the middle of a pot with a crack in it."
         ],
         "adapted": [
-          "God’s power would shatter the universe like a dropped egg. So He poured it down through ten vessels, a little weaker each time, until it reached us.",
+          "Luria imagined ten vessels, making the divine energy more finite at each level until finally it reached us.",
           "So the fifth exploded too, and so on all the way down.",
-          "The last one only cracked. The reason evil exists is that we’re living in the middle of a pot with a crack in it."
+          "The last pot just cracked open a little bit. That was the material world. It’s filled with the shards of the others: the klipot, powers opposed to God."
         ]
       },
       "panels": [
@@ -173,9 +279,14 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "God’s power would shatter the universe like a dropped egg. So He poured it down through ten vessels, a little weaker each time, until it reached us.",
+              "text": "Luria imagined ten vessels, making the divine energy more finite at each level until finally it reached us.",
               "purpose": "The ten vessels, and how they broke.",
               "fidelity": "adapted"
+            },
+            {
+              "text": "That was the plan, anyway.",
+              "purpose": "The ten vessels, and how they broke.",
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
@@ -187,7 +298,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The fourth was just a little too weak.",
+              "text": "The fourth was just a little too weak, couldn’t handle the sheer nuclear blast of divinity, and exploded.",
               "purpose": "The ten vessels, and how they broke.",
               "fidelity": "verbatim"
             }
@@ -221,8 +332,121 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The last one only cracked. The reason evil exists is that we’re living in the middle of a pot with a crack in it.",
+              "text": "The last pot just cracked open a little bit. That was the material world. It’s filled with the shards of the others: the klipot, powers opposed to God.",
               "purpose": "The ten vessels, and how they broke.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "The reason evil exists is that we’re living in the middle of a pot with a crack in it.",
+              "purpose": "The ten vessels, and how they broke.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch021.txt:L24-L36",
+      "story_job": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+      "required_information": [
+        "info-1402"
+      ],
+      "reader_state": {
+        "known_before": "The world is a broken pot.",
+        "new_information": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+        "open_question": "How do we deserve him?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Only divine intervention can mend the world, and only the Messiah can channel it."
+      ],
+      "source_lines": {
+        "kept": [
+          "With what shall I fix it, dear Liza?",
+          "With straw, dear Henry.",
+          "With a knife, dear Henry."
+        ],
+        "adapted": [
+          "In theory, we ought to be able to hunt for the debris, and build it back into functional God-deflectors. In practice we are sex-obsessed murder-monkeys and all of this is way above our pay grade.",
+          "Straw is a kind of hay. Hay is the shortest Name of God. The universe can only be made whole through divine intervention. But the straw is too long: any dose of God would burn the universe to ashes.",
+          "Knife is “zayin”, a Hebrew letter with a little crown. Some say it represents a king, some a scepter, and some a comet. All of these meanings come together in the Messiah.",
+          "But the knife is too dull. Every generation contains one person worthy to be the Messiah, if the time is right. But it never is, because the Messiah can only come once we deserve him."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+          "visual_brief": "Inside the cracked pot, a dozen ordinary people, waist up, wade among the shards trying to fit two of them together. Two have started a fight over one. Two others have started kissing. One is wearing a shard as a hat. Henry, at the right, chest up, watches in despair.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In theory, we ought to be able to hunt for the debris, and build it back into functional God-deflectors. In practice we are sex-obsessed murder-monkeys and all of this is way above our pay grade.",
+              "purpose": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+          "visual_brief": "Liza, chest up, holds out one long golden straw, shining so fiercely that Henry, beside her, has to squint and lean away.",
+          "dialogue": [
+            {
+              "speaker": "extra-henry",
+              "text": "With what shall I fix it, dear Liza?",
+              "purpose": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-liza",
+              "text": "With straw, dear Henry.",
+              "purpose": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Straw is a kind of hay. Hay is the shortest Name of God. The universe can only be made whole through divine intervention. But the straw is too long: any dose of God would burn the universe to ashes.",
+              "purpose": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+          "visual_brief": "Henry, chest up, holds up a rusty knife with a little crown on its hilt. Behind him, faint in the clouds, a comet.",
+          "dialogue": [
+            {
+              "speaker": "extra-liza",
+              "text": "With a knife, dear Henry.",
+              "purpose": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Knife is “zayin”, a Hebrew letter with a little crown. Some say it represents a king, some a scepter, and some a comet. All of these meanings come together in the Messiah.",
+              "purpose": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
+          "visual_brief": "A long line of people, one from every century, chest up, stands stretching away over the hill: a shepherd girl, a knight, a cobbler, a nurse, a bus driver. Each holds the same crowned, rusty knife, tries its edge with a thumb, sighs, and passes it on to the next.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But the knife is too dull. Every generation contains one person worthy to be the Messiah, if the time is right. But it never is, because the Messiah can only come once we deserve him.",
+              "purpose": "Straw, and a knife to cut it. Mending the world takes a Messiah.",
               "fidelity": "adapted"
             }
           ],
@@ -231,14 +455,14 @@
       ]
     },
     {
-      "page": 3,
-      "source_span": "source/chapters/ch021.txt:L23-L52",
+      "page": 5,
+      "source_span": "source/chapters/ch021.txt:L37-L43",
       "story_job": "Everything that might mend the bucket needs the bucket.",
       "required_information": [
         "info-1402"
       ],
       "reader_state": {
-        "known_before": "The world is a broken pot.",
+        "known_before": "The knife is too dull.",
         "new_information": "Everything that might mend the bucket needs the bucket.",
         "open_question": "Is there any way out?"
       },
@@ -248,24 +472,24 @@
       ],
       "source_lines": {
         "kept": [
-          "But there’s a hole in my bucket."
+          "There’s only one problem: everybody is not going to be perfectly good. Because the world sucks. This was the whole point of this chain of inquiry.",
+          "We need the Messiah, who will only come if the world is good. That…doesn’t help at all.",
+          "But there’s a hole in my bucket, dear Liza, dear Liza."
         ],
         "adapted": [
-          "Mend it with straw. Straw is hay, and hay is a Name of God. But even the shortest Name is too long for the hole.",
-          "Cut it with a knife. The knife has a crown: king, scepter, comet. That’s the Messiah. But the knife is too dull.",
-          "Sharpen it on a stone. He can only come once we deserve him.",
-          "Wet the stone with water. The water is everybody being perfectly good."
+          "The knife can only be sharpened by a rock, and the rock needs water. God tells Moses to ask a rock for water. Instead, Moses strikes the rock, and God makes the Israelites wander in the desert until the current generation dies off.",
+          "So getting water from a rock represents following God’s commandments. As long as everybody is perfectly good, it will initiate the coming of the Messiah."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Everything that might mend the bucket needs the bucket.",
-          "visual_brief": "Liza, chest up, holds out one long golden straw, shining so fiercely that Henry, beside her, has to squint and lean away.",
+          "visual_brief": "Henry, chest up, in the desert, angrily whacks a big stone with a stick, as Moses once did. Behind him a long line of Israelites sigh and put their bags back on.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Mend it with straw. Straw is hay, and hay is a Name of God. But even the shortest Name is too long for the hole.",
+              "text": "The knife can only be sharpened by a rock, and the rock needs water. God tells Moses to ask a rock for water. Instead, Moses strikes the rock, and God makes the Israelites wander in the desert until the current generation dies off.",
               "purpose": "Everything that might mend the bucket needs the bucket.",
               "fidelity": "adapted"
             }
@@ -275,11 +499,11 @@
         {
           "panel": 2,
           "story_function": "Everything that might mend the bucket needs the bucket.",
-          "visual_brief": "Henry, chest up, holds up a rusty knife with a little crown on its hilt. Behind him, faint in the clouds, a comet.",
+          "visual_brief": "Henry, chest up, beaming with triumph, scoops up water from the well in his bucket. It runs straight out through the hole onto his feet. He hasn't noticed yet.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Cut it with a knife. The knife has a crown: king, scepter, comet. That’s the Messiah. But the knife is too dull.",
+              "text": "So getting water from a rock represents following God’s commandments. As long as everybody is perfectly good, it will initiate the coming of the Messiah.",
               "purpose": "Everything that might mend the bucket needs the bucket.",
               "fidelity": "adapted"
             }
@@ -289,13 +513,13 @@
         {
           "panel": 3,
           "story_function": "Everything that might mend the bucket needs the bucket.",
-          "visual_brief": "Henry, chest up, in the desert, angrily whacks a big stone with a stick, as Moses once did. Behind him a long line of Israelites sigh and put their bags back on.",
+          "visual_brief": "A traffic jam in the rain. Drivers of every kind, chest up, lean out of their windows to shout at one another. A nun is making a very rude gesture. In the middle, a small dog politely waits for the light to change.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Sharpen it on a stone. He can only come once we deserve him.",
+              "text": "There’s only one problem: everybody is not going to be perfectly good. Because the world sucks. This was the whole point of this chain of inquiry.",
               "purpose": "Everything that might mend the bucket needs the bucket.",
-              "fidelity": "adapted"
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
@@ -303,36 +527,28 @@
         {
           "panel": 4,
           "story_function": "Everything that might mend the bucket needs the bucket.",
-          "visual_brief": "Henry, chest up, beaming with triumph, scoops up water from the well in his bucket. It runs straight out through the hole onto his feet. He hasn't noticed yet.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "Wet the stone with water. The water is everybody being perfectly good.",
-              "purpose": "Everything that might mend the bucket needs the bucket.",
-              "fidelity": "adapted"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 5,
-          "story_function": "Everything that might mend the bucket needs the bucket.",
           "visual_brief": "Henry, center, waist up, sits down in the puddle with the bucket on his head. One eye looks out through the hole. Liza sits beside him and pats his shoulder.",
           "dialogue": [
             {
               "speaker": "extra-henry",
-              "text": "But there’s a hole in my bucket.",
+              "text": "But there’s a hole in my bucket, dear Liza, dear Liza.",
               "purpose": "Everything that might mend the bucket needs the bucket.",
               "fidelity": "verbatim"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "We need the Messiah, who will only come if the world is good. That…doesn’t help at all.",
+              "purpose": "Everything that might mend the bucket needs the bucket.",
+              "fidelity": "verbatim"
+            }
+          ],
           "sfx": []
         }
       ]
     },
     {
-      "page": 4,
+      "page": 6,
       "source_span": "source/chapters/ch021.txt:L53-L56",
       "story_job": "Aaron finds one way round the paradox, and it suits us.",
       "required_information": [
@@ -352,6 +568,7 @@
           "None"
         ],
         "adapted": [
+          "Since Ha’Ari’s time we’ve learned some disquieting new information. Uriel, the only entity keeping any of this even slightly functional, has some serious issues of his own.",
           "If the Messiah were ever going to come, now would be a good time. We thought he came, in Colorado, but apparently we were unworthy.",
           "Some texts say he’ll come either in the most righteous generation or in the most wicked. I think the wickedness option really plays to our strengths.",
           "Well, it would fill the pages.",
@@ -365,6 +582,11 @@
           "visual_brief": "Aaron, at the right, chest up, in glasses, lowers his papers. The fun has gone out of him. Behind him, through the dark window, the fine golden cracks web the night.",
           "dialogue": [],
           "captions": [
+            {
+              "text": "Since Ha’Ari’s time we’ve learned some disquieting new information. Uriel, the only entity keeping any of this even slightly functional, has some serious issues of his own.",
+              "purpose": "Aaron finds one way round the paradox, and it suits us.",
+              "fidelity": "adapted"
+            },
             {
               "text": "If the Messiah were ever going to come, now would be a good time. We thought he came, in Colorado, but apparently we were unworthy.",
               "purpose": "Aaron finds one way round the paradox, and it suits us.",
@@ -420,7 +642,7 @@
       ]
     },
     {
-      "page": 5,
+      "page": 7,
       "source_span": "source/chapters/ch022.txt:L3-L16",
       "story_job": "Uriel has read a book about teaching children.",
       "required_information": [
@@ -523,7 +745,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 8,
       "source_span": "source/chapters/ch022.txt:L17-L41",
       "story_job": "Sohu teaches an archangel a knock knock joke.",
       "required_information": [
@@ -642,7 +864,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 9,
       "source_span": "source/chapters/ch022.txt:L42-L57",
       "story_job": "Uriel's own joke, which isn't one.",
       "required_information": [
@@ -754,7 +976,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 10,
       "source_span": "source/chapters/ch022.txt:L58-L66",
       "story_job": "Homework, and the two hands of God.",
       "required_information": [
@@ -773,12 +995,14 @@
         "kept": [
           "I TOLD YOU TO DO SOMETHING HUMANS WERE GOOD AT. LIKE START A WAR. DID YOU COMPLETE THAT ONE?",
           "I’m not starting a war!",
-          "OKAY.",
           "Was she disappointing him?",
-          "THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES."
+          "THAT IS AN EXCELLENT QUESTION. YOUR HOMEWORK FOR NEXT WEEK IS TO FIGURE OUT THE ANSWER.",
+          "BOTH ARE GOOD AND NECESSARY TO PRODUCE BALANCE. THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES."
         ],
         "adapted": [
-          "BUT AFTER THE SHATTERING, THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER TO PUNISHMENT FOR ITS OWN SAKE."
+          "OKAY. TODAY WE WILL LEARN ABOUT THE TWO PILLARS ON THE TREE OF LIFE. THE RIGHT HAND OF GOD IS ASSOCIATED WITH MERCY. THE LEFT HAND OF GOD IS ASSOCIATED WITH JUSTICE. DO YOU HAVE ANY QUESTIONS?",
+          "In human politics the Right is usually more concerned with justice, and the Left with mercy. How come in kabbalah it’s the opposite of that?",
+          "BUT AFTER THE SHATTERING OF THE VESSELS, THE RIGHT HAND BECAME AIMLESS IN ITS BLESSINGS, AND THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER, TO PUNISHMENT FOR ITS OWN SAKE."
         ]
       },
       "panels": [
@@ -819,9 +1043,9 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "OKAY.",
+              "text": "OKAY. TODAY WE WILL LEARN ABOUT THE TWO PILLARS ON THE TREE OF LIFE. THE RIGHT HAND OF GOD IS ASSOCIATED WITH MERCY. THE LEFT HAND OF GOD IS ASSOCIATED WITH JUSTICE. DO YOU HAVE ANY QUESTIONS?",
               "purpose": "Homework, and the two hands of God.",
-              "fidelity": "verbatim"
+              "fidelity": "adapted"
             }
           ],
           "captions": [
@@ -836,17 +1060,38 @@
         {
           "panel": 4,
           "story_function": "Homework, and the two hands of God.",
+          "visual_brief": "Sohu, chest up, sits up very straight with her hand raised like a girl in a school with one pupil.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "In human politics the Right is usually more concerned with justice, and the Left with mercy. How come in kabbalah it’s the opposite of that?",
+              "purpose": "Homework, and the two hands of God.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-008",
+              "text": "THAT IS AN EXCELLENT QUESTION. YOUR HOMEWORK FOR NEXT WEEK IS TO FIGURE OUT THE ANSWER.",
+              "purpose": "Homework, and the two hands of God.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Homework, and the two hands of God.",
           "visual_brief": "Uriel lifts both immense hands out of the sea and holds them open, one on each side, with Sohu on her small cloud between them at the center, looking from one to the other. Over his right hand, at our left, green shoots, birds and children made of gold light spill out without end. Over his left hand, at our right, a tall stern figure of cold blue light raises a rod over a crowd of kneeling people.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES.",
+              "text": "BOTH ARE GOOD AND NECESSARY TO PRODUCE BALANCE. THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES.",
               "purpose": "Homework, and the two hands of God.",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-008",
-              "text": "BUT AFTER THE SHATTERING, THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER TO PUNISHMENT FOR ITS OWN SAKE.",
+              "text": "BUT AFTER THE SHATTERING OF THE VESSELS, THE RIGHT HAND BECAME AIMLESS IN ITS BLESSINGS, AND THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER, TO PUNISHMENT FOR ITS OWN SAKE.",
               "purpose": "Homework, and the two hands of God.",
               "fidelity": "adapted"
             }
@@ -857,7 +1102,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 11,
       "source_span": "source/chapters/ch022.txt:L66-L69",
       "story_job": "The lesson stops in the middle of a list.",
       "required_information": [
@@ -954,7 +1199,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 12,
       "source_span": "source/chapters/ch022.txt:L70-L75",
       "story_job": "The visitor is polite.",
       "required_information": [
@@ -1019,7 +1264,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 13,
       "source_span": "source/chapters/ch022.txt:L76-L82",
       "story_job": "First exchange: hurricane into Hell, and Hell into light.",
       "required_information": [
@@ -1117,7 +1362,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 14,
       "source_span": "source/chapters/ch022.txt:L83-L85",
       "story_job": "Second exchange: chaos and ruin against the machine.",
       "required_information": [
@@ -1219,7 +1464,7 @@
       ]
     },
     {
-      "page": 13,
+      "page": 15,
       "source_span": "source/chapters/ch022.txt:L86-L92",
       "story_job": "Third exchange: the letters give Sohu away.",
       "required_information": [
@@ -1338,7 +1583,7 @@
       ]
     },
     {
-      "page": 14,
+      "page": 16,
       "source_span": "source/chapters/ch022.txt:L93-L96",
       "story_job": "He flies straight at her, and introduces himself.",
       "required_information": [
@@ -1428,7 +1673,7 @@
       ]
     },
     {
-      "page": 15,
+      "page": 17,
       "source_span": "source/chapters/ch022.txt:L97-L103",
       "story_job": "All the light goes out of the world.",
       "required_information": [
@@ -1500,7 +1745,97 @@
       ]
     },
     {
-      "page": 16,
+      "page": 18,
+      "source_span": "source/chapters/ch022.txt:L104-L108",
+      "story_job": "Thamiel tells her what Hell is.",
+      "required_information": [
+        "info-1406"
+      ],
+      "reader_state": {
+        "known_before": "Sohu has begged for it to stop.",
+        "new_information": "Thamiel tells her what Hell is.",
+        "open_question": "Why is he telling her this?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "What she feels is one drop, and Hell is the ocean."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "I was going for ‘kill him’, but your way works too, actually.",
+          "Compare a single water droplet of this cloud to all the oceans of the world. That as minuscule are the torments you suffer now to the torments of Hell that are prepared for you and everyone you love.",
+          "You have friends, and you have a family, and even those who seem most virtuous have secret sins. The probability that none of you end up in my dominions is a ghost of a ghost of a chance.",
+          "And I will be given dominion over the Earth. Everything beautiful and lovely and innocent will become no different from what you feel now, only it will last forever."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Thamiel tells her what Hell is.",
+          "visual_brief": "In a colorless world, Thamiel's face, close, bends down beside Sohu's bowed dark head, almost tender. One eye has opened a little wider than the other.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "I was going for ‘kill him’, but your way works too, actually.",
+              "purpose": "Thamiel tells her what Hell is.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Thamiel tells her what Hell is.",
+          "visual_brief": "Thamiel's gray hand, very close, holds up one single drop of water from the cloud on the tip of a finger.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "Compare a single water droplet of this cloud to all the oceans of the world. That as minuscule are the torments you suffer now to the torments of Hell that are prepared for you and everyone you love.",
+              "purpose": "Thamiel tells her what Hell is.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Thamiel tells her what Hell is.",
+          "visual_brief": "Inside the drop, tiny and upside down, a family sits round a lit dinner table, laughing: the only color on the page.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "You have friends, and you have a family, and even those who seem most virtuous have secret sins. The probability that none of you end up in my dominions is a ghost of a ghost of a chance.",
+              "purpose": "Thamiel tells her what Hell is.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Thamiel tells her what Hell is.",
+          "visual_brief": "The drop falls. Below it Sohu, small, curled up on her side on the gray cloud at the lower left, seen from Thamiel's height. His black shoe is at the right edge.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "And I will be given dominion over the Earth. Everything beautiful and lovely and innocent will become no different from what you feel now, only it will last forever.",
+              "purpose": "Thamiel tells her what Hell is.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 19,
       "source_span": "source/chapters/ch022.txt:L104-L112",
       "story_job": "Uriel watches, and does nothing.",
       "required_information": [
@@ -1517,14 +1852,14 @@
       ],
       "source_lines": {
         "kept": [
+          "I don’t care at all about you, but I wanted to see whether Uriel did.",
           "He could stop this at any time.",
           "And he hasn’t even changed his expression.",
           "You don’t need to kill me today. I think it will be more interesting watching you explain yourself to Sohu.",
           "GO AWAY, THAMIEL."
         ],
         "adapted": [
-          "I was going for ‘kill him’, but your way works too, actually.",
-          "I don’t care at all about you. I wanted to see whether Uriel did."
+          "None"
         ]
       },
       "panels": [
@@ -1535,15 +1870,9 @@
           "dialogue": [
             {
               "speaker": "char-016",
-              "text": "I was going for ‘kill him’, but your way works too, actually.",
+              "text": "I don’t care at all about you, but I wanted to see whether Uriel did.",
               "purpose": "Uriel watches, and does nothing.",
-              "fidelity": "adapted"
-            },
-            {
-              "speaker": "char-016",
-              "text": "I don’t care at all about you. I wanted to see whether Uriel did.",
-              "purpose": "Uriel watches, and does nothing.",
-              "fidelity": "adapted"
+              "fidelity": "verbatim"
             }
           ],
           "captions": [],
@@ -1612,7 +1941,7 @@
       ]
     },
     {
-      "page": 17,
+      "page": 20,
       "source_span": "source/chapters/ch022.txt:L113-L129",
       "story_job": "Sohu forgives him, and asks to learn how to fight.",
       "required_information": [

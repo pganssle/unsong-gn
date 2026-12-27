@@ -16,22 +16,46 @@
 **Panel 3.** Liza, chest up, hands on hips, looks down at us with endless patience. Tiny lights move in her eyes.
 
 - LIZA (speech): Then mend it, dear Henry. *(adapted)*
+- CAPTION: “Liza” comes from Elisheba. If you take it entirely literally, it means “God is seven”. Let’s put that one on hold for now. *(adapted)*
 
 **Panel 4.** Henry, center, large, waist up, lowers the bucket. Behind the storybook hill the real world has come into view under a darkening sky: a burned village, a line of refugees, a woman holding a child. He turns his face up to Liza, who towers behind him, with real grief.
 
-- CAPTION: Henry is Harry, and Harry is Ha’Ari, the most famous kabbalist of all time. He asked what so many of us ask. Why would a perfectly good God create a universe filled with so much that is evil? *(adapted)*
+- CAPTION: “Henry” should be read as “Harry”, an unmistakable reference to the most famous kabbalist of all time: Rabbi Isaac Luria, better known as Ha’Ari. *(adapted)*
+- CAPTION: He dedicated his life to the same question that consumes so many of us: why would a perfectly good God create a universe filled with so much that is evil? *(adapted)*
 
 ## Page 2
+
+*How to pour God into a universe without breaking it.*
+
+**Panel 1.** One enormous fingertip of white-hot light comes down out of a black sky toward a small blue egg, which is the universe. Henry, large, at the lower left, chest up, holds out both hands under the egg to catch it and shuts his eyes.
+
+- CAPTION: God is infinite energy, uncontrollable power. If God even touched the Universe for a second with His little finger, it would shatter like a dropped egg. *(adapted)*
+- CAPTION: So how does God create the universe?
+
+**Panel 2.** Aaron, chest up, in glasses, singed, hair on end, holds the smoking stump of a light bulb. Through the kitchen window behind him we can see that he has run a cable straight to a nuclear power station.
+
+- CAPTION: If electricity went straight from a nuclear plant to the light bulb in your house, your light bulb would blow up.
+
+**Panel 3.** The same scene done properly. A row of humming gray transformers, each smaller than the last, leads over the hill to the same kitchen, where Aaron, in glasses, chest up, hair combed, reads happily under a softly glowing bulb.
+
+- CAPTION: Instead it goes to a huge transformer that can make it a little less powerful, then to a smaller one, and so on to your lightbulb. *(adapted)*
+
+**Panel 4.** In a shopping mall, Henry, at the right, chest up, chin on his folded arms on the rim, gazes at one of those artsy indoor fountains where water spills from pot to pot to pot. A small child beside him has just thrown in a coin.
+
+- CAPTION: Luria didn’t have that metaphor, so he talked about “vessels” instead. Think of those artsy fountains where the water falls into one pot, fills it up, then overflows into another pot lower down. *(adapted)*
+
+## Page 3
 
 *The ten vessels, and how they broke.*
 
 **Panel 1.** Henry, large, in the lower left foreground, seen from behind his shoulder with his face turned up in profile and washed in gold, watches light pour down out of the sky like a waterfall through ten huge clay vessels, each overflowing gently into the next. The light is blinding at the top and soft as honey at the bottom.
 
-- CAPTION: God’s power would shatter the universe like a dropped egg. So He poured it down through ten vessels, a little weaker each time, until it reached us. *(adapted)*
+- CAPTION: Luria imagined ten vessels, making the divine energy more finite at each level until finally it reached us. *(adapted)*
+- CAPTION: That was the plan, anyway.
 
 **Panel 2.** The fourth vessel bursts in a white blast. Henry, chest up, in front of it, throws an arm across his face.
 
-- CAPTION: The fourth was just a little too weak.
+- CAPTION: The fourth was just a little too weak, couldn’t handle the sheer nuclear blast of divinity, and exploded.
 - SFX: KRAK!
 
 **Panel 3.** The next ones burst, one after another down the sky, and shards rain past Liza, chest up, who hasn't moved and whose eyes are full of tears of light.
@@ -40,38 +64,60 @@
 
 **Panel 4.** Inside the last vessel. Ordinary people of every age, close together, chest up, stand knee-deep in broken pottery under one jagged crack of golden light. A little boy in front holds out his cupped hands to catch a spark, and his mother tries to pull him back.
 
-- CAPTION: The last one only cracked. The reason evil exists is that we’re living in the middle of a pot with a crack in it. *(adapted)*
+- CAPTION: The last pot just cracked open a little bit. That was the material world. It’s filled with the shards of the others: the klipot, powers opposed to God. *(adapted)*
+- CAPTION: The reason evil exists is that we’re living in the middle of a pot with a crack in it.
 
-## Page 3
+## Page 4
+
+*Straw, and a knife to cut it. Mending the world takes a Messiah.*
+
+**Panel 1.** Inside the cracked pot, a dozen ordinary people, waist up, wade among the shards trying to fit two of them together. Two have started a fight over one. Two others have started kissing. One is wearing a shard as a hat. Henry, at the right, chest up, watches in despair.
+
+- CAPTION: In theory, we ought to be able to hunt for the debris, and build it back into functional God-deflectors. In practice we are sex-obsessed murder-monkeys and all of this is way above our pay grade. *(adapted)*
+
+**Panel 2.** Liza, chest up, holds out one long golden straw, shining so fiercely that Henry, beside her, has to squint and lean away.
+
+- HENRY (speech): With what shall I fix it, dear Liza?
+- LIZA (speech): With straw, dear Henry.
+- CAPTION: Straw is a kind of hay. Hay is the shortest Name of God. The universe can only be made whole through divine intervention. But the straw is too long: any dose of God would burn the universe to ashes. *(adapted)*
+
+**Panel 3.** Henry, chest up, holds up a rusty knife with a little crown on its hilt. Behind him, faint in the clouds, a comet.
+
+- LIZA (off_panel): With a knife, dear Henry.
+- CAPTION: Knife is “zayin”, a Hebrew letter with a little crown. Some say it represents a king, some a scepter, and some a comet. All of these meanings come together in the Messiah. *(adapted)*
+
+**Panel 4.** A long line of people, one from every century, chest up, stands stretching away over the hill: a shepherd girl, a knight, a cobbler, a nurse, a bus driver. Each holds the same crowned, rusty knife, tries its edge with a thumb, sighs, and passes it on to the next.
+
+- CAPTION: But the knife is too dull. Every generation contains one person worthy to be the Messiah, if the time is right. But it never is, because the Messiah can only come once we deserve him. *(adapted)*
+
+## Page 5
 
 *Everything that might mend the bucket needs the bucket.*
 
-**Panel 1.** Liza, chest up, holds out one long golden straw, shining so fiercely that Henry, beside her, has to squint and lean away.
+**Panel 1.** Henry, chest up, in the desert, angrily whacks a big stone with a stick, as Moses once did. Behind him a long line of Israelites sigh and put their bags back on.
 
-- CAPTION: Mend it with straw. Straw is hay, and hay is a Name of God. But even the shortest Name is too long for the hole. *(adapted)*
+- CAPTION: The knife can only be sharpened by a rock, and the rock needs water. God tells Moses to ask a rock for water. Instead, Moses strikes the rock, and God makes the Israelites wander in the desert until the current generation dies off. *(adapted)*
 
-**Panel 2.** Henry, chest up, holds up a rusty knife with a little crown on its hilt. Behind him, faint in the clouds, a comet.
+**Panel 2.** Henry, chest up, beaming with triumph, scoops up water from the well in his bucket. It runs straight out through the hole onto his feet. He hasn't noticed yet.
 
-- CAPTION: Cut it with a knife. The knife has a crown: king, scepter, comet. That’s the Messiah. But the knife is too dull. *(adapted)*
+- CAPTION: So getting water from a rock represents following God’s commandments. As long as everybody is perfectly good, it will initiate the coming of the Messiah. *(adapted)*
 
-**Panel 3.** Henry, chest up, in the desert, angrily whacks a big stone with a stick, as Moses once did. Behind him a long line of Israelites sigh and put their bags back on.
+**Panel 3.** A traffic jam in the rain. Drivers of every kind, chest up, lean out of their windows to shout at one another. A nun is making a very rude gesture. In the middle, a small dog politely waits for the light to change.
 
-- CAPTION: Sharpen it on a stone. He can only come once we deserve him. *(adapted)*
+- CAPTION: There’s only one problem: everybody is not going to be perfectly good. Because the world sucks. This was the whole point of this chain of inquiry.
 
-**Panel 4.** Henry, chest up, beaming with triumph, scoops up water from the well in his bucket. It runs straight out through the hole onto his feet. He hasn't noticed yet.
+**Panel 4.** Henry, center, waist up, sits down in the puddle with the bucket on his head. One eye looks out through the hole. Liza sits beside him and pats his shoulder.
 
-- CAPTION: Wet the stone with water. The water is everybody being perfectly good. *(adapted)*
+- CAPTION: We need the Messiah, who will only come if the world is good. That…doesn’t help at all.
+- HENRY (speech): But there’s a hole in my bucket, dear Liza, dear Liza.
 
-**Panel 5.** Henry, center, waist up, sits down in the puddle with the bucket on his head. One eye looks out through the hole. Liza sits beside him and pats his shoulder.
-
-- HENRY (speech): But there’s a hole in my bucket.
-
-## Page 4
+## Page 6
 
 *Aaron finds one way round the paradox, and it suits us.*
 
 **Panel 1.** Aaron, at the right, chest up, in glasses, lowers his papers. The fun has gone out of him. Behind him, through the dark window, the fine golden cracks web the night.
 
+- CAPTION: Since Ha’Ari’s time we’ve learned some disquieting new information. Uriel, the only entity keeping any of this even slightly functional, has some serious issues of his own. *(adapted)*
 - CAPTION: If the Messiah were ever going to come, now would be a good time. We thought he came, in Colorado, but apparently we were unworthy. *(adapted)*
 
 **Panel 2.** Aaron, chest up, in glasses, brightens and raises one finger.
@@ -86,7 +132,7 @@
 - ERICA (speech): Well, it would fill the pages. *(adapted)*
 - AARON (speech): Other texts say he’ll come in a generation that’s both. I don’t even know what to think of that one. *(adapted)*
 
-## Page 5
+## Page 7
 
 *Uriel has read a book about teaching children.*
 
@@ -108,7 +154,7 @@
 - URIEL (angelic): YOU HAVE SEEMED SOMEWHAT LOST RECENTLY. I BORROWED A HUMAN BOOK ON EDUCATION. IT SAYS THAT YOU SHOULD TELL JOKES THROUGHOUT YOUR LESSON. *(adapted)*
 - SOHU (speech): And someone told you that was how jokes work?
 
-## Page 6
+## Page 8
 
 *Sohu teaches an archangel a knock knock joke.*
 
@@ -134,7 +180,7 @@
 - SOHU (speech): You only say who one time! It’s two different things that have the same structure. You don’t see it at first, but then later you do. *(adapted)*
 - URIEL (angelic): SO A JOKE IS LIKE A SURPRISING KABBALISTIC CORRESPONDENCE?
 
-## Page 7
+## Page 9
 
 *Uriel's own joke, which isn't one.*
 
@@ -159,7 +205,7 @@
 
 - URIEL (angelic): OH.
 
-## Page 8
+## Page 10
 
 *Homework, and the two hands of God.*
 
@@ -173,15 +219,20 @@
 
 **Panel 3.** Sohu, at the left, chest up, sits down again slowly and looks sideways up at Uriel's unreadable face at the right. She's afraid that she has let him down.
 
-- URIEL (angelic): OKAY.
 - CAPTION: Was she disappointing him?
+- URIEL (angelic): OKAY. TODAY WE WILL LEARN ABOUT THE TWO PILLARS ON THE TREE OF LIFE. THE RIGHT HAND OF GOD IS ASSOCIATED WITH MERCY. THE LEFT HAND OF GOD IS ASSOCIATED WITH JUSTICE. DO YOU HAVE ANY QUESTIONS? *(adapted)*
 
-**Panel 4.** Uriel lifts both immense hands out of the sea and holds them open, one on each side, with Sohu on her small cloud between them at the center, looking from one to the other. Over his right hand, at our left, green shoots, birds and children made of gold light spill out without end. Over his left hand, at our right, a tall stern figure of cold blue light raises a rod over a crowd of kneeling people.
+**Panel 4.** Sohu, chest up, sits up very straight with her hand raised like a girl in a school with one pupil.
 
-- URIEL (angelic): THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES.
-- URIEL (angelic): BUT AFTER THE SHATTERING, THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER TO PUNISHMENT FOR ITS OWN SAKE. *(adapted)*
+- SOHU (speech): In human politics the Right is usually more concerned with justice, and the Left with mercy. How come in kabbalah it’s the opposite of that? *(adapted)*
+- URIEL (angelic): THAT IS AN EXCELLENT QUESTION. YOUR HOMEWORK FOR NEXT WEEK IS TO FIGURE OUT THE ANSWER.
 
-## Page 9
+**Panel 5.** Uriel lifts both immense hands out of the sea and holds them open, one on each side, with Sohu on her small cloud between them at the center, looking from one to the other. Over his right hand, at our left, green shoots, birds and children made of gold light spill out without end. Over his left hand, at our right, a tall stern figure of cold blue light raises a rod over a crowd of kneeling people.
+
+- URIEL (angelic): BOTH ARE GOOD AND NECESSARY TO PRODUCE BALANCE. THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES.
+- URIEL (angelic): BUT AFTER THE SHATTERING OF THE VESSELS, THE RIGHT HAND BECAME AIMLESS IN ITS BLESSINGS, AND THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER, TO PUNISHMENT FOR ITS OWN SAKE. *(adapted)*
+
+## Page 11
 
 *The lesson stops in the middle of a list.*
 
@@ -204,7 +255,7 @@
 **Panel 5.** Sohu, at the left, chest up, is squashed between two walls of white cloud and tears a small hole in it with her fingers. Her eye and cheek are lit by the daylight outside. Through the hole at the right, very small against Uriel's enormous gold eye, a black figure hangs in the air.
 
 
-## Page 10
+## Page 12
 
 *The visitor is polite.*
 
@@ -219,7 +270,7 @@
 **Panel 3.** Both of them have taken one step sideways out of the world. Uriel, at the right, and the man in black, at the left, both waist up and folded like paper at the edges, slip into a slit of deep indigo in the bright air.
 
 
-## Page 11
+## Page 13
 
 *First exchange: hurricane into Hell, and Hell into light.*
 
@@ -240,7 +291,7 @@
 - SFX: AARON
 - CAPTION: Life. And the priest who bore the Name upon his forehead. *(adapted)*
 
-## Page 12
+## Page 14
 
 *Second exchange: chaos and ruin against the machine.*
 
@@ -263,7 +314,7 @@
 - SFX: RAZ
 - CAPTION: Secrets.
 
-## Page 13
+## Page 15
 
 *Third exchange: the letters give Sohu away.*
 
@@ -288,7 +339,7 @@
 - SFX: SOHU
 - THAMIEL (speech): Interesting.
 
-## Page 14
+## Page 16
 
 *He flies straight at her, and introduces himself.*
 
@@ -308,7 +359,7 @@
 
 - THAMIEL (speech): But it thinks of ‘harm’ in very literal terms. I don’t. *(adapted)*
 
-## Page 15
+## Page 17
 
 *All the light goes out of the world.*
 
@@ -326,14 +377,33 @@
 - CAPTION: Everything was going to be horrible forever and it was all her fault.
 - SOHU (speech): Uriel! Kill me! *(adapted)*
 
-## Page 16
+## Page 18
+
+*Thamiel tells her what Hell is.*
+
+**Panel 1.** In a colorless world, Thamiel's face, close, bends down beside Sohu's bowed dark head, almost tender. One eye has opened a little wider than the other.
+
+- THAMIEL (speech): I was going for ‘kill him’, but your way works too, actually. *(adapted)*
+
+**Panel 2.** Thamiel's gray hand, very close, holds up one single drop of water from the cloud on the tip of a finger.
+
+- THAMIEL (off_panel): Compare a single water droplet of this cloud to all the oceans of the world. That as minuscule are the torments you suffer now to the torments of Hell that are prepared for you and everyone you love. *(adapted)*
+
+**Panel 3.** Inside the drop, tiny and upside down, a family sits round a lit dinner table, laughing: the only color on the page.
+
+- THAMIEL (off_panel): You have friends, and you have a family, and even those who seem most virtuous have secret sins. The probability that none of you end up in my dominions is a ghost of a ghost of a chance. *(adapted)*
+
+**Panel 4.** The drop falls. Below it Sohu, small, curled up on her side on the gray cloud at the lower left, seen from Thamiel's height. His black shoe is at the right edge.
+
+- THAMIEL (off_panel): And I will be given dominion over the Earth. Everything beautiful and lovely and innocent will become no different from what you feel now, only it will last forever. *(adapted)*
+
+## Page 19
 
 *Uriel watches, and does nothing.*
 
 **Panel 1.** In a colorless world, Thamiel, at the right, chest up, sits on the edge of the cloud with his legs crossed, the staff resting lightly out of sight, and speaks softly to Sohu, whose bowed dark head is at the left. The second head screams on.
 
-- THAMIEL (speech): I was going for ‘kill him’, but your way works too, actually. *(adapted)*
-- THAMIEL (speech): I don’t care at all about you. I wanted to see whether Uriel did. *(adapted)*
+- THAMIEL (speech): I don’t care at all about you, but I wanted to see whether Uriel did.
 
 **Panel 2.** Uriel's face, close, the only gold left in a gray world. There's no expression on it at all.
 
@@ -351,7 +421,7 @@
 
 - URIEL (angelic): GO AWAY, THAMIEL.
 
-## Page 17
+## Page 20
 
 *Sohu forgives him, and asks to learn how to fight.*
 

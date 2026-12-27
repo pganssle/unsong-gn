@@ -29,8 +29,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The rabbis said the shortest Name was so holy that God would smite any impure person who said it. So once a year they sent the holiest person into the holiest place to say it.",
-              "anchor": "top"
+              "text": "The rabbis said the shortest Name was so holy that God would smite any impure person who said it.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The theory was that if the holiest person went into the holiest place on the holiest day and touched the holiest thing, maybe that would be enough holiness to speak it and live to tell about it.",
+              "anchor": "top-right"
             }
           ],
           "sfx": [],
@@ -51,7 +55,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "In 420 years there were three hundred High Priests.",
+              "text": "Did it work? The Bible is silent on the subject, but in 420 years there were three hundred different High Priests, even though each was supposed to serve for life.",
               "anchor": "top"
             }
           ],
@@ -78,7 +82,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "We call it the Mortal Name. Its power is to kill the speaker.",
+              "text": "In these more enlightened times, we know better. We call it the Mortal Name, and it just so happens to be a Name whose power is to kill the speaker.",
               "anchor": "top"
             }
           ],
@@ -114,7 +118,136 @@
     },
     {
       "page": 2,
-      "layout_intent": "Even shorter Names, and a question that Ana can't answer yet.",
+      "layout_intent": "The two-letter Name, and why it stops in the middle.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-037",
+          "setting_time": "2016",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_glasses",
+              "expression": "not_looking",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Aaron, at the left, chest up, in glasses, with his hood up, hurries along a sunny street past a fast-food restaurant. A gigantic fiberglass chicken with wild eyes leans out over the pavement and seems to be following him. He's trying not to look at it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If you don’t insist on magic powers for your Names, there are ones even shorter than this. The Digrammaton is aleph-lamed, or “El”. No kabbalist I know has ever voluntarily eaten at El Pollo Loco.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch017.txt:L13-L15",
+          "critical_info_ids": [
+            "info-1202"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-037",
+          "setting_time": "Flashback, early 2017",
+          "characters": [],
+          "visual_description": "In a pale, misty nowhere floats the idea of a mad chicken: a vague swirl of feathers and one rolling eye, only half there.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "You have your nouns – everything in creation – and God isn’t a part of them, but without God they don’t fit together. “Pollo loco” is a dream.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch017.txt:L13-L15",
+          "critical_info_ids": [
+            "info-1202"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-037",
+          "setting_time": "Flashback, early 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_glasses",
+              "expression": "dropped_fork",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The same chicken, suddenly solid, real and furious, standing on Aaron's kitchen table with its wings out. Aaron, in glasses, chest up, has dropped his fork.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“El pollo loco” is an object, a created being.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch017.txt:L13-L15",
+          "critical_info_ids": [
+            "info-1202"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Flashback, early 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_glasses",
+              "expression": "upside_down",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan",
+              "expression": "puzzled",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Night in the common room. Ana, at the right, chest up, cross-legged on the sofa, holds up both hands as if measuring a fish, then stops with one hand only halfway. Aaron, at the left, in glasses, upside down with his head off the seat, watches her hands.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "“I am the alpha and the lambda, the beginning and the middle” doesn’t have the same ring to it. What’s up?",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Jesus calls himself the alpha and the omega. But lamed is the middle letter of the Hebrew alphabet.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch017.txt:L13-L15",
+          "critical_info_ids": [
+            "info-1202"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "A question that Ana can't answer yet.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -143,18 +276,18 @@
             {
               "speaker": "char-002",
               "type": "speech",
-              "text": "Good, neutral, evil. Draw a line from best to worst, and God is everything from beginning to middle.",
+              "text": "God takes credit for the good. He even takes credit for the neutral. Draw a line from best to worst, and God is everything from beginning to middle.",
               "anchor": "top-right"
             }
           ],
           "captions": [
             {
-              "text": "The two-letter Name is aleph-lamed. Beginning and middle.",
+              "text": "Ana tied this into her own theory of music vs. silence vs. unsong. Not just ones and zeroes, but ones and zeroes and negative ones.",
               "anchor": "top-left"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch017.txt:L9-L24",
+          "source_span": "source/chapters/ch017.txt:L16-L16",
           "critical_info_ids": [
             "info-1202"
           ]
@@ -185,7 +318,7 @@
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch017.txt:L9-L24",
+          "source_span": "source/chapters/ch017.txt:L16-L16",
           "critical_info_ids": [
             "info-1202"
           ]
@@ -209,12 +342,92 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Ana didn’t have an answer then.",
+              "text": "Ana didn’t have an answer then. Later she realized it was the key to the whole mystery. But that was still long in the future.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch017.txt:L9-L24",
+          "source_span": "source/chapters/ch017.txt:L16-L16",
+          "critical_info_ids": [
+            "info-1202"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "The one-letter Name, and what Aaron's great-uncle did with it.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-037",
+          "setting_time": "1950s",
+          "characters": [],
+          "visual_description": "A newborn baby, very close, wrapped in a blanket on somebody's shoulder, breathes out. In the cold morning air its breath shows as a tiny gold-lit cloud.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "There is even a Monogrammaton: the letter “he”. It makes a sound like English H, the sound of the breath. Breath is the animating spirit of human existence, God is the animating spirit of the world.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch017.txt:L17-L25",
+          "critical_info_ids": [
+            "info-1202"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-037",
+          "setting_time": "1950s",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_glasses",
+              "expression": "burger_halfway",
+              "position": "background"
+            }
+          ],
+          "visual_description": "A large, calm cow, very close, chews hay and looks deep into our souls. Behind her, out of focus, Aaron, in glasses, chest up, has stopped with a hamburger halfway to his mouth.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Cows eat hay and we eat cows. It is the secret that gives us life although we know it not.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch017.txt:L17-L25",
+          "critical_info_ids": [
+            "info-1202"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-037",
+          "setting_time": "1950s",
+          "characters": [],
+          "visual_description": "One long view from left to right: a swirl of glowing gas in the dark becomes a star, the star becomes a sea, the sea becomes a fish crawling out, and at the right a laughing toddler, large, chest up, sits up in the bath with foam on her head.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "H, the saying goes, is a colorless odorless gas which, given enough time, tends to turn into people.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch017.txt:L17-L25",
           "critical_info_ids": [
             "info-1202"
           ]
@@ -238,12 +451,16 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "There’s even a one-letter Name: H. My great-uncle invented a bomb that could destroy the world, and slapped an H in front of it. What sort of religion must such a man have?",
+              "text": "And then there was my crazy great-uncle. Invented a bomb that could destroy the world, and slapped an H in front of the name. What sort of religion must such a man have? What kind of relationship with God?",
               "anchor": "left"
+            },
+            {
+              "text": "H has become a most troublesome letter. It means something bigger, if not something better. What are we to say to that?",
+              "anchor": "left, below"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch017.txt:L9-L24",
+          "source_span": "source/chapters/ch017.txt:L17-L25",
           "critical_info_ids": [
             "info-1202"
           ]
@@ -251,7 +468,7 @@
       ]
     },
     {
-      "page": 3,
+      "page": 5,
       "layout_intent": "Ana pops out for milk, and comes back to a war.",
       "page_turn_beat": false,
       "panels": [
@@ -303,8 +520,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "In keeping with the secret laws of God, Ana caved in and bought a box of donuts.",
+              "text": "Seven represents the world. Eleven represents excess. Added together they make eighteen, the value of the Hebrew word “chai”, meaning life. Therefore, 7-11 represents an excess of worldly life-sustaining goods – in other words, too much food.",
               "anchor": "top"
+            },
+            {
+              "text": "In keeping with the secret laws of God, Ana caved in and bought a box of donuts.",
+              "anchor": "bottom"
             }
           ],
           "sfx": [
@@ -407,7 +628,7 @@
       ]
     },
     {
-      "page": 4,
+      "page": 6,
       "layout_intent": "Ana rides to the end of the line, and falls apart.",
       "page_turn_beat": false,
       "panels": [
@@ -522,7 +743,7 @@
       ]
     },
     {
-      "page": 5,
+      "page": 7,
       "layout_intent": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
       "page_turn_beat": true,
       "panels": [
@@ -669,7 +890,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 8,
       "layout_intent": "It really is Sarah, and there's nobody there.",
       "page_turn_beat": false,
       "panels": [
@@ -811,7 +1032,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 9,
       "layout_intent": "Someone knows where Aaron is, and has left her three new Names.",
       "page_turn_beat": false,
       "panels": [
@@ -971,7 +1192,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 10,
       "layout_intent": "The first Name works, until she says something about it.",
       "page_turn_beat": false,
       "panels": [
@@ -1124,7 +1345,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 11,
       "layout_intent": "It may be a trap, and she's going anyway.",
       "page_turn_beat": false,
       "panels": [
@@ -1254,7 +1475,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 12,
       "layout_intent": "Virtue meets invisibility, and Ana takes a cab to Ione.",
       "page_turn_beat": false,
       "panels": [

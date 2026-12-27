@@ -31,11 +31,11 @@
 
 **Panel 2.** A world leader in pajamas, chest up, in a canopy bed, listens to a ringing red telephone at arm's length. Behind him his wife is turning the clock to face the wall.
 
-- URIEL (off_panel): THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU. *(adapted)*
+- URIEL (off_panel): THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING FOR EMERGENCY REPAIRS. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU. AS COMPENSATION FOR YOUR TROUBLES, WE HAVE CURED ALL VALVULAR HEART DISEASE. *(adapted)*
 
 **Panel 3.** A doctor, chest up, holds an X-ray up to the light, counts, stops, and counts again.
 
-- URIEL (off_panel): HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT.
+- URIEL (off_panel): HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT. THE PREVALENCE OF SKELETAL DISEASES WILL NOT CHANGE. HOWEVER, DIFFERENT PEOPLE WILL HAVE THEM. *(adapted)*
 
 **Panel 4.** Two fishermen, chest up, in a small boat, look over the side at a place where the sea stops in a perfectly straight line. One of them slowly starts to row backward.
 
@@ -204,12 +204,17 @@
 
 **Panel 1.** Neil Armstrong floats at the center of the page, large, helmet gone, arms a little open, head back, smiling with his eyes full of tears. There's no up or down. Around him in every direction open endless facets of warm white and gold light, and in each facet, tiny and perfect, is a moment from this book: a girl in a flying kayak, a man in a hoodie asleep on a library book, an angel laughing in the air above a train, a fisherman, a cow, a mother with a child at the bottom of a cracked pot. All of them shine.
 
-- NEIL ARMSTRONG (speech): Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.
-- NEIL ARMSTRONG (speech): The vessels didn’t shatter, they rearranged themselves. It’s so beautiful, Houston. *(adapted)*
+- NEIL ARMSTRONG (speech): Nothing is wrong. Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.
+- NEIL ARMSTRONG (speech): Except there is no jewel. It’s all light. No, there isn’t even light. When you step outside into Eternity it’s all so…full. It’s so beautiful, Houston. *(adapted)*
 
-**Panel 2.** Mission control. The crew-cut man, at the left, chest up, tears running down his face without his noticing, speaks into the microphone because it's his job.
+**Panel 2.** Armstrong's face, close, wet with tears, more awake than anyone has ever been. Broken pieces of clay drift past him, and as they turn they are seen to be petals.
 
-- HOUSTON (speech): Commander Armstrong, you are ordered to return to the ship.
+- NEIL ARMSTRONG (speech): Listen, Houston. The tzimtzum, the contraction of God to create the world, from a higher perspective it wasn’t a contraction at all, it was an expansion. *(adapted)*
+- NEIL ARMSTRONG (speech): The vessels didn’t shatter, they rearranged themselves. Houston, is this making sense? *(adapted)*
+
+**Panel 3.** Mission control. The crew-cut man, center, chest up, tears running down his face without his noticing, speaks into the microphone because it's his job.
+
+- HOUSTON (speech): Commander Armstrong, you’re not well. You are ordered to return to the ship. *(adapted)*
 
 ## Page 12
 

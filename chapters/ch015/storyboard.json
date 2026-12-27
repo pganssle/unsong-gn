@@ -912,7 +912,7 @@
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "source_span": "source/chapters/ch023.txt:L62-L68",
           "critical_info_ids": [
             "info-1503",
             "info-1504"
@@ -942,7 +942,7 @@
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "source_span": "source/chapters/ch023.txt:L62-L68",
           "critical_info_ids": [
             "info-1503",
             "info-1504"
@@ -978,7 +978,7 @@
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "source_span": "source/chapters/ch023.txt:L62-L68",
           "critical_info_ids": [
             "info-1503",
             "info-1504"
@@ -986,6 +986,96 @@
         },
         {
           "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "honest_self_assessment",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, center, chest up, in the gray-green light of the conference room, considers himself. Beside him, as he remembers it: Aaron on a bar stool with two black eyes and a paper umbrella behind one ear.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I am definitely not a hero. I’ve been in one fight, but only because I was drunk, and I ended up with two black eyes. The only thing I’ve ever been good at is studying things and comparing them and trying to understand them.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L62-L68",
+          "critical_info_ids": [
+            "info-1503",
+            "info-1504"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "How the sages broke out of prison.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-031",
+          "setting_time": "Roman Judea",
+          "characters": [
+            {
+              "id": "extra-roman",
+              "outfit": "as_card",
+              "expression": "not_dead",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A Talmud story. A Roman guard, chest up, dangles unhurt from a broken gallows rope with his eyes shut and his hands clasped, just realizing that he isn't dead. His commander gapes at the snapped end.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But the sages of old weren’t your typical heroes either. Rabbi Meir convinced a prison guard to free his friend by telling him to say “God of Meir, help me!” When his commander tried to hang him, the guard said it, and the rope broke.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L69-L75",
+          "critical_info_ids": [
+            "info-1503",
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "Roman Judea",
+          "characters": [],
+          "visual_description": "A gentle old man in a doorway, chest up, taps the little case on his doorpost and explains. In front of him a whole Roman legion in full armor sits cross-legged on the ground like schoolchildren. Several are taking notes. The centurion is weeping.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When a whole Roman legion arrived to arrest Onkelos, he preached to them about the symbolism of the mezuzah, and the whole legion converted to Judaism on the spot.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L69-L75",
+          "critical_info_ids": [
+            "info-1503",
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 3,
           "shot": "medium",
           "angle": "low",
           "transition": "action-to-action",
@@ -1003,19 +1093,23 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The sages of old were constantly breaking out of prison. Elijah threw one rabbi’s prosecutor five hundred miles. The Talmud is kind of crazy.",
+              "text": "And when the Romans arrested Rabbi Eleazar ben Perata, the prophet Elijah lifted up the prosecutor and threw him out of the courtroom so hard that he landed five hundred miles away.",
               "anchor": "top-right"
+            },
+            {
+              "text": "I think I mentioned that the Talmud is kind of crazy.",
+              "anchor": "bottom-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "source_span": "source/chapters/ch023.txt:L69-L75",
           "critical_info_ids": [
             "info-1503",
             "info-1504"
           ]
         },
         {
-          "panel": 5,
+          "panel": 4,
           "shot": "close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -1051,7 +1145,7 @@
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "source_span": "source/chapters/ch023.txt:L69-L75",
           "critical_info_ids": [
             "info-1503",
             "info-1504"
@@ -1060,7 +1154,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 9,
       "layout_intent": "He offers her bait, and starts the dream.",
       "page_turn_beat": false,
       "panels": [
@@ -1225,7 +1319,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 10,
       "layout_intent": "The dream gets stranger, and Aaron gets bolder.",
       "page_turn_beat": false,
       "panels": [
@@ -1361,7 +1455,142 @@
       ]
     },
     {
-      "page": 10,
+      "page": 11,
+      "layout_intent": "How to hide a Name in a story.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-024",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "two_faced",
+              "position": "left"
+            },
+            {
+              "id": "extra-story",
+              "outfit": "as_card",
+              "expression": "stage_set",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, at the left, chest up, talks on with wild gestures. But the storybook picture behind him has split in two like a stage set seen from the side: painted canvas in front, and behind it, in the dark, a row of bright gold points of light, one behind each figure.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A klipah hides a Name inside ordinary speech. For something to be a klipah, four things are necessary.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L90-L97",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "shining",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron's eyes, very close, shining. In one is reflected the storybook dog, and in the other a single point of gold light.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "That the speaker know the Name he is trying to conceal. That there be a one-to-one correspondence between the klipah and the letters, one which the speaker understands at the deepest level.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L90-L97",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-024",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "extra-story",
+              "outfit": "as_card",
+              "expression": "knows_the_part",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The storybook dog, Zeus and Shamu, chest up, squeezed together, each hold up a small gold light like children who have learned their parts by heart.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "That the correspondence not be ad hoc. You can’t just declare on the spot that “Hello” equals yud. And that the signal be separated from the noise.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L90-L97",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "babbling",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "sees_nothing",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Across the table, Ngo, at the right, chest up, sees only a babbling young man. Aaron, at the left, chest up, babbles. Between them, seen by nobody but us, hang six points of gold light in a row.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I know as much about klipot as any man alive. I was going to do this. I was making it happen.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L90-L97",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
       "layout_intent": "The dream is a code, and Ngo is starting to doubt it.",
       "page_turn_beat": false,
       "panels": [
@@ -1390,11 +1619,11 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "I had invented my mnemonic system to help remember Names. It was easy to remember a dog having sex with a tree.",
+              "text": "I had invented my mnemonic system to help remember Names. It was hard to remember that the first three letters in the Vanishing Name were dalet-samech-tav. But it was easy to remember a dog having sex with a tree.",
               "anchor": "left"
             },
             {
-              "text": "Dalet, samech, tav. The first three letters of the Vanishing Name.",
+              "text": "Zeus making a river was zayin, mem, resh. The first six letters of the Vanishing Name.",
               "anchor": "right"
             }
           ],
@@ -1504,7 +1733,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 13,
       "layout_intent": "With one word to go, he hears Ana.",
       "page_turn_beat": true,
       "panels": [
@@ -1634,7 +1863,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 14,
       "layout_intent": "Gone.",
       "page_turn_beat": false,
       "panels": [

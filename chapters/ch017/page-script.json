@@ -3,7 +3,7 @@
   "title": "Chapter 16: If Perchance With Iron Power He Might Avert His Own Despair",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 10,
+  "actual_page_count": 12,
   "source_page_story_plan": "chapters/ch017/chapter-plan.md",
   "script_strategy": "Clarity before word count. A terrible present from a kind friend. The comedy is in how badly Uriel misunderstands, and the sadness is that he means so well. Then two friends on a sinking ship argue about God.",
   "critical_information": [
@@ -59,7 +59,7 @@
         "kept": [
           "Made a difference to that one!",
           "I remember when I told the Comet King this story. He got very quiet.",
-          "He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
+          "I reminded him that starfish had evolved for life in the intertidal zone and were probably fine. He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
           "—Sohu West, The Comet King: A Hagiography"
         ],
         "adapted": [
@@ -126,7 +126,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
+              "text": "I reminded him that starfish had evolved for life in the intertidal zone and were probably fine. He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
               "purpose": "Somebody tells the Comet King the story of the starfish.",
               "fidelity": "verbatim"
             },
@@ -533,7 +533,7 @@
         ],
         "adapted": [
           "Why did you let Thamiel do that to me? Why didn’t you just kill him?",
-          "SO I CONVERTED THE WORLD FROM DIVINE LIGHT TO MATHEMATICS. ANGELS AND DEMONS COULD NOT EXIST IN ANY MORE THAN A METAPHORICAL WAY."
+          "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY."
         ]
       },
       "panels": [
@@ -589,7 +589,7 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "SO I CONVERTED THE WORLD FROM DIVINE LIGHT TO MATHEMATICS. ANGELS AND DEMONS COULD NOT EXIST IN ANY MORE THAN A METAPHORICAL WAY.",
+              "text": "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY.",
               "purpose": "Why Uriel didn't save her.",
               "fidelity": "adapted"
             }
@@ -619,12 +619,12 @@
       "source_lines": {
         "kept": [
           "And then we crashed Apollo 8 into the edge of the world.",
-          "I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
           "Can your reservoir of divine light run out?",
           "What happens when it collapses?",
           "HUMAN TECHNOLOGY CEASES TO WORK. THAMIEL BECOMES INVINCIBLE. THE WORLD ENDS."
         ],
         "adapted": [
+          "YOU RECITED THE BIBLE. YOU INJECTED THE CODE FOR THE ORIGINAL SYSTEM VIA A BUFFER OVERFLOW ATTACK. MY SYSTEM WAS CATASTROPHICALLY DESTABILIZED. EVEN DRAWING ON THE RESERVES OF DIVINE LIGHT, I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
           "YES. IN ABOUT FIFTY YEARS. EACH GREAT MIRACLE I PERFORM DEPLETES IT FURTHER."
         ]
       },
@@ -651,9 +651,9 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
+              "text": "YOU RECITED THE BIBLE. YOU INJECTED THE CODE FOR THE ORIGINAL SYSTEM VIA A BUFFER OVERFLOW ATTACK. MY SYSTEM WAS CATASTROPHICALLY DESTABILIZED. EVEN DRAWING ON THE RESERVES OF DIVINE LIGHT, I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
               "purpose": "Then we broke it, and now it's running down.",
-              "fidelity": "verbatim"
+              "fidelity": "adapted"
             }
           ],
           "captions": [],
@@ -731,14 +731,18 @@
       "source_lines": {
         "kept": [
           "Oh. So how do we prevent that?",
+          "Why does God have a screwy left hand that wants to destroy everything?",
+          "YOU SHOULD READ ISAAC LURIA.",
+          "THAT IS VERY COMPLICATED.",
           "MAYBE THE COMET KING WILL COME UP WITH SOMETHING BEFORE THEN.",
           "That’s your plan?",
-          "IT IS A GOOD PLAN.",
-          "Okay. Fair."
+          "IT IS A GOOD PLAN."
         ],
         "adapted": [
           "THIS IS HIS PLAN. EVERY TIME I KILL HIM, IT TAKES YEARS OFF THE LIFESPAN OF THE UNIVERSE. THEN HE RECOALESCES A FEW WEEKS LATER UNHARMED.",
-          "I AM NOT SURE THAT WE DO. HE IS THE LEFT HAND OF GOD."
+          "I AM NOT SURE THAT WE DO. HE IS THE LEFT HAND OF GOD.",
+          "I’ve read Isaac Luria. Why did God allow the vessels to shatter in the first place?",
+          "Okay. Fair. But…still! What about you? Can’t you at least try to help?"
         ]
       },
       "panels": [
@@ -790,6 +794,39 @@
         {
           "panel": 4,
           "story_function": "Thamiel's plan, and Uriel's.",
+          "visual_brief": "Sohu, at the left, chest up, stops pacing and throws up her hands. Uriel's face, at the right, very large, has the look of a teacher whose pupil has just asked the only question that matters.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Why does God have a screwy left hand that wants to destroy everything?",
+              "purpose": "Thamiel's plan, and Uriel's.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "YOU SHOULD READ ISAAC LURIA.",
+              "purpose": "Thamiel's plan, and Uriel's.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I’ve read Isaac Luria. Why did God allow the vessels to shatter in the first place?",
+              "purpose": "Thamiel's plan, and Uriel's.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-008",
+              "text": "THAT IS VERY COMPLICATED.",
+              "purpose": "Thamiel's plan, and Uriel's.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Thamiel's plan, and Uriel's.",
           "visual_brief": "Uriel, chest up, brightens.",
           "dialogue": [
             {
@@ -803,7 +840,7 @@
           "sfx": []
         },
         {
-          "panel": 5,
+          "panel": 6,
           "story_function": "Thamiel's plan, and Uriel's.",
           "visual_brief": "Sohu, chest up, opens her mouth to argue, thinks about it, and has to admit that it's reasonable.",
           "dialogue": [
@@ -821,9 +858,9 @@
             },
             {
               "speaker": "char-009",
-              "text": "Okay. Fair.",
+              "text": "Okay. Fair. But…still! What about you? Can’t you at least try to help?",
               "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "verbatim"
+              "fidelity": "adapted"
             }
           ],
           "captions": [],
@@ -833,6 +870,72 @@
     },
     {
       "page": 9,
+      "source_span": "source/chapters/ch025.txt:L92-L95",
+      "story_job": "What Uriel does all day.",
+      "required_information": [
+        "info-1704"
+      ],
+      "reader_state": {
+        "known_before": "The plan is to wait for the Comet King.",
+        "new_information": "What Uriel does all day.",
+        "open_question": "Is that enough?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel's patient work is what keeps the world going."
+      ],
+      "source_lines": {
+        "kept": [
+          "I RUN CONTINENTAL DRIFT, AND GUIDE THE BUTTERFLY MIGRATION, AND KEEP ICEBERGS IN THE RIGHT PLACE, AND PREVENT PEOPLE FROM BOILING GOATS IN THEIR MOTHERS’ MILK.",
+          "IT IS DIFFICULT AND I AM GOOD AT IT AND IT ALLOWS THE WORLD TO ENDURE THAT MUCH LONGER. I WILL NOT BEAT MYSELF UP OVER FAILING TO DO THE IMPOSSIBLE."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "What Uriel does all day.",
+          "visual_brief": "Uriel, center, enormous, waist up in the sea, as he really is: a dozen glowing tasks turn around him at once, and he's tending every one. One hand nudges a continent. One finger turns an iceberg aside from a tiny ship. Orange butterflies pour past his ear in perfect order. At the lower right a farmer's wife has just put a pan on the stove, and a spark of gold gently puts out the flame, while a mother goat and her kid look on. Sohu, small at the lower left on her cloud, watches.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "I RUN CONTINENTAL DRIFT, AND GUIDE THE BUTTERFLY MIGRATION, AND KEEP ICEBERGS IN THE RIGHT PLACE, AND PREVENT PEOPLE FROM BOILING GOATS IN THEIR MOTHERS’ MILK.",
+              "purpose": "What Uriel does all day.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "What Uriel does all day.",
+          "visual_brief": "Uriel's face, close, tired, with the light of all the wheels moving across it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "IT IS DIFFICULT AND I AM GOOD AT IT AND IT ALLOWS THE WORLD TO ENDURE THAT MUCH LONGER. I WILL NOT BEAT MYSELF UP OVER FAILING TO DO THE IMPOSSIBLE.",
+              "purpose": "What Uriel does all day.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "What Uriel does all day.",
+          "visual_brief": "Sohu, chest up, has no answer to that. The marks on her face have stopped looking like an injury and begun to look like writing that she might one day read.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
       "source_span": "source/chapters/ch025.txt:L96-L111",
       "story_job": "An archangel who doesn't believe that God will help.",
       "required_information": [
@@ -854,8 +957,7 @@
           "I AM NOT A VERY GOOD ARCHANGEL."
         ],
         "adapted": [
-          "UM. I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE.",
-          "WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL."
+          "UM. I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY. AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE."
         ]
       },
       "panels": [
@@ -881,7 +983,7 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "UM. I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE.",
+              "text": "UM. I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY. AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE.",
               "purpose": "An archangel who doesn't believe that God will help.",
               "fidelity": "adapted"
             }
@@ -918,17 +1020,105 @@
           ],
           "captions": [],
           "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch025.txt:L104-L115",
+      "story_job": "Two hands and no head.",
+      "required_information": [
+        "info-1705"
+      ],
+      "reader_state": {
+        "known_before": "Uriel doubts that God steps in.",
+        "new_information": "Two hands and no head.",
+        "open_question": "Is there any reason to hope?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel sees a plan, but nobody who will reach down and help."
+      ],
+      "source_lines": {
+        "kept": [
+          "Well, I think you’re wrong. Father believes God will save us.",
+          "HE BELIEVES THAT HE WILL SAVE US, AND PLANS TO CREDIT GOD. THERE IS A DIFFERENCE."
+        ],
+        "adapted": [
+          "What about San Francisco? What about Metatron?",
+          "GOD CAN HAVE A RIGHT HAND AS WELL AS A LEFT HAND. I SEE NO EVIDENCE THAT EITHER IS CONTROLLED BY ANY HEAD. METATRON IS A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL.",
+          "GOD CREATED ADAM KADMON, AND BREATHED FIRE INTO THE STRUCTURE, AND MADE ALL THINGS HAPPEN ACCORDING TO ITS PLAN. BUT THAT PLAN DOES NOT FOLLOW OUR RULES OR OUR HOPES.",
+          "WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Two hands and no head.",
+          "visual_brief": "Sohu, chest up, ticks off points on her fingers. She's sure that she has him now.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "What about San Francisco? What about Metatron?",
+              "purpose": "Two hands and no head.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
         },
         {
-          "panel": 5,
-          "story_function": "An archangel who doesn't believe that God will help.",
+          "panel": 2,
+          "story_function": "Two hands and no head.",
+          "visual_brief": "Uriel, chest up, holds up his own two hands and looks from one to the other as if they belonged to somebody else.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "GOD CAN HAVE A RIGHT HAND AS WELL AS A LEFT HAND. I SEE NO EVIDENCE THAT EITHER IS CONTROLLED BY ANY HEAD. METATRON IS A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL.",
+              "purpose": "Two hands and no head.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Two hands and no head.",
           "visual_brief": "Uriel, center, seen from the chest up, huge and very lonely, looks up past us at the cracked sky. The storm has opened above him, and there's only empty blue and the fine golden web. Sohu, small on her cloud at the lower left, is looking not at the sky but at him.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL.",
-              "purpose": "An archangel who doesn't believe that God will help.",
+              "text": "GOD CREATED ADAM KADMON, AND BREATHED FIRE INTO THE STRUCTURE, AND MADE ALL THINGS HAPPEN ACCORDING TO ITS PLAN. BUT THAT PLAN DOES NOT FOLLOW OUR RULES OR OUR HOPES.",
+              "purpose": "Two hands and no head.",
               "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-008",
+              "text": "WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL.",
+              "purpose": "Two hands and no head.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Two hands and no head.",
+          "visual_brief": "Sohu, at the left, chest up, has folded her arms. Uriel, at the right, chest up, raises one finger, correcting a small error.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Well, I think you’re wrong. Father believes God will save us.",
+              "purpose": "Two hands and no head.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "HE BELIEVES THAT HE WILL SAVE US, AND PLANS TO CREDIT GOD. THERE IS A DIFFERENCE.",
+              "purpose": "Two hands and no head.",
+              "fidelity": "verbatim"
             }
           ],
           "captions": [],
@@ -937,7 +1127,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 12,
       "source_span": "source/chapters/ch025.txt:L112-L124",
       "story_job": "Sohu decides what she will teach him.",
       "required_information": [
@@ -955,13 +1145,13 @@
       ],
       "source_lines": {
         "kept": [
+          "I believe God will save us! Think about how fantastically unlikely all of this is – the universe, your machinery, everything Father’s doing. You think it’s all a coincidence?",
           "YES.",
           "Lamentations 3:24. ‘The Lord is my portion, therefore I will place my hope in Him.’",
           "I DO NOT THINK THAT WORKED VERY WELL, BASED ON WHAT THEY TITLED THEIR BOOK.",
           "I AM SORRY. I AM NOT VERY GOOD AT FAITH FOR AN ARCHANGEL."
         ],
         "adapted": [
-          "I believe God will save us! Think how fantastically unlikely all of this is. You think it’s all a coincidence?",
           "I’m going to teach you to have faith. And how to do knock-knock jokes properly. That’s what I’m going to teach you."
         ]
       },
@@ -973,9 +1163,9 @@
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "I believe God will save us! Think how fantastically unlikely all of this is. You think it’s all a coincidence?",
+              "text": "I believe God will save us! Think about how fantastically unlikely all of this is – the universe, your machinery, everything Father’s doing. You think it’s all a coincidence?",
               "purpose": "Sohu decides what she will teach him.",
-              "fidelity": "adapted"
+              "fidelity": "verbatim"
             }
           ],
           "captions": [],

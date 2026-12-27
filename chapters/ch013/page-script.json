@@ -3,7 +3,7 @@
   "title": "Interlude ה + Chapter 12: Borne On Angels’ Wings",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 11,
+  "actual_page_count": 13,
   "source_page_story_plan": "chapters/ch013/chapter-plan.md",
   "script_strategy": "Clarity before word count. Two pages of real horror, then a caper told in Erica's own heroic key. The joke turns sad through Pirindiel, who trusts her, and whom she's using.",
   "critical_information": [
@@ -206,6 +206,204 @@
     },
     {
       "page": 3,
+      "source_span": "source/chapters/ch020.txt:L7-L19",
+      "story_job": "What the news really is.",
+      "required_information": [
+        "info-1302"
+      ],
+      "reader_state": {
+        "known_before": "UNSONG has raided Ithaca.",
+        "new_information": "What the news really is.",
+        "open_question": "Why are two of the letters the other way round?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "News is the record of how the world undoes human ambitions."
+      ],
+      "source_lines": {
+        "kept": [
+          "The overt meaning of “news” is “new things”.",
+          "The kabbalistic meaning of “news” is “the record of how the world undoes human ambitions”.",
+          "I added that there was a third word in this class, that being “snew”.",
+          "What’s snew?",
+          "Not much! What’s snew with you?",
+          "She refused to speak to me for the rest of the day."
+        ],
+        "adapted": [
+          "This we derive by notarikon, interpreting “news” as the four cardinal points: north, east, west, and south.",
+          "When God took dust from the four corners of the world to make the first man, He named him after those four corners in Greek: arktos, dysis, anatole, mesembria. “Adam”."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "What the news really is.",
+          "visual_brief": "Dawn over San Jose. A paperboy on a bicycle, large, waist up, flings a rolled newspaper toward us as he passes. Behind him, along the street, people in dressing gowns have just opened theirs. Every single one of them looks as if they have been slapped.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The overt meaning of “news” is “new things”.",
+              "purpose": "What the news really is.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The kabbalistic meaning of “news” is “the record of how the world undoes human ambitions”.",
+              "purpose": "What the news really is.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "What the news really is.",
+          "visual_brief": "The making of the first man. Two vast hands of light, coming down from above, press together a human figure out of dust. The dust streams in from the four corners of the panel, a different color from each: white, red, black and green. Adam, center, large, waist up, is still clay to the chest, but his face is already alive, and he has just opened his eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "This we derive by notarikon, interpreting “news” as the four cardinal points: north, east, west, and south.",
+              "purpose": "What the news really is.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "When God took dust from the four corners of the world to make the first man, He named him after those four corners in Greek: arktos, dysis, anatole, mesembria. “Adam”.",
+              "purpose": "What the news really is.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "What the news really is.",
+          "visual_brief": "Aaron, chest up, in glasses, on the common room sofa, leans in with the face of a man about to be hit with a cushion.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "What’s snew?",
+              "purpose": "What the news really is.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I added that there was a third word in this class, that being “snew”.",
+              "purpose": "What the news really is.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "What the news really is.",
+          "visual_brief": "Ana, chest up, stares at him with no expression at all. She's already reaching for the cushion.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Not much! What’s snew with you?",
+              "purpose": "What the news really is.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She refused to speak to me for the rest of the day.",
+              "purpose": "What the news really is.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch020.txt:L20-L20",
+      "story_job": "Everything that people build goes back to dust, and then it's in the papers.",
+      "required_information": [
+        "info-1302"
+      ],
+      "reader_state": {
+        "known_before": "UNSONG has raided Ithaca.",
+        "new_information": "Everything that people build goes back to dust, and then it's in the papers.",
+        "open_question": "What is Erica going to write about?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "When nature undoes human works, we call it news."
+      ],
+      "source_lines": {
+        "kept": [
+          "But nature always has the last word. Children grow old and die. Cities fall. Empires crumble.",
+          "The east-west course of the sun and the world takes over. And when it does, we call it news."
+        ],
+        "adapted": [
+          "News goes n-e-w-s and Adam goes n-w-e-s. The sun goes from east to west, from birth to death. Adam is the only one in history who reversed that pattern. He went from dead clay to living man.",
+          "And his descendants continue upon that road, trying to reverse nature. They raise children, build cities, unify empires."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Everything that people build goes back to dust, and then it's in the papers.",
+          "visual_brief": "Adam, center, large, waist up, whole now, walks toward the left, into a rising sun, with wet clay still falling from his shoulders. Behind him at the right his own shadow, made of dust, stretches the other way, toward the dark.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "News goes n-e-w-s and Adam goes n-w-e-s. The sun goes from east to west, from birth to death. Adam is the only one in history who reversed that pattern. He went from dead clay to living man.",
+              "purpose": "Everything that people build goes back to dust, and then it's in the papers.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Everything that people build goes back to dust, and then it's in the papers.",
+          "visual_brief": "Adam's descendants, chest up, crowded together and all walking the same way as he did, toward the left: a mother with a baby on her shoulders, masons passing stones hand to hand, a young queen holding up a crown. They are glowing with effort and hope.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And his descendants continue upon that road, trying to reverse nature. They raise children, build cities, unify empires.",
+              "purpose": "Everything that people build goes back to dust, and then it's in the papers.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Everything that people build goes back to dust, and then it's in the papers.",
+          "visual_brief": "The same people from the same angle, much later, in red evening light. The mother is old and alone. The masons' wall has fallen. The queen's crown lies in the dust, and she's looking at it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But nature always has the last word. Children grow old and die. Cities fall. Empires crumble.",
+              "purpose": "Everything that people build goes back to dust, and then it's in the papers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Everything that people build goes back to dust, and then it's in the papers.",
+          "visual_brief": "A sun, huge and red, sinks at the right behind the broken towers of a city. In the foreground a tired newsreader of no particular time, large, chest up, at a plain desk standing in the rubble, squares up a pile of blank pages and looks into our eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The east-west course of the sun and the world takes over. And when it does, we call it news.",
+              "purpose": "Everything that people build goes back to dust, and then it's in the papers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
       "source_span": "source/chapters/ch020.txt:L6-L21",
       "story_job": "Erica writes the news as if it were the Crusades, and then it really happens.",
       "required_information": [
@@ -225,8 +423,8 @@
           "UNSONG had finally found them. She had known this day would come."
         ],
         "adapted": [
-          "Erica Lowry watched the sun rise and wrote the news.",
-          "She had a gift for taking things seriously.",
+          "And so: Erica Lowry watched the sun rise and wrote the news.",
+          "She had a gift for taking things seriously. Her heart was convinced that whatever she and anyone in her vicinity were doing was the most important thing.",
           "What happened.",
           "What she wrote."
         ]
@@ -239,12 +437,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Erica Lowry watched the sun rise and wrote the news.",
+              "text": "And so: Erica Lowry watched the sun rise and wrote the news.",
               "purpose": "Erica writes the news as if it were the Crusades, and then it really happens.",
               "fidelity": "adapted"
             },
             {
-              "text": "She had a gift for taking things seriously.",
+              "text": "She had a gift for taking things seriously. Her heart was convinced that whatever she and anyone in her vicinity were doing was the most important thing.",
               "purpose": "Erica writes the news as if it were the Crusades, and then it really happens.",
               "fidelity": "adapted"
             }
@@ -310,7 +508,7 @@
       ]
     },
     {
-      "page": 4,
+      "page": 6,
       "source_span": "source/chapters/ch020.txt:L22-L28",
       "story_job": "The perfect escape.",
       "required_information": [
@@ -405,7 +603,7 @@
       ]
     },
     {
-      "page": 5,
+      "page": 7,
       "source_span": "source/chapters/ch020.txt:L29-L33",
       "story_job": "Nobody answers her coded message.",
       "required_information": [
@@ -477,7 +675,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 8,
       "source_span": "source/chapters/ch020.txt:L34-L42",
       "story_job": "Pirindiel opens the door.",
       "required_information": [
@@ -589,7 +787,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 9,
       "source_span": "source/chapters/ch020.txt:L43-L50",
       "story_job": "What it means to be a fallen angel.",
       "required_information": [
@@ -666,7 +864,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 10,
       "source_span": "source/chapters/ch020.txt:L51-L53",
       "story_job": "The last fast train in America, and why there's only one.",
       "required_information": [
@@ -751,7 +949,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 11,
       "source_span": "source/chapters/ch020.txt:L54-L73",
       "story_job": "Erica offers a fallen angel a drink.",
       "required_information": [
@@ -863,7 +1061,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 12,
       "source_span": "source/chapters/ch020.txt:L55-L73",
       "story_job": "For a few seconds, Pirindiel flies.",
       "required_information": [
@@ -904,7 +1102,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 13,
       "source_span": "source/chapters/ch020.txt:L74-L78",
       "story_job": "Erica is safe. The angel she used is left behind.",
       "required_information": [

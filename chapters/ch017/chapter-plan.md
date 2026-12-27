@@ -2,7 +2,7 @@
 
 - **Chapter ID**: `ch017`
 - **Source**: `source/chapters/ch025.txt`
-- **Length**: 10 pages. Odd pages are on the right.
+- **Length**: 12 pages. Odd pages are on the right.
 - **Approach**: A terrible present from a kind friend. The comedy is in how badly Uriel misunderstands, and the sadness is that he means so well. Then two friends on a sinking ship argue about God.
 
 ## Must not reveal
@@ -37,5 +37,7 @@
 | 06 | L | Why Uriel didn't save her. |  |
 | 07 | R | Then we broke it, and now it's running down. |  |
 | 08 | L | Thamiel's plan, and Uriel's. |  |
-| 09 | R | An archangel who doesn't believe that God will help. |  |
-| 10 | L | Sohu decides what she will teach him. |  |
+| 09 | R | What Uriel does all day. |  |
+| 10 | L | An archangel who doesn't believe that God will help. |  |
+| 11 | R | Two hands and no head. |  |
+| 12 | L | Sohu decides what she will teach him. |  |

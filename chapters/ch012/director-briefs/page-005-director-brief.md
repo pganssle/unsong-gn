@@ -1,10 +1,10 @@
 # Director Brief — ch012, Page 005
 
 ## Page purpose
-Ana takes stock, decides not to give up, and finds something on the hotel desk.
+Ana pops out for milk, and comes back to a war.
 
 ## Source trace
-- `source/chapters/ch018.txt:L16-L23`
+- `source/chapters/ch018.txt:L3-L9`
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
@@ -19,30 +19,33 @@ Ana takes stock, decides not to give up, and finds something on the hotel desk.
 Portrait 2:3 comic page, right-hand side. 5 panels, with the exact sizes in `visual-bible/seating/ch012-panels.json`.
 
 ## Panel directives
-- Panel 1 (top left, 44% of the page width, 27% of its height): Ana, chest up, eyes red, nose running, lays out her worldly goods on the grass: a few banknotes, three plain cards, and an identity card with a photograph of herself scowling in black lipstick.
-- Panel 2 (top right, 44% of the page width, 27% of its height): Ana, chest up, notices with surprise that she's still carrying a box of donuts.
-- Panel 3 (middle left, 44% of the page width, 27% of its height): Ana, chest up, cheeks bulging, sugar on her nose, tears still wet, chews. For a moment, life is worth living.
-- Panel 4 (middle right, 44% of the page width, 27% of its height): Ana, chest up, has got to her feet against the sunset. She wipes her face with her sleeve, and her jaw sets.
-- Panel 5 (bottom, full width, 36% of the page height): Evening in a cheap hotel room. Ana lies face down across the nearer bed in the left foreground, large, shoes on, cheek squashed into the pillow, almost asleep. One eye has just opened. In the background at the right, on the desk by the window, in the last light, is a closed silver laptop.
+- Panel 1 (top left, 35% of the page width, 34% of its height): Ana, chest up, hair barely in its bun, one eye open, upends an empty milk carton over a bowl of cereal. One drop falls. Morning light in the kitchen.
+- Panel 2 (top right, 52% of the page width, 34% of its height): In a bright convenience store, Ana, waist up, in her T-shirt and cardigan, milk under one arm, faces a glass case of glazed donuts. It's a moral struggle, and she's losing.
+- Panel 3 (middle left, 44% of the page width, 22% of its height): Outside in the sun. Ana, chest up, donut in her mouth, shopping bag on her arm, stops walking. Something at the far end of the street has caught her eye.
+- Panel 4 (middle right, 44% of the page width, 22% of its height): Extreme close-up of her pale blue eyes, wide. Three tiny black vans are reflected in them, and a spreading stain of darkness.
+- Panel 5 (bottom, full bleed to the page edges, 38% of the page height): Ana runs toward us for her life, large, left of center, bag of groceries flapping, donut gone, cardigan streaming, tears starting. Behind her, far down the sunny street, a dome of solid black covers half the block with flashes inside it.
 
 ## Staging (overrides any conflicting placement in this brief)
-- People are the subject of every panel. Show the hotel room once, on page 5.
-- From page 3 on, Ana wears an old pale gray T-shirt under her cream cardigan, with jeans. The front of the T-shirt is blank in the art. The motto is added afterwards, once.
+- People are the subject of every panel. Show the hotel room once, on page 7.
+- From page 5 on, Ana wears an old pale gray T-shirt under her cream cardigan, with jeans. The front of the T-shirt is blank in the art. The motto is added afterwards, once.
 - The silver laptop, Sarah, has a pattern of scratches on its lid. The word AARON on its side is added afterwards, so paint the side blank.
 - When Ana is invisible, paint her as a faint, see-through pencil and watercolor outline, so that the reader can follow her while everyone else looks straight through her.
 - In the hotel room the desk is on the right and the beds are on the left.
-- The laptop in the last panel is small, plain and unlit.
+- The T-shirt motto is printed only in Panel 2, afterwards.
 
 ## Text directives
 These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.
 
-- Panel 1, 1 (top), caption: `She had $105.42, some traceable credit cards, and a fake ID that Erica had made her in an especially fuck-the-police mood.`
-- Panel 3, 1 (top), caption: `They were really good.`
-- Panel 4, 1 (top), caption: `She could still achieve Aaron’s plan without him. Once she controlled the world, she could politely ask UNSONG to hand over her friends.`
-- Panel 5, 1 (top), caption: `She was half-asleep when she noticed that the laptop on the desk was Sarah.`
+- Panel 1, 1 (top), caption: `Time and chance happeneth to us all. It so happened that Ana woke up hungry, and found herself out of milk.`
+- Panel 2, 1 (top), caption: `Seven represents the world. Eleven represents excess. Added together they make eighteen, the value of the Hebrew word “chai”, meaning life. Therefore, 7-11 represents an excess of worldly life-sustaining goods – in other words, too much food.`
+- Panel 2, 2 (bottom), caption: `In keeping with the secret laws of God, Ana caved in and bought a box of donuts.`
+- Panel 2, 3 (printed on her T-shirt), sfx: `WHO WATCHES THE WATCHMAKER?`
+- Panel 4, 1 (bottom), sfx: `BANG! BANG!`
+- Panel 5, 1 (top-right), caption: `Only total idiots engaged in magical duels against an armed opponent.`
+- Panel 5, 2 (right, below), caption: `So she ran. I don’t know why she didn’t drop the milk.`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, tear-stained, practical and oddly funny, then a prickle on the neck. Clothes and hair, identical in every panel unless a panel says otherwise. Ana: plain pale gray T-shirt with a blank front, cream cable-knit cardigan, blue jeans, ankle boots, pale blonde hair in a loose bun. Panel 1 (top left, 44% of the page width, 27% of its height): Ana, chest up, eyes red, nose running, lays out her worldly goods on the grass: a few banknotes, three plain cards, and an identity card with a photograph of herself scowling in black lipstick. Panel 2 (top right, 44% of the page width, 27% of its height): Ana, chest up, notices with surprise that she's still carrying a box of donuts. Panel 3 (middle left, 44% of the page width, 27% of its height): Ana, chest up, cheeks bulging, sugar on her nose, tears still wet, chews. For a moment, life is worth living. Panel 4 (middle right, 44% of the page width, 27% of its height): Ana, chest up, has got to her feet against the sunset. She wipes her face with her sleeve, and her jaw sets. Panel 5 (bottom, full width, 36% of the page height): Evening in a cheap hotel room. Ana lies face down across the nearer bed in the left foreground, large, shoes on, cheek squashed into the pillow, almost asleep. One eye has just opened. In the background at the right, on the desk by the window, in the last light, is a closed silver laptop. Signs, screens, clothes and boxes have no writing or logos. The laptop in the last panel is small, plain and unlit. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the top 36%, full width, over golden grass. Panel 2: the top 22%, full width, over golden grass. Panel 3: the top 26%, full width, over golden grass. Panel 4: the top 42%, full width, over sunset sky. Panel 5: the top 26%, full width, over plain wall. Output: `chapters/ch012/clean-art/page-005.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, sleepy sunshine and donuts, then the light goes out. Clothes and hair, identical in every panel unless a panel says otherwise. Ana: plain pale gray T-shirt with a blank front, cream cable-knit cardigan, blue jeans, ankle boots, pale blonde hair in a loose bun. Places, unless a panel says otherwise. Each place is one and the same room or location in every panel and on every page. Panel 1: Kitchen end of the dining room at Ithaca. Panels 2, 3, 4, 5: Convenience store and street corner near Ithaca. Panel 1 (top left, 35% of the page width, 34% of its height): Ana, chest up, hair barely in its bun, one eye open, upends an empty milk carton over a bowl of cereal. One drop falls. Morning light in the kitchen. Panel 2 (top right, 52% of the page width, 34% of its height): In a bright convenience store, Ana, waist up, in her T-shirt and cardigan, milk under one arm, faces a glass case of glazed donuts. It's a moral struggle, and she's losing. Panel 3 (middle left, 44% of the page width, 22% of its height): Outside in the sun. Ana, chest up, donut in her mouth, shopping bag on her arm, stops walking. Something at the far end of the street has caught her eye. Panel 4 (middle right, 44% of the page width, 22% of its height): Extreme close-up of her pale blue eyes, wide. Three tiny black vans are reflected in them, and a spreading stain of darkness. Panel 5 (bottom, full bleed to the page edges, 38% of the page height): Ana runs toward us for her life, large, left of center, bag of groceries flapping, donut gone, cardigan streaming, tears starting. Behind her, far down the sunny street, a dome of solid black covers half the block with flashes inside it. Signs, screens, clothes and boxes have no writing or logos. The T-shirt motto is printed only in Panel 2, afterwards. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the top 32%, full width, over plain kitchen wall. Panel 2: the top 38%, full width, over plain shop wall. Panel 3: the top 24%, full width, over blue sky. Panel 4: the bottom 26%, full width, over shadow. Panel 5: the right 38%, top half, over blue sky. Output: `chapters/ch012/clean-art/page-005.png`.
 
 ## QC checklist
 - Art: it has no writing, balloons, boxes, frames or sound effects.

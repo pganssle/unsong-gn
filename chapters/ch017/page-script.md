@@ -19,7 +19,7 @@
 
 **Panel 4.** The tall figure, seen from behind in silhouette against the moonlit window, has turned the edge of one cheek, just enough to show that it's lifted in a smile. The napkin has gone from the desk, and a footman is tiptoeing out of the door with it.
 
-- CAPTION: He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.
+- CAPTION: I reminded him that starfish had evolved for life in the intertidal zone and were probably fine. He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.
 - CAPTION: —Sohu West, The Comet King: A Hagiography
 
 ## Page 2
@@ -122,7 +122,7 @@
 
 **Panel 4.** Uriel, center, waist up, alone, pulls a bright net of numbers and curves over the whole burning sky, like someone drawing a sheet over a bed. At the right Thamiel, reaching for him, is turning flat and pale like a picture in a book.
 
-- URIEL (voiceover): SO I CONVERTED THE WORLD FROM DIVINE LIGHT TO MATHEMATICS. ANGELS AND DEMONS COULD NOT EXIST IN ANY MORE THAN A METAPHORICAL WAY. *(adapted)*
+- URIEL (voiceover): SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY. *(adapted)*
 
 ## Page 7
 
@@ -134,7 +134,7 @@
 
 **Panel 2.** Uriel, chest up, throws both arms round a gigantic golden wheel that's coming off its axle, eyes wide.
 
-- URIEL (voiceover): I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.
+- URIEL (voiceover): YOU RECITED THE BIBLE. YOU INJECTED THE CODE FOR THE ORIGINAL SYSTEM VIA A BUFFER OVERFLOW ATTACK. MY SYSTEM WAS CATASTROPHICALLY DESTABILIZED. EVEN DRAWING ON THE RESERVES OF DIVINE LIGHT, I WAS ONLY ABLE TO PARTIALLY STABILIZE IT. *(adapted)*
 
 **Panel 3.** Uriel, at the right, waist up, holds open his cupped hands. In them lies a pool of liquid gold light, much smaller than the hands, trickling away between his fingers in bright threads. Sohu, at the left, chest up, leans over the edge of her cloud to look, her marked face lit gold from below.
 
@@ -165,17 +165,39 @@
 
 - URIEL (angelic): I AM NOT SURE THAT WE DO. HE IS THE LEFT HAND OF GOD. *(adapted)*
 
-**Panel 4.** Uriel, chest up, brightens.
+**Panel 4.** Sohu, at the left, chest up, stops pacing and throws up her hands. Uriel's face, at the right, very large, has the look of a teacher whose pupil has just asked the only question that matters.
+
+- SOHU (speech): Why does God have a screwy left hand that wants to destroy everything?
+- URIEL (angelic): YOU SHOULD READ ISAAC LURIA.
+- SOHU (speech): I’ve read Isaac Luria. Why did God allow the vessels to shatter in the first place? *(adapted)*
+- URIEL (angelic): THAT IS VERY COMPLICATED.
+
+**Panel 5.** Uriel, chest up, brightens.
 
 - URIEL (angelic): MAYBE THE COMET KING WILL COME UP WITH SOMETHING BEFORE THEN.
 
-**Panel 5.** Sohu, chest up, opens her mouth to argue, thinks about it, and has to admit that it's reasonable.
+**Panel 6.** Sohu, chest up, opens her mouth to argue, thinks about it, and has to admit that it's reasonable.
 
 - SOHU (speech): That’s your plan?
 - URIEL (off_panel): IT IS A GOOD PLAN.
-- SOHU (speech): Okay. Fair.
+- SOHU (speech): Okay. Fair. But…still! What about you? Can’t you at least try to help? *(adapted)*
 
 ## Page 9
+
+*What Uriel does all day.*
+
+**Panel 1.** Uriel, center, enormous, waist up in the sea, as he really is: a dozen glowing tasks turn around him at once, and he's tending every one. One hand nudges a continent. One finger turns an iceberg aside from a tiny ship. Orange butterflies pour past his ear in perfect order. At the lower right a farmer's wife has just put a pan on the stove, and a spark of gold gently puts out the flame, while a mother goat and her kid look on. Sohu, small at the lower left on her cloud, watches.
+
+- URIEL (angelic): I RUN CONTINENTAL DRIFT, AND GUIDE THE BUTTERFLY MIGRATION, AND KEEP ICEBERGS IN THE RIGHT PLACE, AND PREVENT PEOPLE FROM BOILING GOATS IN THEIR MOTHERS’ MILK.
+
+**Panel 2.** Uriel's face, close, tired, with the light of all the wheels moving across it.
+
+- URIEL (angelic): IT IS DIFFICULT AND I AM GOOD AT IT AND IT ALLOWS THE WORLD TO ENDURE THAT MUCH LONGER. I WILL NOT BEAT MYSELF UP OVER FAILING TO DO THE IMPOSSIBLE.
+
+**Panel 3.** Sohu, chest up, has no answer to that. The marks on her face have stopped looking like an injury and begun to look like writing that she might one day read.
+
+
+## Page 10
 
 *An archangel who doesn't believe that God will help.*
 
@@ -185,7 +207,7 @@
 
 **Panel 2.** Uriel, chest up, fidgets like a boy who has broken a window.
 
-- URIEL (angelic): UM. I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE. *(adapted)*
+- URIEL (angelic): UM. I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY. AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE. *(adapted)*
 
 **Panel 3.** Sohu, chest up, scandalized.
 
@@ -195,17 +217,35 @@
 
 - URIEL (angelic): I AM NOT A VERY GOOD ARCHANGEL.
 
-**Panel 5.** Uriel, center, seen from the chest up, huge and very lonely, looks up past us at the cracked sky. The storm has opened above him, and there's only empty blue and the fine golden web. Sohu, small on her cloud at the lower left, is looking not at the sky but at him.
+## Page 11
 
+*Two hands and no head.*
+
+**Panel 1.** Sohu, chest up, ticks off points on her fingers. She's sure that she has him now.
+
+- SOHU (speech): What about San Francisco? What about Metatron? *(adapted)*
+
+**Panel 2.** Uriel, chest up, holds up his own two hands and looks from one to the other as if they belonged to somebody else.
+
+- URIEL (angelic): GOD CAN HAVE A RIGHT HAND AS WELL AS A LEFT HAND. I SEE NO EVIDENCE THAT EITHER IS CONTROLLED BY ANY HEAD. METATRON IS A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL. *(adapted)*
+
+**Panel 3.** Uriel, center, seen from the chest up, huge and very lonely, looks up past us at the cracked sky. The storm has opened above him, and there's only empty blue and the fine golden web. Sohu, small on her cloud at the lower left, is looking not at the sky but at him.
+
+- URIEL (angelic): GOD CREATED ADAM KADMON, AND BREATHED FIRE INTO THE STRUCTURE, AND MADE ALL THINGS HAPPEN ACCORDING TO ITS PLAN. BUT THAT PLAN DOES NOT FOLLOW OUR RULES OR OUR HOPES. *(adapted)*
 - URIEL (angelic): WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL. *(adapted)*
 
-## Page 10
+**Panel 4.** Sohu, at the left, chest up, has folded her arms. Uriel, at the right, chest up, raises one finger, correcting a small error.
+
+- SOHU (speech): Well, I think you’re wrong. Father believes God will save us.
+- URIEL (angelic): HE BELIEVES THAT HE WILL SAVE US, AND PLANS TO CREDIT GOD. THERE IS A DIFFERENCE.
+
+## Page 12
 
 *Sohu decides what she will teach him.*
 
 **Panel 1.** Sohu, chest up, on her feet now, wind in her braids.
 
-- SOHU (speech): I believe God will save us! Think how fantastically unlikely all of this is. You think it’s all a coincidence? *(adapted)*
+- SOHU (speech): I believe God will save us! Think about how fantastically unlikely all of this is – the universe, your machinery, everything Father’s doing. You think it’s all a coincidence?
 
 **Panel 2.** Uriel's face, close, truthful.
 

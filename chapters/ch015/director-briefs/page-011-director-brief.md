@@ -1,10 +1,10 @@
 # Director Brief — ch015, Page 011
 
 ## Page purpose
-With one word to go, he hears Ana.
+How to hide a Name in a story.
 
 ## Source trace
-- `source/chapters/ch023.txt:L103-L105`
+- `source/chapters/ch023.txt:L90-L97`
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
@@ -12,7 +12,7 @@ With one word to go, he hears Ana.
 - Character references:
   - `visual-bible/characters/char-001/reference-card.png` (Aaron: NO glasses from May 11, 2017 onward, clean-shaven, gray-blue hoodie)
   - `visual-bible/characters/char-017/reference-card.png` (Malia Ngo)
-  - Ngo's two guards has no card. Two big guards in black UNSONG uniforms, a broad bald man and a tall woman with cropped gray hair. They have the fixed smiles of people in severe pain. They are not the pair who brought Aaron.
+  - Figures in the dream has no card. Match the memory story in ch008: Zeus, Shamu the killer whale and a caped vampire, in the same flat, bright storybook colors.
 - Clothes: Aaron: open gray-blue zip hoodie, plain gray T-shirt, blue jeans, canvas shoes, messy, dusty dark brown hair, NO glasses. Everything he wears is powdered with plaster dust.
 - Clothes: Ngo: purple dress, single string of pearls, pearl studs, low black heels, dark hair streaked with silver.
 - Art output, unlettered: `chapters/ch015/clean-art/page-011.png`
@@ -22,10 +22,10 @@ With one word to go, he hears Ana.
 Portrait 2:3 comic page, right-hand side. 4 panels, with the exact sizes in `visual-bible/seating/ch015-panels.json`.
 
 ## Panel directives
-- Panel 1 (top, full width, 27% of the page height): A detail close-up of Aaron's face, still in his seat and looking to the right, framed at the right of the panel, mouth open for the last word. A thread of pale blue light has touched his temple, and his eyes have gone wide.
-- Panel 2 (middle left, 44% of the page width, 32% of its height): Aaron, chest up. It's the one thing worse than Malia Ngo. Gold threads stream from his forehead.
-- Panel 3 (middle right, 44% of the page width, 32% of its height): Ngo's raised hand, close. Two fingers begin to close. Behind it, a guard starts forward.
-- Panel 4 (bottom, full width, 31% of the page height): Aaron, center, chest up, looks straight at us, which means straight at Ngo. He's sorry, he's scared to death, and he can't quite keep the grin off his face.
+- Panel 1 (top, full width, 31% of the page height): Aaron, at the left, chest up, talks on with wild gestures. But the storybook picture behind him has split in two like a stage set seen from the side: painted canvas in front, and behind it, in the dark, a row of bright gold points of light, one behind each figure.
+- Panel 2 (middle left, 44% of the page width, 31% of its height): Aaron's eyes, very close, shining. In one is reflected the storybook dog, and in the other a single point of gold light.
+- Panel 3 (middle right, 44% of the page width, 31% of its height): The storybook dog, Zeus and Shamu, chest up, squeezed together, each hold up a small gold light like children who have learned their parts by heart.
+- Panel 4 (bottom, full width, 29% of the page height): Across the table, Ngo, at the right, chest up, sees only a babbling young man. Aaron, at the left, chest up, babbles. Between them, seen by nobody but us, hang six points of gold light in a row.
 
 ## Staging (overrides any conflicting placement in this brief)
 - People are the subject of every panel. Show the conference room once, on page 3.
@@ -38,12 +38,13 @@ Portrait 2:3 comic page, right-hand side. 4 panels, with the exact sizes in `vis
 ## Text directives
 These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.
 
-- Panel 1, 1 (left), Ana, telepathy frame: `[Aaron. I’ve come to save you. Are you there?]`
-- Panel 2, 1 (top), Aaron, telepathy frame: `[Ana? I can take care of myself…maybe…Ana, get out!]`
-- Panel 4, 1 (top), Aaron, speech balloon: `Neptune.`
+- Panel 1, 1 (right), caption: `A klipah hides a Name inside ordinary speech. For something to be a klipah, four things are necessary.`
+- Panel 2, 1 (top), caption: `That the speaker know the Name he is trying to conceal. That there be a one-to-one correspondence between the klipah and the letters, one which the speaker understands at the deepest level.`
+- Panel 3, 1 (top), caption: `That the correspondence not be ad hoc. You can’t just declare on the spot that “Hello” equals yud. And that the signal be separated from the noise.`
+- Panel 4, 1 (top), caption: `I know as much about klipot as any man alive. I was going to do this. I was making it happen.`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, everything holds its breath. The same people in every panel. Ngo's two guards: Two big guards in black UNSONG uniforms, a broad bald man and a tall woman with cropped gray hair. They have the fixed smiles of people in severe pain. They are not the pair who brought Aaron. Clothes and hair, identical in every panel unless a panel says otherwise. Aaron: open gray-blue zip hoodie, plain gray T-shirt, blue jeans, canvas shoes, messy, dusty dark brown hair, NO glasses. Everything he wears is powdered with plaster dust. Ngo: purple dress, single string of pearls, pearl studs, low black heels, dark hair streaked with silver. Panel 1 (top, full width, 27% of the page height): A detail close-up of Aaron's face, still in his seat and looking to the right, framed at the right of the panel, mouth open for the last word. A thread of pale blue light has touched his temple, and his eyes have gone wide. Panel 2 (middle left, 44% of the page width, 32% of its height): Aaron, chest up. It's the one thing worse than Malia Ngo. Gold threads stream from his forehead. Panel 3 (middle right, 44% of the page width, 32% of its height): Ngo's raised hand, close. Two fingers begin to close. Behind it, a guard starts forward. Panel 4 (bottom, full width, 31% of the page height): Aaron, center, chest up, looks straight at us, which means straight at Ngo. He's sorry, he's scared to death, and he can't quite keep the grin off his face. Aaron never wears glasses. Doors, uniforms and walls have no writing. No blood. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the left 48%, full height, over dark blur. Panel 2: the top 46%, full width, over dark blur. Panel 3: the top 24%, full width, over plain wall. Panel 4: the top 34%, full width, over bending wall. Output: `chapters/ch015/clean-art/page-011.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, the back of the stage set: dark blue and points of gold. The same people in every panel. Figures in the dream: Match the memory story in ch008: Zeus, Shamu the killer whale and a caped vampire, in the same flat, bright storybook colors. Clothes and hair, identical in every panel unless a panel says otherwise. Aaron: open gray-blue zip hoodie, plain gray T-shirt, blue jeans, canvas shoes, messy, dusty dark brown hair, NO glasses. Everything he wears is powdered with plaster dust. Ngo: purple dress, single string of pearls, pearl studs, low black heels, dark hair streaked with silver. Places, unless a panel says otherwise. Each place is one and the same room or location in every panel and on every page. Panels 2, 4: UNSONG conference room: one long table, two chairs, one door, a dim strip light. Panel 1 (top, full width, 31% of the page height): Aaron, at the left, chest up, talks on with wild gestures. But the storybook picture behind him has split in two like a stage set seen from the side: painted canvas in front, and behind it, in the dark, a row of bright gold points of light, one behind each figure. Panel 2 (middle left, 44% of the page width, 31% of its height): Aaron's eyes, very close, shining. In one is reflected the storybook dog, and in the other a single point of gold light. Panel 3 (middle right, 44% of the page width, 31% of its height): The storybook dog, Zeus and Shamu, chest up, squeezed together, each hold up a small gold light like children who have learned their parts by heart. Panel 4 (bottom, full width, 29% of the page height): Across the table, Ngo, at the right, chest up, sees only a babbling young man. Aaron, at the left, chest up, babbles. Between them, seen by nobody but us, hang six points of gold light in a row. Aaron never wears glasses. Doors, uniforms and walls have no writing. No blood. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the right 46%, top half, over dark blue. Panel 2: the top 40%, full width, over shadow. Panel 3: the top 40%, full width, over dark blue. Panel 4: the top 40%, full width, over plain wall. Output: `chapters/ch015/clean-art/page-011.png`.
 
 ## QC checklist
 - Art: it has no writing, balloons, boxes, frames or sound effects.

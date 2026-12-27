@@ -148,11 +148,11 @@
       "source_lines": {
         "kept": [
           "DUE TO SYSTEM RESOURCES SHORTAGES, THE ISLAND OF TAIWAN HAS BEEN CANCELLED. WE APOLOGIZE FOR THE INCONVENIENCE.",
-          "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT.",
           "PLEASE AVOID THE AREA WHERE TAIWAN USED TO BE."
         ],
         "adapted": [
-          "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU."
+          "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING FOR EMERGENCY REPAIRS. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU. AS COMPENSATION FOR YOUR TROUBLES, WE HAVE CURED ALL VALVULAR HEART DISEASE.",
+          "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT. THE PREVALENCE OF SKELETAL DISEASES WILL NOT CHANGE. HOWEVER, DIFFERENT PEOPLE WILL HAVE THEM."
         ]
       },
       "panels": [
@@ -178,7 +178,7 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU.",
+              "text": "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING FOR EMERGENCY REPAIRS. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU. AS COMPENSATION FOR YOUR TROUBLES, WE HAVE CURED ALL VALVULAR HEART DISEASE.",
               "purpose": "Uriel apologizes for the inconvenience.",
               "fidelity": "adapted"
             }
@@ -193,9 +193,9 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT.",
+              "text": "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT. THE PREVALENCE OF SKELETAL DISEASES WILL NOT CHANGE. HOWEVER, DIFFERENT PEOPLE WILL HAVE THEM.",
               "purpose": "Uriel apologizes for the inconvenience.",
-              "fidelity": "verbatim"
+              "fidelity": "adapted"
             }
           ],
           "captions": [],
@@ -926,11 +926,13 @@
       ],
       "source_lines": {
         "kept": [
-          "Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.",
-          "Commander Armstrong, you are ordered to return to the ship."
+          "Nothing is wrong. Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity."
         ],
         "adapted": [
-          "The vessels didn’t shatter, they rearranged themselves. It’s so beautiful, Houston."
+          "Except there is no jewel. It’s all light. No, there isn’t even light. When you step outside into Eternity it’s all so…full. It’s so beautiful, Houston.",
+          "Listen, Houston. The tzimtzum, the contraction of God to create the world, from a higher perspective it wasn’t a contraction at all, it was an expansion.",
+          "The vessels didn’t shatter, they rearranged themselves. Houston, is this making sense?",
+          "Commander Armstrong, you’re not well. You are ordered to return to the ship."
         ]
       },
       "panels": [
@@ -941,13 +943,13 @@
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "text": "Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.",
+              "text": "Nothing is wrong. Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.",
               "purpose": "Nothing has ever been wrong, anywhere.",
               "fidelity": "verbatim"
             },
             {
               "speaker": "extra-armstrong",
-              "text": "The vessels didn’t shatter, they rearranged themselves. It’s so beautiful, Houston.",
+              "text": "Except there is no jewel. It’s all light. No, there isn’t even light. When you step outside into Eternity it’s all so…full. It’s so beautiful, Houston.",
               "purpose": "Nothing has ever been wrong, anywhere.",
               "fidelity": "adapted"
             }
@@ -958,13 +960,34 @@
         {
           "panel": 2,
           "story_function": "Nothing has ever been wrong, anywhere.",
-          "visual_brief": "Mission control. The crew-cut man, at the left, chest up, tears running down his face without his noticing, speaks into the microphone because it's his job.",
+          "visual_brief": "Armstrong's face, close, wet with tears, more awake than anyone has ever been. Broken pieces of clay drift past him, and as they turn they are seen to be petals.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "Listen, Houston. The tzimtzum, the contraction of God to create the world, from a higher perspective it wasn’t a contraction at all, it was an expansion.",
+              "purpose": "Nothing has ever been wrong, anywhere.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "text": "The vessels didn’t shatter, they rearranged themselves. Houston, is this making sense?",
+              "purpose": "Nothing has ever been wrong, anywhere.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Nothing has ever been wrong, anywhere.",
+          "visual_brief": "Mission control. The crew-cut man, center, chest up, tears running down his face without his noticing, speaks into the microphone because it's his job.",
           "dialogue": [
             {
               "speaker": "extra-houston",
-              "text": "Commander Armstrong, you are ordered to return to the ship.",
+              "text": "Commander Armstrong, you’re not well. You are ordered to return to the ship.",
               "purpose": "Nothing has ever been wrong, anywhere.",
-              "fidelity": "verbatim"
+              "fidelity": "adapted"
             }
           ],
           "captions": [],

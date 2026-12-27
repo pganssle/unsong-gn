@@ -134,7 +134,8 @@
           "Then I thought of the drop-dead simple, blindingly obvious answer."
         ],
         "adapted": [
-          "Bill? No. He wasn’t a Judas.",
+          "Bill? No. I didn’t like the guy, but he wasn’t a Judas.",
+          "Maybe they were cracking down on Unitarians. Except that would mean that the whole thing with the Vital Name was a coincidence, and nothing was ever a coincidence.",
           "Llull always checked Names in the same order. So UNSONG had handed that order to a sweatshop, and gotten the first Name out of it.",
           "Then they’d tattooed that stupid Moon-Finding Name on the ears of their Sentinels. Just in case.",
           "They were smart. I had really, really blown it.",
@@ -149,7 +150,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Bill? No. He wasn’t a Judas.",
+              "text": "Bill? No. I didn’t like the guy, but he wasn’t a Judas.",
+              "purpose": "Aaron works out how they found him, and it's his own fault.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "Maybe they were cracking down on Unitarians. Except that would mean that the whole thing with the Vital Name was a coincidence, and nothing was ever a coincidence.",
               "purpose": "Aaron works out how they found him, and it's his own fault.",
               "fidelity": "adapted"
             }
@@ -242,7 +248,7 @@
           "Ana. Ana was in that house.",
           "[Ana!]",
           "No answer.",
-          "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.”",
+          "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.” This reading we derive from my great-uncle, who also had a bad track record for making reasonable choices and avoiding apocalypses.",
           "I blew up the front wall of my house."
         ],
         "adapted": [
@@ -300,7 +306,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.”",
+              "text": "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.” This reading we derive from my great-uncle, who also had a bad track record for making reasonable choices and avoiding apocalypses.",
               "purpose": "Ana is in that house. Aaron stops thinking.",
               "fidelity": "verbatim"
             },
@@ -401,13 +407,12 @@
       ],
       "source_lines": {
         "kept": [
-          "One reason that people become singers is the lure of fighting a magical duel.",
           "In reality, saying even a very short Name takes three seconds or so.",
           "Pressing a trigger takes a tenth that.",
           "Fighting a magical duel was incredibly dumb, but no one had ever claimed it wasn’t awesome."
         ],
         "adapted": [
-          "None"
+          "One reason that people become singers is the lure of fighting a magical duel. You chant terrible warlike Names, your shadowy opponent deflects them with his own arcane knowledge, and at last the most esoterically learned man wins, while onlookers gaze in awe and think “There is a kabbalist”."
         ]
       },
       "panels": [
@@ -418,9 +423,9 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "One reason that people become singers is the lure of fighting a magical duel.",
+              "text": "One reason that people become singers is the lure of fighting a magical duel. You chant terrible warlike Names, your shadowy opponent deflects them with his own arcane knowledge, and at last the most esoterically learned man wins, while onlookers gaze in awe and think “There is a kabbalist”.",
               "purpose": "What a magical duel ought to look like, and what it's really like.",
-              "fidelity": "verbatim"
+              "fidelity": "adapted"
             }
           ],
           "sfx": []

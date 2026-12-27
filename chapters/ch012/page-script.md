@@ -6,16 +6,17 @@
 
 **Panel 1.** The Holy of Holies. The High Priest, large, center, waist up, in white linen and a jeweled breastplate, lays both trembling hands on the golden Ark of the Covenant. His eyes are lifted, he has just drawn breath to speak, and he's sweating. A thick rope is tied firmly around his ankle and leads away out of the panel.
 
-- CAPTION: The rabbis said the shortest Name was so holy that God would smite any impure person who said it. So once a year they sent the holiest person into the holiest place to say it. *(adapted)*
+- CAPTION: The rabbis said the shortest Name was so holy that God would smite any impure person who said it. *(adapted)*
+- CAPTION: The theory was that if the holiest person went into the holiest place on the holiest day and touched the holiest thing, maybe that would be enough holiness to speak it and live to tell about it. *(adapted)*
 
 **Panel 2.** Just outside a heavy embroidered curtain, two younger priests, chest up, listen with their heads on one side. There has been a thud. One raises an eyebrow at the other. The slack rope lies in their hands.
 
-- CAPTION: In 420 years there were three hundred High Priests. *(adapted)*
+- CAPTION: Did it work? The Bible is silent on the subject, but in 420 years there were three hundred different High Priests, even though each was supposed to serve for life. *(adapted)*
 - SFX: thud
 
 **Panel 3.** The same two priests, heels dug in, haul on the rope hand over hand. A pair of bare feet has just appeared under the curtain. Behind them the next High Priest, already dressed, swallows hard.
 
-- CAPTION: We call it the Mortal Name. Its power is to kill the speaker. *(adapted)*
+- CAPTION: In these more enlightened times, we know better. We call it the Mortal Name, and it just so happens to be a Name whose power is to kill the speaker.
 
 **Panel 4.** A plump, happy pastor in a small-town church, chest up, arms wide, bellows with joy. Beside him one old man in the front pew, who knows better, has slapped a hand over his face.
 
@@ -23,12 +24,33 @@
 
 ## Page 2
 
-*Even shorter Names, and a question that Ana can't answer yet.*
+*The two-letter Name, and why it stops in the middle.*
+
+**Panel 1.** Aaron, at the left, chest up, in glasses, with his hood up, hurries along a sunny street past a fast-food restaurant. A gigantic fiberglass chicken with wild eyes leans out over the pavement and seems to be following him. He's trying not to look at it.
+
+- CAPTION: If you don’t insist on magic powers for your Names, there are ones even shorter than this. The Digrammaton is aleph-lamed, or “El”. No kabbalist I know has ever voluntarily eaten at El Pollo Loco. *(adapted)*
+
+**Panel 2.** In a pale, misty nowhere floats the idea of a mad chicken: a vague swirl of feathers and one rolling eye, only half there.
+
+- CAPTION: You have your nouns – everything in creation – and God isn’t a part of them, but without God they don’t fit together. “Pollo loco” is a dream. *(adapted)*
+
+**Panel 3.** The same chicken, suddenly solid, real and furious, standing on Aaron's kitchen table with its wings out. Aaron, in glasses, chest up, has dropped his fork.
+
+- CAPTION: “El pollo loco” is an object, a created being. *(adapted)*
+
+**Panel 4.** Night in the common room. Ana, at the right, chest up, cross-legged on the sofa, holds up both hands as if measuring a fish, then stops with one hand only halfway. Aaron, at the left, in glasses, upside down with his head off the seat, watches her hands.
+
+- CAPTION: Jesus calls himself the alpha and the omega. But lamed is the middle letter of the Hebrew alphabet. *(adapted)*
+- ANA (speech): “I am the alpha and the lambda, the beginning and the middle” doesn’t have the same ring to it. What’s up?
+
+## Page 3
+
+*A question that Ana can't answer yet.*
 
 **Panel 1.** Night in the common room. Ana, at the right, cross-legged on the sofa, chest up, draws a line in the air with one finger, lit up by an idea. Aaron, at the left, in glasses, lies upside down with his head hanging off the seat and points up at her.
 
-- CAPTION: The two-letter Name is aleph-lamed. Beginning and middle. *(adapted)*
-- ANA (speech): Good, neutral, evil. Draw a line from best to worst, and God is everything from beginning to middle. *(adapted)*
+- CAPTION: Ana tied this into her own theory of music vs. silence vs. unsong. Not just ones and zeroes, but ones and zeroes and negative ones. *(adapted)*
+- ANA (speech): God takes credit for the good. He even takes credit for the neutral. Draw a line from best to worst, and God is everything from beginning to middle. *(adapted)*
 
 **Panel 2.** Aaron, the right way up now, chest up, in glasses, serious for once.
 
@@ -36,13 +58,30 @@
 
 **Panel 3.** Ana, chest up, has opened her mouth to answer and found nothing there. She looks past us into the dark, bothered.
 
-- CAPTION: Ana didn’t have an answer then.
+- CAPTION: Ana didn’t have an answer then. Later she realized it was the key to the whole mystery. But that was still long in the future. *(adapted)*
+
+## Page 4
+
+*The one-letter Name, and what Aaron's great-uncle did with it.*
+
+**Panel 1.** A newborn baby, very close, wrapped in a blanket on somebody's shoulder, breathes out. In the cold morning air its breath shows as a tiny gold-lit cloud.
+
+- CAPTION: There is even a Monogrammaton: the letter “he”. It makes a sound like English H, the sound of the breath. Breath is the animating spirit of human existence, God is the animating spirit of the world. *(adapted)*
+
+**Panel 2.** A large, calm cow, very close, chews hay and looks deep into our souls. Behind her, out of focus, Aaron, in glasses, chest up, has stopped with a hamburger halfway to his mouth.
+
+- CAPTION: Cows eat hay and we eat cows. It is the secret that gives us life although we know it not. *(adapted)*
+
+**Panel 3.** One long view from left to right: a swirl of glowing gas in the dark becomes a star, the star becomes a sea, the sea becomes a fish crawling out, and at the right a laughing toddler, large, chest up, sits up in the bath with foam on her head.
+
+- CAPTION: H, the saying goes, is a colorless odorless gas which, given enough time, tends to turn into people.
 
 **Panel 4.** Edward Teller, right of center, huge, at a desk at night, bends over an old Hebrew-bound book with its pages turned away from us, one hand in his hair. The light on his face is white and comes from the window behind him, where a vast mushroom cloud stands silently on the horizon.
 
-- CAPTION: There’s even a one-letter Name: H. My great-uncle invented a bomb that could destroy the world, and slapped an H in front of it. What sort of religion must such a man have? *(adapted)*
+- CAPTION: And then there was my crazy great-uncle. Invented a bomb that could destroy the world, and slapped an H in front of the name. What sort of religion must such a man have? What kind of relationship with God? *(adapted)*
+- CAPTION: H has become a most troublesome letter. It means something bigger, if not something better. What are we to say to that?
 
-## Page 3
+## Page 5
 
 *Ana pops out for milk, and comes back to a war.*
 
@@ -52,6 +91,7 @@
 
 **Panel 2.** In a bright convenience store, Ana, waist up, in her T-shirt and cardigan, milk under one arm, faces a glass case of glazed donuts. It's a moral struggle, and she's losing.
 
+- CAPTION: Seven represents the world. Eleven represents excess. Added together they make eighteen, the value of the Hebrew word “chai”, meaning life. Therefore, 7-11 represents an excess of worldly life-sustaining goods – in other words, too much food. *(adapted)*
 - CAPTION: In keeping with the secret laws of God, Ana caved in and bought a box of donuts.
 - SFX: WHO WATCHES THE WATCHMAKER?
 
@@ -67,7 +107,7 @@
 - CAPTION: Only total idiots engaged in magical duels against an armed opponent.
 - CAPTION: So she ran. I don’t know why she didn’t drop the milk. *(adapted)*
 
-## Page 4
+## Page 6
 
 *Ana rides to the end of the line, and falls apart.*
 
@@ -85,7 +125,7 @@
 **Panel 4.** Late sun in a field of long golden grass beside an empty road. Ana, large, center, sits in the grass with her knees drawn up and sobs with her whole body, face in her hands, bun fallen down. The shopping bag stands neatly beside her with the milk sticking out.
 
 
-## Page 5
+## Page 7
 
 *Ana takes stock, decides not to give up, and finds something on the hotel desk.*
 
@@ -108,7 +148,7 @@
 
 - CAPTION: She was half-asleep when she noticed that the laptop on the desk was Sarah.
 
-## Page 6
+## Page 8
 
 *It really is Sarah, and there's nobody there.*
 
@@ -130,7 +170,7 @@
 
 - CAPTION: She hadn’t even known she was going to this hotel before she stumbled across it.
 
-## Page 7
+## Page 9
 
 *Someone knows where Aaron is, and has left her three new Names.*
 
@@ -155,7 +195,7 @@
 
 - CAPTION: Ana Thurmond, the Augustine Distinguished Scholar in Theodicy, was dumbfounded. *(adapted)*
 
-## Page 8
+## Page 10
 
 *The first Name works, until she says something about it.*
 
@@ -178,7 +218,7 @@
 - CAPTION: She put Sarah in her bag and spoke the Name. Bag and contents became invisible. *(adapted)*
 - ANA (speech): Wow.
 
-## Page 9
+## Page 11
 
 *It may be a trap, and she's going anyway.*
 
@@ -199,7 +239,7 @@
 
 - CAPTION: If she couldn’t rescue Aaron, none of it mattered much anyway.
 
-## Page 10
+## Page 12
 
 *Virtue meets invisibility, and Ana takes a cab to Ione.*
 

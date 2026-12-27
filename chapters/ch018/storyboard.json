@@ -146,7 +146,7 @@
             {
               "speaker": "char-008",
               "type": "off_panel",
-              "text": "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU.",
+              "text": "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING FOR EMERGENCY REPAIRS. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU. AS COMPENSATION FOR YOUR TROUBLES, WE HAVE CURED ALL VALVULAR HEART DISEASE.",
               "anchor": "top"
             }
           ],
@@ -170,7 +170,7 @@
             {
               "speaker": "char-008",
               "type": "off_panel",
-              "text": "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT.",
+              "text": "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT. THE PREVALENCE OF SKELETAL DISEASES WILL NOT CHANGE. HOWEVER, DIFFERENT PEOPLE WILL HAVE THEM.",
               "anchor": "top"
             }
           ],
@@ -1235,13 +1235,13 @@
             {
               "speaker": "extra-armstrong",
               "type": "speech",
-              "text": "Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.",
+              "text": "Nothing is wrong. Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.",
               "anchor": "top-left"
             },
             {
               "speaker": "extra-armstrong",
               "type": "speech",
-              "text": "The vessels didn’t shatter, they rearranged themselves. It’s so beautiful, Houston.",
+              "text": "Except there is no jewel. It’s all light. No, there isn’t even light. When you step outside into Eternity it’s all so…full. It’s so beautiful, Houston.",
               "anchor": "bottom-right"
             }
           ],
@@ -1257,6 +1257,43 @@
           "shot": "close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-armstrong",
+              "outfit": "as_card",
+              "expression": "more_awake_than_anyone",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Armstrong's face, close, wet with tears, more awake than anyone has ever been. Broken pieces of clay drift past him, and as they turn they are seen to be petals.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "type": "speech",
+              "text": "Listen, Houston. The tzimtzum, the contraction of God to create the world, from a higher perspective it wasn’t a contraction at all, it was an expansion.",
+              "anchor": "top"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "type": "speech",
+              "text": "The vessels didn’t shatter, they rearranged themselves. Houston, is this making sense?",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L94-L103",
+          "critical_info_ids": [
+            "info-1805"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
           "setting_id": "set-056",
           "setting_time": "July 20, 1969",
           "characters": [
@@ -1267,13 +1304,13 @@
               "position": "left"
             }
           ],
-          "visual_description": "Mission control. The crew-cut man, at the left, chest up, tears running down his face without his noticing, speaks into the microphone because it's his job.",
+          "visual_description": "Mission control. The crew-cut man, center, chest up, tears running down his face without his noticing, speaks into the microphone because it's his job.",
           "dialogue": [
             {
               "speaker": "extra-houston",
               "type": "speech",
-              "text": "Commander Armstrong, you are ordered to return to the ship.",
-              "anchor": "right"
+              "text": "Commander Armstrong, you’re not well. You are ordered to return to the ship.",
+              "anchor": "top"
             }
           ],
           "captions": [],

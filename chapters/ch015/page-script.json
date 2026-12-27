@@ -3,7 +3,7 @@
   "title": "Chapter 14: Cruelty Has A Human Heart",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 12,
+  "actual_page_count": 14,
   "source_page_story_plan": "chapters/ch015/chapter-plan.md",
   "script_strategy": "Clarity before word count. Dread that has no visible cause, then an interrogation played on two faces, then the giddy payoff of everything Aaron is good at.",
   "critical_information": [
@@ -592,7 +592,7 @@
     },
     {
       "page": 7,
-      "source_span": "source/chapters/ch023.txt:L62-L78",
+      "source_span": "source/chapters/ch023.txt:L62-L68",
       "story_job": "Aaron considers his options, and remembers how the sages broke out of prison.",
       "required_information": [
         "info-1503",
@@ -605,18 +605,16 @@
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "He chooses the stupidest thing he has ever done."
+        "Every honest answer ends badly."
       ],
       "source_lines": {
         "kept": [
-          "This was by far the stupidest thing I had ever done.",
-          "I had a prophetic dream."
+          "I am definitely not a hero. I’ve been in one fight, but only because I was drunk, and I ended up with two black eyes. The only thing I’ve ever been good at is studying things and comparing them and trying to understand them."
         ],
         "adapted": [
           "She doesn’t believe me and tortures me.",
           "She does believe me and dissects my brain.",
-          "She takes over the world, and I’m still alive to see it.",
-          "The sages of old were constantly breaking out of prison. Elijah threw one rabbi’s prosecutor five hundred miles. The Talmud is kind of crazy."
+          "She takes over the world, and I’m still alive to see it."
         ]
       },
       "panels": [
@@ -665,32 +663,11 @@
         {
           "panel": 4,
           "story_function": "Aaron considers his options, and remembers how the sages broke out of prison.",
-          "visual_brief": "A Talmud story. The prophet Elijah, a mighty old man with a white beard, center, large, hurls a Roman prosecutor over his head and clean out through a courtroom wall. The prosecutor sails off toward the horizon, toga flapping. A small rabbi in chains, at the left, watches with his mouth open, and a Roman guard has quietly begun unlocking him.",
+          "visual_brief": "Aaron, center, chest up, in the gray-green light of the conference room, considers himself. Beside him, as he remembers it: Aaron on a bar stool with two black eyes and a paper umbrella behind one ear.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The sages of old were constantly breaking out of prison. Elijah threw one rabbi’s prosecutor five hundred miles. The Talmud is kind of crazy.",
-              "purpose": "Aaron considers his options, and remembers how the sages broke out of prison.",
-              "fidelity": "adapted"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 5,
-          "story_function": "Aaron considers his options, and remembers how the sages broke out of prison.",
-          "visual_brief": "Back in the room. Aaron, at the left, chest up, has lifted his chin. He's terrified, and a tiny light has come on in his eyes. Ngo, at the right, waits.",
-          "dialogue": [
-            {
-              "speaker": "char-001",
-              "text": "I had a prophetic dream.",
-              "purpose": "Aaron considers his options, and remembers how the sages broke out of prison.",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [
-            {
-              "text": "This was by far the stupidest thing I had ever done.",
+              "text": "I am definitely not a hero. I’ve been in one fight, but only because I was drunk, and I ended up with two black eyes. The only thing I’ve ever been good at is studying things and comparing them and trying to understand them.",
               "purpose": "Aaron considers his options, and remembers how the sages broke out of prison.",
               "fidelity": "verbatim"
             }
@@ -701,6 +678,106 @@
     },
     {
       "page": 8,
+      "source_span": "source/chapters/ch023.txt:L69-L75",
+      "story_job": "How the sages broke out of prison.",
+      "required_information": [
+        "info-1503",
+        "info-1504"
+      ],
+      "reader_state": {
+        "known_before": "Every honest answer ends badly.",
+        "new_information": "How the sages broke out of prison.",
+        "open_question": "Will she believe him?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "He chooses the stupidest thing he has ever done."
+      ],
+      "source_lines": {
+        "kept": [
+          "I think I mentioned that the Talmud is kind of crazy.",
+          "This was by far the stupidest thing I had ever done.",
+          "I had a prophetic dream."
+        ],
+        "adapted": [
+          "But the sages of old weren’t your typical heroes either. Rabbi Meir convinced a prison guard to free his friend by telling him to say “God of Meir, help me!” When his commander tried to hang him, the guard said it, and the rope broke.",
+          "When a whole Roman legion arrived to arrest Onkelos, he preached to them about the symbolism of the mezuzah, and the whole legion converted to Judaism on the spot.",
+          "And when the Romans arrested Rabbi Eleazar ben Perata, the prophet Elijah lifted up the prosecutor and threw him out of the courtroom so hard that he landed five hundred miles away."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "How the sages broke out of prison.",
+          "visual_brief": "A Talmud story. A Roman guard, chest up, dangles unhurt from a broken gallows rope with his eyes shut and his hands clasped, just realizing that he isn't dead. His commander gapes at the snapped end.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But the sages of old weren’t your typical heroes either. Rabbi Meir convinced a prison guard to free his friend by telling him to say “God of Meir, help me!” When his commander tried to hang him, the guard said it, and the rope broke.",
+              "purpose": "How the sages broke out of prison.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "How the sages broke out of prison.",
+          "visual_brief": "A gentle old man in a doorway, chest up, taps the little case on his doorpost and explains. In front of him a whole Roman legion in full armor sits cross-legged on the ground like schoolchildren. Several are taking notes. The centurion is weeping.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When a whole Roman legion arrived to arrest Onkelos, he preached to them about the symbolism of the mezuzah, and the whole legion converted to Judaism on the spot.",
+              "purpose": "How the sages broke out of prison.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "How the sages broke out of prison.",
+          "visual_brief": "A Talmud story. The prophet Elijah, a mighty old man with a white beard, center, large, hurls a Roman prosecutor over his head and clean out through a courtroom wall. The prosecutor sails off toward the horizon, toga flapping. A small rabbi in chains, at the left, watches with his mouth open, and a Roman guard has quietly begun unlocking him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And when the Romans arrested Rabbi Eleazar ben Perata, the prophet Elijah lifted up the prosecutor and threw him out of the courtroom so hard that he landed five hundred miles away.",
+              "purpose": "How the sages broke out of prison.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "I think I mentioned that the Talmud is kind of crazy.",
+              "purpose": "How the sages broke out of prison.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "How the sages broke out of prison.",
+          "visual_brief": "Back in the room. Aaron, at the left, chest up, has lifted his chin. He's terrified, and a tiny light has come on in his eyes. Ngo, at the right, waits.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "I had a prophetic dream.",
+              "purpose": "How the sages broke out of prison.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "This was by far the stupidest thing I had ever done.",
+              "purpose": "How the sages broke out of prison.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
       "source_span": "source/chapters/ch023.txt:L77-L86",
       "story_job": "He offers her bait, and starts the dream.",
       "required_information": [
@@ -802,7 +879,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 10,
       "source_span": "source/chapters/ch023.txt:L87-L92",
       "story_job": "The dream gets stranger, and Aaron gets bolder.",
       "required_information": [
@@ -883,7 +960,93 @@
       ]
     },
     {
-      "page": 10,
+      "page": 11,
+      "source_span": "source/chapters/ch023.txt:L90-L97",
+      "story_job": "How to hide a Name in a story.",
+      "required_information": [
+        "info-1504"
+      ],
+      "reader_state": {
+        "known_before": "The dream keeps getting stranger.",
+        "new_information": "How to hide a Name in a story.",
+        "open_question": "What is Aaron really saying?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The dream is a klipah, a Name hidden in ordinary words."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "A klipah hides a Name inside ordinary speech. For something to be a klipah, four things are necessary.",
+          "That the speaker know the Name he is trying to conceal. That there be a one-to-one correspondence between the klipah and the letters, one which the speaker understands at the deepest level.",
+          "That the correspondence not be ad hoc. You can’t just declare on the spot that “Hello” equals yud. And that the signal be separated from the noise.",
+          "I know as much about klipot as any man alive. I was going to do this. I was making it happen."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "How to hide a Name in a story.",
+          "visual_brief": "Aaron, at the left, chest up, talks on with wild gestures. But the storybook picture behind him has split in two like a stage set seen from the side: painted canvas in front, and behind it, in the dark, a row of bright gold points of light, one behind each figure.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A klipah hides a Name inside ordinary speech. For something to be a klipah, four things are necessary.",
+              "purpose": "How to hide a Name in a story.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "How to hide a Name in a story.",
+          "visual_brief": "Aaron's eyes, very close, shining. In one is reflected the storybook dog, and in the other a single point of gold light.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "That the speaker know the Name he is trying to conceal. That there be a one-to-one correspondence between the klipah and the letters, one which the speaker understands at the deepest level.",
+              "purpose": "How to hide a Name in a story.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "How to hide a Name in a story.",
+          "visual_brief": "The storybook dog, Zeus and Shamu, chest up, squeezed together, each hold up a small gold light like children who have learned their parts by heart.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "That the correspondence not be ad hoc. You can’t just declare on the spot that “Hello” equals yud. And that the signal be separated from the noise.",
+              "purpose": "How to hide a Name in a story.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "How to hide a Name in a story.",
+          "visual_brief": "Across the table, Ngo, at the right, chest up, sees only a babbling young man. Aaron, at the left, chest up, babbles. Between them, seen by nobody but us, hang six points of gold light in a row.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I know as much about klipot as any man alive. I was going to do this. I was making it happen.",
+              "purpose": "How to hide a Name in a story.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
       "source_span": "source/chapters/ch023.txt:L90-L102",
       "story_job": "The dream is a code, and Ngo is starting to doubt it.",
       "required_information": [
@@ -904,8 +1067,8 @@
           "Moses recited a poem about tacos."
         ],
         "adapted": [
-          "I had invented my mnemonic system to help remember Names. It was easy to remember a dog having sex with a tree.",
-          "Dalet, samech, tav. The first three letters of the Vanishing Name.",
+          "I had invented my mnemonic system to help remember Names. It was hard to remember that the first three letters in the Vanishing Name were dalet-samech-tav. But it was easy to remember a dog having sex with a tree.",
+          "Zeus making a river was zayin, mem, resh. The first six letters of the Vanishing Name.",
           "Neptune got mad, and started terrorizing the river with a rake. Kim Jong-un flew overhead in a lantern."
         ]
       },
@@ -917,12 +1080,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "I had invented my mnemonic system to help remember Names. It was easy to remember a dog having sex with a tree.",
+              "text": "I had invented my mnemonic system to help remember Names. It was hard to remember that the first three letters in the Vanishing Name were dalet-samech-tav. But it was easy to remember a dog having sex with a tree.",
               "purpose": "The dream is a code, and Ngo is starting to doubt it.",
               "fidelity": "adapted"
             },
             {
-              "text": "Dalet, samech, tav. The first three letters of the Vanishing Name.",
+              "text": "Zeus making a river was zayin, mem, resh. The first six letters of the Vanishing Name.",
               "purpose": "The dream is a code, and Ngo is starting to doubt it.",
               "fidelity": "adapted"
             }
@@ -976,7 +1139,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 13,
       "source_span": "source/chapters/ch023.txt:L103-L105",
       "story_job": "With one word to go, he hears Ana.",
       "required_information": [
@@ -1057,7 +1220,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 14,
       "source_span": "source/chapters/ch023.txt:L106-L109",
       "story_job": "Gone.",
       "required_information": [

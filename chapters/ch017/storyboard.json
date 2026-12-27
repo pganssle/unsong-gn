@@ -133,12 +133,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
-              "anchor": "left"
+              "text": "I reminded him that starfish had evolved for life in the intertidal zone and were probably fine. He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
+              "anchor": "top"
             },
             {
               "text": "—Sohu West, The Comet King: A Hagiography",
-              "anchor": "left, below"
+              "anchor": "bottom"
             }
           ],
           "sfx": [],
@@ -850,7 +850,7 @@
             {
               "speaker": "char-008",
               "type": "voiceover",
-              "text": "SO I CONVERTED THE WORLD FROM DIVINE LIGHT TO MATHEMATICS. ANGELS AND DEMONS COULD NOT EXIST IN ANY MORE THAN A METAPHORICAL WAY.",
+              "text": "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY.",
               "anchor": "top"
             }
           ],
@@ -913,7 +913,7 @@
             {
               "speaker": "char-008",
               "type": "voiceover",
-              "text": "I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
+              "text": "YOU RECITED THE BIBLE. YOU INJECTED THE CODE FOR THE ORIGINAL SYSTEM VIA A BUFFER OVERFLOW ATTACK. MY SYSTEM WAS CATASTROPHICALLY DESTABILIZED. EVEN DRAWING ON THE RESERVES OF DIVINE LIGHT, I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
               "anchor": "top"
             }
           ],
@@ -1148,6 +1148,61 @@
           "setting_time": "October 11, 1990",
           "characters": [
             {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "throws_up_hands",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "the_only_question",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, chest up, stops pacing and throws up her hands. Uriel's face, at the right, very large, has the look of a teacher whose pupil has just asked the only question that matters.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Why does God have a screwy left hand that wants to destroy everything?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU SHOULD READ ISAAC LURIA.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I’ve read Isaac Luria. Why did God allow the vessels to shatter in the first place?",
+              "anchor": "left, below"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THAT IS VERY COMPLICATED.",
+              "anchor": "right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L75-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
               "id": "char-008",
               "outfit": "luminous_white_gold_wings",
               "expression": "brightens",
@@ -1171,7 +1226,7 @@
           ]
         },
         {
-          "panel": 5,
+          "panel": 6,
           "shot": "close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -1202,7 +1257,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "Okay. Fair.",
+              "text": "Okay. Fair. But…still! What about you? Can’t you at least try to help?",
               "anchor": "left, below"
             }
           ],
@@ -1217,6 +1272,105 @@
     },
     {
       "page": 9,
+      "layout_intent": "What Uriel does all day.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "tireless",
+              "position": "center"
+            },
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "watching",
+              "position": "lower left"
+            }
+          ],
+          "visual_description": "Uriel, center, enormous, waist up in the sea, as he really is: a dozen glowing tasks turn around him at once, and he's tending every one. One hand nudges a continent. One finger turns an iceberg aside from a tiny ship. Orange butterflies pour past his ear in perfect order. At the lower right a farmer's wife has just put a pan on the stove, and a spark of gold gently puts out the flame, while a mother goat and her kid look on. Sohu, small at the lower left on her cloud, watches.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I RUN CONTINENTAL DRIFT, AND GUIDE THE BUTTERFLY MIGRATION, AND KEEP ICEBERGS IN THE RIGHT PLACE, AND PREVENT PEOPLE FROM BOILING GOATS IN THEIR MOTHERS’ MILK.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L92-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "tired_dignity",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, tired, with the light of all the wheels moving across it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "IT IS DIFFICULT AND I AM GOOD AT IT AND IT ALLOWS THE WORLD TO ENDURE THAT MUCH LONGER. I WILL NOT BEAT MYSELF UP OVER FAILING TO DO THE IMPOSSIBLE.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L92-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "humbled",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, has no answer to that. The marks on her face have stopped looking like an injury and begun to look like writing that she might one day read.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L92-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
       "layout_intent": "An archangel who doesn't believe that God will help.",
       "page_turn_beat": false,
       "panels": [
@@ -1271,7 +1425,7 @@
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "UM. I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE.",
+              "text": "UM. I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY. AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE.",
               "anchor": "top"
             }
           ],
@@ -1343,9 +1497,78 @@
           "critical_info_ids": [
             "info-1705"
           ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "Two hands and no head.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "has_him_now",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, ticks off points on her fingers. She's sure that she has him now.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "What about San Francisco? What about Metatron?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L104-L115",
+          "critical_info_ids": [
+            "info-1705"
+          ]
         },
         {
-          "panel": 5,
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "somebody_elses_hands",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, holds up his own two hands and looks from one to the other as if they belonged to somebody else.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "GOD CAN HAVE A RIGHT HAND AS WELL AS A LEFT HAND. I SEE NO EVIDENCE THAT EITHER IS CONTROLLED BY ANY HEAD. METATRON IS A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L104-L115",
+          "critical_info_ids": [
+            "info-1705"
+          ]
+        },
+        {
+          "panel": 3,
           "shot": "medium close-up",
           "angle": "high",
           "transition": "action-to-action",
@@ -1370,13 +1593,62 @@
             {
               "speaker": "char-008",
               "type": "angelic",
+              "text": "GOD CREATED ADAM KADMON, AND BREATHED FIRE INTO THE STRUCTURE, AND MADE ALL THINGS HAPPEN ACCORDING TO ITS PLAN. BUT THAT PLAN DOES NOT FOLLOW OUR RULES OR OUR HOPES.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
               "text": "WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL.",
-              "anchor": "top"
+              "anchor": "top-right"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch025.txt:L96-L111",
+          "source_span": "source/chapters/ch025.txt:L104-L115",
+          "critical_info_ids": [
+            "info-1705"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "folded_arms",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "correcting_small_error",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, chest up, has folded her arms. Uriel, at the right, chest up, raises one finger, correcting a small error.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Well, I think you’re wrong. Father believes God will save us.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "HE BELIEVES THAT HE WILL SAVE US, AND PLANS TO CREDIT GOD. THERE IS A DIFFERENCE.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L104-L115",
           "critical_info_ids": [
             "info-1705"
           ]
@@ -1384,7 +1656,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 12,
       "layout_intent": "Sohu decides what she will teach him.",
       "page_turn_beat": false,
       "panels": [
@@ -1408,7 +1680,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "I believe God will save us! Think how fantastically unlikely all of this is. You think it’s all a coincidence?",
+              "text": "I believe God will save us! Think about how fantastically unlikely all of this is – the universe, your machinery, everything Father’s doing. You think it’s all a coincidence?",
               "anchor": "top"
             }
           ],

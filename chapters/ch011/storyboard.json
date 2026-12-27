@@ -153,8 +153,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Bill? No. He wasn’t a Judas.",
-              "anchor": "top"
+              "text": "Bill? No. I didn’t like the guy, but he wasn’t a Judas.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Maybe they were cracking down on Unitarians. Except that would mean that the whole thing with the Vital Name was a coincidence, and nothing was ever a coincidence.",
+              "anchor": "top-right"
             }
           ],
           "sfx": [],
@@ -399,7 +403,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.”",
+              "text": "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.” This reading we derive from my great-uncle, who also had a bad track record for making reasonable choices and avoiding apocalypses.",
               "anchor": "top"
             },
             {
@@ -533,8 +537,8 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "One reason that people become singers is the lure of fighting a magical duel.",
-              "anchor": "top-left"
+              "text": "One reason that people become singers is the lure of fighting a magical duel. You chant terrible warlike Names, your shadowy opponent deflects them with his own arcane knowledge, and at last the most esoterically learned man wins, while onlookers gaze in awe and think “There is a kabbalist”.",
+              "anchor": "top"
             }
           ],
           "sfx": [],

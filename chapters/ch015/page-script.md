@@ -143,16 +143,33 @@
 
 - CAPTION: She takes over the world, and I’m still alive to see it. *(adapted)*
 
-**Panel 4.** A Talmud story. The prophet Elijah, a mighty old man with a white beard, center, large, hurls a Roman prosecutor over his head and clean out through a courtroom wall. The prosecutor sails off toward the horizon, toga flapping. A small rabbi in chains, at the left, watches with his mouth open, and a Roman guard has quietly begun unlocking him.
+**Panel 4.** Aaron, center, chest up, in the gray-green light of the conference room, considers himself. Beside him, as he remembers it: Aaron on a bar stool with two black eyes and a paper umbrella behind one ear.
 
-- CAPTION: The sages of old were constantly breaking out of prison. Elijah threw one rabbi’s prosecutor five hundred miles. The Talmud is kind of crazy. *(adapted)*
+- CAPTION: I am definitely not a hero. I’ve been in one fight, but only because I was drunk, and I ended up with two black eyes. The only thing I’ve ever been good at is studying things and comparing them and trying to understand them.
 
-**Panel 5.** Back in the room. Aaron, at the left, chest up, has lifted his chin. He's terrified, and a tiny light has come on in his eyes. Ngo, at the right, waits.
+## Page 8
+
+*How the sages broke out of prison.*
+
+**Panel 1.** A Talmud story. A Roman guard, chest up, dangles unhurt from a broken gallows rope with his eyes shut and his hands clasped, just realizing that he isn't dead. His commander gapes at the snapped end.
+
+- CAPTION: But the sages of old weren’t your typical heroes either. Rabbi Meir convinced a prison guard to free his friend by telling him to say “God of Meir, help me!” When his commander tried to hang him, the guard said it, and the rope broke. *(adapted)*
+
+**Panel 2.** A gentle old man in a doorway, chest up, taps the little case on his doorpost and explains. In front of him a whole Roman legion in full armor sits cross-legged on the ground like schoolchildren. Several are taking notes. The centurion is weeping.
+
+- CAPTION: When a whole Roman legion arrived to arrest Onkelos, he preached to them about the symbolism of the mezuzah, and the whole legion converted to Judaism on the spot. *(adapted)*
+
+**Panel 3.** A Talmud story. The prophet Elijah, a mighty old man with a white beard, center, large, hurls a Roman prosecutor over his head and clean out through a courtroom wall. The prosecutor sails off toward the horizon, toga flapping. A small rabbi in chains, at the left, watches with his mouth open, and a Roman guard has quietly begun unlocking him.
+
+- CAPTION: And when the Romans arrested Rabbi Eleazar ben Perata, the prophet Elijah lifted up the prosecutor and threw him out of the courtroom so hard that he landed five hundred miles away. *(adapted)*
+- CAPTION: I think I mentioned that the Talmud is kind of crazy.
+
+**Panel 4.** Back in the room. Aaron, at the left, chest up, has lifted his chin. He's terrified, and a tiny light has come on in his eyes. Ngo, at the right, waits.
 
 - CAPTION: This was by far the stupidest thing I had ever done.
 - AARON (speech): I had a prophetic dream.
 
-## Page 8
+## Page 9
 
 *He offers her bait, and starts the dream.*
 
@@ -176,7 +193,7 @@
 
 - SFX: blink
 
-## Page 9
+## Page 10
 
 *The dream gets stranger, and Aaron gets bolder.*
 
@@ -195,14 +212,34 @@
 
 - AARON (speech): Sauron had knighted him once by speaking a secret Name. But it was the dog who killed him, by lancing him through the heart with a thumbtack. *(adapted)*
 
-## Page 10
+## Page 11
+
+*How to hide a Name in a story.*
+
+**Panel 1.** Aaron, at the left, chest up, talks on with wild gestures. But the storybook picture behind him has split in two like a stage set seen from the side: painted canvas in front, and behind it, in the dark, a row of bright gold points of light, one behind each figure.
+
+- CAPTION: A klipah hides a Name inside ordinary speech. For something to be a klipah, four things are necessary. *(adapted)*
+
+**Panel 2.** Aaron's eyes, very close, shining. In one is reflected the storybook dog, and in the other a single point of gold light.
+
+- CAPTION: That the speaker know the Name he is trying to conceal. That there be a one-to-one correspondence between the klipah and the letters, one which the speaker understands at the deepest level. *(adapted)*
+
+**Panel 3.** The storybook dog, Zeus and Shamu, chest up, squeezed together, each hold up a small gold light like children who have learned their parts by heart.
+
+- CAPTION: That the correspondence not be ad hoc. You can’t just declare on the spot that “Hello” equals yud. And that the signal be separated from the noise. *(adapted)*
+
+**Panel 4.** Across the table, Ngo, at the right, chest up, sees only a babbling young man. Aaron, at the left, chest up, babbles. Between them, seen by nobody but us, hang six points of gold light in a row.
+
+- CAPTION: I know as much about klipot as any man alive. I was going to do this. I was making it happen. *(adapted)*
+
+## Page 12
 
 *The dream is a code, and Ngo is starting to doubt it.*
 
 **Panel 1.** Inside Aaron's head. Aaron, center, chest up, eyes shut, smiling, calm for the first time. The storybook figures circle round him, and each one is dissolving into a point of bright light. The points join into a chain.
 
-- CAPTION: I had invented my mnemonic system to help remember Names. It was easy to remember a dog having sex with a tree. *(adapted)*
-- CAPTION: Dalet, samech, tav. The first three letters of the Vanishing Name. *(adapted)*
+- CAPTION: I had invented my mnemonic system to help remember Names. It was hard to remember that the first three letters in the Vanishing Name were dalet-samech-tav. But it was easy to remember a dog having sex with a tree. *(adapted)*
+- CAPTION: Zeus making a river was zayin, mem, resh. The first six letters of the Vanishing Name. *(adapted)*
 
 **Panel 2.** Aaron, chest up, eyes open and shining, talks at top speed.
 
@@ -216,7 +253,7 @@
 
 - AARON (speech): Moses recited a poem about tacos.
 
-## Page 11
+## Page 13
 
 *With one word to go, he hears Ana.*
 
@@ -235,7 +272,7 @@
 
 - AARON (speech): Neptune.
 
-## Page 12
+## Page 14
 
 *Gone.*
 

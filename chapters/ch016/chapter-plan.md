@@ -15,7 +15,7 @@
 ## Settings
 
 - `set-048`: Ione: a gas station at night, country roads and dark farmland
-- `set-046`: Cells and corridors at the secret UNSONG site near Ione, as in ch015
+- `set-046`: Cells and corridors at the secret UNSONG site near Ione
 - `set-049`: The dry hills outside the site: scrub, a creek, a dirt road
 - `set-050`: Oakland: a cheap hotel room, then the streets west to the bay
 - `set-051`: The Bay Bridge, barricaded and empty, leading into fog

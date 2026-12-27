@@ -41,12 +41,56 @@
 
 ## Page 3
 
+*What the news really is.*
+
+**Panel 1.** Dawn over San Jose. A paperboy on a bicycle, large, waist up, flings a rolled newspaper toward us as he passes. Behind him, along the street, people in dressing gowns have just opened theirs. Every single one of them looks as if they have been slapped.
+
+- CAPTION: The overt meaning of “news” is “new things”.
+- CAPTION: The kabbalistic meaning of “news” is “the record of how the world undoes human ambitions”.
+
+**Panel 2.** The making of the first man. Two vast hands of light, coming down from above, press together a human figure out of dust. The dust streams in from the four corners of the panel, a different color from each: white, red, black and green. Adam, center, large, waist up, is still clay to the chest, but his face is already alive, and he has just opened his eyes.
+
+- CAPTION: This we derive by notarikon, interpreting “news” as the four cardinal points: north, east, west, and south. *(adapted)*
+- CAPTION: When God took dust from the four corners of the world to make the first man, He named him after those four corners in Greek: arktos, dysis, anatole, mesembria. “Adam”. *(adapted)*
+
+**Panel 3.** Aaron, chest up, in glasses, on the common room sofa, leans in with the face of a man about to be hit with a cushion.
+
+- CAPTION: I added that there was a third word in this class, that being “snew”.
+- ANA (off_panel): What’s snew?
+
+**Panel 4.** Ana, chest up, stares at him with no expression at all. She's already reaching for the cushion.
+
+- AARON (off_panel): Not much! What’s snew with you?
+- CAPTION: She refused to speak to me for the rest of the day.
+
+## Page 4
+
+*Everything that people build goes back to dust, and then it's in the papers.*
+
+**Panel 1.** Adam, center, large, waist up, whole now, walks toward the left, into a rising sun, with wet clay still falling from his shoulders. Behind him at the right his own shadow, made of dust, stretches the other way, toward the dark.
+
+- CAPTION: News goes n-e-w-s and Adam goes n-w-e-s. The sun goes from east to west, from birth to death. Adam is the only one in history who reversed that pattern. He went from dead clay to living man. *(adapted)*
+
+**Panel 2.** Adam's descendants, chest up, crowded together and all walking the same way as he did, toward the left: a mother with a baby on her shoulders, masons passing stones hand to hand, a young queen holding up a crown. They are glowing with effort and hope.
+
+- CAPTION: And his descendants continue upon that road, trying to reverse nature. They raise children, build cities, unify empires. *(adapted)*
+
+**Panel 3.** The same people from the same angle, much later, in red evening light. The mother is old and alone. The masons' wall has fallen. The queen's crown lies in the dust, and she's looking at it.
+
+- CAPTION: But nature always has the last word. Children grow old and die. Cities fall. Empires crumble.
+
+**Panel 4.** A sun, huge and red, sinks at the right behind the broken towers of a city. In the foreground a tired newsreader of no particular time, large, chest up, at a plain desk standing in the rubble, squares up a pile of blank pages and looks into our eyes.
+
+- CAPTION: The east-west course of the sun and the world takes over. And when it does, we call it news.
+
+## Page 5
+
 *Erica writes the news as if it were the Crusades, and then it really happens.*
 
 **Panel 1.** Sunrise. Erica, large, center, chest up, sits against her headboard in her plain dark T-shirt with a laptop on her knees, typing like a concert pianist, hair spiky from sleep, eyes shining with glory.
 
-- CAPTION: Erica Lowry watched the sun rise and wrote the news. *(adapted)*
-- CAPTION: She had a gift for taking things seriously. *(adapted)*
+- CAPTION: And so: Erica Lowry watched the sun rise and wrote the news. *(adapted)*
+- CAPTION: She had a gift for taking things seriously. Her heart was convinced that whatever she and anyone in her vicinity were doing was the most important thing. *(adapted)*
 
 **Panel 2.** What happened: five wet people in the rain, chest up, hold up drooping blank signs outside a sandwich shop. One of them is eating a sandwich.
 
@@ -64,7 +108,7 @@
 
 - CAPTION: UNSONG had finally found them. She had known this day would come.
 
-## Page 4
+## Page 6
 
 *The perfect escape.*
 
@@ -89,7 +133,7 @@
 
 - CAPTION: That had gone exactly the way it did in her fantasies.
 
-## Page 5
+## Page 7
 
 *Nobody answers her coded message.*
 
@@ -107,7 +151,7 @@
 **Panel 4.** In the cafe doorway Erica, at the left, comes nose to nose with a young policeman, at the right, who is carrying a paper bag of bagels. Both chest up. She gives him a sweet little smile. He smiles back, awkward and pink.
 
 
-## Page 6
+## Page 8
 
 *Pirindiel opens the door.*
 
@@ -132,7 +176,7 @@
 
 - PIRINDIEL (speech): Aren’t you supposed to buy tickets?
 
-## Page 7
+## Page 9
 
 *What it means to be a fallen angel.*
 
@@ -149,7 +193,7 @@
 **Panel 3.** Pirindiel, chest up, eyes lowered, embarrassed at his own ignorance. Behind him at the left Erica's smile has slipped for a second. She does like him.
 
 
-## Page 8
+## Page 10
 
 *The last fast train in America, and why there's only one.*
 
@@ -169,7 +213,7 @@
 
 - CAPTION: Now the Zephyr was down to one trip a week. The tickets sold out months in advance. *(adapted)*
 
-## Page 9
+## Page 11
 
 *Erica offers a fallen angel a drink.*
 
@@ -194,7 +238,7 @@
 
 - PIRINDIEL (speech): Well. If it’s about true love… *(adapted)*
 
-## Page 10
+## Page 12
 
 *For a few seconds, Pirindiel flies.*
 
@@ -202,7 +246,7 @@
 
 - SFX: WHOOOOOO!
 
-## Page 11
+## Page 13
 
 *Erica is safe. The angel she used is left behind.*
 
