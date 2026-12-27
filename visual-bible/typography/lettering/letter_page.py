@@ -266,6 +266,7 @@ class Item:
     swell: float = 0.2
     join: str | None = None
     stands_for: str | None = None
+    radio: bool = False
 
     @property
     def name(self) -> str:
@@ -444,6 +445,7 @@ def balloon_radii(item: Item) -> tuple[float, float]:
 
 TAIL_DEPTH: Final = 14  # how far inside the balloon each corner of the tail starts
 ROUND: Final = 2.7  # 2 is an ellipse; higher numbers are squarer
+RADIO_SPIKE: Final = 28  # outward reach of spikes on a jagged radio speech balloon
 
 
 @functools.cache
@@ -481,7 +483,8 @@ def outer_box(item: Item) -> Box:
     width, height = text_size(item)
     if item.voice == "speech":
         a, b = balloon_radii(item)
-        return x - a, y - b, x + a, y + b
+        extra = RADIO_SPIKE if item.radio else 0
+        return x - a - extra, y - b - extra, x + a + extra, y + b + extra
     if item.voice in BOXES:
         w, h = item.bubble or (width + 2 * voice.pad_x, height + 2 * voice.pad_y)
         return x, y, x + w, y + h
@@ -669,7 +672,28 @@ def balloon_outline(item: Item) -> tuple[Point, ...]:
     t = np.linspace(0, 2 * math.pi, 720, endpoint=False)
     x = item.at[0] + a * np.sign(np.cos(t)) * np.abs(np.cos(t)) ** (2 / ROUND)
     y = item.at[1] + b * np.sign(np.sin(t)) * np.abs(np.sin(t)) ** (2 / ROUND)
-    return tuple(zip(x.tolist(), y.tolist()))
+    if not item.radio:
+        return tuple(zip(x.tolist(), y.tolist()))
+    ring = np.column_stack([x, y])
+    closed = np.vstack([ring, ring[:1]])
+    along = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(closed, axis=0).T))])
+    perimeter = float(along[-1])
+    spikes = max(14, min(24, round(perimeter / 82)))
+    places = np.linspace(0.0, perimeter, 2 * spikes, endpoint=False)
+    centre = np.array(item.at, float)
+    pts: list[Point] = []
+    for k, place in enumerate(places):
+        pt = np.array([np.interp(place, along, closed[:, 0]), np.interp(place, along, closed[:, 1])])
+        away = pt - centre
+        norm = float(np.linalg.norm(away))
+        if norm > 0:
+            if k % 2 == 1:
+                reach = RADIO_SPIKE * (0.65 + 0.35 * (0.5 + 0.5 * math.sin(k * 2.3 + 0.7)))
+                pt = pt + away / norm * reach
+            else:
+                pt = pt - away / norm * 4.0
+        pts.append((float(pt[0]), float(pt[1])))
+    return tuple(pts)
 
 
 def inside_balloon(point: np.ndarray, centre: np.ndarray, a: float, b: float) -> np.ndarray:
@@ -712,10 +736,30 @@ def balloon_tail(item: Item) -> tuple[Point, ...]:
     reach = (abs(away[0] / a) ** ROUND + abs(away[1] / b) ** ROUND) ** (-1 / ROUND)
     root = centre + away * reach
     stem = tip - root
-    direction = stem / np.linalg.norm(stem)
+    length = float(np.linalg.norm(stem))
+    direction = stem / length
     side = np.array((-direction[1], direction[0]))
     half, bend = min(19.0, 0.45 * min(a, b)), bend_of(item)
-    middle = (root + tip) / 2 + side * bend * np.linalg.norm(stem)
+    if item.radio:
+        base_half = half if item.tail_width is None else item.tail_width / 2
+        s = side * (-1.0 if bend < 0 else 1.0)
+        jog = min(22.0, max(12.0, length * 0.12))
+        mid_w = min(10.0, base_half * 0.55)
+        left_base = inside_balloon(root + s * base_half, centre, a, b)
+        right_base = inside_balloon(root - s * base_half, centre, a, b)
+        def loc(along_f: float, perp_px: float) -> Point:
+            p = root + direction * (along_f * length) + s * perp_px
+            return float(p[0]), float(p[1])
+        return (
+            (float(left_base[0]), float(left_base[1])),
+            loc(0.54, jog + mid_w),
+            loc(0.46, -jog + mid_w),
+            (float(tip[0]), float(tip[1])),
+            loc(0.36, -jog - mid_w),
+            loc(0.44, jog - mid_w),
+            (float(right_base[0]), float(right_base[1])),
+        )
+    middle = (root + tip) / 2 + side * bend * length
     if item.tail_width is not None or bend == 0:
         # The edges start on the outline itself, so the opening is exactly as wide as asked wherever it is.
         ends = tail_opening(item, root, 2 * half if item.tail_width is None else item.tail_width)
