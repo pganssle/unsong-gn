@@ -1,165 +1,195 @@
 {
- "art": "chapters/ch007/clean-art/page-004.png",
- "script": [
-  "ch007",
-  4
- ],
- "panels": [
-  [
-   110,
-   113,
-   1935,
-   1043
+  "art": "chapters/ch007/clean-art/page-004.png",
+  "panels": [
+    [
+      111,
+      111,
+      1936,
+      1041
+    ],
+    [
+      111,
+      1084,
+      1936,
+      1988
+    ],
+    [
+      111,
+      2031,
+      1001,
+      2960
+    ],
+    [
+      1045,
+      2031,
+      1936,
+      2960
+    ]
   ],
-  [
-   110,
-   1082,
-   1004,
-   1995
+  "keep_clear": [
+    [
+      500,
+      335,
+      740,
+      605
+    ],
+    [
+      860,
+      315,
+      1020,
+      455
+    ],
+    [
+      220,
+      1660,
+      620,
+      1900
+    ],
+    [
+      445,
+      2230,
+      570,
+      2385
+    ],
+    [
+      610,
+      2200,
+      765,
+      2415
+    ],
+    [
+      585,
+      2520,
+      670,
+      2685
+    ],
+    [
+      775,
+      2355,
+      880,
+      2480
+    ],
+    [
+      1605,
+      2150,
+      1720,
+      2290
+    ],
+    [
+      1485,
+      2240,
+      1550,
+      2330
+    ]
   ],
-  [
-   1042,
-   1082,
-   1935,
-   1995
-  ],
-  [
-   110,
-   2034,
-   1935,
-   2959
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        1190,
+        131
+      ],
+      "size": 27,
+      "lead": 34,
+      "lines": [
+        "Then Singer changed his tune. In the 1970s, after the",
+        "sky cracked and the world changed, he announced that",
+        "charity was useless, that feeding the poor was useless,",
+        "that curing tropical diseases was useless.",
+        "There was only one cause to which a truly rational,",
+        "truly good human being could devote his or her life."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        985,
+        635
+      ],
+      "size": 30,
+      "lead": 35,
+      "tail_from": [
+        855,
+        602
+      ],
+      "tail_width": 24,
+      "bend": -0.08,
+      "tail": [
+        790,
+        564
+      ],
+      "lines": [
+        "*Hell must be*",
+        "*destroyed.*"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        131,
+        1104
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "The idea of billions of human beings suffering unbearable",
+        "pain for all eternity so outweighed our little earthly",
+        "problems that the latter didn’t even register."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        131,
+        2765
+      ],
+      "size": 27,
+      "lead": 33,
+      "lines": [
+        "He began meeting with his disciples in secret, teaching",
+        "them hidden Names he said had been vouchsafed",
+        "to him by angels. Thamiel put a price on his life—",
+        "quite a high price actually."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1065,
+        2048
+      ],
+      "size": 24,
+      "lead": 29,
+      "lines": [
+        "Heedless of his own safety, Singer traveled",
+        "what remained of the civilized world,",
+        "making converts wherever he went, telling",
+        "them to be perfect as God was perfect,",
+        "and every speech ended the same way."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1260,
+        2368
+      ],
+      "size": 28,
+      "lead": 33,
+      "tail_from": [
+        1400,
+        2338
+      ],
+      "tail_width": 22,
+      "bend": 0.08,
+      "tail": [
+        1468,
+        2298
+      ],
+      "lines": [
+        "*Hell must be*",
+        "*destroyed.*"
+      ]
+    }
   ]
- ],
- "keep_clear": [
-  [
-   500,
-   330,
-   1145,
-   900
-  ],
-  [
-   415,
-   1180,
-   700,
-   1565
-  ],
-  [
-   1115,
-   1275,
-   1320,
-   1780
-  ],
-  [
-   1315,
-   1260,
-   1640,
-   1780
-  ],
-  [
-   1700,
-   1320,
-   1825,
-   1680
-  ],
-  [
-   595,
-   2050,
-   1035,
-   2555
-  ],
-  [
-   1145,
-   2215,
-   1760,
-   2720
-  ],
-  [
-   1130,
-   2705,
-   1380,
-   2945
-  ]
- ],
- "items": [
-  {
-   "voice": "caption",
-   "at": [
-    132,
-    134
-   ],
-   "from": [
-    1,
-    "captions",
-    0
-   ],
-   "breaks": [
-    8,
-    13,
-    11
-   ]
-  },
-  {
-   "voice": "caption",
-   "at": [
-    1263,
-    942
-   ],
-   "from": [
-    1,
-    "captions",
-    1
-   ],
-   "breaks": [
-    8
-   ]
-  },
-  {
-   "voice": "caption",
-   "at": [
-    132,
-    1855
-   ],
-   "from": [
-    2,
-    "captions",
-    0
-   ],
-   "breaks": [
-    7,
-    6
-   ]
-  },
-  {
-   "voice": "caption",
-   "at": [
-    1064,
-    1855
-   ],
-   "from": [
-    3,
-    "captions",
-    0
-   ],
-   "breaks": [
-    5,
-    4
-   ]
-  },
-  {
-   "voice": "caption",
-   "at": [
-    132,
-    2819
-   ],
-   "from": [
-    4,
-    "captions",
-    0
-   ],
-   "breaks": [
-    9,
-    6
-   ]
-  }
- ]
 }

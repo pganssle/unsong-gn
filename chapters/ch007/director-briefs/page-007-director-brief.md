@@ -1,10 +1,10 @@
-# Director Brief — ch007, Page 007
+# Director Brief — ch007, Page 005
 
 ## Page purpose
-Deliver the chapter's defining visual continuity milestone (**Aaron takes off his glasses in Panel 2 and never wears them again**), Ana's sharp "intellectual revolutions" diagnosis, and Aaron's quiet declaration that his dream is to become the new Comet King.
+Establish Ana's dark bedroom, deliver the deadpan "Go to sleep" and mind-reading paranoia comedy, and land the chapter's right-hand page-turn hook with the first luminous golden GONG! from Sarah.
 
 ## Source trace
-- `source/chapters/ch012.txt` (Lines 33–45: Vision Name, taking off glasses forever, Malibu/Celestial Virgin daydream, Marx/intellectual revolutions, "My dream is to become the new Comet King")
+- `source/chapters/ch012.txt` (Lines 16–23: "Go to sleep", total supremacy joke, mind-reading paranoia, first melodic gong from Sarah)
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
@@ -13,49 +13,42 @@ Deliver the chapter's defining visual continuity milestone (**Aaron takes off hi
   - `chapters/ch005/finished-pages/page-006.png`
   - `chapters/ch006/finished-pages/page-001.png`
 - Character references:
-  - `visual-bible/characters/char-001/reference-card.png` (Aaron — **GLASSES ON in Panel 1 ONLY; removing glasses in Panel 2; NO GLASSES in Panels 3 and 4!**)
-  - `visual-bible/characters/char-002/reference-card.png` (Ana — short, pale blonde hair tousled, pale blue eyes, simple sleep shirt)
-- Art output, unlettered: `chapters/ch007/clean-art/page-007.png`
-- Finished page, after lettering: `chapters/ch007/finished-pages/page-007.png`
+  - `visual-bible/characters/char-001/reference-card.png` (Aaron — **GLASSES ON**, clean-shaven, casual hoodie)
+  - `visual-bible/characters/char-002/reference-card.png` (Ana — short, pale blonde hair tousled from sleep, pale blue eyes)
+- Art output, unlettered: `chapters/ch007/clean-art/page-005.png`
+- Finished page, after lettering: `chapters/ch007/finished-pages/page-005.png`
 
 ## Page layout
-Portrait 2:3 comic page with cool midnight-blue margins. Four panels in three tiers: Panel 1 (top-left, 48% width, 26% height) and Panel 2 (top-right, 48% width, 26% height) side by side; Panel 3 wide across the middle (34% height); Panel 4 wide across the bottom (32% height).
+Portrait 2:3 comic page with cool midnight-blue margins (right-hand page-turn hook!). Four panels in three tiers: Panel 1 wide across the top (28% height); Panel 2 (middle-left, 44% width, 30% height) and Panel 3 (middle-right, 52% width, 30% height) side by side; Panel 4 wide across the bottom (34% height, dramatic page-turn climax).
 
 ## Panel directives
-- Panel 1 (top-left, 48% width, 26% height): Energetic comedy beat on the bedroom carpet: Ana (`char-002`, left) and Aaron (`char-001`, **STILL WEARING rectangular glasses**, right) nearly bonk heads scrambling forward for Sarah's mouse as fresh glowing pale-blue Hebrew letters shine on the open laptop screen. Reserve upper-right dark wall for Aaron's spoken Name balloon.
-- Panel 2 (top-right, 48% width, 26% height — **MILESTONE BEAT!**): Intimate, crystal-clear close-up on Aaron (`char-001`) lifting his rectangular glasses off his face with one hand and setting them down on the beige carpet on the east side of Sarah. His bare eyes widen in quiet, luminous wonder as the dark bedroom snaps into razor-sharp watercolor focus around him. Reserve the lower-left dark hoodie and carpet shadow for the caption.
-- Panel 3 (middle, full width, 34% height): Still sitting side by side on the carpet beside the bed in cool blue laptop glow: Ana (`char-002`, left) lets out a sharp, knowing laugh and points squarely at **glasses-free Aaron** (`char-001`, right, **NO GLASSES**; his abandoned rectangular frames lie folded beside Sarah on the carpet), who raises a hand defensively. Leave generous upper-left, upper-right, and lower-left dark bedroom wall space for the three speech balloons.
-- Panel 4 (bottom, full width, 32% height): Quiet, electric two-shot on the bedroom floor bathed in cool blue light from Sarah. Ana (left) holds Aaron's gaze with piercing stillness; **glasses-free Aaron** (right, **NO GLASSES**) looks straight back into her eyes, surprising even himself with the raw honesty of his dream. Leave upper-left, upper-right, and lower-right dark wall/shadow space clear for the three speech balloons.
+- Panel 1 (top, full width, 28% height): The single establishing view of Ana's dark upstairs bedroom looking north from the south side (`visual-bible/seating/ch007-bedroom.md`). On the left, Ana (`char-002`) lies buried to the nose under the faded red and ochre patchwork quilt in her wooden bed against the north wall, nightstand lamp OFF, muted yellow curtains over dark blue night at the west window. On the right, Aaron (`char-001`, **wearing rectangular glasses**) sits cross-legged on the unmarked beige carpet facing Sarah, the open silver laptop on the carpet (hinge to the south, cool blue light glowing up onto his excited, animated face). Tall bookcase stands on the north wall behind them. Leave upper-left and upper-right dark wall clear for speech balloons.
+- Panel 2 (middle-left, 44% width, 30% height): Tight, funny close-up of Ana (`char-002`) in bed peeking a single pale blue eye over the edge of the patchwork quilt, blonde hair tousled across the cream pillow, expression 100% deadpan in cool blue shadow. Leave the upper-left dark bedroom wall clear for her speech balloon.
+- Panel 3 (middle-right, 52% width, 30% height): Medium two-shot: Aaron (`char-001`, **wearing rectangular glasses**, right) glances sideways from the blue-lit laptop toward the bed with sudden comical paranoid unease; in the bed to the left, Ana (`char-002`) groans and buries her face into her cream pillow with one hand flapping dismissively. Keep top-left, top-right, and lower-left dark areas clean for the caption and two speech balloons.
+- Panel 4 (bottom, full width, 34% height — RIGHT-HAND PAGE TURN!): Electric shock beat! Concentric warm luminous golden acoustic rings ripple outward from the open silver laptop Sarah on the carpet (**NO physical gong in the room**), slicing warm gold across the cool blue darkness. On the left, Ana bolts upright in bed, eyes wide; on the right, Aaron (**wearing glasses**) freezes mid-motion, head snapping back toward Sarah's glowing screen. Keep a generous open golden-lit air pocket above and to the right of the laptop for the programmatic gold `GONG!` SFX.
 
 ## Staging (overrides any conflicting placement in this brief)
-- **CRITICAL CONTINUITY LOCK**:
-  - Panel 1: Aaron **WEARS** rectangular glasses.
-  - Panel 2: Aaron **TAKES OFF** his glasses and sets them down beside Sarah on the east side.
-  - Panels 3 and 4: Aaron has **NO GLASSES** on his face! Do not accidentally draw glasses back onto Aaron in Panels 3 or 4.
-- Follow `visual-bible/seating/ch007-bedroom.md`: Ana on the LEFT, Aaron on the RIGHT, sitting close on the unmarked beige carpet with Sarah glowing cool blue before them.
-- Apart from the glowing Hebrew letters on Sarah's screen in Panel 1, paint zero writing, balloons, boxes, or sound effects.
+- Follow `visual-bible/seating/ch007-bedroom.md` strictly: looking north, bed and Ana read on the LEFT, Aaron on the RIGHT. Unmarked beige carpet (no burned carpet, no candles). Nightstand lamp stays OFF; only light sources are Sarah's cool blue glow, faint dark-blue window light, and the golden acoustic rings in Panel 4.
+- **KEY CONTINUITY**: Aaron WEARS his rectangular glasses throughout Page 5.
+- **NO physical gong** in Panel 4—only golden luminous sound-wave rings rippling from the silver laptop Sarah.
+- Style comes strictly from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png`, and `chapters/ch006/finished-pages/page-001.png`.
 
 ## Text directives
 These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.
 
-- Panel 1, 1 (top-right), Aaron, speech balloon: `HANAPHOR-KOTA-SALUSI-NAI-AVORA-STE-KORUSA.`
-- Panel 2, 1 (bottom-left), caption: `Perfect 20-20 vision. What would a Name that erased eyeglasses sell for? Millions? Billions? A house in Malibu and two tickets on Celestial Virgin…`
-- Panel 3, 1 (top-left), Ana, speech balloon: `Ha. You’d no more do that than Erica would.`
-- Panel 3, 2 (top-right), Aaron, speech balloon: `I’m not Erica. I don’t have a revolutionary bone in my body.`
-- Panel 3, 3 (left), Ana, speech balloon: `Oh no.`
-- Panel 3, 4 (left), Ana, speech balloon, connected to the one above: `Your revolutions are intellectual revolutions.`
-- Panel 3, 5 (left), Ana, speech balloon, connected to the one above: `That’s what makes you so dangerous.`
-- Panel 3, 6 (bottom-left), Ana, speech balloon, connected to the one above: `Marx never handed out leaflets either.`
-- Panel 3, 7 (bottom-left), Ana, speech balloon, connected to the one above: `You solve everything in your head—harmless unless you get enough power to enact your dreams for free.`
-- Panel 4, 1 (top-right), Aaron, speech balloon: `You don’t even know what my dreams are.`
-- Panel 4, 2 (top-left), Ana, speech balloon: `*You* don’t even know what your dreams are.`
-- Panel 4, 3 (bottom-right), Aaron, speech balloon: `My dream is to become the new Comet King.`
+- Panel 1, 1 (top-left), Ana, speech balloon: `Go to sleep.`
+- Panel 1, 2 (top-right), Aaron, speech balloon: `This is historic! When they ask how our rise to total supremacy began, do you want to say we went to sleep?`
+- Panel 2, 1 (top-left), Ana, speech balloon: `If we have total supremacy, we can just kill whoever asks. Go to sleep.`
+- Panel 3, 1 (top-right), Aaron, speech balloon: `I intend to be a benevolent ruler.`
+- Panel 3, 2 (top-left), caption: `A weird thought crossed my mind. Was Ana going to assassinate me in my sleep?`
+- Panel 3, 3 (bottom-left), Ana, speech balloon: `No. Come on, Aaron—it takes a special kind of person to be paranoid when we can read each other’s minds. Go the euphemism to sleep.`
+- Panel 4, 1 (center-right), SFX (programmatic, luminous gold): `GONG!`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing and rich Juanjo Guarnido European hand-painted watercolor palette on cold-press paper, cool midnight-blue margins. Portrait 2:3 comic page, character-first framing, four panels in three tiers (two top panels side by side, wide middle panel, wide bottom panel). Panel 1 (top-left, 48% width, 26% height): On Ana's dark bedroom carpet, Ana (`char-002`, left) and Aaron (`char-001`, right, STILL wearing rectangular glasses) nearly bonk heads scrambling for the silver laptop's mouse as fresh glowing pale-blue Hebrew letters shine on screen. Panel 2 (top-right, 48% width, 26% height): Milestone close-up of Aaron (`char-001`) lifting his rectangular glasses off his face and setting them down on the carpet beside the laptop, his bare eyes widening in quiet wonder as the room snaps into crisp focus. Panel 3 (middle, full width, 34% height): On the bedroom floor in cool blue laptop glow, Ana (left) laughs sharply and points at Aaron (right, NO GLASSES on his face—his abandoned glasses rest on the carpet beside the laptop), who raises a hand in protest. Panel 4 (bottom, full width, 32% height): Quiet, charged two-shot on the bedroom floor in cool blue light; Ana (left) holds a piercing still gaze as Aaron (right, NO GLASSES on his face) looks straight back at her with quiet, surprising resolve. Apart from the glowing Hebrew letters on the laptop screen in Panel 1, this is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve quiet space over simple dark wall or shadow right up to the panel borders, clear of faces and hands: Panel 1 upper-right (76% wide, 28% high); Panel 2 lower-left (86% wide, 36% high); Panel 3 upper-left (38% wide, 22% high), upper-right (42% wide, 24% high), and lower-left (62% wide, 38% high); Panel 4 upper-left (38% wide, 22% high), upper-right (40% wide, 22% high), and lower-right (44% wide, 24% high). Output: `chapters/ch007/clean-art/page-007.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and rich Juanjo Guarnido European hand-painted watercolor palette on cold-press paper, cool midnight-blue margins. Portrait 2:3 comic page, character-first framing, four panels in three tiers (wide top establishing panel, two unequal middle panels side by side, wide dramatic bottom panel). Panel 1 (top, full width, 28% height): Establishing view of Ana's dark upstairs bedroom looking north; on the left Ana (`char-002`, pale blonde) lies buried under a faded red and ochre patchwork quilt in a wooden bed with nightstand lamp off; on the right Aaron (`char-001`, wearing rectangular glasses, casual hoodie) sits cross-legged on an unmarked beige carpet facing an open silver laptop glowing cool blue onto his excited face. Panel 2 (middle-left, 44% width, 30% height): Close-up of Ana (`char-002`) peeking one pale blue eye over the patchwork quilt, blonde hair tousled on a cream pillow, completely deadpan in cool blue shadow. Panel 3 (middle-right, 52% width, 30% height): Medium two-shot: Aaron (`char-001`, wearing rectangular glasses, right) glances sideways from the laptop toward the bed in sudden comical unease while Ana (`char-002`, left) groans into her pillow. Panel 4 (bottom, full width, 34% height): Dramatic page-turn shock: luminous warm golden acoustic ripple rings radiate outward from the open silver laptop on the carpet (no physical gong), lighting the dark room in gold and blue as Ana (left) bolts upright in bed and Aaron (right, wearing rectangular glasses) snaps his head toward the screen in electric shock. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve quiet space over simple dark wall, shadow, or open glowing air right up to the panel borders, clear of faces and hands: Panel 1 upper-left (30% wide, 24% high) and upper-right (52% wide, 38% high); Panel 2 upper-left (82% wide, 36% high); Panel 3 upper-left (48% wide, 24% high), upper-right (42% wide, 22% high), and lower-left (62% wide, 34% high); Panel 4 center-right open air above the laptop (36% wide, 34% high) for the gold sound effect. Output: `chapters/ch007/clean-art/page-005.png`.
 
 ## QC checklist
-- Art: Aaron wears glasses in Panel 1, takes them off in Panel 2, and has **NO GLASSES** in Panels 3 and 4.
-- Art: apart from the glowing Hebrew letters on Sarah's screen in Panel 1, zero writing, balloons, boxes, or frames appear.
-- Art: Ana stays on the left and Aaron on the right across Panels 1, 3, and 4.
-- Lettering: every listed word is present and correctly spelled in reading order.
+- Art: Aaron wears rectangular glasses in Panels 1, 3, and 4; Ana is on the left, Aaron on the right.
+- Art: NO physical gong appears in Panel 4—only golden acoustic ripples from the silver laptop.
+- Art: completely wordless painted artwork; zero balloons, boxes, or painted `GONG!` lettering.
+- Lettering: every listed word and the gold `GONG!` SFX are present and correctly spelled in reading order.

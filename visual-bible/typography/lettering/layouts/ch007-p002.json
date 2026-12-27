@@ -1,327 +1,156 @@
 {
   "art": "chapters/ch007/clean-art/page-002.png",
-  "script": [
-    "ch007",
-    2
-  ],
   "panels": [
     [
       110,
       114,
-      1935,
-      1044
+      1934,
+      898
     ],
     [
       110,
-      1082,
-      1005,
-      1995
+      936,
+      1004,
+      2154
     ],
     [
-      1043,
-      1082,
-      1935,
-      1995
+      1042,
+      936,
+      1934,
+      2154
     ],
     [
       110,
-      2035,
-      1935,
-      2960
+      2193,
+      1934,
+      2959
     ]
   ],
   "keep_clear": [
     [
-      420,
-      620,
-      780,
-      890
+      1300,
+      220,
+      1610,
+      600
     ],
     [
+      800,
+      640,
+      1050,
+      898
+    ],
+    [
+      470,
       1340,
-      250,
-      1545,
-      975
+      700,
+      1630
     ],
     [
-      190,
-      1245,
-      465,
-      1740
-    ],
-    [
-      475,
-      1580,
-      735,
-      1760
-    ],
-    [
-      720,
-      1640,
-      940,
-      1805
-    ],
-    [
-      1045,
       1280,
       1240,
-      1535
+      1780,
+      1910
     ],
     [
-      1170,
-      1335,
-      1410,
-      1610
-    ],
-    [
-      1360,
-      1325,
-      1635,
-      1610
-    ],
-    [
-      1045,
-      1480,
-      1360,
-      1990
-    ],
-    [
-      165,
-      2365,
-      345,
-      2750
-    ],
-    [
-      375,
-      2290,
-      670,
-      2890
-    ],
-    [
-      660,
-      2310,
-      950,
-      2955
-    ],
-    [
-      955,
-      2375,
-      1145,
-      2800
-    ],
-    [
-      1195,
-      2375,
-      1430,
-      2820
+      880,
+      2610,
+      1190,
+      2860
     ]
   ],
   "items": [
     {
       "voice": "caption",
       "at": [
-        134,
+        130,
         134
       ],
-      "from": [
-        1,
-        "captions",
-        0
-      ],
-      "breaks": [
-        9
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "He found that though the natural numbers—1, 2, 3 and so on—",
+        "were infinite, still there were fewer of them than there were “real”",
+        "numbers like root 2, pi, and 0.239567990052…"
       ]
     },
     {
       "voice": "caption",
       "at": [
-        134,
-        238
-      ],
-      "from": [
-        1,
-        "captions",
-        1
-      ],
-      "breaks": [
-        10
-      ]
-    },
-    {
-      "voice": "caption",
-      "at": [
-        134,
-        345
-      ],
-      "from": [
-        1,
-        "captions",
-        2
-      ],
-      "breaks": [
-        10,
-        12,
-        11,
-        13
-      ]
-    },
-    {
-      "voice": "caption",
-      "at": [
-        1558,
-        952
-      ],
-      "from": [
-        1,
-        "captions",
-        3
-      ],
-      "breaks": [
-        4
-      ]
-    },
-    {
-      "voice": "caption",
-      "at": [
-        134,
-        1104
-      ],
-      "from": [
-        2,
-        "captions",
-        0
-      ],
-      "breaks": [
-        8,
-        7
-      ]
-    },
-    {
-      "voice": "caption",
-      "at": [
-        134,
-        1814
-      ],
-      "from": [
-        2,
-        "captions",
-        1
-      ],
-      "breaks": [
-        11,
-        11,
-        11
+        130,
+        666
       ],
       "size": 28,
-      "lead": 34
-    },
-    {
-      "voice": "caption",
-      "at": [
-        1066,
-        1104
-      ],
-      "from": [
-        3,
-        "captions",
-        0
-      ],
-      "breaks": [
-        6,
-        7,
-        7
+      "lead": 34,
+      "lines": [
+        "Not only were there two different levels of",
+        "infinity, it seemed likely that there were an",
+        "infinite number of different infinities (and",
+        "maybe one extra, to describe the number of",
+        "infinities there were?)."
       ]
     },
     {
       "voice": "caption",
       "at": [
-        1642,
-        1356
+        130,
+        956
       ],
-      "from": [
-        3,
-        "captions",
-        1
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Cantor began talking about how his discoveries",
+        "were direct and personal revelations from God,",
+        "who wished him to preach the gospel of infinity",
+        "so that an infinite Deity could be better understood."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1062,
+        956
       ],
-      "breaks": [
-        3,
-        3,
-        3
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "“What surpasses all that is finite and transfinite is no",
+        "Genus; it is the single, completely individual unity in",
+        "which everything is included, which includes the Absolute,",
+        "incomprehensible to the human understanding.",
+        "This is the Actus Purissimus, which by many is called God.”"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        130,
+        2213
       ],
       "size": 28,
-      "lead": 34
-    },
-    {
-      "voice": "caption",
-      "at": [
-        1388,
-        1742
-      ],
-      "from": [
-        3,
-        "captions",
-        2
-      ],
-      "breaks": [
-        3,
-        6,
-        6,
-        5,
-        4
+      "lead": 35,
+      "lines": [
+        "When he made his discoveries",
+        "public, he chose the first letter",
+        "of the Hebrew alphabet, aleph—",
+        "a pragmatic account, utterly",
+        "without reference to a two-",
+        "thousand-year-old tradition of",
+        "using the aleph to signify God."
       ]
     },
     {
       "voice": "caption",
       "at": [
-        134,
-        2058
+        130,
+        2750
       ],
-      "from": [
-        4,
-        "captions",
-        0
-      ],
-      "breaks": [
-        6,
-        8,
-        7
-      ]
-    },
-    {
-      "voice": "caption",
-      "at": [
-        1372,
-        2133
-      ],
-      "from": [
-        4,
-        "captions",
-        1
-      ],
-      "breaks": [
-        4,
-        2,
-        4,
-        4
-      ]
-    },
-    {
-      "voice": "caption",
-      "at": [
-        1453,
-        2699
-      ],
-      "from": [
-        4,
-        "captions",
-        2
-      ],
-      "breaks": [
-        3,
-        6,
-        6,
-        5,
-        5
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Nothing is ever a coincidence.",
+        "The genealogies say his grandparents were",
+        "Sephardic Jews, and if they weren’t kabbalists",
+        "I will eat my hat."
       ]
     }
   ]
