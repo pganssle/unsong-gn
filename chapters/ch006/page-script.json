@@ -813,7 +813,7 @@
         {
           "panel": 4,
           "story_function": "Zoe offers the Catholic 'absence of good' view",
-          "visual_brief": "Zoe is large at the left, chin on her hand, relaxed and half smiling as she remembers. A black yud is on her pink T-shirt. Behind her at the right, smaller but sharp, Ana sits perfectly still, staring at her, all the fun gone from her face.",
+          "visual_brief": "Zoe, large and alone, chin on her hand, relaxed and half smiling as she remembers. A black yud is on her pink T-shirt.",
           "dialogue": [
             {
               "speaker": "char-015",
@@ -1755,7 +1755,8 @@
         ],
         "adapted": [
           "Trimmed: She’d dragged Erica into her bedroom—four candles in a square, colored sand sprinkled in Hebrew letters around the perimeter.",
-          "Trimmed: Condensed the call-and-response cleanly while keeping the full Holy Name and Erica's stumbling."
+          "Trimmed: Condensed the call-and-response cleanly while keeping the full Holy Name and Erica's stumbling.",
+          "Adapted: Erica's unpunctuated shout is split into three balloons with exclamation marks."
         ]
       },
       "panels": [
@@ -1808,9 +1809,21 @@
           "dialogue": [
             {
               "speaker": "char-004",
-              "text": "ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET YOU ARE IN SO MUCH TROUBLE.",
+              "text": "ANA! LOOK!",
               "purpose": "Explain ch004 carpet continuity",
-              "fidelity": "verbatim"
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-004",
+              "text": "THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET!",
+              "purpose": "Explain ch004 carpet continuity",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-004",
+              "text": "YOU ARE IN SO MUCH TROUBLE!",
+              "purpose": "Explain ch004 carpet continuity",
+              "fidelity": "adapted"
             }
           ],
           "captions": [],

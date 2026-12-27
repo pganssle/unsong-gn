@@ -237,8 +237,8 @@
   {
    "voice": "speech",
    "at": [
-    1738,
-    1315
+    1755,
+    1258
    ],
    "from": [
     2,
@@ -254,22 +254,22 @@
     4
    ],
    "tail_from": [
-    1615,
-    1405
+    1632,
+    1348
    ],
    "tail_width": 26,
    "bend": 0,
    "tail": [
-    1490,
-    1455
+    1526,
+    1416
    ],
    "split": true
   },
   {
    "voice": "speech",
    "at": [
-    1715,
-    1850
+    1710,
+    1768
    ],
    "from": [
     3,
@@ -277,23 +277,57 @@
     0
    ],
    "breaks": [
-    3,
-    3,
-    3,
-    4,
-    3
+    2
    ],
    "tail_from": [
-    1585,
-    1935
+    1630,
+    1798
    ],
-   "tail_width": 32,
+   "tail_width": 26,
    "bend": 0,
    "tail": [
-    1455,
-    2015
+    1518,
+    1878
    ],
-   "shout": true
+   "shout": true,
+   "join": "erica_carpet"
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1712,
+    1898
+   ],
+   "from": [
+    3,
+    "dialogue",
+    1
+   ],
+   "breaks": [
+    3,
+    3,
+    2
+   ],
+   "shout": true,
+   "join": "erica_carpet"
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1735,
+    2032
+   ],
+   "from": [
+    3,
+    "dialogue",
+    2
+   ],
+   "breaks": [
+    3,
+    3
+   ],
+   "shout": true,
+   "join": "erica_carpet"
   },
   {
    "voice": "sfx",
@@ -358,14 +392,14 @@
     2
    ],
    "tail_from": [
-    1615,
-    2650
+    1619,
+    2678
    ],
    "tail_width": 26,
    "bend": 0,
    "tail": [
-    1535,
-    2698
+    1558,
+    2723
    ],
    "shout": true
   }

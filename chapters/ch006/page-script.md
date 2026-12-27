@@ -160,7 +160,7 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 *Move briskly around the table so Eli, Aaron, Bill, and Zoe each deliver one crisp classical theodicy, setting up Zoe's 'absence of good' for Ana's explosive rebuttal.*
 
-**Layout**: Four tall portraits in two rows of two, each with one speaker who acts out the idea with whatever is on the table. The last one ends on Ana, who has stopped smiling.
+**Layout**: Four tall portraits in two rows of two, each with one speaker seated over soup and candlelight.
 
 **Panel 1.** Eli, large at the left in three-quarter view, hands clasped over his soup, speaks gently and seriously. Behind him at the right, Erica leans in the bright kitchen doorway, arms folded, unimpressed.
 
@@ -175,7 +175,7 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 - BILL DODD (speech): As a physicist, you’d expect a bimodal distribution of suffering. Instead it seems like suffering happens at random regardless of how good a person you are. *(trimmed)*
 
-**Panel 4.** Zoe is large at the left, chin on her hand, relaxed and half smiling as she remembers. A black yud is on her pink T-shirt. Behind her at the right, smaller but sharp, Ana sits perfectly still, staring at her, all the fun gone from her face.
+**Panel 4.** Zoe, large and alone, chin on her hand, relaxed and half smiling as she remembers. A black yud is on her pink T-shirt.
 
 - ZOE FARR (speech): I was raised Catholic. We learned evil is just the absence of good—not an active force called Evil, just the world unrestrained by God pouring infinite Good into it. *(trimmed)*
 
@@ -390,7 +390,9 @@ Lines marked *(trimmed)* join separate source phrases. Lines marked *(added)* ar
 
 **Panel 3.** A blinding burst of white, red and green light from the floor. Erica, at the right and large, screams straight at us, hair blown back, pointing down at the carpet. Ana, at the left, is lit white, eyes unfocused and far away, hair floating. Black scorched letter shapes smoke in the carpet along the bottom edge, cropped.
 
-- ERICA (speech): ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET YOU ARE IN SO MUCH TROUBLE.
+- ERICA (speech): ANA! LOOK! *(adapted)*
+- ERICA (speech): THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET! *(adapted)*
+- ERICA (speech): YOU ARE IN SO MUCH TROUBLE! *(adapted)*
 - SFX: SHRIEEEEK—FZZZT! *(added)*
 
 **Panel 4.** Tight on two faces in drifting smoke. Ana, at the left, soot on her nose, peers at Erica with bright scientific interest. Erica, at the right, hair smoking at the tips, glares straight ahead in pure volcanic rage.

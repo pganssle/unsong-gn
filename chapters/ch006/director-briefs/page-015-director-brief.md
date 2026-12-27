@@ -41,8 +41,10 @@ These words are added after the art is drawn, using the lettering system in `vis
 - Panel 1, 2 (right), Erica, speech balloon: `Love of God, we just had those carpets cleaned!`
 - Panel 2, 1 (left), Ana, speech balloon: `…to join us at the root, as mountains to the Earth, and rivers to the ocean, and stars to the firmament. And so we invoke the Holy Name, IYAR-NA-AVANTE-SHOK-TEHAN-MI-LEVAN-ZA-NAONE-KHETH-ULAT.`
 - Panel 2, 2 (right), Erica, speech balloon: `IYAR-NA-AVANTE…uh…SHOK-TEHAN…MI? …ZA…NAONE-KHETH-ULAT! …And we are One. And it is done.`
-- Panel 3, 1 (top-right), Erica, speech balloon: `ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET YOU ARE IN SO MUCH TROUBLE.`
-- Panel 3, 2 (bottom-center), SFX: `SHRIEEEEK—FZZZT!`
+- Panel 3, 1 (top-right), Erica, speech balloon: `ANA! LOOK!`
+- Panel 3, 2 (top-right), Erica, speech balloon, connected to the one above: `THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET!`
+- Panel 3, 3 (right), Erica, speech balloon, connected to the one above: `YOU ARE IN SO MUCH TROUBLE!`
+- Panel 3, 4 (bottom-center), SFX: `SHRIEEEEK—FZZZT!`
 - Panel 4, 1 (top-left), Ana, speech balloon: `How do you feel?`
 - Panel 4, 2 (right), Erica, speech balloon: `ANGRY. NOTHING ELSE CAN GET THROUGH THE HOT FLAMES OF MY ANGER.`
 

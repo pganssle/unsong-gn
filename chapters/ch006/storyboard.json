@@ -1053,7 +1053,7 @@
     },
     {
       "page": 7,
-      "layout_intent": "Four tall portraits in two rows of two, each with one speaker who acts out the idea with whatever is on the table. The last one ends on Ana, who has stopped smiling.",
+      "layout_intent": "Four tall portraits in two rows of two, each with one speaker seated over soup and candlelight.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -1173,16 +1173,10 @@
               "id": "char-015",
               "outfit": "tight_pink_yud_tshirt",
               "expression": "relaxed_remembering",
-              "position": "left"
-            },
-            {
-              "id": "char-002",
-              "outfit": "cardigan_blonde_bun",
-              "expression": "suddenly_grave",
-              "position": "right"
+              "position": "center"
             }
           ],
-          "visual_description": "Zoe is large at the left, chin on her hand, relaxed and half smiling as she remembers. A black yud is on her pink T-shirt. Behind her at the right, smaller but sharp, Ana sits perfectly still, staring at her, all the fun gone from her face.",
+          "visual_description": "Zoe, large and alone, chin on her hand, relaxed and half smiling as she remembers. A black yud is on her pink T-shirt.",
           "dialogue": [
             {
               "speaker": "char-015",
@@ -2716,8 +2710,20 @@
             {
               "speaker": "char-004",
               "type": "speech",
-              "text": "ANA LOOK THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET YOU ARE IN SO MUCH TROUBLE.",
+              "text": "ANA! LOOK!",
               "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "THE LETTERS HAVE BURNED THEMSELVES INTO THE CARPET!",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "YOU ARE IN SO MUCH TROUBLE!",
+              "anchor": "right"
             }
           ],
           "captions": [],
