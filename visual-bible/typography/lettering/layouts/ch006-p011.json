@@ -61,6 +61,21 @@
     },
     {
       "voice": "speech",
+      "at": [1315, 1655],
+      "size": 25,
+      "lead": 30,
+      "lines": [
+        "Well, whatever it is He is,",
+        "it’s got to be kind of dumb."
+      ],
+      "tail_from": [1145, 1700],
+      "tail_width": 30,
+      "bend": -0.14,
+      "tail": [625, 2082],
+      "tail_behind": true
+    },
+    {
+      "voice": "speech",
       "at": [755, 1895],
       "size": 24,
       "lead": 29,
@@ -71,24 +86,10 @@
         "like calling the brain a",
         "telephone switchboard."
       ],
-      "tail_from": [785, 1985],
+      "tail_from": [904, 1982],
       "tail_width": 26,
       "bend": -0.1,
-      "tail": [805, 2045]
-    },
-    {
-      "voice": "speech",
-      "at": [1315, 1655],
-      "size": 25,
-      "lead": 30,
-      "lines": [
-        "Well, whatever it is He is,",
-        "it’s got to be kind of dumb."
-      ],
-      "tail_from": [1140, 1665],
-      "tail_width": 24,
-      "bend": 0,
-      "tail": [1075, 1670]
+      "tail": [899, 2036]
     },
     {
       "voice": "speech",
@@ -100,24 +101,24 @@
         "You shouldn’t say that.",
         "That’s blasphemy."
       ],
-      "tail_from": [1660, 1865],
+      "tail_from": [1738, 1855],
       "tail_width": 26,
-      "bend": 0.1,
-      "tail": [1655, 1985]
+      "bend": -0.2,
+      "tail": [1726, 1998]
     },
     {
       "voice": "speech",
-      "at": [1285, 1930],
+      "at": [1256, 1924],
       "size": 25,
       "lead": 30,
       "lines": [
         "Be nice, Bill, there",
         "are angels here."
       ],
-      "tail_from": [1280, 1985],
-      "tail_width": 24,
-      "bend": -0.08,
-      "tail": [1275, 2035]
+      "tail_from": [1166, 1970],
+      "tail_width": 15,
+      "bend": 0.24,
+      "tail": [1198, 2053]
     }
   ]
 }

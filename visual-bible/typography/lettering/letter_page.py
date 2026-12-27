@@ -274,6 +274,7 @@ class Item:
     join: str | None = None
     stands_for: str | None = None
     radio: bool = False
+    tail_behind: bool = False
 
     @property
     def name(self) -> str:
@@ -658,6 +659,8 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
         found.extend(f"{item.name}: covers {tuple(round(v) for v in clear)}, which must stay clear" for clear in layout.keep_clear if overlap(box, clear))
     for item, other in itertools.permutations(layout.items, 2):
         if item.join and item.join == other.join:
+            continue
+        if item.tail_behind:
             continue
         if item.tail and not item.frame and any(overlap((x, y, x, y), outer_box(other), 4) for x, y in tail_points(item)):
             found.append(f"the tail of {item.name} touches {other.name}")

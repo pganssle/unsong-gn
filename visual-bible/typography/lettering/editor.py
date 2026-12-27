@@ -210,6 +210,7 @@ EDITABLE: Final[Mapping[str, Callable[[object], Value]]] = {
     "colour": one_of(letter_page.EFFECTS),
     "swell": between(-1, 5),
     "join": words_only,
+    "tail_behind": flag,
 }
 REQUIRED: Final = frozenset({"voice", "at"})
 
