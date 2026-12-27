@@ -12,10 +12,12 @@ Let Ana pivot from the dinner banter to the central theological question of the 
 - Character cards:
   - `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller, glasses, gray hoodie)
   - `visual-bible/characters/char-002/reference-card.png` (Ana, pale blonde bun, cream cable-knit cardigan over mauve shirt)
-  - `visual-bible/characters/char-004/reference-card.png` (Erica, dark mohawk, black leather jacket)
+  - `visual-bible/characters/char-004/reference-card.png` (Erica, dark mohawk, dark T-shirt)
   - `visual-bible/characters/char-005/reference-card.png` (Pirindiel, blond hair, denim jacket, white feathered wings)
-  - `visual-bible/characters/char-006/reference-card.png` (Ally / dinner-table companion)
-  - `visual-bible/characters/char-007/reference-card.png` (Zoe / dinner-table companion)
+  - `visual-bible/characters/char-010/reference-card.png` (Bill Dodd)
+  - `visual-bible/characters/char-013/reference-card.png` (Eliot Foss, thin mustache)
+  - `visual-bible/characters/char-014/reference-card.png` (Ally Hu, teal jacket, coral blouse)
+  - `visual-bible/characters/char-015/reference-card.png` (Zoe Farr, pink t-shirt)
 - Art output, unlettered: `chapters/ch006/clean-art/page-010.png`
 - Finished page, after lettering: `chapters/ch006/finished-pages/page-010.png`
 

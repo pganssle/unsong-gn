@@ -1,64 +1,95 @@
 {
   "art": "chapters/ch006/clean-art/page-010.png",
   "panels": [
-    [110, 113, 1935, 1199],
-    [110, 1238, 1004, 2143],
-    [1042, 1238, 1935, 2143],
-    [110, 2183, 1935, 2959]
+    [111, 116, 1932, 1020],
+    [111, 1062, 1932, 2009],
+    [111, 2050, 1002, 2956],
+    [1044, 2050, 1932, 2956]
   ],
   "keep_clear": [
-    [230, 385, 500, 650],
-    [595, 390, 790, 595],
-    [990, 380, 1150, 570],
-    [1330, 410, 1535, 605],
-    [1565, 400, 1780, 610],
-    [435, 655, 635, 875],
-    [1345, 680, 1555, 910],
-    [165, 1445, 435, 1750],
-    [470, 1505, 625, 1735],
-    [680, 1530, 940, 1765],
-    [1350, 1315, 1620, 1645],
-    [1295, 1435, 1365, 1550],
-    [325, 2320, 535, 2580],
-    [570, 2345, 755, 2575],
-    [815, 2365, 930, 2545],
-    [1095, 2380, 1245, 2565],
-    [1365, 2405, 1495, 2590],
-    [1525, 2330, 1740, 2590]
+    [245, 500, 425, 650],
+    [560, 440, 710, 595],
+    [825, 455, 955, 595],
+    [1100, 420, 1225, 570],
+    [780, 675, 935, 830],
+    [1230, 615, 1380, 775],
+    [1475, 590, 1630, 750],
+    [1675, 315, 1855, 475],
+    [350, 1300, 520, 1475],
+    [825, 1280, 985, 1455],
+    [1140, 1320, 1285, 1485],
+    [1460, 1335, 1605, 1510],
+    [595, 1645, 750, 1815],
+    [1010, 1690, 1170, 1860],
+    [1675, 1570, 1855, 1745],
+    [135, 2365, 280, 2545],
+    [375, 2415, 530, 2585],
+    [585, 2405, 725, 2575],
+    [775, 2420, 940, 2600],
+    [1365, 2195, 1625, 2515],
+    [1330, 2275, 1380, 2400]
   ],
   "items": [
     {
       "voice": "speech",
-      "at": [515, 248],
-      "size": 28,
-      "lead": 33,
+      "at": [1460, 225],
+      "size": 27,
+      "lead": 32,
+      "lines": [
+        "Garlic angel hair!"
+      ],
+      "tail_from": [1565, 255],
+      "tail_width": 24,
+      "bend": -0.15,
+      "tail": [1665, 325]
+    },
+    {
+      "voice": "speech",
+      "at": [495, 922],
+      "size": 25,
+      "lead": 29,
+      "lines": [
+        "Where does one",
+        "find these",
+        "garlic angels?"
+      ],
+      "tail_from": [600, 882],
+      "tail_width": 24,
+      "bend": -0.14,
+      "tail": [740, 780]
+    },
+    {
+      "voice": "speech",
+      "at": [472, 1172],
+      "size": 26,
+      "lead": 31,
       "lines": [
         "The reason I bring all of this up is that",
         "here we are. We’re Unitarians and singers.",
         "We’ve got a Movement. We think we’re on",
         "the side of Good."
       ],
-      "tail_from": [575, 346],
-      "tail_width": 28,
-      "bend": 0.34,
-      "tail": [607, 413],
-      "join": "p1_ana"
+      "tail_from": [445, 1254],
+      "tail_width": 26,
+      "bend": 0.15,
+      "tail": [435, 1304],
+      "join": "p2_ana"
     },
     {
       "voice": "speech",
-      "at": [1165, 248],
-      "size": 28,
-      "lead": 33,
+      "at": [1005, 1168],
+      "size": 26,
+      "lead": 31,
       "lines": [
         "We know what’s evil:",
         "UNSONG and the theonomics",
         "keeping the Names from the people."
       ],
-      "join": "p1_ana"
+      "join": "p2_ana"
     },
     {
       "voice": "speech",
-      "at": [580, 1345],
+      "at": [540, 2205],
       "size": 27,
       "lead": 32,
       "lines": [
@@ -66,16 +97,16 @@
         "But on a theological level, even",
         "Reverend Stevens barely touched this."
       ],
-      "tail_from": [910, 1365],
+      "tail_from": [855, 2215],
       "tail_width": 24,
       "bend": 0,
-      "tail": [982, 1385]
+      "tail": [980, 2230]
     },
     {
       "voice": "speech",
-      "at": [1204, 1344],
-      "size": 22,
-      "lead": 26,
+      "at": [1204, 2168],
+      "size": 21,
+      "lead": 25,
       "lines": [
         "Why does God",
         "have these Names",
@@ -83,20 +114,20 @@
         "but not tell us",
         "what they are?"
       ],
-      "tail_from": [1295, 1370],
+      "tail_from": [1292, 2215],
       "tail_width": 22,
       "bend": 0.12,
-      "tail": [1345, 1390]
+      "tail": [1342, 2248]
     },
     {
       "voice": "speech",
-      "at": [1778, 1406],
+      "at": [1775, 2225],
       "size": 21,
-      "lead": 24,
+      "lead": 25,
       "lines": [
-        "Why does",
-        "He suffer them",
-        "to be distributed",
+        "Why does He",
+        "suffer them to be",
+        "distributed",
         "throughout a",
         "namespace that",
         "can only be",
@@ -105,46 +136,24 @@
         "acumen and",
         "brute force?"
       ],
-      "tail_from": [1665, 1438],
+      "tail_from": [1665, 2265],
       "tail_width": 22,
       "bend": -0.12,
-      "tail": [1628, 1450],
-      "join": "p3_ana_r"
+      "tail": [1620, 2285],
+      "join": "p4_ana_r"
     },
     {
       "voice": "speech",
-      "at": [1798, 1601],
+      "at": [1786, 2438],
       "size": 21,
-      "lead": 24,
+      "lead": 25,
       "lines": [
         "Why does He",
         "permit them",
         "to be hidden",
         "by klipot?"
       ],
-      "join": "p3_ana_r"
-    },
-    {
-      "voice": "speech",
-      "at": [800, 2254],
-      "size": 25,
-      "lead": 30,
-      "lines": [
-        "Why would He create enough magic to make the world a paradise for all living things,",
-        "then place it somewhere it can be kept in a locked vault to enrich the few?"
-      ],
-      "join": "p4_ana"
-    },
-    {
-      "voice": "speech",
-      "at": [1655, 2258],
-      "size": 25,
-      "lead": 30,
-      "lines": [
-        "Why, as the Bible put it, does He",
-        "hide His light under a bushel?"
-      ],
-      "join": "p4_ana"
+      "join": "p4_ana_r"
     }
   ]
 }

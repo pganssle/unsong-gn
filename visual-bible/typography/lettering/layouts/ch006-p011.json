@@ -1,353 +1,123 @@
 {
- "art": "chapters/ch006/clean-art/page-011.png",
- "script": [
-  "ch006",
-  9
- ],
- "panels": [
-  [
-   110,
-   114,
-   1004,
-   1516
+  "art": "chapters/ch006/clean-art/page-011.png",
+  "panels": [
+    [110, 114, 1935, 1516],
+    [110, 1555, 1004, 2959],
+    [1042, 1555, 1935, 2959]
   ],
-  [
-   1043,
-   114,
-   1935,
-   1516
+  "keep_clear": [
+    [270, 680, 520, 960],
+    [530, 700, 695, 895],
+    [715, 670, 845, 840],
+    [965, 650, 1085, 825],
+    [1205, 690, 1365, 860],
+    [1375, 675, 1530, 870],
+    [1545, 720, 1785, 975],
+    [180, 2070, 405, 2320],
+    [485, 2060, 635, 2295],
+    [720, 2065, 985, 2365],
+    [1145, 2050, 1410, 2345],
+    [1510, 2040, 1775, 2350]
   ],
-  [
-   110,
-   1555,
-   1004,
-   2959
-  ],
-  [
-   1043,
-   1555,
-   1935,
-   2959
+  "items": [
+    {
+      "voice": "speech",
+      "at": [650, 285],
+      "size": 27,
+      "lead": 32,
+      "lines": [
+        "Why would He create enough magic to make the world",
+        "a paradise for all living things, then place it somewhere",
+        "it can be kept in a locked vault to enrich the few?"
+      ],
+      "join": "p1_ana"
+    },
+    {
+      "voice": "speech",
+      "at": [1290, 380],
+      "size": 27,
+      "lead": 32,
+      "lines": [
+        "Why, as the Bible put it, does He",
+        "hide His light under a bushel?"
+      ],
+      "join": "p1_ana"
+    },
+    {
+      "voice": "speech",
+      "at": [445, 1665],
+      "size": 25,
+      "lead": 30,
+      "lines": [
+        "We all know the Bible was given",
+        "by Uriel, not God. Job asks a hard",
+        "question and gets yelled at.",
+        "Sounds exactly like Uriel on a bad day."
+      ],
+      "tail_from": [455, 1745],
+      "tail_width": 26,
+      "bend": 0.14,
+      "tail": [515, 1985]
+    },
+    {
+      "voice": "speech",
+      "at": [755, 1895],
+      "size": 24,
+      "lead": 29,
+      "lines": [
+        "Thomas Aquinas tells us",
+        "God is not a person, but",
+        "can be compared to one—",
+        "like calling the brain a",
+        "telephone switchboard."
+      ],
+      "tail_from": [785, 1985],
+      "tail_width": 26,
+      "bend": -0.1,
+      "tail": [805, 2045]
+    },
+    {
+      "voice": "speech",
+      "at": [1315, 1655],
+      "size": 25,
+      "lead": 30,
+      "lines": [
+        "Well, whatever it is He is,",
+        "it’s got to be kind of dumb."
+      ],
+      "tail_from": [1140, 1665],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [1075, 1670]
+    },
+    {
+      "voice": "speech",
+      "at": [1685, 1790],
+      "size": 25,
+      "lead": 30,
+      "lines": [
+        "Oh, oh.",
+        "You shouldn’t say that.",
+        "That’s blasphemy."
+      ],
+      "tail_from": [1660, 1865],
+      "tail_width": 26,
+      "bend": 0.1,
+      "tail": [1655, 1985]
+    },
+    {
+      "voice": "speech",
+      "at": [1285, 1930],
+      "size": 25,
+      "lead": 30,
+      "lines": [
+        "Be nice, Bill, there",
+        "are angels here."
+      ],
+      "tail_from": [1280, 1985],
+      "tail_width": 24,
+      "bend": -0.08,
+      "tail": [1275, 2035]
+    }
   ]
- ],
- "keep_clear": [
-  [
-   250,
-   505,
-   500,
-   765
-  ],
-  [
-   510,
-   605,
-   630,
-   870
-  ],
-  [
-   700,
-   685,
-   880,
-   900
-  ],
-  [
-   1135,
-   625,
-   1405,
-   910
-  ],
-  [
-   1475,
-   930,
-   1605,
-   1085
-  ],
-  [
-   1600,
-   575,
-   1910,
-   910
-  ],
-  [
-   300,
-   1965,
-   470,
-   2180
-  ],
-  [
-   625,
-   2000,
-   740,
-   2220
-  ],
-  [
-   750,
-   2130,
-   995,
-   2390
-  ],
-  [
-   110,
-   2275,
-   335,
-   2545
-  ],
-  [
-   630,
-   2580,
-   890,
-   2715
-  ],
-  [
-   1375,
-   1980,
-   1600,
-   2250
-  ],
-  [
-   1720,
-   2015,
-   1935,
-   2250
-  ],
-  [
-   1043,
-   2230,
-   1240,
-   2545
-  ],
-  [
-   1480,
-   2660,
-   1630,
-   2850
-  ],
-  [
-   1780,
-   2630,
-   1935,
-   2720
-  ]
- ],
- "items": [
-  {
-   "voice": "speech",
-   "at": [
-    315,
-    310
-   ],
-   "from": [
-    1,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    1,
-    2
-   ],
-   "tail_from": [
-    255,
-    362
-   ],
-   "tail_width": 30,
-   "bend": 0.16,
-   "tail": [
-    291,
-    528
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    765,
-    465
-   ],
-   "from": [
-    1,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    2,
-    3,
-    2
-   ],
-   "tail_from": [
-    765,
-    543
-   ],
-   "tail_width": 32,
-   "bend": 0,
-   "tail": [
-    770,
-    665
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1488,
-    305
-   ],
-   "from": [
-    2,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    7,
-    9,
-    7,
-    8,
-    8,
-    5
-   ],
-   "tail_from": [
-    1174,
-    399
-   ],
-   "tail_width": 36,
-   "bend": 0.22,
-   "tail": [
-    1211,
-    621
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    545,
-    1715
-   ],
-   "from": [
-    3,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    5,
-    6,
-    9,
-    8
-   ],
-   "tail_from": [
-    415,
-    1815
-   ],
-   "tail_width": 34,
-   "bend": 0,
-   "tail": [
-    400,
-    1945
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    655,
-    2842
-   ],
-   "from": [
-    3,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    5,
-    6,
-    5,
-    5
-   ],
-   "tail_from": [
-    885,
-    2748
-   ],
-   "tail_width": 32,
-   "bend": 0.12,
-   "tail": [
-    905,
-    2580
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1265,
-    1785
-   ],
-   "from": [
-    4,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    4,
-    5,
-    4
-   ],
-   "tail_from": [
-    1209,
-    1862
-   ],
-   "tail_width": 32,
-   "bend": 0,
-   "tail": [
-    1129,
-    2160
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1710,
-    1875
-   ],
-   "from": [
-    4,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    2,
-    4,
-    2
-   ],
-   "tail_from": [
-    1590,
-    1925
-   ],
-   "tail_width": 28,
-   "bend": 0,
-   "tail": [
-    1550,
-    1980
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1775,
-    2855
-   ],
-   "from": [
-    4,
-    "dialogue",
-    2
-   ],
-   "breaks": [
-    3,
-    2,
-    2
-   ],
-   "tail_from": [
-    1865,
-    2790
-   ],
-   "tail_width": 26,
-   "bend": 0.12,
-   "tail": [
-    1895,
-    2550
-   ]
-  }
- ]
 }
