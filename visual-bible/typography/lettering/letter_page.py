@@ -247,6 +247,7 @@ class Item:
     angle: float = 8
     colour: str = "cream"
     swell: float = 0.2
+    join: str | None = None
 
     @property
     def name(self) -> str:
@@ -277,9 +278,16 @@ def font_at(path: pathlib.Path, size: float) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(str(path), size)
 
 
+HEBREW_FONT: Final = find_font("UNSONG_FONT_HEBREW", ("Noto Sans Hebrew:style=Regular", "DejaVu Sans:style=Book"))
+
+
 @functools.cache
 def characters(path: pathlib.Path) -> frozenset[int]:
     return frozenset(ttLib.TTFont(path, lazy=True).getBestCmap())
+
+
+def is_hebrew(char: str) -> bool:
+    return "\u0590" <= char <= "\u05ff"
 
 
 def bend_of(item: Item) -> float:
@@ -302,7 +310,15 @@ def pieces(line: str, item: Item) -> tuple[Piece, ...]:
     if len(parts) % 2 == 0:
         raise ValueError(f"{item.name}: a star or underscore has no partner")
     fonts = itertools.cycle((voice.regular, voice.accent or voice.regular))
-    return tuple(Piece(t, f := font_at(path, size * SS), f.getlength(t)) for t, path in zip(parts, fonts) if t)
+    out: list[Piece] = []
+    for text, path in zip(parts, fonts):
+        if not text:
+            continue
+        for run in re.findall(r"[\u0590-\u05ff]+|[^\u0590-\u05ff]+", text):
+            chosen = HEBREW_FONT if is_hebrew(run[0]) and ord(run[0]) not in characters(path) else path
+            f = font_at(chosen, size * SS)
+            out.append(Piece(run, f, f.getlength(run)))
+    return tuple(out)
 
 
 def small_capitals(line: str, path: pathlib.Path, size: float) -> tuple[Piece, ...]:
@@ -499,7 +515,7 @@ def overlap(a: Box, b: Box, gap: float = 0) -> bool:
 def advisories(layout: Layout, height: float) -> tuple[str, ...]:
     """Soft layout notes that print in letter() without blocking a save."""
     notes = []
-    notes.extend(f"{a.name} and {b.name} are too close" for a, b in itertools.combinations(layout.items, 2) if overlap(outer_box(a), outer_box(b), GAP))
+    notes.extend(f"{a.name} and {b.name} are too close" for a, b in itertools.combinations(layout.items, 2) if not (a.join and a.join == b.join) and overlap(outer_box(a), outer_box(b), GAP))
     for item in layout.items:
         box = outer_box(item)
         if item.tail and not item.frame:
@@ -517,7 +533,7 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
     found = []
     for item in layout.items:
         voice, box = VOICES[item.voice], outer_box(item)
-        have = characters(voice.regular) & characters(voice.accent or voice.regular)
+        have = (characters(voice.regular) & characters(voice.accent or voice.regular)) | characters(HEBREW_FONT)
         text = "".join(item.lines).upper() if voice.small_caps or voice.regular.parent == CUSTOM else "".join(item.lines)
         if missing := {c for c in text if ord(c) not in have and c not in "*_"}:
             found.append(f"{item.name}: missing from the font: {sorted(missing)}")
@@ -531,6 +547,8 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
             found.append(f"{item.name}: runs off the page")
         found.extend(f"{item.name}: covers {tuple(round(v) for v in clear)}, which must stay clear" for clear in layout.keep_clear if overlap(box, clear))
     for item, other in itertools.permutations(layout.items, 2):
+        if item.join and item.join == other.join:
+            continue
         if item.tail and not item.frame and any(overlap((x, y, x, y), outer_box(other), 4) for x, y in tail_points(item)):
             found.append(f"the tail of {item.name} touches {other.name}")
     if layout.script:
@@ -726,6 +744,48 @@ def draw_item(art: Image.Image, item: Item) -> None:
     art.paste(big.resize((area[2] - area[0], area[3] - area[1]), Image.Resampling.LANCZOS), area[:2])
 
 
+def draw_joined_speech(art: Image.Image, group: Sequence[Item]) -> None:
+    """Draw connected speech balloons sharing one merged outline and white interior."""
+    xs: list[float] = []
+    ys: list[float] = []
+    for item in group:
+        x0, y0, x1, y1 = outer_box(item)
+        xs.extend((x0, x1))
+        ys.extend((y0, y1))
+        if item.tail:
+            tx, ty = zip(*tail_points(item), strict=True)
+            xs.extend(tx)
+            ys.extend(ty)
+    area = (math.floor(min(xs)) - 12, math.floor(min(ys)) - 12, math.ceil(max(xs)) + 12, math.ceil(max(ys)) + 12)
+    big = art.crop(area).resize(((area[2] - area[0]) * SS, (area[3] - area[1]) * SS), Image.Resampling.LANCZOS)
+    draw = ImageDraw.Draw(big)
+
+    def up(points: Iterable[Point]) -> list[Point]:
+        return [((x - area[0]) * SS, (y - area[1]) * SS) for x, y in points]
+
+    shapes: list[Sequence[Point]] = []
+    for item in group:
+        shapes.append(balloon_outline(item))
+        if item.tail:
+            shapes.append(balloon_tail(item))
+    for shape in shapes:
+        draw.line(up((*shape, *shape[:2])), fill=INK, width=round(2 * 3.5 * SS), joint="curve")
+    for shape in shapes:
+        draw.polygon(up(shape), fill=WHITE)
+    for item in group:
+        cx, cy = text_centre(item)
+        width, height = text_size(item)
+        baseline = cy - height / 2 + capital_height(item)
+        for line in item.lines:
+            x = cx - (line_width(line, item) if VOICES[item.voice].centred else width) / 2
+            px, py = up(((x, baseline),))[0]
+            for piece in pieces(line, item):
+                draw.text((px, py), piece.text, font=piece.font, fill=INK, anchor="ls")
+                px += piece.advance
+            baseline += type_size(item)[1]
+    art.paste(big.resize((area[2] - area[0], area[3] - area[1]), Image.Resampling.LANCZOS), area[:2])
+
+
 def settle(before: Image.Image, after: Image.Image) -> Image.Image:
     """Soften the lettering very slightly and give it the page's own paper grain."""
     grey = np.asarray(before.convert("L"), float)
@@ -776,8 +836,14 @@ def letter(layout: Layout) -> Image.Image:
     if found := problems(layout, page.height):
         raise SystemExit("Not saved:\n" + "\n".join(f"- {p}" for p in found))
     lettered = page.copy()
+    drawn_joins: set[str] = set()
     for item in layout.items:
-        draw_item(lettered, item)
+        if item.voice == "speech" and item.join:
+            if item.join not in drawn_joins:
+                drawn_joins.add(item.join)
+                draw_joined_speech(lettered, [other for other in layout.items if other.voice == "speech" and other.join == item.join])
+        else:
+            draw_item(lettered, item)
     return settle(page, lettered)
 
 

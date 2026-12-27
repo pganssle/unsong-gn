@@ -759,6 +759,17 @@ def build_glyph_definitions(cfg: StyleConfig):
         E.stroke_line((64, 248), (366, 258), bow=-3, weight=0.90),
     ])
 
+    # < and > (less, greater): comic translation angle brackets
+    G["less"] = (E.adv(350), [
+        E.stroke_line((278, 576), (72, 350), bow=-4, weight=0.90),
+        E.stroke_line((72, 350), (278, 124), bow=-4, weight=0.90),
+    ])
+
+    G["greater"] = (E.adv(350), [
+        E.stroke_line((72, 576), (278, 350), bow=4, weight=0.90),
+        E.stroke_line((278, 350), (72, 124), bow=4, weight=0.90),
+    ])
+
     # + (plus)
     G["plus"] = (E.adv(450), [
         E.stroke_line((62, 344), (388, 354), bow=3, weight=0.90),
@@ -920,7 +931,9 @@ def build_font(output_path: str, cfg: StyleConfig):
         0x002F: "slash",
         0x003A: "colon",
         0x003B: "semicolon",
+        0x003C: "less",
         0x003D: "equal",
+        0x003E: "greater",
         0x003F: "question",
         0x0040: "at",
         0x005B: "bracketleft",
@@ -1027,7 +1040,9 @@ def build_font(output_path: str, cfg: StyleConfig):
     addOpenTypeFeaturesFromString(font, "\n".join(fea_lines))
 
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
-    font.save(output_path)
+    tmp_path = output_path + ".tmp"
+    font.save(tmp_path)
+    os.replace(tmp_path, output_path)
     print(f"Built {output_path} ({cfg.style_name}, {len(glyph_order)} glyphs, {len(kern_pairs)} kern pairs)")
 
 
