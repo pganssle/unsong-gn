@@ -1482,6 +1482,86 @@
           }
         }
       ]
+    },
+    {
+      "tag": "2026.12.27.7",
+      "date": "2026-12-27T18:04:28+00:00",
+      "title": "2026.12.27.7: Issue 1",
+      "notes": "Promote palette-calibrated clean art and programmatic lettering for ch001 pages 1-2 (split captions, electric radio bubble, Option A timer and rubber-band beats).",
+      "artifacts": [
+        {
+          "id": "ch001",
+          "kind": "chapter",
+          "version": 3,
+          "title": "Issue 1: Prologue + Chapter 1: Dark Satanic Mills",
+          "fingerprint": "1b7dd846d53cb7af28227abf66876b2edae25076f55ef11a90e6ccaaffd61e2e",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch001-v3.pdf",
+              "size": 4981993,
+              "sha256": "d9f865bc175cc9c576a105e8317308aac7d582be1bfe8bb0ae48125e91f56998"
+            },
+            {
+              "name": "unsong-ch001-v3.cbz",
+              "size": 7823866,
+              "sha256": "eaef304b23ac2ad79200b272af0b7e64383486a1b9a7b5ff77959d98f2b1f7c0"
+            },
+            {
+              "name": "unsong-ch001-v3.epub",
+              "size": 7149948,
+              "sha256": "81466eebbe0e05a929b4807dd6a11587602946bb0f5900427baf2e644fba3dca"
+            }
+          ],
+          "pages": {
+            "page-001.png": "6ce8b68e614ae54af0679b6f5a55181409109507dae91635a6abb2522df2fe6f",
+            "page-002.png": "b1e99a604ebe80f62ce337b6e14d720d32a6881fabeb180fa90243398eb2f3cb",
+            "page-003.png": "458356f7a682aa86547953554dda138a1d8f554839b7c217b468747b8ae64d40",
+            "page-004.png": "bf3cd181cccb5a4442cccbdb52690369e5f184a7e0ac3f2c3137565068198a2b",
+            "page-005.png": "f79b2a7b0c2d201261dcde9a7145054e36e93627bb5ac4046d7cf1ea89eec15f",
+            "page-006.png": "a43141f2bb5feb35ce249198b90cffbd4d437b3b2a9672ce1e76cb02d7624bb9",
+            "page-007.png": "270a2bcb40c1779d98133954d1e45112c0a17bddd9fd87be2d9e82f0f06d6f3e",
+            "page-008.png": "16fc38ab35a29861542f8e90d36eee0d78cd5caefd3806382d81c2ec38ff0d5a"
+          }
+        },
+        {
+          "id": "book-1",
+          "kind": "book",
+          "version": 8,
+          "title": "Book I: Genesis",
+          "fingerprint": "f0536fa531b7017f4b9126fe952531a510002f17ad414b8bbe4fb63663aa387a",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-book-1-v8.pdf",
+              "size": 79317094,
+              "sha256": "ce97917b0a23d8c2812bca9d3dec329fa4f2b33ce679870a3943bc1240b40c2a"
+            },
+            {
+              "name": "unsong-book-1-v8.cbz",
+              "size": 125550600,
+              "sha256": "6020acc238b9d6240b7644351d73e9e69d0e8781c83458964c21ca507963f423"
+            },
+            {
+              "name": "unsong-book-1-v8.epub",
+              "size": 114660722,
+              "sha256": "609715d2443122ddbb8f59a959e8e1c46f2f9258193066023cf0a5dd00519c1b"
+            }
+          ],
+          "contents": {
+            "ch001": 3,
+            "ch002": 0,
+            "ch003": 3,
+            "ch004": 0,
+            "ch005": 1,
+            "ch006": 5,
+            "ch007": 3,
+            "ch008": 2,
+            "ch009": 1,
+            "ch010": 1
+          }
+        }
+      ]
     }
   ]
 }
