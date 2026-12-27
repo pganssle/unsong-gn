@@ -6,6 +6,7 @@ import email.utils
 import json
 import os
 import pathlib
+import re
 import subprocess
 import xml.etree.ElementTree as ET
 import zipfile
@@ -16,6 +17,7 @@ import pytest
 import build_site
 import publish_release
 import release_manifest
+import web_reader
 
 NOW = datetime.datetime(2026, 12, 26, 12, tzinfo=datetime.UTC)
 
@@ -302,7 +304,7 @@ def test_site_lists_only_current_versions(repo: pathlib.Path, prepare: Prepare, 
     commit(repo)
     prepare()
     site = tmp_path / "site"
-    assert build_site.main(("--manifest", str(repo / "releases.json"), "--covers", str(repo / "site/covers"), "--output-dir", str(site))) == 0
+    assert build_site.main(("--manifest", str(repo / "releases.json"), "--covers", str(repo / "site/covers"), "--repository", str(repo), "--output-dir", str(site))) == 0
 
     index = (site / "index.html").read_text()
     assert "2026.12.26.2/unsong-ch001-v2.epub" in index
@@ -312,9 +314,9 @@ def test_site_lists_only_current_versions(repo: pathlib.Path, prepare: Prepare, 
 
     assert index.count("Issues 1–2 ·") == 1
     assert "Issue ·" not in index
-    assert 'src="covers/omnibus.jpg?v=2"' in index
+    assert 'src="covers/small/omnibus.jpg?v=2"' in index
     assert index.count("<img") == 1
-    with Image.open(site / "covers/omnibus.jpg") as cover:
+    with Image.open(site / "covers/small/omnibus.jpg") as cover:
         assert cover.size == (480, 720)
 
     guids = {}
@@ -342,6 +344,81 @@ def test_site_lists_only_current_versions(repo: pathlib.Path, prepare: Prepare, 
 )
 def test_describe_issues(ids: tuple[str, ...], expected: str) -> None:
     assert release_manifest.describe_issues(ids) == expected
+
+
+def test_web_reader_opens_each_book_with_its_cover(
+    repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path
+) -> None:
+    cover = repo / publish_release.COVER
+    cover.parent.mkdir(parents=True)
+    Image.new("RGB", (832, 1248), "navy").save(cover)
+    commit(repo)
+    prepare()
+    manifest = release_manifest.load(repo / "releases.json")
+    build_site.build_site(manifest, tmp_path, repo / "site/covers", repo)
+
+    assert 'class="read" href="read/book-1/cover.html"' in (tmp_path / "index.html").read_text()
+    names = ("book-1/cover", "ch001/cover", "ch002/1", "book-2/cover")
+    first, page, before, second = ((tmp_path / f"read/{name}.html").read_text() for name in names)
+    assert 'src="../../covers/book-1.jpg?v=1" width="832" height="1248"' in first
+    assert "<summary>Cover</summary>" in first
+    assert 'rel="next" href="../../read/ch001/cover.html">Next →' in first
+    assert 'rel="prev" href="../../read/book-1/cover.html">← Cover' in page
+    assert 'rel="next" href="../../read/book-2/cover.html">Next book →' in before
+    assert 'rel="prev" href="../../read/ch002/1.html">← Previous issue' in second
+
+
+def test_web_reader(repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path) -> None:
+    Image.new("RGB", (2048, 3072), "green").save(repo / "chapters/ch001/finished-pages/page-002.png")
+    commit(repo)
+    release = prepare()
+    assert release is not None
+    draw(repo, "ch001", "blue")
+    commit(repo)
+
+    def build() -> None:
+        build_site.build_site(release_manifest.load(repo / "releases.json"), tmp_path / "site", repository=repo)
+
+    build()
+    read = tmp_path / "site/read"
+    first, second, last = ((read / name).read_text() for name in ("ch001/1.html", "ch001/2.html", "ch003/1.html"))
+    title = (read / "ch001/cover.html").read_text()
+    assert 'rel="prev"' not in title
+    assert "<img" not in title
+    assert "<b>Issue 1</b> <i>&lt;ch001&gt; &amp; more</i>" in title
+    assert 'rel="next" href="../../read/ch001/1.html">Next →' in title
+    assert 'rel="prev" href="../../read/ch001/cover.html">← Previous' in first
+    assert 'rel="next" href="../../read/ch001/2.html">Next →' in first
+    assert "Page 2 of 2" in second
+    assert 'rel="next" href="../../read/ch002/cover.html">Next issue →' in second
+    assert 'rel="next"' not in last
+    assert '<main><a href="../../index.html">' in last
+    assert "&lt;ch001&gt; &amp; more" in first
+
+    pages = {page.path: page for page in web_reader.released_pages(release_manifest.load(repo / "releases.json"))}
+    with Image.open(tmp_path / "site" / pages["read/ch001/1.html"].image) as image:
+        red, _, blue = image.convert("RGB").getpixel((5, 5))
+        assert red > 200 and blue < 50, "an unreleased change is showing"
+    with Image.open(tmp_path / "site" / pages["read/ch001/2.html"].image) as image:
+        assert image.size == (1400, 2100)
+    for path in (tmp_path / "site").rglob("*.html"):
+        for link in re.findall(r'(?:href|src)="(?!https:)([^"?]+)', path.read_text()):
+            assert (path.parent / link).exists(), f"{path.name} links to {link}"
+
+    # A rebuild keeps images that are still used and removes the rest.
+    before = {path.name: path.stat().st_mtime_ns for path in (read / "images").iterdir()}
+    prepare()
+    build()
+    after = {path.name: path.stat().st_mtime_ns for path in (read / "images").iterdir()}
+    shared = before.keys() & after.keys()
+    assert len(shared) == 2
+    assert len(after) == 3
+    assert all(before[name] == after[name] for name in shared)
+
+
+def test_web_reader_reports_missing_pages(repo: pathlib.Path, tmp_path: pathlib.Path) -> None:
+    with pytest.raises(RuntimeError, match="Couldn't read released page"):
+        web_reader.write_image(repo, "0" * 40, tmp_path / "page.webp")
 
 
 def test_empty_site(tmp_path: pathlib.Path) -> None:

@@ -12,7 +12,7 @@ help:
 	@echo "  make publish-plan     Show which chapters and books the next GitHub release would contain"
 	@echo "  make publish-prepare NOTES='...'  Build that release and record it in releases.json"
 	@echo "  make publish          Upload the prepared release and refresh the index site"
-	@echo "  make site      Preview the index site and RSS feeds in output/site/"
+	@echo "  make site      Preview the index site, web reader and RSS feeds in output/site/"
 	@echo "  make test      Run the release and lettering editor tests"
 	@echo "  make letter    Regenerate programmatic lettering pages from clean-art/ + layouts/"
 	@echo "  make editor    Fix balloon tails by hand in the browser (PORT=8787)"

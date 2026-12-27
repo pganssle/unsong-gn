@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Build the GitHub Pages index and its two RSS feeds from ``releases.json``.
+"""Build the GitHub Pages site from ``releases.json``.
 
-Writes ``index.html``, ``chapters.xml`` and ``books.xml``. Each feed lists only
-the current version of each chapter or volume. The files themselves stay on
-GitHub Releases.
+Writes ``index.html``, the RSS feeds ``chapters.xml`` and ``books.xml``, and a
+web reader in ``read/``. Everything shows only the current version of each
+chapter or volume. The files to download stay on GitHub Releases.
 """
 
 from __future__ import annotations
@@ -19,10 +19,14 @@ import sys
 from typing import Final
 import xml.etree.ElementTree as ET
 
+from PIL import Image
+
 import release_manifest
+import web_reader
 
 REPO_ROOT: Final = pathlib.Path(__file__).resolve().parents[1]
 ATOM: Final = "http://www.w3.org/2005/Atom"
+INDEX_COVER_SIZE: Final = (480, 720)
 FORMAT_ORDER: Final = ("epub", "cbz", "pdf")
 MIME_TYPES: Final = {"epub": "application/epub+zip", "cbz": "application/vnd.comicbook+zip", "pdf": "application/pdf"}
 STYLE: Final = """
@@ -55,6 +59,9 @@ header .meta { color: inherit; }
 .files span { white-space: nowrap; padding: .25rem 0; }
 .files a { font-weight: 600; }
 header .files a { color: var(--gold); }
+.read { display: inline-block; margin-top: 1rem; padding: .5rem 1rem; background: var(--gold); color: var(--night);
+  font-weight: 600; text-decoration: none; }
+.read:hover { background: var(--pale); }
 main.wrap { padding-block: 1.25rem .5rem; }
 main li { margin-bottom: .6rem; }
 .line { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: baseline; }
@@ -129,6 +136,10 @@ def file_links(entry: Entry) -> str:
     )
 
 
+def reader_path(issue: release_manifest.Artifact) -> str:
+    return web_reader.ComicPage(issue, 0).path
+
+
 def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
     """Render RSS 2.0. A new version gets a new GUID, so readers show it as unread."""
     ET.register_namespace("atom", ATOM)
@@ -153,13 +164,15 @@ def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
         item = ET.SubElement(channel, "item")
         draft = ", draft" if artifact.draft else ""
         ET.SubElement(item, "title").text = f"{artifact.title} (v{artifact.version}{draft})"
-        ET.SubElement(item, "link").text = entry.release.url
+        read_url = release_manifest.SITE_URL + reader_path(artifact) if artifact.pages else ""
+        ET.SubElement(item, "link").text = read_url or entry.release.url
         ET.SubElement(item, "guid", isPermaLink="false").text = f"{release_manifest.REPOSITORY_URL}#{artifact.label}"
         ET.SubElement(item, "pubDate").text = email.utils.format_datetime(entry.release.date)
         contents = f"<p>{html.escape(entry.contents)}</p>" if entry.contents else ""
+        read_link = f'<p><a href="{html.escape(read_url)}">Read online</a></p>' if read_url else ""
         notes = html.escape(entry.release.notes.strip()).replace("\n", "<br>")
         ET.SubElement(item, "description").text = (
-            f"<p>{notes}</p>{contents}<p>{file_links(entry)}</p>"
+            f"<p>{notes}</p>{contents}{read_link}<p>{file_links(entry)}</p>"
         )
         # RSS allows one attachment per item. The description links to every format.
         preferred = entry.files[0]
@@ -189,8 +202,8 @@ def render_cover(entry: Entry, covers: Collection[str]) -> str:
     if f"{artifact.id}.jpg" not in covers:
         return ""
     return (
-        f'<img class="cover" src="covers/{artifact.id}.jpg?v={artifact.version}" '
-        f'width="480" height="720" alt="Cover of {html.escape(artifact.title)}">'
+        f'<img class="cover" src="covers/small/{artifact.id}.jpg?v={artifact.version}" '
+        f'width="{INDEX_COVER_SIZE[0]}" height="{INDEX_COVER_SIZE[1]}" alt="Cover of {html.escape(artifact.title)}">'
     )
 
 
@@ -203,26 +216,29 @@ def render_volume(entry: Entry) -> str:
 
 def render_issue(entry: Entry) -> str:
     number, _, title = entry.artifact.title.partition(": ")
+    heading = f"{html.escape(number)} <span>{html.escape(title)}</span>"
+    if entry.artifact.pages:
+        heading = f'<a href="{reader_path(entry.artifact)}">{heading}</a>'
     return (
-        f'<li id="{entry.artifact.id}"><h3>{html.escape(number)} <span>{html.escape(title)}</span></h3>'
+        f'<li id="{entry.artifact.id}"><h3>{heading}</h3>'
         f'<div class="line">{render_details(entry)}<p class="files">{file_links(entry)}</p></div></li>'
     )
 
 
 def render_index(manifest: release_manifest.Manifest, covers: Collection[str] = ()) -> str:
     def entries(kind: release_manifest.Kind) -> tuple[Entry, ...]:
-        # Book III onwards use IDs like b3-ch01, which come after ch001.
         return tuple(
-            sorted(
-                current_entries(manifest, {kind}),
-                key=lambda entry: (not entry.artifact.id.startswith("ch"), entry.artifact.id),
-            )
+            sorted(current_entries(manifest, {kind}), key=lambda entry: web_reader.issue_order(entry.artifact))
         )
 
     volumes = (*entries(release_manifest.Kind.OMNIBUS), *entries(release_manifest.Kind.BOOK))
-    cover = render_cover(volumes[0], covers) if volumes else ""
     volume_list = "\n".join(render_volume(entry) for entry in volumes)
     issues = "\n".join(render_issue(entry) for entry in entries(release_manifest.Kind.CHAPTER))
+    comic_pages = web_reader.released_pages(manifest, covers)
+    read = f'<a class="read" href="{comic_pages[0].path}">Read online</a>' if comic_pages else ""
+    cover = render_cover(volumes[0], covers) if volumes else ""
+    if cover and comic_pages:
+        cover = f'<a href="{comic_pages[0].path}">{cover}</a>'
     feed_tags = "\n".join(
         f'<link rel="alternate" type="application/rss+xml" title="{feed.title}" href="{feed.filename}">'
         for feed in FEEDS
@@ -242,6 +258,7 @@ def render_index(manifest: release_manifest.Manifest, covers: Collection[str] = 
 <div>
 <h1>Unsong</h1>
 <p>An unofficial, non-commercial graphic novel of <a href="https://unsongbook.com/">Scott Alexander's book</a></p>
+{read}
 <ul>
 {volume_list}
 </ul>
@@ -260,26 +277,35 @@ RSS: <a href="chapters.xml">issues</a>, <a href="books.xml">books</a>
 
 
 def build_site(
-    manifest: release_manifest.Manifest, output_dir: pathlib.Path, covers_dir: pathlib.Path | None = None
+    manifest: release_manifest.Manifest,
+    output_dir: pathlib.Path,
+    covers_dir: pathlib.Path | None = None,
+    repository: pathlib.Path = REPO_ROOT,
 ) -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
     covers = tuple(sorted(covers_dir.glob("*.jpg"))) if covers_dir is not None else ()
     for path in covers:
-        (output_dir / "covers").mkdir(exist_ok=True)
+        (output_dir / "covers/small").mkdir(parents=True, exist_ok=True)
         shutil.copyfile(path, output_dir / "covers" / path.name)
-    index = render_index(manifest, frozenset(path.name for path in covers))
+        with Image.open(path) as image:
+            small = image.resize(INDEX_COVER_SIZE, Image.Resampling.LANCZOS)
+        small.save(output_dir / "covers/small" / path.name, "JPEG", quality=82, optimize=True)
+    cover_names = frozenset(path.name for path in covers)
+    index = render_index(manifest, cover_names)
     (output_dir / "index.html").write_text(index, encoding="utf-8")
     for feed in FEEDS:
         (output_dir / feed.filename).write_bytes(render_feed(feed, manifest))
+    web_reader.build_reader(manifest, repository, output_dir, cover_names)
 
 
 def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--manifest", type=pathlib.Path, default=REPO_ROOT / "releases.json")
     parser.add_argument("--covers", type=pathlib.Path, default=REPO_ROOT / "site/covers")
+    parser.add_argument("--repository", type=pathlib.Path, default=REPO_ROOT, help="where to read released pages from")
     parser.add_argument("--output-dir", type=pathlib.Path, default=REPO_ROOT / "output/site")
     args = parser.parse_args(argv)
-    build_site(release_manifest.load(args.manifest), args.output_dir, args.covers)
+    build_site(release_manifest.load(args.manifest), args.output_dir, args.covers, args.repository)
     return 0
 
 

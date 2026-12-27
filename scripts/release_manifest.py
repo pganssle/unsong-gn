@@ -4,8 +4,7 @@ Each release is one update: the chapters that changed, plus every book volume
 that contains them. Files are versioned separately, so one release can hold
 version 2 of chapter 1 alongside version 7 of Book I.
 
-This module only uses the standard library, so the index site can be built
-without installing anything.
+This module only uses the standard library.
 """
 
 from __future__ import annotations
