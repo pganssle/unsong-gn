@@ -90,13 +90,31 @@
   {
    "voice": "caption",
    "at": [
+    110,
+    86
+   ],
+   "from": [
+    1,
+    "captions",
+    0
+   ],
+   "breaks": [
+    7,
+    8,
+    8,
+    5
+   ]
+  },
+  {
+   "voice": "caption",
+   "at": [
     1010,
     895
    ],
    "from": [
     1,
     "captions",
-    0
+    1
    ],
    "breaks": [
     9,

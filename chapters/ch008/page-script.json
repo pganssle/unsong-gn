@@ -169,9 +169,9 @@
               "fidelity": "verbatim"
             },
             {
-              "text": "One day back in the ’50s, he was having lunch with my great-uncle.",
-              "purpose": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
-              "fidelity": "adapted"
+              "text": "One day back in the 50s, Fermi was having lunch with my great-uncle out in Los Alamos, and the topic of conversation turned to where all the aliens were.",
+              "purpose": "Fermi paradox setup",
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
@@ -188,7 +188,13 @@
               "fidelity": "adapted"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "Fermi crunched various numbers and found that the Earth should have been visited by just about a zillion extraterrestrial civilizations, instead of the zero that humans actually observed.",
+              "purpose": "Fermi paradox conclusion",
+              "fidelity": "verbatim"
+            }
+          ],
           "sfx": []
         },
         {
@@ -253,7 +259,7 @@
         {
           "panel": 1,
           "story_function": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
-          "visual_brief": "The moment of the crash, seen from behind the sky. The archangel Uriel, colossal, fills the right half, golden hair lifting, both hands reaching out too late, face stricken like someone watching a vase fall. At the left the tiny Apollo capsule has punched through the crystal sphere, and a fine web of golden cracks races out from it. Between them huge golden wheels lurch off their axles and shed glowing teeth.",
+          "visual_brief": "The moment of the crash, seen from behind the sky. The archangel Uriel, colossal, fills the right half, white hair lifting, both hands reaching out too late, face stricken like someone watching a vase fall. At the left the tiny Apollo capsule has punched through the crystal sphere, and a fine web of golden cracks races out from it. Between them huge golden wheels lurch off their axles and shed glowing teeth.",
           "dialogue": [],
           "captions": [
             {
@@ -262,9 +268,9 @@
               "fidelity": "verbatim"
             },
             {
-              "text": "We crashed into the crystal sphere surrounding the world, and broke the machine that bound reality by mathematical laws.",
+              "text": "We crashed into the crystal sphere surrounding the world, and broke a huge celestial machine belonging to the archangel Uriel that bound reality by mathematical laws.",
               "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
-              "fidelity": "adapted"
+              "fidelity": "verbatim"
             },
             {
               "text": "It had also been preventing the Devil from existing.",
@@ -298,6 +304,11 @@
               "text": "Now we were back to the headless chicken thing.",
               "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
               "fidelity": "verbatim"
+            },
+            {
+              "text": "Reality was still mostly law-bound, because Uriel was burning through his reserves of mystical energy to keep the celestial machinery working.",
+              "purpose": "Why science still mostly works",
+              "fidelity": "verbatim"
             }
           ],
           "sfx": [
@@ -315,9 +326,9 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Once we had looked up at the stars and thought, “Yeah, we’ll go there someday.” That dream was dead.",
+              "text": "Once we had looked up at the stars and thought, “Yeah, we’ll go there someday.” That dream was dead—not just because there were no stars, but because the idea that Science could do anything, that it was this genie humankind could command and turn to our most fantastic whims, was gone.",
               "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
-              "fidelity": "adapted"
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
@@ -487,7 +498,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The rabbis wanted people to pray in Hebrew. So they might have kind of told everyone that the angels don’t understand Aramaic.",
+              "text": "The rabbis wanted people to pray in Hebrew, so they might have kind of told everyone that the angels don’t understand Aramaic. Have I mentioned that the Talmud is kind of crazy?",
               "purpose": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
               "fidelity": "adapted"
             }
@@ -522,9 +533,9 @@
           ],
           "captions": [
             {
-              "text": "Everyone thought it was a joke. Then the sky shattered and we met the angels.",
+              "text": "Everyone thought it was a joke, until the sky shattered and we met the angels. Why did the rabbis’ weird ad hoc decision so perfectly correspond to reality? I don’t know. Nothing is ever a coincidence.",
               "purpose": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
-              "fidelity": "adapted"
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
@@ -903,6 +914,11 @@
           "dialogue": [],
           "captions": [
             {
+              "text": "The Vital Name was fifty-eight letters long. How did I remember a fifty-eight letter Name? The answer was that I was a mnemonist, and a really good one.",
+              "purpose": "Establish Aaron as a mnemonist",
+              "fidelity": "verbatim"
+            },
+            {
               "text": "Consider: A Roman legionnaire is sitting with a lantern. Suddenly Kim Jong-un soars overhead on a giant flying lantern.",
               "purpose": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
               "fidelity": "adapted"
@@ -981,9 +997,9 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Every letter has a person, an action, and an object. ROS-AILE becomes a Roman sitting with a lantern. The weirder the story, the better it sticks.",
+              "text": "Break it into three-letter blocks: each block represents a person performing an action on an object. ROS-AILE becomes a Roman sitting with a lantern. Keep doing this, and you have a really weird story, which is exactly the sort of story you are most likely to remember.",
               "purpose": "The system behind the story. Ana tries her copy, and it's dead too.",
-              "fidelity": "adapted"
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []

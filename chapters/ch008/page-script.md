@@ -44,7 +44,7 @@
 
 *Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.*
 
-**Panel 1.** The moment of the crash, seen from behind the sky. The archangel Uriel, colossal, fills the right half, golden hair lifting, both hands reaching out too late, face stricken like someone watching a vase fall. At the left the tiny Apollo capsule has punched through the crystal sphere, and a fine web of golden cracks races out from it. Between them huge golden wheels lurch off their axles and shed glowing teeth.
+**Panel 1.** The moment of the crash, seen from behind the sky. The archangel Uriel, colossal, fills the right half, white hair lifting, both hands reaching out too late, face stricken like someone watching a vase fall. At the left the tiny Apollo capsule has punched through the crystal sphere, and a fine web of golden cracks races out from it. Between them huge golden wheels lurch off their axles and shed glowing teeth.
 
 - CAPTION: But humans can’t leave well enough alone.
 - CAPTION: We crashed into the crystal sphere surrounding the world, and broke the machine that bound reality by mathematical laws. *(adapted)*
