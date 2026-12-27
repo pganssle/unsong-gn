@@ -41,6 +41,12 @@
   #checkpoints li { display: flex; gap: 6px; margin-bottom: 5px; }
   #checkpoints button:first-child { flex: 1; display: flex; justify-content: space-between; gap: 8px; text-align: left; }
   #checkpoints .now { border-color: #4cc38a; }
+  textarea, input[type=number] { font: inherit; color: inherit; background: #15171a; border: 1px solid #4b515b; border-radius: 5px; padding: 5px 8px; }
+  textarea { width: 100%; resize: vertical; white-space: pre; overflow-x: auto; }
+  input[type=number] { width: 5.5em; }
+  .warning { color: #ffb84d; overflow-wrap: anywhere; }
+  .fields { display: grid; grid-template-columns: auto 1fr auto; gap: 6px 10px; align-items: center; margin: 8px 0; }
+  .fields input[type=range] { width: 100%; min-width: 0; }
   dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; margin: 0; color: var(--dim); }
   dd { margin: 0; }
   dialog { color: inherit; background: var(--bar); border: 1px solid #5a616c; border-radius: 8px; padding: 20px; }
@@ -63,6 +69,18 @@
     <span id="state" role="status"></span>
   </div>
   <div>
+    <select id="kind" aria-label="Kind of bubble">
+      <option value="speech">Speech</option>
+      <option value="caption">Caption</option>
+      <option value="voiceover">Voiceover</option>
+      <option value="uriel">Uriel</option>
+      <option value="cream">Telepathy (cream, Aaron)</option>
+      <option value="blue">Telepathy (blue, Ana)</option>
+      <option value="sfx">Sound effect</option>
+    </select>
+    <button id="add" title="N">Add bubble</button>
+  </div>
+  <div>
     <button id="out" title="-" aria-label="Zoom out">−</button>
     <button id="fit" title="0">Fit</button>
     <button id="in" title="+" aria-label="Zoom in">+</button>
@@ -72,12 +90,32 @@
 <div id="banner" role="alert" hidden><span></span><button id="reload">Load the file from disk</button><button id="dismiss">Close</button></div>
 <svg id="stage"></svg>
 <aside>
-  <section id="tail">
+  <section>
     <h2 id="name"></h2>
     <p id="hint" class="dim"></p>
+    <div id="wording">
+      <p id="problem" class="warning"></p>
+      <button id="rebreak">Fix the line breaks</button>
+      <textarea id="words" rows="4" spellcheck="true" aria-label="Words, one row for each line in the bubble"></textarea>
+      <p id="mistake" class="warning" role="status"></p>
+      <p id="departure" class="dim"></p>
+      <div class="row"><button id="emphasise" title="Ctrl+B">Emphasis</button><button id="remove" title="Delete">Delete bubble</button></div>
+      <div class="fields">
+        <label for="size">Size</label><input id="size" type="number" min="6" max="400" step="1"><button id="autosize">Default</button>
+        <label for="lead">Line height</label><input id="lead" type="number" min="6" max="400" step="1"><button id="autolead">Default</button>
+        <label for="tracking">Letter spacing (%)</label><input id="tracking" type="number" min="-20" max="100" step="1"><button id="autotracking">Default</button>
+      </div>
+      <div id="sizing">
+        <p><span class="key" style="border-color: #fff"></span>Bubble: <span id="extent"></span>. Drag a corner to resize it.</p>
+        <button id="autobubble">Fit bubble to words</button>
+      </div>
+    </div>
+  </section>
+  <section id="tail">
+    <h2>Tail</h2>
+    <button id="addtail">Add tail</button>
     <div id="controls">
       <p id="length"></p>
-      <p>Drag the bubble itself to move it.</p>
       <p><span class="key" style="border-color: var(--tip); border-radius: 50%"></span>Tip: drag it to the speaker</p>
       <div id="shaping">
         <p><span class="key" style="border-color: var(--base)"></span>Base: drag it around the edge</p>
@@ -88,6 +126,7 @@
         <div class="row"><button id="straight" class="main" title="S">Straight tail</button><button id="autobend">Default bend</button></div>
         <div class="row"><button id="autobase">Automatic base</button><button id="autowidth">Default width</button></div>
       </div>
+      <button id="removetail">Remove tail</button>
     </div>
   </section>
   <section>
@@ -112,10 +151,14 @@
       <dt>Drag bubble</dt><dd>move it (its tip stays put)</dd>
       <dt>Drag page</dt><dd>move around (or use the middle button anywhere)</dd>
       <dt>Arrows</dt><dd>nudge the last bubble or handle (Shift: ×10)</dd>
+      <dt>Drag corner</dt><dd>resize the bubble</dd>
+      <dt>N</dt><dd>add a bubble</dd>
+      <dt>Delete</dt><dd>delete the bubble</dd>
+      <dt>Ctrl+B</dt><dd>emphasise the word or selection</dd>
       <dt>S</dt><dd>straight tail</dd>
       <dt>C</dt><dd>add checkpoint</dd>
       <dt>Alt</dt><dd>hold while bending, to stop it snapping straight</dd>
-      <dt>Esc</dt><dd>cancel a drag</dd>
+      <dt>Esc</dt><dd>cancel a drag, or leave a text box</dd>
       <dt>Page Up/Down</dt><dd>change page</dd>
     </dl>
   </section>
@@ -130,9 +173,10 @@
 // The shapes that letter_page.py draws. Every function here has the name of the Python one it copies, in camel
 // case, and tests/test_lettering_editor.py checks that the two agree. Nothing here may touch the page.
 //
-// An item is {at, radii, box, tail, tail_from, tail_width, bend}. radii and box are measured by the server.
+// An item is {at, radii, box, tail, tail_from, tail_width, bend}. radii and box are measured by the server, and
+// resized() changes them for an item with a "bubble".
 const Geometry = (() => {
-  const TAIL_DEPTH = 14, ROUND = 2.7, SPEECH_BEND = 0.18;
+  const LEAST_ROOM = 10, TAIL_DEPTH = 14, ROUND = 2.7, SPEECH_BEND = 0.18;
   const add = (p, q, scale = 1) => [p[0] + q[0] * scale, p[1] + q[1] * scale];
   const minus = (p, q) => add(p, q, -1);
   const dot = (p, q) => p[0] * q[0] + p[1] * q[1];
@@ -265,7 +309,129 @@ const Geometry = (() => {
   /** How long problems() says the tail is. */
   const tailLength = ({tail, box: [x0, y0, x1, y1]}) => length(minus(tail, [clamp(tail[0], x0, x1), clamp(tail[1], y0, y1)]));
 
-  return {add, minus, dot, length, clamp, rimPoint, balloonOutline, tailFrame, balloonTail, tailMiddle, insetBox, plaqueTail, bendOf, thoughtDots, tailLength};
+  /** What the server measured for an item without a "bubble", changed to have one. */
+  const resized = (info, at, bubble) => {
+    if (!bubble || info.shape === "none") return info;
+    const [x0, y0, x1, y1] = info.box, [w, h] = bubble;
+    if (info.shape === "box") {
+      const [dx, dy] = [(w - x1 + x0) / 2, (h - y1 + y0) / 2];  // the words stay in the middle
+      return {...info, box: [x0, y0, x0 + w, y0 + h], words: info.words.map(p => ({...p, x: p.x + dx, y: p.y + dy}))};
+    }
+    if (info.shape === "picture") {
+      const scale = w / (x1 - x0);
+      return {...info, box: info.box.map((v, i) => at[i % 2] + (v - at[i % 2]) * scale)};
+    }
+    return {...info, radii: info.radii && [w / 2, h / 2], box: [at[0] - w / 2, at[1] - h / 2, at[0] + w / 2, at[1] + h / 2]};
+  };
+
+  const wordsFit = (info, bubble) => {
+    if (bubble.some((length, i) => length < info.least[i])) return false;
+    const [a, b] = bubble.map(length => length / 2 - LEAST_ROOM);
+    return info.corners.every(([x, y]) => (x / a) ** ROUND + (y / b) ** ROUND <= 1);
+  };
+
+  return {resized, wordsFit, add, minus, dot, length, clamp, rimPoint, balloonOutline, tailFrame, balloonTail, tailMiddle, insetBox, plaqueTail, bendOf, thoughtDots, tailLength};
+})();
+</script>
+
+<script id="wording-rules">
+"use strict";
+// How the words of an item are written in its fields. Nothing here may touch the page.
+//
+// An item's words are either "lines", or a line of the script given by "from", "breaks", "shout" and "stress".
+// Changes that keep the script's words keep the link to it. letter_page.py explains the fields.
+const Wording = (() => {
+  const EMPHATIC = {speech: "*", voiceover: "*", caption: "_", telepathy: "_"};  // the usual mark for each voice
+  const CAPITALS = ["speech", "voiceover", "sfx"];
+  const isMark = c => c === "*" || c === "_";
+
+  /** Reduce text to what has to match the script, as plain() and joined() do. */
+  const plain = text => text.replace(/([\p{L}\p{N}_]-) (?=[\p{L}\p{N}_])/gu, "$1").replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/…/g, "...").replace(/[–—]/g, "-").replaceAll("--", "-").replace(/[*_]/g, "")
+    .replaceAll(" / ", " ").replace(/\s*\.\.\.\s*/g, "...").replace(/\s+/g, " ").trim().toUpperCase().replace(/\.$/, "");
+
+  /** Each character of some text without its marks, and whether it is emphasised. Emphasis ends with its line. */
+  const read = text => {
+    const characters = [];
+    let on = false;
+    for (const c of text) {
+      if (c === "\n") on = false;
+      if (isMark(c)) on = !on; else characters.push({c, on});
+    }
+    return characters;
+  };
+
+  /** Put the marks back, tight around the words. */
+  const write = (characters, mark) => {
+    let text = "", on = false, spaces = "";
+    for (const {c, on: wanted} of characters) {
+      if (/\s/.test(c)) {
+        if (c === "\n" && on) { text += mark; on = false; }
+        spaces += c;
+        if (!on) { text += spaces; spaces = ""; }
+        continue;
+      }
+      if (on && !wanted) { text += mark; on = false; }
+      text += spaces;
+      spaces = "";
+      if (wanted && !on) { text += mark; on = true; }
+      text += c;
+    }
+    return text + (on ? mark : "") + spaces;
+  };
+
+  /** Emphasise the selected words, or stop if they all are. Without a selection, take the word at the cursor. */
+  const emphasise = (text, start, end, voice) => {
+    const mark = EMPHATIC[voice], characters = read(text);
+    let [from, to] = [start, end].map(place => [...text.slice(0, place)].filter(c => !isMark(c)).length);
+    const inWord = i => characters[i] && !/\s/.test(characters[i].c);
+    if (from === to) {
+      while (inWord(from - 1)) from--;
+      while (inWord(to)) to++;
+    }
+    const chosen = characters.slice(from, to).filter(({c}) => !/\s/.test(c));
+    if (!chosen.length) return {text, start, end};
+    const on = !chosen.every(c => c.on);
+    const changed = characters.map((c, i) => i >= from && i < to ? {...c, on} : c);
+    // The selection still covers the same words, with the marks around them.
+    const written = write(changed, mark), places = [];
+    let seen = 0;
+    for (let i = 0; i <= written.length; i++) if (i === written.length || !isMark(written[i])) places[seen++] = i;
+    return {text: written, start: places[from], end: places[to - 1] + 1};
+  };
+
+  /**
+   * The fields to change so that an item says this, or a mistake to tell the user about.
+   * "info" is what the server said about the item, and "script" is every line of the page's script, or null.
+   */
+  const fields = (raw, info, text, script) => {
+    const lines = text.split("\n").map(line => line.trim().replace(/\s+/g, " ")).filter(Boolean);
+    if (!lines.length) return {mistake: "A bubble needs at least one word."};
+    const marked = raw.voice in EMPHATIC;
+    const odd = marked && lines.find(line => [...line].filter(isMark).length % 2);
+    if (odd) return {mistake: `A star or underscore has no partner in “${odd}”.`};
+    if (lines.some(line => !line.replace(/[*_\s]/g, ""))) return {mistake: "A line has no words."};
+    const none = Object.fromEntries(["lines", "from", "breaks", "split", "shout", "stress", "stands_for"].map(field => [field, undefined]));
+
+    if (raw.from && info.scriptWords.length && !raw.split) {
+      const capitals = CAPITALS.includes(raw.voice) ? word => word.toUpperCase() : word => word;
+      const words = [[]];
+      for (const {c, on} of read(marked ? lines.join("\n") : "")) {
+        if (/\s/.test(c)) words.push([]); else words.at(-1).push({c, on});
+      }
+      const said = marked ? words.map(word => capitals(word.map(({c}) => c).join(""))) : lines.join(" ").split(" ").map(capitals);
+      const whole = !marked || words.every(word => word.every(({on}) => on === word[0].on));
+      if (whole && JSON.stringify(said) === JSON.stringify(info.scriptWords)) {
+        const stress = marked ? words.flatMap((word, i) => word[0].on ? [i] : []) : [];
+        const all = stress.length === words.length;
+        return {fields: {...none, from: raw.from, breaks: lines.map(line => line.split(" ").length), shout: all || undefined, stress: stress.length && !all ? stress : undefined}};
+      }
+    }
+    const said = plain(lines.join(" ")), before = raw.stands_for ?? (raw.from ? info.scriptWords.join(" ").replace(/\u2060 ?/g, "") : (raw.lines ?? []).join(" "));
+    const changed = script && said !== plain(before) && !script.some(line => plain(line) === said);
+    return {fields: {...none, lines, stands_for: changed ? before.replace(/[*_]/g, "") : undefined}};
+  };
+
+  return {EMPHATIC, plain, emphasise, fields};
 })();
 </script>
 
@@ -277,11 +443,13 @@ const G = Geometry;
 // ---- State ----
 //
 // A snapshot is an array of the layout's raw items. Snapshots are never changed in place: an edit makes a new
-// one that shares the items it didn't touch. Undo moves back through them.
+// one that shares the items it didn't touch. Undo moves back through them. An item keeps its place in the array for
+// as long as the page is open, so a deleted item leaves a null and a new one goes at the end.
 //
-// To make another field editable, add it to EDITABLE here and in editor.py. Then change it with edit().
+// To make another field editable, add it to FIELDS here and to EDITABLE in editor.py. Then change it with edit().
 
-const EDITABLE = ["at", "tail", "tail_from", "tail_width", "bend"];
+const FIELDS = ["voice", "at", "lines", "from", "breaks", "split", "shout", "stress", "stands_for", "size", "lead", "tracking", "bubble",
+  "tail", "tail_from", "tail_width", "bend", "room", "cover", "frame", "angle", "colour", "swell", "join"];
 const SNAP = 0.1;  // bends smaller than this become straight, unless the user holds Alt
 const MERGE_TIME = 800;  // nudges closer together than this, in ms, are undone together
 
@@ -294,6 +462,8 @@ const state = {
   checkpoints: [],    // for this page, with the original first
   draft: null,        // the snapshot during a drag
   selected: null, handle: "tip",
+  measurements: new Map(), shown: [], asked: new Set(),  // see "Measurements"
+  typed: null,        // {index, raw, text, mistake}: what is in the text box, while it differs from the item
   preview: null,      // {snapshot, picture, messages}
   blend: 0,
   view: {x: 0, y: 0, scale: 1},
@@ -303,14 +473,24 @@ const state = {
 const current = () => state.draft ?? state.history[state.place];
 const same = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
 
-const changesIn = snapshot => !state.doc ? [] : snapshot.flatMap((item, i) => item === state.saved[i] ? [] : EDITABLE
-  .filter(field => !same(item[field], state.saved[i][field]))
-  .map(field => ({item: i, field, value: item[field] ?? null})));
+/** The changes that turn the saved file into a snapshot, in the order that editor.py needs. */
+function changesIn(snapshot) {
+  if (!state.doc) return [];
+  const {saved} = state, places = [...Array(Math.max(snapshot.length, saved.length)).keys()];
+  const before = (items, place) => items.slice(0, place).filter(Boolean).length;  // its number in a file with these items
+  return [
+    ...places.filter(i => snapshot[i] && saved[i] && snapshot[i] !== saved[i]).flatMap(i => FIELDS
+      .filter(field => !same(snapshot[i][field], saved[i][field]))
+      .map(field => ({item: before(saved, i), field, value: snapshot[i][field] ?? null}))),
+    ...places.filter(i => !snapshot[i] && saved[i]).reverse().map(i => ({remove: before(saved, i)})),
+    ...places.filter(i => snapshot[i] && !saved[i]).map(i => ({insert: before(snapshot, i), value: snapshot[i]})),
+  ];
+}
 const unsaved = () => changesIn(current()).length > 0;
 
 /** A copy of the current snapshot with some fields of one item changed. A value of undefined removes a field. */
-const withFields = (index, fields) => current().map((item, i) => i === index
-  ? Object.fromEntries(Object.entries({...item, ...fields}).filter(([, value]) => value !== undefined)) : item);
+const withFields = (index, fields) => current().map((item, i) => i === index ? changed(item, fields) : item);
+const changed = (item, fields) => Object.fromEntries(Object.entries({...item, ...fields}).filter(([, value]) => value !== undefined));
 
 /** Add a snapshot to the history. Quick edits with the same tag become one step. */
 function commit(snapshot, tag = null) {
@@ -333,22 +513,28 @@ function travel(steps) {
   const place = state.place + steps;
   if (!state.doc || state.draft || place < 0 || place >= state.history.length) return;
   state.place = place;
+  state.typed = null;
   state.lastEdit = {tag: null, time: 0};
   draw();
 }
 
 // ---- Checkpoints ----
 //
-// A checkpoint keeps the editable fields of every item. The first one is the page as it was before any edits here.
-// They are kept in this browser, so they outlast saving and closing the editor. If another program changes the
-// file, its version becomes the new original, and the old original is kept as an ordinary checkpoint.
+// A checkpoint keeps every item. The first one is the page as it was before any edits here. They are kept in this
+// browser, so they outlast saving and closing the editor. If another program changes the file, its version becomes
+// the new original, and the old original is kept as an ordinary checkpoint.
 
 const storeName = name => `lettering checkpoints: ${name}`;
-const editableOf = raw => EDITABLE.map(field => raw[field] ?? null);
-const restOf = raw => JSON.stringify(Object.entries(raw).filter(([key]) => !EDITABLE.includes(key)));
-const checkpointOf = (name, snapshot) => ({name, time: Date.now(), items: snapshot.map(raw => ({rest: restOf(raw), fields: editableOf(raw)}))});
-const agrees = (checkpoint, snapshot) => same(checkpoint.items, checkpointOf("", snapshot).items);
+const ordered = raw => Object.fromEntries(Object.entries(raw).sort(([a], [b]) => a < b ? -1 : 1));
+const sameItems = (a, b) => same(a.filter(Boolean).map(ordered), b.filter(Boolean).map(ordered));
+const checkpointOf = (name, snapshot) => ({name, time: Date.now(), items: snapshot.filter(Boolean)});
 const clock = time => new Date(time).toLocaleString([], {month: "short", day: "numeric", hour: "2-digit", minute: "2-digit"});
+
+/** Earlier versions of the editor kept five fields apart from the rest. */
+const upgraded = checkpoint => ({...checkpoint, items: checkpoint.items.map(item => !item.rest ? item : {
+  ...Object.fromEntries(JSON.parse(item.rest)),
+  ...Object.fromEntries(["at", "tail", "tail_from", "tail_width", "bend"].map((field, i) => [field, item.fields[i]]).filter(([, value]) => value !== null)),
+})});
 
 function keepCheckpoints() {
   try {
@@ -360,7 +546,10 @@ function keepCheckpoints() {
 
 function loadCheckpoints() {
   let kept = null;
-  try { kept = JSON.parse(localStorage.getItem(storeName(state.name))); } catch { /* start again */ }
+  try {
+    kept = JSON.parse(localStorage.getItem(storeName(state.name)));
+    if (kept) kept.checkpoints = kept.checkpoints.map(upgraded);
+  } catch { kept = null; }
   const original = checkpointOf("Original", state.doc.raw);
   if (!Array.isArray(kept?.checkpoints) || !kept.checkpoints.length) {
     state.checkpoints = [original];
@@ -368,7 +557,7 @@ function loadCheckpoints() {
     state.checkpoints = kept.checkpoints;
   } else {
     const [old, ...others] = kept.checkpoints;
-    const replaced = same(old.items, original.items) ? [] : [{...old, name: "Older original"}];
+    const replaced = sameItems(old.items, original.items) ? [] : [{...old, name: "Older original"}];
     state.checkpoints = [original, ...replaced, ...others];
   }
   keepCheckpoints();
@@ -383,25 +572,23 @@ function addCheckpoint() {
 }
 
 /** Go back to a checkpoint. This is an ordinary edit, so it can be undone. */
-function restore(checkpoint) {
+async function restore(checkpoint) {
   if (!state.doc || state.draft) return;
-  let skipped = Math.max(0, checkpoint.items.length - current().length);
-  const snapshot = current().map((raw, i) => {
-    const kept = checkpoint.items[i];
-    if (kept?.rest !== restOf(raw)) { skipped++; return raw; }
-    if (same(kept.fields, editableOf(raw))) return raw;
-    const fields = Object.fromEntries(EDITABLE.map((field, k) => [field, kept.fields[k] ?? undefined]));
-    return Object.fromEntries(Object.entries({...raw, ...fields}).filter(([, value]) => value !== undefined));
+  // Items that are still the same keep their places. The others fill the places that are left, in order.
+  const left = [...checkpoint.items], snapshot = current().map(raw => {
+    const match = raw ? left.findIndex(item => same(ordered(item), ordered(raw))) : -1;
+    return match < 0 ? null : (left.splice(match, 1), raw);
   });
-  commit(snapshot);
-  if (skipped) complain(`${skipped} item${skipped > 1 ? "s have" : " has"} been rewritten, added or removed since this checkpoint, and couldn't be restored.`);
+  const inOrder = sameItems(checkpoint.items, [...snapshot.filter(Boolean), ...left]);
+  const result = inOrder ? [...snapshot, ...left] : current().map((_, i) => checkpoint.items[i] ?? null).concat(checkpoint.items.slice(current().length));
+  await commitMeasured(result);
 }
 
 function drawCheckpoints() {
   $("checkpoint").disabled = !state.doc;
   $("checkpoints").replaceChildren(...(state.doc ? state.checkpoints : []).map((checkpoint, i) => {
     const row = document.createElement("li"), back = document.createElement("button"), time = document.createElement("span");
-    const now = agrees(checkpoint, current());
+    const now = sameItems(checkpoint.items, current());
     time.className = "dim";
     time.textContent = now ? "✓ now" : clock(checkpoint.time);
     back.append(checkpoint.name, time);
@@ -421,31 +608,102 @@ function drawCheckpoints() {
   }));
 }
 
+// ---- Measurements ----
+//
+// The server measures the words of an item. A measurement holds for any item that differs only in the fields below,
+// because the browser can work out what those do.
+
+const UNMEASURED = ["at", "tail", "tail_from", "tail_width", "bend", "bubble", "stands_for", "join"];
+const measurementKey = raw => JSON.stringify(Object.entries(ordered(raw)).filter(([field]) => !UNMEASURED.includes(field) || (field === "at" && raw.cover)));
+
+/** What the server said about an item. Until it has answered, this is what it said about the item before the change. */
+function measurement(index, raw = current()[index]) {
+  const found = state.measurements.get(measurementKey(raw));
+  if (found) state.shown[index] = found;
+  return found ?? state.shown[index];
+}
+
+function keepMeasurements(raws, infos) {
+  raws.forEach((raw, i) => state.measurements.set(measurementKey(raw), {at: raw.at, info: infos[i]}));
+  for (const font of new Set(infos.flatMap(info => info.words.map(w => w.font)))) {
+    if (![...document.fonts].some(face => face.family.replaceAll('"', "") === font)) document.fonts.add(new FontFace(font, `url(/font/${font})`));
+  }
+}
+
+/** Ask about the items that haven't been measured. */
+async function measure(snapshot) {
+  const wanted = snapshot.filter(raw => raw && !state.measurements.has(measurementKey(raw)) && !state.asked.has(measurementKey(raw)));
+  if (!wanted.length) return;
+  const {asked, loading} = state;
+  wanted.forEach(raw => asked.add(measurementKey(raw)));
+  try {
+    const infos = await ask(address("measure"), {items: wanted});
+    if (loading === state.loading) keepMeasurements(wanted, infos);
+  } finally {
+    wanted.forEach(raw => asked.delete(measurementKey(raw)));
+  }
+}
+
+let unmeasurable = null;  // a snapshot that the server refused, so as not to ask about it again
+async function measureCurrent() {
+  const snapshot = current();
+  if (snapshot === unmeasurable || !snapshot.some(raw => raw && !state.measurements.has(measurementKey(raw)) && !state.asked.has(measurementKey(raw)))) return;
+  try {
+    await measure(snapshot);
+    if (state.doc) draw();
+  } catch (error) {
+    unmeasurable = snapshot;
+    await explain(error);
+  }
+}
+
+/** Make an edit that adds items, which can't be drawn until they are measured. */
+async function commitMeasured(snapshot) {
+  const {loading} = state, before = current();
+  try {
+    await measure(snapshot);
+  } catch (error) {
+    await explain(error);
+    return false;
+  }
+  if (loading !== state.loading || before !== current()) return false;
+  state.typed = null;
+  commit(snapshot);
+  return true;
+}
+
 // ---- Items and their tails ----
 
-/** What the server measured for an item, moved along with it. */
+/** What the server measured for an item, moved and resized along with it. */
 function measured(index, raw = current()[index]) {
-  const info = state.doc.items[index], [dx, dy] = G.minus(raw.at, state.doc.raw[index].at);
-  if (!dx && !dy) return info;
-  return {...info, box: info.box.map((v, i) => v + (i % 2 ? dy : dx)), words: info.words.map(w => ({...w, x: w.x + dx, y: w.y + dy}))};
+  const {at, info} = measurement(index, raw), [dx, dy] = G.minus(raw.at, at);
+  const moved = !dx && !dy ? info : {...info, box: info.box.map((v, i) => v + (i % 2 ? dy : dx)), words: info.words.map(w => ({...w, x: w.x + dx, y: w.y + dy}))};
+  return G.resized(moved, raw.at, raw.voice === "sfx" ? null : raw.bubble);
 }
 
 /** Everything Geometry needs to know about an item. */
-const geometry = (index, raw = current()[index]) => ({...raw, radii: state.doc.items[index].radii, box: measured(index, raw).box});
+const geometry = (index, raw = current()[index]) => {
+  const {radii, box, shape} = measured(index, raw);
+  return {...raw, radii, box, shape, info: measurement(index, raw).info};
+};
 
 /** What sort of tail an item draws, or null. letter_page.py ignores "tail" on every other kind of item. */
-function tailKind(index) {
-  const {shape} = state.doc.items[index], raw = current()[index];
-  if (!raw.tail) return null;
-  return {balloon: "balloon", plaque: "plaque", picture: raw.frame ? "dots" : null}[shape] ?? null;
+const tailKind = index => current()[index].tail ? possibleTail(index) : null;
+function possibleTail(index) {
+  const {shape} = measurement(index).info;
+  return {balloon: "balloon", plaque: "plaque", picture: current()[index].frame ? "dots" : null}[shape] ?? null;
 }
+
+/** Whether an item's bubble can have a size of its own. */
+const resizable = index => { const raw = current()[index]; return !raw.cover && !raw.room && raw.voice !== "sfx" && measurement(index).info.shape !== "none"; };
 
 const SHAPED = ["balloon", "plaque"];  // the kinds with a base, a width and a bend
 
 /** A tail whose tip is exactly on its base, or on the centre, can't be drawn. */
 function usable(index, fields) {
-  if (!SHAPED.includes(tailKind(index))) return true;
-  const {left, right, control} = G.tailFrame(geometry(index, withFields(index, fields)[index]));
+  const raw = changed(current()[index], fields);
+  if (!raw.tail || !SHAPED.includes(possibleTail(index))) return true;
+  const {left, right, control} = G.tailFrame(geometry(index, raw));
   return [left, right, control].every(p => p.every(Number.isFinite));
 }
 
@@ -453,11 +711,36 @@ const whole = p => p.map(Math.round);
 const hundredths = value => Math.round(value * 100) / 100;
 const bendOf = item => item.bend ?? state.doc.usualBend[item.voice];
 
+/** Resize a bubble by one corner, with the opposite corner staying where it is. */
+function resizeBy(item, [right, down], step) {
+  const {info, box: [x0, y0, x1, y1]} = item, old = [x1 - x0, y1 - y0], framed = info.shape === "picture";
+  const wanted = [old[0] + right * step[0], old[1] + down * step[1]];
+  const scale = Math.max(wanted[0] / old[0], wanted[1] / old[1]);
+  const goal = framed ? old.map(length => length * scale) : wanted;
+  const partly = share => old.map((length, i) => 2 * Math.round((length + (goal[i] - length) * share) / 2));
+  const allowed = size => G.wordsFit(info, size) || size.every((length, i) => length >= Math.floor(old[i]));
+  let share = 1;
+  if (!allowed(partly(1))) {  // stop where the words would no longer fit
+    let high = 1;
+    share = 0;
+    for (let i = 0; i < 12; i++) { const mid = (share + high) / 2; if (allowed(partly(mid))) share = mid; else high = mid; }
+    if (!allowed(partly(share))) return {};
+  }
+  const [w, h] = partly(share), left = right > 0 ? x0 : x1 - w, top = down > 0 ? y0 : y1 - h;
+  const at = info.shape === "box" ? [left, top] : framed ? [left + (item.at[0] - x0) * w / old[0], top + (item.at[1] - y0) * h / old[1]] : [left + w / 2, top + h / 2];
+  return {bubble: [w, h], at: whole(at)};
+}
+const corner = (right, down) => ({
+  corner: [right, down], colour: "#1f6feb",
+  where: ({box: [x0, y0, x1, y1]}) => [right > 0 ? x1 : x0, down > 0 ? y1 : y0],
+  drag: (item, point, start) => resizeBy(item, [right, down], G.minus(point, start)),
+  nudge: (item, step) => resizeBy(item, [right, down], step.map(v => 2 * v)),
+});
+
 // Each handle says where it is, and which fields change when it is dragged from start to point or nudged.
 const HANDLES = {
   // The bubble itself, which isn't drawn as a handle. Its base moves with it, and its tip stays on the speaker.
   body: {
-    kinds: [],
     drag: (item, point, start) => moveBy(item, G.minus(point, start)),
     nudge: (item, step) => moveBy(item, step),
   },
@@ -488,7 +771,10 @@ const HANDLES = {
     drag: (item, point, start) => ({tail: onPage(G.add(item.tail, G.minus(point, start)))}),
     nudge: (item, step) => ({tail: onPage(G.add(item.tail, step))}),
   },
+  // These come last so that they are drawn on top.
+  topLeft: corner(-1, -1), topRight: corner(1, -1), bottomLeft: corner(-1, 1), bottomRight: corner(1, 1),
 };
+const hasHandle = (index, {kinds, corner}) => corner ? resizable(index) : Boolean(kinds?.includes(tailKind(index)));
 const keepWidth = item => ({tail_width: item.tail_width ?? Math.round(2 * G.tailFrame(item).half)});
 
 /** The widest opening worth offering: most of the longer side. */
@@ -523,13 +809,7 @@ const rectangle = ([x0, y0, x1, y1], inset, attributes) =>
 
 // One function for each shape that draw_item() draws. They return what goes under the words.
 const SHAPES = {
-  balloon(item, info, {ink}) {
-    const shapes = [G.balloonOutline(item), ...(item.tail ? [G.balloonTail(item)] : [])].map(points);
-    return [
-      ...shapes.map(p => svg("polygon", {points: p, fill: "none", stroke: ink, "stroke-width": 7, "stroke-linejoin": "round"})),
-      ...shapes.map(p => svg("polygon", {points: p, fill: info.fill})),
-    ];
-  },
+  balloon: (item, info, doc) => balloons([[null, item]], info.fill, doc),
   box: (item, info, {ink}) => [rectangle(info.box, 2, {fill: info.fill, stroke: ink, "stroke-width": 4})],
   plaque(item, info, {gold, thinGold}) {
     const tail = item.tail ? G.plaqueTail(item, G.insetBox(info)) : null;
@@ -551,23 +831,44 @@ const SHAPES = {
   none: () => [],
 };
 
+/** One or more balloons, each with its number. The outlines go under all the fills, so that joined ones merge. */
+function balloons(items, fill, {ink}) {
+  const shapes = items.flatMap(([index, item]) => [G.balloonOutline(item), ...(item.tail ? [G.balloonTail(item)] : [])]
+    .map(shape => ({points: points(shape), ...(index !== null && {"data-item": index})})));
+  return [
+    ...shapes.map(shape => svg("polygon", {...shape, fill: "none", stroke: ink, "stroke-width": 7, "stroke-linejoin": "round"})),
+    ...shapes.map(shape => svg("polygon", {...shape, fill})),
+  ];
+}
+
+/** The numbers of the balloons that are drawn as one shape with this one, or null. */
+function joinedWith(index) {
+  const {voice, join} = current()[index];
+  if (voice !== "speech" || !join) return null;
+  return [...current().keys()].filter(i => current()[i]?.voice === "speech" && current()[i].join === join);
+}
+
 function drawItem(index) {
-  const info = measured(index);
+  const info = measured(index), group = joinedWith(index);
+  const shape = !group ? SHAPES[info.shape](geometry(index), info, state.doc)
+    : group[0] === index ? balloons(group.map(i => [i, geometry(i)]), info.fill, state.doc) : [];
   return svg("g", {"data-item": index, class: current()[index].cover ? "" : "movable"},
     rectangle(info.box, 0, {fill: "transparent"}),
-    ...SHAPES[info.shape](geometry(index), info, state.doc),
+    ...shape,
     ...info.words.map(w => svg("text", {x: w.x, y: w.y, "font-size": w.size, "font-family": w.font, fill: state.doc.ink}, w.text)));
 }
 
-let drawn = [];  // the raw item behind each picture in the items layer, to redraw only what changed
+let drawn = [];  // what each picture in the items layer was made from, to redraw only what changed
 
 function drawItems() {
-  current().forEach((raw, i) => {
-    if (drawn[i] === raw) return;
-    const node = drawItem(i);
+  const count = Math.max(current().length, layers.items.children.length);
+  for (let i = 0; i < count; i++) {
+    const from = current()[i] ? (joinedWith(i) ?? [i]).flatMap(j => [current()[j], measurement(j)]) : [];
+    if (drawn[i] && from.length === drawn[i].length && from.every((part, k) => part === drawn[i][k])) continue;
+    const node = current()[i] ? drawItem(i) : svg("g");
     layers.items.children[i] ? layers.items.children[i].replaceWith(node) : layers.items.append(node);
-  });
-  drawn = current();
+    drawn[i] = from;
+  }
 }
 
 function drawHandles() {
@@ -575,16 +876,26 @@ function drawHandles() {
   const nodes = [];
   if (state.blend === 0) {
     const chosen = state.selected;
-    if (chosen !== null) nodes.push(rectangle(measured(chosen).box, -9 * px, {fill: "none", stroke: "#1f6feb", "stroke-width": 2.5 * px, "stroke-dasharray": `${7 * px} ${5 * px}`, "pointer-events": "none"}));
+    if (chosen !== null) nodes.push(rectangle(measured(chosen).box, 0, {fill: "none", stroke: "#1f6feb", "stroke-width": 2.5 * px, "stroke-dasharray": `${7 * px} ${5 * px}`, "pointer-events": "none"}));
+    for (const i of current().keys()) {
+      if (current()[i] && measurement(i).info.problem) nodes.push(rectangle(measured(i).box, -9 * px, {fill: "none", stroke: "#ff9500", "stroke-width": 4 * px, "pointer-events": "none"}));
+    }
     if (chosen !== null && state.handle === "bend" && SHAPED.includes(tailKind(chosen)) && bendOf(current()[chosen]) === 0) {
       const {root} = G.tailFrame(geometry(chosen)), [x2, y2] = current()[chosen].tail;
       nodes.push(svg("line", {x1: root[0], y1: root[1], x2, y2, stroke: "#b38f00", "stroke-width": 2 * px, "stroke-dasharray": `${6 * px} ${4 * px}`, "pointer-events": "none"}));
     }
-    const order = [...current().keys()].sort((a, b) => (a === chosen) - (b === chosen));  // the chosen one on top
+    const order = [...current().keys()].filter(i => current()[i]).sort((a, b) => (a === chosen) - (b === chosen));  // the chosen one on top
     for (const i of order) {
       for (const [name, handle] of Object.entries(HANDLES)) {
-        if (!handle.kinds.includes(tailKind(i)) || (i !== chosen && name !== "tip")) continue;
+        if (!hasHandle(i, handle) || (i !== chosen && name !== "tip")) continue;
         const [x, y] = handle.where(geometry(i)), active = i === chosen && name === state.handle;
+        if (handle.corner) {
+          const side = (active ? 14 : 11) * px, out = handle.corner.map(way => way * 13 * px);  // clear of a tail's base
+          nodes.push(svg("g", {class: "handle", "data-item": i, "data-handle": name, transform: `translate(${x + out[0]} ${y + out[1]})`},
+            svg("circle", {r: 10 * px, fill: "transparent"}),
+            svg("rect", {x: -side / 2, y: -side / 2, width: side, height: side, fill: active ? handle.colour : "#fff", stroke: active ? "#fff" : handle.colour, "stroke-width": 2 * px})));
+          continue;
+        }
         const r = (i === chosen ? 13 : 10) * px;
         const shape = (colour, width) => name === "tip"
           ? svg("circle", {r, fill: "none", stroke: colour, "stroke-width": width * px})
@@ -597,10 +908,34 @@ function drawHandles() {
   layers.handles.replaceChildren(...nodes);
 }
 
-function noTail({voice, room, cover}) {
+function movingHint({room, cover}) {
   if (room) return "This telepathy frame and its thought dots are painted into the art, so only the words can move.";
   if (cover) return "This box hides an old one in the art, so it can't be moved.";
-  return `This ${voice} item has no tail. Drag it to move it.`;
+  return "Drag it to move it.";
+}
+
+/** The text box shows what the user typed for as long as the item still says that. */
+function drawWording() {
+  const {selected, typed} = state, raw = current()[selected], {info} = measurement(selected);
+  const own = typed?.index === selected && (typed.mistake || typed.raw === raw) ? typed : null;
+  if (!own) state.typed = null;
+  const text = own?.text ?? info.lines.join("\n");
+  if ($("words").value !== text) $("words").value = text;
+  $("words").rows = Math.max(3, text.split("\n").length + 1);
+  $("mistake").textContent = own?.mistake ?? "";
+  $("problem").textContent = info.problem ? `letter_page.py can't draw this: ${info.problem}` : "";
+  $("rebreak").hidden = !info.breaks;
+  $("departure").textContent = raw.stands_for === undefined ? "" : raw.stands_for ? `The script says: “${raw.stands_for}”` : "This isn't in the script.";
+  $("emphasise").disabled = !(raw.voice in Wording.EMPHATIC);
+  $("emphasise").title = raw.voice in Wording.EMPHATIC ? "Ctrl+B" : "This lettering has no second style";
+  for (const [field, scale] of Object.entries(TYPE)) {
+    if (document.activeElement !== $(field)) $(field).value = hundredths(info[field] * scale);
+    $(`auto${field}`).disabled = raw[field] === undefined;
+  }
+  $("sizing").hidden = !resizable(selected);
+  const [x0, y0, x1, y1] = measured(selected).box;
+  $("extent").textContent = `${Math.round(x1 - x0)} × ${Math.round(y1 - y0)} px${raw.bubble && !G.wordsFit(info, [x1 - x0, y1 - y0]) ? ", too small for its words" : ""}`;
+  $("autobubble").disabled = !raw.bubble;
 }
 
 function drawPanel() {
@@ -617,9 +952,14 @@ function drawPanel() {
   $("blend").value = state.blend;
   drawCheckpoints();
 
-  const kind = doc && selected !== null ? tailKind(selected) : null;
-  $("name").textContent = doc && selected !== null ? doc.items[selected].name : "Nothing selected";
-  $("hint").textContent = !doc ? "" : selected === null ? "Click or drag a bubble, or drag a pink ring." : kind ? "" : noTail(current()[selected]);
+  const chosen = doc && selected !== null, kind = chosen ? tailKind(selected) : null;
+  $("name").textContent = chosen ? measurement(selected).info.name : "Nothing selected";
+  $("hint").textContent = !doc ? "" : chosen ? movingHint(current()[selected]) : "Click or drag a bubble, or drag a pink ring.";
+  $("add").disabled = !doc;
+  $("wording").hidden = !chosen;
+  if (chosen) drawWording();
+  $("tail").hidden = !chosen || !possibleTail(selected);
+  $("addtail").hidden = Boolean(kind);
   $("controls").hidden = !kind;
   $("shaping").hidden = !SHAPED.includes(kind);
   if (!kind) return;
@@ -648,12 +988,14 @@ function drawView() {
 
 function draw() {
   if (state.doc) {
+    if (state.selected !== null && !current()[state.selected]) state.selected = null;
     drawItems();
     layers.items.style.visibility = state.blend === 1 ? "hidden" : "";
     layers.preview.setAttribute("opacity", state.blend);
     drawHandles();
   }
   drawPanel();
+  if (state.doc) measureCurrent();
 }
 
 function setBlend(blend) {
@@ -708,6 +1050,7 @@ $("stage").addEventListener("pointerdown", event => {
   } else {
     $("stage").classList.add("panning");
   }
+  flushTyping();
 });
 
 $("stage").addEventListener("pointermove", event => {
@@ -794,22 +1137,25 @@ async function load(name) {
   $("banner").hidden = true;
   Object.assign(state, {
     name, doc, version: doc?.version, saved: doc?.raw, history: doc ? [doc.raw] : [], place: 0, draft: null, preview: null, blend: 0,
-    selected: samePage && doc && state.selected < doc.raw.length ? state.selected : null, handle: "tip", lastEdit: {tag: null, time: 0},
+    selected: samePage && doc && state.selected < doc.raw.length ? state.selected : null, handle: "tip",
+    measurements: new Map(), shown: [], asked: new Set(), typed: null, lastEdit: {tag: null, time: 0},
   });
-  if (doc) loadCheckpoints();
+  if (doc) {
+    keepMeasurements(doc.raw, doc.items);
+    loadCheckpoints();
+  }
   drawn = [];
   for (const layer of Object.values(layers)) layer.replaceChildren();
   history.replaceState(null, "", `#${encodeURIComponent(name)}`);
   if (doc) {
-    for (const font of new Set(doc.items.flatMap(item => item.words.map(w => w.font)))) {
-      if (![...document.fonts].some(face => face.family.replaceAll('"', "") === font)) document.fonts.add(new FontFace(font, `url(/font/${font})`));
-    }
     layers.art.append(svg("image", {href: `${address("art")}?${doc.version}`, width: doc.width, height: doc.height, preserveAspectRatio: "none"}));
     if (!samePage) fit();
   }
   draw();
   showPages();
   if (failure) await explain(failure);
+  else if (doc.outdated) complain("The editor's own files have changed since it started. Save your work, then restart it to use the new version.");
+  else if (doc.items.some(item => item.problem)) complain("The script changed after this page was lettered. The bubbles that need fixing are outlined in orange.");
 }
 
 /** Go to a page, after asking about unsaved changes. */
@@ -834,6 +1180,7 @@ function askToLeave() {
 async function save() {
   if (!state.doc || state.saving) return false;
   endDrag(true);
+  if (!flushTyping()) return complain("The words you are typing have a mistake. Fix it before saving."), false;
   const {name} = state, snapshot = current(), changes = changesIn(snapshot);
   if (!changes.length) return true;
   state.saving = true;
@@ -923,6 +1270,87 @@ for (const id of ["bend", "width"]) $(id).onchange = () => { if (state.draft) co
 let freehand = false;
 for (const kind of ["keydown", "keyup"]) window.addEventListener(kind, event => { freehand = event.altKey; });
 
+// ---- Words and type ----
+
+const TYPE = {size: 1, lead: 1, tracking: 100};  // the number boxes, and how many times the field each one shows
+
+/** Put what is in the text box into the item. */
+function type(text) {
+  const index = state.selected, raw = current()[index], result = Wording.fields(raw, measurement(index).info, text, state.doc.script);
+  if (result.mistake) {
+    state.typed = {index, raw, text, mistake: result.mistake};
+    return draw();
+  }
+  const snapshot = withFields(index, result.fields);
+  state.typed = {index, raw: snapshot[index], text, mistake: null};
+  if (same(ordered(snapshot[index]), ordered(raw))) { state.typed.raw = raw; return draw(); }
+  commit(snapshot, `${index} words`);
+}
+
+/** Let go of the typed text if the item has it, and say whether it does. Text with a mistake stays in the box. */
+function flushTyping() {
+  const kept = !state.typed?.mistake;
+  if (kept) state.typed = null;
+  return kept;
+}
+
+function emphasise() {
+  const box = $("words"), raw = current()?.[state.selected];
+  if (!state.doc || !raw || !(raw.voice in Wording.EMPHATIC)) return;
+  const {text, start, end} = Wording.emphasise(box.value, box.selectionStart, box.selectionEnd, raw.voice);
+  type(text);
+  box.focus();
+  box.setSelectionRange(start, end);
+}
+
+$("words").oninput = event => type(event.target.value);
+$("emphasise").onmousedown = event => event.preventDefault();  // so that the selection stays
+$("emphasise").onclick = emphasise;
+$("rebreak").onclick = () => edit(state.selected, {breaks: measurement(state.selected).info.breaks});
+for (const [field, scale] of Object.entries(TYPE)) {
+  $(field).oninput = ({target}) => { if (target.value && target.validity.valid) edit(state.selected, {[field]: target.valueAsNumber / scale}, `${state.selected} ${field}`); };
+  $(field).onblur = () => draw();
+  $(`auto${field}`).onclick = () => edit(state.selected, {[field]: undefined});
+}
+$("autobubble").onclick = () => edit(state.selected, {bubble: undefined});
+
+const NEW = {
+  speech: {lines: ["NEW BUBBLE"], tail: [60, 160]},
+  caption: {lines: ["New caption"]},
+  voiceover: {lines: ["NEW VOICEOVER"]},
+  uriel: {lines: ["New Words"], tail: [60, 160]},
+  cream: {voice: "telepathy", frame: "cream", lines: ["New thought"], tail: [120, 220]},
+  blue: {voice: "telepathy", frame: "blue", lines: ["New thought"], tail: [120, 220]},
+  sfx: {lines: ["SOUND"]},
+};
+
+async function addBubble() {
+  if (!state.doc || drag || state.saving) return;
+  const {x, y, scale} = state.view, {clientWidth, clientHeight} = $("stage"), kind = $("kind").value, {voice = kind, tail, ...fields} = NEW[kind];
+  const at = onPage([x + clientWidth / scale / 2, y + clientHeight / scale / 2]);
+  setBlend(0);
+  const raw = {voice, at, ...fields, ...(state.doc.script && {stands_for: ""}), ...(tail && {tail: onPage(G.add(at, tail))})};
+  const place = current().length;
+  if (!await commitMeasured([...current(), raw])) return;
+  Object.assign(state, {selected: place, handle: "body"});
+  draw();
+  $("words").focus();
+  $("words").select();
+}
+
+function removeBubble() {
+  if (!state.doc || state.selected === null || state.draft || state.blend !== 0) return;
+  state.typed = null;
+  commit(current().map((raw, i) => i === state.selected ? null : raw));
+}
+$("add").onclick = addBubble;
+$("remove").onclick = removeBubble;
+$("addtail").onclick = () => {
+  const {at, box: [, , , y1]} = geometry(state.selected);
+  edit(state.selected, {tail: onPage([at[0] + 40, y1 + 90])});
+};
+$("removetail").onclick = () => edit(state.selected, {tail: undefined, tail_from: undefined, tail_width: undefined, bend: undefined});
+
 function straighten() {
   if (state.doc && state.selected !== null && !state.draft && SHAPED.includes(tailKind(state.selected))) edit(state.selected, {bend: 0});
 }
@@ -938,13 +1366,13 @@ const ARROWS = {ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowD
 const KEYS = {
   PageUp: () => open(neighbour(-1)), PageDown: () => open(neighbour(1)),
   0: fit, "+": () => zoom(1.25), "=": () => zoom(1.25), "-": () => zoom(0.8),
-  p: preview, s: straighten, c: addCheckpoint, x: () => setBlend(state.blend > 0.5 ? 0 : 1), Escape: () => endDrag(false),
+  p: preview, s: straighten, c: addCheckpoint, x: () => setBlend(state.blend > 0.5 ? 0 : 1), n: addBubble, Delete: removeBubble, Escape: () => endDrag(false),
 };
 
 function nudge(step, far) {
   if (!state.doc || state.selected === null || state.blend !== 0 || drag) return;
   const kind = tailKind(state.selected);
-  const name = state.handle === "body" || !kind ? "body" : HANDLES[state.handle].kinds.includes(kind) ? state.handle : "tip";
+  const name = state.handle === "body" || (!kind && !HANDLES[state.handle].corner) ? "body" : hasHandle(state.selected, HANDLES[state.handle]) ? state.handle : "tip";
   edit(state.selected, HANDLES[name].nudge(geometry(state.selected), step.map(v => v * (far ? 10 : 1))), `${state.selected} ${name}`);
 }
 
@@ -952,8 +1380,11 @@ window.addEventListener("keydown", event => {
   if ($("ask").open) return;
   const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
   let action = null;
+  const writing = event.target.matches?.("textarea, input[type=number]");
   if (event.ctrlKey || event.metaKey) {
-    action = {s: save, z: () => travel(event.shiftKey ? 1 : -1), y: () => travel(1)}[key];
+    action = {s: save, b: emphasise, z: () => travel(event.shiftKey ? 1 : -1), y: () => travel(1)}[key];
+  } else if (writing) {
+    action = key === "Escape" && (() => event.target.blur());
   } else if (!event.altKey) {
     const typing = event.target.matches?.("select, input");
     action = ARROWS[key] ? !typing && (() => nudge(ARROWS[key], event.shiftKey)) : (!typing || !event.target.matches("select")) && KEYS[key];
