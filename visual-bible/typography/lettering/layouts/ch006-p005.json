@@ -1,388 +1,182 @@
 {
- "art": "chapters/ch006/clean-art/page-005.png",
- "script": [
-  "ch006",
-  5
- ],
- "panels": [
-  [
-   109,
-   113,
-   1005,
-   1043
+  "art": "chapters/ch006/clean-art/page-005.png",
+  "panels": [
+    [
+      112,
+      112,
+      1009,
+      1159
+    ],
+    [
+      1038,
+      112,
+      1936,
+      1159
+    ],
+    [
+      112,
+      1200,
+      1936,
+      1943
+    ],
+    [
+      112,
+      1983,
+      1936,
+      2960
+    ]
   ],
-  [
-   1040,
-   113,
-   1934,
-   1043
+  "keep_clear": [
+    [
+      330,
+      510,
+      515,
+      715
+    ],
+    [
+      650,
+      575,
+      910,
+      800
+    ],
+    [
+      1275,
+      580,
+      1475,
+      790
+    ],
+    [
+      1465,
+      460,
+      1840,
+      670
+    ],
+    [
+      1230,
+      1290,
+      1410,
+      1480
+    ],
+    [
+      960,
+      1310,
+      1060,
+      1430
+    ],
+    [
+      1575,
+      1265,
+      1675,
+      1385
+    ],
+    [
+      1380,
+      2215,
+      1675,
+      2520
+    ],
+    [
+      965,
+      2615,
+      1155,
+      2915
+    ],
+    [
+      1175,
+      2775,
+      1630,
+      2945
+    ],
+    [
+      430,
+      2620,
+      565,
+      2875
+    ]
   ],
-  [
-   109,
-   1082,
-   1934,
-   1994
-  ],
-  [
-   108,
-   2034,
-   1934,
-   2959
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        132
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "But it’s also the greatest disappointment in the history",
+        "of literature. You have this frame story where the very",
+        "righteous man Job falls on hard times…"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1058,
+        132
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "…and he asks his friends why this is happening to him,",
+        "and his friends say that surely bad things never happen",
+        "to good people, so Job must have done something wrong."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        1220
+      ],
+      "lines": [
+        "Job insists that he hasn’t, and he’s right.",
+        "Job is just a really, really righteous guy",
+        "who suffers an immense amount."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1626,
+        2105
+      ],
+      "size": 23,
+      "lead": 28,
+      "join": "p4_ana",
+      "lines": [
+        "And finally, we get to the climax,",
+        "where Job demands an answer, and",
+        "God appears in the whirlwind, and we",
+        "think we’re finally going to hear the",
+        "official, Biblically-approved answer—"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1800,
+        2266
+      ],
+      "size": 23,
+      "lead": 28,
+      "join": "p4_ana",
+      "tail_from": [
+        1730,
+        2295
+      ],
+      "tail_width": 24,
+      "bend": 0.1,
+      "tail": [
+        1665,
+        2328
+      ],
+      "lines": [
+        "and God",
+        "just says…",
+        "well, open",
+        "your books."
+      ]
+    }
   ]
- ],
- "keep_clear": [
-  [
-   190,
-   350,
-   465,
-   600
-  ],
-  [
-   700,
-   300,
-   935,
-   585
-  ],
-  [
-   605,
-   515,
-   710,
-   720
-  ],
-  [
-   435,
-   675,
-   710,
-   840
-  ],
-  [
-   1170,
-   290,
-   1415,
-   595
-  ],
-  [
-   1565,
-   375,
-   1855,
-   670
-  ],
-  [
-   1060,
-   635,
-   1180,
-   790
-  ],
-  [
-   1425,
-   625,
-   1575,
-   770
-  ],
-  [
-   355,
-   1235,
-   590,
-   1525
-  ],
-  [
-   785,
-   1285,
-   1065,
-   1540
-  ],
-  [
-   935,
-   1465,
-   1100,
-   1650
-  ],
-  [
-   1100,
-   1275,
-   1215,
-   1580
-  ],
-  [
-   1275,
-   1300,
-   1510,
-   1560
-  ],
-  [
-   1565,
-   1235,
-   1815,
-   1585
-  ],
-  [
-   1305,
-   1770,
-   1545,
-   1985
-  ],
-  [
-   1185,
-   2105,
-   1540,
-   2475
-  ],
-  [
-   1015,
-   2680,
-   1700,
-   2940
-  ]
- ],
- "items": [
-  {
-   "voice": "speech",
-   "at": [
-    580,
-    212
-   ],
-   "from": [
-    1,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    8,
-    8,
-    7
-   ],
-   "tail_from": [
-    685,
-    288
-   ],
-   "tail_width": 28,
-   "bend": 0,
-   "tail": [
-    740,
-    375
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    370,
-    935
-   ],
-   "from": [
-    1,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    4,
-    5,
-    5,
-    4
-   ],
-   "tail_from": [
-    315,
-    850
-   ],
-   "tail_width": 28,
-   "bend": 0,
-   "tail": [
-    330,
-    720
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1658,
-    208
-   ],
-   "from": [
-    2,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    1,
-    5,
-    4
-   ],
-   "tail_from": [
-    1695,
-    284
-   ],
-   "tail_width": 26,
-   "bend": 0,
-   "tail": [
-    1705,
-    378
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1487,
-    918
-   ],
-   "from": [
-    2,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    5,
-    8,
-    9,
-    6,
-    6
-   ],
-   "tail_from": [
-    1305,
-    820
-   ],
-   "tail_width": 34,
-   "bend": 0,
-   "tail": [
-    1295,
-    690
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    410,
-    1154
-   ],
-   "from": [
-    3,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    5,
-    5
-   ],
-   "tail_from": [
-    480,
-    1205
-   ],
-   "tail_width": 24,
-   "bend": 0,
-   "tail": [
-    510,
-    1260
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1330,
-    1172
-   ],
-   "from": [
-    3,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    3,
-    4,
-    3
-   ],
-   "tail_from": [
-    1360,
-    1240
-   ],
-   "tail_width": 24,
-   "bend": 0,
-   "tail": [
-    1375,
-    1302
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1768,
-    1705
-   ],
-   "from": [
-    3,
-    "dialogue",
-    2
-   ],
-   "breaks": [
-    2,
-    2,
-    2
-   ],
-   "tail_from": [
-    1690,
-    1638
-   ],
-   "tail_width": 24,
-   "bend": 0,
-   "tail": [
-    1645,
-    1575
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    935,
-    1888
-   ],
-   "from": [
-    3,
-    "dialogue",
-    3
-   ],
-   "breaks": [
-    6,
-    7,
-    7,
-    5
-   ],
-   "tail_from": [
-    885,
-    1806
-   ],
-   "tail_width": 28,
-   "bend": 0,
-   "tail": [
-    888,
-    1690
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    620,
-    2395
-   ],
-   "from": [
-    4,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    5,
-    6,
-    7,
-    7,
-    6,
-    5
-   ],
-   "tail_from": [
-    915,
-    2430
-   ],
-   "tail_width": 34,
-   "bend": 0.18,
-   "tail": [
-    1155,
-    2410
-   ]
-  }
- ]
 }
