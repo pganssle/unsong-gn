@@ -23,14 +23,14 @@ Project state and outputs are at the workspace root:
 
 One person or agent can run the entire workflow sequentially, or you can split it by capability depending on the machine and tools available:
 
-- Writing and storyboarding: draft chapter plans, scripts (show-don't-tell, <= 80 caption words per page), storyboards, and director briefs. Keep story, script, storyboard, and director-brief checks serial.
+- Writing and storyboarding: draft chapter plans, scripts (faithful to Scott Alexander's prose — preserve verbatim arguments, jokes, and recurring refrains, adding pages when text-heavy interludes need room; apply show-don't-tell strictly to visible action, outfits, and scenery that the art already depicts), storyboards, and director briefs. Keep story, script, storyboard, and director-brief checks serial.
 - 3D staging (Blender): build reusable 3D rooms and adult-proportioned (`~6.7` heads excluding hair) camera views in `visual-bible/staging/` for recurring interiors and ensemble scenes.
 - Illustration: generate wordless `2048 × 3072` clean art into `chapters/chNNN/clean-art/page-NNN.png`, anchored directly to the original style benchmark pages rather than chaining newly generated pages as style refs. Parallel page generation is safe once director briefs pass `check_director_briefs.py` and each worker owns a disjoint page. Keep the literal `Image2 prompt` heading in `page-NNN-director-brief.md` because `check_director_briefs.py` expects it verbatim.
 - Programmatic lettering and independent review: measure text fit with `visual-bible/typography/lettering/plan_page.py`, render final lettered pages into `chapters/chNNN/finished-pages/page-NNN.png` via `letter_page.py`, and check them against `docs/review-checklist.md`. Assign one owner per page so concurrent lettering runs do not overwrite each other.
 
 ## Review gates and approvals
 
-- Scripts: do not block on human review unless explicitly asked (check `STATUS.md` for any open hold on new chapters); run an internal canon and pacing check at <= 80 caption words per page and show-don't-tell before moving on.
+- Scripts: do not block on human review unless explicitly asked (check `STATUS.md` for any open hold on new chapters); run an internal canon and fidelity check verifying that Scott's arguments and recurring refrains are preserved verbatim (adding pages rather than abridging text) while omitting prose that merely describes visible art.
 - 3D staging: staging can move to illustration once two independent checks, or one thorough self-check against the floor plan and camera tightness, agree on geometry and clearance.
 - Finished pages and chapters: the human project owner approves finished pages and chapters. `chapters/chNNN/APPROVED` is created only by the user.
 
