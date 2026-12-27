@@ -3,9 +3,9 @@
   "title": "Chapter 8: Laughing To Scorn Thy Laws And Terrors",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 16,
+  "actual_page_count": 20,
   "source_page_story_plan": "chapters/ch009/chapter-plan.md",
-  "script_strategy": "Clarity before word count. A ghost story that becomes a massacre, with a charming and frightening villain. The trap door is in plain sight from page 3. The long essay on placebomancy becomes two pages of living examples, told while Mark is deciding whether he'll survive.",
+  "script_strategy": "Clarity before word count. A ghost story that becomes a massacre, with a charming and frightening villain. The trap door is in plain sight from page 5. The long essay on placebomancy becomes four pages of living examples, told while Mark is deciding whether he'll survive.",
   "critical_information": [
     {
       "id": "info-901",
@@ -41,13 +41,75 @@
   "pages": [
     {
       "page": 1,
-      "source_span": "source/chapters/ch014.txt:L3-L8",
-      "story_job": "Two mapmakers invent a town to catch thieves.",
+      "source_span": "source/chapters/ch014.txt:L3-L7",
+      "story_job": "Two holy cities of kabbalah, and one of them is a joke. Or is it?",
       "required_information": [
         "info-901"
       ],
       "reader_state": {
         "known_before": "Nothing yet. This is a new story.",
+        "new_information": "Two holy cities of kabbalah, and one of them is a joke. Or is it?",
+        "open_question": "Why Agloe?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Agloe ought to be the holy city of modern kabbalah."
+      ],
+      "source_lines": {
+        "kept": [
+          "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens",
+          "The holy city of traditional kabbalah is Tzfat in Israel, where Rabbi Isaac Luria taught and died.",
+          "The holy city of modern kabbalah ought to be Agloe, New York."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Two holy cities of kabbalah, and one of them is a joke. Or is it?",
+          "visual_brief": "Tzfat at golden evening. Rabbi Isaac Luria, center, large, waist up, about thirty-five, in a white robe and head covering, dark beard, hand lifted in mid-sentence, teaches under an old olive tree. Students of every age press close around him, spellbound, faces lit. Behind them pale stone houses and blue doors climb the hill toward a radiant sky.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens",
+              "purpose": "Two holy cities of kabbalah, and one of them is a joke. Or is it?",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The holy city of traditional kabbalah is Tzfat in Israel, where Rabbi Isaac Luria taught and died.",
+              "purpose": "Two holy cities of kabbalah, and one of them is a joke. Or is it?",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Two holy cities of kabbalah, and one of them is a joke. Or is it?",
+          "visual_brief": "Agloe, New York, on a gray weekday, laid out like an echo of the picture above. In the same place as the rabbi, a gas station attendant, waist up, leans on a pump under a bare tree with one hand lifted to stifle a yawn. In place of the students, three customers and a dog wait, all equally bored. Behind them a handful of plain wooden houses climb a small hill.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The holy city of modern kabbalah ought to be Agloe, New York.",
+              "purpose": "Two holy cities of kabbalah, and one of them is a joke. Or is it?",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch014.txt:L8-L9",
+      "story_job": "Two mapmakers invent a town to catch thieves.",
+      "required_information": [
+        "info-901"
+      ],
+      "reader_state": {
+        "known_before": "Agloe is somehow holy.",
         "new_information": "Two mapmakers invent a town to catch thieves.",
         "open_question": "What happens when a map lies?"
       },
@@ -57,12 +119,12 @@
       ],
       "source_lines": {
         "kept": [
-          "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens"
+          "Two mapmakers had just finished collecting geographic data for the definitive map of New York State.",
+          "They worried that other people might steal their work and pass it off as their own.",
+          "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, found that the spot was named Agloe, and named his business AGLOE GENERAL STORE."
         ],
         "adapted": [
-          "Two mapmakers had just finished the definitive map of New York State. They worried that other people might steal their work.",
-          "So they combined their initials to make the word AGLOE, and added it as a fake town.",
-          "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, and named it the Agloe General Store."
+          "So they combined their initials to make the word AGLOE, then added it as a fake town on the map. Any other mapmakers whose work included Agloe would be revealed as plagiarists."
         ]
       },
       "panels": [
@@ -73,14 +135,14 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens",
+              "text": "Two mapmakers had just finished collecting geographic data for the definitive map of New York State.",
               "purpose": "Two mapmakers invent a town to catch thieves.",
               "fidelity": "verbatim"
             },
             {
-              "text": "Two mapmakers had just finished the definitive map of New York State. They worried that other people might steal their work.",
+              "text": "They worried that other people might steal their work and pass it off as their own.",
               "purpose": "Two mapmakers invent a town to catch thieves.",
-              "fidelity": "adapted"
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
@@ -92,7 +154,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "So they combined their initials to make the word AGLOE, and added it as a fake town.",
+              "text": "So they combined their initials to make the word AGLOE, then added it as a fake town on the map. Any other mapmakers whose work included Agloe would be revealed as plagiarists.",
               "purpose": "Two mapmakers invent a town to catch thieves.",
               "fidelity": "adapted"
             }
@@ -106,94 +168,9 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, and named it the Agloe General Store.",
+              "text": "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, found that the spot was named Agloe, and named his business AGLOE GENERAL STORE.",
               "purpose": "Two mapmakers invent a town to catch thieves.",
-              "fidelity": "adapted"
-            }
-          ],
-          "sfx": []
-        }
-      ]
-    },
-    {
-      "page": 2,
-      "source_span": "source/chapters/ch014.txt:L9-L22",
-      "story_job": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-      "required_information": [
-        "info-901"
-      ],
-      "reader_state": {
-        "known_before": "The town was a trap for copycats.",
-        "new_information": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-        "open_question": "What are they meeting for?"
-      },
-      "information_density_goal": "Medium",
-      "non_omittable_causality": [
-        "Agloe matches a Name of God."
-      ],
-      "source_lines": {
-        "kept": [
-          "The territory has power over the map, but the map also has power over the territory."
-        ],
-        "adapted": [
-          "The store was a success. Soon the town of Agloe sprang up in earnest.",
-          "Atah gibor le olam Elohim: “Thou art mighty forever, O Lord.” Take the initials, and you get AGLOE. This is not a coincidence.",
-          "March 20, 2001. Tonight the leadership of the American Board of Ritual Magic was holding a special meeting in the hills outside town."
-        ]
-      },
-      "panels": [
-        {
-          "panel": 1,
-          "story_function": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-          "visual_brief": "Agloe on a busy summer day. The same storekeeper, older, laughs in the doorway of his shop with a baby on his arm, among farmers, children and a dog, all close together and seen from the waist up. The shop sign above is cropped out.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "The store was a success. Soon the town of Agloe sprang up in earnest.",
-              "purpose": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-              "fidelity": "adapted"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 2,
-          "story_function": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-          "visual_brief": "An old kabbalist with a long white beard, face close to the page, traces a line with one finger. Five small points of gold light rise from the paper into the air in front of him, and his eyes are enormous.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "Atah gibor le olam Elohim: “Thou art mighty forever, O Lord.” Take the initials, and you get AGLOE. This is not a coincidence.",
-              "purpose": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-              "fidelity": "adapted"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 3,
-          "story_function": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-          "visual_brief": "A gloved hand holds the chalk that is drawing the outline of a country on dark floorboards by candlelight. The gray hem of a robe shows at the edge.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "The territory has power over the map, but the map also has power over the territory.",
-              "purpose": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
               "fidelity": "verbatim"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 4,
-          "story_function": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-          "visual_brief": "Night. Mark McCarthy, hood up, large in the left foreground in three-quarter back view, leans on his dark twisted staff and looks up a wooded hill at an old mansion with candlelight in its tall windows. We can see half his face, and he doesn't want to go in. Fine golden cracks web the sky behind the clouds.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "March 20, 2001. Tonight the leadership of the American Board of Ritual Magic was holding a special meeting in the hills outside town.",
-              "purpose": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
-              "fidelity": "adapted"
             }
           ],
           "sfx": []
@@ -202,6 +179,173 @@
     },
     {
       "page": 3,
+      "source_span": "source/chapters/ch014.txt:L9-L16",
+      "story_job": "A fake town becomes a real one, and the mapmakers get a fright.",
+      "required_information": [
+        "info-901"
+      ],
+      "reader_state": {
+        "known_before": "The town was a trap for copycats.",
+        "new_information": "A fake town becomes a real one, and the mapmakers get a fright.",
+        "open_question": "What have they done?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The mapmakers conjured a whole town, not just a shop."
+      ],
+      "source_lines": {
+        "kept": [
+          "The store was a success, the location attracted more people, and soon the town of Agloe sprang up in earnest.",
+          "The territory has power over the map, but the map also has power over the territory. This is the kabbalah. The rest is just commentary."
+        ],
+        "adapted": [
+          "Two cartographers add a town to a map. A few years later the same town appears on the territory.",
+          "They stuck their name on the map to claim dominion, but dominion over the divine order producing both map and territory belongs only to God."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "A fake town becomes a real one, and the mapmakers get a fright.",
+          "visual_brief": "The same crossroads, twenty years later, and now there's a whole town. The storekeeper, older, large in the left foreground, waist up, stands with a baby on his arm and laughs with amazement at what has grown up around him. The very same two country roads still cross behind him, but now they are lined with houses, a white church, a school, a barber's shop, a diner and parked cars, and full of farmers, children on bicycles, a bride and groom and a dog. Fresh wooden frames of still more houses are going up at the edges.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The store was a success, the location attracted more people, and soon the town of Agloe sprang up in earnest.",
+              "purpose": "A fake town becomes a real one, and the mapmakers get a fright.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Two cartographers add a town to a map. A few years later the same town appears on the territory.",
+              "purpose": "A fake town becomes a real one, and the mapmakers get a fright.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "A fake town becomes a real one, and the mapmakers get a fright.",
+          "visual_brief": "A gloved hand holds the chalk that is drawing the outline of a country on dark floorboards by candlelight. The gray hem of a robe shows at the edge.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The territory has power over the map, but the map also has power over the territory. This is the kabbalah. The rest is just commentary.",
+              "purpose": "A fake town becomes a real one, and the mapmakers get a fright.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "A fake town becomes a real one, and the mapmakers get a fright.",
+          "visual_brief": "The two mapmakers, twenty years older, gray now, chest up, stand in the middle of the busy main street of the town that they made up. One holds their old map. They aren't laughing any more. They have taken off their hats, and they look the way people look in a church where someone has just answered back.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They stuck their name on the map to claim dominion, but dominion over the divine order producing both map and territory belongs only to God.",
+              "purpose": "A fake town becomes a real one, and the mapmakers get a fright.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch014.txt:L17-L22",
+      "story_job": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+      "required_information": [
+        "info-901"
+      ],
+      "reader_state": {
+        "known_before": "The town was a trap for copycats.",
+        "new_information": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+        "open_question": "What are they meeting for?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "“This is not a coincidence because nothing is ever a coincidence.”"
+      ],
+      "source_lines": {
+        "kept": [
+          "This is not a coincidence because nothing is ever a coincidence.",
+          "Sometimes people who need a site with very specific kabbalistic properties find the town’s name and story conducive to their activities.",
+          "And so tonight the leadership of the American Board of Ritual Magic was holding a special meeting in an old mansion in the hills outside town."
+        ],
+        "adapted": [
+          "Notarikon is an ancient kabbalistic technique in which words are generated from the initials of longer phrases. The most famous uses only four words: atah gibor le’olam A—-i, “thou art mighty forever, O Lord”. The initials become the Name AGLA.",
+          "Does it have to be AGLA? “Le” and “olam” are two different words. And how about the more common Name “Elohim”? Then the formula becomes “atah gibor le olam Elohim,” and the Name becomes AGLOE."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+          "visual_brief": "An old kabbalist with a long white beard, face close to the page, traces a line with one finger. Four small points of gold light rise from the paper into the air in front of him. He nods. He has known this all his life.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Notarikon is an ancient kabbalistic technique in which words are generated from the initials of longer phrases. The most famous uses only four words: atah gibor le’olam A—-i, “thou art mighty forever, O Lord”. The initials become the Name AGLA.",
+              "purpose": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+          "visual_brief": "The same old kabbalist looks up sharply. Beside him a grinning young student, chest up, has leaned in and put one finger on the page, and now there are five points of gold light in the air. The old man's eyes are enormous.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Does it have to be AGLA? “Le” and “olam” are two different words. And how about the more common Name “Elohim”? Then the formula becomes “atah gibor le olam Elohim,” and the Name becomes AGLOE.",
+              "purpose": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+          "visual_brief": "Night in Agloe, 2001. The yawning gas station attendant, waist up, at the right, looks up from locking the pumps. Straight above the dark little crossroads hang five bright gold stars in a row. He scratches his head.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "This is not a coincidence because nothing is ever a coincidence.",
+              "purpose": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+          "visual_brief": "Night. Mark McCarthy, hood up, large in the left foreground in three-quarter back view, leans on his dark twisted staff and looks up a wooded hill at an old mansion with candlelight in its tall windows. We can see half his face, and he doesn't want to go in. Fine golden cracks web the sky behind the clouds.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Sometimes people who need a site with very specific kabbalistic properties find the town’s name and story conducive to their activities.",
+              "purpose": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "And so tonight the leadership of the American Board of Ritual Magic was holding a special meeting in an old mansion in the hills outside town.",
+              "purpose": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
       "source_span": "source/chapters/ch014.txt:L23-L30",
       "story_job": "Mark arrives, and doesn't like the trap door under Wyoming.",
       "required_information": [
@@ -311,7 +455,7 @@
       ]
     },
     {
-      "page": 4,
+      "page": 6,
       "source_span": "source/chapters/ch014.txt:L31-L39",
       "story_job": "The other two arrive, and nobody else is worried.",
       "required_information": [
@@ -421,7 +565,7 @@
       ]
     },
     {
-      "page": 5,
+      "page": 7,
       "source_span": "source/chapters/ch014.txt:L40-L58",
       "story_job": "The five archmages raise the circle, and the moon answers.",
       "required_information": [
@@ -540,7 +684,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 8,
       "source_span": "source/chapters/ch014.txt:L59-L73",
       "story_job": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
       "required_information": [
@@ -698,7 +842,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 9,
       "source_span": "source/chapters/ch014.txt:L74-L102",
       "story_job": "The pendulum starts moving again, and it won't stop.",
       "required_information": [
@@ -847,7 +991,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 10,
       "source_span": "source/chapters/ch014.txt:L103",
       "story_job": "Dylan.",
       "required_information": [
@@ -889,7 +1033,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 11,
       "source_span": "source/chapters/ch014.txt:L104-L106",
       "story_job": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
       "required_information": [
@@ -993,7 +1137,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 12,
       "source_span": "source/chapters/ch014.txt:L107-L114",
       "story_job": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
       "required_information": [
@@ -1089,7 +1233,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 13,
       "source_span": "source/chapters/ch014.txt:L114-L131",
       "story_job": "Only Mark is left, and Dylan greets him like an old friend.",
       "required_information": [
@@ -1214,7 +1358,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 14,
       "source_span": "source/chapters/ch014.txt:L132-L139",
       "story_job": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
       "required_information": [
@@ -1314,71 +1458,69 @@
       ]
     },
     {
-      "page": 13,
-      "source_span": "source/chapters/ch014.txt:L140-L153",
-      "story_job": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+      "page": 15,
+      "source_span": "source/chapters/ch014.txt:L140-L150",
+      "story_job": "Magic comes back for everybody, and then the graduates get hold of it.",
       "required_information": [
         "info-905"
       ],
       "reader_state": {
         "known_before": "Mark must think like Dylan.",
-        "new_information": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
-        "open_question": "What happens to a magician without a license?"
+        "new_information": "Magic comes back for everybody, and then the graduates get hold of it.",
+        "open_question": "Does magic need a license?"
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "Magic works if Reality is convinced."
+        "The Board has a monopoly on ritual magic."
       ],
       "source_lines": {
         "kept": [
-          "None"
+          "Thirty years ago, when the sky cracked, the assortment of hermeticists, Wiccans, and uncool teenagers practicing magic noticed that their spells were starting to actually work.",
+          "A hundred different schools of witches and warlocks went around curing people’s illnesses and blessing sea voyages and helping people find their true loves.",
+          "Anyone who wanted to practice ritual magic had to complete an eight-year apprenticeship under a licensed ritual magician or face fines or imprisonment."
         ],
         "adapted": [
-          "When the sky cracked, people noticed that their spells were starting to actually work.",
-          "Tell a human that a sugar pill will cure their toothache, and the toothache will disappear.",
-          "Tell Reality that a ritual will make rain fall, and it will. Robert Anton Wilson called it placebomancy. Even a demon named with random Scrabble tiles worked.",
-          "The Board had him locked up for unlicensed practice of magic.",
-          "Lose your license, and you couldn’t convince Reality of anything."
+          "As usual, the well-connected Ivy League graduates won. They got a state monopoly as the American Board of Ritual Magic."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+          "story_function": "Magic comes back for everybody, and then the graduates get hold of it.",
           "visual_brief": "1970s, under the newly cracked sky. A spotty teenager in a homemade wizard's cloak, waist up, stares at one green shoot that has just sprung from a dead flowerpot. The teenager is more shocked than anyone.",
           "dialogue": [],
           "captions": [
             {
-              "text": "When the sky cracked, people noticed that their spells were starting to actually work.",
-              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
-              "fidelity": "adapted"
+              "text": "Thirty years ago, when the sky cracked, the assortment of hermeticists, Wiccans, and uncool teenagers practicing magic noticed that their spells were starting to actually work.",
+              "purpose": "Magic comes back for everybody, and then the graduates get hold of it.",
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
-          "visual_brief": "A kindly doctor in a white coat, stethoscope around the neck, holds out one small white pill to a child with a bandaged jaw, who already looks better. Both chest up.",
+          "story_function": "Magic comes back for everybody, and then the graduates get hold of it.",
+          "visual_brief": "A cheerful street market of magic. A witch in a tie-dyed dress, chest up, holds her glowing hands over an old man's bad knee, and he's already tapping his foot. Behind them a sailor has his boat blessed, and two shy strangers have just been pushed together by a delighted matchmaker.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Tell a human that a sugar pill will cure their toothache, and the toothache will disappear.",
-              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
-              "fidelity": "adapted"
+              "text": "A hundred different schools of witches and warlocks went around curing people’s illnesses and blessing sea voyages and helping people find their true loves.",
+              "purpose": "Magic comes back for everybody, and then the graduates get hold of it.",
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
         },
         {
           "panel": 3,
-          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
-          "visual_brief": "Two happy, rumpled researchers in a back garden at dusk, waist up, arms flung wide and soaked to the skin in pouring rain. Wilson, at the left, wears a bathrobe as a magician's robe. Shea, at the right, holds up a handful of small blank wooden tiles in triumph.",
+          "story_function": "Magic comes back for everybody, and then the graduates get hold of it.",
+          "visual_brief": "Three sleek young graduates in brand-new gray robes over striped college ties, chest up, shake hands with a fat senator in front of a marble building and smile for the cameras. At the left edge the witch in the tie-dyed dress is having her stall folded up by a policeman.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Tell Reality that a ritual will make rain fall, and it will. Robert Anton Wilson called it placebomancy. Even a demon named with random Scrabble tiles worked.",
-              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+              "text": "As usual, the well-connected Ivy League graduates won. They got a state monopoly as the American Board of Ritual Magic.",
+              "purpose": "Magic comes back for everybody, and then the graduates get hold of it.",
               "fidelity": "adapted"
             }
           ],
@@ -1386,13 +1528,99 @@
         },
         {
           "panel": 4,
-          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
-          "visual_brief": "A polished woman in an immaculate gray robe, chest up, smiles warmly at us like someone in a television commercial, one hand on a child's shoulder. Behind her, out of focus, Wilson is being led away by two policemen.",
+          "story_function": "Magic comes back for everybody, and then the graduates get hold of it.",
+          "visual_brief": "A long dim corridor lined with apprentices in gray, all sweeping. The one nearest us, chest up, was a boy when he started and now has a beard. He looks at us over his broom without hope.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The Board had him locked up for unlicensed practice of magic.",
-              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+              "text": "Anyone who wanted to practice ritual magic had to complete an eight-year apprenticeship under a licensed ritual magician or face fines or imprisonment.",
+              "purpose": "Magic comes back for everybody, and then the graduates get hold of it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "source_span": "source/chapters/ch014.txt:L151-L158",
+      "story_job": "Wilson's theory: magic is a placebo that works on Reality.",
+      "required_information": [
+        "info-905"
+      ],
+      "reader_state": {
+        "known_before": "The Board controls magic.",
+        "new_information": "Wilson's theory: magic is a placebo that works on Reality.",
+        "open_question": "What will the Board do about it?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Ritual magic is to Reality as the placebo effect is to humans."
+      ],
+      "source_lines": {
+        "kept": [
+          "Tell a human that a sugar pill will cure their toothache, and the pill will make the toothache disappear.",
+          "Tell Reality that a ritual will make rain fall, and the ritual will cause a downpour."
+        ],
+        "adapted": [
+          "Then Robert Anton Wilson proposed a theory: ritual magic is to Reality as the placebo effect is to humans.",
+          "The job of a ritual magician, or placebomancer, was to perform a convincing wizard act, until finally Reality was well and truly bamboozled.",
+          "One ritual invoked the demon Amdusias, a Great King of Hell. The other invoked Crhvano, seven letters pulled out at random from a bag of Scrabble tiles. Both worked alike."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Wilson's theory: magic is a placebo that works on Reality.",
+          "visual_brief": "Robert Anton Wilson, chest up, in a bathrobe, sits in a kitchen chair, eyes twinkling, and holds up a sugar cube between finger and thumb like a jeweler with a diamond.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then Robert Anton Wilson proposed a theory: ritual magic is to Reality as the placebo effect is to humans.",
+              "purpose": "Wilson's theory: magic is a placebo that works on Reality.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Wilson's theory: magic is a placebo that works on Reality.",
+          "visual_brief": "A kindly doctor in a white coat, stethoscope around the neck, holds out one small white pill to a child with a bandaged jaw, who already looks better. Both chest up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Tell a human that a sugar pill will cure their toothache, and the pill will make the toothache disappear.",
+              "purpose": "Wilson's theory: magic is a placebo that works on Reality.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Wilson's theory: magic is a placebo that works on Reality.",
+          "visual_brief": "Two happy, rumpled researchers in a back garden at dusk, waist up, arms flung wide and soaked to the skin in pouring rain. Wilson, at the left, wears a bathrobe as a magician's robe. Shea, at the right, holds up a handful of small blank wooden tiles in triumph.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Tell Reality that a ritual will make rain fall, and the ritual will cause a downpour.",
+              "purpose": "Wilson's theory: magic is a placebo that works on Reality.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Wilson's theory: magic is a placebo that works on Reality.",
+          "visual_brief": "Wilson, waist up, now in a proper gray robe with a false beard over his real one, is lit from below by flickering candles and spreads his arms like a great wizard. Shea, at the edge, solemnly works a bellows to make the smoke billow.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The job of a ritual magician, or placebomancer, was to perform a convincing wizard act, until finally Reality was well and truly bamboozled.",
+              "purpose": "Wilson's theory: magic is a placebo that works on Reality.",
               "fidelity": "adapted"
             }
           ],
@@ -1400,13 +1628,13 @@
         },
         {
           "panel": 5,
-          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
-          "visual_brief": "A young magician in plain street clothes, chest up, holds out empty hands to us in a dim garage. Nothing is happening. He knows that it never will again.",
+          "story_function": "Wilson's theory: magic is a placebo that works on Reality.",
+          "visual_brief": "Side by side in one garden, two identical chalk circles and two identical rain clouds, pouring equally hard. In the left circle stands a towering demon king with a unicorn's head and a crown. In the right circle stands a small, round, astonished demon that clearly has no idea what it is. Shea, chest up, in front, measures the rain in two identical jars.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Lose your license, and you couldn’t convince Reality of anything.",
-              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+              "text": "One ritual invoked the demon Amdusias, a Great King of Hell. The other invoked Crhvano, seven letters pulled out at random from a bag of Scrabble tiles. Both worked alike.",
+              "purpose": "Wilson's theory: magic is a placebo that works on Reality.",
               "fidelity": "adapted"
             }
           ],
@@ -1415,8 +1643,78 @@
       ]
     },
     {
-      "page": 14,
-      "source_span": "source/chapters/ch014.txt:L154-L171",
+      "page": 17,
+      "source_span": "source/chapters/ch014.txt:L159-L163",
+      "story_job": "What losing a license does to a magician, and the apprentice who lost his.",
+      "required_information": [
+        "info-905"
+      ],
+      "reader_state": {
+        "known_before": "Magic works if Reality is convinced.",
+        "new_information": "What losing a license does to a magician, and the apprentice who lost his.",
+        "open_question": "Then how does Dylan do it?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "A magician without a license can't convince Reality of anything."
+      ],
+      "source_lines": {
+        "kept": [
+          "Who would trust a placebo given by a doctor stripped of his medical diploma, dressed in street clothes, working out of his garage? A magician who lost his license would lose the ability to convince Reality of anything.",
+          "So nobody had been too worried when young apprentice magician Dylan Alvarez had pissed off one too many people, gotten expelled from the Board, and vowed revenge."
+        ],
+        "adapted": [
+          "The Board answered by getting Wilson and Shea locked up for unlicensed practice of magic, then paying for TV ads. Our children were too important to allow charlatans to go on practicing untested magic spells."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "What losing a license does to a magician, and the apprentice who lost his.",
+          "visual_brief": "A polished woman in an immaculate gray robe, chest up, smiles warmly at us like someone in a television commercial, one hand on a child's shoulder. Behind her, out of focus, Wilson is being led away by two policemen.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Board answered by getting Wilson and Shea locked up for unlicensed practice of magic, then paying for TV ads. Our children were too important to allow charlatans to go on practicing untested magic spells.",
+              "purpose": "What losing a license does to a magician, and the apprentice who lost his.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "What losing a license does to a magician, and the apprentice who lost his.",
+          "visual_brief": "A young magician in plain street clothes, chest up, holds out empty hands to us in a dim garage. Nothing is happening. He knows that it never will again.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Who would trust a placebo given by a doctor stripped of his medical diploma, dressed in street clothes, working out of his garage? A magician who lost his license would lose the ability to convince Reality of anything.",
+              "purpose": "What losing a license does to a magician, and the apprentice who lost his.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "What losing a license does to a magician, and the apprentice who lost his.",
+          "visual_brief": "A younger Dylan in a torn gray apprentice robe, chest up, is thrown out through tall oak doors by two robed officials. He is already smiling.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So nobody had been too worried when young apprentice magician Dylan Alvarez had pissed off one too many people, gotten expelled from the Board, and vowed revenge.",
+              "purpose": "What losing a license does to a magician, and the apprentice who lost his.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "source_span": "source/chapters/ch014.txt:L164-L171",
       "story_job": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
       "required_information": [
         "info-905"
@@ -1432,24 +1730,24 @@
       ],
       "source_lines": {
         "kept": [
-          "He always tried to be the protagonist of whatever story he was in.",
-          "And the protagonist never dies.",
+          "He always tried to be the protagonist of whatever story he was in, and the protagonist never dies.",
           "The protagonist’s old college buddy who has sold out to the establishment has no such protection."
         ],
         "adapted": [
-          "All the others expelled from the Board had begged to be let back in. Dylan declared war. And Reality had eaten it up.",
-          "Ambience was only a subset of a stronger power. The power of narrative."
+          "But people without medical degrees do hand out convincing placebos. They say the medical establishment is in cahoots against them, but they’ll show the fools, oh yes, they’ll show them all.",
+          "Ambience is really a subset of a stronger power. The power of narrative. Dylan declared that if the Board had set themselves at odds against him, so much worse for the Board. And Reality had eaten it up.",
+          "Can you imagine a story where a man lies in wait to assassinate the five masters of the Board, bursts out of the trap-door at the most theatrical possible moment, and then dies ignominiously, shot by a security guard? No? Neither can Reality."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
-          "visual_brief": "A younger Dylan in a torn gray apprentice robe, chest up, is thrown out through tall oak doors by two robed officials. He is already smiling.",
+          "visual_brief": "A charismatic healer in a colorful tent, chest up, holds a bubbling blue flask up to a crowd whose faces shine with belief.",
           "dialogue": [],
           "captions": [
             {
-              "text": "All the others expelled from the Board had begged to be let back in. Dylan declared war. And Reality had eaten it up.",
+              "text": "But people without medical degrees do hand out convincing placebos. They say the medical establishment is in cahoots against them, but they’ll show the fools, oh yes, they’ll show them all.",
               "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
               "fidelity": "adapted"
             }
@@ -1459,11 +1757,11 @@
         {
           "panel": 2,
           "story_function": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
-          "visual_brief": "A charismatic healer in a colorful tent, chest up, holds a bubbling blue flask up to a crowd whose faces shine with belief.",
+          "visual_brief": "Dylan, chest up, in the torn gray robe, stands in the street outside the oak doors with his back to them, looks straight at us and winks. Behind him the doors have started to smolder.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Ambience was only a subset of a stronger power. The power of narrative.",
+              "text": "Ambience is really a subset of a stronger power. The power of narrative. Dylan declared that if the Board had set themselves at odds against him, so much worse for the Board. And Reality had eaten it up.",
               "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
               "fidelity": "adapted"
             }
@@ -1477,12 +1775,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "He always tried to be the protagonist of whatever story he was in.",
+              "text": "Can you imagine a story where a man lies in wait to assassinate the five masters of the Board, bursts out of the trap-door at the most theatrical possible moment, and then dies ignominiously, shot by a security guard? No? Neither can Reality.",
               "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
-              "fidelity": "verbatim"
+              "fidelity": "adapted"
             },
             {
-              "text": "And the protagonist never dies.",
+              "text": "He always tried to be the protagonist of whatever story he was in, and the protagonist never dies.",
               "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
               "fidelity": "verbatim"
             }
@@ -1506,7 +1804,7 @@
       ]
     },
     {
-      "page": 15,
+      "page": 19,
       "source_span": "source/chapters/ch014.txt:L172-L184",
       "story_job": "Mark says no, and bets his life that killing him would spoil the story.",
       "required_information": [
@@ -1625,7 +1923,7 @@
       ]
     },
     {
-      "page": 16,
+      "page": 20,
       "source_span": "source/chapters/ch014.txt:L185-L186",
       "story_job": "Mark thinks he has survived. Then the police arrive.",
       "required_information": [

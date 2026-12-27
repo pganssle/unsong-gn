@@ -2,42 +2,73 @@
 
 ## Page 1
 
+*Two holy cities of kabbalah, and one of them is a joke. Or is it?*
+
+**Panel 1.** Tzfat at golden evening. Rabbi Isaac Luria, center, large, waist up, about thirty-five, in a white robe and head covering, dark beard, hand lifted in mid-sentence, teaches under an old olive tree. Students of every age press close around him, spellbound, faces lit. Behind them pale stone houses and blue doors climb the hill toward a radiant sky.
+
+- CAPTION: “Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens
+- CAPTION: The holy city of traditional kabbalah is Tzfat in Israel, where Rabbi Isaac Luria taught and died.
+
+**Panel 2.** Agloe, New York, on a gray weekday, laid out like an echo of the picture above. In the same place as the rabbi, a gas station attendant, waist up, leans on a pump under a bare tree with one hand lifted to stifle a yawn. In place of the students, three customers and a dog wait, all equally bored. Behind them a handful of plain wooden houses climb a small hill.
+
+- CAPTION: The holy city of modern kabbalah ought to be Agloe, New York.
+
+## Page 2
+
 *Two mapmakers invent a town to catch thieves.*
 
 **Panel 1.** Two mapmakers in shirtsleeves and green eyeshades lean over a huge map at night, seen from across the table, chest up, lit from below by a desk lamp. One holds a pen just above the paper. They've just had a wicked idea, and they grin at each other like schoolboys.
 
-- CAPTION: “Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens
-- CAPTION: Two mapmakers had just finished the definitive map of New York State. They worried that other people might steal their work. *(adapted)*
+- CAPTION: Two mapmakers had just finished collecting geographic data for the definitive map of New York State.
+- CAPTION: They worried that other people might steal their work and pass it off as their own.
 
 **Panel 2.** Extreme close-up of one mapmaker's inky fingers and pen nib as he adds one tiny dot at an empty crossroads on the map. The map shows only roads, rivers and hills. His delighted eye is reflected in a magnifying glass.
 
-- CAPTION: So they combined their initials to make the word AGLOE, and added it as a fake town. *(adapted)*
+- CAPTION: So they combined their initials to make the word AGLOE, then added it as a fake town on the map. Any other mapmakers whose work included Agloe would be revealed as plagiarists. *(adapted)*
 
 **Panel 3.** A few years later, in bright morning. A sturdy storekeeper in an apron, sleeves rolled up, stands at an empty country crossroads, large, waist up. He holds an unfolded map in one hand and a hammer in the other, looks from the map to the bare field, and beams.
 
-- CAPTION: One day a man came to an empty crossroads and decided to build a store there. He looked at his map, and named it the Agloe General Store. *(adapted)*
+- CAPTION: One day a man came to an empty crossroads and decided to build a store there. He looked at his map, found that the spot was named Agloe, and named his business AGLOE GENERAL STORE.
 
-## Page 2
+## Page 3
 
-*The town becomes real, and sixty years later five magicians choose it for a ritual.*
+*A fake town becomes a real one, and the mapmakers get a fright.*
 
-**Panel 1.** Agloe on a busy summer day. The same storekeeper, older, laughs in the doorway of his shop with a baby on his arm, among farmers, children and a dog, all close together and seen from the waist up. The shop sign above is cropped out.
+**Panel 1.** The same crossroads, twenty years later, and now there's a whole town. The storekeeper, older, large in the left foreground, waist up, stands with a baby on his arm and laughs with amazement at what has grown up around him. The very same two country roads still cross behind him, but now they are lined with houses, a white church, a school, a barber's shop, a diner and parked cars, and full of farmers, children on bicycles, a bride and groom and a dog. Fresh wooden frames of still more houses are going up at the edges.
 
-- CAPTION: The store was a success. Soon the town of Agloe sprang up in earnest. *(adapted)*
+- CAPTION: The store was a success, the location attracted more people, and soon the town of Agloe sprang up in earnest.
+- CAPTION: Two cartographers add a town to a map. A few years later the same town appears on the territory. *(adapted)*
 
-**Panel 2.** An old kabbalist with a long white beard, face close to the page, traces a line with one finger. Five small points of gold light rise from the paper into the air in front of him, and his eyes are enormous.
+**Panel 2.** A gloved hand holds the chalk that is drawing the outline of a country on dark floorboards by candlelight. The gray hem of a robe shows at the edge.
 
-- CAPTION: Atah gibor le olam Elohim: “Thou art mighty forever, O Lord.” Take the initials, and you get AGLOE. This is not a coincidence. *(adapted)*
+- CAPTION: The territory has power over the map, but the map also has power over the territory. This is the kabbalah. The rest is just commentary.
 
-**Panel 3.** A gloved hand holds the chalk that is drawing the outline of a country on dark floorboards by candlelight. The gray hem of a robe shows at the edge.
+**Panel 3.** The two mapmakers, twenty years older, gray now, chest up, stand in the middle of the busy main street of the town that they made up. One holds their old map. They aren't laughing any more. They have taken off their hats, and they look the way people look in a church where someone has just answered back.
 
-- CAPTION: The territory has power over the map, but the map also has power over the territory.
+- CAPTION: They stuck their name on the map to claim dominion, but dominion over the divine order producing both map and territory belongs only to God. *(adapted)*
+
+## Page 4
+
+*The fake town turns out to have a Name of God. Then the magicians arrive.*
+
+**Panel 1.** An old kabbalist with a long white beard, face close to the page, traces a line with one finger. Four small points of gold light rise from the paper into the air in front of him. He nods. He has known this all his life.
+
+- CAPTION: Notarikon is an ancient kabbalistic technique in which words are generated from the initials of longer phrases. The most famous uses only four words: atah gibor le’olam A—-i, “thou art mighty forever, O Lord”. The initials become the Name AGLA. *(adapted)*
+
+**Panel 2.** The same old kabbalist looks up sharply. Beside him a grinning young student, chest up, has leaned in and put one finger on the page, and now there are five points of gold light in the air. The old man's eyes are enormous.
+
+- CAPTION: Does it have to be AGLA? “Le” and “olam” are two different words. And how about the more common Name “Elohim”? Then the formula becomes “atah gibor le olam Elohim,” and the Name becomes AGLOE. *(adapted)*
+
+**Panel 3.** Night in Agloe, 2001. The yawning gas station attendant, waist up, at the right, looks up from locking the pumps. Straight above the dark little crossroads hang five bright gold stars in a row. He scratches his head.
+
+- CAPTION: This is not a coincidence because nothing is ever a coincidence.
 
 **Panel 4.** Night. Mark McCarthy, hood up, large in the left foreground in three-quarter back view, leans on his dark twisted staff and looks up a wooded hill at an old mansion with candlelight in its tall windows. We can see half his face, and he doesn't want to go in. Fine golden cracks web the sky behind the clouds.
 
-- CAPTION: March 20, 2001. Tonight the leadership of the American Board of Ritual Magic was holding a special meeting in the hills outside town. *(adapted)*
+- CAPTION: Sometimes people who need a site with very specific kabbalistic properties find the town’s name and story conducive to their activities.
+- CAPTION: And so tonight the leadership of the American Board of Ritual Magic was holding a special meeting in an old mansion in the hills outside town.
 
-## Page 3
+## Page 5
 
 *Mark arrives, and doesn't like the trap door under Wyoming.*
 
@@ -60,7 +91,7 @@
 - CLARA LOWELL (speech): The trap door is a rectangle. Wyoming is a rectangle. It’s fine.
 - MARK MCCARTHY (speech): I know Alvarez. If we leave him any holes he’s going to slip through them and something awful will happen. *(adapted)*
 
-## Page 4
+## Page 6
 
 *The other two arrive, and nobody else is worried.*
 
@@ -83,7 +114,7 @@
 - CLARA LOWELL (speech): Let’s get started.
 - CAPTION: The clock read 11:54.
 
-## Page 5
+## Page 7
 
 *The five archmages raise the circle, and the moon answers.*
 
@@ -109,7 +140,7 @@
 - CAROLYN PACE (speech): Around me flare the pentagrams, and in the center stands the six-rayed star!
 - CAPTION: Then the moon went back behind a cloud, before anyone could be certain it hadn’t been a coincidence. *(adapted)*
 
-## Page 6
+## Page 8
 
 *They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.*
 
@@ -144,7 +175,7 @@
 - CAPTION: Amarillo, Texas.
 - CLARA LOWELL (speech): Well. That was easy. *(adapted)*
 
-## Page 7
+## Page 9
 
 *The pendulum starts moving again, and it won't stop.*
 
@@ -176,7 +207,7 @@
 - CAPTION: Casper, Wyoming.
 - CLARA LOWELL (speech): For the last time, Dylan Alvarez is a two-bit hedge wizard who doesn’t know anything about… *(adapted)*
 
-## Page 8
+## Page 10
 
 *Dylan.*
 
@@ -184,7 +215,7 @@
 
 - DYLAN (speech): SURPRISE, MOTHERFUCKERS!
 
-## Page 9
+## Page 11
 
 *Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.*
 
@@ -209,7 +240,7 @@
 
 - SFX: CRACK!
 
-## Page 10
+## Page 12
 
 *Clara fights with holy Latin, and Dylan answers from a beginner's textbook.*
 
@@ -230,7 +261,7 @@
 
 - CAPTION: The pendulum was still tracking his movement. *(adapted)*
 
-## Page 11
+## Page 13
 
 *Only Mark is left, and Dylan greets him like an old friend.*
 
@@ -257,7 +288,7 @@
 
 - CAPTION: Mark started laughing, a little longer than could be considered strictly appropriate. *(adapted)*
 
-## Page 12
+## Page 14
 
 *Dylan asks Mark to join BOOJUM, and Mark looks at the door.*
 
@@ -279,52 +310,88 @@
 - CAPTION: If he was going to survive this, he would have to think like Dylan.
 - CAPTION: The problem was, Dylan was insane.
 
-## Page 13
+## Page 15
 
-*Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.*
+*Magic comes back for everybody, and then the graduates get hold of it.*
 
 **Panel 1.** 1970s, under the newly cracked sky. A spotty teenager in a homemade wizard's cloak, waist up, stares at one green shoot that has just sprung from a dead flowerpot. The teenager is more shocked than anyone.
 
-- CAPTION: When the sky cracked, people noticed that their spells were starting to actually work. *(adapted)*
+- CAPTION: Thirty years ago, when the sky cracked, the assortment of hermeticists, Wiccans, and uncool teenagers practicing magic noticed that their spells were starting to actually work.
+
+**Panel 2.** A cheerful street market of magic. A witch in a tie-dyed dress, chest up, holds her glowing hands over an old man's bad knee, and he's already tapping his foot. Behind them a sailor has his boat blessed, and two shy strangers have just been pushed together by a delighted matchmaker.
+
+- CAPTION: A hundred different schools of witches and warlocks went around curing people’s illnesses and blessing sea voyages and helping people find their true loves.
+
+**Panel 3.** Three sleek young graduates in brand-new gray robes over striped college ties, chest up, shake hands with a fat senator in front of a marble building and smile for the cameras. At the left edge the witch in the tie-dyed dress is having her stall folded up by a policeman.
+
+- CAPTION: As usual, the well-connected Ivy League graduates won. They got a state monopoly as the American Board of Ritual Magic. *(adapted)*
+
+**Panel 4.** A long dim corridor lined with apprentices in gray, all sweeping. The one nearest us, chest up, was a boy when he started and now has a beard. He looks at us over his broom without hope.
+
+- CAPTION: Anyone who wanted to practice ritual magic had to complete an eight-year apprenticeship under a licensed ritual magician or face fines or imprisonment.
+
+## Page 16
+
+*Wilson's theory: magic is a placebo that works on Reality.*
+
+**Panel 1.** Robert Anton Wilson, chest up, in a bathrobe, sits in a kitchen chair, eyes twinkling, and holds up a sugar cube between finger and thumb like a jeweler with a diamond.
+
+- CAPTION: Then Robert Anton Wilson proposed a theory: ritual magic is to Reality as the placebo effect is to humans. *(adapted)*
 
 **Panel 2.** A kindly doctor in a white coat, stethoscope around the neck, holds out one small white pill to a child with a bandaged jaw, who already looks better. Both chest up.
 
-- CAPTION: Tell a human that a sugar pill will cure their toothache, and the toothache will disappear. *(adapted)*
+- CAPTION: Tell a human that a sugar pill will cure their toothache, and the pill will make the toothache disappear.
 
 **Panel 3.** Two happy, rumpled researchers in a back garden at dusk, waist up, arms flung wide and soaked to the skin in pouring rain. Wilson, at the left, wears a bathrobe as a magician's robe. Shea, at the right, holds up a handful of small blank wooden tiles in triumph.
 
-- CAPTION: Tell Reality that a ritual will make rain fall, and it will. Robert Anton Wilson called it placebomancy. Even a demon named with random Scrabble tiles worked. *(adapted)*
+- CAPTION: Tell Reality that a ritual will make rain fall, and the ritual will cause a downpour.
 
-**Panel 4.** A polished woman in an immaculate gray robe, chest up, smiles warmly at us like someone in a television commercial, one hand on a child's shoulder. Behind her, out of focus, Wilson is being led away by two policemen.
+**Panel 4.** Wilson, waist up, now in a proper gray robe with a false beard over his real one, is lit from below by flickering candles and spreads his arms like a great wizard. Shea, at the edge, solemnly works a bellows to make the smoke billow.
 
-- CAPTION: The Board had him locked up for unlicensed practice of magic. *(adapted)*
+- CAPTION: The job of a ritual magician, or placebomancer, was to perform a convincing wizard act, until finally Reality was well and truly bamboozled. *(adapted)*
 
-**Panel 5.** A young magician in plain street clothes, chest up, holds out empty hands to us in a dim garage. Nothing is happening. He knows that it never will again.
+**Panel 5.** Side by side in one garden, two identical chalk circles and two identical rain clouds, pouring equally hard. In the left circle stands a towering demon king with a unicorn's head and a crown. In the right circle stands a small, round, astonished demon that clearly has no idea what it is. Shea, chest up, in front, measures the rain in two identical jars.
 
-- CAPTION: Lose your license, and you couldn’t convince Reality of anything. *(adapted)*
+- CAPTION: One ritual invoked the demon Amdusias, a Great King of Hell. The other invoked Crhvano, seven letters pulled out at random from a bag of Scrabble tiles. Both worked alike. *(adapted)*
 
-## Page 14
+## Page 17
+
+*What losing a license does to a magician, and the apprentice who lost his.*
+
+**Panel 1.** A polished woman in an immaculate gray robe, chest up, smiles warmly at us like someone in a television commercial, one hand on a child's shoulder. Behind her, out of focus, Wilson is being led away by two policemen.
+
+- CAPTION: The Board answered by getting Wilson and Shea locked up for unlicensed practice of magic, then paying for TV ads. Our children were too important to allow charlatans to go on practicing untested magic spells. *(adapted)*
+
+**Panel 2.** A young magician in plain street clothes, chest up, holds out empty hands to us in a dim garage. Nothing is happening. He knows that it never will again.
+
+- CAPTION: Who would trust a placebo given by a doctor stripped of his medical diploma, dressed in street clothes, working out of his garage? A magician who lost his license would lose the ability to convince Reality of anything.
+
+**Panel 3.** A younger Dylan in a torn gray apprentice robe, chest up, is thrown out through tall oak doors by two robed officials. He is already smiling.
+
+- CAPTION: So nobody had been too worried when young apprentice magician Dylan Alvarez had pissed off one too many people, gotten expelled from the Board, and vowed revenge.
+
+## Page 18
 
 *Dylan's secret: he makes himself the protagonist, and the protagonist never dies.*
 
-**Panel 1.** A younger Dylan in a torn gray apprentice robe, chest up, is thrown out through tall oak doors by two robed officials. He is already smiling.
+**Panel 1.** A charismatic healer in a colorful tent, chest up, holds a bubbling blue flask up to a crowd whose faces shine with belief.
 
-- CAPTION: All the others expelled from the Board had begged to be let back in. Dylan declared war. And Reality had eaten it up. *(adapted)*
+- CAPTION: But people without medical degrees do hand out convincing placebos. They say the medical establishment is in cahoots against them, but they’ll show the fools, oh yes, they’ll show them all. *(adapted)*
 
-**Panel 2.** A charismatic healer in a colorful tent, chest up, holds a bubbling blue flask up to a crowd whose faces shine with belief.
+**Panel 2.** Dylan, chest up, in the torn gray robe, stands in the street outside the oak doors with his back to them, looks straight at us and winks. Behind him the doors have started to smolder.
 
-- CAPTION: Ambience was only a subset of a stronger power. The power of narrative. *(adapted)*
+- CAPTION: Ambience is really a subset of a stronger power. The power of narrative. Dylan declared that if the Board had set themselves at odds against him, so much worse for the Board. And Reality had eaten it up. *(adapted)*
 
 **Panel 3.** Dylan as he sees himself, painted like the greatest movie poster ever made: gigantic, low angle, robe and curls streaming in the wind, crooked staff raised against a blazing orange sun. Bullets curve politely around him. In the crowd at his feet every face, friend and enemy, looks up at him.
 
-- CAPTION: He always tried to be the protagonist of whatever story he was in.
-- CAPTION: And the protagonist never dies.
+- CAPTION: Can you imagine a story where a man lies in wait to assassinate the five masters of the Board, bursts out of the trap-door at the most theatrical possible moment, and then dies ignominiously, shot by a security guard? No? Neither can Reality. *(adapted)*
+- CAPTION: He always tried to be the protagonist of whatever story he was in, and the protagonist never dies.
 
 **Panel 4.** Back in the hall. Mark, very close, at the left, candlelight on one side of his face. He has understood the rule, and where that leaves him.
 
 - CAPTION: The protagonist’s old college buddy who has sold out to the establishment has no such protection.
 
-## Page 15
+## Page 19
 
 *Mark says no, and bets his life that killing him would spoil the story.*
 
@@ -350,7 +417,7 @@
 
 - DYLAN (speech): Just hang up another pendulum!
 
-## Page 16
+## Page 20
 
 *Mark thinks he has survived. Then the police arrive.*
 

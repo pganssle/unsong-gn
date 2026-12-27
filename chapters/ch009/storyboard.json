@@ -7,6 +7,61 @@
   "pages": [
     {
       "page": 1,
+      "layout_intent": "Two holy cities of kabbalah, and one of them is a joke. Or is it?",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-058",
+          "setting_time": "1570",
+          "characters": [],
+          "visual_description": "Tzfat at golden evening. Rabbi Isaac Luria, center, large, waist up, about thirty-five, in a white robe and head covering, dark beard, hand lifted in mid-sentence, teaches under an old olive tree. Students of every age press close around him, spellbound, faces lit. Behind them pale stone houses and blue doors climb the hill toward a radiant sky.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The holy city of traditional kabbalah is Tzfat in Israel, where Rabbi Isaac Luria taught and died.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L3-L7",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-025",
+          "setting_time": "2001",
+          "characters": [],
+          "visual_description": "Agloe, New York, on a gray weekday, laid out like an echo of the picture above. In the same place as the rabbi, a gas station attendant, waist up, leans on a pump under a bare tree with one hand lifted to stifle a yawn. In place of the students, three customers and a dog wait, all equally bored. Behind them a handful of plain wooden houses climb a small hill.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The holy city of modern kabbalah ought to be Agloe, New York.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L3-L7",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
       "layout_intent": "Two mapmakers invent a town to catch thieves.",
       "page_turn_beat": false,
       "panels": [
@@ -22,16 +77,16 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens",
+              "text": "Two mapmakers had just finished collecting geographic data for the definitive map of New York State.",
               "anchor": "top-left"
             },
             {
-              "text": "Two mapmakers had just finished the definitive map of New York State. They worried that other people might steal their work.",
+              "text": "They worried that other people might steal their work and pass it off as their own.",
               "anchor": "top-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L3-L8",
+          "source_span": "source/chapters/ch014.txt:L8-L9",
           "critical_info_ids": [
             "info-901"
           ]
@@ -48,12 +103,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "So they combined their initials to make the word AGLOE, and added it as a fake town.",
+              "text": "So they combined their initials to make the word AGLOE, then added it as a fake town on the map. Any other mapmakers whose work included Agloe would be revealed as plagiarists.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L3-L8",
+          "source_span": "source/chapters/ch014.txt:L8-L9",
           "critical_info_ids": [
             "info-901"
           ]
@@ -70,12 +125,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, and named it the Agloe General Store.",
+              "text": "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, found that the spot was named Agloe, and named his business AGLOE GENERAL STORE.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L3-L8",
+          "source_span": "source/chapters/ch014.txt:L8-L9",
           "critical_info_ids": [
             "info-901"
           ]
@@ -83,8 +138,8 @@
       ]
     },
     {
-      "page": 2,
-      "layout_intent": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+      "page": 3,
+      "layout_intent": "A fake town becomes a real one, and the mapmakers get a fright.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -93,18 +148,95 @@
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-025",
-          "setting_time": "1930s to 2001",
+          "setting_time": "1950s",
           "characters": [],
-          "visual_description": "Agloe on a busy summer day. The same storekeeper, older, laughs in the doorway of his shop with a baby on his arm, among farmers, children and a dog, all close together and seen from the waist up. The shop sign above is cropped out.",
+          "visual_description": "The same crossroads, twenty years later, and now there's a whole town. The storekeeper, older, large in the left foreground, waist up, stands with a baby on his arm and laughs with amazement at what has grown up around him. The very same two country roads still cross behind him, but now they are lined with houses, a white church, a school, a barber's shop, a diner and parked cars, and full of farmers, children on bicycles, a bride and groom and a dog. Fresh wooden frames of still more houses are going up at the edges.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The store was a success. Soon the town of Agloe sprang up in earnest.",
+              "text": "The store was a success, the location attracted more people, and soon the town of Agloe sprang up in earnest.",
               "anchor": "top-left"
+            },
+            {
+              "text": "Two cartographers add a town to a map. A few years later the same town appears on the territory.",
+              "anchor": "top-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L9-L22",
+          "source_span": "source/chapters/ch014.txt:L9-L16",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "high",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001",
+          "characters": [],
+          "visual_description": "A gloved hand holds the chalk that is drawing the outline of a country on dark floorboards by candlelight. The gray hem of a robe shows at the edge.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The territory has power over the map, but the map also has power over the territory. This is the kabbalah. The rest is just commentary.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L9-L16",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-025",
+          "setting_time": "1950s",
+          "characters": [],
+          "visual_description": "The two mapmakers, twenty years older, gray now, chest up, stand in the middle of the busy main street of the town that they made up. One holds their old map. They aren't laughing any more. They have taken off their hats, and they look the way people look in a church where someone has just answered back.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They stuck their name on the map to claim dominion, but dominion over the divine order producing both map and territory belongs only to God.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L9-L16",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "The fake town turns out to have a Name of God. Then the magicians arrive.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-025",
+          "setting_time": "2001",
+          "characters": [],
+          "visual_description": "An old kabbalist with a long white beard, face close to the page, traces a line with one finger. Four small points of gold light rise from the paper into the air in front of him. He nods. He has known this all his life.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Notarikon is an ancient kabbalistic technique in which words are generated from the initials of longer phrases. The most famous uses only four words: atah gibor le’olam A—-i, “thou art mighty forever, O Lord”. The initials become the Name AGLA.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L17-L22",
           "critical_info_ids": [
             "info-901"
           ]
@@ -113,42 +245,42 @@
           "panel": 2,
           "shot": "close-up",
           "angle": "eye-level",
-          "transition": "aspect-to-aspect",
+          "transition": "action-to-action",
           "setting_id": "set-025",
-          "setting_time": "1930s to 2001",
+          "setting_time": "2001",
           "characters": [],
-          "visual_description": "An old kabbalist with a long white beard, face close to the page, traces a line with one finger. Five small points of gold light rise from the paper into the air in front of him, and his eyes are enormous.",
+          "visual_description": "The same old kabbalist looks up sharply. Beside him a grinning young student, chest up, has leaned in and put one finger on the page, and now there are five points of gold light in the air. The old man's eyes are enormous.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Atah gibor le olam Elohim: “Thou art mighty forever, O Lord.” Take the initials, and you get AGLOE. This is not a coincidence.",
+              "text": "Does it have to be AGLA? “Le” and “olam” are two different words. And how about the more common Name “Elohim”? Then the formula becomes “atah gibor le olam Elohim,” and the Name becomes AGLOE.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L9-L22",
+          "source_span": "source/chapters/ch014.txt:L17-L22",
           "critical_info_ids": [
             "info-901"
           ]
         },
         {
           "panel": 3,
-          "shot": "close-up",
-          "angle": "high",
+          "shot": "medium close-up",
+          "angle": "eye-level",
           "transition": "action-to-action",
-          "setting_id": "set-026",
+          "setting_id": "set-025",
           "setting_time": "March 20, 2001",
           "characters": [],
-          "visual_description": "A gloved hand holds the chalk that is drawing the outline of a country on dark floorboards by candlelight. The gray hem of a robe shows at the edge.",
+          "visual_description": "Night in Agloe, 2001. The yawning gas station attendant, waist up, at the right, looks up from locking the pumps. Straight above the dark little crossroads hang five bright gold stars in a row. He scratches his head.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The territory has power over the map, but the map also has power over the territory.",
-              "anchor": "top"
+              "text": "This is not a coincidence because nothing is ever a coincidence.",
+              "anchor": "left"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L9-L22",
+          "source_span": "source/chapters/ch014.txt:L17-L22",
           "critical_info_ids": [
             "info-901"
           ]
@@ -172,12 +304,16 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "March 20, 2001. Tonight the leadership of the American Board of Ritual Magic was holding a special meeting in the hills outside town.",
+              "text": "Sometimes people who need a site with very specific kabbalistic properties find the town’s name and story conducive to their activities.",
+              "anchor": "top-center"
+            },
+            {
+              "text": "And so tonight the leadership of the American Board of Ritual Magic was holding a special meeting in an old mansion in the hills outside town.",
               "anchor": "top-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L9-L22",
+          "source_span": "source/chapters/ch014.txt:L17-L22",
           "critical_info_ids": [
             "info-901"
           ]
@@ -185,7 +321,7 @@
       ]
     },
     {
-      "page": 3,
+      "page": 5,
       "layout_intent": "Mark arrives, and doesn't like the trap door under Wyoming.",
       "page_turn_beat": false,
       "panels": [
@@ -356,7 +492,7 @@
       ]
     },
     {
-      "page": 4,
+      "page": 6,
       "layout_intent": "The other two arrive, and nobody else is worried.",
       "page_turn_beat": false,
       "panels": [
@@ -540,7 +676,7 @@
       ]
     },
     {
-      "page": 5,
+      "page": 7,
       "layout_intent": "The five archmages raise the circle, and the moon answers.",
       "page_turn_beat": false,
       "panels": [
@@ -725,7 +861,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 8,
       "layout_intent": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
       "page_turn_beat": false,
       "panels": [
@@ -971,7 +1107,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 9,
       "layout_intent": "The pendulum starts moving again, and it won't stop.",
       "page_turn_beat": true,
       "panels": [
@@ -1203,7 +1339,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 10,
       "layout_intent": "Dylan.",
       "page_turn_beat": false,
       "panels": [
@@ -1241,7 +1377,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 11,
       "layout_intent": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
       "page_turn_beat": false,
       "panels": [
@@ -1399,7 +1535,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 12,
       "layout_intent": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
       "page_turn_beat": false,
       "panels": [
@@ -1546,7 +1682,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 13,
       "layout_intent": "Only Mark is left, and Dylan greets him like an old friend.",
       "page_turn_beat": false,
       "panels": [
@@ -1736,7 +1872,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 14,
       "layout_intent": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
       "page_turn_beat": false,
       "panels": [
@@ -1885,8 +2021,8 @@
       ]
     },
     {
-      "page": 13,
-      "layout_intent": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+      "page": 15,
+      "layout_intent": "Magic comes back for everybody, and then the graduates get hold of it.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -1901,12 +2037,114 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "When the sky cracked, people noticed that their spells were starting to actually work.",
+              "text": "Thirty years ago, when the sky cracked, the assortment of hermeticists, Wiccans, and uncool teenagers practicing magic noticed that their spells were starting to actually work.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "source_span": "source/chapters/ch014.txt:L140-L150",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-027",
+          "setting_time": "1970s",
+          "characters": [],
+          "visual_description": "A cheerful street market of magic. A witch in a tie-dyed dress, chest up, holds her glowing hands over an old man's bad knee, and he's already tapping his foot. Behind them a sailor has his boat blessed, and two shy strangers have just been pushed together by a delighted matchmaker.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A hundred different schools of witches and warlocks went around curing people’s illnesses and blessing sea voyages and helping people find their true loves.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L140-L150",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-027",
+          "setting_time": "1970s",
+          "characters": [],
+          "visual_description": "Three sleek young graduates in brand-new gray robes over striped college ties, chest up, shake hands with a fat senator in front of a marble building and smile for the cameras. At the left edge the witch in the tie-dyed dress is having her stall folded up by a policeman.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "As usual, the well-connected Ivy League graduates won. They got a state monopoly as the American Board of Ritual Magic.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L140-L150",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-027",
+          "setting_time": "1980s",
+          "characters": [],
+          "visual_description": "A long dim corridor lined with apprentices in gray, all sweeping. The one nearest us, chest up, was a boy when he started and now has a beard. He looks at us over his broom without hope.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Anyone who wanted to practice ritual magic had to complete an eight-year apprenticeship under a licensed ritual magician or face fines or imprisonment.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L140-L150",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "layout_intent": "Wilson's theory: magic is a placebo that works on Reality.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-027",
+          "setting_time": "1980s",
+          "characters": [
+            {
+              "id": "extra-wilson",
+              "outfit": "as_card",
+              "expression": "twinkling",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Robert Anton Wilson, chest up, in a bathrobe, sits in a kitchen chair, eyes twinkling, and holds up a sugar cube between finger and thumb like a jeweler with a diamond.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then Robert Anton Wilson proposed a theory: ritual magic is to Reality as the placebo effect is to humans.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L151-L158",
           "critical_info_ids": [
             "info-905"
           ]
@@ -1923,12 +2161,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Tell a human that a sugar pill will cure their toothache, and the toothache will disappear.",
+              "text": "Tell a human that a sugar pill will cure their toothache, and the pill will make the toothache disappear.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "source_span": "source/chapters/ch014.txt:L151-L158",
           "critical_info_ids": [
             "info-905"
           ]
@@ -1958,18 +2196,89 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Tell Reality that a ritual will make rain fall, and it will. Robert Anton Wilson called it placebomancy. Even a demon named with random Scrabble tiles worked.",
+              "text": "Tell Reality that a ritual will make rain fall, and the ritual will cause a downpour.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "source_span": "source/chapters/ch014.txt:L151-L158",
           "critical_info_ids": [
             "info-905"
           ]
         },
         {
           "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-027",
+          "setting_time": "1980s",
+          "characters": [
+            {
+              "id": "extra-wilson",
+              "outfit": "as_card",
+              "expression": "great_wizard",
+              "position": "center"
+            },
+            {
+              "id": "extra-shea",
+              "outfit": "as_card",
+              "expression": "solemn_stagehand",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Wilson, waist up, now in a proper gray robe with a false beard over his real one, is lit from below by flickering candles and spreads his arms like a great wizard. Shea, at the edge, solemnly works a bellows to make the smoke billow.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The job of a ritual magician, or placebomancer, was to perform a convincing wizard act, until finally Reality was well and truly bamboozled.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L151-L158",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-027",
+          "setting_time": "1980s",
+          "characters": [
+            {
+              "id": "extra-shea",
+              "outfit": "as_card",
+              "expression": "measuring",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Side by side in one garden, two identical chalk circles and two identical rain clouds, pouring equally hard. In the left circle stands a towering demon king with a unicorn's head and a crown. In the right circle stands a small, round, astonished demon that clearly has no idea what it is. Shea, chest up, in front, measures the rain in two identical jars.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "One ritual invoked the demon Amdusias, a Great King of Hell. The other invoked Crhvano, seven letters pulled out at random from a bag of Scrabble tiles. Both worked alike.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L151-L158",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "layout_intent": "What losing a license does to a magician, and the apprentice who lost his.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
           "shot": "close-up",
           "angle": "eye-level",
           "transition": "aspect-to-aspect",
@@ -1980,18 +2289,18 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The Board had him locked up for unlicensed practice of magic.",
+              "text": "The Board answered by getting Wilson and Shea locked up for unlicensed practice of magic, then paying for TV ads. Our children were too important to allow charlatans to go on practicing untested magic spells.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "source_span": "source/chapters/ch014.txt:L159-L163",
           "critical_info_ids": [
             "info-905"
           ]
         },
         {
-          "panel": 5,
+          "panel": 2,
           "shot": "close-up",
           "angle": "eye-level",
           "transition": "aspect-to-aspect",
@@ -2002,30 +2311,23 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Lose your license, and you couldn’t convince Reality of anything.",
+              "text": "Who would trust a placebo given by a doctor stripped of his medical diploma, dressed in street clothes, working out of his garage? A magician who lost his license would lose the ability to convince Reality of anything.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "source_span": "source/chapters/ch014.txt:L159-L163",
           "critical_info_ids": [
             "info-905"
           ]
-        }
-      ]
-    },
-    {
-      "page": 14,
-      "layout_intent": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
-      "page_turn_beat": false,
-      "panels": [
+        },
         {
-          "panel": 1,
+          "panel": 3,
           "shot": "medium close-up",
           "angle": "eye-level",
-          "transition": "scene-to-scene",
+          "transition": "action-to-action",
           "setting_id": "set-027",
-          "setting_time": "Before 2001",
+          "setting_time": "1970s to 1990s",
           "characters": [
             {
               "id": "char-018",
@@ -2038,18 +2340,25 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "All the others expelled from the Board had begged to be let back in. Dylan declared war. And Reality had eaten it up.",
+              "text": "So nobody had been too worried when young apprentice magician Dylan Alvarez had pissed off one too many people, gotten expelled from the Board, and vowed revenge.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L154-L171",
+          "source_span": "source/chapters/ch014.txt:L159-L163",
           "critical_info_ids": [
             "info-905"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "layout_intent": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+      "page_turn_beat": false,
+      "panels": [
         {
-          "panel": 2,
+          "panel": 1,
           "shot": "close-up",
           "angle": "eye-level",
           "transition": "aspect-to-aspect",
@@ -2060,12 +2369,41 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Ambience was only a subset of a stronger power. The power of narrative.",
+              "text": "But people without medical degrees do hand out convincing placebos. They say the medical establishment is in cahoots against them, but they’ll show the fools, oh yes, they’ll show them all.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L154-L171",
+          "source_span": "source/chapters/ch014.txt:L164-L171",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-027",
+          "setting_time": "Before 2001",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "wink",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Dylan, chest up, in the torn gray robe, stands in the street outside the oak doors with his back to them, looks straight at us and winks. Behind him the doors have started to smolder.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ambience is really a subset of a stronger power. The power of narrative. Dylan declared that if the Board had set themselves at odds against him, so much worse for the Board. And Reality had eaten it up.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L164-L171",
           "critical_info_ids": [
             "info-905"
           ]
@@ -2089,16 +2427,16 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "He always tried to be the protagonist of whatever story he was in.",
+              "text": "Can you imagine a story where a man lies in wait to assassinate the five masters of the Board, bursts out of the trap-door at the most theatrical possible moment, and then dies ignominiously, shot by a security guard? No? Neither can Reality.",
               "anchor": "top-left"
             },
             {
-              "text": "And the protagonist never dies.",
+              "text": "He always tried to be the protagonist of whatever story he was in, and the protagonist never dies.",
               "anchor": "bottom"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L154-L171",
+          "source_span": "source/chapters/ch014.txt:L164-L171",
           "critical_info_ids": [
             "info-905"
           ]
@@ -2127,7 +2465,7 @@
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch014.txt:L154-L171",
+          "source_span": "source/chapters/ch014.txt:L164-L171",
           "critical_info_ids": [
             "info-905"
           ]
@@ -2135,7 +2473,7 @@
       ]
     },
     {
-      "page": 15,
+      "page": 19,
       "layout_intent": "Mark says no, and bets his life that killing him would spoil the story.",
       "page_turn_beat": false,
       "panels": [
@@ -2320,7 +2658,7 @@
       ]
     },
     {
-      "page": 16,
+      "page": 20,
       "layout_intent": "Mark thinks he has survived. Then the police arrive.",
       "page_turn_beat": false,
       "panels": [
