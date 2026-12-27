@@ -950,7 +950,7 @@
           ],
           "captions": [
             {
-              "text": "Ana was the Augustine Distinguished Scholar in Theodicy at Stanford and she hated this stuff.",
+              "text": "The system was evil. If it were not evil, it would not be the system. The persecuted are righteous; if they were not righteous, they would not be persecuted. Ana was the Augustine Distinguished Scholar in Theodicy at Stanford and she hated this stuff.",
               "purpose": "Ana's position",
               "fidelity": "verbatim"
             }
@@ -1319,6 +1319,11 @@
               "fidelity": "verbatim"
             },
             {
+              "text": "First came Reverend Stevens and his book. Then came the political movement, growing out of local Unitarian churches that insisted that God loved everyone alike and therefore everyone alike must know His Names.",
+              "purpose": "Unitarian movement core belief",
+              "fidelity": "verbatim"
+            },
+            {
               "text": "There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements.",
               "purpose": "Tier four",
               "fidelity": "verbatim"
@@ -1447,7 +1452,7 @@
           "dialogue": [
             {
               "speaker": "char-001",
-              "text": "She used the Name a second time, and ended up back in San Antonio with the first group of hooligans.",
+              "text": "She used the Name a second time, and ended up back in San Antonio with the first group of hooligans, because the complement of the situation’s complement is just the original situation.",
               "purpose": "Rule, twice",
               "fidelity": "verbatim"
             },
@@ -1737,6 +1742,11 @@
           "visual_brief": "Small plain panel: Aaron, utterly solemn, turning a page of sheet music.",
           "dialogue": [],
           "captions": [
+            {
+              "text": "A revolution was coming, and we were going to be ready for it. Nobody was going to get a monopoly on the Divine without fighting for it.",
+              "purpose": "Choir mission statement",
+              "fidelity": "verbatim"
+            },
             {
               "text": "And that was why every Wednesday night the choir of the Unitarian Church would meet in secret and sing the hidden transcendent Names of God in Pig Latin.",
               "purpose": "Punchline",
