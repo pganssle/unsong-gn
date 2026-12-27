@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the GitHub Pages site from ``releases.json``.
 
-Writes ``index.html``, the RSS feeds ``chapters.xml`` and ``books.xml``, and a
+Writes ``index.html``, the RSS feeds ``chapters.xml``, ``books.xml`` and ``pages.xml``, and a
 web reader in ``read/``. Everything shows only the current version of each
 chapter or volume. The files to download stay on GitHub Releases.
 """
@@ -9,8 +9,9 @@ chapter or volume. The files to download stay on GitHub Releases.
 from __future__ import annotations
 
 import argparse
-from collections.abc import Collection, Sequence
+from collections.abc import Collection, Mapping, Sequence
 import dataclasses
+import datetime
 import email.utils
 import html
 import pathlib
@@ -116,6 +117,14 @@ FEEDS: Final = (
 )
 
 
+PAGES_FEED: Final = Feed(
+    "pages.xml",
+    "Unsong graphic novel: pages",
+    "Every page, with new and redrawn ones first.",
+    frozenset({release_manifest.Kind.CHAPTER}),
+)
+
+
 def current_entries(
     manifest: release_manifest.Manifest, kinds: Collection[release_manifest.Kind]
 ) -> tuple[Entry, ...]:
@@ -140,8 +149,8 @@ def reader_path(issue: release_manifest.Artifact) -> str:
     return web_reader.ComicPage(issue, 0).path
 
 
-def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
-    """Render RSS 2.0. A new version gets a new GUID, so readers show it as unread."""
+def start_feed(feed: Feed, updated: datetime.datetime | None) -> tuple[ET.Element, ET.Element]:
+    """Return a new RSS 2.0 document and the channel to put its items in."""
     ET.register_namespace("atom", ATOM)
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
@@ -156,9 +165,77 @@ def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
         rel="self",
         type="application/rss+xml",
     )
+    if updated:
+        ET.SubElement(channel, "lastBuildDate").text = email.utils.format_datetime(updated)
+    return rss, channel
+
+
+def finish_feed(rss: ET.Element) -> bytes:
+    ET.indent(rss)
+    return ET.tostring(rss, encoding="utf-8", xml_declaration=True) + b"\n"
+
+
+@dataclasses.dataclass(frozen=True)
+class PageHistory:
+    """When a page's current image was first released, and whether it replaced another one."""
+
+    released: datetime.datetime
+    redrawn: bool
+
+
+def page_histories(manifest: release_manifest.Manifest) -> Mapping[tuple[str, str], PageHistory]:
+    """Find the history of every image, by issue ID and blob.
+
+    A page that only moved to another number has the same image, so it doesn't count as new.
+    """
+    histories: dict[tuple[str, str], PageHistory] = {}
+    names: set[tuple[str, str]] = set()
+    for release in manifest.releases:
+        for artifact in release.artifacts:
+            for page in artifact.pages:
+                redrawn = (artifact.id, page.name) in names
+                histories.setdefault((artifact.id, page.blob), PageHistory(release.date, redrawn))
+            names |= {(artifact.id, page.name) for page in artifact.pages}
+    return histories
+
+
+def render_pages_feed(manifest: release_manifest.Manifest) -> bytes:
+    """Render a feed with one item for each page of the comic. A redrawn page is a new item."""
+    histories = page_histories(manifest)
+    pages = [page for page in web_reader.released_pages(manifest) if page.blob]
+    # Pages released together are a second apart, so that readers keep them in order.
+    dated = sorted(
+        (
+            (histories[page.source.id, page.blob].released + datetime.timedelta(seconds=place), page)
+            for place, page in enumerate(pages)
+        ),
+        key=lambda pair: pair[0],
+        reverse=True,
+    )
+    rss, channel = start_feed(PAGES_FEED, dated[0][0] if dated else None)
+    for date, page in dated:
+        issue = page.source.title.partition(": ")[0]
+        redrawn = " (redrawn)" if histories[page.source.id, page.blob].redrawn else ""
+        url = release_manifest.SITE_URL + page.path
+        image = release_manifest.SITE_URL + page.image
+        item = ET.SubElement(channel, "item")
+        ET.SubElement(item, "title").text = f"{issue}, {page.label}{redrawn}"
+        ET.SubElement(item, "link").text = url
+        ET.SubElement(item, "guid", isPermaLink="false").text = (
+            f"{release_manifest.REPOSITORY_URL}#{page.source.id}-{page.blob}"
+        )
+        ET.SubElement(item, "pubDate").text = email.utils.format_datetime(date)
+        alt = html.escape(f"{page.source.title}, {page.label}")
+        ET.SubElement(item, "description").text = (
+            f'<p><a href="{html.escape(url)}"><img src="{html.escape(image)}" alt="{alt}"></a></p>'
+        )
+    return finish_feed(rss)
+
+
+def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
+    """Render a feed of files. A new version gets a new GUID, so readers show it as unread."""
     entries = sorted(current_entries(manifest, feed.kinds), key=lambda entry: entry.release.date, reverse=True)
-    if entries:
-        ET.SubElement(channel, "lastBuildDate").text = email.utils.format_datetime(entries[0].release.date)
+    rss, channel = start_feed(feed, entries[0].release.date if entries else None)
     for entry in entries:
         artifact = entry.artifact
         item = ET.SubElement(channel, "item")
@@ -183,8 +260,7 @@ def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
             length=str(preferred.size),
             type=MIME_TYPES[preferred.format],
         )
-    ET.indent(rss)
-    return ET.tostring(rss, encoding="utf-8", xml_declaration=True) + b"\n"
+    return finish_feed(rss)
 
 
 def render_details(entry: Entry) -> str:
@@ -241,7 +317,7 @@ def render_index(manifest: release_manifest.Manifest, covers: Collection[str] = 
         cover = f'<a href="{comic_pages[0].path}">{cover}</a>'
     feed_tags = "\n".join(
         f'<link rel="alternate" type="application/rss+xml" title="{feed.title}" href="{feed.filename}">'
-        for feed in FEEDS
+        for feed in (*FEEDS, PAGES_FEED)
     )
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -268,8 +344,9 @@ def render_index(manifest: release_manifest.Manifest, covers: Collection[str] = 
 {f"<h2>Issues</h2>\n<ul>\n{issues}\n</ul>" if issues else "<p>Nothing has been released yet.</p>"}
 </main>
 <footer class="wrap meta">
+<a href="{release_manifest.REPOSITORY_URL}">GitHub</a> ·
 <a href="{release_manifest.REPOSITORY_URL}/releases">Older versions</a> ·
-RSS: <a href="chapters.xml">issues</a>, <a href="books.xml">books</a>
+RSS: <a href="pages.xml">pages</a>, <a href="chapters.xml">issues</a>, <a href="books.xml">books</a>
 </footer>
 </body>
 </html>
@@ -295,6 +372,7 @@ def build_site(
     (output_dir / "index.html").write_text(index, encoding="utf-8")
     for feed in FEEDS:
         (output_dir / feed.filename).write_bytes(render_feed(feed, manifest))
+    (output_dir / PAGES_FEED.filename).write_bytes(render_pages_feed(manifest))
     web_reader.build_reader(manifest, repository, output_dir, cover_names)
 
 
