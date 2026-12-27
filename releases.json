@@ -1066,6 +1066,89 @@
           }
         }
       ]
+    },
+    {
+      "tag": "2026.12.27.5",
+      "date": "2026-12-27T17:08:31+00:00",
+      "title": "2026.12.27.5: Issue 10",
+      "notes": "Publish Chapter 10 (11 pages, With Art Celestial): full verbatim Shimon bar Yochai epigraph, alabaster Uriel, 6-panel kitchen-rain split, unplugged household stove, and 10-Sephirot Tree of Life.",
+      "artifacts": [
+        {
+          "id": "ch010",
+          "kind": "chapter",
+          "version": 0,
+          "title": "Issue 10: Chapter 9: With Art Celestial",
+          "fingerprint": "5371a1e96f4f0e9d2f7ce6c4af364be26152d238f2e7678b2d53a520181db9ad",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch010-v0.pdf",
+              "size": 6108125,
+              "sha256": "21b76faad01cb9f860f166d458db63b543305c8f0917cce7615fb3093ed7f747"
+            },
+            {
+              "name": "unsong-ch010-v0.cbz",
+              "size": 9634335,
+              "sha256": "de5696d6df2d15800f422536ac444881886916ef370f7e51be613834d700cfab"
+            },
+            {
+              "name": "unsong-ch010-v0.epub",
+              "size": 8791041,
+              "sha256": "2865a2af7facdb2dfc0a072e5122d617970f403979739f01b033919445f0ebae"
+            }
+          ],
+          "pages": {
+            "page-001.png": "f1c51fef0f85524f679317a0bc8ec6527ab3b19775890d25f3616a5ccedc9373",
+            "page-002.png": "b38a8f50a3feb3e0027bfc61b1142a1fc6171ca1bb4831fa3587ff71a87c60c1",
+            "page-003.png": "084173798a4f0bc536b1f0cdfcfa586d2c20d46f6fbe3a2b059174a702fe4049",
+            "page-004.png": "ae6126260b78a11d9838f9fd4b06bfe75462c8fb8ce1d277235900ec777385cf",
+            "page-005.png": "890434d39e1e0c70a65d785c31a5d832753be4e6f0c15c530e713f538ef08541",
+            "page-006.png": "abc0c022f64b1c6110d1e5e56e3f7c61c18ac68a4f7a92f92a717934b22f8024",
+            "page-007.png": "5f7f421a22566bb5ff7d631cf2095519cf6dc97eb1f5500998111327b2f2bd80",
+            "page-008.png": "fb336b0c524ec3e3f6e87ad60998178fc44321f2d4e9ccd5bde866abe559a7ba",
+            "page-009.png": "a973995366a5ce5994de48d91707354b315fd2bc7fb4144be92006e621fdb15c",
+            "page-010.png": "9c200650eb4d3307666cc6331e83e306a46a5c2195d3b871974b97ba85aae919",
+            "page-011.png": "44e40ff0c161d91b78920066639044d706d83444ade97df0138d2f34c4a6ba53"
+          }
+        },
+        {
+          "id": "book-1",
+          "kind": "book",
+          "version": 6,
+          "title": "Book I: Genesis",
+          "fingerprint": "7acd58fddb9deeb6c6328c7430791f5390c2f935366e193cb21cedb68de961fe",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-book-1-v6.pdf",
+              "size": 79014888,
+              "sha256": "e58dbef2811ab8f440fcb6670df5aa3cca3ef3fc39e7ca9a0fa2bc01f9773e09"
+            },
+            {
+              "name": "unsong-book-1-v6.cbz",
+              "size": 125005940,
+              "sha256": "68e84495ccd25a516beda44b65a831459ca9edc8d63013a70d12fc99bf20f469"
+            },
+            {
+              "name": "unsong-book-1-v6.epub",
+              "size": 114170035,
+              "sha256": "a51f48aec1cde158cf0a128105de774571126e67600d6bc22f78919d095c1b0e"
+            }
+          ],
+          "contents": {
+            "ch001": 1,
+            "ch002": 0,
+            "ch003": 2,
+            "ch004": 0,
+            "ch005": 1,
+            "ch006": 4,
+            "ch007": 2,
+            "ch008": 1,
+            "ch009": 0,
+            "ch010": 0
+          }
+        }
+      ]
     }
   ]
 }
