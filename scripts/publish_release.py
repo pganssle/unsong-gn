@@ -42,7 +42,7 @@ RENDER_VERSION: Final = 1
 """Increase this to re-release everything after changing how files are rendered."""
 MANIFEST_NAME: Final = "releases.json"
 COVERS_DIR: Final = pathlib.PurePosixPath("site/covers")
-COVER_SIZE: Final = (480, 720)
+COVER_WIDTH: Final = 1400
 PAGES_WORKFLOW: Final = "pages.yml"
 COVER: Final = build_release.DEFAULT_COVER.relative_to(build_release.REPO_ROOT)
 PLAN_PATHS: Final = tuple(path.relative_to(build_release.REPO_ROOT) for _, path in build_release.BOOK_PLANS)
@@ -287,13 +287,14 @@ def build_artifact(
 
 
 def write_cover(staging: pathlib.Path, target: pathlib.Path) -> None:
-    """Save a small copy of a volume's cover for the index."""
+    """Save a copy of a volume's cover for the site, cropped to the shape of a page."""
     source = staging / COVER
     if not source.is_file():
         return
     target.parent.mkdir(parents=True, exist_ok=True)
     with Image.open(source) as image:
-        cover = ImageOps.fit(image.convert("RGB"), COVER_SIZE, Image.Resampling.LANCZOS)
+        width = min(COVER_WIDTH, image.width)
+        cover = ImageOps.fit(image.convert("RGB"), (width, width * 3 // 2), Image.Resampling.LANCZOS)
     cover.save(target, "JPEG", quality=82, optimize=True)
 
 
