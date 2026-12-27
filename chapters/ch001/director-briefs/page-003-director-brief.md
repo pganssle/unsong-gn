@@ -1,45 +1,39 @@
-# Director Brief — Chapter 1, Page 003 (`ch001`)
+# Director Brief — ch001, Page 003
 
 ## Page purpose
-Establish UNSONG's bureaucratic copyright enforcement and hit Aaron with the humiliating $70 citation for speaking the Wakening Name directly, while visually confirming the officer has NO Hebrew Sentinel tattoos above his ears.
+Explain what kabbalah is, how Names scale in length and power, and how American capitalism turned prophetic revelation into cubicle drones.
 
 ## Source trace
-- `source/chapters/ch004.txt:L34-L49`
+- `source/chapters/ch004.txt:L15-L19`
 
 ## Reference lock
-- Style benchmarks: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-2-unitarian-choir-v3.png`, `visual-bible/style-bakeoff/hybrid-blacksad-monstress/scene-1-interrogation.png`, `visual-bible/style.md`
-- Character cards: `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller WITH glasses), `visual-bible/characters/char-003/reference-card.png` (UNSONG Officer in crisp black uniform, completely bare skin above both ears)
-- Target output: `chapters/ch001/finished-pages/page-003.png`
+- Style guide: `visual-bible/style.md`
+- Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png` and `chapters/ch006/finished-pages/page-001.png`.
+- Character references: No character reference required.
+- Art output, unlettered: `chapters/ch001/clean-art/page-003.png`
+- Finished page, after lettering: `chapters/ch001/finished-pages/page-003.png`
 
 ## Page layout
-A4 portrait (2:3), left-to-right reading order. Four panels:
-- Panel 1 (top **full-bleed** wide panel, 32% height): Over-the-shoulder from Aaron onto the UNSONG officer across a bare office table; on the right side, a circular close-up inset with fine brass Art Deco rim zooming in on the officer's bare temple above his ear, with the warm parchment caption box **anchored DIRECTLY BENEATH the circular inset**.
-- Panel 2 (middle wide two-shot, 26% height): Side-angle corporate table confrontation.
-- Bottom row (42% height, split left/right): Panel 3 (left, 52% width) close-up of the `$70.00` UNSONG fine slip being torn off and slid across the desk; Panel 4 (right, 48% width) doorway dismissal with awkward paternal pat on Aaron's shoulder.
+Portrait 2:3 comic page, 4 panels (wide top, two equal middle panels side by side, wide bottom).
 
 ## Panel directives
-- Panel 1 (full-bleed top): Brightly lit fluorescent empty office. Over-the-shoulder from Aaron (wearing glasses, dark gray hoodie, seen naturally from behind/left) onto the black-uniformed UNSONG officer smiling like a cop pretending to be a therapist. Right side: circular close-up inset zooming onto the officer's temple above his ear—COMPLETELY BARE SKIN, ZERO TATTOOS. Warm parchment caption box placed **directly underneath** the circular inset.
-- Panel 2 (middle wide): Officer leans forward lecturing; Aaron (with glasses) sits hunched and guarded across the bare gray table.
-- Panel 3 (bottom-left): High desk-level close-up of uniformed hand tearing off an official UNSONG fine slip (tiny ornate UNSONG seal) reading `$70.00` and sliding it across the desk.
-- Panel 4 (bottom-right): Doorway shot; officer gives Aaron an uncomfortable, heavy paternal pat on the shoulder; Aaron's jaw is tight behind his glasses.
+- Panel 1 (top, full width, 26% height): Split cosmic-to-mundane watercolor motif — Biblical Israel map echoing a glowing tree of law, a spiral galaxy, and Countenance's cubicle grid.
+- Panel 2 (middle-left, 44% width, 34% height): Golden light beam shattering an ancient stone city beneath a blinding 72-letter sun.
+- Panel 3 (middle-right, 44% width, 34% height): Old-world sage praying by candlelight beneath a descending angelic wingtip.
+- Panel 4 (bottom, full width, 32% height): Endless rows of minimum-wage cubicle workers chanting at blank monitors watched from a glass mezzanine above.
 
 ## Text directives
-- Warm parchment rectangular narration boxes (`#F6ECD8`) and crisp speech bubbles; exact English text:
-  - Panel 1 officer speech bubble (left/center): `Have you been feeling tired lately?`
-  - Panel 1 parchment caption (**DIRECTLY BENEATH the circular ear inset**): `No Hebrew Sentinel tattoos above his ears. He didn't track me—he's just the guy sent to do the dirty work.`
-  - Panel 2 officer speech bubble: `We had a report of someone speaking the Wakening Name directly. No licensed scroll.`
-  - Panel 2 Aaron speech bubble: `The coffee machine was broken... I left my scroll wheel at home. I'm sorry.`
-  - Panel 3 officer speech bubble: `It's not fair to the people who own the Names. Right?`
-  - Panel 3 SFX: `RIP`
-  - Panel 3 parchment caption: `Seventy dollars. A whole day's pay. Seventy nations after Babel. Seventy years of copyright. A bitter, hopeless number.`
-  - Panel 4 Aaron speech bubble: `...Right.`
-  - Panel 4 parchment caption: `Worst of all—I'd missed my break.`
+- Panel 1, 1 (top-left), caption: `God created Man in His own image, but He created everything else in His own image too. By learning the structure of one entity, like Biblical Israel, we learn facts that carry over to other structures, like the moral law, or the purpose of the universe, or my workday.`
+- Panel 1, 2 (bottom-right), caption: `This is the kabbalah. The rest is just commentary. Very, very difficult commentary, written in Martian, waiting to devour the unwary.`
+- Panel 2, 1 (top), caption: `In general, the longer a Name, the harder to discover but the more powerful its effects. The longest known was the Wrathful Name, fifty letters. When spoken it levelled cities.`
+- Panel 2, 2 (bottom), caption: `The Sepher Raziel predicted that the Shem haMephorash—the Explicit Name which would capture God’s full essence and bestow near-omnipotence upon the speaker—would be seventy-two letters.`
+- Panel 3, 1 (top), caption: `People discovered the first few Names of God through deep understanding of Torah, through silent prayer and meditation, or even through direct revelation from angels.`
+- Panel 4, 1 (top-left), caption: `But American capitalism took one look at prophetic inspiration and decided it lacked a certain ability to be forced upon an army of low-paid interchangeable drones.`
+- Panel 4, 2 (bottom-right), caption: `Thus the modern method: hire people at minimum wage to chant all the words that might be Names of God, and see whether one of them starts glowing with holy light or summoning an angelic host. If so, copyright the Name and make a fortune.`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel page painted in bright clean Blacksad European watercolor with warm parchment narration boxes and realistic 2017 contemporary clothing. Match Aaron Smith-Teller (WITH glasses, dark gray hoodie) from `visual-bible/characters/char-001/reference-card.png` and the UNSONG Officer (crisp black uniform, bare skin above ears) from `visual-bible/characters/char-003/reference-card.png`. Panel 1 (top full-bleed): over-the-shoulder from Aaron onto the smiling UNSONG officer; on the right, circular close-up inset (subtle brass Art Deco rim) showing completely bare skin above the officer's ear with the parchment caption anchored DIRECTLY BENEATH the circle. Panel 2: wide two-shot across bare office table. Panel 3 (bottom-left): close-up of `$70.00` UNSONG fine slip being torn off (`RIP`). Panel 4 (bottom-right): awkward paternal shoulder pat at doorway. Include all exact captions and dialogue cleanly. Output: `chapters/ch001/finished-pages/page-003.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and rich Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, 4 panels (wide top, two equal middle panels, wide bottom). Wordless painted artwork with zero writing, speech balloons, caption boxes, or monitor text. Output: `chapters/ch001/clean-art/page-003.png`.
 
 ## QC checklist
-- Sentinel-tattoo caption sits DIRECTLY beneath the circular bare-ear inset.
-- Officer has zero tattoos above his ears; Aaron wears glasses consistently.
-- Clean warm parchment narration boxes; zero typos.
-- Output saved to `chapters/ch001/finished-pages/page-003.png`.
+- Art: zero writing, balloons, boxes, or monitor text.
+- Lettering: all seven verbatim captions match `source/chapters/ch004.txt:L15-L19`.

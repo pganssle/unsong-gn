@@ -1,44 +1,45 @@
 # Director Brief — Chapter 1, Page 005 (`ch001`)
 
 ## Page purpose
-Deliver the transcendent cosmic-biblical epiphany of the 58-letter *neshamah* Name—contrasting Aaron's drab Palo Alto cubicle against luminous visions of 16th-century Prague's golem and God animating Adam from Eden's clay—ending on Aaron's quiet, electrifying realization that Countenance will never find it.
+Establish UNSONG's bureaucratic copyright enforcement and hit Aaron with the humiliating $70 citation for speaking the Wakening Name directly, while visually confirming the officer has NO Hebrew Sentinel tattoos above his ears.
 
 ## Source trace
-- `source/chapters/ch004.txt:L65-L71`
+- `source/chapters/ch004.txt:L34-L49`
 
 ## Reference lock
-- Style benchmarks: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png`, `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-2-unitarian-choir-v3.png`, `visual-bible/style.md`
-- Character cards: `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller WITH glasses)
+- Style benchmarks: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-2-unitarian-choir-v3.png`, `visual-bible/style-bakeoff/hybrid-blacksad-monstress/scene-1-interrogation.png`, `visual-bible/style.md`
+- Character cards: `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller WITH glasses), `visual-bible/characters/char-003/reference-card.png` (UNSONG Officer in crisp black uniform, completely bare skin above both ears)
 - Target output: `chapters/ch001/finished-pages/page-005.png`
 
 ## Page layout
-A4 portrait (2:3), left-to-right reading order:
-- Panel 1 (left **full-bleed** tall vertical splash, 52% width × 100% height): Soaring column of incandescent gold-white divine light pouring down through the gray office ceiling onto Aaron in his cubicle, etched with radiant *Monstress*-style Kabbalistic Tree-of-Life / celestial geometry rings.
-- Right column (48% width, 3 stacked panels with crisp gutters):
-  - Panel 2a (top-right, 33% height): Luminous watercolor vision of an old rabbi in 16th-century Prague standing beside a silent clay golem.
-  - Panel 2b (middle-right, 33% height): Radiant vision of Eden's red clay rising into the figure of a man as luminous eyes open with sudden wonder.
-  - Panel 3 (bottom-right, 34% height): Quiet close-up of Aaron back in the mundane gray cubicle after the light fades—eyes gleaming behind his glasses with a slow, exhilarated, dangerous grin.
+A4 portrait (2:3), left-to-right reading order. Four panels:
+- Panel 1 (top **full-bleed** wide panel, 32% height): Over-the-shoulder from Aaron onto the UNSONG officer across a bare office table; on the right side, a circular close-up inset with fine brass Art Deco rim zooming in on the officer's bare temple above his ear, with the warm parchment caption box **anchored DIRECTLY BENEATH the circular inset**.
+- Panel 2 (middle wide two-shot, 26% height): Side-angle corporate table confrontation.
+- Bottom row (42% height, split left/right): Panel 3 (left, 52% width) close-up of the `$70.00` UNSONG fine slip being torn off and slid across the desk; Panel 4 (right, 48% width) doorway dismissal with awkward paternal pat on Aaron's shoulder.
 
 ## Panel directives
-- Panel 1 (full-bleed left vertical splash): Heroic low angle. A blazing cathedral-like pillar of golden-white light engulfs Aaron (wearing glasses, gray hoodie) in his gray cubicle; papers lift gently in the radiance, intricate *Monstress*-style sacred geometric rings and faint Hebrew-inspired light filigree blooming around him.
-- Panel 2a (top-right): Old bearded rabbi in 16th-century Prague candlelight looking solemnly at a massive silent clay golem.
-- Panel 2b (middle-right): Red earth of Eden swirling upward in golden wind into a sculpted human figure whose eyes ignite with awe and consciousness.
-- Panel 3 (bottom-right): Return to cool fluorescent gray office lighting; tight close-up on Aaron's face behind his glasses, hair slightly tousled, eyes bright with manic clarity and a slow triumphant smile.
+- Panel 1 (full-bleed top): Brightly lit fluorescent empty office. Over-the-shoulder from Aaron (wearing glasses, dark gray hoodie, seen naturally from behind/left) onto the black-uniformed UNSONG officer smiling like a cop pretending to be a therapist. Right side: circular close-up inset zooming onto the officer's temple above his ear—COMPLETELY BARE SKIN, ZERO TATTOOS. Warm parchment caption box placed **directly underneath** the circular inset.
+- Panel 2 (middle wide): Officer leans forward lecturing; Aaron (with glasses) sits hunched and guarded across the bare gray table.
+- Panel 3 (bottom-left): High desk-level close-up of uniformed hand tearing off an official UNSONG fine slip (tiny ornate UNSONG seal) reading `$70.00` and sliding it across the desk.
+- Panel 4 (bottom-right): Doorway shot; officer gives Aaron an uncomfortable, heavy paternal pat on the shoulder; Aaron's jaw is tight behind his glasses.
 
 ## Text directives
-- Clean warm parchment rectangular narration boxes (`#F6ECD8`) and subtle resonant SFX:
-  - Panel 1 top-left parchment caption: `The heavens opened and poured into me. My soul rang like a bell.`
-  - Panel 1 SFX (delicate golden lettering): `SHIIIIING`
-  - Panel 2a parchment caption: `Four hundred years ago in Prague, they knew you could give a golem animal life, even the moral soul—but never the neshamah, the divine spark.`
-  - Panel 2b parchment caption: `Six thousand years ago, God spoke a third Name over Eden's clay, and the dust became aware it was dust.`
-  - Panel 3 top parchment caption: `And that third Name was fifty-eight letters long. Ending in ...MEH-MEH-MEH-MEH-MEH-MEH.`
-  - Panel 3 bottom parchment caption: `Six syllables longer than anything my computer fed me. Countenance would never find it. It was mine.`
+- Warm parchment rectangular narration boxes (`#F6ECD8`) and crisp speech bubbles; exact English text:
+  - Panel 1 officer speech bubble (left/center): `Have you been feeling tired lately?`
+  - Panel 1 parchment caption (**DIRECTLY BENEATH the circular ear inset**): `No Hebrew Sentinel tattoos above his ears. He didn't track me—he's just the guy sent to do the dirty work.`
+  - Panel 2 officer speech bubble: `We had a report of someone speaking the Wakening Name directly. No licensed scroll.`
+  - Panel 2 Aaron speech bubble: `The coffee machine was broken... I left my scroll wheel at home. I'm sorry.`
+  - Panel 3 officer speech bubble: `It's not fair to the people who own the Names. Right?`
+  - Panel 3 SFX: `RIP`
+  - Panel 3 parchment caption: `Seventy dollars. A whole day's pay. Seventy nations after Babel. Seventy years of copyright. A bitter, hopeless number.`
+  - Panel 4 Aaron speech bubble: `...Right.`
+  - Panel 4 parchment caption: `Worst of all—I'd missed my break.`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel page painted in bright, luminous Blacksad European watercolor with warm parchment narration boxes. Match Aaron Smith-Teller (WITH glasses, dark gray hoodie) from `visual-bible/characters/char-001/reference-card.png`. Left half (full-bleed vertical splash): towering pillar of incandescent gold-white holy light etched with intricate Monstress-style celestial filigree and Kabbalistic rings pouring through a gray office ceiling onto Aaron (`SHIIIIING`), papers lifting. Right column stacked 3 panels: (top) 16th-century Prague rabbi beside a silent clay golem; (middle) Eden's red clay awakening into a man with luminous wondering eyes; (bottom) quiet cool-gray close-up on Aaron's face behind his glasses wearing a slow exhilarated grin. Include all exact captions cleanly. Output: `chapters/ch001/finished-pages/page-005.png`.
+Monstress-first cinematic graphic novel page painted in bright clean Blacksad European watercolor with warm parchment narration boxes and realistic 2017 contemporary clothing. Match Aaron Smith-Teller (WITH glasses, dark gray hoodie) from `visual-bible/characters/char-001/reference-card.png` and the UNSONG Officer (crisp black uniform, bare skin above ears) from `visual-bible/characters/char-003/reference-card.png`. Panel 1 (top full-bleed): over-the-shoulder from Aaron onto the smiling UNSONG officer; on the right, circular close-up inset (subtle brass Art Deco rim) showing completely bare skin above the officer's ear with the parchment caption anchored DIRECTLY BENEATH the circle. Panel 2: wide two-shot across bare office table. Panel 3 (bottom-left): close-up of `$70.00` UNSONG fine slip being torn off (`RIP`). Panel 4 (bottom-right): awkward paternal shoulder pat at doorway. Include all exact captions and dialogue cleanly. Output: `chapters/ch001/finished-pages/page-005.png`.
 
 ## QC checklist
-- Full-bleed left vertical splash with ornate inscribed sacred geometry.
-- Aaron wears glasses consistently in Panels 1 and 3.
-- Bright, clean watercolor contrast (incandescent gold vs. cool gray office).
+- Sentinel-tattoo caption sits DIRECTLY beneath the circular bare-ear inset.
+- Officer has zero tattoos above his ears; Aaron wears glasses consistently.
+- Clean warm parchment narration boxes; zero typos.
 - Output saved to `chapters/ch001/finished-pages/page-005.png`.

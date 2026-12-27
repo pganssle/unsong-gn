@@ -1,0 +1,182 @@
+{
+  "art": "chapters/ch001/clean-art/page-004.png",
+  "panels": [
+    [
+      110,
+      114,
+      1005,
+      1044
+    ],
+    [
+      1042,
+      114,
+      1934,
+      1044
+    ],
+    [
+      110,
+      1082,
+      1934,
+      1995
+    ],
+    [
+      110,
+      2034,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      270,
+      420,
+      480,
+      810
+    ],
+    [
+      760,
+      640,
+      990,
+      810
+    ],
+    [
+      1050,
+      370,
+      1928,
+      803
+    ],
+    [
+      635,
+      1150,
+      855,
+      1410
+    ],
+    [
+      420,
+      1445,
+      995,
+      1990
+    ],
+    [
+      1150,
+      1430,
+      1510,
+      1890
+    ],
+    [
+      720,
+      2285,
+      965,
+      2565
+    ],
+    [
+      1435,
+      2085,
+      1635,
+      2340
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        134
+      ],
+      "size": 31,
+      "lead": 38,
+      "lines": [
+        "There are twenty-two Hebrew letters, and so 22^36",
+        "thirty-six letter Hebrew words. Even with thousands of",
+        "minimum-wage drones like myself, it takes millions of",
+        "years to exhaust all of them."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        813
+      ],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "God is awesome in majesty and infinite in glory. He’s not",
+        "going to have a stupid name like GLBLGLGLBLBLGLFLFLBG.",
+        "With enough understanding of Adam Kadmon, the secret",
+        "structure of everything, you could constrain the set of",
+        "possible Names."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1079,
+        160
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "Gebron and Eleazar’s classic textbook says that only four",
+        "kabbalists have ever gazed upon Adam Kadmon bare.",
+        "Rabbi Isaac Luria. The archangel Uriel. The Comet King."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1480,
+        880
+      ],
+      "lines": [
+        "And an eight year old girl."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        1104
+      ],
+      "size": 28,
+      "lead": 35,
+      "lines": [
+        "I should have been one of those",
+        "geniuses. Then my career was",
+        "ruined before it even began when I",
+        "was expelled from Stanford for",
+        "messing with Things Mankind Was",
+        "Not Meant To Know—by which I",
+        "mean the encryption algorithms",
+        "used by major corporations."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1550,
+        1735
+      ],
+      "size": 30,
+      "lead": 37,
+      "lines": [
+        "Nobody wanted a",
+        "twenty-two year old",
+        "kabbalist without a",
+        "college degree.",
+        "Not that I was bitter."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        2058
+      ],
+      "lines": [
+        "Just as the timer on my desk dropped into the double-digits, a man dressed",
+        "in a black uniform stepped into my cubicle and told me he wanted to talk."
+      ]
+    }
+  ]
+}

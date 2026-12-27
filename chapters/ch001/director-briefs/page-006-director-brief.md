@@ -1,42 +1,43 @@
 # Director Brief — Chapter 1, Page 006 (`ch001`)
 
 ## Page purpose
-Introduce Aaron and Ana's warm, pun-filled telepathic bond as Aaron walks to Palo Alto CalTrain, launch his reckless bet to become emperor of the world within a month for a kiss, bridge directly into Chapter 2's choir practice, and close Chapter 1 on the haunting Daniel 4:10 "tall tree" omen.
+Build Aaron's post-fine exhaustion and isolation (failed telepathy attempt to Ana), introduce the monstrous 52-letter Name candidate at 0:40, and snap into a dramatic page-turn cliffhanger when his six tired "Meh"s crack open the heavens above his cubicle.
 
 ## Source trace
-- `source/chapters/ch004.txt:L71-L95`
+- `source/chapters/ch004.txt:L49-L65`
 
 ## Reference lock
-- Style benchmarks: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-2-unitarian-choir-v3.png`, `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png`, `visual-bible/style-bakeoff/scene-2-unitarian-choir/05-monstress-takeda.png` (ornate scalloped telepathy thought-frame), `visual-bible/style.md`
-- Character cards: `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller WITH glasses, dark gray hoodie, backpack)
+- Style benchmarks: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-2-unitarian-choir-v3.png`, `visual-bible/style-bakeoff/scene-2-unitarian-choir/05-monstress-takeda.png` (ornate scalloped telepathy thought-frame), `visual-bible/style.md`
+- Character cards: `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller WITH glasses)
 - Target output: `chapters/ch001/finished-pages/page-006.png`
 
 ## Page layout
-A4 portrait (2:3), left-to-right reading order:
-- Panel 1 (top wide, 22% height): Breezy late-afternoon tracking shot of Aaron walking along a Palo Alto sidewalk under a bright blue-gold dusk sky veined with faint glowing celestial cracks.
-- Middle row (30% height, split left/right): Panel 2 (left, 55% width) medium three-quarter shot of Aaron grinning on the sunlit CalTrain platform; Panel 3 (right, 45% width) CalTrain gliding in, sliding doors opening (`PSSHHT`) as Aaron laughs.
-- Panel 4 (bottom **full-bleed** mythic closing splash, 48% height): Low-angle looking up past Aaron's silhouette in the glowing train doorway toward towering dark California eucalyptus/redwood trees ("Palo Alto") reaching into a luminous twilight sky veined with inscribed crystal-sphere cracks, where a faint ghostly *Monstress*-style silhouette of a descending angel looms among the clouds.
+A4 portrait (2:3), left-to-right reading order. Accelerating 4-panel rhythm:
+- Panel 1 (top wide, 25% height): Aaron leaning back in his gray cubicle chair trying telepathy.
+- Panel 2 (upper-middle wide, 23% height): Dramatic tight screen-POV close-up of the monitor's 52-letter monster string reflected in Aaron's glasses, desk timer `0:40`.
+- Bottom row (52% height, asymmetrical split): Panel 3 (bottom-left, 48% width) timer blinks `0:00`, Aaron slumps utterly drained sighing six `Meh`s; Panel 4 (bottom-right **full-bleed to right & bottom edges**, 52% width) blinding white-gold crack splits the office ceiling tiles above Aaron's head in a page-turn cliffhanger.
 
 ## Panel directives
-- Panel 1: Aaron (wearing glasses, dark gray hoodie, worn backpack) walking briskly down a tree-lined Palo Alto street at late afternoon, faint shimmering cracks high in the cerulean-gold sky. Telepathic banter rendered in **ornate scalloped gold-filigree floating thought-frames** (with delicate thought-bubble dots toward Aaron's head for his lines, and softly tinted pale-blue ornate scalloped floating frames for Ana's incoming telepathy—NO speech tails!).
-- Panel 2: Aaron on the Palo Alto CalTrain platform wearing a cocky, exhilarated grin behind his glasses as he trades telepathic lines with Ana in matching ornate scalloped floating thought-frames.
-- Panel 3: Silver-and-red CalTrain commuter car sliding to a stop, doors opening (`PSSHHT`), Aaron stepping toward the doorway laughing at Ana's parting pun.
-- Panel 4 (bottom full-bleed closing splash): Commanding low-angle shot. Aaron stands small in the warm-lit open train doorway on the lower-left as towering dark California trees soar up into a vivid twilight sky crisscrossed with subtle glowing crystal-sphere cracks and a faint, breathtaking translucent silhouette of a descending winged angel high in the clouds.
+- Panel 1: Aaron (wearing glasses, dark gray hoodie) leaned back in his cubicle chair, eyes squeezed shut, fingers at temples; floating ornate scalloped gold-filigree telepathy thought-frame connected by small thought-bubble dots to his head (`[Narwhals of Jericho]`), fizzling slightly into empty gray office air.
+- Panel 2: Tight close-up of the sterile monitor displaying the massive 52-letter candidate (`ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN...`) with the text softly reflecting in Aaron's eyeglasses; desk clock reads `0:40`.
+- Panel 3: Desk timer blinks `0:00` (`BEEP`). Aaron finishes chanting, slumps back totally spent, sighing out six deadpan `Meh`s.
+- Panel 4 (bottom-right bleed cliffhanger): Low angle looking up past Aaron's stunned face (glasses glinting with sudden radiance) as a blinding fissure of molten gold-white holy light with intricate *Monstress*-style celestial geometry tears open the fluorescent drop-ceiling tiles above him.
 
 ## Text directives
-- Ornate scalloped Art Deco filigree floating telepathy thought-frames (NO speech tails!) for all `[bracketed]` lines; jagged radio/loudspeaker bubble for the train announcement; clean warm parchment rectangular narration boxes (`#F6ECD8`):
-  - Panel 1 telepathy frames: `[Baleen shem tov.]` (Aaron) → `[Moabite Dick.]` (Ana) → `[I hate you.]` (Aaron)
-  - Panel 2 telepathy frames: `[Ana. I bet you I can become emperor of the world within a month. If I win, you have to give me a kiss.]` (Aaron) → `[What do I get if you can't?]` (Ana) → `[Um. I'll buy you dinner.]` (Aaron) → `[You're too stingy for that unless you're sure. Fess up!]` (Ana)
-  - Panel 3 telepathy frames: `[I'll show you after choir tonight!]` (Aaron) → `[Tabarnacle.]` (Ana) | SFX: `PSSHHT`
-  - Panel 4 loudspeaker radio bubble (top-left): `PALO ALTO! DOORS CLOSING!`
-  - Panel 4 middle-right parchment caption: `Palo Alto—Spanish for "tall tree." Daniel 4:10: an angel descended from heaven and cried, "Cut down the tree!"`
-  - Panel 4 bottom-right parchment caption: `This was not a coincidence, because nothing is ever a coincidence.`
+- Warm parchment narration boxes (`#F6ECD8`), ornate scalloped telepathy frame in Panel 1, crisp speech bubbles & SFX:
+  - Panel 1 ornate scalloped telepathy thought-frame (TOP-LEFT so it reads FIRST, with thought-bubble dots toward Aaron's head, NO speech tail): `[Narwhals of Jericho]`
+  - Panel 1 parchment caption (BOTTOM-RIGHT so it reads SECOND): `No answer. Too wired to telepathy straight. One more hour.`
+  - Panel 2 parchment caption: `Fifty-two letters. Longer than the Wrathful Name that levelled cities. I couldn't believe they'd even bother.`
+  - Panel 3 SFX: `BEEP`
+  - Panel 3 Aaron speech bubble: `...GALISDO-TAHUN… Meh. Meh. Meh. Meh. Meh. Meh.`
+  - Panel 3 parchment caption: `That was the part that led to the apocalypse.`
+  - Panel 4 SFX: `KRR-HOOOOM!`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel page painted in bright colorful Blacksad European watercolor with warm parchment narration boxes and realistic 2017 California setting. Match Aaron Smith-Teller (WITH glasses, dark gray hoodie, backpack) from `visual-bible/characters/char-001/reference-card.png`. All `[bracketed]` telepathy lines MUST use ornate scalloped Art Deco gold-filigree floating thought-frames (with small thought-bubble dots, NO speech tails!). Panel 1: Aaron walking toward Palo Alto CalTrain under a dusk sky with faint celestial cracks, trading whale puns. Panel 2: Aaron grinning on the sunlit platform making his emperor-of-the-world bet with Ana. Panel 3: CalTrain doors opening (`PSSHHT`), Aaron laughing at `[Tabarnacle.]`. Panel 4 (bottom full-bleed closing splash): low-angle past Aaron in the lit train doorway beneath towering dark California trees reaching into a cracked twilight sky with a faint ghostly descending angel silhouette in the clouds, loudspeaker `PALO ALTO! DOORS CLOSING!`, and Daniel 4:10 + `Nothing is ever a coincidence.` parchment captions. Output: `chapters/ch001/finished-pages/page-006.png`.
+Monstress-first cinematic graphic novel page painted in bright clean Blacksad European watercolor with warm parchment narration boxes and realistic 2017 office wear. Match Aaron Smith-Teller (WITH glasses, dark gray hoodie) from `visual-bible/characters/char-001/reference-card.png`. Panel 1: Aaron leaned back in gray cubicle eyes shut trying telepathy with an ornate scalloped Art Deco gold-filigree floating thought-frame connected by small thought-bubble dots (`[Narwhals of Jericho]`). Panel 2: tight close-up of monitor showing the 52-letter string reflected in Aaron's glasses, timer `0:40`. Panel 3 (bottom-left): timer `0:00` (`BEEP`), Aaron slumped sighing `...TAHUN-KAI. Meh. Meh. Meh. Meh. Meh. Meh.`. Panel 4 (bottom-right full-bleed cliffhanger): blinding molten gold-white light with delicate celestial filigree splitting open the gray drop-ceiling above Aaron's shocked face (`KRR-HOOOOM!`). Include all exact text cleanly. Output: `chapters/ch001/finished-pages/page-006.png`.
 
 ## QC checklist
-- All telepathy uses ornate scalloped filigree floating thought-frames with thought-bubble dots (NO speech tails).
-- Aaron wears glasses consistently in all panels.
-- Bottom panel is full-bleed edge-to-edge with towering trees and subtle ghostly angel silhouette.
+- Panel 1 telepathy uses an ornate scalloped filigree thought-frame with thought-bubble dots (NOT a speech bubble).
+- Aaron wears glasses consistently across all 4 panels.
+- Dramatic page-turn cliffhanger contrast between dreary cubicle gray and incandescent divine gold.
 - Output saved to `chapters/ch001/finished-pages/page-006.png`.

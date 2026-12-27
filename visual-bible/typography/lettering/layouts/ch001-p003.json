@@ -1,0 +1,162 @@
+{
+  "art": "chapters/ch001/clean-art/page-003.png",
+  "panels": [
+    [
+      111,
+      114,
+      1933,
+      1042
+    ],
+    [
+      111,
+      1084,
+      1003,
+      1993
+    ],
+    [
+      1044,
+      1084,
+      1933,
+      1993
+    ],
+    [
+      111,
+      2036,
+      1933,
+      2958
+    ]
+  ],
+  "keep_clear": [
+    [
+      760,
+      1110,
+      940,
+      1290
+    ],
+    [
+      1300,
+      1380,
+      1540,
+      1730
+    ],
+    [
+      1650,
+      1185,
+      1933,
+      1480
+    ],
+    [
+      1495,
+      2150,
+      1590,
+      2335
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        131,
+        134
+      ],
+      "lines": [
+        "God created Man in His own image, but He created everything else",
+        "in His own image too. By learning the structure of one entity, like",
+        "Biblical Israel, we learn facts that carry over to other structures,",
+        "like the moral law, or the purpose of the universe, or my workday."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1420,
+        787
+      ],
+      "lines": [
+        "This is the kabbalah.",
+        "The rest is just commentary.",
+        "Very, very difficult commentary,",
+        "written in Martian, waiting",
+        "to devour the unwary."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        131,
+        1104
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "In general, the longer a Name, the",
+        "harder to discover but the more",
+        "powerful its effects.",
+        "The longest known was the Wrathful",
+        "Name, fifty letters.",
+        "When spoken it levelled cities."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        135,
+        1781
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "The Sepher Raziel predicted that the Shem haMephorash—",
+        "the Explicit Name which would capture God’s full",
+        "essence and bestow near-omnipotence upon the",
+        "speaker—would be seventy-two letters."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1064,
+        1104
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "People discovered the first few Names",
+        "of God through deep understanding of",
+        "Torah, through silent prayer and",
+        "meditation, or even through direct",
+        "revelation from angels."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        131,
+        2056
+      ],
+      "lines": [
+        "But American capitalism took one look at prophetic inspiration",
+        "and decided it lacked a certain ability to be forced upon an",
+        "army of low-paid interchangeable drones."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1337,
+        2644
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Thus the modern method: hire people",
+        "at minimum wage to chant all the words",
+        "that might be Names of God, and see",
+        "whether one of them starts glowing",
+        "with holy light or summoning an angelic",
+        "host. If so, copyright the Name and",
+        "make a fortune."
+      ]
+    }
+  ]
+}
