@@ -983,7 +983,7 @@
             {
               "speaker": "char-002",
               "type": "speech",
-              "text": "Seriously! God knows the answer—why rub in His omnipotence instead of telling Job?",
+              "text": "Seriously! God actually knows the answer—it’s because He wanted to win a bet with Satan—but instead of telling Job that, He rubs in His omnipotence!",
               "anchor": "bottom-right"
             }
           ],
@@ -1088,7 +1088,7 @@
             {
               "speaker": "char-004",
               "type": "speech",
-              "text": "That’s stupid. God could just make there not be bandits.",
+              "text": "That’s stupid. God could just make there not be bandits. Eventually you get to the greatest suffering of all and the buck stops there.",
               "anchor": "left, below"
             }
           ],
@@ -1119,7 +1119,7 @@
             {
               "speaker": "char-001",
               "type": "speech",
-              "text": "In a different part of the Talmud, Rabbi Akiva says even the Heaven-bound righteous have a few sins, punished here on Earth—and the Hell-bound wicked have a few virtues, rewarded here on Earth.",
+              "text": "In a different part of the Talmud, Rabbi Akiva says even the Heaven-bound righteous have a few sins, and the Hell-bound wicked have a few virtues. Therefore, the righteous suffer on Earth… Therefore, the wicked prosper on Earth.",
               "anchor": "top"
             }
           ],
@@ -1301,6 +1301,12 @@
           ],
           "visual_description": "Close on the corner of the table. Aaron, at the right, tosses the word out lightly with a small wry smile and one shoulder raised. Around Aaron the others are laughing, cropped and softer: Ally behind with a hand over her mouth, and in the left foreground the backs of Pirindiel, laughing a little late, and Eli, shoulders shaking. In the middle of the laughter Ana, at the left, sits still, looking only at Aaron.",
           "dialogue": [
+            {
+              "speaker": "char-015",
+              "type": "off_panel",
+              "text": "Maybe the Hell music was just the total absolute absence of good in music.",
+              "anchor": "top-left"
+            },
             {
               "speaker": "char-002",
               "type": "speech",
@@ -2305,7 +2311,7 @@
             {
               "speaker": "char-002",
               "type": "speech",
-              "text": "Did you really say ‘just a word’? You call yourself a kabbalist! Words have power! Words are the vestment of divinity, the innermost garments of Juan!",
+              "text": "Did you really say “just a word”? You call yourself a kabbalist! Words are the only tools we have to connect the highest levels of our intellect to the mysteries of reality! Words are the vestment of divinity, the innermost garments of Juan!",
               "anchor": "top-right, below"
             }
           ],

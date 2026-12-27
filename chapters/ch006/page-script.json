@@ -90,7 +90,7 @@
               "fidelity": "verbatim"
             },
             {
-              "text": "She wasn’t studying kabbalah at Stanford—she was a grad student in philosophy, named the Augustine Distinguished Scholar in Theodicy. It was her passion, her great love, her reason for being.",
+              "text": "She wasn’t studying kabbalah at Stanford—she was a grad student in philosophy, named the Augustine Distinguished Scholar in Theodicy: the question of how a perfectly good God can allow a universe filled with so much that is evil.",
               "purpose": "Establish Ana's vocation",
               "fidelity": "trimmed"
             }
@@ -104,7 +104,7 @@
           "dialogue": [
             {
               "speaker": "char-002",
-              "text": "Don’t you get it, Aaron? We’re looking at all of this the wrong way. The Divine Names. The laws of physics. We’re asking ‘what’ when we should be asking ‘why’. If we really understood divine goodness, we would understand everything, past, present, and future.",
+              "text": "Don’t you get it, Aaron? If we really understand God’s goodness, then we can predict everything. What will the stock market do next year? Whatever it’s best for it to do.",
               "purpose": "Ana's philosophical core",
               "fidelity": "trimmed"
             }
@@ -693,7 +693,7 @@
             },
             {
               "speaker": "char-002",
-              "text": "Seriously! God knows the answer—why rub in His omnipotence instead of telling Job?",
+              "text": "Seriously! God actually knows the answer—it’s because He wanted to win a bet with Satan—but instead of telling Job that, He rubs in His omnipotence!",
               "purpose": "Re-center question",
               "fidelity": "trimmed"
             }
@@ -772,7 +772,7 @@
             },
             {
               "speaker": "char-004",
-              "text": "That’s stupid. God could just make there not be bandits.",
+              "text": "That’s stupid. God could just make there not be bandits. Eventually you get to the greatest suffering of all and the buck stops there.",
               "purpose": "Erica's blunt counter",
               "fidelity": "verbatim"
             }
@@ -787,7 +787,7 @@
           "dialogue": [
             {
               "speaker": "char-001",
-              "text": "In a different part of the Talmud, Rabbi Akiva says even the Heaven-bound righteous have a few sins, punished here on Earth—and the Hell-bound wicked have a few virtues, rewarded here on Earth.",
+              "text": "In a different part of the Talmud, Rabbi Akiva says even the Heaven-bound righteous have a few sins, and the Hell-bound wicked have a few virtues. Therefore, the righteous suffer on Earth… Therefore, the wicked prosper on Earth.",
               "purpose": "Aaron's Talmudic contribution",
               "fidelity": "trimmed"
             }
@@ -893,6 +893,12 @@
           "story_function": "The opposite of music -> 'Unsong'",
           "visual_brief": "Close on the corner of the table. Aaron, at the right, tosses the word out lightly with a small wry smile and one shoulder raised. Around Aaron the others are laughing, cropped and softer: Ally behind with a hand over her mouth, and in the left foreground the backs of Pirindiel, laughing a little late, and Eli, shoulders shaking. In the middle of the laughter Ana, at the left, sits still, looking only at Aaron.",
           "dialogue": [
+            {
+              "speaker": "char-015",
+              "text": "Maybe the Hell music was just the total absolute absence of good in music.",
+              "purpose": "Zoe prompts Ana’s Unsong definition",
+              "fidelity": "verbatim"
+            },
             {
               "speaker": "char-002",
               "text": "No. There’s good music. And then there’s total silence. And then there’s that. It’s not silence. It’s the opposite of music.",
@@ -1534,7 +1540,7 @@
             },
             {
               "speaker": "char-002",
-              "text": "Did you really say ‘just a word’? You call yourself a kabbalist! Words have power! Words are the vestment of divinity, the innermost garments of Juan!",
+              "text": "Did you really say “just a word”? You call yourself a kabbalist! Words are the only tools we have to connect the highest levels of our intellect to the mysteries of reality! Words are the vestment of divinity, the innermost garments of Juan!",
               "purpose": "Thematic callback + comic grace",
               "fidelity": "trimmed"
             }
