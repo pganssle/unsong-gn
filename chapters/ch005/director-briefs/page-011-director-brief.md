@@ -1,10 +1,10 @@
-# Director Brief — ch005, Page 011
+# Director Brief — ch005, Page 010
 
 ## Page purpose
-Finish The Spiel (Purifying Name, the seven corporations, William Blake) and have Aaron interrupt with his Stanford bombshell.
+Launch Erica's legendary chair-top juggling performance of The Spiel, opening with the Fertile Name and Ethiopian famine.
 
 ## Source trace
-- `source/chapters/ch010.txt` (Purifying Name, 7 corps, Blake's Jerusalem, Aaron's klipot interruption)
+- `source/chapters/ch010.txt` (The Spiel begins: juggling on chair, Fertile Name, Amalek Corp $800)
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
@@ -12,33 +12,32 @@ Finish The Spiel (Purifying Name, the seven corporations, William Blake) and hav
 - Finished page to match for lettering: `chapters/ch002/finished-pages/page-007.png`
 - Character references:
   - `visual-bible/characters/char-001/reference-card.png` (Aaron — glasses on)
+  - `visual-bible/characters/char-002/reference-card.png` (Ana — short, pale blonde bun, pale blue eyes)
   - `visual-bible/characters/char-004/reference-card.png` (Erica — tall, wild dark punk hair)
-- Target output: `chapters/ch005/finished-pages/page-011.png`
+- Target output: `chapters/ch005/finished-pages/page-010.png`
 
 ## Page layout
-Portrait 2:3 comic page with warm flashback margins. Four panels: Panel 1 top-left (52% width, 34% height), Panel 2 top-right (48% width, 34% height), Panel 3 middle soaring Blake panel (100% width, 38% height), Panel 4 bottom quiet interruption (100% width, 28% height).
+Portrait 2:3 comic page with warm flashback margins. Three dramatic panels: Panel 1 top-left setup (42% width, 54% height), Panel 2 top-right tall heroic juggling panel (58% width, 54% height), Panel 3 bottom wide Ethiopian cornfield & Amalek patent wall panel (100% width, 46% height).
 
 ## Panel directives
-- Panel 1 (top-left, 52% width, 34% height): Erica's eyes burn with real conviction mid-juggle; even cynical Aaron pauses with his coffee mug halfway to his mouth, genuinely moved.
-- Panel 2 (top-right, 48% width, 34% height): All three juggling balls bounce wildly off the table and floor (`BOK-BOK-BOK`) as Erica lunges to scoop them up without breaking stride.
-- Panel 3 (middle full width, 38% height): Back atop the chair, Erica throws one arm skyward as warm morning light streams through the dining room window behind her like stained glass; the William Blake verse sits in an elegant parchment-gold verse scroll/balloon beside her.
-- Panel 4 (bottom full width, 28% height): Aaron calmly sets down his coffee mug, looking up over his glasses.
+- Panel 1 (top-left, 42% width, 54% height): Aaron pauses mid-bite of toast as Erica proudly plants a copy of "The Stevensite Standard" on the table.
+- Panel 2 (top-right, 58% width, 54% height): Low-angle heroic-comic shot: Erica stands tall on a wooden dining chair beneath the yud (`י`) banner, juggling three bright colored balls in a clean arc while declaiming. Ana sips coffee knowingly; Brian never looks up from his newspaper.
+- Panel 3 (bottom full width, 46% height): Evocative hand-painted watercolor: sunlit golden stalks of corn bursting from dry Ethiopian soil, cut off by a stark metallic patent seal reading "AMALEK CORP — $800 LICENSE".
 
 ## Text directives
 Letter cleanly in upright sentence-case comic style matching `chapters/ch002/finished-pages/page-007.png`.
 
-- Panel 1, 1 (top-left), Erica, speech balloon: `The Purifying Name instantly kills eighteen species of harmful bacteria. But two-thirds of American hospitals have no one licensed to use it—because they can’t afford the licensing fees demanded by Gogmagog.`
-- Panel 1, 2 (bottom-right), Erica, speech balloon: `To feed the hungry or heal the sick no longer requires scarce resources. It requires only a word.`
-- Panel 2, 1 (top-left), Erica, speech balloon: `86% of known Names are held by seven big cor – damn!`
-- Panel 2, 2 (center), SFX: `BOK-BOK-BOK`
-- Panel 2, 3 (bottom-right), Erica, speech balloon: `Microprosopus. Gogmagog. Amalek. Countenance. Tetragrammaton. ELeshon. And Serpens, the biggest, with $174 billion in assets.`
-- Panel 3, 1 (top-left), Erica, ornate verse balloon: `“I will not cease from mental fight / Nor let my sword sleep in my hand / Till we have built Jerusalem / In England’s green and pleasant land.”`
-- Panel 3, 2 (bottom-right), Erica, speech balloon: `And the theonomic corporations will stop at nothing to thwart us. The klipot are…`
-- Panel 4, 1 (top-left), Aaron, speech balloon: `I know what they are. I was expelled from Stanford for publishing a method for breaking klipot.`
+- Panel 1, 1 (top-left), caption: `After President Cheney cracked down on the church, what was left of Unitarianism was almost entirely Stevensite—part prayer, part civil disobedience, and part military training.`
+- Panel 1, 2 (middle-left), Aaron, speech balloon: `You guys are Unitarians?`
+- Panel 1, 3 (bottom-right), Erica, speech balloon: `We’re the Unitarian hub. For all of North San Jose. And I run the Bay Area Unitarian magazine. The Stevensite Standard. Listen!`
+- Panel 2, 1 (top-left), caption: `She stood on a chair, picked up three juggling balls, and launched into The Spiel—her two-minute, seven-second elevator pitch for radical theological anarchism.`
+- Panel 2, 2 (bottom-right), Erica, speech balloon: `God is born free, but everywhere is in chains! The Names, our birthright as children of Adam, the patrimony which should have ensured us an age of plenty like none other in human history, have been stolen from us by corporations and whored out to buy yachts for billionaires.`
+- Panel 3, 1 (top-left), Erica, voiceover box, no tail: `The Fertile Name brings forth grain from the earth, speeding the growth of crops by nearly half. Children in Ethiopia starve to death, and Ethiopian farmers cannot use the Fertile Name to grow the corn that would save them. Why not? Because Amalek holds the patent and demands $800 up front from any farmer who wants to take advantage of it.`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper, warm golden-amber flashback paper margins. Portrait 2:3 comic page. Match Aaron to `visual-bible/characters/char-001/reference-card.png` (glasses on) and Erica to `visual-bible/characters/char-004/reference-card.png` (tall, wild dark punk hair). Four panels: Panel 1 (top-left, 52% width, 34% height): Erica's eyes burn with conviction mid-juggle while Aaron pauses with his coffee mug halfway to his mouth, genuinely moved. Panel 2 (top-right, 48% width, 34% height): all three colored juggling balls bounce off the table and floor with SFX “BOK-BOK-BOK” as Erica lunges to scoop them up. Panel 3 (middle full width, 38% height): back atop the chair, Erica throws one arm skyward as warm morning light streams through the window behind her like stained glass, with the William Blake verse in an elegant gold-trimmed verse balloon beside her. Panel 4 (bottom full width, 28% height): Aaron calmly sets down his coffee mug and looks up over his glasses. Letter cleanly in upright sentence-case comic style matching `chapters/ch002/finished-pages/page-007.png`. Exact text in reading order: Panel 1 top-left Erica “The Purifying Name instantly kills eighteen species of harmful bacteria. But two-thirds of American hospitals have no one licensed to use it—because they can’t afford the licensing fees demanded by Gogmagog.”; bottom-right Erica “To feed the hungry or heal the sick no longer requires scarce resources. It requires only a word.”. Panel 2 top-left Erica “86% of known Names are held by seven big cor – damn!”; center SFX “BOK-BOK-BOK”; bottom-right Erica “Microprosopus. Gogmagog. Amalek. Countenance. Tetragrammaton. ELeshon. And Serpens, the biggest, with $174 billion in assets.”. Panel 3 top-left verse ““I will not cease from mental fight / Nor let my sword sleep in my hand / Till we have built Jerusalem / In England’s green and pleasant land.””; bottom-right Erica “And the theonomic corporations will stop at nothing to thwart us. The klipot are…”. Panel 4 top-left Aaron “I know what they are. I was expelled from Stanford for publishing a method for breaking klipot.”. Output: `chapters/ch005/finished-pages/page-011.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper, warm golden-amber flashback paper margins. Portrait 2:3 comic page. Match Aaron to `visual-bible/characters/char-001/reference-card.png` (glasses on), Ana to `visual-bible/characters/char-002/reference-card.png` (short, pale blonde bun, pale blue eyes), and Erica to `visual-bible/characters/char-004/reference-card.png` (tall, wild dark punk hair). Three dramatic panels: Panel 1 (top-left, 42% width, 54% height): Aaron pauses mid-bite of toast as Erica proudly plants a copy of “The Stevensite Standard” on the table. Panel 2 (top-right, 58% width, 54% height): low-angle heroic shot of tall Erica standing on a wooden dining chair beneath the Hebrew yud “י” banner, juggling three bright colored balls in a clean arc while declaiming; Ana sips coffee knowingly and Brian never looks up from his newspaper. Panel 3 (bottom full width, 46% height): evocative watercolor of sunlit golden stalks of corn bursting from dry Ethiopian soil, cut off by a stark metallic patent seal reading “AMALEK CORP — $800 LICENSE”. Letter cleanly in upright sentence-case comic style matching `chapters/ch002/finished-pages/page-007.png` with warm parchment `#F6ECD8` caption boxes. Exact text in reading order: Panel 1 top-left caption “After President Cheney cracked down on the church, what was left of Unitarianism was almost entirely Stevensite—part prayer, part civil disobedience, and part military training.”; middle-left Aaron “You guys are Unitarians?”; bottom-right Erica “We’re the Unitarian hub. For all of North San Jose. And I run the Bay Area Unitarian magazine. The Stevensite Standard. Listen!”. Panel 2 top-left caption “She stood on a chair, picked up three juggling balls, and launched into The Spiel—her two-minute, seven-second elevator pitch for radical theological anarchism.”; bottom-right Erica “God is born free, but everywhere is in chains! The Names, our birthright as children of Adam, the patrimony which should have ensured us an age of plenty like none other in human history, have been stolen from us by corporations and whored out to buy yachts for billionaires.”. Panel 3 top-left off-panel Erica “The Fertile Name brings forth grain from the earth, speeding the growth of crops by nearly half. Children in Ethiopia starve to death, and Ethiopian farmers cannot use the Fertile Name to grow the corn that would save them. Why not? Because Amalek holds the patent and demands $800 up front from any farmer who wants to take advantage of it.”. Output: `chapters/ch005/finished-pages/page-010.png`.
 
 ## QC checklist
-- Verify exact spelling of all 7 corporations: Microprosopus, Gogmagog, Amalek, Countenance, Tetragrammaton, ELeshon, Serpens.
+- Erica is standing on a chair juggling three balls in Panel 2.
+- Patent seal reads "AMALEK CORP — $800 LICENSE".
 - Every listed word is present and correctly spelled in reading order.

@@ -1,45 +1,39 @@
 # Director Brief — ch005, Page 012
 
 ## Page purpose
-Have Erica fall off the chair in awe, then cleanly explain klipot and how breaking Gogmagog's NEHEMOTH got Aaron expelled.
+Deliver the climactic heart of Erica's chair-top juggling Spiel—contrasting historic scarcity with Name-enabled abundance, indicting the global system hoarding the Names, and reframing Marx's "seize the means of production" as spiritual struggle leading straight into William Blake on the facing page.
 
 ## Source trace
-- `source/chapters/ch010.txt` (Erica falls off chair, klipot ABBA->EZZE cipher, NEHEMOTH, Stanford expulsion)
+- `source/chapters/ch010.txt:L128-L133`
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
-- Style benchmark: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png`
-- Finished page to match for lettering: `chapters/ch002/finished-pages/page-007.png`
-- Character references:
-  - `visual-bible/characters/char-001/reference-card.png` (Aaron — glasses on)
+- Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png` and `chapters/ch006/finished-pages/page-001.png`.
+- Character cards:
+  - `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller, with glasses)
   - `visual-bible/characters/char-002/reference-card.png` (Ana — short, pale blonde bun, pale blue eyes)
-  - `visual-bible/characters/char-004/reference-card.png` (Erica — tall, wild dark punk hair)
-- Target output: `chapters/ch005/finished-pages/page-012.png`
+  - `visual-bible/characters/char-004/reference-card.png` (Erica — tall, wild dark punk mohawk, black leather jacket, skull tee)
+- Art output, unlettered: `chapters/ch005/clean-art/page-012.png`
+- Finished page, after lettering: `chapters/ch005/finished-pages/page-012.png`
 
 ## Page layout
-Portrait 2:3 comic page with warm flashback margins. Four panels: wide slapstick fall across top (25% height), crisp visual-cipher infographic upper-middle (26% height), Stanford desk vignette lower-middle (25% height), Stanford sandstone archway expulsion across the bottom (24% height).
+Portrait 2:3 comic page, 3 panels (two equal top panels, one wide full-width dramatic bottom panel).
 
 ## Panel directives
-- Panel 1 (top full width, 25% height): Erica tumbles backwards off the dining chair in a shower of juggling balls (`CRASH!`), pointing up at Aaron from the floor in starstruck delight while Ana raises an impressed eyebrow.
-- Panel 2 (upper-middle full width, 26% height): Crisp Monstress-infographic watercolor: a golden radiant word "ABBA" glowing inside a speaker's mind, encased in a dark thorny shell (klipah) so only the garbled cipher "EZZE" emerges from their lips toward a baffled listener.
-- Panel 3 (lower-middle full width, 25% height): Younger Aaron (glasses on) at a Stanford desk covered in Maharaj Ranking charts, clicking "PUBLISH" on a paper titled "Breaking NEHEMOTH" while a frowning advisor waves him off behind him.
-- Panel 4 (bottom full width, 24% height): Aaron walks out of Stanford's sandstone archway carrying a cardboard box of books past a gleaming new bronze plaque reading "Gogmagog Endowed Chair of Applied Kabbalah".
+- Panel 1 (top-left, 44% width, 46% height): Erica standing on the kitchen chair beneath the Hebrew yud (`י`) wall banner, juggling three bright colored balls mid-oration while Aaron (glasses on) and Ana watch from the dining table.
+- Panel 2 (top-right, 44% width, 46% height): Tight dramatic close-up on Erica catching the red juggling ball in her right fist while thrusting her left palm forward in fierce conviction.
+- Panel 3 (bottom, full width, 46% height): Low-angle heroic shot of Erica standing with both arms flung wide on the dining chair, the three juggling balls dropped and forgotten on the floor beside her, as a warm visionary watercolor backdrop of smoking factories and pitchfork-wielding mobs shimmers across the kitchen wall behind her; Aaron and Ana watch intently from the table in the left foreground.
 
 ## Text directives
-Letter cleanly in upright sentence-case comic style matching `chapters/ch002/finished-pages/page-007.png`.
-
-- Panel 1, 1 (top-left), Erica, speech balloon: `Name! I knew you seemed familiar! I organized a protest for you!`
-- Panel 1, 2 (center-right), SFX: `CRASH!`
-- Panel 2, 1 (top-left), caption: `In theoretical kabbalah, klipot are demonic scleroses encrusting divine light. In applied kabbalah, they’re cryptographic transformations of Names that let you use them without revealing them to listeners.`
-- Panel 2, 2 (bottom-right), caption: `Instead of speaking the Name aloud, you apply a cipher to it – if you want, change all the As to Es and all the Bs to Zs, so that ABBA becomes EZZE – and speak the cipher while holding the original fixed in your mind.`
-- Panel 3, 1 (top-left), caption: `Because Names follow numerological rules like the Maharaj Rankings, I came up with a new algorithm for breaking NEHEMOTH, one of the big klipot used by Gogmagog.`
-- Panel 3, 2 (bottom-right), caption: `My advisor told me not to publish and I ignored him. Turned out giant evil corporations don’t like having their multi-billion dollar properties rendered useless.`
-- Panel 4, 1 (top-left), caption: `They pressured Stanford to expel me, endowed a new Applied Kabbalah professorship with Gogmagog money, and I was broke and living with my mother. Not that I’m bitter.`
+- Panel 1, 1 (top, connected bubble 1), Erica, speech balloon: `In the old days, we told ourselves that poverty was a fact of life. That there wasn’t enough food or medicine or clothing or housing to go around.`
+- Panel 1, 2 (upper-right, connected bubble 2), Erica, speech balloon: `Then it was true. Now it is false.`
+- Panel 2, 1 (top), Erica, speech balloon: `To feed the hungry or heal the sick no longer requires scarce resources. It requires only a word. A word that the entire international system of governance—corporations, politicians, UNSONG—has united to prevent the needy from ever obtaining.`
+- Panel 3, 1 (upper-left, connected bubble 1), Erica, speech balloon: `When Marx heard of such injustices, he demanded we seize the means of production. But today the means of production aren’t factories to be seized by mobs with pitchforks.`
+- Panel 3, 2 (upper-left, connected bubble 2), Erica, speech balloon: `They’re Names, to be taken in spiritual struggle and spread around the world until the system crumbles of its own accord. Thus William Blake:`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper, warm golden-amber flashback paper margins. Portrait 2:3 comic page. Match Aaron to `visual-bible/characters/char-001/reference-card.png` (glasses on), Ana to `visual-bible/characters/char-002/reference-card.png` (short, pale blonde bun, pale blue eyes), and Erica to `visual-bible/characters/char-004/reference-card.png` (tall, wild dark punk hair). Four horizontal panels top to bottom: Panel 1 (25% height): Erica tumbles backwards off the dining chair in a shower of juggling balls with SFX “CRASH!”, pointing up at Aaron from the floor in starstruck delight while Ana raises an impressed eyebrow. Panel 2 (26% height): crisp kabbalistic infographic watercolor showing a golden radiant word “ABBA” glowing inside a speaker's mind, encased in a dark thorny shell so only the garbled cipher “EZZE” emerges from their lips toward a baffled listener. Panel 3 (25% height): Aaron at a Stanford desk covered in charts clicking “PUBLISH” on a paper titled “Breaking NEHEMOTH” while a frowning advisor waves him off behind him. Panel 4 (24% height): Aaron walking out of Stanford's sandstone archway carrying a cardboard box of books past a gleaming bronze plaque reading “Gogmagog Endowed Chair of Applied Kabbalah”. Letter cleanly in upright sentence-case comic style matching `chapters/ch002/finished-pages/page-007.png` with warm parchment `#F6ECD8` caption boxes. Exact text in reading order: Panel 1 top-left Erica “Name! I knew you seemed familiar! I organized a protest for you!”; center-right SFX “CRASH!”. Panel 2 top-left caption “In theoretical kabbalah, klipot are demonic scleroses encrusting divine light. In applied kabbalah, they’re cryptographic transformations of Names that let you use them without revealing them to listeners.”; bottom-right caption “Instead of speaking the Name aloud, you apply a cipher to it – if you want, change all the As to Es and all the Bs to Zs, so that ABBA becomes EZZE – and speak the cipher while holding the original fixed in your mind.”. Panel 3 top-left caption “Because Names follow numerological rules like the Maharaj Rankings, I came up with a new algorithm for breaking NEHEMOTH, one of the big klipot used by Gogmagog.”; bottom-right caption “My advisor told me not to publish and I ignored him. Turned out giant evil corporations don’t like having their multi-billion dollar properties rendered useless.”. Panel 4 top-left caption “They pressured Stanford to expel me, endowed a new Applied Kabbalah professorship with Gogmagog money, and I was broke and living with my mother. Not that I’m bitter.”. Output: `chapters/ch005/finished-pages/page-012.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and rich Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, 3 panels (two equal top panels, one wide full-width dramatic bottom panel). Match Aaron to `visual-bible/characters/char-001/reference-card.png` (glasses on), Ana to `visual-bible/characters/char-002/reference-card.png` (pale blonde bun, cardigan), and Erica to `visual-bible/characters/char-004/reference-card.png` (dark punk mohawk, black leather jacket, skull tee). Wordless painted artwork with zero writing, speech balloons, or caption boxes. Panel 1 (top-left): Erica standing on a kitchen chair juggling three colored balls beneath the Hebrew yud banner while Aaron and Ana watch from the table. Panel 2 (top-right): tight close-up on Erica catching a red ball in one fist and gesturing earnestly with her other palm. Panel 3 (bottom, full width): heroic Erica on the chair with arms raised wide, three dropped juggling balls on the floor, and a faint visionary watercolor backdrop of factories and pitchfork mobs behind her as Aaron and Ana watch from the foreground table. Output: `chapters/ch005/clean-art/page-012.png`.
 
 ## QC checklist
-- Panel 2 clearly shows ABBA -> EZZE inside the thorny klipah diagram.
-- Panel 4 plaque reads "Gogmagog Endowed Chair of Applied Kabbalah".
-- Every listed word is present and correctly spelled in reading order.
+- Art: zero writing, balloons, or caption boxes; Aaron wears glasses; three juggling balls are airborne in Panel 1 and dropped on the floor in Panel 3.
+- Lettering: all verbatim speech bubbles match `source/chapters/ch010.txt:L128-L133`, with short unobtrusive tails and all faces, hands, and dropped balls clear.
