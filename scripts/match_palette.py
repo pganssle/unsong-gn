@@ -12,6 +12,9 @@ quota. Run it on Codex's original art, not on a page that was already adjusted.
     uv run scripts/match_palette.py office page-clean.png page-graded.png
 
 Use `office` for the cool gray Countenance pages and `standard` for the rest.
+If Codex already painted the office walls a neutral gray, use `office-neutral`,
+because `office` would turn them green. Always compare the result by eye with
+a finished page: the tint of Codex's art varies from one painting to the next.
 """
 
 import argparse
@@ -41,11 +44,13 @@ class Recipe:
     """Lightness added to the midtones."""
 
 
-# Fitted to the panels of ch001 pages 1 (standard) and 2 (office).
+# Fitted to the panels of ch001 pages 1 (standard), 2 (office) and 5
+# (office-neutral).
 RECIPES: typing.Final[Mapping[str, Recipe]] = types.MappingProxyType(
     {
         "standard": Recipe(0.80, 0.72, -0.001, 0.005, 0.0),
         "office": Recipe(0.80, 0.60, -0.0125, -0.008, 0.025),
+        "office-neutral": Recipe(0.85, 0.65, 0.0, -0.003, 0.01),
     }
 )
 
