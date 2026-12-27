@@ -1,0 +1,1272 @@
+{
+  "chapter": "ch008",
+  "title": "Chapter 7: The Perishing Vegetable Memory",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 12,
+  "source_page_story_plan": "chapters/ch008/chapter-plan.md",
+  "script_strategy": "Clarity before word count. An elegy for the stars, then a farce, then the floor drops away. Turn the narrator's long digressions into scenes with people in them, and let faces carry the failure of the Name.",
+  "critical_information": [
+    {
+      "id": "info-801",
+      "description": "Breaking the celestial machine let the Devil back in and ended the dream of the stars.",
+      "source_span": "source/chapters/ch013.txt:L8-L27"
+    },
+    {
+      "id": "info-802",
+      "description": "Aaron bluffs Bill out of a laptop. Angels can't understand Aramaic.",
+      "source_span": "source/chapters/ch013.txt:L28-L54"
+    },
+    {
+      "id": "info-803",
+      "description": "The Vital Name does nothing when Aaron speaks it.",
+      "source_span": "source/chapters/ch013.txt:L55-L65"
+    },
+    {
+      "id": "info-804",
+      "description": "Aaron remembers Names as absurd stories: person, action, object.",
+      "source_span": "source/chapters/ch013.txt:L66-L82"
+    },
+    {
+      "id": "info-805",
+      "description": "Ana's copy fails too, though other Names still work.",
+      "source_span": "source/chapters/ch013.txt:L83-L94"
+    },
+    {
+      "id": "info-806",
+      "description": "Aaron leaves for Stanford to find books on error correction. Ana stays.",
+      "source_span": "source/chapters/ch013.txt:L95-L106"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch013.txt:L3-L10",
+      "story_job": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+      "required_information": [
+        "info-801"
+      ],
+      "reader_state": {
+        "known_before": "Aaron has left to borrow Bill's computer.",
+        "new_information": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+        "open_question": "What went wrong with the stars?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The stars once meant something."
+      ],
+      "source_lines": {
+        "kept": [
+          "“Sleep like nothing is watching. Gaze at the stars like it will never hurt.” —Steven Kaas",
+          "Early morning, May 11, 2017. San Jose.",
+          "Bill Dodd lived an hour’s walk away.",
+          "There was a time when the stars had meant something. Blake thought they were angels."
+        ],
+        "adapted": [
+          "Then they became burning suns, around which humankind might one day find new worlds to colonize."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+          "visual_brief": "Aaron walks straight toward us down the middle of an empty residential street, large, right of center, seen from the thighs up, hands deep in his hoodie pockets, backpack on one shoulder, breath misting, face bare without glasses, tired and wide awake at once. Orange streetlamps shrink away behind him between dark houses. In the hazy sky the fine web of cracks is barely visible, with a few faint stars.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“Sleep like nothing is watching. Gaze at the stars like it will never hurt.” —Steven Kaas",
+              "purpose": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Early morning, May 11, 2017. San Jose.",
+              "purpose": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Bill Dodd lived an hour’s walk away.",
+              "purpose": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+          "visual_brief": "Close on Aaron's upturned face, lit orange from one side and blue from the other, lips parted, two tiny stars reflected in his bare eyes. He looks like a child for a moment.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "There was a time when the stars had meant something. Blake thought they were angels.",
+              "purpose": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+          "visual_brief": "An old, warm memory that belongs to everybody: a 1950s father in shirtsleeves with a small girl on his shoulders on a hilltop, both seen close from slightly below. She stretches one hand up toward a sky crowded with brilliant, unbroken stars. There are no cracks in this sky.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then they became burning suns, around which humankind might one day find new worlds to colonize.",
+              "purpose": "Aaron walks alone under the cracked sky and mourns what the stars used to mean.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch013.txt:L11-L18",
+      "story_job": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+      "required_information": [
+        "info-801"
+      ],
+      "reader_state": {
+        "known_before": "Aaron says that the stars once meant something.",
+        "new_information": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+        "open_question": "If there are no stars, what is up there?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The data said that the stars didn't exist."
+      ],
+      "source_lines": {
+        "kept": [
+          "Of all the scientists, only Enrico Fermi had come close to the truth.",
+          "He could have avoided a lot of anguish if he had just followed the data to their obvious conclusion and admitted the stars probably didn’t exist."
+        ],
+        "adapted": [
+          "One day back in the ’50s, he was having lunch with my great-uncle.",
+          "Where is everybody?",
+          "A billion civilizations on a billion worlds, over a billion years. And not one thinks of taking a really big rocket and pointing it up?",
+          "He figured there must be some flaw in his calculations. It bothered him a little for the rest of his life."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+          "visual_brief": "Two physicists at a small sunny lunch table, both large and seen from the chest up. Fermi, at the left, has stopped with his sandwich halfway to his mouth, struck by a thought, staring at nothing. Teller, at the right, enormous eyebrows raised, goes on salting his soup. A crop of adobe wall and desert light behind.",
+          "dialogue": [
+            {
+              "speaker": "extra-fermi",
+              "text": "Where is everybody?",
+              "purpose": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Of all the scientists, only Enrico Fermi had come close to the truth.",
+              "purpose": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "One day back in the ’50s, he was having lunch with my great-uncle.",
+              "purpose": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+          "visual_brief": "Fermi leans in over the table, delighted and tormented, sketching circles and orbits on a paper napkin at high speed. His tie is in his soup and he hasn't noticed.",
+          "dialogue": [
+            {
+              "speaker": "extra-fermi",
+              "text": "A billion civilizations on a billion worlds, over a billion years. And not one thinks of taking a really big rocket and pointing it up?",
+              "purpose": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+          "visual_brief": "Night, years later. Fermi, older and grayer, stands at a dark window in shirtsleeves with the same creased napkin in his hand, still bothered. His face is reflected in the glass.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He figured there must be some flaw in his calculations. It bothered him a little for the rest of his life.",
+              "purpose": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+          "visual_brief": "From outside and just behind him: Fermi's head and shoulder, large at the lower left, look up at a magnificent night sky. We can now see what he can't quite accept. The stars are small golden lamps set into the inside of one vast curved crystal dome, and behind the crystal, huge and dim, are the shapes of golden wheels.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He could have avoided a lot of anguish if he had just followed the data to their obvious conclusion and admitted the stars probably didn’t exist.",
+              "purpose": "Enrico Fermi nearly works out that the stars aren't real, and can't bring himself to believe it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch013.txt:L19-L27",
+      "story_job": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+      "required_information": [
+        "info-801"
+      ],
+      "reader_state": {
+        "known_before": "The stars were an illusion.",
+        "new_information": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+        "open_question": "Can one person still change things?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The machine had kept the Devil from existing."
+      ],
+      "source_lines": {
+        "kept": [
+          "But humans can’t leave well enough alone.",
+          "Now we were back to the headless chicken thing."
+        ],
+        "adapted": [
+          "We crashed into the crystal sphere surrounding the world, and broke the machine that bound reality by mathematical laws.",
+          "It had also been preventing the Devil from existing.",
+          "We flailed around like headless chickens until the Comet King came along.",
+          "Once we had looked up at the stars and thought, “Yeah, we’ll go there someday.” That dream was dead."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+          "visual_brief": "The moment of the crash, seen from behind the sky. The archangel Uriel, colossal, fills the right half, golden hair lifting, both hands reaching out too late, face stricken like someone watching a vase fall. At the left the tiny Apollo capsule has punched through the crystal sphere, and a fine web of golden cracks races out from it. Between them huge golden wheels lurch off their axles and shed glowing teeth.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But humans can’t leave well enough alone.",
+              "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "We crashed into the crystal sphere surrounding the world, and broke the machine that bound reality by mathematical laws.",
+              "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "It had also been preventing the Devil from existing.",
+              "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+          "visual_brief": "A tall figure in a dark cloak, white hair streaming, seen only from behind and large in the frame, raises one hand. In front of the figure a crowd of frightened people, faces lit silver, stop running one by one and look up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "We flailed around like headless chickens until the Comet King came along.",
+              "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+          "visual_brief": "A speeding car, all headlights and motion streaks, tears across the foreground. Aaron, large, flings himself backward onto the curb with arms windmilling, backpack flying, mouth wide open.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Now we were back to the headless chicken thing.",
+              "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "VROOOOM!",
+              "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+          "visual_brief": "Aaron sits on the curb where he landed, chest up, large at the left, arms on his knees, looking up. The anger has gone out of his face and only loss is left. A cold line of dawn is starting behind the rooftops at the right, and the last star is fading.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Once we had looked up at the stars and thought, “Yeah, we’ll go there someday.” That dream was dead.",
+              "purpose": "Humanity breaks the machine that kept the Devil out, and the dream of the stars dies.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch013.txt:L28-L40",
+      "story_job": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+      "required_information": [
+        "info-802"
+      ],
+      "reader_state": {
+        "known_before": "Aaron needs Bill's computer to ensoul.",
+        "new_information": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+        "open_question": "Can Aaron out-bluff a know-all?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Bill can't bear not knowing something."
+      ],
+      "source_lines": {
+        "kept": [
+          "Why would the Song of Songs have fractal patterns?",
+          "Then I started speaking Aramaic."
+        ],
+        "adapted": [
+          "Hey, Bill. Ana and I were wondering if we could borrow your gaming computer.",
+          "We’re trying to match the fractal patterns in the Song of Songs to paleoclimate data. We could finish in a couple of days if we had some more processing power.",
+          "I had forgotten the most important thing about Bill. He liked to think he was smarter than everybody else.",
+          "Of course it has fractal patterns. Songs of songs of songs.",
+          "That’s not what Song of Songs means! Hebrew uses ‘of’ as an intensifier. Like ‘King of Kings’!",
+          "But consider the words of Rabbi Ezra Tzion, who said…"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+          "visual_brief": "Bill's cramped bachelor living room, shown once. Aaron has collapsed full length on the sagging couch at the left, shoes on, backpack on his stomach, waving weakly. Bill stands over him at the right, seen from the knees up, plaid shirt buttoned wrong over his teal T-shirt, boxer shorts, one sock, toothbrush sticking out of his mouth, staring down in disbelief. The front door is still open behind him.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Hey, Bill. Ana and I were wondering if we could borrow your gaming computer.",
+              "purpose": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+          "visual_brief": "Aaron, sitting up now, chest up, hands spread, selling it much too hard with a salesman's smile. One eye twitches.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "We’re trying to match the fractal patterns in the Song of Songs to paleoclimate data. We could finish in a couple of days if we had some more processing power.",
+              "purpose": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+          "visual_brief": "Bill, chest up, slowly takes the toothbrush out of his mouth. One eyebrow climbs. His whole face says that he has found a mistake and is going to enjoy it.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "text": "Why would the Song of Songs have fractal patterns?",
+              "purpose": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I had forgotten the most important thing about Bill. He liked to think he was smarter than everybody else.",
+              "purpose": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+          "visual_brief": "Both in profile, nose to nose over the arm of the couch. Aaron at the left has gone for broke, eyes too bright. Bill at the right jabs the toothbrush at him, scandalized, flecks of toothpaste flying.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Of course it has fractal patterns. Songs of songs of songs.",
+              "purpose": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-010",
+              "text": "That’s not what Song of Songs means! Hebrew uses ‘of’ as an intensifier. Like ‘King of Kings’!",
+              "purpose": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+          "visual_brief": "Aaron alone, chest up, has risen to his feet. Eyes half closed, one finger lifted, he is suddenly as grave and holy as a prophet in an old painting. Morning light through the blinds makes a halo behind his messy hair.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "But consider the words of Rabbi Ezra Tzion, who said…",
+              "purpose": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Then I started speaking Aramaic.",
+              "purpose": "Aaron tries to bluff Bill out of his computer, and Bill turns out to have opinions.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch013.txt:L41-L51",
+      "story_job": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+      "required_information": [
+        "info-802"
+      ],
+      "reader_state": {
+        "known_before": "Aaron has started speaking Aramaic at Bill.",
+        "new_information": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+        "open_question": "Will Bill admit that he doesn't understand?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Angels can't understand Aramaic."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "The rabbis wanted people to pray in Hebrew. So they might have kind of told everyone that the angels don’t understand Aramaic.",
+          "Then we were scattered, and nobody knew Hebrew. So the rabbis declared that the angels understand every language except Aramaic.",
+          "Everyone thought it was a joke. Then the sky shattered and we met the angels.",
+          "Was Jesus the Messiah? Darned if we know. We couldn’t understand a word he was saying.",
+          "[Gossiping is a sin. Maybe the angels can listen in on us.]",
+          "[Then we learn Aramaic.]"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+          "visual_brief": "Ancient Jerusalem in sun-bleached gold. A stern old rabbi, chest up and large, wags a finger right at us. Behind him a mother claps her hands over her small son's mouth in mid-prayer.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The rabbis wanted people to pray in Hebrew. So they might have kind of told everyone that the angels don’t understand Aramaic.",
+              "purpose": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+          "visual_brief": "Centuries later, in dusty blue travel light. A tired younger rabbi, chest up, shrugs hugely with both palms up, as if to say that he knows how this sounds. Around him people in the clothes of three different countries wait hopefully with their bundles.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then we were scattered, and nobody knew Hebrew. So the rabbis declared that the angels understand every language except Aramaic.",
+              "purpose": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+          "visual_brief": "The 1970s, on a hillside under the cracked sky. At the left an excited reporter with sideburns and a wide tie holds a microphone up to two tall angels at the right. The nearer angel, chest up and large, looks sincerely apologetic. The other scratches its head with a wingtip.",
+          "dialogue": [
+            {
+              "speaker": "extra-angel",
+              "text": "Was Jesus the Messiah? Darned if we know. We couldn’t understand a word he was saying.",
+              "purpose": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Everyone thought it was a joke. Then the sky shattered and we met the angels.",
+              "purpose": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+          "visual_brief": "The common room at Ithaca, a few weeks ago. Aaron, wearing glasses, and Ana sit shoulder to shoulder on the floor against the sofa, a slim blank paperback open across both their laps, not speaking and trying not to laugh. Ana looks guiltily up at the ceiling. In the background, small but clear, Bill leans on the door frame with a rose in his teeth, and Erica is shutting the door on him.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "[Gossiping is a sin. Maybe the angels can listen in on us.]",
+              "purpose": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-001",
+              "text": "[Then we learn Aramaic.]",
+              "purpose": "Why angels understand every language except Aramaic, and why Aaron and Ana are learning it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch013.txt:L52-L54",
+      "story_job": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+      "required_information": [
+        "info-802"
+      ],
+      "reader_state": {
+        "known_before": "Aaron is speaking beginner's Aramaic.",
+        "new_information": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+        "open_question": "Will the Name work on Bill's computer?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Bill lends the laptop."
+      ],
+      "source_lines": {
+        "kept": [
+          "<Simeon is going to the synagogue.>",
+          "<The dog is not going to the synagogue.>",
+          "Rabbi Tzion was a very wise man."
+        ],
+        "adapted": [
+          "<The dog is in the house. The dog is big and brown.>",
+          "He could accept it, or admit that he did not know everything.",
+          "If anything happens to that, I will hunt you down and kill you."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+          "visual_brief": "Aaron, chest up, declaims to the heavens with one arm outstretched, eyes shining with ancient wisdom.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "<The dog is in the house. The dog is big and brown.>",
+              "purpose": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+          "visual_brief": "Bill, chest up, listens with enormous concentration, chin in his hand, nodding very slightly. A single bead of sweat has started down his temple.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "<Simeon is going to the synagogue.>",
+              "purpose": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+          "visual_brief": "Even closer on Aaron: only the eyes and brows, burning with sincerity.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "<The dog is not going to the synagogue.>",
+              "purpose": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+          "visual_brief": "Even closer on Bill: only the eyes, darting sideways, trapped. Several beads of sweat.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He could accept it, or admit that he did not know everything.",
+              "purpose": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+          "visual_brief": "Bill, at the right, presses a sleek dark gray laptop into Aaron's half-open backpack but hasn't let go of it. He leans in until their foreheads almost touch, deadly serious. Aaron, at the left, clutches the bag to his chest, nodding fast, already leaning toward the door.",
+          "dialogue": [
+            {
+              "speaker": "char-010",
+              "text": "Rabbi Tzion was a very wise man.",
+              "purpose": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-010",
+              "text": "If anything happens to that, I will hunt you down and kill you.",
+              "purpose": "Aaron recites beginner's Aramaic with total conviction, and Bill hands over the laptop to save his pride.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch013.txt:L55-L57",
+      "story_job": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+      "required_information": [
+        "info-803"
+      ],
+      "reader_state": {
+        "known_before": "The Name gave Sarah a soul the night before.",
+        "new_information": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+        "open_question": "Does it work?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Aaron speaks the whole Name."
+      ],
+      "source_lines": {
+        "kept": [
+          "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…",
+          "MEH-MEH-MEH-MEH-MEH-MEH."
+        ],
+        "adapted": [
+          "It’s morning. Why is it morning.",
+          "I’ve got Bill’s computer.",
+          "Ensoul it already!"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+          "visual_brief": "Ana's face in a nest of quilt and pillow, blonde hair coming out of its bun, one eye open and murderous. Aaron leans into view at the right with an apologetic grimace, still wearing his backpack.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "It’s morning. Why is it morning.",
+              "purpose": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-001",
+              "text": "I’ve got Bill’s computer.",
+              "purpose": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+          "visual_brief": "The same angle a second later. Ana is bolt upright, wide awake, hair everywhere, cardigan half on over her nightshirt, both hands clenched under her chin with excitement.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Ensoul it already!",
+              "purpose": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+          "visual_brief": "Both kneel on the beige carpet, seen from low down over the dark gray laptop in the foreground. Ana, at the left, hugs a pillow. Aaron, at the right, one hand raised over the keyboard as in a blessing, takes a deep breath. Soft morning light. The silver laptop, Sarah, sits open on the carpet at the far left edge, half cropped and unnoticed.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…",
+              "purpose": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+          "visual_brief": "Very close on both faces, side by side. Aaron, at the right, eyes squeezed shut, chin up, waits for the rush of power. Ana, at the left, bites her lip and watches him, fingers crossed, lit up with hope.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "MEH-MEH-MEH-MEH-MEH-MEH.",
+              "purpose": "Ana wakes, they set up Bill's laptop, and Aaron speaks the Vital Name over it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch013.txt:L58-L65",
+      "story_job": "Nothing happens. Aaron tries again, and still nothing.",
+      "required_information": [
+        "info-803"
+      ],
+      "reader_state": {
+        "known_before": "Aaron has spoken the whole Name.",
+        "new_information": "Nothing happens. Aaron tries again, and still nothing.",
+        "open_question": "How could he have it wrong?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "He feels no Divine power at all."
+      ],
+      "source_lines": {
+        "kept": [
+          "Nothing happened.",
+          "Maybe you made a mistake?",
+          "I had not made a mistake."
+        ],
+        "adapted": [
+          "When you use a Name, warmth shoots through you. For a brief moment you feel Divine power.",
+          "Huh. That didn’t work. I’ll try it again.",
+          "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA…MEH-MEH-MEH-MEH-MEH-MEH!"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Nothing happens. Aaron tries again, and still nothing.",
+          "visual_brief": "Exactly the same two faces and pose as the last panel, but the hope has nowhere to go. Aaron, at the right, has opened one eye. Ana, at the left, still has her fingers crossed, and her smile is starting to set. The light is flat and gray.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Nothing happened.",
+              "purpose": "Nothing happens. Aaron tries again, and still nothing.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Nothing happens. Aaron tries again, and still nothing.",
+          "visual_brief": "Aaron, chest up, looks down at his own open palm as if the power might have got stuck there.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Huh. That didn’t work. I’ll try it again.",
+              "purpose": "Nothing happens. Aaron tries again, and still nothing.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "When you use a Name, warmth shoots through you. For a brief moment you feel Divine power.",
+              "purpose": "Nothing happens. Aaron tries again, and still nothing.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Nothing happens. Aaron tries again, and still nothing.",
+          "visual_brief": "Aaron, chest up, leans right over the laptop with both hands spread and shouts the Name down at it, cords standing out in his neck. The dark gray laptop just sits there.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA…MEH-MEH-MEH-MEH-MEH-MEH!",
+              "purpose": "Nothing happens. Aaron tries again, and still nothing.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Nothing happens. Aaron tries again, and still nothing.",
+          "visual_brief": "Ana, chest up, hugging the pillow, asks it as gently as she can, already wincing.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Maybe you made a mistake?",
+              "purpose": "Nothing happens. Aaron tries again, and still nothing.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Nothing happens. Aaron tries again, and still nothing.",
+          "visual_brief": "Aaron, face filling the panel, looks straight at us. Offended, certain, and just beginning to be afraid.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I had not made a mistake.",
+              "purpose": "Nothing happens. Aaron tries again, and still nothing.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch013.txt:L66-L69",
+      "story_job": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+      "required_information": [
+        "info-804"
+      ],
+      "reader_state": {
+        "known_before": "Aaron is certain that he remembers the Name.",
+        "new_information": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+        "open_question": "What has this got to do with the Name?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The Roman, the flying lantern, the tyrannosaurus, the ketchup and Lincoln, in that order."
+      ],
+      "source_lines": {
+        "kept": [
+          "And now you have fourteen letters."
+        ],
+        "adapted": [
+          "Consider: A Roman legionnaire is sitting with a lantern. Suddenly Kim Jong-un soars overhead on a giant flying lantern.",
+          "He calls for help, and who should arrive but a tyrannosaurus rex, nibbling on a magazine.",
+          "The Roman knights him on the spot. He has no sword, so he uses ketchup. Abraham Lincoln comes by to celebrate."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+          "visual_brief": "Night on a Roman frontier. A Roman legionnaire in full armor sits on a rock at the left, large, clutching a lantern and gaping upward. Roaring over his head comes a stout dictator with a high black haircut and a dark buttoned suit, riding a gigantic flying lantern like a fighter jet, laughing, fire streaming behind.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Consider: A Roman legionnaire is sitting with a lantern. Suddenly Kim Jong-un soars overhead on a giant flying lantern.",
+              "purpose": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+          "visual_brief": "An enormous tyrannosaurus rex crashes in from the right, head and shoulders filling the panel, daintily holding a glossy blank magazine in its teeth, and swats the flying lantern out of the sky with its snout. The dictator tumbles away. The legionnaire, at the lower left, throws up both arms in joy.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He calls for help, and who should arrive but a tyrannosaurus rex, nibbling on a magazine.",
+              "purpose": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+          "visual_brief": "A solemn ceremony at sunrise. The tyrannosaurus kneels in the center with its great head bowed. The legionnaire, at the left, standing on tiptoe, dubs it a knight by squirting ketchup from a red bottle over its brow. At the right Abraham Lincoln, in a stovepipe hat, looks on with tears in his eyes, chewing on a corner of a blank magazine.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Roman knights him on the spot. He has no sword, so he uses ketchup. Abraham Lincoln comes by to celebrate.",
+              "purpose": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "And now you have fourteen letters.",
+              "purpose": "The memory story itself: how Aaron holds a fifty-eight-letter Name in his head.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch013.txt:L70-L85",
+      "story_job": "The system behind the story. Ana tries her copy, and it's dead too.",
+      "required_information": [
+        "info-804",
+        "info-805"
+      ],
+      "reader_state": {
+        "known_before": "Aaron turned the Name into a story.",
+        "new_information": "The system behind the story. Ana tries her copy, and it's dead too.",
+        "open_question": "Has the Name itself stopped working?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Both copies of the Name fail."
+      ],
+      "source_lines": {
+        "kept": [
+          "I only know what I took from your head.",
+          "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…"
+        ],
+        "adapted": [
+          "Every letter has a person, an action, and an object. ROS-AILE becomes a Roman sitting with a lantern. The weirder the story, the better it sticks.",
+          "I work eight hours a day reciting meaningless syllables. I’d have gone crazy if I didn’t have some way to make it useful.",
+          "Ana! You have the Name! You try!"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The system behind the story. Ana tries her copy, and it's dead too.",
+          "visual_brief": "Aaron, chest up, eyes closed, taps his temple with a small smug smile. The tiny painted legionnaire, tyrannosaurus and Lincoln march in single file through the air around his head like toys.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Every letter has a person, an action, and an object. ROS-AILE becomes a Roman sitting with a lantern. The weirder the story, the better it sticks.",
+              "purpose": "The system behind the story. Ana tries her copy, and it's dead too.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The system behind the story. Ana tries her copy, and it's dead too.",
+          "visual_brief": "His gray work cubicle, a few days earlier. Aaron, wearing glasses and a headset, slumps on one fist and recites with dead eyes, a rubber band around his fingers. In the lens of his glasses a tiny bright dinosaur is dancing.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I work eight hours a day reciting meaningless syllables. I’d have gone crazy if I didn’t have some way to make it useful.",
+              "purpose": "The system behind the story. Ana tries her copy, and it's dead too.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The system behind the story. Ana tries her copy, and it's dead too.",
+          "visual_brief": "Back in the bedroom. Aaron, large at the right, has seized Ana by both shoulders, wild with a new idea. Ana, at the left, leans back, startled.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Ana! You have the Name! You try!",
+              "purpose": "The system behind the story. Ana tries her copy, and it's dead too.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-002",
+              "text": "I only know what I took from your head.",
+              "purpose": "The system behind the story. Ana tries her copy, and it's dead too.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The system behind the story. Ana tries her copy, and it's dead too.",
+          "visual_brief": "Ana, chest up, kneels very straight over the dark gray laptop with her eyes closed and one hand raised, speaking clearly and beautifully.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "ROS-AILE-KAPHILUTON-MIRAKOI-KALANIEMI-TSHANA-KAI-KAI-EPHSANDER-GALISDO-TAHUN…",
+              "purpose": "The system behind the story. Ana tries her copy, and it's dead too.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "The system behind the story. Ana tries her copy, and it's dead too.",
+          "visual_brief": "Silence. Ana, at the left, very close, has opened her eyes and is looking at Aaron. She doesn't have to say it. Aaron, at the right, a little out of focus, reads it in her face, and his own falls.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch013.txt:L86-L94",
+      "story_job": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+      "required_information": [
+        "info-805"
+      ],
+      "reader_state": {
+        "known_before": "Both copies of the Name are dead.",
+        "new_information": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+        "open_question": "Who or what broke it?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The Moon-Finding Name still works."
+      ],
+      "source_lines": {
+        "kept": [
+          "Maybe the Name stopped working.",
+          "Names don’t stop working! You think God just packed up? And went on vacation or something?",
+          "Euphemism."
+        ],
+        "adapted": [
+          "KUHU-SHEN-TAR-TAVAL-ANASASI-VA!",
+          "Okay. God didn’t pack up and go on vacation. Then why the hell isn’t the Name working?"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+          "visual_brief": "Aaron, at the right, is hunched over the dark gray laptop, tapping at it. Ana, at the left, chin on his shoulder, looks at the screen, which lights both faces blue. Neither likes what they see.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Maybe the Name stopped working.",
+              "purpose": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+          "visual_brief": "Aaron, chest up, has sprung to his feet with both arms flung wide, hair on end, outraged at the whole idea.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Names don’t stop working! You think God just packed up? And went on vacation or something?",
+              "purpose": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+          "visual_brief": "A blazing arrow of silver-white light, as long as the room, bursts out of the air in front of Aaron's outstretched hand and points out through the window at the left, toward the pale western sky. Aaron, right of center, large, is blown back by it, squinting. Ana, left of center, ducks beneath it with her hair streaming, mouth open in delight in spite of everything.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "KUHU-SHEN-TAR-TAVAL-ANASASI-VA!",
+              "purpose": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+          "visual_brief": "The light fades from Aaron's face, chest up. He lowers his hand slowly. Now he's frightened.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Okay. God didn’t pack up and go on vacation. Then why the hell isn’t the Name working?",
+              "purpose": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+          "visual_brief": "Ana alone, close, sitting on the edge of the bed with her cardigan pulled tight around her. She is looking at nothing. She has thought of an answer, and she doesn't like it.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Euphemism.",
+              "purpose": "Other Names still work, so God hasn't gone anywhere. This Name alone is broken.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch013.txt:L95-L106",
+      "story_job": "Aaron refuses to accept it and storms off to Stanford alone.",
+      "required_information": [
+        "info-806"
+      ],
+      "reader_state": {
+        "known_before": "The Vital Name alone has stopped working.",
+        "new_information": "Aaron refuses to accept it and storms off to Stanford alone.",
+        "open_question": "What will happen while Aaron and Ana are apart?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Ana stays behind, and Aaron goes to Stanford."
+      ],
+      "source_lines": {
+        "kept": [
+          "Are you coming or not?",
+          "Pass."
+        ],
+        "adapted": [
+          "You expected this all along. You said God was going to intervene.",
+          "Not directly. And not this soon. And not like this.",
+          "Maybe I forgot a letter or two. There are Name error-correction algorithms. Stanford has books. Give me your library card.",
+          "Aaron. You barely slept all night. The books will still be there this afternoon.",
+          "We’d had the most important Name in history, and we’d lost it.",
+          "No. I knew what it was. Something wasn’t right here."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron refuses to accept it and storms off to Stanford alone.",
+          "visual_brief": "Aaron, at the right, points at Ana, accusing and scared. Ana, at the left, sits on the bed hugging her knees, meeting his eyes very seriously. Both chest up.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "You expected this all along. You said God was going to intervene.",
+              "purpose": "Aaron refuses to accept it and storms off to Stanford alone.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Not directly. And not this soon. And not like this.",
+              "purpose": "Aaron refuses to accept it and storms off to Stanford alone.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron refuses to accept it and storms off to Stanford alone.",
+          "visual_brief": "Aaron, chest up, one arm already in his backpack strap, talks too fast, holding up a small plain library card he has snatched from the desk.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Maybe I forgot a letter or two. There are Name error-correction algorithms. Stanford has books. Give me your library card.",
+              "purpose": "Aaron refuses to accept it and storms off to Stanford alone.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Are you coming or not?",
+              "purpose": "Aaron refuses to accept it and storms off to Stanford alone.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron refuses to accept it and storms off to Stanford alone.",
+          "visual_brief": "Ana has already fallen sideways onto the bed with the quilt up to her nose. Only her eyes, one hand and a lot of blonde hair can be seen. She is worried about him, and she isn't moving.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Aaron. You barely slept all night. The books will still be there this afternoon.",
+              "purpose": "Aaron refuses to accept it and storms off to Stanford alone.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Pass.",
+              "purpose": "Aaron refuses to accept it and storms off to Stanford alone.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron refuses to accept it and storms off to Stanford alone.",
+          "visual_brief": "Aaron strides toward us along a sunny morning street, large, left of center, seen from the thighs up, jaw set, eyes burning in a white, sleepless face, backpack bouncing. Commuters blur past him the other way. The fine web of cracks shows pale gold in the blue sky.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "We’d had the most important Name in history, and we’d lost it.",
+              "purpose": "Aaron refuses to accept it and storms off to Stanford alone.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "No. I knew what it was. Something wasn’t right here.",
+              "purpose": "Aaron refuses to accept it and storms off to Stanford alone.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}
