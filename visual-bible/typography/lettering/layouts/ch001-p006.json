@@ -78,14 +78,14 @@
         260
       ],
       "frame": "cream",
-      "size": 31,
+      "size": 39,
       "lead": 37,
       "tail": [
-        635,
-        310
+        644,
+        323
       ],
       "lines": [
-        "_[Narwhals of Jericho]_"
+        "_Narwhals of Jericho_"
       ]
     },
     {
@@ -157,7 +157,7 @@
         535,
         2840
       ],
-      "size": 28,
+      "size": 32,
       "lead": 35,
       "lines": [
         "That was the part that",

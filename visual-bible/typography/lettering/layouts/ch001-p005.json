@@ -21,7 +21,7 @@
     {
       "voice": "speech",
       "at": [810, 380],
-      "tail": [975, 480],
+      "tail": [909, 493],
       "lines": [
         "Have you been",
         "feeling tired",
@@ -42,7 +42,7 @@
     {
       "voice": "speech",
       "at": [1015, 1455],
-      "tail": [1290, 1545],
+      "tail": [1237, 1586],
       "lines": [
         "We had a report of",
         "someone speaking the",
@@ -73,9 +73,10 @@
     },
     {
       "voice": "caption",
-      "at": [168, 2888],
-      "size": 25,
-      "lead": 32,
+      "at": [109, 2890],
+      "size": 28,
+      "lead": 28,
+      "tracking": 0.02,
       "lines": [
         "Seventy dollars. A whole day’s pay. Seventy nations after Babel.",
         "Seventy years of copyright. A bitter, hopeless number."
@@ -84,14 +85,15 @@
     {
       "voice": "speech",
       "at": [1825, 2410],
-      "tail": [1715, 2475],
+      "bend": 0,
+      "tail": [1737, 2478],
       "lines": [
         "...Right."
       ]
     },
     {
       "voice": "caption",
-      "at": [1390, 2905],
+      "at": [1448, 2907],
       "size": 28,
       "lead": 35,
       "lines": [
