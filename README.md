@@ -108,6 +108,14 @@ To regenerate all programmatic pages (automatically archiving replaced renders i
 make letter
 ```
 
+To edit the words, type, bubbles and tails of a page by hand in the browser:
+
+```bash
+make editor
+```
+
+It saves to the layout file, so run `make letter` afterwards. When you change a line's words, the layout keeps the script's version in `stands_for`, and `letter_page.py` prints a note about it instead of refusing the page. Restart the editor after updating the repository.
+
 To check for absolute paths, broken or absolute symlinks, and director-brief errors:
 
 ```bash

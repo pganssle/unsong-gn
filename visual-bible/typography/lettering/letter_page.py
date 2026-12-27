@@ -37,7 +37,7 @@ The voices are speech, caption, uriel, telepathy, voiceover and sfx. Use voiceov
 the scene shown, such as someone describing a memory.
 
 "at" is the top left corner of a caption or voiceover and the centre of everything else.
-*Stars* mean bold italic in speech, and _underscores_ mean italic in captions.
+*Stars* mean bold italic in speech, and _underscores_ mean italic in captions and telepathy.
 Telepathy needs either "room", the inside of a frame that is already in the art, or "frame", which is
 "cream" for Aaron or "blue" for Ana and draws one. With "frame", "tail" is where the thought dots lead.
 The tail of a speech balloon or one of Uriel's plaques curves by "bend", a share of its length to either side.
@@ -49,7 +49,11 @@ that isn't the tip.
 cross them.
 A sound effect takes "angle" in degrees, "colour" ("cream" for ordinary sounds, "gold" for supernatural ones)
 and "swell", how much the letters grow. List one that is already drawn in the art under "elsewhere".
-"size" and "lead" replace the voice's normal type size and line spacing, for example for singing.
+"size" and "lead" replace the voice's normal type size and line spacing, for example for singing. "tracking" is extra
+space after each letter, as a share of the type size.
+"bubble" is the width and height of the whole balloon or box, if it shouldn't just fit its words.
+"stands_for" is the script line that an item replaces when its words were changed on purpose. It is empty for an item that was
+added and isn't in the script at all.
 
 Nothing is saved if a character is missing from its font, words differ from the script, boxes touch,
 a face is covered, or words don't fit. The output is never overwritten.
@@ -99,9 +103,10 @@ LONGEST_TAIL: Final = 260
 LONG_NAME: Final = 4  # a word with this many hyphens and ellipses can be broken after any of them
 GLUE: Final = "\u2060"  # marks a part of a Name that has no space after it
 SMALL_CAPS: Final = 0.78
-TRACKING: Final = 0.03
+USUAL_TRACKING: Final[Mapping[str, float]] = {"uriel": 0.03, "sfx": 0.075}
 WORD_SPACE: Final = 0.125  # added to each of Uriel's word spaces, as a share of the type size
 BEFORE_T_AND_Y: Final = 0.07  # these letters leave less visible space before them
+LEAST_ROOM: Final = 10  # between the words and the edge of a "bubble"
 LEAST_PADDING: Final = (35, 26)  # beside and above the words in a balloon
 
 
@@ -197,6 +202,16 @@ VOICES: Final[Mapping[str, Voice]] = {
         40,
         24,
         20,
+        find_font(
+            "UNSONG_FONT_TELEPATHY_ITALIC",
+            (
+                "Adobe Caslon Pro:style=Italic",
+                "Libre Caslon Text:style=Italic",
+                "EB Garamond:style=Italic",
+                "Liberation Serif:style=Italic",
+                "DejaVu Serif:style=Italic",
+            ),
+        ),
     ),
     "uriel": Voice(
         find_font(
@@ -244,10 +259,13 @@ class Item:
     frame: str | None = None
     size: float | None = None
     lead: float | None = None
+    tracking: float | None = None  # None is the usual spacing for the voice
+    bubble: tuple[float, float] | None = None  # None fits the words
     angle: float = 8
     colour: str = "cream"
     swell: float = 0.2
     join: str | None = None
+    stands_for: str | None = None
 
     @property
     def name(self) -> str:
@@ -294,6 +312,10 @@ def bend_of(item: Item) -> float:
     return USUAL_BEND[item.voice] if item.bend is None else item.bend
 
 
+def tracking_of(item: Item) -> float:
+    return USUAL_TRACKING.get(item.voice, 0) if item.tracking is None else item.tracking
+
+
 def type_size(item: Item) -> tuple[float, float]:
     voice = VOICES[item.voice]
     single = voice.one_line_size if len(item.lines) == 1 else None
@@ -303,7 +325,7 @@ def type_size(item: Item) -> tuple[float, float]:
 def pieces(line: str, item: Item) -> tuple[Piece, ...]:
     voice, (size, _) = VOICES[item.voice], type_size(item)
     if voice.small_caps:
-        return small_capitals(line, voice.regular, size * SS)
+        return small_capitals(line, voice.regular, size * SS, tracking_of(item))
     if voice.regular.parent == CUSTOM:
         line = line.upper()
     parts = re.split(r"[*_]" if voice.accent else r"(?!)", line)
@@ -317,11 +339,21 @@ def pieces(line: str, item: Item) -> tuple[Piece, ...]:
         for run in re.findall(r"[\u0590-\u05ff]+|[^\u0590-\u05ff]+", text):
             chosen = HEBREW_FONT if is_hebrew(run[0]) and ord(run[0]) not in characters(path) else path
             f = font_at(chosen, size * SS)
-            out.append(Piece(run, f, f.getlength(run)))
+            out.extend(spaced_letters(run, f, tracking_of(item) * size * SS) if tracking_of(item) else (Piece(run, f, f.getlength(run)),))
     return tuple(out)
 
 
-def small_capitals(line: str, path: pathlib.Path, size: float) -> tuple[Piece, ...]:
+def spaced_letters(run: str, font: ImageFont.FreeTypeFont, space: float) -> Iterable[Piece]:
+    """Separate letters with extra space between them, still kerned."""
+    if pathlib.Path(font.path).parent == CUSTOM:
+        # The font picks the I without crossbars from its neighbours, which it can't see in single letters.
+        run = re.sub(r"(?<=[^\W\d_])I|I(?=[^\W\d_])", "i", run)
+    for char, after in zip(run, (*run[1:], "")):
+        kern = font.getlength(char + after) - font.getlength(char) - font.getlength(after) if after else 0
+        yield Piece(char, font, font.getlength(char) + kern + space)
+
+
+def small_capitals(line: str, path: pathlib.Path, size: float, tracking: float) -> tuple[Piece, ...]:
     """Title case in capitals of two sizes, letterspaced but still kerned."""
     large, small = font_at(path, size), font_at(path, size * SMALL_CAPS)
     chosen = tuple(small if c.islower() else large for c in line)
@@ -334,13 +366,14 @@ def small_capitals(line: str, path: pathlib.Path, size: float) -> tuple[Piece, .
         elif i + 1 < len(capitals) and capitals[i + 1] != " ":
             pair = capitals[i : i + 2]
             smaller = min(font, chosen[i + 1], key=lambda f: f.size)
-            advance += smaller.getlength(pair) - sum(smaller.getlength(c) for c in pair) + TRACKING * size
+            advance += smaller.getlength(pair) - sum(smaller.getlength(c) for c in pair) + tracking * size
         result.append(Piece(char, font, advance))
     return tuple(result)
 
 
 def line_width(line: str, item: Item) -> float:
-    return sum(p.advance for p in pieces(line, item)) / SS
+    extra = tracking_of(item) * type_size(item)[0] if item.tracking and not VOICES[item.voice].small_caps else 0  # after the last letter
+    return sum(p.advance for p in pieces(line, item)) / SS - extra
 
 
 def capital_height(item: Item) -> float:
@@ -353,15 +386,44 @@ def text_size(item: Item) -> tuple[float, float]:
     return max(line_width(line, item) for line in item.lines), (len(item.lines) - 1) * type_size(item)[1] + capital_height(item)
 
 
-def balloon_radii(item: Item) -> tuple[float, float]:
-    """Half width and half height of the smallest rounded balloon that clears every line."""
-    voice, lead, cap = VOICES[item.voice], type_size(item)[1], capital_height(item)
-    width, height = text_size(item)
-    corners = tuple(
-        (line_width(line, item) / 2 + voice.pad_x, abs(edge) + voice.pad_y / 2)
+def line_corners(item: Item) -> tuple[Point, ...]:
+    """How far the corners of each centred line are from the middle of the words, across and up or down."""
+    lead, cap, (_, height) = type_size(item)[1], capital_height(item), text_size(item)
+    return tuple(
+        (line_width(line, item) / 2, abs(edge))
         for i, line in enumerate(item.lines)
         for edge in (-height / 2 + i * lead, -height / 2 + i * lead + cap)
     )
+
+
+def least_bubble(item: Item) -> tuple[float, float]:
+    """The smallest "bubble" that the block of words fits in. Those in a balloon must also clear its rounded corners."""
+    width, height = text_size(item)
+    if item.frame:
+        picture, (x0, y0, x1, y1) = framed(item.frame), FRAME_INSIDE
+        scale = max(width / (x1 - x0), height / (y1 - y0))
+        return picture.width * scale, picture.height * scale
+    room = 2 * (LEAST_ROOM + (18 if item.voice == "uriel" else 4 if item.voice in BOXES else 0))
+    return width + room, height + room
+
+
+def words_fit(item: Item) -> bool:
+    """Whether the words fit in the item's "bubble"."""
+    if item.bubble is None:
+        return True
+    if any(have < need for have, need in zip(item.bubble, least_bubble(item), strict=True)):
+        return False
+    a, b = (length / 2 - LEAST_ROOM for length in item.bubble)
+    return item.voice != "speech" or all((x / a) ** ROUND + (y / b) ** ROUND <= 1 for x, y in line_corners(item))
+
+
+def balloon_radii(item: Item) -> tuple[float, float]:
+    """Half width and half height of a balloon: the smallest rounded one that clears every line, unless it has a "bubble"."""
+    if item.bubble:
+        return item.bubble[0] / 2, item.bubble[1] / 2
+    voice = VOICES[item.voice]
+    width, height = text_size(item)
+    corners = tuple((x + voice.pad_x, y + voice.pad_y / 2) for x, y in line_corners(item))
     options = []
     side, above = LEAST_PADDING
     for b in np.arange(height / 2 + above, height / 2 + above * 3, 1):
@@ -389,7 +451,7 @@ def effect(item: Item) -> Image.Image:
         y = baseline + grown * (0.035 if i % 2 else -0.035)
         fill.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.035), stroke_fill=255)
         outline.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.105), stroke_fill=255)
-        x += font.getlength(letter) + size * 0.075
+        x += font.getlength(letter) + size * tracking_of(item)
     box = edge.getbbox()
     top, bottom = (np.array(c, float) for c in EFFECTS[item.colour])
     down = np.linspace(0, 1, box[3] - box[1])[:, None, None] ** 1.3
@@ -411,7 +473,8 @@ def outer_box(item: Item) -> Box:
         a, b = balloon_radii(item)
         return x - a, y - b, x + a, y + b
     if item.voice in BOXES:
-        return x, y, x + width + 2 * voice.pad_x, y + height + 2 * voice.pad_y
+        w, h = item.bubble or (width + 2 * voice.pad_x, height + 2 * voice.pad_y)
+        return x, y, x + w, y + h
     if item.frame:
         scale = frame_scale(item)
         picture = framed(item.frame)
@@ -419,6 +482,8 @@ def outer_box(item: Item) -> Box:
         return x - mid_x * scale, y - mid_y * scale, x + (picture.width - mid_x) * scale, y + (picture.height - mid_y) * scale
     border = 14 if item.voice == "uriel" else 0  # gold line, gap and thin line
     half_w, half_h = width / 2 + voice.pad_x + border, height / 2 + voice.pad_y + border
+    if item.bubble:
+        half_w, half_h = item.bubble[0] / 2, item.bubble[1] / 2
     own = x - half_w, y - half_h, x + half_w, y + half_h
     if item.cover is None:
         return own
@@ -439,6 +504,8 @@ def framed(colour: str) -> Image.Image:
 
 
 def frame_scale(item: Item) -> float:
+    if item.bubble:
+        return item.bubble[0] / framed(item.frame).width
     width, height = text_size(item)
     voice = VOICES[item.voice]
     x0, y0, x1, y1 = FRAME_INSIDE
@@ -465,22 +532,29 @@ def joined(lines: Iterable[str]) -> str:
     return re.sub(r"(?<=\w-) (?=\w)", "", " ".join(lines))
 
 
-def script_lines(chapter: str, page: int) -> tuple[str, ...]:
+def script_panels(chapter: str, page: int) -> Sequence[Mapping[str, object]]:
     board = json.loads((PROJECT / f"chapters/{chapter}/storyboard.json").read_text(encoding="utf-8"))
-    panels = next(p for p in board["pages"] if p["page"] == page)["panels"]
+    for entry in board["pages"]:
+        if entry["page"] == page:
+            return entry["panels"]
+    raise SystemExit(f"The script of {chapter} has no page {page}.")
+
+
+def script_lines(chapter: str, page: int) -> tuple[str, ...]:
+    panels = script_panels(chapter, page)
     spoken = tuple((d["type"], d["text"]) for q in panels for d in q["dialogue"])
     sounds = tuple(("sfx", s["text"]) for q in panels for s in q.get("sfx", ()))
     captions = tuple(("caption", c["text"] if isinstance(c, dict) else c) for q in panels for c in q.get("captions", ()))
     return tuple(t.strip().removeprefix("[").removesuffix("]") if kind == "telepathy" else t for kind, t in (*spoken, *captions, *sounds))
 
 
-def from_script(script: tuple[str, int], voice: str, place: tuple[int, str, int], breaks: Sequence[int], *, split: bool = False, shout: bool = False, stress: Sequence[int] = ()) -> tuple[str, ...]:
-    """Take one line of the script and break it, in the capitals that its voice uses."""
-    chapter, page = script
-    board = json.loads((PROJECT / f"chapters/{chapter}/storyboard.json").read_text(encoding="utf-8"))
+def script_words(script: tuple[str, int], voice: str, place: tuple[int, str, int], *, split: bool = False, stress: Sequence[int] = ()) -> tuple[str, ...]:
+    """The words of one line of the script, in the capitals that its voice uses."""
     panel, kind, index = place
-    panels = next(p for p in board["pages"] if p["page"] == page)["panels"]
-    entry = next(q for q in panels if q["panel"] == panel)[kind][index]
+    found = next((q for q in script_panels(*script) if q["panel"] == panel), {}).get(kind, ())
+    if index >= len(found):
+        raise SystemExit(f"The script has no panel {panel}, {kind} {index}.")
+    entry = found[index]
     text = (entry["text"] if isinstance(entry, dict) else entry).replace("'", "’")
     if voice == "telepathy":
         text = text.strip().removeprefix("[").removesuffix("]")
@@ -491,6 +565,12 @@ def from_script(script: tuple[str, int], voice: str, place: tuple[int, str, int]
     words = [f"*{word}*" if i in stress else word for i, word in enumerate(words)]
     if split:
         words = [part + (GLUE if part is not parts[-1] else "") for word in words for parts in (name_parts(word),) for part in parts]
+    return tuple(words)
+
+
+def from_script(script: tuple[str, int], voice: str, place: tuple[int, str, int], breaks: Sequence[int], *, split: bool = False, shout: bool = False, stress: Sequence[int] = ()) -> tuple[str, ...]:
+    """Take one line of the script and break it."""
+    words, (panel, kind, index) = script_words(script, voice, place, split=split, stress=stress), place
     if sum(breaks) != len(words):
         raise SystemExit(f"Panel {panel}, {kind} {index} has {len(words)} words, but the breaks add up to {sum(breaks)}.")
     ends = tuple(itertools.accumulate(breaks))
@@ -518,6 +598,8 @@ def advisories(layout: Layout, height: float) -> tuple[str, ...]:
     notes.extend(f"{a.name} and {b.name} are too close" for a, b in itertools.combinations(layout.items, 2) if not (a.join and a.join == b.join) and overlap(outer_box(a), outer_box(b), GAP))
     for item in layout.items:
         box = outer_box(item)
+        if layout.script and item.stands_for is not None:
+            notes.append(f"{item.name}: its words were changed from the script's {item.stands_for!r}" if item.stands_for else f"{item.name}: it isn't in the script")
         if item.tail and not item.frame:
             length = math.dist(item.tail, (min(max(item.tail[0], box[0]), box[2]), min(max(item.tail[1], box[1]), box[3])))
             if length > LONGEST_TAIL:
@@ -527,6 +609,11 @@ def advisories(layout: Layout, height: float) -> tuple[str, ...]:
             gaps = box[0] - panel[0], box[1] - panel[1], panel[2] - box[2], panel[3] - box[3]
             notes.extend(f"{item.name}: {gap:.0f} px from the {side} panel line" for side, gap in zip(("left", "top", "right", "bottom"), gaps, strict=True) if abs(gap) < BORDER_GAP)
     return tuple(notes)
+
+
+def words_in_script(item: Item) -> str:
+    """The script line that an item accounts for."""
+    return joined(item.lines) if item.stands_for is None else item.stands_for
 
 
 def problems(layout: Layout, height: float) -> tuple[str, ...]:
@@ -539,6 +626,8 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
             found.append(f"{item.name}: missing from the font: {sorted(missing)}")
         if item.voice == "telepathy" and not (item.room or item.frame):
             found.append(f"{item.name}: needs a room or a frame")
+        if not words_fit(item):
+            found.append(f"{item.name}: the words don't fit in its bubble")
         if item.room:
             r, (w, h) = item.room, text_size(item)
             if abs(item.at[0] - (r[0] + r[2]) / 2) + w / 2 + voice.pad_x > (r[2] - r[0]) / 2 or abs(item.at[1] - (r[1] + r[3]) / 2) + h / 2 + voice.pad_y > (r[3] - r[1]) / 2:
@@ -553,7 +642,7 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
             found.append(f"the tail of {item.name} touches {other.name}")
     if layout.script:
         wanted = collections.Counter(plain(t) for t in script_lines(*layout.script))
-        got = collections.Counter((*(plain(joined(i.lines)) for i in layout.items), *map(plain, layout.elsewhere)))
+        got = collections.Counter(text for text in (*(plain(words_in_script(i)) for i in layout.items), *map(plain, layout.elsewhere)) if text)
         found.extend(f"in the script but not on the page: {t}" for t in (wanted - got))
         found.extend(f"on the page but not in the script: {t}" for t in (got - wanted))
     return tuple(found)
@@ -800,27 +889,44 @@ def settle(before: Image.Image, after: Image.Image) -> Image.Image:
     return Image.fromarray(np.clip(np.asarray(after, float) * (1 - mask) + soft * mask, 0, 255).round().astype("uint8"))
 
 
+def frozen(value: object) -> object:
+    return tuple(map(frozen, value)) if isinstance(value, list) else value
+
+
+def load_item(entry: Mapping[str, object], script: Sequence[object] | None) -> Item:
+    fields = {key: frozen(value) for key, value in entry.items() if key not in ("from", "breaks", "split", "shout", "stress")}
+    if unknown := fields.keys() - {field.name for field in dataclasses.fields(Item)}:
+        raise SystemExit(f"This version of letter_page.py doesn't know the field {', '.join(sorted(unknown))}.")
+    if "from" in entry:
+        fields["lines"] = from_script(tuple(script), entry["voice"], tuple(entry["from"]), entry["breaks"], split=entry.get("split", False), shout=entry.get("shout", False), stress=entry.get("stress", ()))
+    return Item(**fields)
+
+
 def load_layout(path: pathlib.Path) -> Layout:
     raw = json.loads(path.read_text(encoding="utf-8"))
-
-    def frozen(value: object) -> object:
-        return tuple(map(frozen, value)) if isinstance(value, list) else value
-
-    def item(entry: Mapping[str, object]) -> Item:
-        fields = {key: frozen(value) for key, value in entry.items() if key not in ("from", "breaks", "split", "shout", "stress")}
-        if "from" in entry:
-            fields["lines"] = from_script(tuple(raw["script"]), entry["voice"], tuple(entry["from"]), entry["breaks"], split=entry.get("split", False), shout=entry.get("shout", False), stress=entry.get("stress", ()))
-        return Item(**fields)
-
     script = raw.get("script")
     return Layout(
         art=PROJECT / raw["art"],
         script=(script[0], script[1]) if script else None,
-        items=tuple(map(item, raw["items"])),
+        items=tuple(load_item(entry, script) for entry in raw["items"]),
         keep_clear=frozen(raw.get("keep_clear", [])),
         elsewhere=frozen(raw.get("elsewhere", [])),
         panels=frozen(raw.get("panels", [])),
     )
+
+
+def draw_items(page: Image.Image, items: Sequence[Item]) -> Image.Image:
+    """Draw all the lettering on a copy of the page. Joined balloons are drawn together, in the place of the first one."""
+    lettered = page.copy()
+    drawn_joins: set[str] = set()
+    for item in items:
+        if item.voice == "speech" and item.join:
+            if item.join not in drawn_joins:
+                drawn_joins.add(item.join)
+                draw_joined_speech(lettered, [other for other in items if other.voice == "speech" and other.join == item.join])
+        else:
+            draw_item(lettered, item)
+    return settle(page, lettered)
 
 
 def letter(layout: Layout) -> Image.Image:
@@ -835,16 +941,7 @@ def letter(layout: Layout) -> Image.Image:
         print(f"Note: {note}")
     if found := problems(layout, page.height):
         raise SystemExit("Not saved:\n" + "\n".join(f"- {p}" for p in found))
-    lettered = page.copy()
-    drawn_joins: set[str] = set()
-    for item in layout.items:
-        if item.voice == "speech" and item.join:
-            if item.join not in drawn_joins:
-                drawn_joins.add(item.join)
-                draw_joined_speech(lettered, [other for other in layout.items if other.voice == "speech" and other.join == item.join])
-        else:
-            draw_item(lettered, item)
-    return settle(page, lettered)
+    return draw_items(page, layout.items)
 
 
 def main() -> None:

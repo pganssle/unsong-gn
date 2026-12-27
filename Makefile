@@ -15,7 +15,7 @@ help:
 	@echo "  make site      Preview the index site, web reader and RSS feeds in output/site/"
 	@echo "  make test      Run the release and lettering editor tests"
 	@echo "  make letter    Regenerate programmatic lettering pages from clean-art/ + layouts/"
-	@echo "  make editor    Fix balloon tails by hand in the browser (PORT=8787)"
+	@echo "  make editor    Edit words, bubbles and tails by hand in the browser (PORT=8787)"
 	@echo "  make check     Run repository hygiene checks (absolute paths, symlinks, briefs)"
 	@echo "  make clean     Remove generated output/ artifacts"
 
