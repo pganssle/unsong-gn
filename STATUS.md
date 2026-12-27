@@ -21,9 +21,11 @@ Read this first, then `docs/review-checklist.md`, `visual-bible/style.md`, `comi
 | ch001 | 6 finished pages with baked-in lettering. Waiting for the owner's approval. |
 | ch002-ch005 | 14, 13, 6, and 13 finished pages. Most have baked-in lettering in an older style. |
 | ch006 | All 17 pages have people-first art and lettering, with some fixes open. See below. |
-| ch007 | All 12 pages are painted and lettered, but not committed or approved. Claude's review (2026-12-27) asks for fixes before the owner sees them. The main one is that Ana's clothes change from page to page. |
-| ch008 | All 12 pages are painted and lettered, but not committed or approved. Claude's review (2026-12-27) asks for a short list of fixes. |
-| ch009-ch018 | Plan, script, storyboard and people-first briefs are written and pass the checks (2026-12-27): 16, 8, 8, 10, 11, 17, 12, 11, 10 and 14 pages, 117 in all. That's the end of Book I. Every image prompt now says what each person wears. Nothing is painted yet. |
+| ch007 | All 12 pages are painted, lettered and pushed (2026-12-27), but not yet approved by the owner. Clothes and bedding now match throughout. Left: small type on p2, balloon tails on p8 and p10, Aaron's age in 9.2, balloon borders and the last line on p12. |
+| ch008 | All 12 pages are painted, lettered and pushed (2026-12-27), but not yet approved by the owner. Left: letters on a sleeve in 2.1, Uriel's coloring in 3.1 (corrected picture v4 is ready to place), balloons on p4 and p6, backpack color in 6.5, and streets that should be San Jose in 3.3, 3.4 and 12.4. |
+| ch009 | Script expanded from 16 to 20 pages at the owner's request (2026-12-27): fuller Agloe opening (p1-4) and placebomancy (p15-18). 13 new pictures needed; the rest of the art moves to new page numbers. Still to fix, in the new numbering: one hall throughout (p7-9, 12-14, 18-20), Daniel in 8.2, the archmages on p10, the pendulum in 12.4, the hug in 19.4. |
+| ch010 | Script expanded from 8 to 10 pages (2026-12-27): new Adam Kadmon page (p4), and tens, twenty-twos and seventy-twos over p7-8. Page 2's art passes. Pages 1, 3, 5, 6, 9 and 10 need repainting from the corrected briefs (Uriel's hair and size, Sohu on her cloud). |
+| ch011-ch018 | Every script checked again against the novel and expanded where essays or refrains had been cut (2026-12-27): 8, 12, 13, 20, 14, 11, 12 and 14 pages, 104 in all. That's the end of Book I. Briefs pass the checks, and say what each person wears and where each panel takes place. |
 
 ## Chapter 6 in detail
 
