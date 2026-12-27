@@ -421,7 +421,43 @@ def test_web_reader_reports_missing_pages(repo: pathlib.Path, tmp_path: pathlib.
         web_reader.write_image(repo, "0" * 40, tmp_path / "page.webp")
 
 
+def test_pages_feed(repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    draw(repo, "ch001", "green", page=2)
+    commit(repo)
+    prepare()
+    later = NOW + datetime.timedelta(days=1)
+    monkeypatch.setitem(globals(), "NOW", later)
+    # Page 1 is redrawn, page 2 becomes page 3, and a new page goes between them.
+    draw(repo, "ch001", "blue", page=1)
+    draw(repo, "ch001", "green", page=3)
+    draw(repo, "ch001", "yellow", page=2)
+    draw(repo, "ch002", "gray", page=2)
+    commit(repo)
+    prepare()
+    build_site.build_site(release_manifest.load(repo / "releases.json"), tmp_path, repository=repo)
+
+    items = ET.parse(tmp_path / "pages.xml").findall("./channel/item")
+    assert [item.findtext("title") for item in items] == [
+        "Issue 2, page 2",
+        "Issue 1, page 2 (redrawn)",
+        "Issue 1, page 1 (redrawn)",
+        "Issue 3, page 1",
+        "Issue 2, page 1",
+        "Issue 1, page 3",
+    ]
+    dates = [email.utils.parsedate_to_datetime(item.findtext("pubDate", "")) for item in items]
+    assert dates == sorted(dates, reverse=True)
+    assert [date.date() == later.date() for date in dates] == [True] * 3 + [False] * 3
+    assert len({item.findtext("guid") for item in items}) == 6
+    for item in items:
+        image = re.search(r'src="([^"]+)"', item.findtext("description", ""))
+        assert image is not None
+        for url in (item.findtext("link", ""), image[1]):
+            assert (tmp_path / url.removeprefix(release_manifest.SITE_URL)).is_file()
+
+
 def test_empty_site(tmp_path: pathlib.Path) -> None:
     build_site.build_site(release_manifest.Manifest(), tmp_path)
     assert "Nothing has been released yet" in (tmp_path / "index.html").read_text()
-    assert ET.parse(tmp_path / "books.xml").findall("./channel/item") == []
+    for feed in ("books", "chapters", "pages"):
+        assert ET.parse(tmp_path / f"{feed}.xml").findall("./channel/item") == []
