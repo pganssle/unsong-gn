@@ -1,0 +1,174 @@
+{
+  "art": "chapters/ch010/clean-art/page-001.png",
+  "panels": [
+    [
+      110,
+      114,
+      1934,
+      1043
+    ],
+    [
+      110,
+      1083,
+      1006,
+      2143
+    ],
+    [
+      1040,
+      1083,
+      1934,
+      2143
+    ],
+    [
+      110,
+      2183,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      245,
+      510,
+      430,
+      700
+    ],
+    [
+      670,
+      510,
+      815,
+      690
+    ],
+    [
+      1380,
+      530,
+      1525,
+      700
+    ],
+    [
+      1695,
+      540,
+      1845,
+      700
+    ],
+    [
+      420,
+      1420,
+      660,
+      1720
+    ],
+    [
+      750,
+      1360,
+      950,
+      1630
+    ],
+    [
+      1080,
+      1465,
+      1330,
+      1680
+    ],
+    [
+      1565,
+      1390,
+      1880,
+      1730
+    ],
+    [
+      1050,
+      2470,
+      1600,
+      2800
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        130,
+        134
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "The claim that the Talmudic sages were great kabbalists is a",
+        "historical error. Most sages make no mention of the kabbalistic",
+        "tradition at all."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1119,
+        134
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "Shimon bar Yochai, who lived in a cave and composed",
+        "1700 pages of kabbalistic texts, is an exception and",
+        "should be considered separately."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        130,
+        1103
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Bar Yochai spent thirteen years hiding from the Romans",
+        "in a cavern near Peki’in, and took advantage of his long",
+        "downtime to write what would later become the _Zohar_—",
+        "the founding work of kabbalah, as brilliant as it is",
+        "impenetrable."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1060,
+        1103
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Worried that it would lead younger students into flights of",
+        "overwrought superstition, the orthodox banned study of the",
+        "_Zohar_ to everyone except married Jews above the age of",
+        "forty—and even these carefully selected students tended to",
+        "go off the deep end after a while."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        130,
+        2203
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "The circumstances of the _Zohar_’s composition",
+        "are widely believed to be the origin of the old",
+        "rabbinic proverb against delving too deep into",
+        "arcane secrets: meaning “don’t go into the caves.”"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1100,
+        2861
+      ],
+      "size": 30,
+      "lead": 38,
+      "lines": [
+        "— Gebron and Eleazar, _Kabbalah: A Modern Approach_"
+      ]
+    }
+  ]
+}

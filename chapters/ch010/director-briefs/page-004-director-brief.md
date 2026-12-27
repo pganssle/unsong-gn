@@ -1,10 +1,10 @@
-# Director Brief — ch010, Page 004
+# Director Brief — ch010, Page 003
 
 ## Page purpose
-Uriel explains that everything contains everything, with unfortunate metaphors.
+Uriel rains down a kitchen, and Sohu picks up a knife.
 
 ## Source trace
-- `source/chapters/ch015.txt:L42-L48`
+- `source/chapters/ch015.txt:L34-L41`
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
@@ -12,20 +12,18 @@ Uriel explains that everything contains everything, with unfortunate metaphors.
 - Character references:
   - `visual-bible/characters/char-009/reference-card.png` (Sohu, eight years old)
   - `visual-bible/characters/char-008/reference-card.png` (Uriel)
-- Clothes: Sohu: exactly the clothes on her reference card, black hair in braids.
-- Clothes: Uriel: white robe with gold trim, great golden wings, long golden hair, eyes that glow gold.
-- Art output, unlettered: `chapters/ch010/clean-art/page-004.png`
-- Finished page, after lettering: `chapters/ch010/finished-pages/page-004.png`
+- Clothes: Sohu: exactly the clothes on her reference card, black hair in braids. Her kayak is always teal and yellow. In this chapter she is on her flat white cloud, never sitting in the kayak.
+- Clothes: Uriel: exactly as on the reference card: long WHITE hair (never blond), skin as white as marble, a gold laurel in the hair, glowing gold eyes with no pupils, white robe with gold trim, great golden wings.
+- Art output, unlettered: `chapters/ch010/clean-art/page-003.png`
+- Finished page, after lettering: `chapters/ch010/finished-pages/page-003.png`
 
 ## Page layout
-Portrait 2:3 comic page, left-hand side. 5 panels, with the exact sizes in `visual-bible/seating/ch010-panels.json`.
+Portrait 2:3 comic page, right-hand side. 3 panels, with the exact sizes in `visual-bible/seating/ch010-panels.json`.
 
 ## Panel directives
-- Panel 1 (top left, 44% of the page width, 25% of its height): Sohu, chest up, shrieks and tips backward as a jet of dark fish juice hits her square in the face.
-- Panel 2 (top right, 44% of the page width, 25% of its height): Uriel's face, noticing nothing, eyes on higher things. At the bottom edge Sohu's small hand is raised, dripping, for silence.
-- Panel 3 (middle, full width, 40% of the page height): The idea itself. Uriel's enormous cupped hands hold a glowing human figure. Inside its chest is a whole tree, inside one leaf of the tree is a spiral galaxy, and in the heart of the galaxy is the same tiny human figure again. Sohu, at the lower left, large, has stopped with the knife in midair, bloody to the elbows, her face lit gold. For one second she sees it.
-- Panel 4 (bottom left, 44% of the page width, 25% of its height): Uriel, chest up, warming to his theme, one fist raised.
-- Panel 5 (bottom right, 44% of the page width, 25% of its height): Sohu, chest up, spattered, points the knife straight at us with narrowed eyes.
+- Panel 1 (top, full width, 25% of the page height): Sohu, left of center, chest up, explains humans to an angel as one explains to a toddler, counting on her fingers. Uriel's attentive face fills the background at the right.
+- Panel 2 (middle, full bleed to the page edges, 40% of the page height): The sky rains kitchen. Sohu, center, large, crouches with her arms over her head and one eye open as knives land point down in the cloud all around her in a perfect outline. Frying pans, whole iron stoves and red ketchup bottles tumble after them, and soft white flakes drift down over everything.
+- Panel 3 (bottom, full width, 25% of the page height): Sohu, chest up, with flakes in her hair, picks up a knife as long as her arm and sizes up the fish like a general before a battle.
 
 ## Staging (overrides any conflicting placement in this brief)
 - People are the subject of every panel, and both of them are funny because they mean it. Show the whole cloud once, on page 1.
@@ -37,15 +35,12 @@ Portrait 2:3 comic page, left-hand side. 5 panels, with the exact sizes in `visu
 ## Text directives
 These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.
 
-- Panel 1, 1 (top), Sohu, speech balloon: `Aaak! Sorry. I was listening. Really.`
-- Panel 2, 1 (top), Uriel, Uriel's plaque: `NOVICES BELIEVE YOU CAN CARVE UP THE FEATURES OF THE UNIVERSE, MUCH LIKE CARVING A FISH, AND SIMPLY…`
-- Panel 2, 2 (bottom-left), Sohu, speech balloon: `No fish-carving metaphors.`
-- Panel 3, 1 (top), Uriel, Uriel's plaque: `EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE.`
-- Panel 4, 1 (top), Uriel, Uriel's plaque: `YOU MUST FIRST CUT THROUGH THE THICK SKIN OF CONTINGENT APPEARANCES BEFORE REACHING THE HEART OF—`
-- Panel 5, 1 (top), Sohu, speech balloon: `No. Cutting. Metaphors.`
+- Panel 1, 1 (top), Sohu, speech balloon: `They need to be cut apart, and cooked, and covered in bread crumbs, and I like them with ketchup even though Father says it makes me a barbarian.`
+- Panel 2, 1 (left), sfx: `THUNK! CLANG! THUNK!`
+- Panel 2, 2 (top-right), Uriel, Uriel's plaque: `SORRY. IT WAS THE CLOSEST I COULD COME TO BREAD.`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, a perfect double act: soaring cosmos above, fish guts below. Clothes and hair, identical in every panel unless a panel says otherwise. Sohu: exactly the clothes on her reference card, black hair in braids. Uriel: white robe with gold trim, great golden wings, long golden hair, eyes that glow gold. Panel 1 (top left, 44% of the page width, 25% of its height): Sohu, chest up, shrieks and tips backward as a jet of dark fish juice hits her square in the face. Panel 2 (top right, 44% of the page width, 25% of its height): Uriel's face, noticing nothing, eyes on higher things. At the bottom edge Sohu's small hand is raised, dripping, for silence. Panel 3 (middle, full width, 40% of the page height): The idea itself. Uriel's enormous cupped hands hold a glowing human figure. Inside its chest is a whole tree, inside one leaf of the tree is a spiral galaxy, and in the heart of the galaxy is the same tiny human figure again. Sohu, at the lower left, large, has stopped with the knife in midair, bloody to the elbows, her face lit gold. For one second she sees it. Panel 4 (bottom left, 44% of the page width, 25% of its height): Uriel, chest up, warming to his theme, one fist raised. Panel 5 (bottom right, 44% of the page width, 25% of its height): Sohu, chest up, spattered, points the knife straight at us with narrowed eyes. The streams of light around Uriel are tiny soft sparks, too small to read as letters. Bottles and books are blank. Uriel stands waist-deep in the sea and never floats. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the top 32%, full width, over sky. Panel 2: the top 44%, full width, over sky. Panel 3: the top 24%, full width, over sky. Panel 4: the top 44%, full width, over sky. Panel 5: the top 32%, full width, over sky. Output: `chapters/ch010/clean-art/page-004.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, exasperation, then mayhem, then grim resolve. Clothes and hair, identical in every panel unless a panel says otherwise. Sohu: exactly the clothes on her reference card, black hair in braids. Her kayak is always teal and yellow. In this chapter she is on her flat white cloud, never sitting in the kayak. Uriel: exactly as on the reference card: long WHITE hair (never blond), skin as white as marble, a gold laurel in the hair, glowing gold eyes with no pupils, white robe with gold trim, great golden wings. Places, unless a panel says otherwise. Each place is one and the same room or location in every panel and on every page. Panels 1, 2, 3: Sohu's cloud in the eye of the hurricane, Gulf of Mexico. A flat cloud about a dozen meters across, with a small cottage made of cloud in the middle and a kayak tied up at the far end. Panel 1 (top, full width, 25% of the page height): Sohu, left of center, chest up, explains humans to an angel as one explains to a toddler, counting on her fingers. Uriel's attentive face fills the background at the right. Panel 2 (middle, full bleed to the page edges, 40% of the page height): The sky rains kitchen. Sohu, center, large, crouches with her arms over her head and one eye open as knives land point down in the cloud all around her in a perfect outline. Frying pans, whole iron stoves and red ketchup bottles tumble after them, and soft white flakes drift down over everything. Panel 3 (bottom, full width, 25% of the page height): Sohu, chest up, with flakes in her hair, picks up a knife as long as her arm and sizes up the fish like a general before a battle. The streams of light around Uriel are tiny soft sparks, too small to read as letters. Bottles and books are blank. Uriel stands waist-deep in the sea and never floats. Uriel is five hundred feet tall, the size of a skyscraper: next to Uriel, Sohu is as small as a bird, and in close shots Uriel's face or hands overfill the panel. Never show Uriel and Sohu at similar sizes unless Sohu is very close to us and Uriel is far behind her. Whenever Sohu is in a panel she is on her flat white cloud, with white cloud visible under or around her. She is never in the water and never in a kayak. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the top 38%, full width, over sky. Panel 2: the top 18%, full width, over sky. Panel 3: the top 22%, full width, over sky. Output: `chapters/ch010/clean-art/page-003.png`.
 
 ## QC checklist
 - Art: it has no writing, balloons, boxes, frames or sound effects.

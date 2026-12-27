@@ -1,0 +1,206 @@
+{
+ "art": "chapters/ch010/clean-art/page-002.png",
+ "panels": [
+  [
+   106,
+   106,
+   1941,
+   1904
+  ],
+  [
+   106,
+   1939,
+   1006,
+   2965
+  ],
+  [
+   1040,
+   1939,
+   1941,
+   2965
+  ]
+ ],
+ "keep_clear": [
+  [
+   410,
+   1210,
+   645,
+   1460
+  ],
+  [
+   300,
+   1450,
+   740,
+   1830
+  ],
+  [
+   675,
+   1345,
+   920,
+   1530
+  ],
+  [
+   1485,
+   1045,
+   1630,
+   1200
+  ],
+  [
+   1310,
+   1030,
+   1870,
+   1710
+  ],
+  [
+   200,
+   2375,
+   460,
+   2665
+  ],
+  [
+   645,
+   2510,
+   810,
+   2675
+  ],
+  [
+   780,
+   2240,
+   925,
+   2345
+  ],
+  [
+   1235,
+   2440,
+   1320,
+   2530
+  ],
+  [
+   1580,
+   2060,
+   1930,
+   2435
+  ]
+ ],
+ "items": [
+  {
+   "voice": "caption",
+   "at": [
+    138,
+    138
+   ],
+   "lines": [
+    "October 3, 1990. Gulf of Mexico."
+   ]
+  },
+  {
+   "voice": "uriel",
+   "at": [
+    1390,
+    720
+   ],
+   "lines": [
+    "We Say That Man Was Made",
+    "In The Image Of God.",
+    "But God Is Ineffable And",
+    "Without Physical Form.",
+    "Resolve The Paradox."
+   ],
+   "size": 38,
+   "lead": 46,
+   "tail_width": 28,
+   "tail": [
+    1500,
+    1020
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    480,
+    1060
+   ],
+   "lines": [
+    "I’m hungry."
+   ],
+   "bend": 0.12,
+   "tail_width": 24,
+   "tail": [
+    515,
+    1185
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    365,
+    2115
+   ],
+   "lines": [
+    "I had manna yesterday",
+    "and the day before.",
+    "It doesn’t taste",
+    "like anything!"
+   ],
+   "bend": 0.12,
+   "tail_width": 24,
+   "tail": [
+    345,
+    2340
+   ]
+  },
+  {
+   "voice": "uriel",
+   "at": [
+    625,
+    2365
+   ],
+   "lines": [
+    "Um. Sorry.",
+    "You Are",
+    "Very Picky."
+   ],
+   "size": 34,
+   "lead": 40,
+   "tail_width": 24,
+   "tail": [
+    805,
+    2440
+   ]
+  },
+  {
+   "voice": "speech",
+   "at": [
+    1290,
+    2190
+   ],
+   "lines": [
+    "We’re in the middle",
+    "of an ocean!",
+    "Aren’t there fish",
+    "or something?"
+   ],
+   "bend": -0.1,
+   "tail_width": 24,
+   "tail": [
+    1275,
+    2405
+   ]
+  },
+  {
+   "voice": "uriel",
+   "at": [
+    1485,
+    2375
+   ],
+   "lines": [
+    "Um."
+   ],
+   "tail_width": 22,
+   "tail": [
+    1625,
+    2375
+   ]
+  }
+ ]
+}

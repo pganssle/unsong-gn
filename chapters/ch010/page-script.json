@@ -3,7 +3,7 @@
   "title": "Chapter 9: With Art Celestial",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 8,
+  "actual_page_count": 10,
   "source_page_story_plan": "chapters/ch010/chapter-plan.md",
   "script_strategy": "Clarity before word count. Domestic comedy that carries the hardest ideas in the book. Uriel lectures while Sohu cuts up a fish, and the fish keeps proving him right.",
   "critical_information": [
@@ -265,15 +265,14 @@
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "Adam Kadmon is the blueprint of the universe."
+        "She'll have to do it herself."
       ],
       "source_lines": {
         "kept": [
           "They need to be cut apart, and cooked, and covered in bread crumbs, and I like them with ketchup even though Father says it makes me a barbarian."
         ],
         "adapted": [
-          "SORRY. IT WAS THE CLOSEST I COULD COME TO BREAD.",
-          "MAN WAS BUILT TO A CELESTIAL BLUEPRINT. WE CALL IT ADAM KADMON. IT IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE."
+          "SORRY. IT WAS THE CLOSEST I COULD COME TO BREAD."
         ]
       },
       "panels": [
@@ -320,17 +319,84 @@
           "dialogue": [],
           "captions": [],
           "sfx": []
-        },
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch015.txt:L41-L41",
+      "story_job": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+      "required_information": [
+        "info-1001",
+        "info-1002"
+      ],
+      "reader_state": {
+        "known_before": "She has a knife and a fish.",
+        "new_information": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+        "open_question": "Where is this blueprint?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Man and the universe are built to one blueprint, Adam Kadmon."
+      ],
+      "source_lines": {
+        "kept": [
+          "RABBI AKIVA PROPOSED THAT THE VERSE HAS BEEN MISINTERPRETED. ‘GOD MADE MAN IN HIS IMAGE’ MEANS ‘GOD MADE MAN ACCORDING TO AN IMAGE BELONGING TO GOD’.",
+          "MAN WAS BUILT TO A SPECIFIC CELESTIAL BLUEPRINT. WE CALL THAT BLUEPRINT ADAM KADMON, MEANING ‘ORIGINAL MAN’.",
+          "ADAM KADMON IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE.",
+          "THE RELATIONSHIP BETWEEN THIS BLUEPRINT AND THE UNIVERSE ITSELF IS THE BASIS OF KABBALAH."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
         {
-          "panel": 4,
-          "story_function": "Uriel rains down a kitchen, and Sohu picks up a knife.",
-          "visual_brief": "Uriel, happy again, chest up, sketches in the air with one glowing finger. Between his hands hangs the figure of a human being, made only of golden light, with galaxies, trees and rivers inside it.",
+          "panel": 1,
+          "story_function": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+          "visual_brief": "Uriel, right of center, vast, draws with one glowing fingertip across the whole sky: the outline of a single human figure made only of golden light, taller than the clouds, arms a little open. Inside it, as if it were a window, are forests, rivers, cities, fish, and wheeling galaxies. Sohu, small in the left foreground on her cloud beside the enormous grouper, knife in hand, has forgotten the fish and looks up.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "MAN WAS BUILT TO A CELESTIAL BLUEPRINT. WE CALL IT ADAM KADMON. IT IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE.",
-              "purpose": "Uriel rains down a kitchen, and Sohu picks up a knife.",
-              "fidelity": "adapted"
+              "text": "RABBI AKIVA PROPOSED THAT THE VERSE HAS BEEN MISINTERPRETED. ‘GOD MADE MAN IN HIS IMAGE’ MEANS ‘GOD MADE MAN ACCORDING TO AN IMAGE BELONGING TO GOD’.",
+              "purpose": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "MAN WAS BUILT TO A SPECIFIC CELESTIAL BLUEPRINT. WE CALL THAT BLUEPRINT ADAM KADMON, MEANING ‘ORIGINAL MAN’.",
+              "purpose": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+          "visual_brief": "Sohu, chest up, holds her own hand up against the sky and turns it over. The same gold light runs very faintly along the bones of her fingers.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "ADAM KADMON IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE.",
+              "purpose": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+          "visual_brief": "The dead grouper's huge face, close. In its round eye the same small golden figure is reflected, whole. Sohu's hand with the knife has stopped just above it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE RELATIONSHIP BETWEEN THIS BLUEPRINT AND THE UNIVERSE ITSELF IS THE BASIS OF KABBALAH.",
+              "purpose": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+              "fidelity": "verbatim"
             }
           ],
           "captions": [],
@@ -339,7 +405,7 @@
       ]
     },
     {
-      "page": 4,
+      "page": 5,
       "source_span": "source/chapters/ch015.txt:L42-L48",
       "story_job": "Uriel explains that everything contains everything, with unfortunate metaphors.",
       "required_information": [
@@ -358,12 +424,14 @@
         "kept": [
           "No fish-carving metaphors.",
           "YOU MUST FIRST CUT THROUGH THE THICK SKIN OF CONTINGENT APPEARANCES BEFORE REACHING THE HEART OF—",
-          "No. Cutting. Metaphors."
+          "No. Cutting. Metaphors.",
+          "Was that a spleen? Did fishes even have spleens?"
         ],
         "adapted": [
           "Aaak! Sorry. I was listening. Really.",
           "NOVICES BELIEVE YOU CAN CARVE UP THE FEATURES OF THE UNIVERSE, MUCH LIKE CARVING A FISH, AND SIMPLY…",
-          "EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE."
+          "IN FACT EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE. IT MAY BE TRANSFORMED ALMOST BEYOND RECOGNITION. BUT THE WHOLE IS THERE.",
+          "THE BIBLE IS AN ESPECIALLY CLEAR EXAMPLE OF A SYSTEM WHICH IS ISOMORPHIC TO ADAM KADMON. SO IS THE HUMAN BODY. SO IS THE TAROT. SO ARE THE WORKS OF WILLIAM BLAKE. SO IS THE SKY."
         ]
       },
       "panels": [
@@ -410,7 +478,7 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE.",
+              "text": "IN FACT EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE. IT MAY BE TRANSFORMED ALMOST BEYOND RECOGNITION. BUT THE WHOLE IS THERE.",
               "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
               "fidelity": "adapted"
             }
@@ -447,11 +515,32 @@
           ],
           "captions": [],
           "sfx": []
+        },
+        {
+          "panel": 6,
+          "story_function": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+          "visual_brief": "Sohu, at the left, chest up, up to her elbows in the fish, holds a rubbery purple thing up to the light and nods politely at the lecture without hearing a word. Behind her, blurred, Uriel lectures on.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE BIBLE IS AN ESPECIALLY CLEAR EXAMPLE OF A SYSTEM WHICH IS ISOMORPHIC TO ADAM KADMON. SO IS THE HUMAN BODY. SO IS THE TAROT. SO ARE THE WORKS OF WILLIAM BLAKE. SO IS THE SKY.",
+              "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Was that a spleen? Did fishes even have spleens?",
+              "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
         }
       ]
     },
     {
-      "page": 5,
+      "page": 6,
       "source_span": "source/chapters/ch015.txt:L49-L53",
       "story_job": "Four of everything. Then Sohu opens the heart.",
       "required_information": [
@@ -468,21 +557,21 @@
       ],
       "source_lines": {
         "kept": [
-          "THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON."
+          "THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON, AND INSOFAR AS ALL SYSTEMS REFLECT ADAM KADMON, THEY ARE ALSO ORGANIZED INTO FOUR PARTS."
         ],
         "adapted": [
-          "FOUR GOSPELS IN THE BIBLE. FOUR LIMBS ON THE HUMAN BODY. FOUR SUITS OF THE TAROT. FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE."
+          "THERE ARE FOUR GOSPELS IN THE BIBLE, FOUR LETTERS IN THE TETRAGRAMMATON, FOUR LIMBS ON THE HUMAN BODY, FOUR SUITS OF THE TAROT, AND FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Four of everything. Then Sohu opens the heart.",
-          "visual_brief": "Uriel at the right, face and one raised hand, four fingers spread. From each fingertip hangs a small glowing vision: an open book, a human body with its arms and legs outstretched, a fan of blank cards, and a night sky divided in quarters. Sohu, small at the lower left, has both arms inside the fish and isn't looking.",
+          "visual_brief": "Uriel at the right, face and one raised hand holding up exactly four fingers, with the thumb folded away. From each fingertip hangs a small glowing vision: an open book, a human body with its arms and legs outstretched, a fan of blank cards, and a night sky divided in quarters. Sohu, small at the lower left, has both arms inside the fish and isn't looking.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "FOUR GOSPELS IN THE BIBLE. FOUR LIMBS ON THE HUMAN BODY. FOUR SUITS OF THE TAROT. FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE.",
+              "text": "THERE ARE FOUR GOSPELS IN THE BIBLE, FOUR LETTERS IN THE TETRAGRAMMATON, FOUR LIMBS ON THE HUMAN BODY, FOUR SUITS OF THE TAROT, AND FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE.",
               "purpose": "Four of everything. Then Sohu opens the heart.",
               "fidelity": "adapted"
             }
@@ -521,7 +610,7 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON.",
+              "text": "THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON, AND INSOFAR AS ALL SYSTEMS REFLECT ADAM KADMON, THEY ARE ALSO ORGANIZED INTO FOUR PARTS.",
               "purpose": "Four of everything. Then Sohu opens the heart.",
               "fidelity": "verbatim"
             }
@@ -532,8 +621,8 @@
       ]
     },
     {
-      "page": 6,
-      "source_span": "source/chapters/ch015.txt:L54-L64",
+      "page": 7,
+      "source_span": "source/chapters/ch015.txt:L52-L56",
       "story_job": "Tens and twenty-twos. Sohu counts her piles.",
       "required_information": [
         "info-1002"
@@ -549,14 +638,13 @@
       ],
       "source_lines": {
         "kept": [
-          "Huh.",
-          "ONCE THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL.",
-          "You’re doing it on purpose now!",
-          "THERE ARE MANY FISH METAPHORS."
+          "Ten celestial bodies?",
+          "EIGHT PLANETS, THE SUN, AND THE MOON.",
+          "Huh."
         ],
         "adapted": [
-          "TEN COMMANDMENTS. TEN FINGERS. TEN CELESTIAL BODIES IN THE SKY.",
-          "TWENTY-TWO BOOKS IN THE HEBREW BIBLE. TWENTY-TWO LETTERS IN THE HEBREW ALPHABET. TWENTY-TWO CONSTELLATIONS IN EACH QUARTER OF THE SKY."
+          "THERE ARE TEN COMMANDMENTS IN THE BIBLE, TEN DIGITS IN THE NUMBER SYSTEM, TEN FINGERS ON THE HUMAN BODY, AND TEN CELESTIAL BODIES IN THE SKY.",
+          "THERE ARE TWENTY-TWO BOOKS IN THE HEBREW BIBLE, TWENTY-TWO LETTERS IN THE HEBREW ALPHABET, TWENTY-TWO SOMATIC CHROMOSOMES IN THE HUMAN BODY, AND TWENTY-TWO CONSTELLATIONS IN EACH OF THE FOUR QUARTERS OF THE SKY."
         ]
       },
       "panels": [
@@ -567,7 +655,7 @@
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "TEN COMMANDMENTS. TEN FINGERS. TEN CELESTIAL BODIES IN THE SKY.",
+              "text": "THERE ARE TEN COMMANDMENTS IN THE BIBLE, TEN DIGITS IN THE NUMBER SYSTEM, TEN FINGERS ON THE HUMAN BODY, AND TEN CELESTIAL BODIES IN THE SKY.",
               "purpose": "Tens and twenty-twos. Sohu counts her piles.",
               "fidelity": "adapted"
             }
@@ -578,11 +666,32 @@
         {
           "panel": 2,
           "story_function": "Tens and twenty-twos. Sohu counts her piles.",
+          "visual_brief": "Sohu, chest up, frowns up at the sky and counts on her own stained fingers. She has run out of planets.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Ten celestial bodies?",
+              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "EIGHT PLANETS, THE SUN, AND THE MOON.",
+              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Tens and twenty-twos. Sohu counts her piles.",
           "visual_brief": "Uriel, even more delighted, eyes blazing.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "TWENTY-TWO BOOKS IN THE HEBREW BIBLE. TWENTY-TWO LETTERS IN THE HEBREW ALPHABET. TWENTY-TWO CONSTELLATIONS IN EACH QUARTER OF THE SKY.",
+              "text": "THERE ARE TWENTY-TWO BOOKS IN THE HEBREW BIBLE, TWENTY-TWO LETTERS IN THE HEBREW ALPHABET, TWENTY-TWO SOMATIC CHROMOSOMES IN THE HUMAN BODY, AND TWENTY-TWO CONSTELLATIONS IN EACH OF THE FOUR QUARTERS OF THE SKY.",
               "purpose": "Tens and twenty-twos. Sohu counts her piles.",
               "fidelity": "adapted"
             }
@@ -591,7 +700,7 @@
           "sfx": []
         },
         {
-          "panel": 3,
+          "panel": 4,
           "story_function": "Tens and twenty-twos. Sohu counts her piles.",
           "visual_brief": "Seen from above. Sohu sits back on her heels at the left, wiping her hands on her life jacket, and looks at her neat rows of strange, rubbery, colorful fish organs laid out on the white cloud. There are exactly twenty-two of them, in two rows of eleven. Her finger has stopped in the middle of counting.",
           "dialogue": [
@@ -604,37 +713,97 @@
           ],
           "captions": [],
           "sfx": []
-        },
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch015.txt:L57-L61",
+      "story_job": "All the numbers fit together, and that means the universe can be changed.",
+      "required_information": [
+        "info-1002"
+      ],
+      "reader_state": {
+        "known_before": "Everything comes in fours, tens and twenty-twos.",
+        "new_information": "All the numbers fit together, and that means the universe can be changed.",
+        "open_question": "What can you do with this knowledge?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Knowing the blueprint lets you change the universe."
+      ],
+      "source_lines": {
+        "kept": [
+          "You’re doing it on purpose now!",
+          "THERE ARE MANY FISH METAPHORS."
+        ],
+        "adapted": [
+          "LIKEWISE, THERE ARE SEVENTY-TWO LETTERS IN THE SHEM HA-MEPHORASH, SEVENTY-TWO HEARTBEATS PER MINUTE IN A HEALTHY HUMAN ADULT, AND SEVENTY-TWO YEARS TO ONE DEGREE OF PRECESSION OF THE EARTH’S EQUINOX.",
+          "A FOURFOLD DIVISION, WHICH WE INTERPRET AS FOUR WORLDS. A TENFOLD DIVISION, WHICH WE INTERPRET AS TEN SEPHIROT. TWENTY-TWO PATHS BETWEEN SEPHIROT. AND THE SEVENTY-TWO-FOLD EXPLICIT NAME OF GOD.",
+          "BY UNDERSTANDING THESE DIVISIONS, WE LEARN THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE. ONCE THEY ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL."
+        ]
+      },
+      "panels": [
         {
-          "panel": 4,
-          "story_function": "Tens and twenty-twos. Sohu counts her piles.",
-          "visual_brief": "Uriel leans in close, his great glowing face lowered and quiet, as if telling her a secret.",
+          "panel": 1,
+          "story_function": "All the numbers fit together, and that means the universe can be changed.",
+          "visual_brief": "Uriel's enormous hand, at the right, lowers one fingertip until it almost touches the inside of Sohu's small wrist, very gently. Sohu, at the left, chest up, looks down in surprise. With each beat of her pulse a tiny ring of gold spreads out into the air.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "ONCE THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL.",
-              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
-              "fidelity": "verbatim"
+              "text": "LIKEWISE, THERE ARE SEVENTY-TWO LETTERS IN THE SHEM HA-MEPHORASH, SEVENTY-TWO HEARTBEATS PER MINUTE IN A HEALTHY HUMAN ADULT, AND SEVENTY-TWO YEARS TO ONE DEGREE OF PRECESSION OF THE EARTH’S EQUINOX.",
+              "purpose": "All the numbers fit together, and that means the universe can be changed.",
+              "fidelity": "adapted"
             }
           ],
           "captions": [],
           "sfx": []
         },
         {
-          "panel": 5,
-          "story_function": "Tens and twenty-twos. Sohu counts her piles.",
+          "panel": 2,
+          "story_function": "All the numbers fit together, and that means the universe can be changed.",
+          "visual_brief": "Uriel, center, chest up, lays four sheets of colored light one over another in the air like a pack of cards: gold, blue, green and red. Through all four at once the outline of the golden figure can be seen, clear for the first time. Sohu's face, small at the lower left, is lit by it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "A FOURFOLD DIVISION, WHICH WE INTERPRET AS FOUR WORLDS. A TENFOLD DIVISION, WHICH WE INTERPRET AS TEN SEPHIROT. TWENTY-TWO PATHS BETWEEN SEPHIROT. AND THE SEVENTY-TWO-FOLD EXPLICIT NAME OF GOD.",
+              "purpose": "All the numbers fit together, and that means the universe can be changed.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "All the numbers fit together, and that means the universe can be changed.",
+          "visual_brief": "Uriel leans in close, his great glowing face lowered and quiet, as if telling her a secret.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "BY UNDERSTANDING THESE DIVISIONS, WE LEARN THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE. ONCE THEY ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL.",
+              "purpose": "All the numbers fit together, and that means the universe can be changed.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "All the numbers fit together, and that means the universe can be changed.",
           "visual_brief": "Sohu, chest up, at the stove, a frying pan of gray lumps in one hand, whirls round, pointing the spatula. A thin blue flame burns under the pan.",
           "dialogue": [
             {
               "speaker": "char-009",
               "text": "You’re doing it on purpose now!",
-              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "purpose": "All the numbers fit together, and that means the universe can be changed.",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-008",
               "text": "THERE ARE MANY FISH METAPHORS.",
-              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "purpose": "All the numbers fit together, and that means the universe can be changed.",
               "fidelity": "verbatim"
             }
           ],
@@ -644,7 +813,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 9,
       "source_span": "source/chapters/ch015.txt:L65-L72",
       "story_job": "Uriel draws God's machine in fire, and admits that he hacked it.",
       "required_information": [
@@ -665,7 +834,7 @@
           "MOST OF IT RUNS ON SAPPHIRES ON PATHS, BUT I USE RUBY ON RAILS FOR THE DATABASES."
         ],
         "adapted": [
-          "THE TEN SEPHIROT ARE A SERIES OF JEWELS THROUGH WHICH DIVINE POWER FLOWS FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO PATHS BETWEEN THESE JEWELS.",
+          "THE TEN SEPHIROT ARE A SERIES OF STAGES OR LEVELS OR JEWELS THROUGH WHICH DIVINE POWER FLOWS IN ITS MOVEMENT FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO DIFFERENT PATHS BETWEEN THESE JEWELS.",
           "Okay. But what does all this mean?",
           "THIS WAS GOD’S MACHINE FOR CREATING THE WORLD. IT HAD MANY PROBLEMS. SO I HACKED INTO IT AND MADE IT EMULATE A DIFFERENT MACHINE WHICH RUNS THE WORLD MY WAY."
         ]
@@ -674,11 +843,11 @@
         {
           "panel": 1,
           "story_function": "Uriel draws God's machine in fire, and admits that he hacked it.",
-          "visual_brief": "Dusk. Uriel, right of center, tremendous, draws in lines of fire on the sky with one fingertip: ten blazing sapphire globes joined by twenty-two burning paths, in the classic Tree of Life pattern of three columns. Its blue and gold light pours over the sea. Sohu, large in the left foreground in three-quarter back view, frying pan forgotten in her hand, looks up at it with her mouth open.",
+          "visual_brief": "Dusk. Uriel, right of center, tremendous, draws in lines of fire on the sky with one fingertip: exactly ten blazing sapphire globes, three in the left column, four in the center column and three in the right column, joined by twenty-two burning paths, in the classic Tree of Life pattern of three columns. Its blue and gold light pours over the sea. Sohu, large in the left foreground in three-quarter back view, frying pan forgotten in her hand, looks up at it with her mouth open.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "THE TEN SEPHIROT ARE A SERIES OF JEWELS THROUGH WHICH DIVINE POWER FLOWS FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO PATHS BETWEEN THESE JEWELS.",
+              "text": "THE TEN SEPHIROT ARE A SERIES OF STAGES OR LEVELS OR JEWELS THROUGH WHICH DIVINE POWER FLOWS IN ITS MOVEMENT FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO DIFFERENT PATHS BETWEEN THESE JEWELS.",
               "purpose": "Uriel draws God's machine in fire, and admits that he hacked it.",
               "fidelity": "adapted"
             },
@@ -740,7 +909,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 10,
       "source_span": "source/chapters/ch015.txt:L73-L84",
       "story_job": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
       "required_information": [

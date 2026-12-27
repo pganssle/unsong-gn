@@ -64,11 +64,24 @@
 **Panel 3.** Sohu, chest up, with flakes in her hair, picks up a knife as long as her arm and sizes up the fish like a general before a battle.
 
 
-**Panel 4.** Uriel, happy again, chest up, sketches in the air with one glowing finger. Between his hands hangs the figure of a human being, made only of golden light, with galaxies, trees and rivers inside it.
-
-- URIEL (angelic): MAN WAS BUILT TO A CELESTIAL BLUEPRINT. WE CALL IT ADAM KADMON. IT IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE. *(adapted)*
-
 ## Page 4
+
+*Uriel shows her Adam Kadmon, the blueprint of everything.*
+
+**Panel 1.** Uriel, right of center, vast, draws with one glowing fingertip across the whole sky: the outline of a single human figure made only of golden light, taller than the clouds, arms a little open. Inside it, as if it were a window, are forests, rivers, cities, fish, and wheeling galaxies. Sohu, small in the left foreground on her cloud beside the enormous grouper, knife in hand, has forgotten the fish and looks up.
+
+- URIEL (angelic): RABBI AKIVA PROPOSED THAT THE VERSE HAS BEEN MISINTERPRETED. ‘GOD MADE MAN IN HIS IMAGE’ MEANS ‘GOD MADE MAN ACCORDING TO AN IMAGE BELONGING TO GOD’.
+- URIEL (angelic): MAN WAS BUILT TO A SPECIFIC CELESTIAL BLUEPRINT. WE CALL THAT BLUEPRINT ADAM KADMON, MEANING ‘ORIGINAL MAN’.
+
+**Panel 2.** Sohu, chest up, holds her own hand up against the sky and turns it over. The same gold light runs very faintly along the bones of her fingers.
+
+- URIEL (angelic): ADAM KADMON IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE.
+
+**Panel 3.** The dead grouper's huge face, close. In its round eye the same small golden figure is reflected, whole. Sohu's hand with the knife has stopped just above it.
+
+- URIEL (angelic): THE RELATIONSHIP BETWEEN THIS BLUEPRINT AND THE UNIVERSE ITSELF IS THE BASIS OF KABBALAH.
+
+## Page 5
 
 *Uriel explains that everything contains everything, with unfortunate metaphors.*
 
@@ -83,7 +96,7 @@
 
 **Panel 3.** The idea itself. Uriel's enormous cupped hands hold a glowing human figure. Inside its chest is a whole tree, inside one leaf of the tree is a spiral galaxy, and in the heart of the galaxy is the same tiny human figure again. Sohu, at the lower left, large, has stopped with the knife in midair, bloody to the elbows, her face lit gold. For one second she sees it.
 
-- URIEL (angelic): EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE. *(adapted)*
+- URIEL (angelic): IN FACT EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE. IT MAY BE TRANSFORMED ALMOST BEYOND RECOGNITION. BUT THE WHOLE IS THERE. *(adapted)*
 
 **Panel 4.** Uriel, chest up, warming to his theme, one fist raised.
 
@@ -93,13 +106,18 @@
 
 - SOHU (speech): No. Cutting. Metaphors.
 
-## Page 5
+**Panel 6.** Sohu, at the left, chest up, up to her elbows in the fish, holds a rubbery purple thing up to the light and nods politely at the lecture without hearing a word. Behind her, blurred, Uriel lectures on.
+
+- URIEL (angelic): THE BIBLE IS AN ESPECIALLY CLEAR EXAMPLE OF A SYSTEM WHICH IS ISOMORPHIC TO ADAM KADMON. SO IS THE HUMAN BODY. SO IS THE TAROT. SO ARE THE WORKS OF WILLIAM BLAKE. SO IS THE SKY. *(adapted)*
+- CAPTION: Was that a spleen? Did fishes even have spleens?
+
+## Page 6
 
 *Four of everything. Then Sohu opens the heart.*
 
-**Panel 1.** Uriel at the right, face and one raised hand, four fingers spread. From each fingertip hangs a small glowing vision: an open book, a human body with its arms and legs outstretched, a fan of blank cards, and a night sky divided in quarters. Sohu, small at the lower left, has both arms inside the fish and isn't looking.
+**Panel 1.** Uriel at the right, face and one raised hand holding up exactly four fingers, with the thumb folded away. From each fingertip hangs a small glowing vision: an open book, a human body with its arms and legs outstretched, a fan of blank cards, and a night sky divided in quarters. Sohu, small at the lower left, has both arms inside the fish and isn't looking.
 
-- URIEL (angelic): FOUR GOSPELS IN THE BIBLE. FOUR LIMBS ON THE HUMAN BODY. FOUR SUITS OF THE TAROT. FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE. *(adapted)*
+- URIEL (angelic): THERE ARE FOUR GOSPELS IN THE BIBLE, FOUR LETTERS IN THE TETRAGRAMMATON, FOUR LIMBS ON THE HUMAN BODY, FOUR SUITS OF THE TAROT, AND FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE. *(adapted)*
 
 **Panel 2.** Sohu's face, tongue between her teeth, tugging hard at something out of sight.
 
@@ -112,40 +130,57 @@
 
 **Panel 5.** Sohu, large, center, seen past the halved heart in the foreground. Its four chambers are perfectly clear and glow faintly from within. Behind her, blurred and vast, the four visions still hang in the sky from Uriel's fingers, in exactly the same arrangement. She looks from one to the other, and the wind lifts her braids.
 
-- URIEL (angelic): THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON.
+- URIEL (angelic): THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON, AND INSOFAR AS ALL SYSTEMS REFLECT ADAM KADMON, THEY ARE ALSO ORGANIZED INTO FOUR PARTS.
 
-## Page 6
+## Page 7
 
 *Tens and twenty-twos. Sohu counts her piles.*
 
 **Panel 1.** Uriel, chest up, holds up both hands with all ten fingers spread, delighted with them.
 
-- URIEL (angelic): TEN COMMANDMENTS. TEN FINGERS. TEN CELESTIAL BODIES IN THE SKY. *(adapted)*
+- URIEL (angelic): THERE ARE TEN COMMANDMENTS IN THE BIBLE, TEN DIGITS IN THE NUMBER SYSTEM, TEN FINGERS ON THE HUMAN BODY, AND TEN CELESTIAL BODIES IN THE SKY. *(adapted)*
 
-**Panel 2.** Uriel, even more delighted, eyes blazing.
+**Panel 2.** Sohu, chest up, frowns up at the sky and counts on her own stained fingers. She has run out of planets.
 
-- URIEL (angelic): TWENTY-TWO BOOKS IN THE HEBREW BIBLE. TWENTY-TWO LETTERS IN THE HEBREW ALPHABET. TWENTY-TWO CONSTELLATIONS IN EACH QUARTER OF THE SKY. *(adapted)*
+- SOHU (speech): Ten celestial bodies?
+- URIEL (angelic): EIGHT PLANETS, THE SUN, AND THE MOON.
 
-**Panel 3.** Seen from above. Sohu sits back on her heels at the left, wiping her hands on her life jacket, and looks at her neat rows of strange, rubbery, colorful fish organs laid out on the white cloud. There are exactly twenty-two of them, in two rows of eleven. Her finger has stopped in the middle of counting.
+**Panel 3.** Uriel, even more delighted, eyes blazing.
+
+- URIEL (angelic): THERE ARE TWENTY-TWO BOOKS IN THE HEBREW BIBLE, TWENTY-TWO LETTERS IN THE HEBREW ALPHABET, TWENTY-TWO SOMATIC CHROMOSOMES IN THE HUMAN BODY, AND TWENTY-TWO CONSTELLATIONS IN EACH OF THE FOUR QUARTERS OF THE SKY. *(adapted)*
+
+**Panel 4.** Seen from above. Sohu sits back on her heels at the left, wiping her hands on her life jacket, and looks at her neat rows of strange, rubbery, colorful fish organs laid out on the white cloud. There are exactly twenty-two of them, in two rows of eleven. Her finger has stopped in the middle of counting.
 
 - SOHU (speech): Huh.
 
-**Panel 4.** Uriel leans in close, his great glowing face lowered and quiet, as if telling her a secret.
+## Page 8
 
-- URIEL (angelic): ONCE THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL.
+*All the numbers fit together, and that means the universe can be changed.*
 
-**Panel 5.** Sohu, chest up, at the stove, a frying pan of gray lumps in one hand, whirls round, pointing the spatula. A thin blue flame burns under the pan.
+**Panel 1.** Uriel's enormous hand, at the right, lowers one fingertip until it almost touches the inside of Sohu's small wrist, very gently. Sohu, at the left, chest up, looks down in surprise. With each beat of her pulse a tiny ring of gold spreads out into the air.
+
+- URIEL (angelic): LIKEWISE, THERE ARE SEVENTY-TWO LETTERS IN THE SHEM HA-MEPHORASH, SEVENTY-TWO HEARTBEATS PER MINUTE IN A HEALTHY HUMAN ADULT, AND SEVENTY-TWO YEARS TO ONE DEGREE OF PRECESSION OF THE EARTH’S EQUINOX. *(adapted)*
+
+**Panel 2.** Uriel, center, chest up, lays four sheets of colored light one over another in the air like a pack of cards: gold, blue, green and red. Through all four at once the outline of the golden figure can be seen, clear for the first time. Sohu's face, small at the lower left, is lit by it.
+
+- URIEL (angelic): A FOURFOLD DIVISION, WHICH WE INTERPRET AS FOUR WORLDS. A TENFOLD DIVISION, WHICH WE INTERPRET AS TEN SEPHIROT. TWENTY-TWO PATHS BETWEEN SEPHIROT. AND THE SEVENTY-TWO-FOLD EXPLICIT NAME OF GOD. *(adapted)*
+
+**Panel 3.** Uriel leans in close, his great glowing face lowered and quiet, as if telling her a secret.
+
+- URIEL (angelic): BY UNDERSTANDING THESE DIVISIONS, WE LEARN THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE. ONCE THEY ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL. *(adapted)*
+
+**Panel 4.** Sohu, chest up, at the stove, a frying pan of gray lumps in one hand, whirls round, pointing the spatula. A thin blue flame burns under the pan.
 
 - SOHU (speech): You’re doing it on purpose now!
 - URIEL (angelic): THERE ARE MANY FISH METAPHORS.
 
-## Page 7
+## Page 9
 
 *Uriel draws God's machine in fire, and admits that he hacked it.*
 
-**Panel 1.** Dusk. Uriel, right of center, tremendous, draws in lines of fire on the sky with one fingertip: ten blazing sapphire globes joined by twenty-two burning paths, in the classic Tree of Life pattern of three columns. Its blue and gold light pours over the sea. Sohu, large in the left foreground in three-quarter back view, frying pan forgotten in her hand, looks up at it with her mouth open.
+**Panel 1.** Dusk. Uriel, right of center, tremendous, draws in lines of fire on the sky with one fingertip: exactly ten blazing sapphire globes, three in the left column, four in the center column and three in the right column, joined by twenty-two burning paths, in the classic Tree of Life pattern of three columns. Its blue and gold light pours over the sea. Sohu, large in the left foreground in three-quarter back view, frying pan forgotten in her hand, looks up at it with her mouth open.
 
-- URIEL (angelic): THE TEN SEPHIROT ARE A SERIES OF JEWELS THROUGH WHICH DIVINE POWER FLOWS FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO PATHS BETWEEN THESE JEWELS. *(adapted)*
+- URIEL (angelic): THE TEN SEPHIROT ARE A SERIES OF STAGES OR LEVELS OR JEWELS THROUGH WHICH DIVINE POWER FLOWS IN ITS MOVEMENT FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO DIFFERENT PATHS BETWEEN THESE JEWELS. *(adapted)*
 - SOHU (speech): Okay. But what does all this mean? *(adapted)*
 
 **Panel 2.** Uriel, chest up, lit by the fire, says something tremendous in the voice of someone who fixed the office printer.
@@ -160,7 +195,7 @@
 
 - URIEL (angelic): MOST OF IT RUNS ON SAPPHIRES ON PATHS, BUT I USE RUBY ON RAILS FOR THE DATABASES.
 
-## Page 8
+## Page 10
 
 *The butterflies are migrating. Uriel sets homework and forgets that she's there.*
 

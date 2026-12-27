@@ -447,34 +447,117 @@
             "info-1001",
             "info-1002"
           ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Uriel shows her Adam Kadmon, the blueprint of everything.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 3, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "looking_up",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "happily_lecturing",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, right of center, vast, draws with one glowing fingertip across the whole sky: the outline of a single human figure made only of golden light, taller than the clouds, arms a little open. Inside it, as if it were a window, are forests, rivers, cities, fish, and wheeling galaxies. Sohu, small in the left foreground on her cloud beside the enormous grouper, knife in hand, has forgotten the fish and looks up.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "RABBI AKIVA PROPOSED THAT THE VERSE HAS BEEN MISINTERPRETED. ‘GOD MADE MAN IN HIS IMAGE’ MEANS ‘GOD MADE MAN ACCORDING TO AN IMAGE BELONGING TO GOD’.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "MAN WAS BUILT TO A SPECIFIC CELESTIAL BLUEPRINT. WE CALL THAT BLUEPRINT ADAM KADMON, MEANING ‘ORIGINAL MAN’.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch015.txt:L41-L41",
+          "critical_info_ids": [
+            "info-1001",
+            "info-1002"
+          ]
         },
         {
-          "panel": 4,
+          "panel": 2,
           "shot": "close-up",
-          "angle": "low",
+          "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-008",
           "setting_time": "October 3, 1990",
           "characters": [
             {
-              "id": "char-008",
-              "outfit": "luminous_white_gold_wings",
-              "expression": "happily_lecturing",
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "studying_her_hand",
               "position": "center"
             }
           ],
-          "visual_description": "Uriel, happy again, chest up, sketches in the air with one glowing finger. Between his hands hangs the figure of a human being, made only of golden light, with galaxies, trees and rivers inside it.",
+          "visual_description": "Sohu, chest up, holds her own hand up against the sky and turns it over. The same gold light runs very faintly along the bones of her fingers.",
           "dialogue": [
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "MAN WAS BUILT TO A CELESTIAL BLUEPRINT. WE CALL IT ADAM KADMON. IT IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE.",
+              "text": "ADAM KADMON IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE.",
               "anchor": "top"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch015.txt:L34-L41",
+          "source_span": "source/chapters/ch015.txt:L41-L41",
+          "critical_info_ids": [
+            "info-1001",
+            "info-1002"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 3, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "hand_only",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The dead grouper's huge face, close. In its round eye the same small golden figure is reflected, whole. Sohu's hand with the knife has stopped just above it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE RELATIONSHIP BETWEEN THIS BLUEPRINT AND THE UNIVERSE ITSELF IS THE BASIS OF KABBALAH.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch015.txt:L41-L41",
           "critical_info_ids": [
             "info-1001",
             "info-1002"
@@ -483,7 +566,7 @@
       ]
     },
     {
-      "page": 4,
+      "page": 5,
       "layout_intent": "Uriel explains that everything contains everything, with unfortunate metaphors.",
       "page_turn_beat": false,
       "panels": [
@@ -587,7 +670,7 @@
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE.",
+              "text": "IN FACT EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE. IT MAY BE TRANSFORMED ALMOST BEYOND RECOGNITION. BUT THE WHOLE IS THERE.",
               "anchor": "top"
             }
           ],
@@ -659,11 +742,53 @@
           "critical_info_ids": [
             "info-1002"
           ]
+        },
+        {
+          "panel": 6,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 3, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "nodding_politely",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "lecturing",
+              "position": "background"
+            }
+          ],
+          "visual_description": "Sohu, at the left, chest up, up to her elbows in the fish, holds a rubbery purple thing up to the light and nods politely at the lecture without hearing a word. Behind her, blurred, Uriel lectures on.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE BIBLE IS AN ESPECIALLY CLEAR EXAMPLE OF A SYSTEM WHICH IS ISOMORPHIC TO ADAM KADMON. SO IS THE HUMAN BODY. SO IS THE TAROT. SO ARE THE WORKS OF WILLIAM BLAKE. SO IS THE SKY.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Was that a spleen? Did fishes even have spleens?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch015.txt:L42-L48",
+          "critical_info_ids": [
+            "info-1002"
+          ]
         }
       ]
     },
     {
-      "page": 5,
+      "page": 6,
       "layout_intent": "Four of everything. Then Sohu opens the heart.",
       "page_turn_beat": false,
       "panels": [
@@ -688,12 +813,12 @@
               "position": "right"
             }
           ],
-          "visual_description": "Uriel at the right, face and one raised hand, four fingers spread. From each fingertip hangs a small glowing vision: an open book, a human body with its arms and legs outstretched, a fan of blank cards, and a night sky divided in quarters. Sohu, small at the lower left, has both arms inside the fish and isn't looking.",
+          "visual_description": "Uriel at the right, face and one raised hand holding up exactly four fingers, with the thumb folded away. From each fingertip hangs a small glowing vision: an open book, a human body with its arms and legs outstretched, a fan of blank cards, and a night sky divided in quarters. Sohu, small at the lower left, has both arms inside the fish and isn't looking.",
           "dialogue": [
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "FOUR GOSPELS IN THE BIBLE. FOUR LIMBS ON THE HUMAN BODY. FOUR SUITS OF THE TAROT. FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE.",
+              "text": "THERE ARE FOUR GOSPELS IN THE BIBLE, FOUR LETTERS IN THE TETRAGRAMMATON, FOUR LIMBS ON THE HUMAN BODY, FOUR SUITS OF THE TAROT, AND FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE.",
               "anchor": "top"
             }
           ],
@@ -802,7 +927,7 @@
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON.",
+              "text": "THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON, AND INSOFAR AS ALL SYSTEMS REFLECT ADAM KADMON, THEY ARE ALSO ORGANIZED INTO FOUR PARTS.",
               "anchor": "top"
             }
           ],
@@ -816,7 +941,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 7,
       "layout_intent": "Tens and twenty-twos. Sohu counts her piles.",
       "page_turn_beat": false,
       "panels": [
@@ -840,19 +965,56 @@
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "TEN COMMANDMENTS. TEN FINGERS. TEN CELESTIAL BODIES IN THE SKY.",
+              "text": "THERE ARE TEN COMMANDMENTS IN THE BIBLE, TEN DIGITS IN THE NUMBER SYSTEM, TEN FINGERS ON THE HUMAN BODY, AND TEN CELESTIAL BODIES IN THE SKY.",
               "anchor": "top"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch015.txt:L54-L64",
+          "source_span": "source/chapters/ch015.txt:L52-L56",
           "critical_info_ids": [
             "info-1002"
           ]
         },
         {
           "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 3, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "counting_planets",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, frowns up at the sky and counts on her own stained fingers. She has run out of planets.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Ten celestial bodies?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "EIGHT PLANETS, THE SUN, AND THE MOON.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch015.txt:L52-L56",
+          "critical_info_ids": [
+            "info-1002"
+          ]
+        },
+        {
+          "panel": 3,
           "shot": "extreme close-up",
           "angle": "low",
           "transition": "action-to-action",
@@ -871,19 +1033,19 @@
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "TWENTY-TWO BOOKS IN THE HEBREW BIBLE. TWENTY-TWO LETTERS IN THE HEBREW ALPHABET. TWENTY-TWO CONSTELLATIONS IN EACH QUARTER OF THE SKY.",
-              "anchor": "top"
+              "text": "THERE ARE TWENTY-TWO BOOKS IN THE HEBREW BIBLE, TWENTY-TWO LETTERS IN THE HEBREW ALPHABET, TWENTY-TWO SOMATIC CHROMOSOMES IN THE HUMAN BODY, AND TWENTY-TWO CONSTELLATIONS IN EACH OF THE FOUR QUARTERS OF THE SKY.",
+              "anchor": "top-left"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch015.txt:L54-L64",
+          "source_span": "source/chapters/ch015.txt:L52-L56",
           "critical_info_ids": [
             "info-1002"
           ]
         },
         {
-          "panel": 3,
+          "panel": 4,
           "shot": "medium",
           "angle": "high",
           "transition": "action-to-action",
@@ -908,13 +1070,94 @@
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch015.txt:L54-L64",
+          "source_span": "source/chapters/ch015.txt:L52-L56",
+          "critical_info_ids": [
+            "info-1002"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "All the numbers fit together, and that means the universe can be changed.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 3, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "surprised_by_pulse",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "hand_only",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel's enormous hand, at the right, lowers one fingertip until it almost touches the inside of Sohu's small wrist, very gently. Sohu, at the left, chest up, looks down in surprise. With each beat of her pulse a tiny ring of gold spreads out into the air.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "LIKEWISE, THERE ARE SEVENTY-TWO LETTERS IN THE SHEM HA-MEPHORASH, SEVENTY-TWO HEARTBEATS PER MINUTE IN A HEALTHY HUMAN ADULT, AND SEVENTY-TWO YEARS TO ONE DEGREE OF PRECESSION OF THE EARTH’S EQUINOX.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch015.txt:L57-L61",
           "critical_info_ids": [
             "info-1002"
           ]
         },
         {
-          "panel": 4,
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 3, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "careful_dealer",
+              "position": "center"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "lit",
+              "position": "lower left"
+            }
+          ],
+          "visual_description": "Uriel, center, chest up, lays four sheets of colored light one over another in the air like a pack of cards: gold, blue, green and red. Through all four at once the outline of the golden figure can be seen, clear for the first time. Sohu's face, small at the lower left, is lit by it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "A FOURFOLD DIVISION, WHICH WE INTERPRET AS FOUR WORLDS. A TENFOLD DIVISION, WHICH WE INTERPRET AS TEN SEPHIROT. TWENTY-TWO PATHS BETWEEN SEPHIROT. AND THE SEVENTY-TWO-FOLD EXPLICIT NAME OF GOD.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch015.txt:L57-L61",
+          "critical_info_ids": [
+            "info-1002"
+          ]
+        },
+        {
+          "panel": 3,
           "shot": "close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -933,19 +1176,19 @@
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "ONCE THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL.",
+              "text": "BY UNDERSTANDING THESE DIVISIONS, WE LEARN THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE. ONCE THEY ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL.",
               "anchor": "top"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch015.txt:L54-L64",
+          "source_span": "source/chapters/ch015.txt:L57-L61",
           "critical_info_ids": [
             "info-1002"
           ]
         },
         {
-          "panel": 5,
+          "panel": 4,
           "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -976,7 +1219,7 @@
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch015.txt:L54-L64",
+          "source_span": "source/chapters/ch015.txt:L57-L61",
           "critical_info_ids": [
             "info-1002"
           ]
@@ -984,7 +1227,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 9,
       "layout_intent": "Uriel draws God's machine in fire, and admits that he hacked it.",
       "page_turn_beat": false,
       "panels": [
@@ -1009,12 +1252,12 @@
               "position": "right"
             }
           ],
-          "visual_description": "Dusk. Uriel, right of center, tremendous, draws in lines of fire on the sky with one fingertip: ten blazing sapphire globes joined by twenty-two burning paths, in the classic Tree of Life pattern of three columns. Its blue and gold light pours over the sea. Sohu, large in the left foreground in three-quarter back view, frying pan forgotten in her hand, looks up at it with her mouth open.",
+          "visual_description": "Dusk. Uriel, right of center, tremendous, draws in lines of fire on the sky with one fingertip: exactly ten blazing sapphire globes, three in the left column, four in the center column and three in the right column, joined by twenty-two burning paths, in the classic Tree of Life pattern of three columns. Its blue and gold light pours over the sea. Sohu, large in the left foreground in three-quarter back view, frying pan forgotten in her hand, looks up at it with her mouth open.",
           "dialogue": [
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "THE TEN SEPHIROT ARE A SERIES OF JEWELS THROUGH WHICH DIVINE POWER FLOWS FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO PATHS BETWEEN THESE JEWELS.",
+              "text": "THE TEN SEPHIROT ARE A SERIES OF STAGES OR LEVELS OR JEWELS THROUGH WHICH DIVINE POWER FLOWS IN ITS MOVEMENT FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO DIFFERENT PATHS BETWEEN THESE JEWELS.",
               "anchor": "top-left"
             },
             {
@@ -1127,7 +1370,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 10,
       "layout_intent": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
       "page_turn_beat": false,
       "panels": [
