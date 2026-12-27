@@ -975,6 +975,97 @@
           }
         }
       ]
+    },
+    {
+      "tag": "2026.12.27.4",
+      "date": "2026-12-27T16:38:16+00:00",
+      "title": "2026.12.27.4: Issue 9",
+      "notes": "Publish Chapter 9 (20 pages): Tzfat and Agloe opening, 3D-staged Agloe banquet hall, bearded Mark McCarthy, Wyoming trap door, Dylan ambush, and placebomancy sequence.",
+      "artifacts": [
+        {
+          "id": "ch009",
+          "kind": "chapter",
+          "version": 0,
+          "title": "Issue 9: Chapter 8: Laughing To Scorn Thy Laws And Terrors",
+          "fingerprint": "7aef61f46e62961a2b328ff1f5c6d21fd2fb907bb958062453f0c911dffe029d",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch009-v0.pdf",
+              "size": 11566657,
+              "sha256": "867dda2f57e1156a4c05596e7a1d7caf476fbc4549f7eaf3724bb72cdae88a4d"
+            },
+            {
+              "name": "unsong-ch009-v0.cbz",
+              "size": 18348730,
+              "sha256": "a70089105b95913948513179c9d22261a51ba392f38e00c2c0d3fd9f7fa2a6ae"
+            },
+            {
+              "name": "unsong-ch009-v0.epub",
+              "size": 16760194,
+              "sha256": "1dbfc539fd193ba688b4627714ad60b685f00781d9e07f766a9fd4ad48ba25c8"
+            }
+          ],
+          "pages": {
+            "page-001.png": "ee7a5c994b91aae8303ef0d44a9f35a884780b302cab9f068f65968dadaad095",
+            "page-002.png": "05010c28d9c584fd925a7c596300787e62247fd9438eca558814ba70bed08634",
+            "page-003.png": "39af609693e6d929dbfcd50423a909a7a63faac4af9351945571733ccf00b268",
+            "page-004.png": "d7b1b75d7534c2883ed2faaa0e52e4378c99cd23b11d7c3948017c10bdbea638",
+            "page-005.png": "664d865bb5893df1996c6cd2a820e5ba154edeb55c61a484e41a05302aeb6b77",
+            "page-006.png": "c0b9d753a47441ba5093b16910fcec379411914ce941025de388b00edc4c3822",
+            "page-007.png": "5c9f35cb268fe4855568e11b97c7b02fc120c75c583928834f2c6e0e83667436",
+            "page-008.png": "88e6f90c9e6e1cbd05bd3a7dc170ca506d6a4f77adbac86a63df6dff1a3e5e23",
+            "page-009.png": "7b2fb8a319054527ec7a122ecbaf6570ab718109194640ef0fdef239fc5fe9ed",
+            "page-010.png": "27f262f93cb7671148182d996ec030e84d55e455445d9dcd8da7de8099bc6439",
+            "page-011.png": "1f41b0ca1a0a546015f603d18924bb181054a7b04ce9c7180a734512baf1c912",
+            "page-012.png": "f1be671fa7ff90772d7010acd1b91f1c02c58c36784bcbee681989667b4b1945",
+            "page-013.png": "f6aa774fc86369e435a7a65faab13cfd58d27a9335b8b749e8e8ba32badc2105",
+            "page-014.png": "2ee3cdc54e3fc6c5b83a2739c07be7c667babd66919ce2f1de82c1c27418d0b0",
+            "page-015.png": "7967f0ccf18f2f044ea8a85f6781851e4254357299ea8b25ca99b5218df03498",
+            "page-016.png": "3d7933f36c970c1f0b5f14e5fbb70cc072f4948bfeef1d9fb530a2853bcfdbf7",
+            "page-017.png": "15495b2abfbe915bf6c4149506f262c09f145240e93fa80ca1e44db195100205",
+            "page-018.png": "4d0bafeafd9b660ed4477d9b4056abcb073b45bc94433e80021adc8015d1028e",
+            "page-019.png": "c4454dfe94222202c58cf47e4f53a8daf255fb86065c6968bff3b855d3c97ce8",
+            "page-020.png": "15d048f4bab8295774852ac7cebdea30ee4e6cf1fdc89a127f8bd69f2b8028bf"
+          }
+        },
+        {
+          "id": "book-1",
+          "kind": "book",
+          "version": 5,
+          "title": "Book I: Genesis",
+          "fingerprint": "4235599246f64a5987f78f2531b0eb08a09fc0dd24fdf018e82fd75684367e0a",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-book-1-v5.pdf",
+              "size": 72907192,
+              "sha256": "b8de59ec7700b05810db1b93d94b72f08d1ff227e8f59fe6fee39a7efa1284c1"
+            },
+            {
+              "name": "unsong-book-1-v5.cbz",
+              "size": 115371929,
+              "sha256": "64504e1a93f0207c15b2e4178830c9ec1d1685a744c430885c937f2a175a7f52"
+            },
+            {
+              "name": "unsong-book-1-v5.epub",
+              "size": 105380410,
+              "sha256": "f65a2a432ab468193e76d3aa52831813fb80fcba489da8654c79650e399eb1c9"
+            }
+          ],
+          "contents": {
+            "ch001": 1,
+            "ch002": 0,
+            "ch003": 2,
+            "ch004": 0,
+            "ch005": 1,
+            "ch006": 4,
+            "ch007": 2,
+            "ch008": 1,
+            "ch009": 0
+          }
+        }
+      ]
     }
   ]
 }
