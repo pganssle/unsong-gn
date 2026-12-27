@@ -1,0 +1,143 @@
+{
+  "art": "chapters/ch007/clean-art/page-009.png",
+  "script": [
+    "ch007",
+    9
+  ],
+  "panels": [
+    [
+      110,
+      114,
+      1004,
+      1515
+    ],
+    [
+      1043,
+      114,
+      1935,
+      1515
+    ],
+    [
+      110,
+      1554,
+      1935,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      135,
+      595,
+      480,
+      1210
+    ],
+    [
+      570,
+      545,
+      990,
+      1230
+    ],
+    [
+      425,
+      860,
+      800,
+      1185
+    ],
+    [
+      1090,
+      365,
+      1620,
+      1210
+    ],
+    [
+      1290,
+      920,
+      1840,
+      1270
+    ],
+    [
+      340,
+      2025,
+      715,
+      2430
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        1336
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "breaks": [
+        7,
+        5,
+        5
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1065,
+        1336
+      ],
+      "from": [
+        2,
+        "captions",
+        0
+      ],
+      "breaks": [
+        11,
+        6,
+        4
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        262,
+        1652
+      ],
+      "from": [
+        3,
+        "captions",
+        0
+      ],
+      "breaks": [
+        7
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        784,
+        2212
+      ],
+      "lines": [
+        "_B stands for bombs; now the bombs are much bigger._",
+        "_So, brother, do not be too fast on the trigger._"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1240,
+        2744
+      ],
+      "from": [
+        3,
+        "captions",
+        2
+      ],
+      "breaks": [
+        5,
+        5
+      ]
+    }
+  ]
+}

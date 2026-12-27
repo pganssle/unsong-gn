@@ -1,0 +1,1848 @@
+{
+  "chapter": "ch007",
+  "title": "Interlude ג: Cantors and Singers + Chapter 6: Till We Have Built Jerusalem",
+  "status": "production_ready",
+  "source_page_script": "chapters/ch007/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Illuminated interlude opener: wide top Victorian portrait of Georg Cantor at a chalk-covered blackboard, two middle study panels showing transfinite infinities and twilight revelation, and a wide bottom close-up of Cantor's pen inscribing a glowing golden Hebrew aleph.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "interlude opening",
+          "setting_id": "interlude-cantor-study",
+          "setting_time": "Late 19th century — Halle, Germany",
+          "characters": [
+            {
+              "id": "georg-cantor",
+              "outfit": "victorian_dark_waistcoat_frock_coat",
+              "expression": "intense_scholarly",
+              "position": "center-right"
+            }
+          ],
+          "visual_description": "Victorian portrait of Georg Cantor standing beside a slate blackboard chalked with infinite spirals and rising sequences of mathematical symbols, warm gaslight and parchment tones.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "INTERLUDE ג: CANTORS AND SINGERS",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Namers are called cantors and singers. A cantor chants—and in kabbalah, works with infinity.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L1-L8",
+          "critical_info_ids": [
+            "info-701"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "low-angle",
+          "transition": "aspect-to-aspect",
+          "setting_id": "interlude-cantor-vision",
+          "setting_time": "Late 19th century — conceptual vision",
+          "characters": [
+            {
+              "id": "georg-cantor",
+              "outfit": "victorian_dark_waistcoat_frock_coat",
+              "expression": "wide_eyed_awe",
+              "position": "bottom-left"
+            }
+          ],
+          "visual_description": "Georg Cantor gazes upward, wide-eyed, as towering concentric rings of transfinite infinities ascend into luminous celestial gold and deep indigo.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "There once was a fellow from Trinity, / Who took the square root of infinity. / But the number of digits / Quite gave him the fidgets; / And he dropped Math and took up Divinity.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L9-L14",
+          "critical_info_ids": [
+            "info-701"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "interlude-cantor-study",
+          "setting_time": "Late 19th century — twilight study",
+          "characters": [
+            {
+              "id": "georg-cantor",
+              "outfit": "victorian_dark_waistcoat_frock_coat",
+              "expression": "fervent_reverent",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Cantor leans over his desk in fervent twilight study, fountain pen poised above parchment as a shaft of warm golden light pours through a tall Gothic-arched window.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Above infinite infinities, he found the Absolute Infinite—God.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L15-L17",
+          "critical_info_ids": [
+            "info-701"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "high-angle",
+          "transition": "action-to-action",
+          "setting_id": "interlude-cantor-study",
+          "setting_time": "Late 19th century — study desk",
+          "characters": [
+            {
+              "id": "georg-cantor",
+              "outfit": "victorian_cuff_hand",
+              "expression": "focused",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Close-up of Cantor's hand and fountain pen inscribing a luminous golden Hebrew aleph (א) onto parchment, while faint Sephardic kabbalist silhouettes shimmer in warm mist behind the page.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He named them with the Hebrew aleph. Practical, he claimed. His grandparents were Sephardic Jews. Nothing is ever a coincidence.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L18-L21",
+          "critical_info_ids": [
+            "info-701"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "1970s watercolor essay page: wide top drowning-child parable beside a park pond, two middle panels contrasting luxury with global suffering and angry critics beside Scripture, and a wide bottom panel of golden-lit volunteers beside Deuteronomy 6:5.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "interlude-park-pond",
+          "setting_time": "1970s — European park",
+          "characters": [
+            {
+              "id": "passerby-coat",
+              "outfit": "expensive_1970s_wool_coat",
+              "expression": "detached_hesitant",
+              "position": "right"
+            },
+            {
+              "id": "pond-child",
+              "outfit": "soaked_play_clothes",
+              "expression": "frightened_splashing",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Muted 1970s European watercolor of a well-dressed man in an expensive tailored wool coat pausing beside a shallow park pond, glancing down at a small child splashing for help in the water, then stepping away untouched.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The overt meaning of “singer” is “someone who sings.”",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The kabbalistic meaning is “someone who tries to be good.”",
+              "anchor": "top-left"
+            },
+            {
+              "text": "This reading we derive from Peter Singer, an Australian philosopher. He imagined a man in a very nice coat who sees a child drowning in a pond. He could easily save the child. But it would ruin his coat, which cost $100. So he walks on.",
+              "anchor": "left"
+            },
+            {
+              "text": "Is this morally wrong?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L22-L24",
+          "critical_info_ids": [
+            "info-702"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "interlude-contrast-montage",
+          "setting_time": "1970s — allegorical montage",
+          "characters": [],
+          "visual_description": "Split painterly montage: on the left, a pristine wool coat displayed on a boutique mannequin behind glass; on the right, weary children in famine relief camps, malaria wards, and war-torn streets.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Of course it is. If you can save a child’s life for $100, you must.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "But $100 would also feed a starving child, or buy medicine for one dying of malaria. Spend it on luxuries instead, and you’re making the same decision as the man at the pond.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L24-L25",
+          "critical_info_ids": [
+            "info-702"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "subject-to-subject",
+          "setting_id": "interlude-critics-scripture",
+          "setting_time": "1970s — public debate",
+          "characters": [],
+          "visual_description": "Red-faced pundits and clergymen waving papers and pointing in indignant outrage on the left, juxtaposed with an open, softly glowing illuminated Bible page on the right.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "This was not a popular message. His opponents said the moral truths of religion ought to be enough for anybody.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "They might have read their Bibles a little closer.",
+              "anchor": "top-right"
+            },
+            {
+              "text": "Matthew 19:21 — “If you want to be perfect, go, sell everything you have and give the money to the poor, then follow me.”",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L26-L28",
+          "critical_info_ids": [
+            "info-702"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "interlude-relief-depot",
+          "setting_time": "1970s — aid depot",
+          "characters": [],
+          "visual_description": "Warm golden-lit watercolor of earnest volunteers packing food parcels and medical crates in an aid warehouse, sleeves rolled up in quiet solidarity, with open warm space on the right for the illuminated verse.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Singer’s movement was called “effective altruism.” Its rallying cry: spend every ounce of your energy on whatever most relieves human suffering.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "“Impossible,” said his opponents. “Fanaticism.” Really? Again, they could have just read their Bibles.",
+              "anchor": "right"
+            },
+            {
+              "text": "Deuteronomy 6:5 — “And you must love the Lord your God with all your heart, and with all your soul, and with all your strength.”",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L29-L30",
+          "critical_info_ids": [
+            "info-702"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Climactic Interlude ג finale: wide top panel of a generic 1970s philosopher under the cracked sky, two middle panels of underground Name-teaching and the distant Salt Lake City car-bomb flash with mythic rumors, and a quiet symbolic bottom panel uniting aleph and candle flame.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "low-angle",
+          "transition": "scene-to-scene",
+          "setting_id": "interlude-cracked-sky-hill",
+          "setting_time": "1970s — after the sky cracked",
+          "characters": [
+            {
+              "id": "generic-philosopher",
+              "outfit": "1970s_tweed_jacket_glasses_generic",
+              "expression": "steely_resolved",
+              "position": "center-left"
+            }
+          ],
+          "visual_description": "A generic 1970s philosopher figure (horn-rimmed glasses, tweed jacket, non-specific likeness) stands outdoors looking up with jaw set beneath a vast deep-indigo sky veined with fine glowing golden spiderweb cracks.",
+          "dialogue": [
+            {
+              "speaker": "singer",
+              "type": "speech",
+              "text": "Hell must be destroyed.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "After the sky cracked, charity wasn’t enough. Only one cause remained.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L31-L32",
+          "critical_info_ids": [
+            "info-703"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "interlude-candlelit-basement",
+          "setting_time": "1970s — underground meeting",
+          "characters": [
+            {
+              "id": "generic-philosopher",
+              "outfit": "1970s_tweed_jacket_glasses_generic",
+              "expression": "urgent_focused",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Candlelit basement meeting: the generic philosopher leans over a wooden table gesturing toward faint glowing golden Hebrew letters in the air before hushed disciples, while a dark menacing shadow looms on the damp brick wall behind.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He taught secret Names despite Thamiel’s bounty.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L33",
+          "critical_info_ids": [
+            "info-703"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "high-angle",
+          "transition": "scene-to-scene",
+          "setting_id": "interlude-salt-lake-night",
+          "setting_time": "1970s — Salt Lake City highway at night",
+          "characters": [],
+          "visual_description": "A 1970s sedan burns in a car-bomb fireball on a desert highway at night (no body shown), close to us. Beyond it, near enough to read clearly, are the lit skyline of Salt Lake City and the snowy Wasatch mountains. The night sky at the upper left is dark and open.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A car bomb killed him on the way to a talk in Salt Lake City—they showed his body on TV. Still, rumors place him at the Comet King’s siege of Hell.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L34-L35",
+          "critical_info_ids": [
+            "info-703"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "interlude-symbolic-void",
+          "setting_time": "Timeless — symbolic closing",
+          "characters": [],
+          "visual_description": "Quiet symbolic closing over deep indigo twilight: a luminous golden Hebrew aleph (א) glowing on the left and a single steady candle flame burning on the right, separated by rich uncluttered indigo space.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“They enslave their children’s children who make compromise with sin.”",
+              "anchor": "top-left"
+            },
+            {
+              "text": "“We just want to be less than saintly sometimes.” — “What do you think compromise with sin *is*?”",
+              "anchor": "middle-center"
+            },
+            {
+              "text": "A cantor works with infinity. A singer tries to be good.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch011.txt:L36-L39",
+          "critical_info_ids": [
+            "info-703"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Chapter 6 opener: wide pre-dawn Ithaca house exterior under the cracked starry sky across the top, middle-left close-up of Aaron lit blue by Sarah, middle-right cool flashback of UNSONG knocking at a webmaster's door, and wide bottom flashback of Aaron refreshing his view counter.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "chapter opening",
+          "setting_id": "set-ithaca-exterior",
+          "setting_time": "Early morning, May 11, 2017 — San Jose",
+          "characters": [],
+          "visual_description": "Pre-dawn San Jose suburban street and the old two-story Ithaca house silhouetted under a vast starry indigo sky veined with faint golden firmament cracks; pale cool blue laptop light glows in one upstairs bedroom window.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "CHAPTER 6: TILL WE HAVE BUILT JERUSALEM — “God, grant me the serenity to accept that I will never have the serenity to accept the things I cannot change.” — Steven Kaas",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Early morning, May 11, 2017 — San Jose",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L1-L5",
+          "critical_info_ids": [
+            "info-704"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "wired_intense",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close-up of Aaron (wearing rectangular glasses) sitting cross-legged on the dark bedroom floor, face lit cool blue by Sarah's open laptop screen as faint streams of glowing Hebrew letters reflect in his lenses.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Sarah rattled through Names faster than thought. Sleep was out of the question.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L6-L8",
+          "critical_info_ids": [
+            "info-704"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "flashback",
+          "setting_id": "flashback-webmaster-door",
+          "setting_time": "Flashback — recent past",
+          "characters": [
+            {
+              "id": "char-003",
+              "outfit": "black_unsong_uniform",
+              "expression": "impassive_menacing",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Cool-toned flashback vignette: two men in crisp black UNSONG uniforms knock firmly at an apartment door as a terrified young webmaster peers out, while behind them a glowing monitor dissolves into cold static.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Posting Names online made people vanish when UNSONG knocked.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L9-L10",
+          "critical_info_ids": [
+            "info-704"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "over-the-shoulder",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Flashback — earlier that night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "nervous_thrilled",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Over-the-shoulder view of Aaron (wearing glasses) hunched eagerly over his laptop, finger tapping the trackpad to refresh; stylized pale-blue geometric diagram waves and rising numeric counter motifs shimmer softly on the screen.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "My klipah paper was just math—you can’t ban triangles. Now I waited for Llull’s gong.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L11-L15",
+          "critical_info_ids": [
+            "info-704"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "Right-hand page-turn hook: wide establishing shot of Ana's dark bedroom across top, middle-left close-up of Ana peeking over the quilt, middle-right reaction of Aaron's paranoia and Ana groaning, and a dramatic bottom wide panel where golden rings ripple out from Sarah for the GONG!",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "pajamas_under_quilt",
+              "expression": "buried_sleepy",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "animated_wide_awake",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The establishing view of Ana's dark bedroom looking north from the south side: on the left, Ana lies buried under the faded red and ochre patchwork quilt in her wooden bed; on the right, Aaron (wearing glasses) sits cross-legged on the beige carpet facing Sarah, the open silver laptop whose cool blue glow lights his excited face.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Go to sleep.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "This is historic! When they ask how our rise to total supremacy began, do you want to say we went to sleep?",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L16-L18",
+          "critical_info_ids": [
+            "info-705"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "pajamas_under_quilt",
+              "expression": "deadpan_unimpressed",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close-up of Ana in bed peeking a single pale blue eye over the edge of the patchwork quilt, blonde hair tousled on the cream pillow, completely deadpan in cool blue shadow.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "If we have total supremacy, we can just kill whoever asks. Go to sleep.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L19",
+          "critical_info_ids": [
+            "info-705"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "pajamas_under_quilt",
+              "expression": "exasperated_groaning",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "suddenly_uneasy",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron (wearing glasses) glances sideways from the blue-lit laptop toward the bed with sudden comical unease; in the bed to the left, Ana groans and buries her face into her pillow.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I intend to be a benevolent ruler.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "No. Come on, Aaron—it takes a special kind of person to be paranoid when we can read each other’s minds. Go the euphemism to sleep.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "A weird thought crossed my mind. Was Ana going to assassinate me in my sleep?",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L20-L22",
+          "critical_info_ids": [
+            "info-705"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "low-angle",
+          "transition": "moment-to-moment",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "pajamas_under_quilt",
+              "expression": "electric_shock",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "electric_shock",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Luminous warm golden acoustic rings ripple outward from the silver laptop Sarah on the bedroom carpet (no physical gong), cutting across the blue dark; both Ana (bolting upright in bed on the left) and Aaron (wearing glasses, freezing on the floor on the right) snap their heads toward the screen in electric shock.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "GONG!",
+              "anchor": "center-right"
+            }
+          ],
+          "source_span": "source/chapters/ch012.txt:L23",
+          "critical_info_ids": [
+            "info-705"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "The Moon-Finding Name reveal: top-left Ana drops onto the floor beside Aaron by the glowing Hebrew screen, top-right moody UNSONG Sentinel cutaway, middle wide magic-beam spectacle in the dark bedroom, and bottom wide breathless awe interrupted by the second golden GONG!",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "eager_breathless",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "transfixed",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana vaults off the east edge of the bed and drops onto the beige carpet beside Aaron (wearing glasses) as he pauses Llull; fourteen crisp glowing pale-blue Hebrew letters shine across Sarah's screen between them.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Fourteen Hebrew letters.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L24",
+          "critical_info_ids": [
+            "info-706"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "cutaway",
+          "setting_id": "cutaway-unsong-sentinel",
+          "setting_time": "Conceptual cutaway",
+          "characters": [
+            {
+              "id": "char-003",
+              "outfit": "black_unsong_sentinel_uniform",
+              "expression": "stern_listening",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Moody cool-shadowed portrait of a stern UNSONG Sentinel in dark uniform, head slightly cocked listening, with faint inked Hebrew tattoos visible above his ears and across his forehead.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "UNSONG Sentinels tattoo captive Names on their foreheads and hear them spoken miles away. If ours was truly new, we were safe. I didn’t recognize it.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L25",
+          "critical_info_ids": [
+            "info-706"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "gasping_wonder",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "amazed_delighted",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Back on the dark bedroom floor: Aaron (wearing glasses, right) speaks the syllables aloud and a brilliant silvery-white sphere of light blooms two feet in front of his face (NOT from the laptop), shooting a crisp luminous beam upward and slightly west; Ana (left) gasps, her face and blonde hair bathed in pure silver radiance.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Wait. I know what this does. KUHU-SHEN-TAR-TAVAL-ANASASI-VA.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Whoa. What’s that?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "It shows the location of the moon.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "You mean, in the sky?",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Helpful if you’re a sailor on a cloudy night. Or trapped in an underwater cave.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L26-L31",
+          "critical_info_ids": [
+            "info-706"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "wide_eyed_awe",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "breathless_realization",
+              "position": "right"
+            }
+          ],
+          "visual_description": "As the silver moon-beam fades to cool dimness, Ana (left) and Aaron (wearing glasses, right) stare wide-eyed at each other on the carpet in breathless realization—just as a SECOND warm golden ripple rings outward from Sarah's speakers.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then we stopped. *It had worked.* A computer that could find the moon would soon boil oceans or split mountains.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "GONG!",
+              "anchor": "bottom-right"
+            }
+          ],
+          "source_span": "source/chapters/ch012.txt:L32-L33",
+          "critical_info_ids": [
+            "info-706"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Milestone continuity beat (glasses off forever!): top-left scramble for the mouse, top-right intimate close-up of Aaron lifting his glasses off and setting them down forever, middle wide sharp ideological sparring with glasses-free Aaron, and bottom wide quiet charged declaration of the Comet King dream.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "scrambling_eager",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_glasses",
+              "expression": "focused_reading",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana (left) and Aaron (still wearing rectangular glasses, right) nearly bonk heads on the carpet scrambling for Sarah's mouse as fresh glowing Hebrew letters shine on screen.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "HANAPHOR-KOTA-SALUSI-NAI-AVORA-STE-KORUSA.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L33-L34",
+          "critical_info_ids": [
+            "info-707"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "quiet_wonder",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Milestone close-up: Aaron lifts his rectangular glasses off his face and sets them down on the carpet on the east side of Sarah, his bare eyes widening in quiet wonder as the room snaps into crisp, crystalline focus.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Perfect 20-20 vision. What would a Name that erased eyeglasses sell for? Millions? Billions? A house in Malibu and two tickets on Celestial Virgin…",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L34-L37",
+          "critical_info_ids": [
+            "info-707"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "sharp_knowing_laugh",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "defensive_protesting",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Still sitting on the floor beside the bed, Ana (left) lets out a sharp, knowing laugh and points squarely at glasses-free Aaron (right, NO glasses; his abandoned frames lie on the carpet beside the laptop), who raises a hand in protest.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Ha. You’d no more do that than Erica would.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I’m not Erica. I don’t have a revolutionary bone in my body.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Oh no.",
+              "anchor": "left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Your revolutions are intellectual revolutions.",
+              "anchor": "left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "That’s what makes you so dangerous.",
+              "anchor": "left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Marx never handed out leaflets either.",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "You solve everything in your head—harmless unless you get enough power to enact your dreams for free.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L38-L41",
+          "critical_info_ids": [
+            "info-707"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "piercing_still",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "quiet_surprising_resolve",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Quiet, charged two-shot on the bedroom floor in cool blue laptop light: glasses-free Aaron (right, NO glasses) looks straight back into Ana's pale blue eyes (left), surprising even himself with the truth he speaks aloud.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "You don’t even know what my dreams are.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "*You* don’t even know what your dreams are.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "My dream is to become the new Comet King.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L42-L45",
+          "critical_info_ids": [
+            "info-707"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "The Teller Inheritance (Part I): top-left present-day floor exchange (Aaron without glasses!) launching into three warm amber-washed memory panels tracing Edward Teller, Adrian Teller and Aaron's waitress mother, kindergarten prodigy, and childhood kabbalah.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "patient_deadpan_teacher",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "fiery_indignant_pride",
+              "position": "right"
+            }
+          ],
+          "visual_description": "On the dark bedroom floor, Ana (left) gives glasses-free Aaron (right, NO glasses) the patient, deadpan look of a kindergarten teacher humoring a child who wants to be a tyrannosaurus, while Aaron leans forward with a fiery grin.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "You can’t become the new Comet King.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Why not? He was a kabbalist. He started with nothing. I start with nothing.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "He was born of the heavens, you were born of ordinary mortal parents.",
+              "anchor": "bottom-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Ordinary mortal parents? Ha! My family can *destroy worlds.*",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L46-L53",
+          "critical_info_ids": [
+            "info-708"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "flashback",
+          "setting_id": "flashback-teller-livermore",
+          "setting_time": "Memory — mid-20th century / 1995",
+          "characters": [],
+          "visual_description": "Warm amber memory montage: above, a stern heavy-browed portrait of great-uncle Edward Teller framed by a distant rising mushroom-cloud silhouette; below, young physicist Adrian Teller in a lab coat walking briskly away from a weary cafeteria waitress cradling an infant.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "My great-uncle Edward Teller invented the hydrogen bomb. My father Adrian did nuclear work at Livermore; my mother waitressed in the cafeteria. She got knocked up, and he found urgent business on the other coast.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L54-L57",
+          "critical_info_ids": [
+            "info-708"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "flashback-childhood-kitchen",
+          "setting_time": "Memory — circa 2000",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "five_year_old_aaron_tshirt",
+              "expression": "beaming_proud",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Warm amber memory: five-year-old Aaron beams proudly holding up a paper topped with bright gold stars, while his tired waitress mother leans down smiling with a subtle, hungry glint of ambition in her eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I skipped two grades in kindergarten. Only later did I notice other mothers didn’t have that glimmer of greed—resisting the urge to say “Everything according to plan.”",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L58-L61",
+          "critical_info_ids": [
+            "info-708"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "flashback-childhood-bedroom",
+          "setting_time": "Memory — childhood",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "child_aaron_sweater",
+              "expression": "delighted_grin",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Warm amber memory: young boy Aaron sits cross-legged amid thick library optics volumes giving way to ornate faux-Hebrew kabbalah books, grinning in delight as a tiny harmless golden toy-Name spark floats above his fingertips.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When theonomics replaced physics, she switched my books to kabbalah. By happy coincidence, I loved it.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L62-L65",
+          "critical_info_ids": [
+            "info-708"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "Teller Inheritance (Part II): top-left fluorescent Berkeley Burger King booth with 13-year-old Aaron (wearing childhood glasses) and Adrian Teller, top-right rattling BART train at dusk, and a striking bottom half-page illuminated Art Deco collage for Edward Teller's alphabet poem.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "flashback-berkeley-burger-king",
+          "setting_time": "Memory — circa 2008, Berkeley Burger King",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "teen_13_aaron_childhood_glasses",
+              "expression": "awkward_guarded",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Fluorescent-lit Berkeley Burger King booth: 13-year-old Aaron (wearing childhood rectangular glasses) sits awkwardly across from neatly dressed, emotionally distant Adrian Teller over paper-wrapped burgers and plastic trays; Adrian slides a thick hardcover biography across the laminate table.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "At thirteen I met my father once, at a Berkeley Burger King. He handed me Teller’s biography.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L66-L69",
+          "critical_info_ids": [
+            "info-709"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "flashback-bart-train",
+          "setting_time": "Memory — dusk on BART train",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "teen_13_aaron_childhood_glasses",
+              "expression": "absorbed_wry",
+              "position": "center"
+            }
+          ],
+          "visual_description": "13-year-old Aaron (wearing childhood glasses) sits by a rattling BART train window at indigo-amber dusk, reading an open page of the thick biography on his lap as Bay Area twilight lights blur past outside.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "On BART I read Teller asked if “father” fit the H-bomb: “Well, I made some essential contributions.” So much for Adrian.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L70-L73",
+          "critical_info_ids": [
+            "info-709"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "interlude-teller-poem-collage",
+          "setting_time": "Illuminated thematic spread",
+          "characters": [],
+          "visual_description": "Striking half-page hand-painted Art Deco collage: over deep starry midnight-indigo geometry and subtle golden atomic orbital rings, an illuminated parchment scroll glows with a large gilded Art Deco ornamental letter B on the left (only the ornamental initial B is painted; the rest of the scroll and dark margin stay clean for programmatic lettering).",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "His accidental kabbalah poem gripped me most.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "B stands for bombs; now the bombs are much bigger. / So, brother, do not be too fast on the trigger.",
+              "anchor": "center-right"
+            },
+            {
+              "text": "His brother was my grandfather. Nothing is ever a coincidence.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L74-L82",
+          "critical_info_ids": [
+            "info-709"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "Back in Ana's dark bedroom (Aaron with NO glasses!): four intimate floor-level conversation panels escalating from Edward Teller's 'S is for secret' to Ana's guarded warning, the war-on-Hell question, and Ana's crystal-clear 'I'm not your wife' boundary.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "gentle_curious",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "brooding_distant",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Back on Ana's dark bedroom floor in cool blue laptop glow: Aaron (right, NO glasses) broods quietly while Ana (left) leans in gently beside him, studying his face.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "What are you thinking, Aaron?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "S is for secret. You’ll keep it forever. Provided there’s nobody else who is clever.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "That’s such an Aaron thing to say.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L83-L86",
+          "critical_info_ids": [
+            "info-710"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "suddenly_guarded_serious",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "faint_wry_smile",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron (right, NO glasses) offers a faint wry smile; Ana (left) draws back slightly, her expression turning suddenly guarded and serious in the blue light.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "It’s from my great-uncle. Maybe everyone who told me to grow up like him got their wish.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Aaron. I like you, but you’re not the kind of person I want to see inventing doomsday devices.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "What did she think we were doing?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L87-L89",
+          "critical_info_ids": [
+            "info-710"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "intent_evaluating",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "blunt_earnest",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana (left) wraps her arms around her knees on the bedroom floor, studying glasses-free Aaron (right, NO glasses) with quiet intensity as he answers without hesitation.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "So. If you’re going to be the new Comet King, are you going to declare war against Hell, kill Thamiel, and save humanity?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Yeah.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Oh.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L90-L92",
+          "critical_info_ids": [
+            "info-710"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "brisk_clear_firm",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "flustered_backpedaling",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron (right, NO glasses) opens his mouth awkwardly and immediately raises both hands flustered as Ana (left) holds up a firm, matter-of-fact hand, cutting him off with brisk, crystal-clear composure before her eyes soften into genuine uncertainty.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "What about you? You know, the Comet King’s wife was—",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "I’m not your wife. The marriage ritual was a test. I’m glad we did it, it’s interesting, but I’m not your girlfriend and I’m not your wife.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Gah, I didn’t mean—",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "But to answer your question… I don’t know.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L93-L96",
+          "critical_info_ids": [
+            "info-710"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "Experimental Theodicy & comedic release: wide top portrait of Ana's moral dilemma ('Monstrous or arrogant?'), middle-left 'Jonah whale, Noah ark' pun ambush, middle-right Ana's chillingly sincere experimental theodicy, and bottom wide playful swat-and-dodge release.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "moment-to-moment",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "intense_haunted",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "candid_wry",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Quiet, intense floor-level portrait: Ana (left) sits cross-legged beside the bed in deep blue-and-amber shadow, fingers pressed thoughtfully against her knee as she weighs hubris against indifference; glasses-free Aaron (right, NO glasses) answers with disarming candor.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "Theodicy is really hard. Everyone feels immense pressure to fix the world—but whenever someone tries, something goes horribly wrong. That’s hubris. Yet refusing to try while people starve and die—that’s monstrous. So which are we? Monstrous or arrogant?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Me? Arrogant. All the way.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L97-L98",
+          "critical_info_ids": [
+            "info-711"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "wry_gesturing",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "smug_pun_grin",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana (left) gestures wryly with one hand; beside her, glasses-free Aaron (right, NO glasses) immediately interrupts with a shamelessly smug punster's grin and raised finger.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "It’s tempting to run out there and play Joan of Arc—",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Jonah whale. *Noah* ark.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L99-L100",
+          "critical_info_ids": [
+            "info-711"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "chilling_calm_sincerity",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "wide_eyed_awe_terror",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana (left) ignores the pun completely, pale blue eyes shining with chilling, calm sincerity in the blue glow; glasses-free Aaron (right, NO glasses) blinks at her in genuine awe mixed with terror.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "What do I want? Experimental theodicy. Gradually remove evil from the universe. If something goes wrong, that’s what God was worried about.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "I think we’ll reach some point and God will intervene. I want to see how far we can push before our plans start failing and any further efforts are to no avail—",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "That was terrifying even by my standards.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L101-L103",
+          "critical_info_ids": [
+            "info-711"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "exasperated_swatting",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "casual_hoodie_no_glasses",
+              "expression": "laughing_ducking",
+              "position": "right"
+            }
+          ],
+          "visual_description": "On the carpet beside Sarah, glasses-free Aaron (right, NO glasses) grins unabashedly and ducks sideways laughing as Ana (left) reaches across to swat him on the shoulder.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Noah *ark*. *Jonah* whale. I thought we *just* went over this.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L104-L106",
+          "critical_info_ids": [
+            "info-711"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Chapter finale: top-left Aaron (NO glasses!) pulling on his jacket to head to Bill Dodd's house, top-right Ana climbing back under the quilt, middle wide solemn mythic Comet King silhouette motif (silhouette only!), and bottom full-bleed cinematic pre-dawn exit into the cold cracked night.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "sleep_shirt_blonde_tousled",
+              "expression": "surprised_looking_up",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "jacket_over_hoodie_no_glasses",
+              "expression": "decisive_energized",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Glasses-free Aaron (right, NO glasses) stands up decisively, skirting the east side of Sarah and pulling on his jacket toward the paneled south bedroom door while Ana (left) looks up at him in surprise from the carpet.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "What’s the chance either of us gets back to sleep tonight?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I don’t know about you, but I’m going to Bill Dodd’s house.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "What?",
+              "anchor": "middle-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Llull only ran on Apples, and Bill had been boasting about his blindingly fast new Apple for weeks.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L107-L110",
+          "critical_info_ids": [
+            "info-712"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-ana-bedroom",
+          "setting_time": "Early morning, May 11, 2017 — Ana's bedroom",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "pajamas_under_quilt",
+              "expression": "exasperated_affection",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "jacket_over_hoodie_no_glasses",
+              "expression": "grinning_hand_on_doorknob",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana (left) climbs back into bed under the patchwork quilt, shaking her head with exasperated affection; at the open south bedroom door (right), glasses-free Aaron (NO glasses) pauses with one hand on the brass knob.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "I will hold down the fort. You’re going to need the Wakening Name or a lot of coffee tomorrow.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Would the Comet King delay saving the world because he’d be tired?",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-002",
+              "type": "speech",
+              "text": "God, Aaron, you’re not the euphemism Comet King. You are being *way* too gung ho about all of this.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L111-L114",
+          "critical_info_ids": [
+            "info-712"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "mythic-comet-king-motif",
+          "setting_time": "Mythic motif — Comet King silhouette",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "jacket_over_hoodie_no_glasses",
+              "expression": "solemn_profile",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Solemn, mythic hand-painted watercolor motif behind glasses-free Aaron's quiet profile on the right: a lone dark silhouette of the Comet King (face and fate completely hidden, silhouette only) stands before a vast indigo-and-gold starry firmament laced with gilded Art Deco geometry.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When asked why he took the weight of the whole world on his shoulders, the Comet King said: “Somebody has to and no one else will.”",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Only one person had ever seen humanity’s future stretch out malleable before him. What happened to him was better left unsaid. Now there was another chance.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L115-L117",
+          "critical_info_ids": [
+            "info-712"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "low-angle",
+          "transition": "scene-to-scene",
+          "setting_id": "set-san-jose-street-predawn",
+          "setting_time": "Pre-dawn, May 11, 2017 — San Jose street",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "jacket_over_hoodie_no_glasses",
+              "expression": "resolute_clear_eyed",
+              "position": "center-left"
+            }
+          ],
+          "visual_description": "Full-bleed cinematic pre-dawn wide shot of San Jose's quiet tree-lined street under a vast deep-indigo sky veined with fine glowing golden firmament cracks; Aaron—with NO glasses, hands tucked in his jacket pockets, clear-eyed and resolute—strides out alone into the cold night air.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I’ll see you in a couple of hours.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch012.txt:L118-L119",
+          "critical_info_ids": [
+            "info-712"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1172 @@
+{
+  "chapter": "ch007",
+  "title": "Interlude ג: Cantors and Singers + Chapter 6: Till We Have Built Jerusalem",
+  "status": "production_ready",
+  "source_page_story_plan": "chapters/ch007/chapter-plan.md",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 12,
+  "script_strategy": "Pair Interlude ג (Cantors and Singers, Pages 1-3) directly with Chapter 6 (Till We Have Built Jerusalem, Pages 4-12) in <=80 caption words per page. Anchor the right-hand page-turn hook on Page 5's first melodic GONG, deliver the glasses-off-forever continuity milestone on Page 7 Panel 2, keep Peter Singer generic (no real-person likeness), and withhold both the UNSONG Sentinel trace and the Comet King's fate.",
+  "critical_information": [
+    {
+      "id": "info-701",
+      "description": "Georg Cantor discovered hierarchies of infinity, identified the Absolute Infinite with God, and named transfinite cardinals with the Hebrew aleph (א).",
+      "source_span": "source/chapters/ch011.txt:L1-L21"
+    },
+    {
+      "id": "info-702",
+      "description": "Peter Singer's drowning-child parable and Effective Altruism parallel Matthew 19:21 and Deuteronomy 6:5.",
+      "source_span": "source/chapters/ch011.txt:L22-L30"
+    },
+    {
+      "id": "info-703",
+      "description": "After the sky cracked, Singer's cause became 'Hell must be destroyed'; he taught secret Names despite Thamiel's bounty, was killed by a car bomb in Salt Lake City, and is rumored at the Comet King's siege of Hell.",
+      "source_span": "source/chapters/ch011.txt:L31-L39"
+    },
+    {
+      "id": "info-704",
+      "description": "Early morning May 11, 2017 in San Jose: Aaron runs Llull on Sarah while monitoring his online klipah-mapping paper, wary of UNSONG vanishing webmasters.",
+      "source_span": "source/chapters/ch012.txt:L1-L15"
+    },
+    {
+      "id": "info-705",
+      "description": "In Ana's dark bedroom, Ana tells Aaron to sleep and mocks his mind-reading paranoia before Sarah rings the first melodic GONG!",
+      "source_span": "source/chapters/ch012.txt:L16-L23"
+    },
+    {
+      "id": "info-706",
+      "description": "Llull finds a 14-letter Name (KUHU-SHEN-TAR-TAVAL-ANASASI-VA) that projects a silver beam pointing to the moon; Aaron explains UNSONG Sentinel tattoos, realizes Llull works, and Sarah sounds a second GONG!",
+      "source_span": "source/chapters/ch012.txt:L24-L33"
+    },
+    {
+      "id": "info-707",
+      "description": "Aaron speaks HANAPHOR-KOTA-SALUSI-NAI-AVORA-STE-KORUSA, takes off his glasses forever with 20-20 vision, gets diagnosed by Ana as an intellectual revolutionary, and declares his dream to become the new Comet King.",
+      "source_span": "source/chapters/ch012.txt:L33-L45"
+    },
+    {
+      "id": "info-708",
+      "description": "Aaron claims his family can destroy worlds: great-uncle Edward Teller (H-bomb), absent father Adrian Teller at Livermore, ambitious waitress mother, and childhood shift from physics to kabbalah.",
+      "source_span": "source/chapters/ch012.txt:L46-L65"
+    },
+    {
+      "id": "info-709",
+      "description": "At 13, Aaron meets Adrian once at a Berkeley Burger King, receives Teller's biography, reads it on BART, and is gripped by Edward Teller's accidental kabbalah alphabet poem.",
+      "source_span": "source/chapters/ch012.txt:L66-L82"
+    },
+    {
+      "id": "info-710",
+      "description": "Aaron quotes 'S is for secret'; Ana warns she doesn't want him inventing doomsday devices, asks if he'll declare war on Hell, and draws a firm boundary: 'I'm not your wife. The marriage ritual was a test.'",
+      "source_span": "source/chapters/ch012.txt:L83-L96"
+    },
+    {
+      "id": "info-711",
+      "description": "Ana frames theodicy as 'monstrous or arrogant' and reveals her own chilling goal—experimental theodicy—punctuated by Aaron's 'Jonah whale / Noah ark' puns.",
+      "source_span": "source/chapters/ch012.txt:L97-L106"
+    },
+    {
+      "id": "info-712",
+      "description": "Aaron heads out to Bill Dodd's house for his faster Apple to run Llull, reflecting on the Comet King ('Somebody has to and no one else will') as he strides glasses-free into the cold cracked night.",
+      "source_span": "source/chapters/ch012.txt:L107-L119"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch011.txt:L1-L21",
+      "story_job": "Open Interlude ג with Georg Cantor's discovery of transfinite infinities, the Absolute Infinite, and the Hebrew aleph (א).",
+      "required_information": [
+        "info-701"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Interlude title banner and Georg Cantor portrait",
+          "visual_brief": "Illuminated header INTERLUDE ג: CANTORS AND SINGERS. Victorian portrait of Georg Cantor at a chalk-covered blackboard overflowing with infinite spirals, 1, 2, 3…, √2, π.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "INTERLUDE ג: CANTORS AND SINGERS",
+              "purpose": "Interlude header",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Namers are called cantors and singers. A cantor chants—and in kabbalah, works with infinity.",
+              "purpose": "Define cantor",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Transfinite infinities and Trinity limerick",
+          "visual_brief": "Cantor staring wide-eyed at towering concentric rings of transfinite infinities rising into celestial gold.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "There once was a fellow from Trinity, / Who took the square root of infinity. / But the number of digits / Quite gave him the fidgets; / And he dropped Math and took up Divinity.",
+              "purpose": "Classic Trinity limerick",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Absolute Infinite as God",
+          "visual_brief": "Cantor in fervent twilight study, pen poised above parchment as golden light pours through a tall window.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Above infinite infinities, he found the Absolute Infinite—God.",
+              "purpose": "Theological climax of Cantor's math",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Hebrew aleph and Sephardic heritage",
+          "visual_brief": "Close-up of Cantor's fountain pen inscribing a luminous golden Hebrew א (aleph), while faint Sephardic kabbalist silhouettes shimmer behind the parchment.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He named them with the Hebrew aleph. Practical, he claimed. His grandparents were Sephardic Jews. Nothing is ever a coincidence.",
+              "purpose": "Aleph motif and recurring Unsong refrain",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch011.txt:L22-L30",
+      "story_job": "Introduce 'singers' via Peter Singer's drowning-child thought experiment, Effective Altruism, and its Scriptural parallels.",
+      "required_information": [
+        "info-702"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Drowning child in the park pond",
+          "visual_brief": "Muted 1970s European watercolor: a well-dressed man in an expensive wool coat pauses beside a shallow park pond, glances down at a child splashing for help, and walks on untouched.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The overt meaning of “singer” is “someone who sings.”",
+              "purpose": "Overt meaning",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The kabbalistic meaning is “someone who tries to be good.”",
+              "purpose": "Kabbalistic meaning",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "This reading we derive from Peter Singer, an Australian philosopher. He imagined a man in a very nice coat who sees a child drowning in a pond. He could easily save the child. But it would ruin his coat, which cost $100. So he walks on.",
+              "purpose": "Tell Singer's parable in full",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "Is this morally wrong?",
+              "purpose": "Put the question to the reader",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Luxury vs. global suffering",
+          "visual_brief": "Split painterly montage: a $100 coat on a shop mannequin opposite children in famine, malaria wards, and war zones.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Of course it is. If you can save a child’s life for $100, you must.",
+              "purpose": "State the moral principle",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "But $100 would also feed a starving child, or buy medicine for one dying of malaria. Spend it on luxuries instead, and you’re making the same decision as the man at the pond.",
+              "purpose": "Extend the principle to every luxury",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Critics vs. Matthew 19:21",
+          "visual_brief": "Red-faced pundits and clergymen waving papers in outrage beside an illuminated page of Scripture.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "This was not a popular message. His opponents said the moral truths of religion ought to be enough for anybody.",
+              "purpose": "The critics' objection",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "They might have read their Bibles a little closer.",
+              "purpose": "Irony of critics",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "Matthew 19:21 — “If you want to be perfect, go, sell everything you have and give the money to the poor, then follow me.”",
+              "purpose": "Scripture plaque (B1)",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Effective altruism and Deuteronomy 6:5",
+          "visual_brief": "Volunteers packing food and medical crates in warm golden light beside a second illuminated verse.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Singer’s movement was called “effective altruism.” Its rallying cry: spend every ounce of your energy on whatever most relieves human suffering.",
+              "purpose": "Explain effective altruism",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "“Impossible,” said his opponents. “Fanaticism.” Really? Again, they could have just read their Bibles.",
+              "purpose": "The critics again",
+              "fidelity": "trimmed"
+            },
+            {
+              "text": "Deuteronomy 6:5 — “And you must love the Lord your God with all your heart, and with all your soul, and with all your strength.”",
+              "purpose": "Scripture plaque (B1)",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch011.txt:L31-L39",
+      "story_job": "Complete Interlude ג: 'Hell must be destroyed', secret Names, Salt Lake City car bomb, Comet King rumors, and the synthesis of cantors and singers.",
+      "required_information": [
+        "info-703"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Post-crack mission: destroy Hell",
+          "visual_brief": "A generic 1970s philosopher figure (glasses, tweed jacket, no real-person likeness) stands outdoors under the newly cracked indigo sky veined with fine golden spiderweb cracks, jaw set.",
+          "dialogue": [
+            {
+              "speaker": "singer",
+              "text": "Hell must be destroyed.",
+              "purpose": "Cato-echoing thesis",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "After the sky cracked, charity wasn’t enough. Only one cause remained.",
+              "purpose": "Bridge to Unsong universe",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Teaching secret Names underground",
+          "visual_brief": "Candlelit basement meeting: the generic philosopher leans over a table teaching secret glowing Hebrew Names to hushed disciples while a dark bounty shadow looms on the wall.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He taught secret Names despite Thamiel’s bounty.",
+              "purpose": "Establish stakes and defiance",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Salt Lake City car bomb and Comet King rumors",
+          "visual_brief": "A 1970s sedan burns in a car-bomb fireball on a desert highway at night (no body shown), close to us. Beyond it, near enough to read clearly, are the lit skyline of Salt Lake City and the snowy Wasatch mountains. The night sky at the upper left is dark and open.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A car bomb killed him on the way to a talk in Salt Lake City—they showed his body on TV. Still, rumors place him at the Comet King’s siege of Hell.",
+              "purpose": "Martyrdom and legend",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Symbolic closing: aleph and candle flame",
+          "visual_brief": "Quiet symbolic closing: a glowing golden aleph (א) on the left, a single candle flame on the right, over deep indigo twilight.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“They enslave their children’s children who make compromise with sin.”",
+              "purpose": "Lowell quote",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "“We just want to be less than saintly sometimes.” — “What do you think compromise with sin *is*?”",
+              "purpose": "Moral sting",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "A cantor works with infinity. A singer tries to be good.",
+              "purpose": "Interlude closing refrain",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch012.txt:L1-L15",
+      "story_job": "Open Chapter 6 in pre-dawn San Jose as Aaron runs Llull on Sarah and refreshes his online klipah paper despite fear of UNSONG.",
+      "required_information": [
+        "info-704"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Chapter header, epigraph, and pre-dawn Ithaca exterior",
+          "visual_brief": "Pre-dawn San Jose / Ithaca house exterior under a starry cracked sky; pale blue laptop light glows in one upstairs window.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "CHAPTER 6: TILL WE HAVE BUILT JERUSALEM — “God, grant me the serenity to accept that I will never have the serenity to accept the things I cannot change.” — Steven Kaas",
+              "purpose": "Chapter title and epigraph",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Early morning, May 11, 2017 — San Jose",
+              "purpose": "Time and place anchor",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron watching Sarah search Names",
+          "visual_brief": "Close-up of Aaron (glasses on) cross-legged on the dark bedroom floor, face lit blue by Sarah's screen as Hebrew letters stream past.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Sarah rattled through Names faster than thought. Sleep was out of the question.",
+              "purpose": "Establish Llull running",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "UNSONG vanishing webmasters",
+          "visual_brief": "Cool flashback vignette: men in black UNSONG uniforms knocking at a terrified webmaster's door while a webpage dissolves into static.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Posting Names online made people vanish when UNSONG knocked.",
+              "purpose": "Establish UNSONG censorship risk",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Refreshing the klipah paper while waiting for Llull's gong",
+          "visual_brief": "Flashback of Aaron compulsively clicking Refresh on his laptop as the view counter climbs (1 → 50 → 100) beside a comment.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "My klipah paper was just math—you can’t ban triangles. Now I waited for Llull’s gong.",
+              "purpose": "Setup for the gong",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch012.txt:L16-L23",
+      "story_job": "Build playful late-night tension in Ana's dark bedroom and land the right-hand page-turn hook with the first melodic GONG!",
+      "required_information": [
+        "info-705"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Dark bedroom establishing shot and banter",
+          "visual_brief": "Lights off; blue laptop glow illuminates Aaron on the floor beside Sarah while Ana lies buried under the quilt in bed.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Go to sleep.",
+              "purpose": "Ana wants sleep",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "This is historic! When they ask how our rise to total supremacy began, do you want to say we went to sleep?",
+              "purpose": "Aaron's grandiosity",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana's deadpan comeback",
+          "visual_brief": "Ana peeks one pale blue eye over the blanket, completely deadpan.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "If we have total supremacy, we can just kill whoever asks. Go to sleep.",
+              "purpose": "Deadpan humor",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Mind-reading paranoia gag",
+          "visual_brief": "Aaron looks up from the laptop, suddenly uneasy, eyes darting toward Ana's silhouette in bed; Ana groans into her pillow.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "I intend to be a benevolent ruler.",
+              "purpose": "Setup",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "No. Come on, Aaron—it takes a special kind of person to be paranoid when we can read each other’s minds. Go the euphemism to sleep.",
+              "purpose": "Payoff + 'euphemism' voice",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [
+            {
+              "text": "A weird thought crossed my mind. Was Ana going to assassinate me in my sleep?",
+              "purpose": "Aaron's intrusive thought",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Right-hand page-turn hook: first GONG!",
+          "visual_brief": "Warm golden musical ring ripples outward from Sarah's speakers on the floor; both Aaron's and Ana's heads snap toward the screen in electric shock!",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "GONG!",
+              "purpose": "Llull hits a Name"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch012.txt:L24-L33",
+      "story_job": "Deliver the first computer-discovered Name (the Moon-Finding Name), explain UNSONG Sentinels without spoiling the trace, and hit the second GONG!",
+      "required_information": [
+        "info-706"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana vaults beside Aaron; 14 Hebrew letters",
+          "visual_brief": "Ana vaults out of bed and drops onto the floor right beside Aaron as he pauses Llull and stares at fourteen glowing Hebrew letters on Sarah's screen.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Fourteen Hebrew letters.",
+              "purpose": "Crisp beat",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "UNSONG Sentinel tattoo explanation",
+          "visual_brief": "Moody vignette of a stern UNSONG Sentinel in dark uniform with faint inked Hebrew tattoos above his ears and across his forehead, head cocked listening.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "UNSONG Sentinels tattoo captive Names on their foreheads and hear them spoken miles away. If ours was truly new, we were safe. I didn’t recognize it.",
+              "purpose": "Explain Sentinel risk cleanly",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Speaking the Moon-Finding Name",
+          "visual_brief": "Back in the dark bedroom: Aaron speaks the syllables aloud and a brilliant silvery-white sphere of light blooms two feet in front of his face and shoots a crisp beam upward and slightly west; Ana gasps, lit in silver.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Wait. I know what this does. KUHU-SHEN-TAR-TAVAL-ANASASI-VA.",
+              "purpose": "Speak the Name",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Whoa. What’s that?",
+              "purpose": "Ana reacts",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "It shows the location of the moon.",
+              "purpose": "Reveal effect",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "You mean, in the sky?",
+              "purpose": "Clarify",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Helpful if you’re a sailor on a cloudy night. Or trapped in an underwater cave.",
+              "purpose": "Aaron's dry humor",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Breathless realization + second GONG!",
+          "visual_brief": "The silver beam fades; Aaron and Ana stare wide-eyed at each other on the floor in breathless realization as a second golden ring ripples from Sarah.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then we stopped. *It had worked.* A computer that could find the moon would soon boil oceans or split mountains.",
+              "purpose": "Scale of breakthrough",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "GONG!",
+              "purpose": "Second Name discovered"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch012.txt:L33-L45",
+      "story_job": "Deliver the glasses-off-forever continuity milestone, Ana's Marx diagnosis of Aaron, and Aaron's declaration that his dream is to become the new Comet King.",
+      "required_information": [
+        "info-707"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Scramble for the second Name",
+          "visual_brief": "Aaron and Ana nearly bonk heads on the floor scrambling for the mouse as fresh Hebrew letters glow on screen.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "HANAPHOR-KOTA-SALUSI-NAI-AVORA-STE-KORUSA.",
+              "purpose": "Speak the Vision Name",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Milestone beat: Aaron takes off his glasses forever",
+          "visual_brief": "Close-up on Aaron lifting his glasses off and setting them down on the floor beside the laptop, eyes widening in quiet wonder as the room snaps into razor-sharp focus.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Perfect 20-20 vision. What would a Name that erased eyeglasses sell for? Millions? Billions? A house in Malibu and two tickets on Celestial Virgin…",
+              "purpose": "20-20 vision + brief wealth daydream",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana diagnoses Aaron's intellectual revolutions",
+          "visual_brief": "Still sitting on the floor beside the bed, Ana lets out a sharp, knowing laugh, pointing squarely at glasses-free Aaron.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Ha. You’d no more do that than Erica would.",
+              "purpose": "Calls his bluff",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "I’m not Erica. I don’t have a revolutionary bone in my body.",
+              "purpose": "Aaron denies it",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Oh no.",
+              "purpose": "Core character insight",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Your revolutions are intellectual revolutions.",
+              "purpose": "Core character insight",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "That’s what makes you so dangerous.",
+              "purpose": "Core character insight",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Marx never handed out leaflets either.",
+              "purpose": "Core character insight",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "You solve everything in your head—harmless unless you get enough power to enact your dreams for free.",
+              "purpose": "Core character insight",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron names his dream: the new Comet King",
+          "visual_brief": "Quiet, charged two-shot on the floor in the blue laptop glow. Glasses-free Aaron looks straight back at Ana, surprising even himself.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "You don’t even know what my dreams are.",
+              "purpose": "Pushback",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "*You* don’t even know what your dreams are.",
+              "purpose": "Ana probes",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "My dream is to become the new Comet King.",
+              "purpose": "Key character declaration",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch012.txt:L46-L65",
+      "story_job": "Reveal Aaron's Teller lineage: Edward Teller, absent father Adrian, ambitious waitress mother, and childhood shift from physics to kabbalah.",
+      "required_information": [
+        "info-708"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana's deadpan pushback and 'destroy worlds' reveal",
+          "visual_brief": "Ana gives glasses-free Aaron the patient, deadpan look of a kindergarten teacher correcting a kid who wants to be a tyrannosaurus.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "You can’t become the new Comet King.",
+              "purpose": "Challenge",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Why not? He was a kabbalist. He started with nothing. I start with nothing.",
+              "purpose": "Aaron's defense",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "He was born of the heavens, you were born of ordinary mortal parents.",
+              "purpose": "Ana's counter",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Ordinary mortal parents? Ha! My family can *destroy worlds.*",
+              "purpose": "Launch Teller backstory",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Edward Teller and Livermore origin",
+          "visual_brief": "Amber memory: mushroom-cloud silhouette behind stern great-uncle Edward Teller; below, young physicist Adrian Teller at Livermore Laboratories brushing past a weary cafeteria waitress holding a baby.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "My great-uncle Edward Teller invented the hydrogen bomb. My father Adrian did nuclear work at Livermore; my mother waitressed in the cafeteria. She got knocked up, and he found urgent business on the other coast.",
+              "purpose": "Family lineage",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Kindergarten prodigy and mother's ambition",
+          "visual_brief": "Amber memory: five-year-old Aaron beaming with a gold-starred placement test while his tired waitress mother smiles down with a faint, hungry glimmer of ambition in her eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I skipped two grades in kindergarten. Only later did I notice other mothers didn’t have that glimmer of greed—resisting the urge to say “Everything according to plan.”",
+              "purpose": "Mother's pressure",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Physics to kabbalah switch",
+          "visual_brief": "Amber memory: boy Aaron surrounded by library optics tomes giving way to gaudy faux-Hebrew kabbalah books, grinning as a harmless toy-Name spark floats above his fingers.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When theonomics replaced physics, she switched my books to kabbalah. By happy coincidence, I loved it.",
+              "purpose": "How Aaron found kabbalah",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch012.txt:L66-L82",
+      "story_job": "Deliver the age-13 Berkeley Burger King meeting with Adrian, the BART ride reading Teller's biography, and Edward Teller's accidental kabbalah alphabet poem.",
+      "required_information": [
+        "info-709"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Berkeley Burger King lunch with Adrian",
+          "visual_brief": "Fluorescent-lit Berkeley Burger King booth: 13-year-old Aaron (wearing childhood glasses) sits awkwardly across from neatly dressed Adrian Teller over paper-wrapped burgers; Adrian slides a thick Edward Teller biography across the table.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "At thirteen I met my father once, at a Berkeley Burger King. He handed me Teller’s biography.",
+              "purpose": "Sole meeting with father",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "BART ride home and 'essential contributions'",
+          "visual_brief": "13-year-old Aaron (wearing childhood glasses) riding the rattling BART train home at dusk, reading an open page of the biography.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "On BART I read Teller asked if “father” fit the H-bomb: “Well, I made some essential contributions.” So much for Adrian.",
+              "purpose": "Darkly funny parallel",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Illuminated Art Deco collage of Teller's alphabet poem",
+          "visual_brief": "Striking painterly collage of Edward Teller's alphabet poem over subtle atomic rings and dark starry geometry, with a luminous gold Art Deco B illuminating the parchment scroll.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "His accidental kabbalah poem gripped me most.",
+              "purpose": "Introduce poem",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "B stands for bombs; now the bombs are much bigger. / So, brother, do not be too fast on the trigger.",
+              "purpose": "Teller's couplet",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "His brother was my grandfather. Nothing is ever a coincidence.",
+              "purpose": "Lineage refrain",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch012.txt:L83-L96",
+      "story_job": "Return to Ana's bedroom floor (Aaron glasses-free): 'S is for secret', Ana's warning about doomsday devices, declaring war on Hell, and Ana's firm 'I'm not your wife' boundary.",
+      "required_information": [
+        "info-710"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "'S is for secret' return to present",
+          "visual_brief": "Back on Ana's bedroom floor: glasses-free Aaron broods in the blue laptop glow; Ana sits beside him leaning in gently.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "What are you thinking, Aaron?",
+              "purpose": "Re-enter present",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "S is for secret. You’ll keep it forever. Provided there’s nobody else who is clever.",
+              "purpose": "Teller poem callback",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "That’s such an Aaron thing to say.",
+              "purpose": "Warm beat",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana's doomsday warning",
+          "visual_brief": "Glasses-free Aaron smiles faintly; Ana's expression turns suddenly guarded.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "It’s from my great-uncle. Maybe everyone who told me to grow up like him got their wish.",
+              "purpose": "Self-awareness",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Aaron. I like you, but you’re not the kind of person I want to see inventing doomsday devices.",
+              "purpose": "Ana's alarm",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "What did she think we were doing?",
+              "purpose": "Aaron's dry aside",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "War against Hell",
+          "visual_brief": "Ana wraps her arms around her knees on the floor, studying glasses-free Aaron intently.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "So. If you’re going to be the new Comet King, are you going to declare war against Hell, kill Thamiel, and save humanity?",
+              "purpose": "Test Aaron's ambition",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Yeah.",
+              "purpose": "Blunt commitment",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "Oh.",
+              "purpose": "Quiet recalibration",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana's crystal-clear boundary: 'I'm not your wife'",
+          "visual_brief": "Glasses-free Aaron opens his mouth awkwardly; Ana cuts him off with brisk, crystal-clear firmness, leaving him flustered.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "What about you? You know, the Comet King’s wife was—",
+              "purpose": "Awkward slip",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "I’m not your wife. The marriage ritual was a test. I’m glad we did it, it’s interesting, but I’m not your girlfriend and I’m not your wife.",
+              "purpose": "Respectful clear boundary",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Gah, I didn’t mean—",
+              "purpose": "Flustered backpedal",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "But to answer your question… I don’t know.",
+              "purpose": "Pivot to Ana's own motive",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch012.txt:L97-L106",
+      "story_job": "Deliver Ana's 'monstrous or arrogant' thesis and chilling experimental theodicy, balanced by Aaron's 'Jonah whale / Noah ark' puns.",
+      "required_information": [
+        "info-711"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Monstrous or arrogant?",
+          "visual_brief": "Quiet, intense portrait of Ana sitting cross-legged on the floor beside the bed in deep blue-and-amber shadow.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Theodicy is really hard. Everyone feels immense pressure to fix the world—but whenever someone tries, something goes horribly wrong. That’s hubris. Yet refusing to try while people starve and die—that’s monstrous. So which are we? Monstrous or arrogant?",
+              "purpose": "Central ethical dilemma",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Me? Arrogant. All the way.",
+              "purpose": "Aaron's candid answer",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Joan of Arc / Jonah whale pun",
+          "visual_brief": "Ana gestures wryly; glasses-free Aaron immediately jumps in with a smug grin.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "It’s tempting to run out there and play Joan of Arc—",
+              "purpose": "Setup",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Jonah whale. *Noah* ark.",
+              "purpose": "Pun ambush",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana's chilling experimental theodicy",
+          "visual_brief": "Ana ignores him and continues with chilling, quiet sincerity; glasses-free Aaron blinks in genuine awe-slash-terror.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "What do I want? Experimental theodicy. Gradually remove evil from the universe. If something goes wrong, that’s what God was worried about.",
+              "purpose": "Ana's true ambition",
+              "fidelity": "trimmed"
+            },
+            {
+              "speaker": "char-002",
+              "text": "I think we’ll reach some point and God will intervene. I want to see how far we can push before our plans start failing and any further efforts are to no avail—",
+              "purpose": "Chilling follow-through + pun setup",
+              "fidelity": "trimmed"
+            }
+          ],
+          "captions": [
+            {
+              "text": "That was terrifying even by my standards.",
+              "purpose": "Aaron's reaction",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Swat and dodge release",
+          "visual_brief": "Glasses-free Aaron grins unabashedly; Ana swats him from the floor as he ducks laughing.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Noah *ark*. *Jonah* whale. I thought we *just* went over this.",
+              "purpose": "Callback punchline",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch012.txt:L107-L119",
+      "story_job": "Close Chapter 7 as Aaron heads to Bill Dodd's house for a faster Apple, invoking the Comet King's silhouette without spoiling his fate, and strides glasses-free into the cold cracked night.",
+      "required_information": [
+        "info-712"
+      ],
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Going to Bill Dodd's house",
+          "visual_brief": "Glasses-free Aaron stands up decisively from the floor, pulling on his jacket by the bedroom door while Ana looks up at him from the floor.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "What’s the chance either of us gets back to sleep tonight?",
+              "purpose": "Check-in",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "I don’t know about you, but I’m going to Bill Dodd’s house.",
+              "purpose": "Next plot beat",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "What?",
+              "purpose": "Surprise",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Llull only ran on Apples, and Bill had been boasting about his blindingly fast new Apple for weeks.",
+              "purpose": "Explain why Bill's house",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana back in bed; 'not the euphemism Comet King'",
+          "visual_brief": "Ana finally climbs back into bed under the quilt, shaking her head with exasperated affection.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "I will hold down the fort. You’re going to need the Wakening Name or a lot of coffee tomorrow.",
+              "purpose": "Warm parting",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Would the Comet King delay saving the world because he’d be tired?",
+              "purpose": "Aaron's bravado",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-002",
+              "text": "God, Aaron, you’re not the euphemism Comet King. You are being *way* too gung ho about all of this.",
+              "purpose": "Grounding banter",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Mythic Comet King silhouette motif (fate hidden)",
+          "visual_brief": "Solemn, mythic hand-painted watercolor motif behind glasses-free Aaron's profile: a lone dark silhouette standing before a vast indigo-and-gold starry firmament with gilded Art Deco geometry (silhouette only, keeping his fate hidden).",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When asked why he took the weight of the whole world on his shoulders, the Comet King said: “Somebody has to and no one else will.”",
+              "purpose": "Comet King ethos",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Only one person had ever seen humanity’s future stretch out malleable before him. What happened to him was better left unsaid. Now there was another chance.",
+              "purpose": "Chapter closing weight without spoiling fate",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Full-bleed exit into the cold cracked night",
+          "visual_brief": "Wide cinematic pre-dawn shot of San Jose's quiet street under the vast deep-indigo sky veined with fine glowing golden firmament cracks. Aaron—without his glasses, hands in pockets, resolute—strides out alone into the cold night air.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "I’ll see you in a couple of hours.",
+              "purpose": "Final line",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

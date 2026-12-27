@@ -1,6 +1,6 @@
 # Chapter 7 Script — Interlude ג + Chapter 6: Till We Have Built Jerusalem
 
-*Revised v3 — verified <=80 caption/verse/title words per page, fresh comic narration, show-don't-tell, floor staging locked through 12.1, bold-italic stress markers, generic figure for Singer.*
+*Revised v3 — <=80 caption/verse/title words per page, except page 2, which keeps more of the novel's text because the argument needs it, fresh comic narration, show-don't-tell, floor staging locked through 12.1, bold-italic stress markers, 1970s–80s likeness for Singer, at the user's request as reported by Gemini.*
 
 ---
 
@@ -18,15 +18,21 @@
 
 ## Page 2 (Left) — Interlude ג: Peter Singer & The Drowning Child
 - **Panel 1 (top wide)**: Muted 1970s European watercolor: a well-dressed man in an expensive wool coat pauses beside a shallow park pond, glances down at a child splashing for help, and walks on untouched.
-  - Caption: `A singer tries to be good. Peter Singer asked: would you walk past a drowning child to save a $100 coat?`
+  - Caption: `The overt meaning of “singer” is “someone who sings.”`
+  - Caption: `The kabbalistic meaning is “someone who tries to be good.”`
+  - Caption: `This reading we derive from Peter Singer, an Australian philosopher. He imagined a man in a very nice coat who sees a child drowning in a pond. He could easily save the child. But it would ruin his coat, which cost $100. So he walks on.`
+  - Caption: `Is this morally wrong?`
 - **Panel 2 (middle-left)**: Split painterly montage: a $100 coat on a shop mannequin opposite children in famine, malaria wards, and war zones.
-  - Caption: `Every $100 luxury walks past another pond.`
+  - Caption: `Of course it is. If you can save a child’s life for $100, you must.`
+  - Caption: `But $100 would also feed a starving child, or buy medicine for one dying of malaria. Spend it on luxuries instead, and you’re making the same decision as the man at the pond.`
 - **Panel 3 (middle-right)**: Red-faced pundits and clergymen waving papers in outrage beside an illuminated page of Scripture.
-  - Caption: `Critics cried fanaticism. They forgot their Bibles.`
-  - Scripture plaque (B1): `Matthew 19:21 — “Sell everything you have and give to the poor, then follow me.”`
+  - Caption: `This was not a popular message. His opponents said the moral truths of religion ought to be enough for anybody.`
+  - Caption: `They might have read their Bibles a little closer.`
+  - Scripture plaque (B1): `Matthew 19:21 — “If you want to be perfect, go, sell everything you have and give the money to the poor, then follow me.”`
 - **Panel 4 (bottom wide)**: Volunteers packing food and medical crates in warm golden light beside a second illuminated verse.
-  - Caption: `Effective altruism: every ounce of strength.`
-  - Scripture plaque (B1): `Deuteronomy 6:5 — “Love the Lord your God with all your heart, soul, and strength.”`
+  - Caption: `Singer’s movement was called “effective altruism.” Its rallying cry: spend every ounce of your energy on whatever most relieves human suffering.`
+  - Caption: `“Impossible,” said his opponents. “Fanaticism.” Really? Again, they could have just read their Bibles.`
+  - Scripture plaque (B1): `Deuteronomy 6:5 — “And you must love the Lord your God with all your heart, and with all your soul, and with all your strength.”`
 
 ---
 
@@ -36,7 +42,7 @@
   - Singer (bold speech balloon): `Hell must be destroyed.`
 - **Panel 2 (middle-left)**: Candlelit basement meeting: the generic philosopher leans over a table teaching secret glowing Hebrew Names to hushed disciples while a dark bounty shadow looms on the wall.
   - Caption: `He taught secret Names despite Thamiel’s bounty.`
-- **Panel 3 (middle-right)**: Dark night road outside Salt Lake City lit by a distant orange flash and rising smoke (no body shown); above the smoke, mythic rumor vignettes—a glowing reliquary and a hooded silhouette marching beneath the Comet King's banner.
+- **Panel 3 (middle-right)**: A 1970s sedan burns in a car-bomb fireball on a desert highway at night (no body shown), close to us. Beyond it, near enough to read clearly, are the lit skyline of Salt Lake City and the snowy Wasatch mountains. The night sky at the upper left is dark and open.
   - Caption: `A car bomb killed him on the way to a talk in Salt Lake City—they showed his body on TV. Still, rumors place him at the Comet King’s siege of Hell.`
 - **Panel 4 (bottom wide)**: Quiet symbolic closing: a glowing golden aleph (`א`) on the left, a single candle flame on the right, over deep indigo twilight.
   - Caption: `“They enslave their children’s children who make compromise with sin.”`
@@ -98,7 +104,11 @@
 - **Panel 3 (middle wide)**: Still sitting on the floor beside the bed, Ana lets out a sharp, knowing laugh, pointing squarely at glasses-free Aaron.
   - Ana: `Ha. You’d no more do that than Erica would.`
   - Aaron: `I’m not Erica. I don’t have a revolutionary bone in my body.`
-  - Ana: `Oh no. Your revolutions are intellectual revolutions. That’s what makes you so dangerous. Marx never handed out leaflets either. You solve everything in your head—harmless unless you get enough power to enact your dreams for free.`
+  - Ana: `Oh no.`
+  - Ana: `Your revolutions are intellectual revolutions.`
+  - Ana: `That’s what makes you so dangerous.`
+  - Ana: `Marx never handed out leaflets either.`
+  - Ana: `You solve everything in your head—harmless unless you get enough power to enact your dreams for free.`
 - **Panel 4 (bottom wide)**: Quiet, charged two-shot on the floor in the blue laptop glow. Aaron looks straight back at Ana, surprising even himself.
   - Aaron: `You don’t even know what my dreams are.`
   - Ana: `*You* don’t even know what your dreams are.`
