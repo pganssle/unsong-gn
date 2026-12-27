@@ -1,6 +1,6 @@
 # Chapter 7 Script — Interlude ג + Chapter 6: Till We Have Built Jerusalem
 
-*Revised v3 — <=80 caption/verse/title words per page, except page 2, which keeps more of the novel's text because the argument needs it, fresh comic narration, show-don't-tell, floor staging locked through 12.1, bold-italic stress markers, 1970s–80s likeness for Singer, at the user's request as reported by Gemini.*
+*Revised v3 — <=80 caption/verse/title words per page, except page 2, which keeps more of the novel's text because the argument needs it, fresh comic narration, show-don't-tell, floor staging locked through 12.1, bold-italic stress markers, 1970s–80s likeness for Singer.*
 
 ---
 
