@@ -1,0 +1,1077 @@
+{
+  "chapter": "ch011",
+  "title": "Chapter 10: Bring The Swift Arrows Of Light",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch011/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Aaron gets away with borrowing library books, then sees the vans.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-030",
+          "setting_time": "May 11, 2017, late morning",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "fake_innocence",
+              "position": "center"
+            }
+          ],
+          "visual_description": "In a bright modern library, Aaron, chest up, hood up, tries to look innocent, holding a small blank card against a self-service scanner. A bored student librarian behind him doesn't even look up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“Notice also that the sharing is what enables us to increase the trespass of thy brethren.” —kingjamesprogramming.tumblr.com",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L3-L10",
+          "critical_info_ids": [
+            "info-1101"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-030",
+          "setting_time": "May 11, 2017, late morning",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "pleased_with_himself",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Outside in the sun, Aaron, chest up, marches along with three enormous blank-covered books under one arm, very pleased with himself.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I checked out three big books without even so much as a “You don’t look like an Ana Thurmond.”",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L3-L10",
+          "critical_info_ids": [
+            "info-1101"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "smile_dying",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, comes round the corner of a leafy street and stops dead. The smile is still on his mouth, but it has gone from his eyes. One of the books is sliding out from under his arm.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "On the other hand, there were UNSONG goons in front of my house.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L3-L10",
+          "critical_info_ids": [
+            "info-1101"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "wide_eyed_hiding",
+              "position": "left"
+            },
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "forming_up",
+              "position": "right"
+            }
+          ],
+          "visual_description": "What he sees, from behind him. Aaron, large in the left foreground, has dropped into a crouch behind a parked car, only his eyes above the hood. Across the sunny street at the right stands Ithaca, with three big black vans in front of it and a dozen officers in black forming up on the path to the porch. Fine pale cracks web the blue sky.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L3-L10",
+          "critical_info_ids": [
+            "info-1101"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Aaron works out how they found him, and it's his own fault.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "mind_racing",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tight on Aaron behind the car, sweating, gnawing a knuckle, eyes darting.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Bill? No. He wasn’t a Judas.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L11-L18",
+          "critical_info_ids": [
+            "info-1102"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "cold_realization",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tight on Aaron. His eyes have stopped moving. It's as if someone had poured cold water down his back.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then I thought of the drop-dead simple, blindingly obvious answer.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L11-L18",
+          "critical_info_ids": [
+            "info-1102"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-031",
+          "setting_time": "Before May 2017",
+          "characters": [],
+          "visual_description": "A gray government hall. Row upon row of tired people in headsets recite in unison, receding into the distance. The nearest, a gray-faced woman, chest up and large, suddenly glows with soft white light from within, astonished. A supervisor in black leans in behind her with a stopwatch.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Llull always checked Names in the same order. So UNSONG had handed that order to a sweatshop, and gotten the first Name out of it.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L11-L18",
+          "critical_info_ids": [
+            "info-1102"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "Before May 2017",
+          "characters": [
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "stone_faced",
+              "position": "center"
+            }
+          ],
+          "visual_description": "In a white tiled room, a stone-faced young agent in black, chest up in profile, has a small dark mark tattooed on the shaved skin above one ear by a gloved hand. The agent's eyes look straight at us.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then they’d tattooed that stupid Moon-Finding Name on the ears of their Sentinels. Just in case.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L11-L18",
+          "critical_info_ids": [
+            "info-1102"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "mortified",
+              "position": "center"
+            },
+            {
+              "id": "extra-teller",
+              "outfit": "as_card",
+              "expression": "ghostly_reproach",
+              "position": "background"
+            }
+          ],
+          "visual_description": "Aaron, center, chest up, slides down the side of the car with both hands dragging at his face. Behind him, faint and enormous, like a painting on smoke, his great-uncle Edward Teller looks down with raised eyebrows.",
+          "dialogue": [
+            {
+              "speaker": "extra-teller",
+              "type": "speech",
+              "text": "S stands for secret. You’ll keep it forever, provided there’s nobody else who is clever.",
+              "anchor": "right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "They were smart. I had really, really blown it.",
+              "anchor": "left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L11-L18",
+          "critical_info_ids": [
+            "info-1102"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Ana is in that house. Aaron stops thinking.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "stung",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Aaron, at the left, chest up, jerks upright behind the car as if he'd been stung. Over his shoulder at the right, small and sharp, is one upstairs window of the house with its yellow curtain closed.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana. Ana was in that house.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L19-L29",
+          "critical_info_ids": [
+            "info-1103"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "sending_desperately",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron's face, very close, eyes squeezed shut, fingertips to his temple, sending with all his strength. A few threads of golden light leave his forehead and fade into nothing.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[Ana!]",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L19-L29",
+          "critical_info_ids": [
+            "info-1103"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [],
+          "visual_description": "The same closed curtain, close. Nothing moves.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "No answer.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L19-L29",
+          "critical_info_ids": [
+            "info-1103"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "appalling_calm",
+              "position": "center"
+            },
+            {
+              "id": "extra-teller",
+              "outfit": "as_card",
+              "expression": "proud_nod",
+              "position": "background"
+            }
+          ],
+          "visual_description": "Aaron, center, large, waist up, has stood up in full view behind the car, hood fallen back, one hand stretched toward the house at the right. White wind begins to whirl around his arm and lift his hair. His face is quite calm, and it's the calm of someone about to do something appalling. The ghost of his great-uncle stands at his shoulder, nodding.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.”",
+              "anchor": "top"
+            },
+            {
+              "text": "I blew up the front wall of my house.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L19-L29",
+          "critical_info_ids": [
+            "info-1103"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "The wall goes.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "diving",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The whole front of Ithaca comes down in a roaring avalanche of boards, plaster and roof tiles. In the foreground, large, agents in black dive in every direction toward us, hats flying, mouths open. Behind them the house stands open like a doll's house: the common room at the left, the dining room and staircase at the right, a glimpse of the kitchen deeper in, and bedrooms above with their beds and lamps.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "KRAAAAKOOOOM!",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch016.txt:L30-L32",
+          "critical_info_ids": [
+            "info-1103"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "horrified_thrilled",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Aaron, at the left, chest up, back down behind the car, covered in white dust, peers over the hood. He's horrified, and also a little bit thrilled.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana was a sound sleeper. Once she’d told me she wouldn’t wake up even if the house fell down around her. I guess we would find out.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L30-L32",
+          "critical_info_ids": [
+            "info-1103"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "furious_scanning",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Two agents, chest up, dusty and furious, back to back with pistols drawn, scan the street. One is looking almost straight at us.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "UNSONG’s attention was also gotten.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L30-L32",
+          "critical_info_ids": [
+            "info-1103"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "What a magical duel ought to look like, and what it's really like.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-031",
+          "setting_time": "May 11, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "magnificent",
+              "position": "right"
+            }
+          ],
+          "visual_description": "How Aaron imagines it. In billowing midnight robes, magnificent, right of center, with improbable cheekbones, he hurls a comet of blue fire from one hand and shatters a rival wizard's shield of light. Rubble, thunderclouds, a swooning crowd.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "One reason that people become singers is the lure of fighting a magical duel.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L33-L37",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "May 11, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "mouth_open",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The truth. Aaron, chest up, dusty, in his hoodie, opens his mouth to begin.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In reality, saying even a very short Name takes three seconds or so.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L33-L37",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "May 11, 2017",
+          "characters": [
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "trigger_finger",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Extreme close-up of an agent's gloved finger on a trigger. The muzzle of the pistol points straight at us.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Pressing a trigger takes a tenth that.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L33-L37",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "helpless_grin",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Blackness pours like ink from Aaron's open mouth and hands and swallows the sunny street. Aaron, center, chest up, is the last thing still lit. He grins, and he can't help it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Fighting a magical duel was incredibly dumb, but no one had ever claimed it wasn’t awesome.",
+              "anchor": "left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L33-L37",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "Aaron uses up his one bullet's worth of protection.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "whispering_fast",
+              "position": "center"
+            }
+          ],
+          "visual_description": "In the dark, Aaron, chest up, running to the right, whispers fast. A thin skin of silver light runs over his face and hoodie like water.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I spoke the Bulletproof Name, which would protect me from exactly one bullet.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L38-L43",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "already_facing_right_way",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Three hard flashlight beams click on out of the blackness, held by three agents, chest up, who are already facing the right way.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CLICK. CLICK. CLICK.",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch016.txt:L38-L43",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "enormous_ow",
+              "position": "left"
+            },
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "firing",
+              "position": "below"
+            }
+          ],
+          "visual_description": "Aaron shoots straight up the side of the house on a column of silver wind, arms and legs flailing, large, left of center. A bullet bursts into sparks against his back, and the silver skin around him shatters like glass. His face is one enormous OW. Below him, flashlight beams swing up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "It hurt.",
+              "anchor": "right, below"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "BANG!",
+              "anchor": "right"
+            }
+          ],
+          "source_span": "source/chapters/ch016.txt:L38-L43",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "headfirst",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron tumbles through the ragged opening where the front wall used to be, into the dark living room of the apartment above, headfirst over a sofa. It's directly over the bedroom.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L38-L43",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "wild_eyed_determined",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, on his hands and knees, filthy, winded and wild-eyed, presses one palm flat to the floorboards. White cracks of light race out from under it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I spoke the Avalanche Name to punch a hole in the floor.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L38-L43",
+          "critical_info_ids": [
+            "info-1104"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Good, bad, very bad.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-013",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "winded",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron lands on his back on the beige carpet, large, center, in a shower of plaster, dust and white flashes from his own Name, with his arms spread and the breath knocked out of him.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "WHUMP!",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch016.txt:L44-L53",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "melting_relief",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, at the right, chest up, has scrambled up and is looking at Ana's bed. The quilt is thrown back, and it's empty. His whole face melts with relief.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana was gone. That was good. It meant she had spoken the Vanishing Name and escaped.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L44-L53",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "beginning_to_fall",
+              "position": "background"
+            }
+          ],
+          "visual_description": "Low on the carpet: one dark gray laptop, open and running, seen from behind its blank lid. Beyond it, out of focus, Aaron's face turns toward it and begins to fall.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The computer was still there. That was bad.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L44-L53",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "shoulders_rising",
+              "position": "center"
+            },
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "professional_disbelief",
+              "position": "around"
+            }
+          ],
+          "visual_description": "From behind Aaron, who is small in the center with his shoulders rising toward his ears. Five UNSONG agents, large and close, stand in a half circle with five pistols pointed at his face. They look at him with professional disbelief.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Five UNSONG agents were pointing their guns at me. That was very bad.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L44-L53",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Aaron is caught, gagged and driven away.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-013",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "tiny_polite_smile",
+              "position": "center"
+            },
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "guns_only",
+              "position": "sides"
+            }
+          ],
+          "visual_description": "Aaron, center, chest up, slowly raises both hands with a very small, very polite smile. Gun barrels poke into the frame from both sides.",
+          "dialogue": [
+            {
+              "speaker": "char-003",
+              "type": "off_panel",
+              "text": "Put your hands up and keep your mouth shut!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "My practice of magic had been impeccable. In terms of common sense, I had utterly dropped the ball.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L54-L61",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "sideways_look",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron's eyes, very close, look sideways as a black cloth comes down from above.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L54-L61",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "blindfolded",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron's face, blindfolded, in three-quarter view, as gloved hands tie a white gag across his mouth.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L54-L61",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-013",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [],
+          "visual_description": "Extreme close-up of steel cuffs closing around his wrists.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CLICK.",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch016.txt:L54-L61",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-029",
+          "setting_time": "May 11, 2017, midday",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_no_glasses",
+              "expression": "small_and_straight",
+              "position": "left"
+            },
+            {
+              "id": "char-003",
+              "outfit": "black_uniform",
+              "expression": "looking_ahead",
+              "position": "sides"
+            }
+          ],
+          "visual_description": "Inside the black van, almost in the dark. Aaron, blindfolded and gagged, chest up, left of center, sits very small and very straight between two large agents, who look ahead. One narrow bar of daylight from the closing doors lies across the three of them.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "We drove off.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch016.txt:L54-L61",
+          "critical_info_ids": [
+            "info-1105"
+          ]
+        }
+      ]
+    }
+  ]
+}

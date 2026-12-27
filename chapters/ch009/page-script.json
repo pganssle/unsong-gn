@@ -1,0 +1,1706 @@
+{
+  "chapter": "ch009",
+  "title": "Chapter 8: Laughing To Scorn Thy Laws And Terrors",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 16,
+  "source_page_story_plan": "chapters/ch009/chapter-plan.md",
+  "script_strategy": "Clarity before word count. A ghost story that becomes a massacre, with a charming and frightening villain. The trap door is in plain sight from page 3. The long essay on placebomancy becomes two pages of living examples, told while Mark is deciding whether he'll survive.",
+  "critical_information": [
+    {
+      "id": "info-901",
+      "description": "A made-up town on a map became real, and its name matches a Name of God.",
+      "source_span": "source/chapters/ch014.txt:L6-L22"
+    },
+    {
+      "id": "info-902",
+      "description": "Five archmages meet to find Dylan Alvarez. There is a trap door under Wyoming.",
+      "source_span": "source/chapters/ch014.txt:L23-L37"
+    },
+    {
+      "id": "info-903",
+      "description": "The ritual seems to work, then the pendulum won't settle.",
+      "source_span": "source/chapters/ch014.txt:L38-L102"
+    },
+    {
+      "id": "info-904",
+      "description": "Dylan kills four archmages and spares Mark, an old friend.",
+      "source_span": "source/chapters/ch014.txt:L103-L139"
+    },
+    {
+      "id": "info-905",
+      "description": "Placebomancy: magic works by convincing Reality with a good story, and the protagonist never dies.",
+      "source_span": "source/chapters/ch014.txt:L140-L171"
+    },
+    {
+      "id": "info-906",
+      "description": "Mark refuses to join BOOJUM and is framed for the murders.",
+      "source_span": "source/chapters/ch014.txt:L172-L186"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch014.txt:L3-L8",
+      "story_job": "Two mapmakers invent a town to catch thieves.",
+      "required_information": [
+        "info-901"
+      ],
+      "reader_state": {
+        "known_before": "Nothing yet. This is a new story.",
+        "new_information": "Two mapmakers invent a town to catch thieves.",
+        "open_question": "What happens when a map lies?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Agloe was made up."
+      ],
+      "source_lines": {
+        "kept": [
+          "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens"
+        ],
+        "adapted": [
+          "Two mapmakers had just finished the definitive map of New York State. They worried that other people might steal their work.",
+          "So they combined their initials to make the word AGLOE, and added it as a fake town.",
+          "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, and named it the Agloe General Store."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Two mapmakers invent a town to catch thieves.",
+          "visual_brief": "Two mapmakers in shirtsleeves and green eyeshades lean over a huge map at night, seen from across the table, chest up, lit from below by a desk lamp. One holds a pen just above the paper. They've just had a wicked idea, and they grin at each other like schoolboys.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens",
+              "purpose": "Two mapmakers invent a town to catch thieves.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "Two mapmakers had just finished the definitive map of New York State. They worried that other people might steal their work.",
+              "purpose": "Two mapmakers invent a town to catch thieves.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Two mapmakers invent a town to catch thieves.",
+          "visual_brief": "Extreme close-up of one mapmaker's inky fingers and pen nib as he adds one tiny dot at an empty crossroads on the map. The map shows only roads, rivers and hills. His delighted eye is reflected in a magnifying glass.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So they combined their initials to make the word AGLOE, and added it as a fake town.",
+              "purpose": "Two mapmakers invent a town to catch thieves.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Two mapmakers invent a town to catch thieves.",
+          "visual_brief": "A few years later, in bright morning. A sturdy storekeeper in an apron, sleeves rolled up, stands at an empty country crossroads, large, waist up. He holds an unfolded map in one hand and a hammer in the other, looks from the map to the bare field, and beams.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, and named it the Agloe General Store.",
+              "purpose": "Two mapmakers invent a town to catch thieves.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch014.txt:L9-L22",
+      "story_job": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+      "required_information": [
+        "info-901"
+      ],
+      "reader_state": {
+        "known_before": "The town was a trap for copycats.",
+        "new_information": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+        "open_question": "What are they meeting for?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Agloe matches a Name of God."
+      ],
+      "source_lines": {
+        "kept": [
+          "The territory has power over the map, but the map also has power over the territory."
+        ],
+        "adapted": [
+          "The store was a success. Soon the town of Agloe sprang up in earnest.",
+          "Atah gibor le olam Elohim: “Thou art mighty forever, O Lord.” Take the initials, and you get AGLOE. This is not a coincidence.",
+          "March 20, 2001. Tonight the leadership of the American Board of Ritual Magic was holding a special meeting in the hills outside town."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+          "visual_brief": "Agloe on a busy summer day. The same storekeeper, older, laughs in the doorway of his shop with a baby on his arm, among farmers, children and a dog, all close together and seen from the waist up. The shop sign above is cropped out.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The store was a success. Soon the town of Agloe sprang up in earnest.",
+              "purpose": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+          "visual_brief": "An old kabbalist with a long white beard, face close to the page, traces a line with one finger. Five small points of gold light rise from the paper into the air in front of him, and his eyes are enormous.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Atah gibor le olam Elohim: “Thou art mighty forever, O Lord.” Take the initials, and you get AGLOE. This is not a coincidence.",
+              "purpose": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+          "visual_brief": "A gloved hand holds the chalk that is drawing the outline of a country on dark floorboards by candlelight. The gray hem of a robe shows at the edge.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The territory has power over the map, but the map also has power over the territory.",
+              "purpose": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+          "visual_brief": "Night. Mark McCarthy, hood up, large in the left foreground in three-quarter back view, leans on his dark twisted staff and looks up a wooded hill at an old mansion with candlelight in its tall windows. We can see half his face, and he doesn't want to go in. Fine golden cracks web the sky behind the clouds.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "March 20, 2001. Tonight the leadership of the American Board of Ritual Magic was holding a special meeting in the hills outside town.",
+              "purpose": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch014.txt:L23-L30",
+      "story_job": "Mark arrives, and doesn't like the trap door under Wyoming.",
+      "required_information": [
+        "info-902"
+      ],
+      "reader_state": {
+        "known_before": "Magicians are meeting in Agloe.",
+        "new_information": "Mark arrives, and doesn't like the trap door under Wyoming.",
+        "open_question": "Why is Mark so nervous?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The trap door is seen and explained away."
+      ],
+      "source_lines": {
+        "kept": [
+          "Mark McCarthy, Archmage of the West.",
+          "This was a grave accusation among ritual magicians.",
+          "The trap door is a rectangle. Wyoming is a rectangle. It’s fine."
+        ],
+        "adapted": [
+          "Why is there a trap door under Wyoming?",
+          "This was the largest space we could reserve on short notice. The trapdoor’s to the wine cellar. Once we’re done, we can go downstairs and get something to celebrate.",
+          "I don’t like it. It ruins the ambience.",
+          "I know Alvarez. If we leave him any holes he’s going to slip through them and something awful will happen."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Mark arrives, and doesn't like the trap door under Wyoming.",
+          "visual_brief": "The one full view of the hall, seen from the south and slightly above. Mark, large in the left foreground, chest up, has just walked in and is lowering his hood, taking it all in. Beyond him on the bare wooden floor lies an exquisite chalk outline map of the United States, state by state, with a heavy brass pendulum hanging from a knotted rope over its middle. In the floor, left of center and toward the far side, is a plain rectangular trap door. Clara and Daniel stand waiting at the right in their gray robes, among dozens of candles.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "Why is there a trap door under Wyoming?",
+              "purpose": "Mark arrives, and doesn't like the trap door under Wyoming.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Mark McCarthy, Archmage of the West.",
+              "purpose": "Mark arrives, and doesn't like the trap door under Wyoming.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Mark arrives, and doesn't like the trap door under Wyoming.",
+          "visual_brief": "Clara, chest up, hands folded over her staff, as patient as a headmistress. Behind her shoulder Daniel smiles at the thought of wine.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "This was the largest space we could reserve on short notice. The trapdoor’s to the wine cellar. Once we’re done, we can go downstairs and get something to celebrate.",
+              "purpose": "Mark arrives, and doesn't like the trap door under Wyoming.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Mark arrives, and doesn't like the trap door under Wyoming.",
+          "visual_brief": "Mark, chest up, has walked over to the trap door and looks down past his staff at its edge by his feet, with his mouth turned down.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "I don’t like it. It ruins the ambience.",
+              "purpose": "Mark arrives, and doesn't like the trap door under Wyoming.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "This was a grave accusation among ritual magicians.",
+              "purpose": "Mark arrives, and doesn't like the trap door under Wyoming.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Mark arrives, and doesn't like the trap door under Wyoming.",
+          "visual_brief": "Clara has come over to Mark beside the trap door. Clara at the right and Mark at the left, close together and face to face, both chest up and lit by the candles between them. She draws a neat rectangle in the air with one finger. He isn't comforted.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "The trap door is a rectangle. Wyoming is a rectangle. It’s fine.",
+              "purpose": "Mark arrives, and doesn't like the trap door under Wyoming.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-mark",
+              "text": "I know Alvarez. If we leave him any holes he’s going to slip through them and something awful will happen.",
+              "purpose": "Mark arrives, and doesn't like the trap door under Wyoming.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch014.txt:L31-L39",
+      "story_job": "The other two arrive, and nobody else is worried.",
+      "required_information": [
+        "info-902"
+      ],
+      "reader_state": {
+        "known_before": "Mark is afraid of someone called Alvarez.",
+        "new_information": "The other two arrive, and nobody else is worried.",
+        "open_question": "Is Mark right to be afraid?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Dylan has killed a Senator."
+      ],
+      "source_lines": {
+        "kept": [
+          "There’s a trap door under Wyoming.",
+          "Let’s get started.",
+          "The clock read 11:54."
+        ],
+        "adapted": [
+          "I see the doomsaying has already started. Getting all the way here from Olympia was a mess. And for what?",
+          "The biggest threat that the Board has ever encountered.",
+          "So a low-level magician has gone terrorist. Killed a Senator. Embarrassing. We should have put out a statement and ignored it.",
+          "Yes, we were just talking about that."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The other two arrive, and nobody else is worried.",
+          "visual_brief": "Ronald Two Hawks, large, center, strolls in with his tall reddish staff over one shoulder like a fishing rod, one eyebrow raised. Mark, at the left, turns to him, tense. Clara, at the right, nearly smiles. All chest up.",
+          "dialogue": [
+            {
+              "speaker": "extra-ronald",
+              "text": "I see the doomsaying has already started. Getting all the way here from Olympia was a mess. And for what?",
+              "purpose": "The other two arrive, and nobody else is worried.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "extra-mark",
+              "text": "The biggest threat that the Board has ever encountered.",
+              "purpose": "The other two arrive, and nobody else is worried.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The other two arrive, and nobody else is worried.",
+          "visual_brief": "Ronald, chest up, counts off on his fingers, bored.",
+          "dialogue": [
+            {
+              "speaker": "extra-ronald",
+              "text": "So a low-level magician has gone terrorist. Killed a Senator. Embarrassing. We should have put out a statement and ignored it.",
+              "purpose": "The other two arrive, and nobody else is worried.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The other two arrive, and nobody else is worried.",
+          "visual_brief": "Carolyn Pace, chest up, has just come in with her pale staff. She has stopped dead and is looking down at the floor with a small frown.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "text": "There’s a trap door under Wyoming.",
+              "purpose": "The other two arrive, and nobody else is worried.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-daniel",
+              "text": "Yes, we were just talking about that.",
+              "purpose": "The other two arrive, and nobody else is worried.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The other two arrive, and nobody else is worried.",
+          "visual_brief": "The five take their places around the chalk circle, seen from low down near the floor. Carolyn, center, large, stands so close to the hanging brass pendulum that her breath touches it. Mark is at the left, Clara at the right, Ronald small at the far left behind, and Daniel's shoulder and staff are in the near right foreground. Their faces have become solemn.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "Let’s get started.",
+              "purpose": "The other two arrive, and nobody else is worried.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The clock read 11:54.",
+              "purpose": "The other two arrive, and nobody else is worried.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch014.txt:L40-L58",
+      "story_job": "The five archmages raise the circle, and the moon answers.",
+      "required_information": [
+        "info-903"
+      ],
+      "reader_state": {
+        "known_before": "The ritual is meant to find Dylan.",
+        "new_information": "The five archmages raise the circle, and the moon answers.",
+        "open_question": "Is this real magic, or good theater?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "It could always be a coincidence."
+      ],
+      "source_lines": {
+        "kept": [
+          "Let no evil approach from the North.",
+          "Let no evil approach from the West.",
+          "Let no evil approach from the South.",
+          "Let no evil approach from the East.",
+          "Est sit esto fiat.",
+          "Around me flare the pentagrams, and in the center stands the six-rayed star!"
+        ],
+        "adapted": [
+          "Then the moon went back behind a cloud, before anyone could be certain it hadn’t been a coincidence."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The five archmages raise the circle, and the moon answers.",
+          "visual_brief": "Ronald, chest up, eyes shut, thrusts his reddish pine staff straight toward us.",
+          "dialogue": [
+            {
+              "speaker": "extra-ronald",
+              "text": "Let no evil approach from the North.",
+              "purpose": "The five archmages raise the circle, and the moon answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The five archmages raise the circle, and the moon answers.",
+          "visual_brief": "Mark, chest up, thrusts his dark twisted staff toward the right. He's the only one whose eyes are open, and they're on the shadows.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "Let no evil approach from the West.",
+              "purpose": "The five archmages raise the circle, and the moon answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The five archmages raise the circle, and the moon answers.",
+          "visual_brief": "Daniel, seen from behind his shoulder in three-quarter back view, face turned enough to show that his smile has gone, thrusts his smooth creamy staff away from us, toward the center of the circle.",
+          "dialogue": [
+            {
+              "speaker": "extra-daniel",
+              "text": "Let no evil approach from the South.",
+              "purpose": "The five archmages raise the circle, and the moon answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The five archmages raise the circle, and the moon answers.",
+          "visual_brief": "Clara, chest up, proud, thrusts her pale oak staff toward the left.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "Let no evil approach from the East.",
+              "purpose": "The five archmages raise the circle, and the moon answers.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-clara",
+              "text": "Est sit esto fiat.",
+              "purpose": "The five archmages raise the circle, and the moon answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "The five archmages raise the circle, and the moon answers.",
+          "visual_brief": "Carolyn, center, huge, seen from low down, throws her head back and lifts her pale gray staff in both hands. Every candle has just gone out, and thin smoke is rising. Through the tall windows behind her, moonlight floods in and breaks on the polished floor into faint silver five-pointed stars, with one six-pointed star around her feet. The other four are awed silhouettes at the edges: Mark at the left, Ronald small at the far left, Clara at the right and Daniel at the near right.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "text": "Around me flare the pentagrams, and in the center stands the six-rayed star!",
+              "purpose": "The five archmages raise the circle, and the moon answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Then the moon went back behind a cloud, before anyone could be certain it hadn’t been a coincidence.",
+              "purpose": "The five archmages raise the circle, and the moon answers.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch014.txt:L59-L73",
+      "story_job": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+      "required_information": [
+        "info-903"
+      ],
+      "reader_state": {
+        "known_before": "The circle is raised.",
+        "new_information": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+        "open_question": "Can it be this easy?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The pendulum points to Amarillo."
+      ],
+      "source_lines": {
+        "kept": [
+          "Show the location of Dylan Alvarez unto us, O Powers!",
+          "Show!",
+          "Show!",
+          "Show!",
+          "Show!",
+          "SHOW!",
+          "The clock read 12:00.",
+          "Amarillo, Texas."
+        ],
+        "adapted": [
+          "Dylan Alvarez, apprentice ritual magician, has broken fellowship with the Board. He has assassinated Senator John Henderson. He has mocked ritual magic as ‘placebomancy’.",
+          "Well. That was easy."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+          "visual_brief": "Clara, at the right, very large, face half silver with moonlight, pronounces judgment with real hatred. Behind her at the left hangs the pendulum, quite still.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "Dylan Alvarez, apprentice ritual magician, has broken fellowship with the Board. He has assassinated Senator John Henderson. He has mocked ritual magic as ‘placebomancy’.",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "extra-clara",
+              "text": "Show the location of Dylan Alvarez unto us, O Powers!",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+          "visual_brief": "Tight on Daniel's moonlit face, shouting.",
+          "dialogue": [
+            {
+              "speaker": "extra-daniel",
+              "text": "Show!",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+          "visual_brief": "Tight on Mark's moonlit face, shouting, afraid.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "Show!",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+          "visual_brief": "Tight on Ronald's moonlit face, shouting. He isn't bored any more.",
+          "dialogue": [
+            {
+              "speaker": "extra-ronald",
+              "text": "Show!",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+          "visual_brief": "Tight on Clara's moonlit face, shouting.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "Show!",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 6,
+          "story_function": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+          "visual_brief": "Carolyn, left of center, hurls the great brass pendulum away from her with both arms, robe flying, and is already stepping back out of the circle. It sweeps toward us across the chalk map at the right, trailing a blur, with nobody in its path.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "text": "SHOW!",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The clock read 12:00.",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 7,
+          "story_function": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+          "visual_brief": "The electric lights are on, and the magic has gone. Clara, at the right, dusts off her hands. Mark, at the left, still stares at the pendulum, which hangs at a slant over the south of the map between them. Both chest up.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "Well. That was easy.",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Amarillo, Texas.",
+              "purpose": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch014.txt:L74-L102",
+      "story_job": "The pendulum starts moving again, and it won't stop.",
+      "required_information": [
+        "info-903"
+      ],
+      "reader_state": {
+        "known_before": "Dylan is supposed to be in Amarillo.",
+        "new_information": "The pendulum starts moving again, and it won't stop.",
+        "open_question": "Where is he?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The pendulum ends over Wyoming."
+      ],
+      "source_lines": {
+        "kept": [
+          "Little Rock, Arkansas.",
+          "Oh, this isn’t good.",
+          "I knew this was going to happen! Something’s wrong with the ritual and I told you this was going to happen!",
+          "You’re saying Dylan Alvarez has spies in the American Board of Ritual Magic?",
+          "Maybe we’ve been underestimating this guy.",
+          "Casper, Wyoming."
+        ],
+        "adapted": [
+          "Someone said something about wine, didn’t they? What are we waiting for? Let’s cele—",
+          "Relax. The ritual is over. At this point it’s just random—",
+          "Lincoln, Nebraska. St. Louis, Missouri.",
+          "For the last time, Dylan Alvarez is a two-bit hedge wizard who doesn’t know anything about…"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The pendulum starts moving again, and it won't stop.",
+          "visual_brief": "Daniel, chest up, relaxed and rosy, is already rubbing his hands. Behind his ear the blurred pendulum jerks to the right, toward Arkansas.",
+          "dialogue": [
+            {
+              "speaker": "extra-daniel",
+              "text": "Someone said something about wine, didn’t they? What are we waiting for? Let’s cele—",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The pendulum starts moving again, and it won't stop.",
+          "visual_brief": "Mark and Ronald, who have drawn together at the northwest edge of the circle, shoulder to shoulder, chest up, snap their heads round toward us. Ronald is baffled. Mark's worst fear has come true.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "Oh, this isn’t good.",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Little Rock, Arkansas.",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The pendulum starts moving again, and it won't stop.",
+          "visual_brief": "Clara, center, has stepped inside the chalk circle to inspect the pendulum. In the middle of a lecture, she leaps back as the brass pendulum whips through the exact spot where she stood. Her chignon has come loose. Carolyn, at the left, points at it in horror.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "Relax. The ritual is over. At this point it’s just random—",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Lincoln, Nebraska. St. Louis, Missouri.",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The pendulum starts moving again, and it won't stop.",
+          "visual_brief": "Mark, chest up, shouts at the others with both fists in his own hair.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "I knew this was going to happen! Something’s wrong with the ritual and I told you this was going to happen!",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "The pendulum starts moving again, and it won't stop.",
+          "visual_brief": "Carolyn has joined Ronald at the north edge of the circle. Back to back, chest up, staffs raised, look in opposite directions into the corners of the room.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "text": "You’re saying Dylan Alvarez has spies in the American Board of Ritual Magic?",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-ronald",
+              "text": "Maybe we’ve been underestimating this guy.",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 6,
+          "story_function": "The pendulum starts moving again, and it won't stop.",
+          "visual_brief": "Clara, at the right, furious, face red, hair undone, jabs a finger at us and loses her temper. Behind her at the left, in sharp focus, the pendulum has gone perfectly still. It leans straight at the closed trap door.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "For the last time, Dylan Alvarez is a two-bit hedge wizard who doesn’t know anything about…",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Casper, Wyoming.",
+              "purpose": "The pendulum starts moving again, and it won't stop.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch014.txt:L103",
+      "story_job": "Dylan.",
+      "required_information": [
+        "info-904"
+      ],
+      "reader_state": {
+        "known_before": "The pendulum points to Wyoming.",
+        "new_information": "Dylan.",
+        "open_question": "Who will survive?"
+      },
+      "information_density_goal": "Low: one splash.",
+      "non_omittable_causality": [
+        "Dylan was under the floor all along."
+      ],
+      "source_lines": {
+        "kept": [
+          "SURPRISE, MOTHERFUCKERS!"
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Dylan.",
+          "visual_brief": "Dylan Alvarez, enormous, devilishly handsome, bursts straight up out of the trap door toward us in a shower of splinters and dust, rust-colored robe spread like wings, dark curls flying, a revolver in each hand crossed in front of his chest, grinning with pure delight like a man jumping out of a birthday cake. Golden light from the cellar blazes up from below him. Tiny at the edges, five gray-robed figures recoil with their staffs flying.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "SURPRISE, MOTHERFUCKERS!",
+              "purpose": "Dylan.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch014.txt:L104-L106",
+      "story_job": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+      "required_information": [
+        "info-904"
+      ],
+      "reader_state": {
+        "known_before": "Dylan has sprung out of the floor.",
+        "new_information": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+        "open_question": "Can magic stop him?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Coincidences protect Carolyn, until they don't."
+      ],
+      "source_lines": {
+        "kept": [
+          "It could have been a coincidence."
+        ],
+        "adapted": [
+          "Libera nos, Domine. Te rogamus, audi nos."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+          "visual_brief": "A white muzzle flash. Daniel is a black silhouette falling backward, his creamy staff spinning up out of his open hand.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BANG! BANG!",
+              "purpose": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+          "visual_brief": "A second white flash from the other side. Ronald is a black silhouette twisting as he falls, his long braid whipping out, his tall staff snapped in two.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BANG BANG BANG!",
+              "purpose": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+          "visual_brief": "Carolyn, right of center, large, stands her ground with her eyes closed, drawing a shining figure in the air with her pale staff. Around her, bullets go everywhere but into her: one rings off a candlestick, one splits a rope, one smashes a window pane. Dylan, at the left, fires both guns at her and looks impressed.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "text": "Libera nos, Domine. Te rogamus, audi nos.",
+              "purpose": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "It could have been a coincidence.",
+              "purpose": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "BANG! BANG! BANG!",
+              "purpose": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+          "visual_brief": "Dylan, chest up, tosses the empty guns over his shoulders and catches a long, pale, wildly crooked staff that flies up out of the trap door. He's having a wonderful time.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+          "visual_brief": "Only shadows on the moonlit wall. The shadow of the crooked staff sweeps down, and the shadow of the tall woman's staff breaks beneath it. In the foreground a single candle has just been snuffed out by the wind of it.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CRACK!",
+              "purpose": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch014.txt:L107-L114",
+      "story_job": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+      "required_information": [
+        "info-904"
+      ],
+      "reader_state": {
+        "known_before": "Three archmages are down.",
+        "new_information": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+        "open_question": "Why does Dylan's nonsense work?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The pendulum, still tracking Dylan, kills Clara."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "Imperet illi Deus, deprecamur! Defende nos in proelio!",
+          "Caecilius est in horto! Servus est in atrio!",
+          "Veni in auxilium hominum! Fugite partes adversae!",
+          "Cerberus est canis! Canis est in culina!",
+          "The pendulum was still tracking his movement."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+          "visual_brief": "Clara, at the left, white-hot with fury, hair streaming loose, and Dylan, at the right, dancing, cross staffs in a burst of gold sparks. Their faces are inches apart. She means every word. He is trying not to laugh.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "Imperet illi Deus, deprecamur! Defende nos in proelio!",
+              "purpose": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-018",
+              "text": "Caecilius est in horto! Servus est in atrio!",
+              "purpose": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+          "visual_brief": "Clara, chest up, eyes blazing, understands that she is being made fun of.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "text": "Veni in auxilium hominum! Fugite partes adversae!",
+              "purpose": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+          "visual_brief": "Dylan, chest up, charges straight at us with the crooked staff over his head, bellowing it like a battle cry.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "Cerberus est canis! Canis est in culina!",
+              "purpose": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+          "visual_brief": "Dylan, in the left foreground, rolls low out of the way with his robe swirling, looking back over his shoulder with a grin. Behind him the huge brass pendulum, still following him, swings through the place where he was. Clara, a small gray figure at the right with her staff braced, sees it a moment too late.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The pendulum was still tracking his movement.",
+              "purpose": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch014.txt:L114-L131",
+      "story_job": "Only Mark is left, and Dylan greets him like an old friend.",
+      "required_information": [
+        "info-904"
+      ],
+      "reader_state": {
+        "known_before": "Four archmages are dead.",
+        "new_information": "Only Mark is left, and Dylan greets him like an old friend.",
+        "open_question": "Will he kill Mark too?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "They went to college together. Dylan tricked the Senator with a bomb squad."
+      ],
+      "source_lines": {
+        "kept": [
+          "Mark, please tell me you’re as embarrassed by these people as I am.",
+          "I wish I could say I was surprised to see you here.",
+          "Look, I even wore a bulletproof vest.",
+          "Me, hurt you? We went to college together! Compadres para siempre!",
+          "And then you turned weird magical terrorist.",
+          "Weird magical freedom fighter, more like!",
+          "If I had meant to offer the Senator a bomb removal squad, I would have said bomb removal squad."
+        ],
+        "adapted": [
+          "Mark started laughing, a little longer than could be considered strictly appropriate."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Only Mark is left, and Dylan greets him like an old friend.",
+          "visual_brief": "Sudden quiet. Dylan, at the left, leans on his crooked staff, barely out of breath, and turns to Mark with a comradely grimace. Mark, at the right, hood down, hasn't moved an inch. Between them the pendulum swings slowly to a stop. Four staffs lie on the floor.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "Mark, please tell me you’re as embarrassed by these people as I am.",
+              "purpose": "Only Mark is left, and Dylan greets him like an old friend.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-mark",
+              "text": "I wish I could say I was surprised to see you here.",
+              "purpose": "Only Mark is left, and Dylan greets him like an old friend.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Only Mark is left, and Dylan greets him like an old friend.",
+          "visual_brief": "Mark, chest up, holds his robe open with a shaking hand to show a black bulletproof vest.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "Look, I even wore a bulletproof vest.",
+              "purpose": "Only Mark is left, and Dylan greets him like an old friend.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Only Mark is left, and Dylan greets him like an old friend.",
+          "visual_brief": "Dylan, at the left, throws an arm around Mark's neck, laughing, delighted. Mark, at the right, squashed against him, tries to smile.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "Me, hurt you? We went to college together! Compadres para siempre!",
+              "purpose": "Only Mark is left, and Dylan greets him like an old friend.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-mark",
+              "text": "And then you turned weird magical terrorist.",
+              "purpose": "Only Mark is left, and Dylan greets him like an old friend.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Only Mark is left, and Dylan greets him like an old friend.",
+          "visual_brief": "Dylan, chest up, one hand on his heart, wounded innocence itself, with a wicked glint in one eye.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "Weird magical freedom fighter, more like!",
+              "purpose": "Only Mark is left, and Dylan greets him like an old friend.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-018",
+              "text": "If I had meant to offer the Senator a bomb removal squad, I would have said bomb removal squad.",
+              "purpose": "Only Mark is left, and Dylan greets him like an old friend.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Only Mark is left, and Dylan greets him like an old friend.",
+          "visual_brief": "Mark, very close, laughs much too hard with tears in his wide, terrified eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Mark started laughing, a little longer than could be considered strictly appropriate.",
+              "purpose": "Only Mark is left, and Dylan greets him like an old friend.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch014.txt:L132-L139",
+      "story_job": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+      "required_information": [
+        "info-904"
+      ],
+      "reader_state": {
+        "known_before": "Dylan likes Mark.",
+        "new_information": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+        "open_question": "What does thinking like Dylan mean?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "BOOJUM is named."
+      ],
+      "source_lines": {
+        "kept": [
+          "BOOJUM? What does that stand for?",
+          "Solidarity with the oppressed everywhere. You should join us.",
+          "So enticing, just a few dozen feet away.",
+          "If he was going to survive this, he would have to think like Dylan.",
+          "The problem was, Dylan was insane."
+        ],
+        "adapted": [
+          "Your talents are wasted with these people, Mark. I’m putting together a group of…like-minded individuals. We call ourselves BOOJUM."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+          "visual_brief": "Dylan, at the left, sits on the edge of the open trap door as if it were a bar stool, swinging one boot, twirling his crooked staff, and leans toward Mark as if offering him a job. Mark, at the right, stands very stiffly. Both large.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "Your talents are wasted with these people, Mark. I’m putting together a group of…like-minded individuals. We call ourselves BOOJUM.",
+              "purpose": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "extra-mark",
+              "text": "BOOJUM? What does that stand for?",
+              "purpose": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+          "visual_brief": "Dylan, very close, all dark curls and white teeth, absolutely sincere for the space of one sentence.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "Solidarity with the oppressed everywhere. You should join us.",
+              "purpose": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+          "visual_brief": "Mark's eyes, in close-up, slide sideways toward the exit. A tiny bright doorway is reflected in each.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So enticing, just a few dozen feet away.",
+              "purpose": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+          "visual_brief": "Mark, at the right, chest up, looks back at Dylan. Dylan, at the left, is blurred and cheerful, tipping his head and waiting. Mark's face shows a man doing very fast arithmetic.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If he was going to survive this, he would have to think like Dylan.",
+              "purpose": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The problem was, Dylan was insane.",
+              "purpose": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch014.txt:L140-L153",
+      "story_job": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+      "required_information": [
+        "info-905"
+      ],
+      "reader_state": {
+        "known_before": "Mark must think like Dylan.",
+        "new_information": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+        "open_question": "What happens to a magician without a license?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Magic works if Reality is convinced."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "When the sky cracked, people noticed that their spells were starting to actually work.",
+          "Tell a human that a sugar pill will cure their toothache, and the toothache will disappear.",
+          "Tell Reality that a ritual will make rain fall, and it will. Robert Anton Wilson called it placebomancy. Even a demon named with random Scrabble tiles worked.",
+          "The Board had him locked up for unlicensed practice of magic.",
+          "Lose your license, and you couldn’t convince Reality of anything."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+          "visual_brief": "1970s, under the newly cracked sky. A spotty teenager in a homemade wizard's cloak, waist up, stares at one green shoot that has just sprung from a dead flowerpot. The teenager is more shocked than anyone.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When the sky cracked, people noticed that their spells were starting to actually work.",
+              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+          "visual_brief": "A kindly doctor in a white coat, stethoscope around the neck, holds out one small white pill to a child with a bandaged jaw, who already looks better. Both chest up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Tell a human that a sugar pill will cure their toothache, and the toothache will disappear.",
+              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+          "visual_brief": "Two happy, rumpled researchers in a back garden at dusk, waist up, arms flung wide and soaked to the skin in pouring rain. Wilson, at the left, wears a bathrobe as a magician's robe. Shea, at the right, holds up a handful of small blank wooden tiles in triumph.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Tell Reality that a ritual will make rain fall, and it will. Robert Anton Wilson called it placebomancy. Even a demon named with random Scrabble tiles worked.",
+              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+          "visual_brief": "A polished woman in an immaculate gray robe, chest up, smiles warmly at us like someone in a television commercial, one hand on a child's shoulder. Behind her, out of focus, Wilson is being led away by two policemen.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Board had him locked up for unlicensed practice of magic.",
+              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+          "visual_brief": "A young magician in plain street clothes, chest up, holds out empty hands to us in a dim garage. Nothing is happening. He knows that it never will again.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Lose your license, and you couldn’t convince Reality of anything.",
+              "purpose": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "source_span": "source/chapters/ch014.txt:L154-L171",
+      "story_job": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+      "required_information": [
+        "info-905"
+      ],
+      "reader_state": {
+        "known_before": "Losing a license ends a magician's power.",
+        "new_information": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+        "open_question": "Can Mark use the rule against him?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The protagonist never dies."
+      ],
+      "source_lines": {
+        "kept": [
+          "He always tried to be the protagonist of whatever story he was in.",
+          "And the protagonist never dies.",
+          "The protagonist’s old college buddy who has sold out to the establishment has no such protection."
+        ],
+        "adapted": [
+          "All the others expelled from the Board had begged to be let back in. Dylan declared war. And Reality had eaten it up.",
+          "Ambience was only a subset of a stronger power. The power of narrative."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+          "visual_brief": "A younger Dylan in a torn gray apprentice robe, chest up, is thrown out through tall oak doors by two robed officials. He is already smiling.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "All the others expelled from the Board had begged to be let back in. Dylan declared war. And Reality had eaten it up.",
+              "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+          "visual_brief": "A charismatic healer in a colorful tent, chest up, holds a bubbling blue flask up to a crowd whose faces shine with belief.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ambience was only a subset of a stronger power. The power of narrative.",
+              "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+          "visual_brief": "Dylan as he sees himself, painted like the greatest movie poster ever made: gigantic, low angle, robe and curls streaming in the wind, crooked staff raised against a blazing orange sun. Bullets curve politely around him. In the crowd at his feet every face, friend and enemy, looks up at him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He always tried to be the protagonist of whatever story he was in.",
+              "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "And the protagonist never dies.",
+              "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+          "visual_brief": "Back in the hall. Mark, very close, at the left, candlelight on one side of his face. He has understood the rule, and where that leaves him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The protagonist’s old college buddy who has sold out to the establishment has no such protection.",
+              "purpose": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "source_span": "source/chapters/ch014.txt:L172-L184",
+      "story_job": "Mark says no, and bets his life that killing him would spoil the story.",
+      "required_information": [
+        "info-906"
+      ],
+      "reader_state": {
+        "known_before": "The protagonist can't do anything crass.",
+        "new_information": "Mark says no, and bets his life that killing him would spoil the story.",
+        "open_question": "Is Mark really safe?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Mark refuses. Dylan never says that he won't hurt him."
+      ],
+      "source_lines": {
+        "kept": [
+          "I’ve got a wife now. And kids. You’re not going to kill me if I say no, are you?",
+          "If you ever change your mind about BOOJUM, you know how to find me.",
+          "I really don’t.",
+          "Just hang up another pendulum!"
+        ],
+        "adapted": [
+          "Mark! Don’t be dramatic! Compadres para siempre, remember?",
+          "He hadn’t directly answered the question.",
+          "No. I’m not a terrorist. Kill me if you will."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Mark says no, and bets his life that killing him would spoil the story.",
+          "visual_brief": "Mark, chest up, speaks quietly and carefully, looking straight at us. It isn't a plea. It's a chess move.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "I’ve got a wife now. And kids. You’re not going to kill me if I say no, are you?",
+              "purpose": "Mark says no, and bets his life that killing him would spoil the story.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Mark says no, and bets his life that killing him would spoil the story.",
+          "visual_brief": "Dylan, chest up, hand on his chest, looks genuinely hurt.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "Mark! Don’t be dramatic! Compadres para siempre, remember?",
+              "purpose": "Mark says no, and bets his life that killing him would spoil the story.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "He hadn’t directly answered the question.",
+              "purpose": "Mark says no, and bets his life that killing him would spoil the story.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Mark says no, and bets his life that killing him would spoil the story.",
+          "visual_brief": "Mark, at the right, large, has let go of his staff. It is caught in mid-fall. He holds up both empty hands with his eyes shut tight, waiting. Dylan, at the left, face in shadow, watches him, and for once he isn't smiling.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "text": "No. I’m not a terrorist. Kill me if you will.",
+              "purpose": "Mark says no, and bets his life that killing him would spoil the story.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Mark says no, and bets his life that killing him would spoil the story.",
+          "visual_brief": "Dylan, at the left, hugs Mark hard, cheek to cheek, eyes closed with real affection, a wine bottle sticking out of his robe pocket. Over Dylan's shoulder Mark's eyes are wide open.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "If you ever change your mind about BOOJUM, you know how to find me.",
+              "purpose": "Mark says no, and bets his life that killing him would spoil the story.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-mark",
+              "text": "I really don’t.",
+              "purpose": "Mark says no, and bets his life that killing him would spoil the story.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Mark says no, and bets his life that killing him would spoil the story.",
+          "visual_brief": "Dylan, in the bright doorway at the right, looks back over his shoulder, roaring with laughter, staff over his shoulder. Night and stars wait outside.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "text": "Just hang up another pendulum!",
+              "purpose": "Mark says no, and bets his life that killing him would spoil the story.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "source_span": "source/chapters/ch014.txt:L185-L186",
+      "story_job": "Mark thinks he has survived. Then the police arrive.",
+      "required_information": [
+        "info-906"
+      ],
+      "reader_state": {
+        "known_before": "Dylan let Mark go.",
+        "new_information": "Mark thinks he has survived. Then the police arrive.",
+        "open_question": "What will become of Mark, and of BOOJUM?"
+      },
+      "information_density_goal": "Low: mostly silent.",
+      "non_omittable_causality": [
+        "Dylan has framed him."
+      ],
+      "source_lines": {
+        "kept": [
+          "Mark McCarthy, the last remaining Archmage of North America."
+        ],
+        "adapted": [
+          "They had received an anonymous tip from a man with a slight Mexican accent.",
+          "They would find the man who had killed his four fellow Archmages sitting alone and sobbing among his victims."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Mark thinks he has survived. Then the police arrive.",
+          "visual_brief": "Mark, center, large, on his knees, hugs his dark twisted staff with both arms and sobs with relief, forehead against the wood. Around him in the candle smoke lie four other staffs.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Mark McCarthy, the last remaining Archmage of North America.",
+              "purpose": "Mark thinks he has survived. Then the police arrive.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Mark thinks he has survived. Then the police arrive.",
+          "visual_brief": "At a lonely roadside telephone in the moonlight, Dylan, chest up, talks into the receiver in a hushed, horrified voice, while his face is having the time of its life. He's drinking the wine from the bottle.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They had received an anonymous tip from a man with a slight Mexican accent.",
+              "purpose": "Mark thinks he has survived. Then the police arrive.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Mark thinks he has survived. Then the police arrive.",
+          "visual_brief": "Tight on Mark's wet face as it lifts, lit suddenly from one side by a sweeping red and blue light. He doesn't understand yet.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Mark thinks he has survived. Then the police arrive.",
+          "visual_brief": "From behind the police as they burst in at the right: dark silhouettes, flashlight beams and drawn guns frame Mark, small but brilliantly lit, in the center of the chalk circle. He's still on his knees and hugging his staff. Now he understands.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They would find the man who had killed his four fellow Archmages sitting alone and sobbing among his victims.",
+              "purpose": "Mark thinks he has survived. Then the police arrive.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

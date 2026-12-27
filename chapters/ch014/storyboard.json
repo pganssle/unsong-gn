@@ -1,0 +1,2534 @@
+{
+  "chapter": "ch014",
+  "title": "Interlude ו + Chapter 13: The Image Of Eternal Death",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch014/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Aaron reads Erica his article about a children's song.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-017",
+          "setting_time": "Spring 2017",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "plain_dark_tshirt_leather_jacket",
+              "expression": "desperate_editor",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_glasses",
+              "expression": "tenor",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, at the right, chest up, in glasses, reads aloud from a wad of papers with one arm flung out like a tenor. Erica, at the left, chest up, slumped on the sofa with a red pen in her teeth, gives him the look of an editor with eight blank pages to fill.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "All of this has obvious kabbalistic implications.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "“There’s A Hole In My Bucket”, by Aaron Smith-Teller. Submitted to the Stevensite Standard.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L3-L17",
+          "critical_info_ids": [
+            "info-1401"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "mournful",
+              "position": "center"
+            }
+          ],
+          "visual_description": "In a storybook meadow, Henry, chest up, peers at us mournfully through the hole in the bottom of his tin bucket. One brown eye fills the hole.",
+          "dialogue": [
+            {
+              "speaker": "extra-henry",
+              "type": "speech",
+              "text": "There’s a hole in my bucket, dear Liza, dear Liza.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L3-L17",
+          "critical_info_ids": [
+            "info-1401"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-liza",
+              "outfit": "as_card",
+              "expression": "endless_patience",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Liza, chest up, hands on hips, looks down at us with endless patience. Tiny lights move in her eyes.",
+          "dialogue": [
+            {
+              "speaker": "extra-liza",
+              "type": "speech",
+              "text": "Then mend it, dear Henry.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L3-L17",
+          "critical_info_ids": [
+            "info-1401"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "real_grief",
+              "position": "center"
+            },
+            {
+              "id": "extra-liza",
+              "outfit": "as_card",
+              "expression": "listening",
+              "position": "background"
+            }
+          ],
+          "visual_description": "Henry, center, large, waist up, lowers the bucket. Behind the storybook hill the real world has come into view under a darkening sky: a burned village, a line of refugees, a woman holding a child. He turns his face up to Liza, who towers behind him, with real grief.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Henry is Harry, and Harry is Ha’Ari, the most famous kabbalist of all time. He asked what so many of us ask. Why would a perfectly good God create a universe filled with so much that is evil?",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L3-L17",
+          "critical_info_ids": [
+            "info-1401"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "The ten vessels, and how they broke.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "awestruck",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Henry, large, in the lower left foreground, seen from behind his shoulder with his face turned up in profile and washed in gold, watches light pour down out of the sky like a waterfall through ten huge clay vessels, each overflowing gently into the next. The light is blinding at the top and soft as honey at the bottom.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "God’s power would shatter the universe like a dropped egg. So He poured it down through ten vessels, a little weaker each time, until it reached us.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L18-L22",
+          "critical_info_ids": [
+            "info-1401"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "shielding",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The fourth vessel bursts in a white blast. Henry, chest up, in front of it, throws an arm across his face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The fourth was just a little too weak.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "KRAK!",
+              "anchor": "right"
+            }
+          ],
+          "source_span": "source/chapters/ch021.txt:L18-L22",
+          "critical_info_ids": [
+            "info-1401"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-liza",
+              "outfit": "as_card",
+              "expression": "weeping_light",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The next ones burst, one after another down the sky, and shards rain past Liza, chest up, who hasn't moved and whose eyes are full of tears of light.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So the fifth exploded too, and so on all the way down.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L18-L22",
+          "critical_info_ids": [
+            "info-1401"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [],
+          "visual_description": "Inside the last vessel. Ordinary people of every age, close together, chest up, stand knee-deep in broken pottery under one jagged crack of golden light. A little boy in front holds out his cupped hands to catch a spark, and his mother tries to pull him back.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The last one only cracked. The reason evil exists is that we’re living in the middle of a pot with a crack in it.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L18-L22",
+          "critical_info_ids": [
+            "info-1401"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Everything that might mend the bucket needs the bucket.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-liza",
+              "outfit": "as_card",
+              "expression": "helpful",
+              "position": "left"
+            },
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "squinting",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Liza, chest up, holds out one long golden straw, shining so fiercely that Henry, beside her, has to squint and lean away.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Mend it with straw. Straw is hay, and hay is a Name of God. But even the shortest Name is too long for the hole.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L23-L52",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "hopeful",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Henry, chest up, holds up a rusty knife with a little crown on its hilt. Behind him, faint in the clouds, a comet.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Cut it with a knife. The knife has a crown: king, scepter, comet. That’s the Messiah. But the knife is too dull.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L23-L52",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "angry_whack",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Henry, chest up, in the desert, angrily whacks a big stone with a stick, as Moses once did. Behind him a long line of Israelites sigh and put their bags back on.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Sharpen it on a stone. He can only come once we deserve him.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L23-L52",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "premature_triumph",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Henry, chest up, beaming with triumph, scoops up water from the well in his bucket. It runs straight out through the hole onto his feet. He hasn't noticed yet.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Wet the stone with water. The water is everybody being perfectly good.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L23-L52",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-044",
+          "setting_time": "Aaron's essay, spring 2017",
+          "characters": [
+            {
+              "id": "extra-henry",
+              "outfit": "as_card",
+              "expression": "defeated",
+              "position": "center"
+            },
+            {
+              "id": "extra-liza",
+              "outfit": "as_card",
+              "expression": "consoling",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Henry, center, waist up, sits down in the puddle with the bucket on his head. One eye looks out through the hole. Liza sits beside him and pats his shoulder.",
+          "dialogue": [
+            {
+              "speaker": "extra-henry",
+              "type": "speech",
+              "text": "But there’s a hole in my bucket.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L23-L52",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Aaron finds one way round the paradox, and it suits us.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-017",
+          "setting_time": "Spring 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_glasses",
+              "expression": "fun_gone_out",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, at the right, chest up, in glasses, lowers his papers. The fun has gone out of him. Behind him, through the dark window, the fine golden cracks web the night.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If the Messiah were ever going to come, now would be a good time. We thought he came, in Colorado, but apparently we were unworthy.",
+              "anchor": "left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L53-L56",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Spring 2017",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_glasses",
+              "expression": "brightening",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, in glasses, brightens and raises one finger.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Some texts say he’ll come either in the most righteous generation or in the most wicked. I think the wickedness option really plays to our strengths.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L53-L56",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Spring 2017",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "plain_dark_tshirt_leather_jacket",
+              "expression": "long_stare",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Erica, chest up, red pen in hand, stares at him for a long moment.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L53-L56",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-017",
+          "setting_time": "Spring 2017",
+          "characters": [
+            {
+              "id": "char-004",
+              "outfit": "plain_dark_tshirt_leather_jacket",
+              "expression": "measuring",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "gray_blue_hoodie_glasses",
+              "expression": "hopeful_dog",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Erica, at the left, has taken the papers and is measuring their thickness between finger and thumb. Aaron, at the right, chin on the back of the sofa, waits like a hopeful dog. Both chest up.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Well, it would fill the pages.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Other texts say he’ll come in a generation that’s both. I don’t even know what to think of that one.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch021.txt:L53-L56",
+          "critical_info_ids": [
+            "info-1402"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "Uriel has read a book about teaching children.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "bracing_herself",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "eager",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, large, waist up, stands on the step of her little cottage on the cloud, one hand still on the door, and braces herself with a deep breath, like someone about to jump into cold water. Behind her at the right, filling the sky, is Uriel's vast glowing face, level with her, leaning in much too close with great eagerness. The wall of the storm turns behind him.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Good morning.",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [
+            {
+              "text": "October 10, 1990. Gulf of Mexico.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L3-L16",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "pleased_with_himself",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, very close, filling the panel, enormously pleased with himself.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "KNOCK KNOCK.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L3-L16",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "not_ready_for_that",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, has let out her breath. Whatever she was ready for, it wasn't that.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "…what?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L3-L16",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "curious",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "scholarly",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, at the right, holds up between two enormous fingertips a tiny human book, which he studies with one golden eye. Sohu, at the left, chest up, on her cloud, leans forward to see it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU HAVE SEEMED SOMEWHAT LOST RECENTLY. I BORROWED A HUMAN BOOK ON EDUCATION. IT SAYS THAT YOU SHOULD TELL JOKES THROUGHOUT YOUR LESSON.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "And someone told you that was how jokes work?",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L3-L16",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "Sohu teaches an archangel a knock knock joke.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "bossy_teacher",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, bossy, one finger raised, very much the teacher.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "When I say ‘knock knock’, you say ‘who’s there?’ Knock knock.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L17-L41",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "concentrating",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, concentrating so hard that small lightning-free sparkles of gold drift off his brow.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "WHO’S THERE? THIS IS STILL NOT VERY FUNNY.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L17-L41",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "grinning_in_advance",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, grinning in advance at her own joke.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Avery.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Avery silly knock knock joke.",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L17-L41",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "thunderstruck",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, thunderstruck with interest.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "AVERY SILLY KNOCK KNOCK JOKE WHO?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L17-L41",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "despair",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "deep_thought",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, large, waist up, lies flat on her back on the cloud in despair with her arms flung out, looking at Uriel upside down. Uriel, at the right, chin resting on his folded hands at the edge of her cloud like a boy at a table, thinks deeply. Glowing sparks swirl around his head.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "You only say who one time! It’s two different things that have the same structure. You don’t see it at first, but then later you do.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "SO A JOKE IS LIKE A SURPRISING KABBALISTIC CORRESPONDENCE?",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L17-L41",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Uriel's own joke, which isn't one.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "hopeful",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's eyes only, very wide and golden and hopeful.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "KNOCK KNOCK.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L42-L57",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "game",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, chin on her fists, game.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Who’s there?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L42-L57",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "delighted",
+              "position": "background"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "from_behind",
+              "position": "lower left"
+            }
+          ],
+          "visual_description": "What he sees as he says it. An immense serpent and a crowned man in white, both made of the same gold light, coil round each other in the storm until you can't tell which is which. Uriel's delighted face glows behind them. In the foreground at the lower left is the small dark head of Sohu, looking up.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "‘NACHASH’ IS THE HEBREW WORD FOR SERPENT. ITS VALUE IS 358, THE SAME AS ‘MOSHIACH’, MEANING MESSIAH. THE SERPENT INTRODUCES SIN AND THE MESSIAH REDEEMS IT, YET BOTH ARE KABBALISTICALLY IDENTICAL.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU ARE NOT LAUGHING.",
+              "anchor": "right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L42-L57",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "horror_and_pity",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up. Her face is somewhere between horror and pity.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I think you might not be very good at jokes.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L42-L57",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "crestfallen",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, crestfallen, like the biggest puppy in creation.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "OH.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L42-L57",
+          "critical_info_ids": [
+            "info-1403"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Homework, and the two hands of God.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "reasonable",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, mild and reasonable.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I TOLD YOU TO DO SOMETHING HUMANS WERE GOOD AT. LIKE START A WAR. DID YOU COMPLETE THAT ONE?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L58-L66",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "appalled",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, has shot to her feet, braids flying.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I’m not starting a war!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L58-L66",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "afraid_of_disappointing",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "unreadable",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, chest up, sits down again slowly and looks sideways up at Uriel's unreadable face at the right. She's afraid that she has let him down.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "OKAY.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Was she disappointing him?",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L58-L66",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "grave_teacher",
+              "position": "background"
+            },
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "looking_from_one_to_other",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel lifts both immense hands out of the sea and holds them open, one on each side, with Sohu on her small cloud between them at the center, looking from one to the other. Over his right hand, at our left, green shoots, birds and children made of gold light spill out without end. Over his left hand, at our right, a tall stern figure of cold blue light raises a rod over a crowd of kneeling people.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "BUT AFTER THE SHATTERING, THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER TO PUNISHMENT FOR ITS OWN SAKE.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L58-L66",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "The lesson stops in the middle of a list.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "calm",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, in the calm rhythm of a lesson.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "BALANCE.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "calm",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Exactly the same view of Uriel's face.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UNION.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "eyes_moved",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Exactly the same view of Uriel's face. Only the eyes have moved. They're looking past us, and the pupils have shrunk to points.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "HIDE.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "thrown_flat",
+              "position": "center"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "pointing",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel's huge finger points, at the right edge. Sohu, center, large, is thrown flat on her back as her cloud shoots away toward us with her on it, braids and arms flying, mouth open. The cottage and Uriel's face shrink behind her.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Um, what do you mean by hide?",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "peering_out",
+              "position": "left"
+            },
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "tiny_distant",
+              "position": "right"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "eye_only",
+              "position": "background"
+            }
+          ],
+          "visual_description": "Sohu, at the left, chest up, is squashed between two walls of white cloud and tears a small hole in it with her fingers. Her eye and cheek are lit by the daylight outside. Through the hole at the right, very small against Uriel's enormous gold eye, a black figure hangs in the air.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "The visitor is polite.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "from_behind_at_ease",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "terrible",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Seen from behind and close to the visitor, who stands in the air in the left foreground, large, waist up: a lean man in a very black suit, close-cropped hair, a two-pointed iron staff held loosely at his side. Two bat wings no bigger than a real bat's flutter between his shoulder blades. On the left of his head, as seen from behind, is the back of a second, much smaller head. In front of him at the right, Uriel's face fills the whole sky, golden and terrible. He is up to his waist in the sea far below.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "Would you like to get this over with and kill me now? Or do we have to do it the hard way?",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L70-L75",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "softness_gone",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, all the softness gone.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE HARD WAY.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L70-L75",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "stepping_out",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "stepping_out",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Both of them have taken one step sideways out of the world. Uriel, at the right, and the man in black, at the left, both waist up and folded like paper at the edges, slip into a slit of deep indigo in the bright air.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L70-L75",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "First exchange: hurricane into Hell, and Hell into light.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "new_senses_opening",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Sohu's face, very close, at the left, eye to the hole in the cloud. In her dark eye the storm turns into glowing colored threads, and the light of it spreads across her face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "New senses opened up as she tried to follow their path.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "HURRICANE",
+              "anchor": "right"
+            }
+          ],
+          "source_span": "source/chapters/ch022.txt:L76-L82",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "coldly_efficient",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "pushed_back",
+              "position": "right"
+            }
+          ],
+          "visual_description": "In deep indigo space Thamiel, at the left, waist up, coldly efficient, pulls glowing threads tight between his fists as a strangler holds a cord. Under his hands they turn greenish white, and a black burning river pours out of them. Uriel, at the right, is pushed back, his face lit red from below. Here they are the same size.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The river that formed the boundary of Hell.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "HURRICANE → HRCN → CHRN",
+              "anchor": "top-left"
+            },
+            {
+              "text": "ACHERON",
+              "anchor": "top-right"
+            }
+          ],
+          "source_span": "source/chapters/ch022.txt:L76-L82",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "snarling_hurt",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "wrathful",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, at the right, waist up, swings a sword of flame down through the threads and parts them. White-gold light bursts from the cut and hits Thamiel, at the left, full in the face. He snarls and twists away.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Life. And the priest who bore the Name upon his forehead.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "CHAI",
+              "anchor": "top-left"
+            },
+            {
+              "text": "AARON",
+              "anchor": "top-right"
+            }
+          ],
+          "source_span": "source/chapters/ch022.txt:L76-L82",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Second exchange: chaos and ruin against the machine.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "blazing",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, sword raised, blazing.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "GO AWAY, THAMIEL.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L83-L85",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "frozen",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, very close behind the cloud. All the blood has left her face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Thamiel. The Lord of Demons. Was here.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L83-L85",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "almost_bored",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Thamiel, at the left, waist up, dabs at the threads with two fingers, almost bored, and a rot of greenish white races away from his touch. Behind him great golden wheels and arches of light, the workings of the world, crack and slide into the dark.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CHAOS",
+              "anchor": "right"
+            },
+            {
+              "text": "RUIN",
+              "anchor": "right, below"
+            }
+          ],
+          "source_span": "source/chapters/ch022.txt:L83-L85",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "teeth_bared_effort",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, right of center, huge, arms thrown wide, hauls the whole sea up in a roaring spout and hammers the letters into it with his bare fist. Behind him the golden wheels rise and lock back together, tooth by tooth. His teeth are bared with effort.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Secrets.",
+              "anchor": "left, below"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "MACHINE",
+              "anchor": "top-left"
+            },
+            {
+              "text": "RAZ",
+              "anchor": "left, below"
+            }
+          ],
+          "source_span": "source/chapters/ch022.txt:L83-L85",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout_intent": "Third exchange: the letters give Sohu away.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "swollen_with_power",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Thamiel, center, waist up, grown enormous, leans over us with the storm draining into his hands and lighting his gaunt face from below. Beside his head on the right the small second face is shut-eyed and screaming without a sound.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The punishment of the wicked. The Devil’s task.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "RASHA",
+              "anchor": "top-left"
+            },
+            {
+              "text": "NACOM",
+              "anchor": "top-right"
+            }
+          ],
+          "source_span": "source/chapters/ch022.txt:L86-L92",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "head_tilted",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Thamiel, chest up, has stopped. His head is tilted. One finger points down at something small and bright that's falling out of the threads.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "You have a friend here.",
+              "anchor": "right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "MEREA",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch022.txt:L86-L92",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "very_bad_liar",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, too fast. He is a very bad liar.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "NO.",
+              "anchor": "top"
+            },
+            {
+              "speaker": "char-016",
+              "type": "off_panel",
+              "text": "The letters don’t lie.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L86-L92",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-045",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "eyes_turn_to_us",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Thamiel's gaunt face, very close, left of center. The empty gray eyes slowly turn and look straight at us. Four small bright letters of light hang in front of him, and they shine in his eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "Interesting.",
+              "anchor": "right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "SOHU",
+              "anchor": "right"
+            }
+          ],
+          "source_span": "source/chapters/ch022.txt:L86-L92",
+          "critical_info_ids": [
+            "info-1404"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout_intent": "He flies straight at her, and introduces himself.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "unhurried",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Thamiel comes straight at us out of the bright sky, huge, center, upright and unhurried with his arms at his sides, as though he were walking into an office. Very black suit, black tie, gaunt face, close-cropped hair, empty gray eyes. On the right of his head is a second head like a deformed baby's, eyes tight shut, mouth locked open in a silent scream. The two tiny bat wings whir behind his shoulders. The clouds melt away on both sides of him.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "Sohu. I’m Thamiel. We meet at last.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L93-L96",
+          "critical_info_ids": [
+            "info-1404",
+            "info-1405"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "silent_terror",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, sits in the open on what's left of her cloud with nothing to hide behind. She doesn't make a sound.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "off_panel",
+              "text": "DO NOT HURT HER.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L93-L96",
+          "critical_info_ids": [
+            "info-1404",
+            "info-1405"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "hand_only",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu's small left hand, close, lying open on the cloud. The point of the iron staff hovers just above it. There's nothing to see but skin.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "Your father’s sign is on you. If I harm you, it calls him here.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L93-L96",
+          "critical_info_ids": [
+            "info-1404",
+            "info-1405"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "leaning_back",
+              "position": "left"
+            },
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "kind_uncle",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Thamiel, at the right, chest up, bends down to her level like a kind uncle. Sohu, at the left, leans back as far as she can.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "But it thinks of ‘harm’ in very literal terms. I don’t.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L93-L96",
+          "critical_info_ids": [
+            "info-1404",
+            "info-1405"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "layout_intent": "All the light goes out of the world.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "eyes_looking_up",
+              "position": "center"
+            },
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "hand_and_staff_only",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Very gently, as one might touch a sleeping bird, the two points of the iron staff come to rest on Sohu's forehead. Her face, close, is lit by normal daylight. Her eyes have crossed a little, looking up at it.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L97-L103",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "color_leaving",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The same view. The sky behind her has lost its color. The world is a gray pencil drawing.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L97-L103",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "eyes_only_in_color",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The same view. The lines of the cloud and sky are coming apart like frayed string. Only her eyes are still painted.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L97-L103",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "curled_up_alone",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, very small, curled up, alone in the middle of a huge black space. She has her arms round her knees and her face hidden. Around her the last few lines of the world drift away like ash.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Uriel! Kill me!",
+              "anchor": "below center"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Everything was going to be horrible forever and it was all her fault.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L97-L103",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "layout_intent": "Uriel watches, and does nothing.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "bowed_head",
+              "position": "left"
+            },
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "speaking_softly",
+              "position": "right"
+            }
+          ],
+          "visual_description": "In a colorless world, Thamiel, at the right, chest up, sits on the edge of the cloud with his legs crossed, the staff resting lightly out of sight, and speaks softly to Sohu, whose bowed dark head is at the left. The second head screams on.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "I was going for ‘kill him’, but your way works too, actually.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "I don’t care at all about you. I wanted to see whether Uriel did.",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L104-L112",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "no_expression",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, the only gold left in a gray world. There's no expression on it at all.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "off_panel",
+              "text": "He could stop this at any time.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L104-L112",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "no_expression",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Exactly the same view of Uriel's face. Nothing has changed, except that far down in one eye there's a tiny reflection of a curled-up child.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "off_panel",
+              "text": "And he hasn’t even changed his expression.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L104-L112",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "businesslike",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Thamiel, chest up, stands and straightens his cuffs. Color starts to creep back in at the edges.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "type": "speech",
+              "text": "You don’t need to kill me today. I think it will be more interesting watching you explain yourself to Sohu.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L104-L112",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "fists_clenched",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, fists clenched at the edge of the panel, sea boiling around his waist. Below, a small ring on the water where something has dived in.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "GO AWAY, THAMIEL.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L104-L112",
+          "critical_info_ids": [
+            "info-1406"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "layout_intent": "Sohu forgives him, and asks to learn how to fight.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "exhausted",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "lost",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, chest up, lies on her back on the cloud, pale and exhausted, one arm over her eyes against the light. Uriel's huge face leans over her at the right, blocking the whole sky, bright as a sunrise and lost for what to do.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "HE WANTED ME TO DO SOMETHING BAD TO SAVE YOU. I DID NOT. I AM SORRY.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I…trust you to do the right thing.",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L113-L129",
+          "critical_info_ids": [
+            "info-1407"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "tears_come",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, has rolled over and clutches the edge of the cloud. The tears have finally come.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Please don’t let him hurt me again. Please don’t let me die.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L113-L129",
+          "critical_info_ids": [
+            "info-1407"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "stricken",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's eyes, very close, wide, golden and stricken. He has never been asked for anything so difficult.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM. I WILL TRY TO KEEP YOU SAFE.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L113-L129",
+          "critical_info_ids": [
+            "info-1407"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 10, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "life_jacket_braids",
+              "expression": "fists_and_wet_cheeks",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "sheltering",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, large, waist up, stands on her cloud with wet cheeks, a blanket round her shoulders and both small fists clenched. Uriel, at the right, holds up his cupped hand beside the cloud to shield her from the wind. The cottage window glows behind her, and the sunset comes through the wall of the storm.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I want to learn how to fight.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I WILL TEACH YOU MANY THINGS. BUT YOUR HOMEWORK FOR TONIGHT IS TO REST AND FEEL BETTER.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I think I can try.",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch022.txt:L113-L129",
+          "critical_info_ids": [
+            "info-1407"
+          ]
+        }
+      ]
+    }
+  ]
+}

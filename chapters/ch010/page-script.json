@@ -1,0 +1,854 @@
+{
+  "chapter": "ch010",
+  "title": "Chapter 9: With Art Celestial",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 8,
+  "source_page_story_plan": "chapters/ch010/chapter-plan.md",
+  "script_strategy": "Clarity before word count. Domestic comedy that carries the hardest ideas in the book. Uriel lectures while Sohu cuts up a fish, and the fish keeps proving him right.",
+  "critical_information": [
+    {
+      "id": "info-1001",
+      "description": "Sohu is hungry, and Uriel has no idea how to feed a human.",
+      "source_span": "source/chapters/ch015.txt:L13-L40"
+    },
+    {
+      "id": "info-1002",
+      "description": "Adam Kadmon is the blueprint of everything, and every part contains the whole.",
+      "source_span": "source/chapters/ch015.txt:L41-L62"
+    },
+    {
+      "id": "info-1003",
+      "description": "The ten sephirot are God's machine, and Uriel hacked it.",
+      "source_span": "source/chapters/ch015.txt:L63-L72"
+    },
+    {
+      "id": "info-1004",
+      "description": "The butterflies are migrating, and Uriel sets impossible homework.",
+      "source_span": "source/chapters/ch015.txt:L73-L84"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch015.txt:L3-L21",
+      "story_job": "Uriel begins a lesson, and Sohu is hungry.",
+      "required_information": [
+        "info-1001"
+      ],
+      "reader_state": {
+        "known_before": "Uriel has taken Sohu as his pupil.",
+        "new_information": "Uriel begins a lesson, and Sohu is hungry.",
+        "open_question": "What does an archangel think children eat?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Sohu is hungry."
+      ],
+      "source_lines": {
+        "kept": [
+          "October 3, 1990. Gulf of Mexico.",
+          "I’m hungry.",
+          "I had manna yesterday and the day before. It doesn’t taste like anything!",
+          "UM. SORRY. YOU ARE VERY PICKY.",
+          "We’re in the middle of an ocean! Aren’t there fish or something?",
+          "UM."
+        ],
+        "adapted": [
+          "Shimon bar Yochai spent thirteen years in a cave writing the founding work of kabbalah. This is widely believed to be the origin of the old rabbinic proverb: “Don’t go into the caves.”",
+          "WE SAY THAT MAN WAS MADE IN THE IMAGE OF GOD. BUT GOD IS INEFFABLE AND WITHOUT PHYSICAL FORM. RESOLVE THE PARADOX."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel begins a lesson, and Sohu is hungry.",
+          "visual_brief": "Inside a dark cave, lit by one oil lamp, Shimon bar Yochai, chest up, at the left, writes furiously on a manuscript that has already spilled off his knees and out of sight. His hair stands on end and his eyes burn. He hasn't been outdoors for thirteen years, and it shows.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Shimon bar Yochai spent thirteen years in a cave writing the founding work of kabbalah. This is widely believed to be the origin of the old rabbinic proverb: “Don’t go into the caves.”",
+              "purpose": "Uriel begins a lesson, and Sohu is hungry.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel begins a lesson, and Sohu is hungry.",
+          "visual_brief": "Bright morning in the calm eye of the hurricane, with walls of cloud all around. Sohu, large in the left foreground, sits cross-legged on the edge of her flat white cloud, chin on her fists, monumentally unimpressed. The whole cloud can be seen behind her, with its little cloud cottage and the tied-up kayak. Beyond it Uriel rises waist-deep from the sea at the right, enormous, wings half spread, one finger lifted like a professor.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "WE SAY THAT MAN WAS MADE IN THE IMAGE OF GOD. BUT GOD IS INEFFABLE AND WITHOUT PHYSICAL FORM. RESOLVE THE PARADOX.",
+              "purpose": "Uriel begins a lesson, and Sohu is hungry.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I’m hungry.",
+              "purpose": "Uriel begins a lesson, and Sohu is hungry.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "October 3, 1990. Gulf of Mexico.",
+              "purpose": "Uriel begins a lesson, and Sohu is hungry.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel begins a lesson, and Sohu is hungry.",
+          "visual_brief": "Sohu, chest up, at the left, scowls up at us with her tongue out, holding a white flake of manna at arm's length. Behind her at the right, one huge golden eye looks down, worried.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "I had manna yesterday and the day before. It doesn’t taste like anything!",
+              "purpose": "Uriel begins a lesson, and Sohu is hungry.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "UM. SORRY. YOU ARE VERY PICKY.",
+              "purpose": "Uriel begins a lesson, and Sohu is hungry.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel begins a lesson, and Sohu is hungry.",
+          "visual_brief": "Uriel's face fills the right of the panel, turned downward in concentration, as his gigantic arm plunges into the sea with a great splash. Sohu, tiny at the left on her cloud, leans over the edge to see.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "We’re in the middle of an ocean! Aren’t there fish or something?",
+              "purpose": "Uriel begins a lesson, and Sohu is hungry.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "UM.",
+              "purpose": "Uriel begins a lesson, and Sohu is hungry.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch015.txt:L22-L33",
+      "story_job": "Uriel provides a fish the size of a jeep, and it stares.",
+      "required_information": [
+        "info-1001"
+      ],
+      "reader_state": {
+        "known_before": "Uriel is reaching into the sea.",
+        "new_information": "Uriel provides a fish the size of a jeep, and it stares.",
+        "open_question": "How is she supposed to eat that?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The fish is enormous and alive."
+      ],
+      "source_lines": {
+        "kept": [
+          "That doesn’t help!",
+          "YOU ARE VERY PICKY."
+        ],
+        "adapted": [
+          "AS I WAS SAYING, THE CLAIM THAT HUMANS WERE MADE IN THE IMAGE OF GOD MUST HAVE SOME MORE SUBTLE MEANING. RABBI AKIVA PROPOSED—",
+          "I can’t eat this! It’s staring at me!",
+          "IT IS A FISH. IT IS KOSHER AND FULL OF NUTRIENTS. IT IS STARING BECAUSE IT DOES NOT HAVE EYELIDS."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel provides a fish the size of a jeep, and it stares.",
+          "visual_brief": "Face to face. A giant grouper the size of a jeep lies on the cloud at the right, dripping, filling most of the panel, and stares at Sohu with one lidless eye as big as a dinner plate. It looks resigned. Sohu, at the left, drenched, braids dripping, stares back, nose to nose, frozen.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "AS I WAS SAYING, THE CLAIM THAT HUMANS WERE MADE IN THE IMAGE OF GOD MUST HAVE SOME MORE SUBTLE MEANING. RABBI AKIVA PROPOSED—",
+              "purpose": "Uriel provides a fish the size of a jeep, and it stares.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel provides a fish the size of a jeep, and it stares.",
+          "visual_brief": "Sohu, chest up, both arms flung out toward the fish, looks straight up and shouts.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "I can’t eat this! It’s staring at me!",
+              "purpose": "Uriel provides a fish the size of a jeep, and it stares.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel provides a fish the size of a jeep, and it stares.",
+          "visual_brief": "Uriel's huge, kind, puzzled face, tilted like a bird's, trying hard to be helpful.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "IT IS A FISH. IT IS KOSHER AND FULL OF NUTRIENTS. IT IS STARING BECAUSE IT DOES NOT HAVE EYELIDS.",
+              "purpose": "Uriel provides a fish the size of a jeep, and it stares.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel provides a fish the size of a jeep, and it stares.",
+          "visual_brief": "Extreme close-up of the fish's great eye. It now has a heavy pink eyelid with long lashes, and it is blinking slowly. Sohu's appalled face is reflected in the wet black pupil.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "That doesn’t help!",
+              "purpose": "Uriel provides a fish the size of a jeep, and it stares.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Uriel provides a fish the size of a jeep, and it stares.",
+          "visual_brief": "Uriel's face, chin on one enormous hand, sighs with great patience. In front of him at the bottom, the fish has rolled onto its back with its tongue out.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "YOU ARE VERY PICKY.",
+              "purpose": "Uriel provides a fish the size of a jeep, and it stares.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch015.txt:L34-L41",
+      "story_job": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+      "required_information": [
+        "info-1001",
+        "info-1002"
+      ],
+      "reader_state": {
+        "known_before": "The fish is dead.",
+        "new_information": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+        "open_question": "Can she learn and cook at once?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Adam Kadmon is the blueprint of the universe."
+      ],
+      "source_lines": {
+        "kept": [
+          "They need to be cut apart, and cooked, and covered in bread crumbs, and I like them with ketchup even though Father says it makes me a barbarian."
+        ],
+        "adapted": [
+          "SORRY. IT WAS THE CLOSEST I COULD COME TO BREAD.",
+          "MAN WAS BUILT TO A CELESTIAL BLUEPRINT. WE CALL IT ADAM KADMON. IT IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+          "visual_brief": "Sohu, left of center, chest up, explains humans to an angel as one explains to a toddler, counting on her fingers. Uriel's attentive face fills the background at the right.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "They need to be cut apart, and cooked, and covered in bread crumbs, and I like them with ketchup even though Father says it makes me a barbarian.",
+              "purpose": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+          "visual_brief": "The sky rains kitchen. Sohu, center, large, crouches with her arms over her head and one eye open as knives land point down in the cloud all around her in a perfect outline. Frying pans, whole iron stoves and red ketchup bottles tumble after them, and soft white flakes drift down over everything.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "SORRY. IT WAS THE CLOSEST I COULD COME TO BREAD.",
+              "purpose": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "THUNK! CLANG! THUNK!",
+              "purpose": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+          "visual_brief": "Sohu, chest up, with flakes in her hair, picks up a knife as long as her arm and sizes up the fish like a general before a battle.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+          "visual_brief": "Uriel, happy again, chest up, sketches in the air with one glowing finger. Between his hands hangs the figure of a human being, made only of golden light, with galaxies, trees and rivers inside it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "MAN WAS BUILT TO A CELESTIAL BLUEPRINT. WE CALL IT ADAM KADMON. IT IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE.",
+              "purpose": "Uriel rains down a kitchen, and Sohu picks up a knife.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch015.txt:L42-L48",
+      "story_job": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+      "required_information": [
+        "info-1002"
+      ],
+      "reader_state": {
+        "known_before": "Everything is built from one blueprint.",
+        "new_information": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+        "open_question": "How would anyone notice?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Every part contains the whole."
+      ],
+      "source_lines": {
+        "kept": [
+          "No fish-carving metaphors.",
+          "YOU MUST FIRST CUT THROUGH THE THICK SKIN OF CONTINGENT APPEARANCES BEFORE REACHING THE HEART OF—",
+          "No. Cutting. Metaphors."
+        ],
+        "adapted": [
+          "Aaak! Sorry. I was listening. Really.",
+          "NOVICES BELIEVE YOU CAN CARVE UP THE FEATURES OF THE UNIVERSE, MUCH LIKE CARVING A FISH, AND SIMPLY…",
+          "EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+          "visual_brief": "Sohu, chest up, shrieks and tips backward as a jet of dark fish juice hits her square in the face.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Aaak! Sorry. I was listening. Really.",
+              "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+          "visual_brief": "Uriel's face, noticing nothing, eyes on higher things. At the bottom edge Sohu's small hand is raised, dripping, for silence.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "NOVICES BELIEVE YOU CAN CARVE UP THE FEATURES OF THE UNIVERSE, MUCH LIKE CARVING A FISH, AND SIMPLY…",
+              "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-009",
+              "text": "No fish-carving metaphors.",
+              "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+          "visual_brief": "The idea itself. Uriel's enormous cupped hands hold a glowing human figure. Inside its chest is a whole tree, inside one leaf of the tree is a spiral galaxy, and in the heart of the galaxy is the same tiny human figure again. Sohu, at the lower left, large, has stopped with the knife in midair, bloody to the elbows, her face lit gold. For one second she sees it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "EVERY PART OF THE BLUEPRINT IS CONTAINED IN EVERY OBJECT. THINK OF IT AS A FRACTAL, IN WHICH EVERY PART CONTAINS THE WHOLE.",
+              "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+          "visual_brief": "Uriel, chest up, warming to his theme, one fist raised.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "YOU MUST FIRST CUT THROUGH THE THICK SKIN OF CONTINGENT APPEARANCES BEFORE REACHING THE HEART OF—",
+              "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+          "visual_brief": "Sohu, chest up, spattered, points the knife straight at us with narrowed eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "No. Cutting. Metaphors.",
+              "purpose": "Uriel explains that everything contains everything, with unfortunate metaphors.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch015.txt:L49-L53",
+      "story_job": "Four of everything. Then Sohu opens the heart.",
+      "required_information": [
+        "info-1002"
+      ],
+      "reader_state": {
+        "known_before": "Every object contains the whole blueprint.",
+        "new_information": "Four of everything. Then Sohu opens the heart.",
+        "open_question": "Is it only a coincidence?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Four is an organizing principle, and the heart has four chambers."
+      ],
+      "source_lines": {
+        "kept": [
+          "THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON."
+        ],
+        "adapted": [
+          "FOUR GOSPELS IN THE BIBLE. FOUR LIMBS ON THE HUMAN BODY. FOUR SUITS OF THE TAROT. FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Four of everything. Then Sohu opens the heart.",
+          "visual_brief": "Uriel at the right, face and one raised hand, four fingers spread. From each fingertip hangs a small glowing vision: an open book, a human body with its arms and legs outstretched, a fan of blank cards, and a night sky divided in quarters. Sohu, small at the lower left, has both arms inside the fish and isn't looking.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "FOUR GOSPELS IN THE BIBLE. FOUR LIMBS ON THE HUMAN BODY. FOUR SUITS OF THE TAROT. FOUR QUARTERS OF THE SKY. THE NOVICE CONSIDERS THIS A COINCIDENCE.",
+              "purpose": "Four of everything. Then Sohu opens the heart.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Four of everything. Then Sohu opens the heart.",
+          "visual_brief": "Sohu's face, tongue between her teeth, tugging hard at something out of sight.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Four of everything. Then Sohu opens the heart.",
+          "visual_brief": "Sohu's two small stained hands hold up a dark red fish heart, neatly cut in half.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Four of everything. Then Sohu opens the heart.",
+          "visual_brief": "Sohu's eyes, very close, suddenly wide.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Four of everything. Then Sohu opens the heart.",
+          "visual_brief": "Sohu, large, center, seen past the halved heart in the foreground. Its four chambers are perfectly clear and glow faintly from within. Behind her, blurred and vast, the four visions still hang in the sky from Uriel's fingers, in exactly the same arrangement. She looks from one to the other, and the wind lifts her braids.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE ADEPT UNDERSTANDS THIS IS BECAUSE THE NUMBER FOUR IS AN IMPORTANT ORGANIZING PRINCIPLE OF ADAM KADMON.",
+              "purpose": "Four of everything. Then Sohu opens the heart.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch015.txt:L54-L64",
+      "story_job": "Tens and twenty-twos. Sohu counts her piles.",
+      "required_information": [
+        "info-1002"
+      ],
+      "reader_state": {
+        "known_before": "The fish's heart matched the lesson.",
+        "new_information": "Tens and twenty-twos. Sohu counts her piles.",
+        "open_question": "What can you do with this knowledge?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Knowing the blueprint lets you change the universe."
+      ],
+      "source_lines": {
+        "kept": [
+          "Huh.",
+          "ONCE THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL.",
+          "You’re doing it on purpose now!",
+          "THERE ARE MANY FISH METAPHORS."
+        ],
+        "adapted": [
+          "TEN COMMANDMENTS. TEN FINGERS. TEN CELESTIAL BODIES IN THE SKY.",
+          "TWENTY-TWO BOOKS IN THE HEBREW BIBLE. TWENTY-TWO LETTERS IN THE HEBREW ALPHABET. TWENTY-TWO CONSTELLATIONS IN EACH QUARTER OF THE SKY."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Tens and twenty-twos. Sohu counts her piles.",
+          "visual_brief": "Uriel, chest up, holds up both hands with all ten fingers spread, delighted with them.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "TEN COMMANDMENTS. TEN FINGERS. TEN CELESTIAL BODIES IN THE SKY.",
+              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Tens and twenty-twos. Sohu counts her piles.",
+          "visual_brief": "Uriel, even more delighted, eyes blazing.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "TWENTY-TWO BOOKS IN THE HEBREW BIBLE. TWENTY-TWO LETTERS IN THE HEBREW ALPHABET. TWENTY-TWO CONSTELLATIONS IN EACH QUARTER OF THE SKY.",
+              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Tens and twenty-twos. Sohu counts her piles.",
+          "visual_brief": "Seen from above. Sohu sits back on her heels at the left, wiping her hands on her life jacket, and looks at her neat rows of strange, rubbery, colorful fish organs laid out on the white cloud. There are exactly twenty-two of them, in two rows of eleven. Her finger has stopped in the middle of counting.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Huh.",
+              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Tens and twenty-twos. Sohu counts her piles.",
+          "visual_brief": "Uriel leans in close, his great glowing face lowered and quiet, as if telling her a secret.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "ONCE THE ORGANIZATIONAL PRINCIPLES OF THE UNIVERSE ARE UNDERSTOOD, THEY CAN BE CHANGED. IT IS AS EASY AS SHOOTING FISH IN A BARREL.",
+              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Tens and twenty-twos. Sohu counts her piles.",
+          "visual_brief": "Sohu, chest up, at the stove, a frying pan of gray lumps in one hand, whirls round, pointing the spatula. A thin blue flame burns under the pan.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "You’re doing it on purpose now!",
+              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "THERE ARE MANY FISH METAPHORS.",
+              "purpose": "Tens and twenty-twos. Sohu counts her piles.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch015.txt:L65-L72",
+      "story_job": "Uriel draws God's machine in fire, and admits that he hacked it.",
+      "required_information": [
+        "info-1003"
+      ],
+      "reader_state": {
+        "known_before": "The universe can be changed.",
+        "new_information": "Uriel draws God's machine in fire, and admits that he hacked it.",
+        "open_question": "What happens now that the machine is damaged?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel replaced God's machine with his own."
+      ],
+      "source_lines": {
+        "kept": [
+          "So the whole universe runs on this system of sapphires connected by paths?",
+          "MOST OF IT RUNS ON SAPPHIRES ON PATHS, BUT I USE RUBY ON RAILS FOR THE DATABASES."
+        ],
+        "adapted": [
+          "THE TEN SEPHIROT ARE A SERIES OF JEWELS THROUGH WHICH DIVINE POWER FLOWS FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO PATHS BETWEEN THESE JEWELS.",
+          "Okay. But what does all this mean?",
+          "THIS WAS GOD’S MACHINE FOR CREATING THE WORLD. IT HAD MANY PROBLEMS. SO I HACKED INTO IT AND MADE IT EMULATE A DIFFERENT MACHINE WHICH RUNS THE WORLD MY WAY."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel draws God's machine in fire, and admits that he hacked it.",
+          "visual_brief": "Dusk. Uriel, right of center, tremendous, draws in lines of fire on the sky with one fingertip: ten blazing sapphire globes joined by twenty-two burning paths, in the classic Tree of Life pattern of three columns. Its blue and gold light pours over the sea. Sohu, large in the left foreground in three-quarter back view, frying pan forgotten in her hand, looks up at it with her mouth open.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE TEN SEPHIROT ARE A SERIES OF JEWELS THROUGH WHICH DIVINE POWER FLOWS FROM GOD TO THE FINITE WORLD. THERE ARE TWENTY-TWO PATHS BETWEEN THESE JEWELS.",
+              "purpose": "Uriel draws God's machine in fire, and admits that he hacked it.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-009",
+              "text": "Okay. But what does all this mean?",
+              "purpose": "Uriel draws God's machine in fire, and admits that he hacked it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel draws God's machine in fire, and admits that he hacked it.",
+          "visual_brief": "Uriel, chest up, lit by the fire, says something tremendous in the voice of someone who fixed the office printer.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THIS WAS GOD’S MACHINE FOR CREATING THE WORLD. IT HAD MANY PROBLEMS. SO I HACKED INTO IT AND MADE IT EMULATE A DIFFERENT MACHINE WHICH RUNS THE WORLD MY WAY.",
+              "purpose": "Uriel draws God's machine in fire, and admits that he hacked it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel draws God's machine in fire, and admits that he hacked it.",
+          "visual_brief": "Sohu, chest up, blue and gold light on her face, tries to take this in.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "So the whole universe runs on this system of sapphires connected by paths?",
+              "purpose": "Uriel draws God's machine in fire, and admits that he hacked it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel draws God's machine in fire, and admits that he hacked it.",
+          "visual_brief": "Uriel, chest up, perfectly serious, both palms turned up.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "MOST OF IT RUNS ON SAPPHIRES ON PATHS, BUT I USE RUBY ON RAILS FOR THE DATABASES.",
+              "purpose": "Uriel draws God's machine in fire, and admits that he hacked it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch015.txt:L73-L84",
+      "story_job": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+      "required_information": [
+        "info-1004"
+      ],
+      "reader_state": {
+        "known_before": "Uriel runs the world by hand.",
+        "new_information": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+        "open_question": "How long can he keep it going?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The homework is to learn every human language."
+      ],
+      "source_lines": {
+        "kept": [
+          "Can’t you just let them migrate early?",
+          "THE RESULT WOULD BE TOO HORRIBLE TO IMAGINE.",
+          "YOUR HOMEWORK ASSIGNMENT IS TO LEARN EVERY HUMAN LANGUAGE.",
+          "Um, that’s not something humans can realistically do.",
+          "OH. THEN DO SOMETHING HUMANS ARE GOOD AT. FALL IN LOVE. START A WAR."
+        ],
+        "adapted": [
+          "WE CANNOT TALK NOW. THE BUTTERFLIES ARE MIGRATING."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+          "visual_brief": "Uriel, chest up, jolts upright with his eyes wide and his hands in his hair, like someone who has left the oven on.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "WE CANNOT TALK NOW. THE BUTTERFLIES ARE MIGRATING.",
+              "purpose": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+          "visual_brief": "Sohu, at the left, chest up, looks at one small orange butterfly that has landed on the end of her spatula. Uriel's enormous frightened eye watches it from the right.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Can’t you just let them migrate early?",
+              "purpose": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "THE RESULT WOULD BE TOO HORRIBLE TO IMAGINE.",
+              "purpose": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+          "visual_brief": "Uriel, chest up, already half turned away, both hands deep in streams of golden sparks, talks over his shoulder.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "YOUR HOMEWORK ASSIGNMENT IS TO LEARN EVERY HUMAN LANGUAGE.",
+              "purpose": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+          "visual_brief": "Sohu, chest up, at the left, one finger raised, politely appalled. At the right Uriel's profile is lost in the light and doesn't look round.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Um, that’s not something humans can realistically do.",
+              "purpose": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "OH. THEN DO SOMETHING HUMANS ARE GOOD AT. FALL IN LOVE. START A WAR.",
+              "purpose": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "The butterflies are migrating. Uriel sets homework and forgets that she's there.",
+          "visual_brief": "Night. Sohu, large in the foreground, lies curled up on her cloud under a blanket of cloud-stuff with a thick book, secretly squirting ketchup straight from the bottle onto her tongue, one eye on Uriel to be sure he isn't looking. The remains of dinner have been pushed far away. High above her, out of focus and shining, the archangel moves the lights of the world about with both hands. A cloud of orange butterflies streams past the moon.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

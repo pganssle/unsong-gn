@@ -1,0 +1,53 @@
+# Director Brief — ch010, Page 003
+
+## Page purpose
+Uriel rains down a kitchen, and Sohu picks up a knife.
+
+## Source trace
+- `source/chapters/ch015.txt:L34-L41`
+
+## Reference lock
+- Style guide: `visual-bible/style.md`
+- Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png` and `chapters/ch006/finished-pages/page-001.png`.
+- Character references:
+  - `visual-bible/characters/char-009/reference-card.png` (Sohu, eight years old)
+  - `visual-bible/characters/char-008/reference-card.png` (Uriel)
+- Clothes: Sohu: exactly the clothes on her reference card, black hair in braids.
+- Clothes: Uriel: white robe with gold trim, great golden wings, long golden hair, eyes that glow gold.
+- Art output, unlettered: `chapters/ch010/clean-art/page-003.png`
+- Finished page, after lettering: `chapters/ch010/finished-pages/page-003.png`
+
+## Page layout
+Portrait 2:3 comic page, right-hand side. 4 panels, with the exact sizes in `visual-bible/seating/ch010-panels.json`.
+
+## Panel directives
+- Panel 1 (top, full width, 23% of the page height): Sohu, left of center, chest up, explains humans to an angel as one explains to a toddler, counting on her fingers. Uriel's attentive face fills the background at the right.
+- Panel 2 (middle, full bleed to the page edges, 38% of the page height): The sky rains kitchen. Sohu, center, large, crouches with her arms over her head and one eye open as knives land point down in the cloud all around her in a perfect outline. Frying pans, whole iron stoves and red ketchup bottles tumble after them, and soft white flakes drift down over everything.
+- Panel 3 (bottom left, 44% of the page width, 29% of its height): Sohu, chest up, with flakes in her hair, picks up a knife as long as her arm and sizes up the fish like a general before a battle.
+- Panel 4 (bottom right, 44% of the page width, 29% of its height): Uriel, happy again, chest up, sketches in the air with one glowing finger. Between his hands hangs the figure of a human being, made only of golden light, with galaxies, trees and rivers inside it.
+
+## Staging (overrides any conflicting placement in this brief)
+- People are the subject of every panel, and both of them are funny because they mean it. Show the whole cloud once, on page 1.
+- Uriel stands waist-deep in the sea and never floats. He is five hundred feet tall, so beside Sohu we usually see only his face, or one hand. His eyes are level and glow gold, as on his card.
+- Sohu and her kayak keep the proportions of `chapters/ch003/finished-pages/page-008.png`, panel 3.
+- Sohu is on the left and Uriel on the right, unless a panel says otherwise.
+- The fish is gross and funny, never gory. Its blood is a small dark splash.
+
+## Text directives
+These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.
+
+- Panel 1, 1 (top), Sohu, speech balloon: `They need to be cut apart, and cooked, and covered in bread crumbs, and I like them with ketchup even though Father says it makes me a barbarian.`
+- Panel 2, 1 (left), sfx: `THUNK! CLANG! THUNK!`
+- Panel 2, 2 (top-right), Uriel, Uriel's plaque: `SORRY. IT WAS THE CLOSEST I COULD COME TO BREAD.`
+- Panel 4, 1 (top), Uriel, Uriel's plaque: `MAN WAS BUILT TO A CELESTIAL BLUEPRINT. WE CALL IT ADAM KADMON. IT IS THE BLUEPRINT NOT ONLY FOR MAN, BUT FOR THE ENTIRE UNIVERSE.`
+
+## Image2 prompt
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, exasperation, then mayhem, then grim resolve. Clothes and hair, identical in every panel unless a panel says otherwise. Sohu: exactly the clothes on her reference card, black hair in braids. Uriel: white robe with gold trim, great golden wings, long golden hair, eyes that glow gold. Panel 1 (top, full width, 23% of the page height): Sohu, left of center, chest up, explains humans to an angel as one explains to a toddler, counting on her fingers. Uriel's attentive face fills the background at the right. Panel 2 (middle, full bleed to the page edges, 38% of the page height): The sky rains kitchen. Sohu, center, large, crouches with her arms over her head and one eye open as knives land point down in the cloud all around her in a perfect outline. Frying pans, whole iron stoves and red ketchup bottles tumble after them, and soft white flakes drift down over everything. Panel 3 (bottom left, 44% of the page width, 29% of its height): Sohu, chest up, with flakes in her hair, picks up a knife as long as her arm and sizes up the fish like a general before a battle. Panel 4 (bottom right, 44% of the page width, 29% of its height): Uriel, happy again, chest up, sketches in the air with one glowing finger. Between his hands hangs the figure of a human being, made only of golden light, with galaxies, trees and rivers inside it. The streams of light around Uriel are tiny soft sparks, too small to read as letters. Bottles and books are blank. Uriel stands waist-deep in the sea and never floats. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the top 38%, full width, over sky. Panel 2: the top 18%, full width, over sky. Panel 3: the top 22%, full width, over sky. Panel 4: the top 44%, full width, over sky. Output: `chapters/ch010/clean-art/page-003.png`.
+
+## QC checklist
+- Art: it has no writing, balloons, boxes, frames or sound effects.
+- Art: clothes and hair match the Clothes lines above, and stay the same from panel to panel and page to page.
+- Art: the quiet areas are clear of faces, hands and important objects.
+- Art: Uriel is in the water, not floating, and his eyes glow gold.
+- Art: Sohu looks about eight, with light brown skin and black braids.
+- Lettering: every listed word is present and correctly spelled, in reading order.

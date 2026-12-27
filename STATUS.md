@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-12-26. Update this file whenever a page, chapter, or decision changes state.
+Last updated: 2026-12-27. Update this file whenever a page, chapter, or decision changes state.
 
 Read this first, then `docs/review-checklist.md`, `visual-bible/style.md`, `comic-plan.md`, and `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`.
 
@@ -11,7 +11,7 @@ Read this first, then `docs/review-checklist.md`, `visual-bible/style.md`, `comi
 | Finished pages, finished chapters, and the look of the book | The project owner. Only the owner creates `chapters/chNNN/APPROVED`, and no chapter has one yet. |
 | Staging: rooms, seats, cameras | Two reviewers, once both agree. The owner delegated this on 2026-12-25. |
 | Lettering fixes and repeat reviews of the lettering | The team. No need to ask each time. |
-| Scripts | **Undecided.** The owner hasn't said whether they want to see scripts first. Don't move past the script stage of a new chapter until they do. |
+| Scripts | The team. Gemini reported on 2026-12-26 that the owner doesn't want to review scripts. |
 | Uploading or publishing anything | The project owner. See `rights/PROJECT_RIGHTS.md`. |
 
 ## Where each chapter stands
@@ -21,8 +21,9 @@ Read this first, then `docs/review-checklist.md`, `visual-bible/style.md`, `comi
 | ch001 | 6 finished pages with baked-in lettering. Waiting for the owner's approval. |
 | ch002-ch005 | 14, 13, 6, and 13 finished pages. Most have baked-in lettering in an older style. |
 | ch006 | All 17 pages have people-first art and lettering, with some fixes open. See below. |
-| ch007 | The script has been reviewed, and nothing after it has been released. `visual-bible/seating/ch007-bedroom.md` is a provisional floor plan that nobody has agreed on. |
-| ch008-ch018 | Planned in `comic-plan.md`. |
+| ch007 | All 12 pages are painted and lettered, but not committed or approved. Claude's review (2026-12-27) asks for fixes before the owner sees them. The main one is that Ana's clothes change from page to page. |
+| ch008 | All 12 pages are painted and lettered, but not committed or approved. Claude's review (2026-12-27) asks for a short list of fixes. |
+| ch009-ch018 | Plan, script, storyboard and people-first briefs are written and pass the checks (2026-12-27): 16, 8, 8, 10, 11, 17, 12, 11, 10 and 14 pages, 117 in all. That's the end of Book I. Every image prompt now says what each person wears. Nothing is painted yet. |
 
 ## Chapter 6 in detail
 
@@ -40,7 +41,7 @@ Under the current approach, people come first: painting style comes directly fro
 
 Open fixes from the review of 2026-12-26:
 
-- Erica's T-shirt has lettering on pages 11, 15 and 16, copied from the reference card. Fix the card first.
+- Erica's T-shirt has lettering on pages 15 and 16, copied from the reference card. Fix the card first.
 - Page 8, panel 3: plates and glasses should be soup bowls and mugs, because the pasta arrives on page 9.
 - Page 13, panel 4: the big balloon covers Aaron's hand and hair and runs over the panel border.
 - Page 17, panel 3: Aaron and Ana are kneeling, but they were standing on page 16.

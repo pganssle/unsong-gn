@@ -1,0 +1,1566 @@
+{
+  "chapter": "ch017",
+  "title": "Chapter 16: If Perchance With Iron Power He Might Avert His Own Despair",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch017/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Somebody tells the Comet King the story of the starfish.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-053",
+          "setting_time": "Undated",
+          "characters": [
+            {
+              "id": "extra-child",
+              "outfit": "as_card",
+              "expression": "winding_up",
+              "position": "left"
+            },
+            {
+              "id": "extra-oldman",
+              "outfit": "as_card",
+              "expression": "reasonable",
+              "position": "right"
+            }
+          ],
+          "visual_description": "A child, at the left, and an old man, at the right, both waist up, stand on a beach littered with thousands of starfish. The old man spreads his hands. The child is winding up to throw one.",
+          "dialogue": [
+            {
+              "speaker": "extra-oldman",
+              "type": "speech",
+              "text": "There are millions of starfish. You’ll never be able to make a difference.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L3-L7",
+          "critical_info_ids": [
+            "info-1701"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-053",
+          "setting_time": "Undated",
+          "characters": [
+            {
+              "id": "extra-child",
+              "outfit": "as_card",
+              "expression": "radiant",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The child, chest up, has thrown it and watches it fly with a face full of light.",
+          "dialogue": [
+            {
+              "speaker": "extra-child",
+              "type": "speech",
+              "text": "Made a difference to that one!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L3-L7",
+          "critical_info_ids": [
+            "info-1701"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "slightly high",
+          "transition": "action-to-action",
+          "setting_id": "set-053",
+          "setting_time": "Undated",
+          "characters": [
+            {
+              "id": "char-021",
+              "outfit": "dark_cloak",
+              "expression": "hands_and_silhouette",
+              "position": "center"
+            }
+          ],
+          "visual_description": "At night by lamplight, strong brown hands, large, center, sketch at furious speed on a paper napkin: circles, an ellipse, a slim rocket. Behind them, out of the light, is the dark outline of a tall figure with white hair. Outside the window hangs an enormous moon.",
+          "dialogue": [
+            {
+              "speaker": "char-021",
+              "type": "speech",
+              "text": "Even a small change to the moon’s orbit could prevent the tidal cycle. Perhaps twenty million instances of the Wrathful Name… no, it still wouldn’t be enough. We’d need a better rocket.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I remember when I told the Comet King this story. He got very quiet.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L3-L7",
+          "critical_info_ids": [
+            "info-1701"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-053",
+          "setting_time": "Undated",
+          "characters": [
+            {
+              "id": "char-021",
+              "outfit": "dark_cloak",
+              "expression": "silhouette_smiling",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The tall figure, seen from behind in silhouette against the moonlit window, has turned the edge of one cheek, just enough to show that it's lifted in a smile. The napkin has gone from the desk, and a footman is tiptoeing out of the door with it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
+              "anchor": "left"
+            },
+            {
+              "text": "—Sohu West, The Comet King: A Hagiography",
+              "anchor": "left, below"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L3-L7",
+          "critical_info_ids": [
+            "info-1701"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Sohu wakes up covered in runes.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "panicking",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "busy",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, large, waist up, in her nightgown and cardigan, tears out of her cottage and skids to a stop on the very edge of the cloud, arms wheeling. Her face, hands and forearms are covered with big dark brushstroke marks. Uriel, at the right, is bent over something far below with a worried frown and hasn't looked round.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Uriel! Uriel! What’s happening?",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L10-L15",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "vexed_by_icebergs",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, holds a tiny iceberg between finger and thumb and moves it carefully to one side.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE ICE IS CALVING IN ANTARCTICA. IT IS VERY ANNOYING. I CANNOT EVEN REMEMBER WHY I PUT A CONTINENT THERE. NOBODY EVER USES IT.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L10-L15",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "look_at_me",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, holds both marked arms up in front of her marked face.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "No, to me! Look!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L10-L15",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "arms_still_up",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "shy",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, at the right, chest up, turns and leans in. He's shy, and he looks at his own fingers. Sohu, at the left, chest up, waits with her arms still in the air.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "OH. YES. YESTERDAY. YOU TRUSTED ME EVEN THOUGH YOU WERE HURT VERY BADLY. PEOPLE DO NOT USUALLY DO THAT. I…THANK YOU.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L10-L15",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Uriel explains his present.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "mouth_open",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "shy_pride",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, right of center, huge, beams down with the shy pride of a child who has made his mother a card. Sohu, at the lower left, chest up, small, looks up with her mouth open.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I WANTED TO DO SOMETHING NICE FOR YOU. YOU SAID ‘PLEASE DON’T LET ME DIE’. NOW YOU ARE IMMORTAL. IT WAS VERY HARD.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L16-L30",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "running_in_circles",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu runs in circles on her cloud, shown three times in one panel, braids flying, arms in the air.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I meant I didn’t want to die right then! Not I didn’t want to die ever!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L16-L30",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "helpful",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, watches her go round. He's trying very hard to be helpful.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "IF YOU EVER FEEL LIKE DYING, LET ME KNOW. THAT IS ACTUALLY MUCH EASIER THAN GRANTING IMMORTALITY.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L16-L30",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "glad",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, glad to have good news.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "PLEASE DO NOT WORRY. I MADE SURE YOU WILL NOT GROW OLDER.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L16-L30",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "from_behind_stopped",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, seen from behind. She has stopped dead in the middle of a step. One braid is still swinging.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Wait. Not grow older at all.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L16-L30",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Eight years old for ever.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "understanding_arrives",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu's face, enormous, center, filling the page from edge to edge. A little girl's round cheeks, dark marks across the brow, one loose front tooth just showing, and in her dark eyes the whole of what this means arriving slowly. Reflected in each eye is a tiny golden angel, smiling.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "You mean I am going to be eight years old forever?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L31-L42",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "smile_failing",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up. The smile hangs on for a moment by itself.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L31-L42",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "shaking_his_finger",
+              "position": "center"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "finger_only",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, chest up, grabs the tip of one enormous finger in both arms and shakes it.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Trust me this is really important take it back take it back now.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L31-L42",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "He can't take it back.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "waiting_arms_folded",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "evasive",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, at the right, looks everywhere except at Sohu and talks very fast, with glowing diagrams tangling round his head. Sohu, at the left, chest up, folds her marked arms and waits.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM, ACTUALLY, IT IS NOT ALWAYS POSSIBLE TO RETRACE A COMBINATION OF SPIRITUAL PATHS WITHOUT SOLVING AN NP-COMPLETE PROBLEM THE SIZE OF THE UNIVERSE.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Are you saying you can’t take it back?",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L43-L61",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "guilty",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, eyes sliding away.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "MAYBE. SORT OF. YES.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L43-L61",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "howling",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, sits down on the cloud with a bump and howls, fists in her eyes, like the eight-year-old that she is.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L43-L61",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "forgiving_through_tears",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "wretched",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, chest up, sniffing, wipes her nose on her cardigan. Uriel, at the right, has sunk down until his chin is on the edge of the cloud beside her, wings drooping, the most wretched creature in the universe. She has put one small marked hand on his nose.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I DON’T THINK I AM A VERY GOOD FRIEND.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "It’s…okay. You tried to help, I guess.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU SEEMED SO SCARED.",
+              "anchor": "right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L43-L61",
+          "critical_info_ids": [
+            "info-1702"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "Why Uriel didn't save her.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "asking_at_last",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, eyes red, asks what she has wanted to ask since yesterday.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Why did you let Thamiel do that to me? Why didn’t you just kill him?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L62-L71",
+          "critical_info_ids": [
+            "info-1703"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "very_tired",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, very tired.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM. I AM TRYING TO KEEP THE WORLD FROM ENDING.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L62-L71",
+          "critical_info_ids": [
+            "info-1703"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-052",
+          "setting_time": "Before history",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "young_calculating",
+              "position": "left"
+            },
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "unruffled",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The War in Heaven. In the foreground Thamiel, at the right, large, waist up, black suit unruffled, stands with his iron staff among fallen archangels whose broken wings lie heaped like snow. His second head, on the right of his neck, screams silently. At the left one last angel, Uriel, waist up, much younger, on his knees, isn't looking at the enemy. He's looking at a sum that he has scratched in the dust.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "ALL OF THE ARCHANGELS FOUGHT THAMIEL, AND THAMIEL WON. I DID NOT LIKE THIS RESULT.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L62-L71",
+          "critical_info_ids": [
+            "info-1703"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-052",
+          "setting_time": "Before history",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "quietly_stubborn",
+              "position": "center"
+            },
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "turning_flat",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, center, waist up, alone, pulls a bright net of numbers and curves over the whole burning sky, like someone drawing a sheet over a bed. At the right Thamiel, reaching for him, is turning flat and pale like a picture in a book.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "SO I CONVERTED THE WORLD FROM DIVINE LIGHT TO MATHEMATICS. ANGELS AND DEMONS COULD NOT EXIST IN ANY MORE THAN A METAPHORICAL WAY.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L62-L71",
+          "critical_info_ids": [
+            "info-1703"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Then we broke it, and now it's running down.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-052",
+          "setting_time": "December 24, 1968",
+          "characters": [],
+          "visual_description": "Three astronauts, chest up, crammed in a tiny capsule, read aloud from a small book. Cracks of white light spread across the window behind them.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "voiceover",
+              "text": "And then we crashed Apollo 8 into the edge of the world.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L72-L77",
+          "critical_info_ids": [
+            "info-1703",
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-052",
+          "setting_time": "December 24, 1968",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "catching_it",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, throws both arms round a gigantic golden wheel that's coming off its axle, eyes wide.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L72-L77",
+          "critical_info_ids": [
+            "info-1703",
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "lit_from_below",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "showing_her",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Uriel, at the right, waist up, holds open his cupped hands. In them lies a pool of liquid gold light, much smaller than the hands, trickling away between his fingers in bright threads. Sohu, at the left, chest up, leans over the edge of her cloud to look, her marked face lit gold from below.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Can your reservoir of divine light run out?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YES. IN ABOUT FIFTY YEARS. EACH GREAT MIRACLE I PERFORM DEPLETES IT FURTHER.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L72-L77",
+          "critical_info_ids": [
+            "info-1703",
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "very_quiet",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, very quiet.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "What happens when it collapses?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L72-L77",
+          "critical_info_ids": [
+            "info-1703",
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "stating_a_fact",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, stating a fact.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "HUMAN TECHNOLOGY CEASES TO WORK. THAMIEL BECOMES INVINCIBLE. THE WORLD ENDS.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L72-L77",
+          "critical_info_ids": [
+            "info-1703",
+            "info-1704"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Thamiel's plan, and Uriel's.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-052",
+          "setting_time": "Before history",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "tempted",
+              "position": "left"
+            },
+            {
+              "id": "char-016",
+              "outfit": "black_suit_black_tie",
+              "expression": "offering_his_chest",
+              "position": "right"
+            }
+          ],
+          "visual_description": "As Uriel tells it. Thamiel, at the right, chest up, smiling thinly, spreads his arms and offers his chest to Uriel's flaming sword. Uriel, at the left, chest up, has the sword drawn back, and gold is pouring down its blade and off the end into nothing.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "THIS IS HIS PLAN. EVERY TIME I KILL HIM, IT TAKES YEARS OFF THE LIFESPAN OF THE UNIVERSE. THEN HE RECOALESCES A FEW WEEKS LATER UNHARMED.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L75-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "small_general",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, paces with her hands behind her back like a small general.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Oh. So how do we prevent that?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L75-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "honest",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM NOT SURE THAT WE DO. HE IS THE LEFT HAND OF GOD.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L75-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "brightens",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, brightens.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "MAYBE THE COMET KING WILL COME UP WITH SOMETHING BEFORE THEN.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L75-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "has_to_admit_it",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, opens her mouth to argue, thinks about it, and has to admit that it's reasonable.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "That’s your plan?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "off_panel",
+              "text": "IT IS A GOOD PLAN.",
+              "anchor": "right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Okay. Fair.",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L75-L95",
+          "critical_info_ids": [
+            "info-1704"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "An archangel who doesn't believe that God will help.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "quoting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, one finger raised, quoting.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Matthew 19:26. With God, all things are possible.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L96-L111",
+          "critical_info_ids": [
+            "info-1705"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "broken_window",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, chest up, fidgets like a boy who has broken a window.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM. I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L96-L111",
+          "critical_info_ids": [
+            "info-1705"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "scandalized",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, scandalized.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "You can’t be a deist! You’re an archangel!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L96-L111",
+          "critical_info_ids": [
+            "info-1705"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "small_voiced",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, small-voiced.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM NOT A VERY GOOD ARCHANGEL.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L96-L111",
+          "critical_info_ids": [
+            "info-1705"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium close-up",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "looking_at_him",
+              "position": "lower left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "very_lonely",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel, center, seen from the chest up, huge and very lonely, looks up past us at the cracked sky. The storm has opened above him, and there's only empty blue and the fine golden web. Sohu, small on her cloud at the lower left, is looking not at the sky but at him.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L96-L111",
+          "critical_info_ids": [
+            "info-1705"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "Sohu decides what she will teach him.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "fierce",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, on her feet now, wind in her braids.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I believe God will save us! Think how fantastically unlikely all of this is. You think it’s all a coincidence?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L112-L124",
+          "critical_info_ids": [
+            "info-1705",
+            "info-1706"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "truthful",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, truthful.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YES.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L112-L124",
+          "critical_info_ids": [
+            "info-1705",
+            "info-1706"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "hand_on_heart",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sohu, chest up, hand on her heart.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Lamentations 3:24. ‘The Lord is my portion, therefore I will place my hope in Him.’",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L112-L124",
+          "critical_info_ids": [
+            "info-1705",
+            "info-1706"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "deadpan",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Uriel's face, close, deadpan. It's the first real joke that he has ever made, and he doesn't know it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I DO NOT THINK THAT WORKED VERY WELL, BASED ON WHAT THEY TITLED THEIR BOOK.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L112-L124",
+          "critical_info_ids": [
+            "info-1705",
+            "info-1706"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-008",
+          "setting_time": "October 11, 1990",
+          "characters": [
+            {
+              "id": "char-009",
+              "outfit": "white_nightgown_blue_cardigan_braids",
+              "expression": "laughing_tearful",
+              "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_gold_wings",
+              "expression": "sidelong_look",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sohu, at the left, large, waist up, sits on the edge of her cloud, swinging her feet over the drop, laughing with tears still on her marked cheeks. Uriel, at the right, has turned back to his glowing wheels and threads, but one golden eye has slid sideways to look at her. Morning sun pours into the eye of the storm.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I’m going to teach you to have faith. And how to do knock-knock jokes properly. That’s what I’m going to teach you.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM SORRY. I AM NOT VERY GOOD AT FAITH FOR AN ARCHANGEL.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch025.txt:L112-L124",
+          "critical_info_ids": [
+            "info-1705",
+            "info-1706"
+          ]
+        }
+      ]
+    }
+  ]
+}

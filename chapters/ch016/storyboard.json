@@ -1,0 +1,1377 @@
+{
+  "chapter": "ch016",
+  "title": "Chapter 15: O Where Shall I Hide My Face?",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch016/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Ana reaches Ione and lets the enemy come to her.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "horrified_by_farms",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Ana, left of center, chest up, in the back of a cab, forehead on the window, stares out in deep horror at mile after mile of moonlit cabbages.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "We Bay Arians think of the Central Valley as a nightmarish stretch of endless farms. So far nothing Ana had seen had changed her mind.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L3-L29",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "sizing_up",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Under the lights of a lonely gas station, Ana, chest up, donut-stained, looks up and down an empty street with her thumbs in her backpack straps.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "There wasn’t anything that looked like a secret detention facility. She supposed that was what made it secret.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L3-L29",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "starting_to_smile",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, chest up, takes a deep breath and starts to smile. A thin skin of silver light runs over her cheek.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“In America, you can always find a party. In Soviet Russia, Party can always find you!” Ana spoke the Bulletproof Name.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L3-L29",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_pleased",
+              "position": "left"
+            },
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "searching",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Headlights sweep in. Ana, at the left, chest up, is a faint see-through outline leaning on a gas pump with her arms folded, pleased with herself. At the right three officers climb out of a white van and shine flashlights straight through her.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then she spoke the Spectral Name and became invisible.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L3-L29",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Breaking in turns out to be harder than it is in stories.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_frozen",
+              "position": "left"
+            },
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "eating",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, chest up, reaches for the handle of the van's door. Through the window the driver, an inch away, is looking right at it and eating a sandwich.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L30-L35",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_dread",
+              "position": "center"
+            },
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "sitting_down",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana imagines it: she, a faint outline, sits rigid on the van's bench while a very large officer lowers himself into her lap.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She was worried someone would try to sit in her lap.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L30-L35",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_disgust",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Red tail lights. Ana, a faint outline, chest up, stands alone in the exhaust with her arms hanging.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "This was harder than it was in stories.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L30-L35",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "grim_determination",
+              "position": "center"
+            }
+          ],
+          "visual_description": "In the bright shop, Ana, solid again, chest up, slaps a crumpled banknote on the counter in front of a box of chocolate donuts with grim determination.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L30-L35",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "idea_lands",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, center, chest up, trudges toward us down a moonlit road with chocolate all over her mouth, chewing. An idea has just landed, and she has stopped with one foot in the air.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In America, Mohammed goes to mountain. In Soviet Russia, mountain comes to you. Or whatever.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L30-L35",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "From the sky she sees a van drive into a hill.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "shooting_up",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, chest up, shoots up out of the frame, cardigan flying over her head, eyes squeezed shut.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She spoke the Ascending Name.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L36-L38",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "high shot",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "boots_only",
+              "position": "top"
+            }
+          ],
+          "visual_description": "Very far below, a white van the size of a toy drives straight into the side of a hill. In the foreground at the top are the toes of Ana's boots, a faint outline.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Bingo.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L36-L38",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-048",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "terrified_grin",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana walks on air. She's large, center, seen from slightly below, a luminous see-through outline striding across the night with her arms out for balance, one foot confidently ahead of the other on nothing at all. The moon shines through her. Far beneath her are the sleeping valley, tiny lights and dark hills, and above her is the fine golden web of the sky. She's terrified, and she is grinning like a six-year-old.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana Thurmond started walking on air.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L36-L38",
+          "critical_info_ids": [
+            "info-1601"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "She slips inside, and something is terribly wrong.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_tired",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, chest up, sits behind a bush on the hillside, eyes ringed with tiredness, shaking the last crumbs from the donut box into her mouth.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She wished she’d eaten more donuts when she had the chance.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L39-L43",
+          "critical_info_ids": [
+            "info-1602"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-049",
+          "setting_time": "Imagined",
+          "characters": [],
+          "visual_description": "As Ana imagines it: a tall crowned figure on a white horse, seen only from behind, lifts a flaming sword before an army, and has one hand in a box of donuts.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She wondered if the Comet King ever rode into battle wishing he’d eaten more donuts beforehand.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L39-L43",
+          "critical_info_ids": [
+            "info-1602"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_squeezing",
+              "position": "left"
+            },
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "yawning",
+              "position": "right"
+            }
+          ],
+          "visual_description": "A door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard, chest up at the right, yawns.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L39-L43",
+          "critical_info_ids": [
+            "info-1602"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_stricken",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Inside. Ana, a faint outline, center, chest up, has stopped as if she'd walked into a wall. The long concrete corridor behind her bends very slightly, and every shadow in it leans the same way, away from her and down into the dark.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "It was like a heartbeat slightly out of rhythm. It was like a black hole just out of view, sucking in everything good about the universe.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L39-L43",
+          "critical_info_ids": [
+            "info-1602"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "She finds Aaron, and loses him in the same breath.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_searching",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, at the left, chest up, feels her way along the corridor wall with one hand. A thread of pale blue light runs from her temple into the dark ahead.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "telepathy",
+              "text": "[Aaron? I’ve come to save you. Are you there?]",
+              "anchor": "right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L44-L47",
+          "critical_info_ids": [
+            "info-1602",
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_joy",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, very close. A thread of gold light answers and touches her forehead. Her whole face lights up.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[Ana! I can take care of myself…maybe…Ana, get out!]",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L44-L47",
+          "critical_info_ids": [
+            "info-1602",
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_cut_off",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The same. The gold thread snaps like a hair. Her smile is still there, with nothing behind it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And then his mental trace vanished from her mind.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L44-L47",
+          "critical_info_ids": [
+            "info-1602",
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_not_breathing",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "grim",
+              "position": "right"
+            }
+          ],
+          "visual_description": "A steel door has swung open. Malia Ngo, at the right, chest up, very small, in her purple dress and pearls, steps out with a grim face, looking at the floor. Ana, a faint outline, at the left, chest up, has flattened herself against the opposite wall two feet away with both hands over her mouth. Every line in the corridor leans toward Ngo.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Holy euphemism, thought Ana, that’s Director-General Malia Ngo.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L44-L47",
+          "critical_info_ids": [
+            "info-1602",
+            "info-1603"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "Ngo looks her in the eye.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_recoiling",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "looking_straight_at_her",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Malia Ngo's face, enormous, looks straight up into ours. Dark, wide-set, lightless, unblinking eyes, silver-streaked hair, pearls. She isn't angry. She's interested. The walls curve in around her. At the left edge is Ana's faint outline in profile, recoiling, eyes huge.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "Who are you and why are you invisible?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L48-L52",
+          "critical_info_ids": [
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "boots_only",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana's boots, a faint outline, skid round on the concrete.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Malia Ngo was what was horribly wrong. Ana ran.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L48-L52",
+          "critical_info_ids": [
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "commanding",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo, chest up, points at what looks like empty air.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "Lock down everything!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L48-L52",
+          "critical_info_ids": [
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "completely_lost",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Four officers, chest up, turn in four different directions with their guns drawn, completely lost.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L48-L52",
+          "critical_info_ids": [
+            "info-1603"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Out of the hill, past bad shooting and one unlucky guard.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "thrown_backward",
+              "position": "center"
+            },
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "startled",
+              "position": "sides"
+            }
+          ],
+          "visual_description": "Ngo, center, waist up, has snatched a pistol from an officer and fired it with both hands. The recoil throws her backward off her feet into the arms of two startled guards, one shoe in the air. The bullet has hit a lamp, miles off target.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BANG!",
+              "anchor": "top-right"
+            }
+          ],
+          "source_span": "source/chapters/ch024.txt:L53-L55",
+          "critical_info_ids": [
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "squinting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A guard on a stool by the exit, chest up, squints hard at empty air, on the alert for invisible people.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "A guard was clearly doing his best to watch out for invisible people.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L53-L55",
+          "critical_info_ids": [
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 12, 2017, small hours",
+          "characters": [
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "punched",
+              "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "fist_only",
+              "position": "left"
+            }
+          ],
+          "visual_description": "The same guard's face, squashed sideways by a faint see-through fist.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "POW!",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch024.txt:L53-L55",
+          "critical_info_ids": [
+            "info-1603"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "pointing",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_half_laughing",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Night air. Ana, a faint outline, large, at the right, bursts out of the opening door in the hillside toward us, nursing her knuckles, half laughing with fright. Behind her at the left, small in the lit doorway, Ngo is already pointing.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L53-L55",
+          "critical_info_ids": [
+            "info-1603"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Ngo calls after her, and sounds as if she means it.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_ducking",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, right of center, large, waist up, crashes through dry brush, arms over her face. A ball of white fire from the left goes past her ear and singes her loose hair. In the distance flashlights bob the wrong way.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ngo, a quick learner, used the Fulminant Name.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "FWOOOSH!",
+              "anchor": "left"
+            }
+          ],
+          "source_span": "source/chapters/ch024.txt:L55-L62",
+          "critical_info_ids": [
+            "info-1604"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "pleading",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo, chest up, at the edge of the scrub, purple dress caught on thorns, out of breath, hair coming down, calls into the dark with her hand held out, palm up. There's nothing false in her face.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "Who are you? I won’t hurt you! We’re on the same side. This is important, I swear!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L55-L62",
+          "critical_info_ids": [
+            "info-1604"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_listening",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, chest up, flat against a rock with cold creek water up to her knees, listens over her shoulder.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "off_panel",
+              "text": "Please, I just want to talk!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L55-L62",
+          "critical_info_ids": [
+            "info-1604"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_skeptical",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, center, chest up, runs toward us again, jaw set, with the deepest skepticism.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Right. She believed that one.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L55-L62",
+          "critical_info_ids": [
+            "info-1604"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "A wind comes from nowhere.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "concentrating",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo, very close, lips moving, white light gathering between her raised hands.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L63-L65",
+          "critical_info_ids": [
+            "info-1605"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_bracing",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, very close, running, teeth clenched and eyes screwed shut, waiting for it.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L63-L65",
+          "critical_info_ids": [
+            "info-1605"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "hurled_backward",
+              "position": "left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_untouched",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The wind. Grass, dust, branches and leaves explode in a great spiral round Ana, at the right, large, a faint outline whose hair and cardigan stand straight up, and who is perfectly untouched at the center of it. At the left Ngo is hurled backward off her feet, arms wide, pearls flying up, and guards tumble like bowling pins.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Tempestuous Name. But how?",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "WHOOOOOM",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch024.txt:L63-L65",
+          "critical_info_ids": [
+            "info-1605"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-049",
+          "setting_time": "May 12, 2017, before dawn",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "looking_back",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Sunrise over bare golden hills. Ana, center, chest up, solid again, walks backward toward us, looking back the way she came. The grass is perfectly still, and there's nobody there.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L63-L65",
+          "critical_info_ids": [
+            "info-1605"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "Ana wakes up in Oakland, and Sarah has gone.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-050",
+          "setting_time": "May 12, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "looking_at_nothing",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, center, chest up, lies on her side on top of a hotel bedspread in her muddy clothes, eyes open, looking at nothing. There are leaves in her hair.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In Oakland she got a hotel room and lay in bed without talking or moving or really thinking for a few hours.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1606"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-050",
+          "setting_time": "May 12, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "only_a_little_surprised",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Seen from inside the open backpack: Ana's face, chest up, hair wet from the shower, looks down at us. There's nothing in here but an empty donut box.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Sarah was no longer in her bag. She was a little surprised, but only a little.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1606"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-050",
+          "setting_time": "May 12, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "eating_seriously",
+              "position": "center"
+            }
+          ],
+          "visual_description": "In a sunny diner, Ana, chest up, bruised and clean, eats an enormous stack of pancakes with great seriousness.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Let the conspirators play their games. She was done.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1606"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-050",
+          "setting_time": "May 12, 2017",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "thought_of_somewhere",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Ana, left of center, chest up, steps out of the diner into the wind and turns up the collar of her cardigan. She's looking west, down a long street that ends in white fog. She has thought of somewhere.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ithaca wasn’t safe. Her parents’ house wasn’t safe. Nowhere in the global community was safe for her. But there were other options.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L66-L69",
+          "critical_info_ids": [
+            "info-1606"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "Ana walks out of the lands of men.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-051",
+          "setting_time": "May 12, 2017, late afternoon",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_calm",
+              "position": "center"
+            },
+            {
+              "id": "extra-officers",
+              "outfit": "as_card",
+              "expression": "looking_over_her",
+              "position": "sides"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, chest up, walks between two guards in a watchtower's shadow. They look out over her head with binoculars.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L70-L73",
+          "critical_info_ids": [
+            "info-1606"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-051",
+          "setting_time": "May 12, 2017, late afternoon",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "invisible_seen",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, a faint outline, chest up, stops. Far off above the fog, a single gigantic eye at the tip of a pyramid tower has turned and is looking straight at her.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The eye in the Transamerica Pyramid fixed its gaze on her for an instant.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L70-L73",
+          "critical_info_ids": [
+            "info-1606"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-051",
+          "setting_time": "May 12, 2017, late afternoon",
+          "characters": [
+            {
+              "id": "char-002",
+              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
+              "expression": "unafraid",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ana, solid again, large, center, seen from behind in three-quarter view with her face turned to the light, walks down the middle of the empty upper deck of the Bay Bridge into a wall of glowing golden fog. Her cardigan and pale hair stream out behind her, and her backpack hangs empty. Overhead the great cables sweep up and vanish. Far ahead, the tips of a few towers float on the fog like islands. She's small against all of this, she's completely alone, and she isn't afraid.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She was finished with the lands of men.",
+              "anchor": "top"
+            },
+            {
+              "text": "She was going to San Francisco.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch024.txt:L70-L73",
+          "critical_info_ids": [
+            "info-1606"
+          ]
+        }
+      ]
+    }
+  ]
+}

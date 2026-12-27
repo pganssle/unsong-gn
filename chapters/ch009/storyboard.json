@@ -1,0 +1,2441 @@
+{
+  "chapter": "ch009",
+  "title": "Chapter 8: Laughing To Scorn Thy Laws And Terrors",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch009/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Two mapmakers invent a town to catch thieves.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-025",
+          "setting_time": "1930s",
+          "characters": [],
+          "visual_description": "Two mapmakers in shirtsleeves and green eyeshades lean over a huge map at night, seen from across the table, chest up, lit from below by a desk lamp. One holds a pen just above the paper. They've just had a wicked idea, and they grin at each other like schoolboys.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“Love is the law, but it is poorly enforced.” —Reverend Raymond Stevens",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Two mapmakers had just finished the definitive map of New York State. They worried that other people might steal their work.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L3-L8",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-025",
+          "setting_time": "1930s",
+          "characters": [],
+          "visual_description": "Extreme close-up of one mapmaker's inky fingers and pen nib as he adds one tiny dot at an empty crossroads on the map. The map shows only roads, rivers and hills. His delighted eye is reflected in a magnifying glass.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So they combined their initials to make the word AGLOE, and added it as a fake town.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L3-L8",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-025",
+          "setting_time": "1930s",
+          "characters": [],
+          "visual_description": "A few years later, in bright morning. A sturdy storekeeper in an apron, sleeves rolled up, stands at an empty country crossroads, large, waist up. He holds an unfolded map in one hand and a hammer in the other, looks from the map to the bare field, and beams.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "One day a man came to an empty crossroads and decided to build a store there. He looked at his map, and named it the Agloe General Store.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L3-L8",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "The town becomes real, and sixty years later five magicians choose it for a ritual.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-025",
+          "setting_time": "1930s to 2001",
+          "characters": [],
+          "visual_description": "Agloe on a busy summer day. The same storekeeper, older, laughs in the doorway of his shop with a baby on his arm, among farmers, children and a dog, all close together and seen from the waist up. The shop sign above is cropped out.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The store was a success. Soon the town of Agloe sprang up in earnest.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L9-L22",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-025",
+          "setting_time": "1930s to 2001",
+          "characters": [],
+          "visual_description": "An old kabbalist with a long white beard, face close to the page, traces a line with one finger. Five small points of gold light rise from the paper into the air in front of him, and his eyes are enormous.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Atah gibor le olam Elohim: “Thou art mighty forever, O Lord.” Take the initials, and you get AGLOE. This is not a coincidence.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L9-L22",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001",
+          "characters": [],
+          "visual_description": "A gloved hand holds the chalk that is drawing the outline of a country on dark floorboards by candlelight. The gray hem of a robe shows at the edge.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The territory has power over the map, but the map also has power over the territory.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L9-L22",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-025",
+          "setting_time": "March 20, 2001",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "reluctant",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Night. Mark McCarthy, hood up, large in the left foreground in three-quarter back view, leans on his dark twisted staff and looks up a wooded hill at an old mansion with candlelight in its tall windows. We can see half his face, and he doesn't want to go in. Fine golden cracks web the sky behind the clouds.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "March 20, 2001. Tonight the leadership of the American Board of Ritual Magic was holding a special meeting in the hills outside town.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L9-L22",
+          "critical_info_ids": [
+            "info-901"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Mark arrives, and doesn't like the trap door under Wyoming.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "high",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "wary",
+              "position": "left"
+            },
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "composed",
+              "position": "right"
+            },
+            {
+              "id": "extra-daniel",
+              "outfit": "as_card",
+              "expression": "genial",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The one full view of the hall, seen from the south and slightly above. Mark, large in the left foreground, chest up, has just walked in and is lowering his hood, taking it all in. Beyond him on the bare wooden floor lies an exquisite chalk outline map of the United States, state by state, with a heavy brass pendulum hanging from a knotted rope over its middle. In the floor, left of center and toward the far side, is a plain rectangular trap door. Clara and Daniel stand waiting at the right in their gray robes, among dozens of candles.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "Why is there a trap door under Wyoming?",
+              "anchor": "top-center"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Mark McCarthy, Archmage of the West.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L23-L30",
+          "critical_info_ids": [
+            "info-902"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "patient",
+              "position": "left"
+            },
+            {
+              "id": "extra-daniel",
+              "outfit": "as_card",
+              "expression": "thinking_of_wine",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Clara, chest up, hands folded over her staff, as patient as a headmistress. Behind her shoulder Daniel smiles at the thought of wine.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "This was the largest space we could reserve on short notice. The trapdoor’s to the wine cellar. Once we’re done, we can go downstairs and get something to celebrate.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L23-L30",
+          "critical_info_ids": [
+            "info-902"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "slightly high",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "uneasy",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mark, chest up, has walked over to the trap door and looks down past his staff at its edge by his feet, with his mouth turned down.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "I don’t like it. It ruins the ambience.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [
+            {
+              "text": "This was a grave accusation among ritual magicians.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L23-L30",
+          "critical_info_ids": [
+            "info-902"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "unconvinced",
+              "position": "left"
+            },
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "brisk",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Clara has come over to Mark beside the trap door. Clara at the right and Mark at the left, close together and face to face, both chest up and lit by the candles between them. She draws a neat rectangle in the air with one finger. He isn't comforted.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "The trap door is a rectangle. Wyoming is a rectangle. It’s fine.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "I know Alvarez. If we leave him any holes he’s going to slip through them and something awful will happen.",
+              "anchor": "top-left, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L23-L30",
+          "critical_info_ids": [
+            "info-902"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "The other two arrive, and nobody else is worried.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "tense",
+              "position": "left"
+            },
+            {
+              "id": "extra-ronald",
+              "outfit": "as_card",
+              "expression": "dry_amusement",
+              "position": "center"
+            },
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "almost_smiling",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ronald Two Hawks, large, center, strolls in with his tall reddish staff over one shoulder like a fishing rod, one eyebrow raised. Mark, at the left, turns to him, tense. Clara, at the right, nearly smiles. All chest up.",
+          "dialogue": [
+            {
+              "speaker": "extra-ronald",
+              "type": "speech",
+              "text": "I see the doomsaying has already started. Getting all the way here from Olympia was a mess. And for what?",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "The biggest threat that the Board has ever encountered.",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L31-L39",
+          "critical_info_ids": [
+            "info-902"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-ronald",
+              "outfit": "as_card",
+              "expression": "bored",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ronald, chest up, counts off on his fingers, bored.",
+          "dialogue": [
+            {
+              "speaker": "extra-ronald",
+              "type": "speech",
+              "text": "So a low-level magician has gone terrorist. Killed a Senator. Embarrassing. We should have put out a statement and ignored it.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L31-L39",
+          "critical_info_ids": [
+            "info-902"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-carolyn",
+              "outfit": "as_card",
+              "expression": "small_frown",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Carolyn Pace, chest up, has just come in with her pale staff. She has stopped dead and is looking down at the floor with a small frown.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "type": "speech",
+              "text": "There’s a trap door under Wyoming.",
+              "anchor": "top"
+            },
+            {
+              "speaker": "extra-daniel",
+              "type": "off_panel",
+              "text": "Yes, we were just talking about that.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L31-L39",
+          "critical_info_ids": [
+            "info-902"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "solemn",
+              "position": "left"
+            },
+            {
+              "id": "extra-carolyn",
+              "outfit": "as_card",
+              "expression": "focused",
+              "position": "center"
+            },
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "solemn",
+              "position": "right"
+            },
+            {
+              "id": "extra-ronald",
+              "outfit": "as_card",
+              "expression": "solemn",
+              "position": "center"
+            },
+            {
+              "id": "extra-daniel",
+              "outfit": "as_card",
+              "expression": "from_behind",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The five take their places around the chalk circle, seen from low down near the floor. Carolyn, center, large, stands so close to the hanging brass pendulum that her breath touches it. Mark is at the left, Clara at the right, Ronald small at the far left behind, and Daniel's shoulder and staff are in the near right foreground. Their faces have become solemn.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Let’s get started.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The clock read 11:54.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L31-L39",
+          "critical_info_ids": [
+            "info-902"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "The five archmages raise the circle, and the moon answers.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-ronald",
+              "outfit": "as_card",
+              "expression": "invoking",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ronald, chest up, eyes shut, thrusts his reddish pine staff straight toward us.",
+          "dialogue": [
+            {
+              "speaker": "extra-ronald",
+              "type": "speech",
+              "text": "Let no evil approach from the North.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L40-L58",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "watching_shadows",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mark, chest up, thrusts his dark twisted staff toward the right. He's the only one whose eyes are open, and they're on the shadows.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "Let no evil approach from the West.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L40-L58",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-daniel",
+              "outfit": "as_card",
+              "expression": "solemn",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Daniel, seen from behind his shoulder in three-quarter back view, face turned enough to show that his smile has gone, thrusts his smooth creamy staff away from us, toward the center of the circle.",
+          "dialogue": [
+            {
+              "speaker": "extra-daniel",
+              "type": "speech",
+              "text": "Let no evil approach from the South.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L40-L58",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "proud",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Clara, chest up, proud, thrusts her pale oak staff toward the left.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Let no evil approach from the East.",
+              "anchor": "top"
+            },
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Est sit esto fiat.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L40-L58",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-carolyn",
+              "outfit": "as_card",
+              "expression": "ecstatic",
+              "position": "center"
+            },
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "silhouette",
+              "position": "left"
+            },
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "silhouette",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Carolyn, center, huge, seen from low down, throws her head back and lifts her pale gray staff in both hands. Every candle has just gone out, and thin smoke is rising. Through the tall windows behind her, moonlight floods in and breaks on the polished floor into faint silver five-pointed stars, with one six-pointed star around her feet. The other four are awed silhouettes at the edges: Mark at the left, Ronald small at the far left, Clara at the right and Daniel at the near right.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "type": "speech",
+              "text": "Around me flare the pentagrams, and in the center stands the six-rayed star!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Then the moon went back behind a cloud, before anyone could be certain it hadn’t been a coincidence.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L40-L58",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "They condemn Dylan Alvarez and ask to be shown where he is. The pendulum answers.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "cold_hatred",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Clara, at the right, very large, face half silver with moonlight, pronounces judgment with real hatred. Behind her at the left hangs the pendulum, quite still.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Dylan Alvarez, apprentice ritual magician, has broken fellowship with the Board. He has assassinated Senator John Henderson. He has mocked ritual magic as ‘placebomancy’.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Show the location of Dylan Alvarez unto us, O Powers!",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L59-L73",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-daniel",
+              "outfit": "as_card",
+              "expression": "shouting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tight on Daniel's moonlit face, shouting.",
+          "dialogue": [
+            {
+              "speaker": "extra-daniel",
+              "type": "speech",
+              "text": "Show!",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L59-L73",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "shouting_afraid",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tight on Mark's moonlit face, shouting, afraid.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "Show!",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L59-L73",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-ronald",
+              "outfit": "as_card",
+              "expression": "shouting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tight on Ronald's moonlit face, shouting. He isn't bored any more.",
+          "dialogue": [
+            {
+              "speaker": "extra-ronald",
+              "type": "speech",
+              "text": "Show!",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L59-L73",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "shouting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tight on Clara's moonlit face, shouting.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Show!",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L59-L73",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 6,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-carolyn",
+              "outfit": "as_card",
+              "expression": "all_her_strength",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Carolyn, left of center, hurls the great brass pendulum away from her with both arms, robe flying, and is already stepping back out of the circle. It sweeps toward us across the chalk map at the right, trailing a blur, with nobody in its path.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "type": "speech",
+              "text": "SHOW!",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The clock read 12:00.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L59-L73",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 7,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "not_reassured",
+              "position": "left"
+            },
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "satisfied",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The electric lights are on, and the magic has gone. Clara, at the right, dusts off her hands. Mark, at the left, still stares at the pendulum, which hangs at a slant over the south of the map between them. Both chest up.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Well. That was easy.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Amarillo, Texas.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L59-L73",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "The pendulum starts moving again, and it won't stop.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-daniel",
+              "outfit": "as_card",
+              "expression": "rosy_relief",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Daniel, chest up, relaxed and rosy, is already rubbing his hands. Behind his ear the blurred pendulum jerks to the right, toward Arkansas.",
+          "dialogue": [
+            {
+              "speaker": "extra-daniel",
+              "type": "speech",
+              "text": "Someone said something about wine, didn’t they? What are we waiting for? Let’s cele—",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L74-L102",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "dread_confirmed",
+              "position": "left"
+            },
+            {
+              "id": "extra-ronald",
+              "outfit": "as_card",
+              "expression": "baffled",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Mark and Ronald, who have drawn together at the northwest edge of the circle, shoulder to shoulder, chest up, snap their heads round toward us. Ronald is baffled. Mark's worst fear has come true.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "Oh, this isn’t good.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Little Rock, Arkansas.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L74-L102",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-carolyn",
+              "outfit": "as_card",
+              "expression": "horrified",
+              "position": "left"
+            },
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "undignified_leap",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Clara, center, has stepped inside the chalk circle to inspect the pendulum. In the middle of a lecture, she leaps back as the brass pendulum whips through the exact spot where she stood. Her chignon has come loose. Carolyn, at the left, points at it in horror.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Relax. The ritual is over. At this point it’s just random—",
+              "anchor": "top-center"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Lincoln, Nebraska. St. Louis, Missouri.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L74-L102",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "shouting_vindicated",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mark, chest up, shouts at the others with both fists in his own hair.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "I knew this was going to happen! Something’s wrong with the ritual and I told you this was going to happen!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L74-L102",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-carolyn",
+              "outfit": "as_card",
+              "expression": "horrified_whisper",
+              "position": "left"
+            },
+            {
+              "id": "extra-ronald",
+              "outfit": "as_card",
+              "expression": "grim",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Carolyn has joined Ronald at the north edge of the circle. Back to back, chest up, staffs raised, look in opposite directions into the corners of the room.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "type": "speech",
+              "text": "You’re saying Dylan Alvarez has spies in the American Board of Ritual Magic?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-ronald",
+              "type": "speech",
+              "text": "Maybe we’ve been underestimating this guy.",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L74-L102",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        },
+        {
+          "panel": 6,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "furious_denial",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Clara, at the right, furious, face red, hair undone, jabs a finger at us and loses her temper. Behind her at the left, in sharp focus, the pendulum has gone perfectly still. It leans straight at the closed trap door.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "For the last time, Dylan Alvarez is a two-bit hedge wizard who doesn’t know anything about…",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Casper, Wyoming.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L74-L102",
+          "critical_info_ids": [
+            "info-903"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Dylan.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "ecstatic_showman",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Dylan Alvarez, enormous, devilishly handsome, bursts straight up out of the trap door toward us in a shower of splinters and dust, rust-colored robe spread like wings, dark curls flying, a revolver in each hand crossed in front of his chest, grinning with pure delight like a man jumping out of a birthday cake. Golden light from the cellar blazes up from below him. Tiny at the edges, five gray-robed figures recoil with their staffs flying.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "SURPRISE, MOTHERFUCKERS!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L103",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "Dylan shoots two archmages, and Carolyn's magic turns ten bullets aside.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-daniel",
+              "outfit": "as_card",
+              "expression": "silhouette_falling",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A white muzzle flash. Daniel is a black silhouette falling backward, his creamy staff spinning up out of his open hand.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BANG! BANG!",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch014.txt:L104-L106",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-ronald",
+              "outfit": "as_card",
+              "expression": "silhouette_falling",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A second white flash from the other side. Ronald is a black silhouette twisting as he falls, his long braid whipping out, his tall staff snapped in two.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BANG BANG BANG!",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch014.txt:L104-L106",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "impressed",
+              "position": "left"
+            },
+            {
+              "id": "extra-carolyn",
+              "outfit": "as_card",
+              "expression": "serene_defiance",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Carolyn, right of center, large, stands her ground with her eyes closed, drawing a shining figure in the air with her pale staff. Around her, bullets go everywhere but into her: one rings off a candlestick, one splits a rope, one smashes a window pane. Dylan, at the left, fires both guns at her and looks impressed.",
+          "dialogue": [
+            {
+              "speaker": "extra-carolyn",
+              "type": "speech",
+              "text": "Libera nos, Domine. Te rogamus, audi nos.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "It could have been a coincidence.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "BANG! BANG! BANG!",
+              "anchor": "left"
+            }
+          ],
+          "source_span": "source/chapters/ch014.txt:L104-L106",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "having_a_wonderful_time",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Dylan, chest up, tosses the empty guns over his shoulders and catches a long, pale, wildly crooked staff that flies up out of the trap door. He's having a wonderful time.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L104-L106",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [],
+          "visual_description": "Only shadows on the moonlit wall. The shadow of the crooked staff sweeps down, and the shadow of the tall woman's staff breaks beneath it. In the foreground a single candle has just been snuffed out by the wind of it.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CRACK!",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch014.txt:L104-L106",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "Clara fights with holy Latin, and Dylan answers from a beginner's textbook.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "white_hot_fury",
+              "position": "left"
+            },
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "suppressed_laughter",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Clara, at the left, white-hot with fury, hair streaming loose, and Dylan, at the right, dancing, cross staffs in a burst of gold sparks. Their faces are inches apart. She means every word. He is trying not to laugh.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Imperet illi Deus, deprecamur! Defende nos in proelio!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Caecilius est in horto! Servus est in atrio!",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L107-L114",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "hatred",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Clara, chest up, eyes blazing, understands that she is being made fun of.",
+          "dialogue": [
+            {
+              "speaker": "extra-clara",
+              "type": "speech",
+              "text": "Veni in auxilium hominum! Fugite partes adversae!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L107-L114",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "mock_battle_cry",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Dylan, chest up, charges straight at us with the crooked staff over his head, bellowing it like a battle cry.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Cerberus est canis! Canis est in culina!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L107-L114",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "grinning_over_shoulder",
+              "position": "left"
+            },
+            {
+              "id": "extra-clara",
+              "outfit": "as_card",
+              "expression": "too_late",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Dylan, in the left foreground, rolls low out of the way with his robe swirling, looking back over his shoulder with a grin. Behind him the huge brass pendulum, still following him, swings through the place where he was. Clara, a small gray figure at the right with her staff braced, sees it a moment too late.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The pendulum was still tracking his movement.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L107-L114",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "Only Mark is left, and Dylan greets him like an old friend.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "comradely_grimace",
+              "position": "left"
+            },
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "frozen",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Sudden quiet. Dylan, at the left, leans on his crooked staff, barely out of breath, and turns to Mark with a comradely grimace. Mark, at the right, hood down, hasn't moved an inch. Between them the pendulum swings slowly to a stop. Four staffs lie on the floor.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Mark, please tell me you’re as embarrassed by these people as I am.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "I wish I could say I was surprised to see you here.",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L114-L131",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "shaky_defiance",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mark, chest up, holds his robe open with a shaking hand to show a black bulletproof vest.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "Look, I even wore a bulletproof vest.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L114-L131",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "delighted",
+              "position": "left"
+            },
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "trying_to_smile",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Dylan, at the left, throws an arm around Mark's neck, laughing, delighted. Mark, at the right, squashed against him, tries to smile.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Me, hurt you? We went to college together! Compadres para siempre!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "And then you turned weird magical terrorist.",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L114-L131",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "wounded_innocence",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Dylan, chest up, one hand on his heart, wounded innocence itself, with a wicked glint in one eye.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Weird magical freedom fighter, more like!",
+              "anchor": "top"
+            },
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "If I had meant to offer the Senator a bomb removal squad, I would have said bomb removal squad.",
+              "anchor": "center, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L114-L131",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "hysterical_laughter",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mark, very close, laughs much too hard with tears in his wide, terrified eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Mark started laughing, a little longer than could be considered strictly appropriate.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L114-L131",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Dylan asks Mark to join BOOJUM, and Mark looks at the door.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "persuasive",
+              "position": "left"
+            },
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "stiff",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Dylan, at the left, sits on the edge of the open trap door as if it were a bar stool, swinging one boot, twirling his crooked staff, and leans toward Mark as if offering him a job. Mark, at the right, stands very stiffly. Both large.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Your talents are wasted with these people, Mark. I’m putting together a group of…like-minded individuals. We call ourselves BOOJUM.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "BOOJUM? What does that stand for?",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L132-L139",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "sincere_burning",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Dylan, very close, all dark curls and white teeth, absolutely sincere for the space of one sentence.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Solidarity with the oppressed everywhere. You should join us.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L132-L139",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "calculating_escape",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mark's eyes, in close-up, slide sideways toward the exit. A tiny bright doorway is reflected in each.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So enticing, just a few dozen feet away.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L132-L139",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "cheerful_blurred",
+              "position": "left"
+            },
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "fast_arithmetic",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Mark, at the right, chest up, looks back at Dylan. Dylan, at the left, is blurred and cheerful, tipping his head and waiting. Mark's face shows a man doing very fast arithmetic.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If he was going to survive this, he would have to think like Dylan.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "The problem was, Dylan was insane.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L132-L139",
+          "critical_info_ids": [
+            "info-904"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout_intent": "Placebomancy: a ritual works on Reality the way a sugar pill works on a patient.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-027",
+          "setting_time": "1970s",
+          "characters": [],
+          "visual_description": "1970s, under the newly cracked sky. A spotty teenager in a homemade wizard's cloak, waist up, stares at one green shoot that has just sprung from a dead flowerpot. The teenager is more shocked than anyone.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When the sky cracked, people noticed that their spells were starting to actually work.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-027",
+          "setting_time": "1970s to 1990s",
+          "characters": [],
+          "visual_description": "A kindly doctor in a white coat, stethoscope around the neck, holds out one small white pill to a child with a bandaged jaw, who already looks better. Both chest up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Tell a human that a sugar pill will cure their toothache, and the toothache will disappear.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-027",
+          "setting_time": "1970s to 1990s",
+          "characters": [
+            {
+              "id": "extra-wilson",
+              "outfit": "as_card",
+              "expression": "soaked_triumph",
+              "position": "left"
+            },
+            {
+              "id": "extra-shea",
+              "outfit": "as_card",
+              "expression": "quiet_glee",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Two happy, rumpled researchers in a back garden at dusk, waist up, arms flung wide and soaked to the skin in pouring rain. Wilson, at the left, wears a bathrobe as a magician's robe. Shea, at the right, holds up a handful of small blank wooden tiles in triumph.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Tell Reality that a ritual will make rain fall, and it will. Robert Anton Wilson called it placebomancy. Even a demon named with random Scrabble tiles worked.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-027",
+          "setting_time": "1970s to 1990s",
+          "characters": [],
+          "visual_description": "A polished woman in an immaculate gray robe, chest up, smiles warmly at us like someone in a television commercial, one hand on a child's shoulder. Behind her, out of focus, Wilson is being led away by two policemen.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Board had him locked up for unlicensed practice of magic.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-027",
+          "setting_time": "1970s to 1990s",
+          "characters": [],
+          "visual_description": "A young magician in plain street clothes, chest up, holds out empty hands to us in a dim garage. Nothing is happening. He knows that it never will again.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Lose your license, and you couldn’t convince Reality of anything.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L140-L153",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout_intent": "Dylan's secret: he makes himself the protagonist, and the protagonist never dies.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-027",
+          "setting_time": "Before 2001",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "already_smiling",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A younger Dylan in a torn gray apprentice robe, chest up, is thrown out through tall oak doors by two robed officials. He is already smiling.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "All the others expelled from the Board had begged to be let back in. Dylan declared war. And Reality had eaten it up.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L154-L171",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-027",
+          "setting_time": "Before 2001",
+          "characters": [],
+          "visual_description": "A charismatic healer in a colorful tent, chest up, holds a bubbling blue flask up to a crowd whose faces shine with belief.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ambience was only a subset of a stronger power. The power of narrative.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L154-L171",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-027",
+          "setting_time": "Before 2001",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "legendary",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Dylan as he sees himself, painted like the greatest movie poster ever made: gigantic, low angle, robe and curls streaming in the wind, crooked staff raised against a blazing orange sun. Bullets curve politely around him. In the crowd at his feet every face, friend and enemy, looks up at him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He always tried to be the protagonist of whatever story he was in.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "And the protagonist never dies.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L154-L171",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, after midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "grim_understanding",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Back in the hall. Mark, very close, at the left, candlelight on one side of his face. He has understood the rule, and where that leaves him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The protagonist’s old college buddy who has sold out to the establishment has no such protection.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L154-L171",
+          "critical_info_ids": [
+            "info-905"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "layout_intent": "Mark says no, and bets his life that killing him would spoil the story.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "careful_gambit",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mark, chest up, speaks quietly and carefully, looking straight at us. It isn't a plea. It's a chess move.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "I’ve got a wife now. And kids. You’re not going to kill me if I say no, are you?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L172-L184",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "genuinely_offended",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Dylan, chest up, hand on his chest, looks genuinely hurt.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Mark! Don’t be dramatic! Compadres para siempre, remember?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [
+            {
+              "text": "He hadn’t directly answered the question.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L172-L184",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "unreadable",
+              "position": "left"
+            },
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "eyes_shut_waiting",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Mark, at the right, large, has let go of his staff. It is caught in mid-fall. He holds up both empty hands with his eyes shut tight, waiting. Dylan, at the left, face in shadow, watches him, and for once he isn't smiling.",
+          "dialogue": [
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "No. I’m not a terrorist. Kill me if you will.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L172-L184",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "real_affection",
+              "position": "left"
+            },
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "wide_eyed",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Dylan, at the left, hugs Mark hard, cheek to cheek, eyes closed with real affection, a wine bottle sticking out of his robe pocket. Over Dylan's shoulder Mark's eyes are wide open.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "If you ever change your mind about BOOJUM, you know how to find me.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-mark",
+              "type": "speech",
+              "text": "I really don’t.",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L172-L184",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "roaring_with_laughter",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Dylan, in the bright doorway at the right, looks back over his shoulder, roaring with laughter, staff over his shoulder. Night and stars wait outside.",
+          "dialogue": [
+            {
+              "speaker": "char-018",
+              "type": "speech",
+              "text": "Just hang up another pendulum!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L172-L184",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "layout_intent": "Mark thinks he has survived. Then the police arrive.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "sobbing_relief",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mark, center, large, on his knees, hugs his dark twisted staff with both arms and sobs with relief, forehead against the wood. Around him in the candle smoke lie four other staffs.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Mark McCarthy, the last remaining Archmage of North America.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L185-L186",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-025",
+          "setting_time": "Minutes later",
+          "characters": [
+            {
+              "id": "char-018",
+              "outfit": "rust_robe_blue_shirt",
+              "expression": "mock_horror",
+              "position": "center"
+            }
+          ],
+          "visual_description": "At a lonely roadside telephone in the moonlight, Dylan, chest up, talks into the receiver in a hushed, horrified voice, while his face is having the time of its life. He's drinking the wine from the bottle.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They had received an anonymous tip from a man with a slight Mexican accent.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L185-L186",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "not_yet_understanding",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Tight on Mark's wet face as it lifts, lit suddenly from one side by a sweeping red and blue light. He doesn't understand yet.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L185-L186",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-026",
+          "setting_time": "March 20, 2001, near midnight",
+          "characters": [
+            {
+              "id": "extra-mark",
+              "outfit": "as_card",
+              "expression": "horrified_understanding",
+              "position": "center"
+            }
+          ],
+          "visual_description": "From behind the police as they burst in at the right: dark silhouettes, flashlight beams and drawn guns frame Mark, small but brilliantly lit, in the center of the chalk circle. He's still on his knees and hugging his staff. Now he understands.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They would find the man who had killed his four fellow Archmages sitting alone and sobbing among his victims.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch014.txt:L185-L186",
+          "critical_info_ids": [
+            "info-906"
+          ]
+        }
+      ]
+    }
+  ]
+}

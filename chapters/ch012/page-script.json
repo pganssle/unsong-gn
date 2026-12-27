@@ -1,0 +1,967 @@
+{
+  "chapter": "ch012",
+  "title": "Interlude ד + Chapter 11: Drive The Just Man Into Barren Climes",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 10,
+  "source_page_story_plan": "chapters/ch012/chapter-plan.md",
+  "script_strategy": "Clarity before word count. Two pages of dark comedy about the shortest Names of God, then Ana alone for the first time. Fear and grief give way as she finds that she's braver, and less virtuous, than she thought.",
+  "critical_information": [
+    {
+      "id": "info-1201",
+      "description": "The four-letter Name of God kills whoever speaks it.",
+      "source_span": "source/chapters/ch017.txt:L4-L8"
+    },
+    {
+      "id": "info-1202",
+      "description": "There are even shorter Names. Ana suspects that God takes credit only for good and neutral things.",
+      "source_span": "source/chapters/ch017.txt:L9-L24"
+    },
+    {
+      "id": "info-1203",
+      "description": "Ana was out buying milk when UNSONG came, and she's now a fugitive.",
+      "source_span": "source/chapters/ch018.txt:L6-L22"
+    },
+    {
+      "id": "info-1204",
+      "description": "Sarah turns up in her hotel room with instructions and three new Names.",
+      "source_span": "source/chapters/ch018.txt:L23-L33"
+    },
+    {
+      "id": "info-1205",
+      "description": "The Spectral Name makes Ana invisible until she speaks.",
+      "source_span": "source/chapters/ch018.txt:L34-L46"
+    },
+    {
+      "id": "info-1206",
+      "description": "Ana sets out to rescue Aaron.",
+      "source_span": "source/chapters/ch018.txt:L47-L50"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch017.txt:L4-L8",
+      "story_job": "The holiest Name of God is really a way to die.",
+      "required_information": [
+        "info-1201"
+      ],
+      "reader_state": {
+        "known_before": "Names of God do useful things.",
+        "new_information": "The holiest Name of God is really a way to die.",
+        "open_question": "Are there shorter Names?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The Mortal Name kills the speaker."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "The rabbis said the shortest Name was so holy that God would smite any impure person who said it. So once a year they sent the holiest person into the holiest place to say it.",
+          "In 420 years there were three hundred High Priests.",
+          "We call it the Mortal Name. Its power is to kill the speaker.",
+          "Christians shouted it for years, and pronounced it wrong. Thus was an entire religion saved by its inability to pronounce a four-letter word."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The holiest Name of God is really a way to die.",
+          "visual_brief": "The Holy of Holies. The High Priest, large, center, waist up, in white linen and a jeweled breastplate, lays both trembling hands on the golden Ark of the Covenant. His eyes are lifted, he has just drawn breath to speak, and he's sweating. A thick rope is tied firmly around his ankle and leads away out of the panel.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The rabbis said the shortest Name was so holy that God would smite any impure person who said it. So once a year they sent the holiest person into the holiest place to say it.",
+              "purpose": "The holiest Name of God is really a way to die.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The holiest Name of God is really a way to die.",
+          "visual_brief": "Just outside a heavy embroidered curtain, two younger priests, chest up, listen with their heads on one side. There has been a thud. One raises an eyebrow at the other. The slack rope lies in their hands.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In 420 years there were three hundred High Priests.",
+              "purpose": "The holiest Name of God is really a way to die.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "thud",
+              "purpose": "The holiest Name of God is really a way to die.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "The holiest Name of God is really a way to die.",
+          "visual_brief": "The same two priests, heels dug in, haul on the rope hand over hand. A pair of bare feet has just appeared under the curtain. Behind them the next High Priest, already dressed, swallows hard.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "We call it the Mortal Name. Its power is to kill the speaker.",
+              "purpose": "The holiest Name of God is really a way to die.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The holiest Name of God is really a way to die.",
+          "visual_brief": "A plump, happy pastor in a small-town church, chest up, arms wide, bellows with joy. Beside him one old man in the front pew, who knows better, has slapped a hand over his face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Christians shouted it for years, and pronounced it wrong. Thus was an entire religion saved by its inability to pronounce a four-letter word.",
+              "purpose": "The holiest Name of God is really a way to die.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch017.txt:L9-L24",
+      "story_job": "Even shorter Names, and a question that Ana can't answer yet.",
+      "required_information": [
+        "info-1202"
+      ],
+      "reader_state": {
+        "known_before": "The Mortal Name kills.",
+        "new_information": "Even shorter Names, and a question that Ana can't answer yet.",
+        "open_question": "Does God take the blame for evil?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "God is everything from the beginning to the middle."
+      ],
+      "source_lines": {
+        "kept": [
+          "Ana didn’t have an answer then."
+        ],
+        "adapted": [
+          "The two-letter Name is aleph-lamed. Beginning and middle.",
+          "Good, neutral, evil. Draw a line from best to worst, and God is everything from beginning to middle.",
+          "God created evil along with everything else. He can’t just change His Name and hope to avoid detection.",
+          "There’s even a one-letter Name: H. My great-uncle invented a bomb that could destroy the world, and slapped an H in front of it. What sort of religion must such a man have?"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Even shorter Names, and a question that Ana can't answer yet.",
+          "visual_brief": "Night in the common room. Ana, at the right, cross-legged on the sofa, chest up, draws a line in the air with one finger, lit up by an idea. Aaron, at the left, in glasses, lies upside down with his head hanging off the seat and points up at her.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Good, neutral, evil. Draw a line from best to worst, and God is everything from beginning to middle.",
+              "purpose": "Even shorter Names, and a question that Ana can't answer yet.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "The two-letter Name is aleph-lamed. Beginning and middle.",
+              "purpose": "Even shorter Names, and a question that Ana can't answer yet.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Even shorter Names, and a question that Ana can't answer yet.",
+          "visual_brief": "Aaron, the right way up now, chest up, in glasses, serious for once.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "God created evil along with everything else. He can’t just change His Name and hope to avoid detection.",
+              "purpose": "Even shorter Names, and a question that Ana can't answer yet.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Even shorter Names, and a question that Ana can't answer yet.",
+          "visual_brief": "Ana, chest up, has opened her mouth to answer and found nothing there. She looks past us into the dark, bothered.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana didn’t have an answer then.",
+              "purpose": "Even shorter Names, and a question that Ana can't answer yet.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Even shorter Names, and a question that Ana can't answer yet.",
+          "visual_brief": "Edward Teller, right of center, huge, at a desk at night, bends over an old Hebrew-bound book with its pages turned away from us, one hand in his hair. The light on his face is white and comes from the window behind him, where a vast mushroom cloud stands silently on the horizon.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "There’s even a one-letter Name: H. My great-uncle invented a bomb that could destroy the world, and slapped an H in front of it. What sort of religion must such a man have?",
+              "purpose": "Even shorter Names, and a question that Ana can't answer yet.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch018.txt:L3-L9",
+      "story_job": "Ana pops out for milk, and comes back to a war.",
+      "required_information": [
+        "info-1203"
+      ],
+      "reader_state": {
+        "known_before": "Aaron believes that Ana escaped by magic.",
+        "new_information": "Ana pops out for milk, and comes back to a war.",
+        "open_question": "What can she do?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Ana was at the shop when UNSONG came."
+      ],
+      "source_lines": {
+        "kept": [
+          "In keeping with the secret laws of God, Ana caved in and bought a box of donuts.",
+          "Only total idiots engaged in magical duels against an armed opponent."
+        ],
+        "adapted": [
+          "Time and chance happeneth to us all. It so happened that Ana woke up hungry, and found herself out of milk.",
+          "So she ran. I don’t know why she didn’t drop the milk."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana pops out for milk, and comes back to a war.",
+          "visual_brief": "Ana, chest up, hair barely in its bun, one eye open, upends an empty milk carton over a bowl of cereal. One drop falls. Morning light in the kitchen.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Time and chance happeneth to us all. It so happened that Ana woke up hungry, and found herself out of milk.",
+              "purpose": "Ana pops out for milk, and comes back to a war.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana pops out for milk, and comes back to a war.",
+          "visual_brief": "In a bright convenience store, Ana, waist up, in her T-shirt and cardigan, milk under one arm, faces a glass case of glazed donuts. It's a moral struggle, and she's losing.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In keeping with the secret laws of God, Ana caved in and bought a box of donuts.",
+              "purpose": "Ana pops out for milk, and comes back to a war.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "WHO WATCHES THE WATCHMAKER?",
+              "purpose": "Ana pops out for milk, and comes back to a war.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana pops out for milk, and comes back to a war.",
+          "visual_brief": "Outside in the sun. Ana, chest up, donut in her mouth, shopping bag on her arm, stops walking. Something at the far end of the street has caught her eye.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana pops out for milk, and comes back to a war.",
+          "visual_brief": "Extreme close-up of her pale blue eyes, wide. Three tiny black vans are reflected in them, and a spreading stain of darkness.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BANG! BANG!",
+              "purpose": "Ana pops out for milk, and comes back to a war.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 5,
+          "story_function": "Ana pops out for milk, and comes back to a war.",
+          "visual_brief": "Ana runs toward us for her life, large, left of center, bag of groceries flapping, donut gone, cardigan streaming, tears starting. Behind her, far down the sunny street, a dome of solid black covers half the block with flashes inside it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Only total idiots engaged in magical duels against an armed opponent.",
+              "purpose": "Ana pops out for milk, and comes back to a war.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "So she ran. I don’t know why she didn’t drop the milk.",
+              "purpose": "Ana pops out for milk, and comes back to a war.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch018.txt:L10-L15",
+      "story_job": "Ana rides to the end of the line, and falls apart.",
+      "required_information": [
+        "info-1203"
+      ],
+      "reader_state": {
+        "known_before": "Ana has run from Ithaca.",
+        "new_information": "Ana rides to the end of the line, and falls apart.",
+        "open_question": "Who's left that she can trust?"
+      },
+      "information_density_goal": "Low: mostly silent.",
+      "non_omittable_causality": [
+        "Aaron doesn't answer her."
+      ],
+      "source_lines": {
+        "kept": [
+          "[Aaron?]"
+        ],
+        "adapted": [
+          "She got on without even looking at where it was going."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana rides to the end of the line, and falls apart.",
+          "visual_brief": "On a half-empty train, Ana, chest up, left of center, sits rigid by the window with the shopping bag clutched in her lap, staring straight ahead. Everyone else in the carriage is having an ordinary day. The world streaks past behind the glass.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She got on without even looking at where it was going.",
+              "purpose": "Ana rides to the end of the line, and falls apart.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana rides to the end of the line, and falls apart.",
+          "visual_brief": "Ana's fingertips at her temple and her eyes shut, very close. A few threads of pale blue light drift out from her forehead and thin away to nothing.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "[Aaron?]",
+              "purpose": "Ana rides to the end of the line, and falls apart.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana rides to the end of the line, and falls apart.",
+          "visual_brief": "The same, a moment later. Her eyes are open. No one has answered, and her chin has begun to shake.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana rides to the end of the line, and falls apart.",
+          "visual_brief": "Late sun in a field of long golden grass beside an empty road. Ana, large, center, sits in the grass with her knees drawn up and sobs with her whole body, face in her hands, bun fallen down. The shopping bag stands neatly beside her with the milk sticking out.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch018.txt:L16-L23",
+      "story_job": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+      "required_information": [
+        "info-1203"
+      ],
+      "reader_state": {
+        "known_before": "Ana is alone.",
+        "new_information": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+        "open_question": "How did that get there?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "She decides to carry on with the plan."
+      ],
+      "source_lines": {
+        "kept": [
+          "They were really good.",
+          "She was half-asleep when she noticed that the laptop on the desk was Sarah."
+        ],
+        "adapted": [
+          "She had $105.42, some traceable credit cards, and a fake ID that Erica had made her in an especially fuck-the-police mood.",
+          "She could still achieve Aaron’s plan without him. Once she controlled the world, she could politely ask UNSONG to hand over her friends."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+          "visual_brief": "Ana, chest up, eyes red, nose running, lays out her worldly goods on the grass: a few banknotes, three plain cards, and an identity card with a photograph of herself scowling in black lipstick.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She had $105.42, some traceable credit cards, and a fake ID that Erica had made her in an especially fuck-the-police mood.",
+              "purpose": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+          "visual_brief": "Ana, chest up, notices with surprise that she's still carrying a box of donuts.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+          "visual_brief": "Ana, chest up, cheeks bulging, sugar on her nose, tears still wet, chews. For a moment, life is worth living.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They were really good.",
+              "purpose": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+          "visual_brief": "Ana, chest up, has got to her feet against the sunset. She wipes her face with her sleeve, and her jaw sets.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She could still achieve Aaron’s plan without him. Once she controlled the world, she could politely ask UNSONG to hand over her friends.",
+              "purpose": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+          "visual_brief": "Evening in a cheap hotel room. Ana lies face down across the nearer bed in the left foreground, large, shoes on, cheek squashed into the pillow, almost asleep. One eye has just opened. In the background at the right, on the desk by the window, in the last light, is a closed silver laptop.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She was half-asleep when she noticed that the laptop on the desk was Sarah.",
+              "purpose": "Ana takes stock, decides not to give up, and finds something on the hotel desk.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch018.txt:L24-L28",
+      "story_job": "It really is Sarah, and there's nobody there.",
+      "required_information": [
+        "info-1204"
+      ],
+      "reader_state": {
+        "known_before": "Sarah is in a room that Ana chose by chance.",
+        "new_information": "It really is Sarah, and there's nobody there.",
+        "open_question": "Who put it there?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Nobody could have known that she'd be here."
+      ],
+      "source_lines": {
+        "kept": [
+          "The same pattern of scratches on the cover. It even had AARON scrawled in black pen on the side.",
+          "She hadn’t even known she was going to this hotel before she stumbled across it."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "It really is Sarah, and there's nobody there.",
+          "visual_brief": "Ana, at the left, chest up, crouches with her eyes at desk level, nose almost touching the silver laptop at the right, as if it might bite. The scratches on its lid catch the lamplight.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The same pattern of scratches on the cover. It even had AARON scrawled in black pen on the side.",
+              "purpose": "It really is Sarah, and there's nobody there.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "AARON",
+              "purpose": "It really is Sarah, and there's nobody there.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "It really is Sarah, and there's nobody there.",
+          "visual_brief": "Upside down: Ana's face, hair hanging, looks under the bed. There's nothing there but dust and one lost sock.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "It really is Sarah, and there's nobody there.",
+          "visual_brief": "Ana, chest up, back flat to the wall, peers sideways through the curtain at an empty parking lot.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "It really is Sarah, and there's nobody there.",
+          "visual_brief": "Ana's eye and four fingers in the crack of the hotel room door. The corridor is empty.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "It really is Sarah, and there's nobody there.",
+          "visual_brief": "Ana, center, chest up, seen over the top of the laptop as she lifts the lid with shaking hands. White light from the screen floods up over her face. She winces, expecting the worst.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She hadn’t even known she was going to this hotel before she stumbled across it.",
+              "purpose": "It really is Sarah, and there's nobody there.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch018.txt:L29-L33",
+      "story_job": "Someone knows where Aaron is, and has left her three new Names.",
+      "required_information": [
+        "info-1204"
+      ],
+      "reader_state": {
+        "known_before": "Everything on Sarah has been wiped except one file.",
+        "new_information": "Someone knows where Aaron is, and has left her three new Names.",
+        "open_question": "Is it a trap?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Aaron is held near Ione. The Names are Spectral, Airwalker and Mistral."
+      ],
+      "source_lines": {
+        "kept": [
+          "AARON SMITH-TELLER IS BEING HELD AT A SECRET UNSONG DETENTION FACILITY A MILE SOUTH WEST OF IONE CALIFORNIA. YOU SHOULD TRY TO RESCUE HIM. USE THE NAMES BELOW. ABSOLUTELY NOTHING WILL GO WRONG.",
+          "LEAVE NOW. IT IS NOT SAFE HERE."
+        ],
+        "adapted": [
+          "The Spectral Name. Invisibility.",
+          "The Airwalker Name. Walking on air.",
+          "The Mistral Name. It “called the winds”.",
+          "Ana Thurmond, the Augustine Distinguished Scholar in Theodicy, was dumbfounded."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Someone knows where Aaron is, and has left her three new Names.",
+          "visual_brief": "Ana, right of center, enormous, chest up, face washed in white screen light, reads with her lips moving. A hand has come up to cover her mouth. Behind her at the left the dark room falls away.",
+          "dialogue": [
+            {
+              "speaker": "extra-readme",
+              "text": "AARON SMITH-TELLER IS BEING HELD AT A SECRET UNSONG DETENTION FACILITY A MILE SOUTH WEST OF IONE CALIFORNIA. YOU SHOULD TRY TO RESCUE HIM. USE THE NAMES BELOW. ABSOLUTELY NOTHING WILL GO WRONG.",
+              "purpose": "Someone knows where Aaron is, and has left her three new Names.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-readme",
+              "text": "LEAVE NOW. IT IS NOT SAFE HERE.",
+              "purpose": "Someone knows where Aaron is, and has left her three new Names.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Someone knows where Aaron is, and has left her three new Names.",
+          "visual_brief": "As Ana imagines it: a small figure of herself in a cardigan, chest up, fades away from the feet upward like mist.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Spectral Name. Invisibility.",
+              "purpose": "Someone knows where Aaron is, and has left her three new Names.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Someone knows where Aaron is, and has left her three new Names.",
+          "visual_brief": "As Ana imagines it: she climbs an invisible stair high above the rooftops, arms out for balance.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Airwalker Name. Walking on air.",
+              "purpose": "Someone knows where Aaron is, and has left her three new Names.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Someone knows where Aaron is, and has left her three new Names.",
+          "visual_brief": "As Ana imagines it: she stands with her hair and cardigan whipped sideways, and a huge spiral of wind behind her that has something like a face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Mistral Name. It “called the winds”.",
+              "purpose": "Someone knows where Aaron is, and has left her three new Names.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Someone knows where Aaron is, and has left her three new Names.",
+          "visual_brief": "Ana, chest up, center, sits back on the edge of the bed, eyes round. Behind her on the wall is her own huge shadow.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana Thurmond, the Augustine Distinguished Scholar in Theodicy, was dumbfounded.",
+              "purpose": "Someone knows where Aaron is, and has left her three new Names.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch018.txt:L34-L39",
+      "story_job": "The first Name works, until she says something about it.",
+      "required_information": [
+        "info-1205"
+      ],
+      "reader_state": {
+        "known_before": "Ana has three Names that shouldn't exist.",
+        "new_information": "The first Name works, until she says something about it.",
+        "open_question": "Who has such Names to give away?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Speaking breaks the invisibility."
+      ],
+      "source_lines": {
+        "kept": [
+          "Euphemism!",
+          "Huh.",
+          "Wow."
+        ],
+        "adapted": [
+          "She put Sarah in her bag and spoke the Name. Bag and contents became invisible."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The first Name works, until she says something about it.",
+          "visual_brief": "Ana, chest up, seen in the bathroom mirror, frowns with concentration and speaks. A shimmer like heat haze starts at the top of her head.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The first Name works, until she says something about it.",
+          "visual_brief": "Exactly the same view of the mirror. No one is there, only tiles, a towel and a faint see-through outline of Ana with her mouth falling open.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The first Name works, until she says something about it.",
+          "visual_brief": "Exactly the same view. Ana is solid again, hands flying to her mouth too late.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Euphemism!",
+              "purpose": "The first Name works, until she says something about it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The first Name works, until she says something about it.",
+          "visual_brief": "Back in the room. Ana, chest up, tries again. Half of her has faded to a pencil outline, and she's inspecting her own vanished hand with fascination.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Huh.",
+              "purpose": "The first Name works, until she says something about it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "The first Name works, until she says something about it.",
+          "visual_brief": "Ana, center, waist up, solid again, has put the silver laptop in her shopping bag and hugs it to her chest. She stands beaming in the middle of the room like a child who has been given a pony.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "Wow.",
+              "purpose": "The first Name works, until she says something about it.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "She put Sarah in her bag and spoke the Name. Bag and contents became invisible.",
+              "purpose": "The first Name works, until she says something about it.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch018.txt:L40-L45",
+      "story_job": "It may be a trap, and she's going anyway.",
+      "required_information": [
+        "info-1204",
+        "info-1206"
+      ],
+      "reader_state": {
+        "known_before": "The Names are real.",
+        "new_information": "It may be a trap, and she's going anyway.",
+        "open_question": "What will she do with the power?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "It makes no sense that anyone would give Sarah away."
+      ],
+      "source_lines": {
+        "kept": [
+          "Was it a trap?",
+          "And if they were so powerful, why didn’t they just save him themselves?",
+          "If she couldn’t rescue Aaron, none of it mattered much anyway."
+        ],
+        "adapted": [
+          "But whoever was laying it already knew where she was, and already had Sarah.",
+          "Whoever did this must not know what Sarah was. Who would just give it away?"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "It may be a trap, and she's going anyway.",
+          "visual_brief": "Ana paces, shown three times in a single panel from left to right as she crosses the room: chin in hand, then both hands in her hair, then arms flung at the ceiling. The laptop sits on the bed behind her.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Was it a trap?",
+              "purpose": "It may be a trap, and she's going anyway.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "But whoever was laying it already knew where she was, and already had Sarah.",
+              "purpose": "It may be a trap, and she's going anyway.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "And if they were so powerful, why didn’t they just save him themselves?",
+              "purpose": "It may be a trap, and she's going anyway.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "It may be a trap, and she's going anyway.",
+          "visual_brief": "Ana, chest up, sits down on the floor with her back against the bed and stares at the laptop on her knees. Her reflection in the lid is dim.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Whoever did this must not know what Sarah was. Who would just give it away?",
+              "purpose": "It may be a trap, and she's going anyway.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "It may be a trap, and she's going anyway.",
+          "visual_brief": "Ana's hand, close, writes nothing and touches nothing. It rests on the scratched lid, where another hand has worn the metal smooth.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "It may be a trap, and she's going anyway.",
+          "visual_brief": "Ana, center, chest up, laces her boot with her chin on her knee and looks up at us from under her loose hair. She's afraid, and she has made up her mind.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If she couldn’t rescue Aaron, none of it mattered much anyway.",
+              "purpose": "It may be a trap, and she's going anyway.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch018.txt:L46-L50",
+      "story_job": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+      "required_information": [
+        "info-1205",
+        "info-1206"
+      ],
+      "reader_state": {
+        "known_before": "Ana has decided to go.",
+        "new_information": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+        "open_question": "Can she rescue Aaron?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "She steals $300 and sets out for Ione."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "Plato told of a virtuous man who found a ring of invisibility. After that, he just went around stealing everything in sight.",
+          "Ana thought virtue was something innate. She thought Plato had sold Gyges short.",
+          "She took $300 from the cash drawer. In her defense, the hotel was a giant evil corporation.",
+          "How much would it cost to get to Ione?"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+          "visual_brief": "Ancient Greece, painted like a red and black vase come to life. A shepherd, chest up, with a noble profile, admires a gold ring on his finger with a slow, dawning, terrible smile.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Plato told of a virtuous man who found a ring of invisibility. After that, he just went around stealing everything in sight.",
+              "purpose": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+          "visual_brief": "Ana, chest up, solid, pulls on a determined and very virtuous face as she comes down the hotel stairs.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana thought virtue was something innate. She thought Plato had sold Gyges short.",
+              "purpose": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+          "visual_brief": "The front desk. The bored clerk, at the right, chest up, chin on his fist, watches a small television. Under his nose the see-through outline of Ana, at the left, leans over the counter, tongue between her teeth, and lifts banknotes out of the open cash drawer. A backpack is already on her shoulder.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She took $300 from the cash drawer. In her defense, the hotel was a giant evil corporation.",
+              "purpose": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+          "visual_brief": "Night. Ana, large, right of center, chest up, solid again, leans down to the window of a yellow cab with her backpack hugged in front of her, a donut in one hand and a fistful of money in the other. Its headlights pour away down a long dark road at the left, under the fine golden web of the sky.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "text": "How much would it cost to get to Ione?",
+              "purpose": "Virtue meets invisibility, and Ana takes a cab to Ione.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

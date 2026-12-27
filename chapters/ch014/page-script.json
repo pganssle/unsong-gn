@@ -1,0 +1,1726 @@
+{
+  "chapter": "ch014",
+  "title": "Interlude ו + Chapter 13: The Image Of Eternal Death",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 17,
+  "source_page_story_plan": "chapters/ch014/chapter-plan.md",
+  "script_strategy": "Clarity before word count. Aaron explains evil as a children's song, and it's funny. Uriel tries to tell jokes, and it's funnier. Then evil arrives in person, and nothing is funny any more.",
+  "critical_information": [
+    {
+      "id": "info-1401",
+      "description": "The vessels meant to carry God's light broke. The world is the last one, and it's cracked.",
+      "source_span": "source/chapters/ch021.txt:L18-L22"
+    },
+    {
+      "id": "info-1402",
+      "description": "Only the Messiah can fix the world, but he comes only when the world is already good.",
+      "source_span": "source/chapters/ch021.txt:L23-L56"
+    },
+    {
+      "id": "info-1403",
+      "description": "In numbers, the serpent and the Messiah are the same.",
+      "source_span": "source/chapters/ch022.txt:L42-L55"
+    },
+    {
+      "id": "info-1404",
+      "description": "Thamiel, Lord of Demons, fights Uriel with letters and finds Sohu.",
+      "source_span": "source/chapters/ch022.txt:L70-L94"
+    },
+    {
+      "id": "info-1405",
+      "description": "Sohu carries her father's sign on her left hand. Harm calls him.",
+      "source_span": "source/chapters/ch022.txt:L96"
+    },
+    {
+      "id": "info-1406",
+      "description": "Thamiel torments Sohu, and Uriel doesn't stop him.",
+      "source_span": "source/chapters/ch022.txt:L97-L112"
+    },
+    {
+      "id": "info-1407",
+      "description": "Sohu forgives Uriel, begs him not to let her die, and asks to learn to fight.",
+      "source_span": "source/chapters/ch022.txt:L113-L129"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch021.txt:L3-L17",
+      "story_job": "Aaron reads Erica his article about a children's song.",
+      "required_information": [
+        "info-1401"
+      ],
+      "reader_state": {
+        "known_before": "Erica needs to fill pages in her magazine.",
+        "new_information": "Aaron reads Erica his article about a children's song.",
+        "open_question": "What does a bucket have to do with God?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Henry in the song is a great kabbalist asking why there is evil."
+      ],
+      "source_lines": {
+        "kept": [
+          "All of this has obvious kabbalistic implications.",
+          "There’s a hole in my bucket, dear Liza, dear Liza."
+        ],
+        "adapted": [
+          "“There’s A Hole In My Bucket”, by Aaron Smith-Teller. Submitted to the Stevensite Standard.",
+          "Then mend it, dear Henry.",
+          "Henry is Harry, and Harry is Ha’Ari, the most famous kabbalist of all time. He asked what so many of us ask. Why would a perfectly good God create a universe filled with so much that is evil?"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron reads Erica his article about a children's song.",
+          "visual_brief": "Aaron, at the right, chest up, in glasses, reads aloud from a wad of papers with one arm flung out like a tenor. Erica, at the left, chest up, slumped on the sofa with a red pen in her teeth, gives him the look of an editor with eight blank pages to fill.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "All of this has obvious kabbalistic implications.",
+              "purpose": "Aaron reads Erica his article about a children's song.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "“There’s A Hole In My Bucket”, by Aaron Smith-Teller. Submitted to the Stevensite Standard.",
+              "purpose": "Aaron reads Erica his article about a children's song.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron reads Erica his article about a children's song.",
+          "visual_brief": "In a storybook meadow, Henry, chest up, peers at us mournfully through the hole in the bottom of his tin bucket. One brown eye fills the hole.",
+          "dialogue": [
+            {
+              "speaker": "extra-henry",
+              "text": "There’s a hole in my bucket, dear Liza, dear Liza.",
+              "purpose": "Aaron reads Erica his article about a children's song.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron reads Erica his article about a children's song.",
+          "visual_brief": "Liza, chest up, hands on hips, looks down at us with endless patience. Tiny lights move in her eyes.",
+          "dialogue": [
+            {
+              "speaker": "extra-liza",
+              "text": "Then mend it, dear Henry.",
+              "purpose": "Aaron reads Erica his article about a children's song.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron reads Erica his article about a children's song.",
+          "visual_brief": "Henry, center, large, waist up, lowers the bucket. Behind the storybook hill the real world has come into view under a darkening sky: a burned village, a line of refugees, a woman holding a child. He turns his face up to Liza, who towers behind him, with real grief.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Henry is Harry, and Harry is Ha’Ari, the most famous kabbalist of all time. He asked what so many of us ask. Why would a perfectly good God create a universe filled with so much that is evil?",
+              "purpose": "Aaron reads Erica his article about a children's song.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch021.txt:L18-L22",
+      "story_job": "The ten vessels, and how they broke.",
+      "required_information": [
+        "info-1401"
+      ],
+      "reader_state": {
+        "known_before": "Henry's bucket has a hole in it.",
+        "new_information": "The ten vessels, and how they broke.",
+        "open_question": "Can it be mended?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "We live at the bottom, in a cracked pot."
+      ],
+      "source_lines": {
+        "kept": [
+          "The fourth was just a little too weak."
+        ],
+        "adapted": [
+          "God’s power would shatter the universe like a dropped egg. So He poured it down through ten vessels, a little weaker each time, until it reached us.",
+          "So the fifth exploded too, and so on all the way down.",
+          "The last one only cracked. The reason evil exists is that we’re living in the middle of a pot with a crack in it."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The ten vessels, and how they broke.",
+          "visual_brief": "Henry, large, in the lower left foreground, seen from behind his shoulder with his face turned up in profile and washed in gold, watches light pour down out of the sky like a waterfall through ten huge clay vessels, each overflowing gently into the next. The light is blinding at the top and soft as honey at the bottom.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "God’s power would shatter the universe like a dropped egg. So He poured it down through ten vessels, a little weaker each time, until it reached us.",
+              "purpose": "The ten vessels, and how they broke.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The ten vessels, and how they broke.",
+          "visual_brief": "The fourth vessel bursts in a white blast. Henry, chest up, in front of it, throws an arm across his face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The fourth was just a little too weak.",
+              "purpose": "The ten vessels, and how they broke.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "KRAK!",
+              "purpose": "The ten vessels, and how they broke.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "The ten vessels, and how they broke.",
+          "visual_brief": "The next ones burst, one after another down the sky, and shards rain past Liza, chest up, who hasn't moved and whose eyes are full of tears of light.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So the fifth exploded too, and so on all the way down.",
+              "purpose": "The ten vessels, and how they broke.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The ten vessels, and how they broke.",
+          "visual_brief": "Inside the last vessel. Ordinary people of every age, close together, chest up, stand knee-deep in broken pottery under one jagged crack of golden light. A little boy in front holds out his cupped hands to catch a spark, and his mother tries to pull him back.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The last one only cracked. The reason evil exists is that we’re living in the middle of a pot with a crack in it.",
+              "purpose": "The ten vessels, and how they broke.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch021.txt:L23-L52",
+      "story_job": "Everything that might mend the bucket needs the bucket.",
+      "required_information": [
+        "info-1402"
+      ],
+      "reader_state": {
+        "known_before": "The world is a broken pot.",
+        "new_information": "Everything that might mend the bucket needs the bucket.",
+        "open_question": "Is there any way out?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Straw, knife, stone, water, bucket: a perfect circle."
+      ],
+      "source_lines": {
+        "kept": [
+          "But there’s a hole in my bucket."
+        ],
+        "adapted": [
+          "Mend it with straw. Straw is hay, and hay is a Name of God. But even the shortest Name is too long for the hole.",
+          "Cut it with a knife. The knife has a crown: king, scepter, comet. That’s the Messiah. But the knife is too dull.",
+          "Sharpen it on a stone. He can only come once we deserve him.",
+          "Wet the stone with water. The water is everybody being perfectly good."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Everything that might mend the bucket needs the bucket.",
+          "visual_brief": "Liza, chest up, holds out one long golden straw, shining so fiercely that Henry, beside her, has to squint and lean away.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Mend it with straw. Straw is hay, and hay is a Name of God. But even the shortest Name is too long for the hole.",
+              "purpose": "Everything that might mend the bucket needs the bucket.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Everything that might mend the bucket needs the bucket.",
+          "visual_brief": "Henry, chest up, holds up a rusty knife with a little crown on its hilt. Behind him, faint in the clouds, a comet.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Cut it with a knife. The knife has a crown: king, scepter, comet. That’s the Messiah. But the knife is too dull.",
+              "purpose": "Everything that might mend the bucket needs the bucket.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Everything that might mend the bucket needs the bucket.",
+          "visual_brief": "Henry, chest up, in the desert, angrily whacks a big stone with a stick, as Moses once did. Behind him a long line of Israelites sigh and put their bags back on.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Sharpen it on a stone. He can only come once we deserve him.",
+              "purpose": "Everything that might mend the bucket needs the bucket.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Everything that might mend the bucket needs the bucket.",
+          "visual_brief": "Henry, chest up, beaming with triumph, scoops up water from the well in his bucket. It runs straight out through the hole onto his feet. He hasn't noticed yet.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Wet the stone with water. The water is everybody being perfectly good.",
+              "purpose": "Everything that might mend the bucket needs the bucket.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Everything that might mend the bucket needs the bucket.",
+          "visual_brief": "Henry, center, waist up, sits down in the puddle with the bucket on his head. One eye looks out through the hole. Liza sits beside him and pats his shoulder.",
+          "dialogue": [
+            {
+              "speaker": "extra-henry",
+              "text": "But there’s a hole in my bucket.",
+              "purpose": "Everything that might mend the bucket needs the bucket.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch021.txt:L53-L56",
+      "story_job": "Aaron finds one way round the paradox, and it suits us.",
+      "required_information": [
+        "info-1402"
+      ],
+      "reader_state": {
+        "known_before": "Good people need the Messiah, who needs good people.",
+        "new_information": "Aaron finds one way round the paradox, and it suits us.",
+        "open_question": "What if we were wicked enough?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The Messiah comes in the best generation, the worst, or both."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "If the Messiah were ever going to come, now would be a good time. We thought he came, in Colorado, but apparently we were unworthy.",
+          "Some texts say he’ll come either in the most righteous generation or in the most wicked. I think the wickedness option really plays to our strengths.",
+          "Well, it would fill the pages.",
+          "Other texts say he’ll come in a generation that’s both. I don’t even know what to think of that one."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron finds one way round the paradox, and it suits us.",
+          "visual_brief": "Aaron, at the right, chest up, in glasses, lowers his papers. The fun has gone out of him. Behind him, through the dark window, the fine golden cracks web the night.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If the Messiah were ever going to come, now would be a good time. We thought he came, in Colorado, but apparently we were unworthy.",
+              "purpose": "Aaron finds one way round the paradox, and it suits us.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron finds one way round the paradox, and it suits us.",
+          "visual_brief": "Aaron, chest up, in glasses, brightens and raises one finger.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "Some texts say he’ll come either in the most righteous generation or in the most wicked. I think the wickedness option really plays to our strengths.",
+              "purpose": "Aaron finds one way round the paradox, and it suits us.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron finds one way round the paradox, and it suits us.",
+          "visual_brief": "Erica, chest up, red pen in hand, stares at him for a long moment.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron finds one way round the paradox, and it suits us.",
+          "visual_brief": "Erica, at the left, has taken the papers and is measuring their thickness between finger and thumb. Aaron, at the right, chin on the back of the sofa, waits like a hopeful dog. Both chest up.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Well, it would fill the pages.",
+              "purpose": "Aaron finds one way round the paradox, and it suits us.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-001",
+              "text": "Other texts say he’ll come in a generation that’s both. I don’t even know what to think of that one.",
+              "purpose": "Aaron finds one way round the paradox, and it suits us.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch022.txt:L3-L16",
+      "story_job": "Uriel has read a book about teaching children.",
+      "required_information": [
+        "info-1403"
+      ],
+      "reader_state": {
+        "known_before": "Sohu is Uriel's student.",
+        "new_information": "Uriel has read a book about teaching children.",
+        "open_question": "Can Uriel be funny?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel has noticed that Sohu seems lost, and he's trying."
+      ],
+      "source_lines": {
+        "kept": [
+          "October 10, 1990. Gulf of Mexico.",
+          "Good morning.",
+          "KNOCK KNOCK.",
+          "…what?",
+          "And someone told you that was how jokes work?"
+        ],
+        "adapted": [
+          "YOU HAVE SEEMED SOMEWHAT LOST RECENTLY. I BORROWED A HUMAN BOOK ON EDUCATION. IT SAYS THAT YOU SHOULD TELL JOKES THROUGHOUT YOUR LESSON."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel has read a book about teaching children.",
+          "visual_brief": "Sohu, at the left, large, waist up, stands on the step of her little cottage on the cloud, one hand still on the door, and braces herself with a deep breath, like someone about to jump into cold water. Behind her at the right, filling the sky, is Uriel's vast glowing face, level with her, leaning in much too close with great eagerness. The wall of the storm turns behind him.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Good morning.",
+              "purpose": "Uriel has read a book about teaching children.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "October 10, 1990. Gulf of Mexico.",
+              "purpose": "Uriel has read a book about teaching children.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel has read a book about teaching children.",
+          "visual_brief": "Uriel's face, very close, filling the panel, enormously pleased with himself.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "KNOCK KNOCK.",
+              "purpose": "Uriel has read a book about teaching children.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel has read a book about teaching children.",
+          "visual_brief": "Sohu, chest up, has let out her breath. Whatever she was ready for, it wasn't that.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "…what?",
+              "purpose": "Uriel has read a book about teaching children.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel has read a book about teaching children.",
+          "visual_brief": "Uriel, at the right, holds up between two enormous fingertips a tiny human book, which he studies with one golden eye. Sohu, at the left, chest up, on her cloud, leans forward to see it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "YOU HAVE SEEMED SOMEWHAT LOST RECENTLY. I BORROWED A HUMAN BOOK ON EDUCATION. IT SAYS THAT YOU SHOULD TELL JOKES THROUGHOUT YOUR LESSON.",
+              "purpose": "Uriel has read a book about teaching children.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-009",
+              "text": "And someone told you that was how jokes work?",
+              "purpose": "Uriel has read a book about teaching children.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch022.txt:L17-L41",
+      "story_job": "Sohu teaches an archangel a knock knock joke.",
+      "required_information": [
+        "info-1403"
+      ],
+      "reader_state": {
+        "known_before": "Uriel doesn't know how jokes work.",
+        "new_information": "Sohu teaches an archangel a knock knock joke.",
+        "open_question": "Will he get it?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "A joke is a surprising correspondence."
+      ],
+      "source_lines": {
+        "kept": [
+          "When I say ‘knock knock’, you say ‘who’s there?’ Knock knock.",
+          "WHO’S THERE? THIS IS STILL NOT VERY FUNNY.",
+          "Avery.",
+          "Avery silly knock knock joke.",
+          "AVERY SILLY KNOCK KNOCK JOKE WHO?",
+          "SO A JOKE IS LIKE A SURPRISING KABBALISTIC CORRESPONDENCE?"
+        ],
+        "adapted": [
+          "You only say who one time! It’s two different things that have the same structure. You don’t see it at first, but then later you do."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Sohu teaches an archangel a knock knock joke.",
+          "visual_brief": "Sohu, chest up, bossy, one finger raised, very much the teacher.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "When I say ‘knock knock’, you say ‘who’s there?’ Knock knock.",
+              "purpose": "Sohu teaches an archangel a knock knock joke.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Sohu teaches an archangel a knock knock joke.",
+          "visual_brief": "Uriel's face, close, concentrating so hard that small lightning-free sparkles of gold drift off his brow.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "WHO’S THERE? THIS IS STILL NOT VERY FUNNY.",
+              "purpose": "Sohu teaches an archangel a knock knock joke.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Sohu teaches an archangel a knock knock joke.",
+          "visual_brief": "Sohu, chest up, grinning in advance at her own joke.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Avery.",
+              "purpose": "Sohu teaches an archangel a knock knock joke.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "Avery silly knock knock joke.",
+              "purpose": "Sohu teaches an archangel a knock knock joke.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Sohu teaches an archangel a knock knock joke.",
+          "visual_brief": "Uriel's face, close, thunderstruck with interest.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "AVERY SILLY KNOCK KNOCK JOKE WHO?",
+              "purpose": "Sohu teaches an archangel a knock knock joke.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Sohu teaches an archangel a knock knock joke.",
+          "visual_brief": "Sohu, at the left, large, waist up, lies flat on her back on the cloud in despair with her arms flung out, looking at Uriel upside down. Uriel, at the right, chin resting on his folded hands at the edge of her cloud like a boy at a table, thinks deeply. Glowing sparks swirl around his head.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "You only say who one time! It’s two different things that have the same structure. You don’t see it at first, but then later you do.",
+              "purpose": "Sohu teaches an archangel a knock knock joke.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-008",
+              "text": "SO A JOKE IS LIKE A SURPRISING KABBALISTIC CORRESPONDENCE?",
+              "purpose": "Sohu teaches an archangel a knock knock joke.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch022.txt:L42-L57",
+      "story_job": "Uriel's own joke, which isn't one.",
+      "required_information": [
+        "info-1403"
+      ],
+      "reader_state": {
+        "known_before": "Uriel has a theory of jokes.",
+        "new_information": "Uriel's own joke, which isn't one.",
+        "open_question": "Why does his joke feel like a warning?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Serpent and Messiah have the same number: 358."
+      ],
+      "source_lines": {
+        "kept": [
+          "KNOCK KNOCK.",
+          "Who’s there?",
+          "YOU ARE NOT LAUGHING.",
+          "I think you might not be very good at jokes.",
+          "OH."
+        ],
+        "adapted": [
+          "‘NACHASH’ IS THE HEBREW WORD FOR SERPENT. ITS VALUE IS 358, THE SAME AS ‘MOSHIACH’, MEANING MESSIAH. THE SERPENT INTRODUCES SIN AND THE MESSIAH REDEEMS IT, YET BOTH ARE KABBALISTICALLY IDENTICAL."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel's own joke, which isn't one.",
+          "visual_brief": "Uriel's eyes only, very wide and golden and hopeful.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "KNOCK KNOCK.",
+              "purpose": "Uriel's own joke, which isn't one.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel's own joke, which isn't one.",
+          "visual_brief": "Sohu, chest up, chin on her fists, game.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Who’s there?",
+              "purpose": "Uriel's own joke, which isn't one.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel's own joke, which isn't one.",
+          "visual_brief": "What he sees as he says it. An immense serpent and a crowned man in white, both made of the same gold light, coil round each other in the storm until you can't tell which is which. Uriel's delighted face glows behind them. In the foreground at the lower left is the small dark head of Sohu, looking up.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "‘NACHASH’ IS THE HEBREW WORD FOR SERPENT. ITS VALUE IS 358, THE SAME AS ‘MOSHIACH’, MEANING MESSIAH. THE SERPENT INTRODUCES SIN AND THE MESSIAH REDEEMS IT, YET BOTH ARE KABBALISTICALLY IDENTICAL.",
+              "purpose": "Uriel's own joke, which isn't one.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-008",
+              "text": "YOU ARE NOT LAUGHING.",
+              "purpose": "Uriel's own joke, which isn't one.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel's own joke, which isn't one.",
+          "visual_brief": "Sohu, chest up. Her face is somewhere between horror and pity.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "I think you might not be very good at jokes.",
+              "purpose": "Uriel's own joke, which isn't one.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Uriel's own joke, which isn't one.",
+          "visual_brief": "Uriel's face, close, crestfallen, like the biggest puppy in creation.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "OH.",
+              "purpose": "Uriel's own joke, which isn't one.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch022.txt:L58-L66",
+      "story_job": "Homework, and the two hands of God.",
+      "required_information": [
+        "info-1404"
+      ],
+      "reader_state": {
+        "known_before": "The joke failed.",
+        "new_information": "Homework, and the two hands of God.",
+        "open_question": "What went wrong with justice?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The left hand of God began to punish for its own sake."
+      ],
+      "source_lines": {
+        "kept": [
+          "I TOLD YOU TO DO SOMETHING HUMANS WERE GOOD AT. LIKE START A WAR. DID YOU COMPLETE THAT ONE?",
+          "I’m not starting a war!",
+          "OKAY.",
+          "Was she disappointing him?",
+          "THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES."
+        ],
+        "adapted": [
+          "BUT AFTER THE SHATTERING, THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER TO PUNISHMENT FOR ITS OWN SAKE."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Homework, and the two hands of God.",
+          "visual_brief": "Uriel's face, close, mild and reasonable.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "I TOLD YOU TO DO SOMETHING HUMANS WERE GOOD AT. LIKE START A WAR. DID YOU COMPLETE THAT ONE?",
+              "purpose": "Homework, and the two hands of God.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Homework, and the two hands of God.",
+          "visual_brief": "Sohu, chest up, has shot to her feet, braids flying.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "I’m not starting a war!",
+              "purpose": "Homework, and the two hands of God.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Homework, and the two hands of God.",
+          "visual_brief": "Sohu, at the left, chest up, sits down again slowly and looks sideways up at Uriel's unreadable face at the right. She's afraid that she has let him down.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "OKAY.",
+              "purpose": "Homework, and the two hands of God.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Was she disappointing him?",
+              "purpose": "Homework, and the two hands of God.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Homework, and the two hands of God.",
+          "visual_brief": "Uriel lifts both immense hands out of the sea and holds them open, one on each side, with Sohu on her small cloud between them at the center, looking from one to the other. Over his right hand, at our left, green shoots, birds and children made of gold light spill out without end. Over his left hand, at our right, a tall stern figure of cold blue light raises a rod over a crowd of kneeling people.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE RIGHT HAND CREATES AND SUSTAINS. THE LEFT HAND DIRECTS AND PURIFIES.",
+              "purpose": "Homework, and the two hands of God.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "BUT AFTER THE SHATTERING, THE LEFT SWITCHED FROM THE CAREFUL DIRECTION OF A LOVING FATHER TO PUNISHMENT FOR ITS OWN SAKE.",
+              "purpose": "Homework, and the two hands of God.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch022.txt:L66-L69",
+      "story_job": "The lesson stops in the middle of a list.",
+      "required_information": [
+        "info-1404"
+      ],
+      "reader_state": {
+        "known_before": "Justice went wrong when the vessels broke.",
+        "new_information": "The lesson stops in the middle of a list.",
+        "open_question": "Who's out there?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "“Balance. Union. Hide.”"
+      ],
+      "source_lines": {
+        "kept": [
+          "BALANCE.",
+          "UNION.",
+          "HIDE."
+        ],
+        "adapted": [
+          "Um, what do you mean by hide?"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The lesson stops in the middle of a list.",
+          "visual_brief": "Uriel's face, close, in the calm rhythm of a lesson.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "BALANCE.",
+              "purpose": "The lesson stops in the middle of a list.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The lesson stops in the middle of a list.",
+          "visual_brief": "Exactly the same view of Uriel's face.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "UNION.",
+              "purpose": "The lesson stops in the middle of a list.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The lesson stops in the middle of a list.",
+          "visual_brief": "Exactly the same view of Uriel's face. Only the eyes have moved. They're looking past us, and the pupils have shrunk to points.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "HIDE.",
+              "purpose": "The lesson stops in the middle of a list.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The lesson stops in the middle of a list.",
+          "visual_brief": "Uriel's huge finger points, at the right edge. Sohu, center, large, is thrown flat on her back as her cloud shoots away toward us with her on it, braids and arms flying, mouth open. The cottage and Uriel's face shrink behind her.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Um, what do you mean by hide?",
+              "purpose": "The lesson stops in the middle of a list.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "The lesson stops in the middle of a list.",
+          "visual_brief": "Sohu, at the left, chest up, is squashed between two walls of white cloud and tears a small hole in it with her fingers. Her eye and cheek are lit by the daylight outside. Through the hole at the right, very small against Uriel's enormous gold eye, a black figure hangs in the air.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch022.txt:L70-L75",
+      "story_job": "The visitor is polite.",
+      "required_information": [
+        "info-1404"
+      ],
+      "reader_state": {
+        "known_before": "Something has come that Uriel hides Sohu from.",
+        "new_information": "The visitor is polite.",
+        "open_question": "Who is he?"
+      },
+      "information_density_goal": "Low: a splash and two lines.",
+      "non_omittable_causality": [
+        "He offers to be killed the easy way or the hard way."
+      ],
+      "source_lines": {
+        "kept": [
+          "THE HARD WAY."
+        ],
+        "adapted": [
+          "Would you like to get this over with and kill me now? Or do we have to do it the hard way?"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The visitor is polite.",
+          "visual_brief": "Seen from behind and close to the visitor, who stands in the air in the left foreground, large, waist up: a lean man in a very black suit, close-cropped hair, a two-pointed iron staff held loosely at his side. Two bat wings no bigger than a real bat's flutter between his shoulder blades. On the left of his head, as seen from behind, is the back of a second, much smaller head. In front of him at the right, Uriel's face fills the whole sky, golden and terrible. He is up to his waist in the sea far below.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "Would you like to get this over with and kill me now? Or do we have to do it the hard way?",
+              "purpose": "The visitor is polite.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The visitor is polite.",
+          "visual_brief": "Uriel's face, close, all the softness gone.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE HARD WAY.",
+              "purpose": "The visitor is polite.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The visitor is polite.",
+          "visual_brief": "Both of them have taken one step sideways out of the world. Uriel, at the right, and the man in black, at the left, both waist up and folded like paper at the edges, slip into a slit of deep indigo in the bright air.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch022.txt:L76-L82",
+      "story_job": "First exchange: hurricane into Hell, and Hell into light.",
+      "required_information": [
+        "info-1404"
+      ],
+      "reader_state": {
+        "known_before": "The two are fighting outside the world.",
+        "new_information": "First exchange: hurricane into Hell, and Hell into light.",
+        "open_question": "How do you fight with letters?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Changing the letters changes the storm."
+      ],
+      "source_lines": {
+        "kept": [
+          "The river that formed the boundary of Hell."
+        ],
+        "adapted": [
+          "New senses opened up as she tried to follow their path.",
+          "Life. And the priest who bore the Name upon his forehead."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "First exchange: hurricane into Hell, and Hell into light.",
+          "visual_brief": "Sohu's face, very close, at the left, eye to the hole in the cloud. In her dark eye the storm turns into glowing colored threads, and the light of it spreads across her face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "New senses opened up as she tried to follow their path.",
+              "purpose": "First exchange: hurricane into Hell, and Hell into light.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "HURRICANE",
+              "purpose": "First exchange: hurricane into Hell, and Hell into light.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "First exchange: hurricane into Hell, and Hell into light.",
+          "visual_brief": "In deep indigo space Thamiel, at the left, waist up, coldly efficient, pulls glowing threads tight between his fists as a strangler holds a cord. Under his hands they turn greenish white, and a black burning river pours out of them. Uriel, at the right, is pushed back, his face lit red from below. Here they are the same size.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The river that formed the boundary of Hell.",
+              "purpose": "First exchange: hurricane into Hell, and Hell into light.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "HURRICANE → HRCN → CHRN",
+              "purpose": "First exchange: hurricane into Hell, and Hell into light.",
+              "fidelity": "added"
+            },
+            {
+              "text": "ACHERON",
+              "purpose": "First exchange: hurricane into Hell, and Hell into light.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "First exchange: hurricane into Hell, and Hell into light.",
+          "visual_brief": "Uriel, at the right, waist up, swings a sword of flame down through the threads and parts them. White-gold light bursts from the cut and hits Thamiel, at the left, full in the face. He snarls and twists away.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Life. And the priest who bore the Name upon his forehead.",
+              "purpose": "First exchange: hurricane into Hell, and Hell into light.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "CHAI",
+              "purpose": "First exchange: hurricane into Hell, and Hell into light.",
+              "fidelity": "added"
+            },
+            {
+              "text": "AARON",
+              "purpose": "First exchange: hurricane into Hell, and Hell into light.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch022.txt:L83-L85",
+      "story_job": "Second exchange: chaos and ruin against the machine.",
+      "required_information": [
+        "info-1404"
+      ],
+      "reader_state": {
+        "known_before": "Uriel has hurt Thamiel.",
+        "new_information": "Second exchange: chaos and ruin against the machine.",
+        "open_question": "Can Uriel hold the world together?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel names him. Thamiel attacks the machine that runs the world."
+      ],
+      "source_lines": {
+        "kept": [
+          "GO AWAY, THAMIEL.",
+          "Thamiel. The Lord of Demons. Was here.",
+          "Secrets."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Second exchange: chaos and ruin against the machine.",
+          "visual_brief": "Uriel, chest up, sword raised, blazing.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "GO AWAY, THAMIEL.",
+              "purpose": "Second exchange: chaos and ruin against the machine.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Second exchange: chaos and ruin against the machine.",
+          "visual_brief": "Sohu, very close behind the cloud. All the blood has left her face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Thamiel. The Lord of Demons. Was here.",
+              "purpose": "Second exchange: chaos and ruin against the machine.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Second exchange: chaos and ruin against the machine.",
+          "visual_brief": "Thamiel, at the left, waist up, dabs at the threads with two fingers, almost bored, and a rot of greenish white races away from his touch. Behind him great golden wheels and arches of light, the workings of the world, crack and slide into the dark.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CHAOS",
+              "purpose": "Second exchange: chaos and ruin against the machine.",
+              "fidelity": "added"
+            },
+            {
+              "text": "RUIN",
+              "purpose": "Second exchange: chaos and ruin against the machine.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "Second exchange: chaos and ruin against the machine.",
+          "visual_brief": "Uriel, right of center, huge, arms thrown wide, hauls the whole sea up in a roaring spout and hammers the letters into it with his bare fist. Behind him the golden wheels rise and lock back together, tooth by tooth. His teeth are bared with effort.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Secrets.",
+              "purpose": "Second exchange: chaos and ruin against the machine.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "MACHINE",
+              "purpose": "Second exchange: chaos and ruin against the machine.",
+              "fidelity": "added"
+            },
+            {
+              "text": "RAZ",
+              "purpose": "Second exchange: chaos and ruin against the machine.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch022.txt:L86-L92",
+      "story_job": "Third exchange: the letters give Sohu away.",
+      "required_information": [
+        "info-1404"
+      ],
+      "reader_state": {
+        "known_before": "The machine holds.",
+        "new_information": "Third exchange: the letters give Sohu away.",
+        "open_question": "What has Thamiel seen?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Among the letters is a friend, and her name."
+      ],
+      "source_lines": {
+        "kept": [
+          "The punishment of the wicked. The Devil’s task.",
+          "You have a friend here.",
+          "NO.",
+          "The letters don’t lie.",
+          "Interesting."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Third exchange: the letters give Sohu away.",
+          "visual_brief": "Thamiel, center, waist up, grown enormous, leans over us with the storm draining into his hands and lighting his gaunt face from below. Beside his head on the right the small second face is shut-eyed and screaming without a sound.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The punishment of the wicked. The Devil’s task.",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "RASHA",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "added"
+            },
+            {
+              "text": "NACOM",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "Third exchange: the letters give Sohu away.",
+          "visual_brief": "Thamiel, chest up, has stopped. His head is tilted. One finger points down at something small and bright that's falling out of the threads.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "You have a friend here.",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "MEREA",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "Third exchange: the letters give Sohu away.",
+          "visual_brief": "Uriel, chest up, too fast. He is a very bad liar.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "NO.",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-016",
+              "text": "The letters don’t lie.",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Third exchange: the letters give Sohu away.",
+          "visual_brief": "Thamiel's gaunt face, very close, left of center. The empty gray eyes slowly turn and look straight at us. Four small bright letters of light hang in front of him, and they shine in his eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "Interesting.",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "SOHU",
+              "purpose": "Third exchange: the letters give Sohu away.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "source_span": "source/chapters/ch022.txt:L93-L96",
+      "story_job": "He flies straight at her, and introduces himself.",
+      "required_information": [
+        "info-1404",
+        "info-1405"
+      ],
+      "reader_state": {
+        "known_before": "Thamiel knows Sohu's name.",
+        "new_information": "He flies straight at her, and introduces himself.",
+        "open_question": "What will he do to her?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "If he harms her, the sign on her hand calls her father. He has another way."
+      ],
+      "source_lines": {
+        "kept": [
+          "DO NOT HURT HER."
+        ],
+        "adapted": [
+          "Sohu. I’m Thamiel. We meet at last.",
+          "Your father’s sign is on you. If I harm you, it calls him here.",
+          "But it thinks of ‘harm’ in very literal terms. I don’t."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "He flies straight at her, and introduces himself.",
+          "visual_brief": "Thamiel comes straight at us out of the bright sky, huge, center, upright and unhurried with his arms at his sides, as though he were walking into an office. Very black suit, black tie, gaunt face, close-cropped hair, empty gray eyes. On the right of his head is a second head like a deformed baby's, eyes tight shut, mouth locked open in a silent scream. The two tiny bat wings whir behind his shoulders. The clouds melt away on both sides of him.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "Sohu. I’m Thamiel. We meet at last.",
+              "purpose": "He flies straight at her, and introduces himself.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "He flies straight at her, and introduces himself.",
+          "visual_brief": "Sohu, chest up, sits in the open on what's left of her cloud with nothing to hide behind. She doesn't make a sound.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "DO NOT HURT HER.",
+              "purpose": "He flies straight at her, and introduces himself.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "He flies straight at her, and introduces himself.",
+          "visual_brief": "Sohu's small left hand, close, lying open on the cloud. The point of the iron staff hovers just above it. There's nothing to see but skin.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "Your father’s sign is on you. If I harm you, it calls him here.",
+              "purpose": "He flies straight at her, and introduces himself.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "He flies straight at her, and introduces himself.",
+          "visual_brief": "Thamiel, at the right, chest up, bends down to her level like a kind uncle. Sohu, at the left, leans back as far as she can.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "But it thinks of ‘harm’ in very literal terms. I don’t.",
+              "purpose": "He flies straight at her, and introduces himself.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "source_span": "source/chapters/ch022.txt:L97-L103",
+      "story_job": "All the light goes out of the world.",
+      "required_information": [
+        "info-1406"
+      ],
+      "reader_state": {
+        "known_before": "He can't harm her body.",
+        "new_information": "All the light goes out of the world.",
+        "open_question": "Will anyone help her?"
+      },
+      "information_density_goal": "Low: very few words.",
+      "non_omittable_causality": [
+        "The torment is despair itself. She asks Uriel to end it."
+      ],
+      "source_lines": {
+        "kept": [
+          "Everything was going to be horrible forever and it was all her fault."
+        ],
+        "adapted": [
+          "Uriel! Kill me!"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "All the light goes out of the world.",
+          "visual_brief": "Very gently, as one might touch a sleeping bird, the two points of the iron staff come to rest on Sohu's forehead. Her face, close, is lit by normal daylight. Her eyes have crossed a little, looking up at it.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "All the light goes out of the world.",
+          "visual_brief": "The same view. The sky behind her has lost its color. The world is a gray pencil drawing.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "All the light goes out of the world.",
+          "visual_brief": "The same view. The lines of the cloud and sky are coming apart like frayed string. Only her eyes are still painted.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "All the light goes out of the world.",
+          "visual_brief": "Sohu, very small, curled up, alone in the middle of a huge black space. She has her arms round her knees and her face hidden. Around her the last few lines of the world drift away like ash.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Uriel! Kill me!",
+              "purpose": "All the light goes out of the world.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Everything was going to be horrible forever and it was all her fault.",
+              "purpose": "All the light goes out of the world.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "source_span": "source/chapters/ch022.txt:L104-L112",
+      "story_job": "Uriel watches, and does nothing.",
+      "required_information": [
+        "info-1406"
+      ],
+      "reader_state": {
+        "known_before": "Sohu has begged for it to stop.",
+        "new_information": "Uriel watches, and does nothing.",
+        "open_question": "Why doesn't Uriel act?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Thamiel wants her to know that Uriel could stop it, and won't."
+      ],
+      "source_lines": {
+        "kept": [
+          "He could stop this at any time.",
+          "And he hasn’t even changed his expression.",
+          "You don’t need to kill me today. I think it will be more interesting watching you explain yourself to Sohu.",
+          "GO AWAY, THAMIEL."
+        ],
+        "adapted": [
+          "I was going for ‘kill him’, but your way works too, actually.",
+          "I don’t care at all about you. I wanted to see whether Uriel did."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel watches, and does nothing.",
+          "visual_brief": "In a colorless world, Thamiel, at the right, chest up, sits on the edge of the cloud with his legs crossed, the staff resting lightly out of sight, and speaks softly to Sohu, whose bowed dark head is at the left. The second head screams on.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "I was going for ‘kill him’, but your way works too, actually.",
+              "purpose": "Uriel watches, and does nothing.",
+              "fidelity": "adapted"
+            },
+            {
+              "speaker": "char-016",
+              "text": "I don’t care at all about you. I wanted to see whether Uriel did.",
+              "purpose": "Uriel watches, and does nothing.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel watches, and does nothing.",
+          "visual_brief": "Uriel's face, close, the only gold left in a gray world. There's no expression on it at all.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "He could stop this at any time.",
+              "purpose": "Uriel watches, and does nothing.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel watches, and does nothing.",
+          "visual_brief": "Exactly the same view of Uriel's face. Nothing has changed, except that far down in one eye there's a tiny reflection of a curled-up child.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "And he hasn’t even changed his expression.",
+              "purpose": "Uriel watches, and does nothing.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel watches, and does nothing.",
+          "visual_brief": "Thamiel, chest up, stands and straightens his cuffs. Color starts to creep back in at the edges.",
+          "dialogue": [
+            {
+              "speaker": "char-016",
+              "text": "You don’t need to kill me today. I think it will be more interesting watching you explain yourself to Sohu.",
+              "purpose": "Uriel watches, and does nothing.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Uriel watches, and does nothing.",
+          "visual_brief": "Uriel, chest up, fists clenched at the edge of the panel, sea boiling around his waist. Below, a small ring on the water where something has dived in.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "GO AWAY, THAMIEL.",
+              "purpose": "Uriel watches, and does nothing.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "source_span": "source/chapters/ch022.txt:L113-L129",
+      "story_job": "Sohu forgives him, and asks to learn how to fight.",
+      "required_information": [
+        "info-1407"
+      ],
+      "reader_state": {
+        "known_before": "Uriel let it happen.",
+        "new_information": "Sohu forgives him, and asks to learn how to fight.",
+        "open_question": "Can Uriel keep her safe?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "“Please don’t let me die.” He says that he'll try."
+      ],
+      "source_lines": {
+        "kept": [
+          "HE WANTED ME TO DO SOMETHING BAD TO SAVE YOU. I DID NOT. I AM SORRY.",
+          "I…trust you to do the right thing.",
+          "Please don’t let him hurt me again. Please don’t let me die.",
+          "UM. I WILL TRY TO KEEP YOU SAFE.",
+          "I want to learn how to fight.",
+          "I WILL TEACH YOU MANY THINGS. BUT YOUR HOMEWORK FOR TONIGHT IS TO REST AND FEEL BETTER.",
+          "I think I can try."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Sohu forgives him, and asks to learn how to fight.",
+          "visual_brief": "Sohu, at the left, chest up, lies on her back on the cloud, pale and exhausted, one arm over her eyes against the light. Uriel's huge face leans over her at the right, blocking the whole sky, bright as a sunrise and lost for what to do.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "HE WANTED ME TO DO SOMETHING BAD TO SAVE YOU. I DID NOT. I AM SORRY.",
+              "purpose": "Sohu forgives him, and asks to learn how to fight.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I…trust you to do the right thing.",
+              "purpose": "Sohu forgives him, and asks to learn how to fight.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Sohu forgives him, and asks to learn how to fight.",
+          "visual_brief": "Sohu, chest up, has rolled over and clutches the edge of the cloud. The tears have finally come.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "Please don’t let him hurt me again. Please don’t let me die.",
+              "purpose": "Sohu forgives him, and asks to learn how to fight.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Sohu forgives him, and asks to learn how to fight.",
+          "visual_brief": "Uriel's eyes, very close, wide, golden and stricken. He has never been asked for anything so difficult.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "UM. I WILL TRY TO KEEP YOU SAFE.",
+              "purpose": "Sohu forgives him, and asks to learn how to fight.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Sohu forgives him, and asks to learn how to fight.",
+          "visual_brief": "Sohu, at the left, large, waist up, stands on her cloud with wet cheeks, a blanket round her shoulders and both small fists clenched. Uriel, at the right, holds up his cupped hand beside the cloud to shield her from the wind. The cottage window glows behind her, and the sunset comes through the wall of the storm.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "text": "I want to learn how to fight.",
+              "purpose": "Sohu forgives him, and asks to learn how to fight.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-008",
+              "text": "I WILL TEACH YOU MANY THINGS. BUT YOUR HOMEWORK FOR TONIGHT IS TO REST AND FEEL BETTER.",
+              "purpose": "Sohu forgives him, and asks to learn how to fight.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-009",
+              "text": "I think I can try.",
+              "purpose": "Sohu forgives him, and asks to learn how to fight.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

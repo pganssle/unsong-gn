@@ -1,0 +1,748 @@
+{
+  "chapter": "ch011",
+  "title": "Chapter 10: Bring The Swift Arrows Of Light",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 8,
+  "source_page_story_plan": "chapters/ch011/chapter-plan.md",
+  "script_strategy": "Clarity before word count. Panic, then exhilaration, then the comedy of being out of his depth. Aaron's narration stays cocky while the pictures show how badly it's going.",
+  "critical_information": [
+    {
+      "id": "info-1101",
+      "description": "UNSONG goons are outside Ithaca.",
+      "source_span": "source/chapters/ch016.txt:L8-L13"
+    },
+    {
+      "id": "info-1102",
+      "description": "UNSONG retraced Llull's steps and tattooed the first Name on its Sentinels.",
+      "source_span": "source/chapters/ch016.txt:L14-L18"
+    },
+    {
+      "id": "info-1103",
+      "description": "Aaron blows up the front wall to wake Ana.",
+      "source_span": "source/chapters/ch016.txt:L19-L32"
+    },
+    {
+      "id": "info-1104",
+      "description": "Speaking a Name takes seconds, and pulling a trigger doesn't.",
+      "source_span": "source/chapters/ch016.txt:L33-L43"
+    },
+    {
+      "id": "info-1105",
+      "description": "Ana is gone, a computer is still there, and Aaron is caught.",
+      "source_span": "source/chapters/ch016.txt:L44-L61"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch016.txt:L3-L10",
+      "story_job": "Aaron gets away with borrowing library books, then sees the vans.",
+      "required_information": [
+        "info-1101"
+      ],
+      "reader_state": {
+        "known_before": "Aaron has gone to Stanford for books on error correction.",
+        "new_information": "Aaron gets away with borrowing library books, then sees the vans.",
+        "open_question": "How did they find him?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "UNSONG is in front of Ithaca."
+      ],
+      "source_lines": {
+        "kept": [
+          "“Notice also that the sharing is what enables us to increase the trespass of thy brethren.” —kingjamesprogramming.tumblr.com",
+          "I checked out three big books without even so much as a “You don’t look like an Ana Thurmond.”",
+          "On the other hand, there were UNSONG goons in front of my house."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron gets away with borrowing library books, then sees the vans.",
+          "visual_brief": "In a bright modern library, Aaron, chest up, hood up, tries to look innocent, holding a small blank card against a self-service scanner. A bored student librarian behind him doesn't even look up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“Notice also that the sharing is what enables us to increase the trespass of thy brethren.” —kingjamesprogramming.tumblr.com",
+              "purpose": "Aaron gets away with borrowing library books, then sees the vans.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron gets away with borrowing library books, then sees the vans.",
+          "visual_brief": "Outside in the sun, Aaron, chest up, marches along with three enormous blank-covered books under one arm, very pleased with himself.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I checked out three big books without even so much as a “You don’t look like an Ana Thurmond.”",
+              "purpose": "Aaron gets away with borrowing library books, then sees the vans.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron gets away with borrowing library books, then sees the vans.",
+          "visual_brief": "Aaron, chest up, comes round the corner of a leafy street and stops dead. The smile is still on his mouth, but it has gone from his eyes. One of the books is sliding out from under his arm.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "On the other hand, there were UNSONG goons in front of my house.",
+              "purpose": "Aaron gets away with borrowing library books, then sees the vans.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron gets away with borrowing library books, then sees the vans.",
+          "visual_brief": "What he sees, from behind him. Aaron, large in the left foreground, has dropped into a crouch behind a parked car, only his eyes above the hood. Across the sunny street at the right stands Ithaca, with three big black vans in front of it and a dozen officers in black forming up on the path to the porch. Fine pale cracks web the blue sky.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch016.txt:L11-L18",
+      "story_job": "Aaron works out how they found him, and it's his own fault.",
+      "required_information": [
+        "info-1102"
+      ],
+      "reader_state": {
+        "known_before": "UNSONG has come to Ithaca.",
+        "new_information": "Aaron works out how they found him, and it's his own fault.",
+        "open_question": "Who's still in the house?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Llull always checks Names in the same order, so UNSONG retraced it."
+      ],
+      "source_lines": {
+        "kept": [
+          "Then I thought of the drop-dead simple, blindingly obvious answer."
+        ],
+        "adapted": [
+          "Bill? No. He wasn’t a Judas.",
+          "Llull always checked Names in the same order. So UNSONG had handed that order to a sweatshop, and gotten the first Name out of it.",
+          "Then they’d tattooed that stupid Moon-Finding Name on the ears of their Sentinels. Just in case.",
+          "They were smart. I had really, really blown it.",
+          "S stands for secret. You’ll keep it forever, provided there’s nobody else who is clever."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron works out how they found him, and it's his own fault.",
+          "visual_brief": "Tight on Aaron behind the car, sweating, gnawing a knuckle, eyes darting.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Bill? No. He wasn’t a Judas.",
+              "purpose": "Aaron works out how they found him, and it's his own fault.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron works out how they found him, and it's his own fault.",
+          "visual_brief": "Tight on Aaron. His eyes have stopped moving. It's as if someone had poured cold water down his back.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then I thought of the drop-dead simple, blindingly obvious answer.",
+              "purpose": "Aaron works out how they found him, and it's his own fault.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron works out how they found him, and it's his own fault.",
+          "visual_brief": "A gray government hall. Row upon row of tired people in headsets recite in unison, receding into the distance. The nearest, a gray-faced woman, chest up and large, suddenly glows with soft white light from within, astonished. A supervisor in black leans in behind her with a stopwatch.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Llull always checked Names in the same order. So UNSONG had handed that order to a sweatshop, and gotten the first Name out of it.",
+              "purpose": "Aaron works out how they found him, and it's his own fault.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron works out how they found him, and it's his own fault.",
+          "visual_brief": "In a white tiled room, a stone-faced young agent in black, chest up in profile, has a small dark mark tattooed on the shaved skin above one ear by a gloved hand. The agent's eyes look straight at us.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then they’d tattooed that stupid Moon-Finding Name on the ears of their Sentinels. Just in case.",
+              "purpose": "Aaron works out how they found him, and it's his own fault.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Aaron works out how they found him, and it's his own fault.",
+          "visual_brief": "Aaron, center, chest up, slides down the side of the car with both hands dragging at his face. Behind him, faint and enormous, like a painting on smoke, his great-uncle Edward Teller looks down with raised eyebrows.",
+          "dialogue": [
+            {
+              "speaker": "extra-teller",
+              "text": "S stands for secret. You’ll keep it forever, provided there’s nobody else who is clever.",
+              "purpose": "Aaron works out how they found him, and it's his own fault.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "They were smart. I had really, really blown it.",
+              "purpose": "Aaron works out how they found him, and it's his own fault.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch016.txt:L19-L29",
+      "story_job": "Ana is in that house. Aaron stops thinking.",
+      "required_information": [
+        "info-1103"
+      ],
+      "reader_state": {
+        "known_before": "It's Aaron's fault that UNSONG came.",
+        "new_information": "Ana is in that house. Aaron stops thinking.",
+        "open_question": "What will he do?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Ana doesn't answer."
+      ],
+      "source_lines": {
+        "kept": [
+          "Ana. Ana was in that house.",
+          "[Ana!]",
+          "No answer.",
+          "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.”",
+          "I blew up the front wall of my house."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Ana is in that house. Aaron stops thinking.",
+          "visual_brief": "Aaron, at the left, chest up, jerks upright behind the car as if he'd been stung. Over his shoulder at the right, small and sharp, is one upstairs window of the house with its yellow curtain closed.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana. Ana was in that house.",
+              "purpose": "Ana is in that house. Aaron stops thinking.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Ana is in that house. Aaron stops thinking.",
+          "visual_brief": "Aaron's face, very close, eyes squeezed shut, fingertips to his temple, sending with all his strength. A few threads of golden light leave his forehead and fade into nothing.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "text": "[Ana!]",
+              "purpose": "Ana is in that house. Aaron stops thinking.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Ana is in that house. Aaron stops thinking.",
+          "visual_brief": "The same closed curtain, close. Nothing moves.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "No answer.",
+              "purpose": "Ana is in that house. Aaron stops thinking.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Ana is in that house. Aaron stops thinking.",
+          "visual_brief": "Aaron, center, large, waist up, has stood up in full view behind the car, hood fallen back, one hand stretched toward the house at the right. White wind begins to whirl around his arm and lift his hair. His face is quite calm, and it's the calm of someone about to do something appalling. The ghost of his great-uncle stands at his shoulder, nodding.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The overt meaning of teller is “someone who narrates a story.” The kabbalistic meaning is “someone who calls down destructive celestial energies.”",
+              "purpose": "Ana is in that house. Aaron stops thinking.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "I blew up the front wall of my house.",
+              "purpose": "Ana is in that house. Aaron stops thinking.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch016.txt:L30-L32",
+      "story_job": "The wall goes.",
+      "required_information": [
+        "info-1103"
+      ],
+      "reader_state": {
+        "known_before": "Aaron has spoken the Avalanche Name.",
+        "new_information": "The wall goes.",
+        "open_question": "Did it wake Ana?"
+      },
+      "information_density_goal": "Low: a splash and two reactions.",
+      "non_omittable_causality": [
+        "The front wall falls, and the agents turn."
+      ],
+      "source_lines": {
+        "kept": [
+          "UNSONG’s attention was also gotten."
+        ],
+        "adapted": [
+          "Ana was a sound sleeper. Once she’d told me she wouldn’t wake up even if the house fell down around her. I guess we would find out."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The wall goes.",
+          "visual_brief": "The whole front of Ithaca comes down in a roaring avalanche of boards, plaster and roof tiles. In the foreground, large, agents in black dive in every direction toward us, hats flying, mouths open. Behind them the house stands open like a doll's house: the common room at the left, the dining room and staircase at the right, a glimpse of the kitchen deeper in, and bedrooms above with their beds and lamps.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "KRAAAAKOOOOM!",
+              "purpose": "The wall goes.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "The wall goes.",
+          "visual_brief": "Aaron, at the left, chest up, back down behind the car, covered in white dust, peers over the hood. He's horrified, and also a little bit thrilled.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana was a sound sleeper. Once she’d told me she wouldn’t wake up even if the house fell down around her. I guess we would find out.",
+              "purpose": "The wall goes.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The wall goes.",
+          "visual_brief": "Two agents, chest up, dusty and furious, back to back with pistols drawn, scan the street. One is looking almost straight at us.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "UNSONG’s attention was also gotten.",
+              "purpose": "The wall goes.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch016.txt:L33-L37",
+      "story_job": "What a magical duel ought to look like, and what it's really like.",
+      "required_information": [
+        "info-1104"
+      ],
+      "reader_state": {
+        "known_before": "The agents are looking for Aaron.",
+        "new_information": "What a magical duel ought to look like, and what it's really like.",
+        "open_question": "Can he win anyway?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "A Name takes about three seconds. A trigger takes a tenth of that."
+      ],
+      "source_lines": {
+        "kept": [
+          "One reason that people become singers is the lure of fighting a magical duel.",
+          "In reality, saying even a very short Name takes three seconds or so.",
+          "Pressing a trigger takes a tenth that.",
+          "Fighting a magical duel was incredibly dumb, but no one had ever claimed it wasn’t awesome."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "What a magical duel ought to look like, and what it's really like.",
+          "visual_brief": "How Aaron imagines it. In billowing midnight robes, magnificent, right of center, with improbable cheekbones, he hurls a comet of blue fire from one hand and shatters a rival wizard's shield of light. Rubble, thunderclouds, a swooning crowd.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "One reason that people become singers is the lure of fighting a magical duel.",
+              "purpose": "What a magical duel ought to look like, and what it's really like.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "What a magical duel ought to look like, and what it's really like.",
+          "visual_brief": "The truth. Aaron, chest up, dusty, in his hoodie, opens his mouth to begin.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In reality, saying even a very short Name takes three seconds or so.",
+              "purpose": "What a magical duel ought to look like, and what it's really like.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "What a magical duel ought to look like, and what it's really like.",
+          "visual_brief": "Extreme close-up of an agent's gloved finger on a trigger. The muzzle of the pistol points straight at us.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Pressing a trigger takes a tenth that.",
+              "purpose": "What a magical duel ought to look like, and what it's really like.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "What a magical duel ought to look like, and what it's really like.",
+          "visual_brief": "Blackness pours like ink from Aaron's open mouth and hands and swallows the sunny street. Aaron, center, chest up, is the last thing still lit. He grins, and he can't help it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Fighting a magical duel was incredibly dumb, but no one had ever claimed it wasn’t awesome.",
+              "purpose": "What a magical duel ought to look like, and what it's really like.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch016.txt:L38-L43",
+      "story_job": "Aaron uses up his one bullet's worth of protection.",
+      "required_information": [
+        "info-1104"
+      ],
+      "reader_state": {
+        "known_before": "The street is dark.",
+        "new_information": "Aaron uses up his one bullet's worth of protection.",
+        "open_question": "Will he reach Ana?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The Bulletproof Name stops exactly one bullet."
+      ],
+      "source_lines": {
+        "kept": [
+          "I spoke the Bulletproof Name, which would protect me from exactly one bullet.",
+          "It hurt."
+        ],
+        "adapted": [
+          "I spoke the Avalanche Name to punch a hole in the floor."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron uses up his one bullet's worth of protection.",
+          "visual_brief": "In the dark, Aaron, chest up, running to the right, whispers fast. A thin skin of silver light runs over his face and hoodie like water.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I spoke the Bulletproof Name, which would protect me from exactly one bullet.",
+              "purpose": "Aaron uses up his one bullet's worth of protection.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron uses up his one bullet's worth of protection.",
+          "visual_brief": "Three hard flashlight beams click on out of the blackness, held by three agents, chest up, who are already facing the right way.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CLICK. CLICK. CLICK.",
+              "purpose": "Aaron uses up his one bullet's worth of protection.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron uses up his one bullet's worth of protection.",
+          "visual_brief": "Aaron shoots straight up the side of the house on a column of silver wind, arms and legs flailing, large, left of center. A bullet bursts into sparks against his back, and the silver skin around him shatters like glass. His face is one enormous OW. Below him, flashlight beams swing up.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "It hurt.",
+              "purpose": "Aaron uses up his one bullet's worth of protection.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "BANG!",
+              "purpose": "Aaron uses up his one bullet's worth of protection.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron uses up his one bullet's worth of protection.",
+          "visual_brief": "Aaron tumbles through the ragged opening where the front wall used to be, into the dark living room of the apartment above, headfirst over a sofa. It's directly over the bedroom.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Aaron uses up his one bullet's worth of protection.",
+          "visual_brief": "Aaron, chest up, on his hands and knees, filthy, winded and wild-eyed, presses one palm flat to the floorboards. White cracks of light race out from under it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I spoke the Avalanche Name to punch a hole in the floor.",
+              "purpose": "Aaron uses up his one bullet's worth of protection.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch016.txt:L44-L53",
+      "story_job": "Good, bad, very bad.",
+      "required_information": [
+        "info-1105"
+      ],
+      "reader_state": {
+        "known_before": "Aaron has broken into the house.",
+        "new_information": "Good, bad, very bad.",
+        "open_question": "Where is Ana?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Ana is gone. A computer is still running. Five guns are pointing at him."
+      ],
+      "source_lines": {
+        "kept": [
+          "Ana was gone. That was good. It meant she had spoken the Vanishing Name and escaped."
+        ],
+        "adapted": [
+          "The computer was still there. That was bad.",
+          "Five UNSONG agents were pointing their guns at me. That was very bad."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Good, bad, very bad.",
+          "visual_brief": "Aaron lands on his back on the beige carpet, large, center, in a shower of plaster, dust and white flashes from his own Name, with his arms spread and the breath knocked out of him.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "WHUMP!",
+              "purpose": "Good, bad, very bad.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 2,
+          "story_function": "Good, bad, very bad.",
+          "visual_brief": "Aaron, at the right, chest up, has scrambled up and is looking at Ana's bed. The quilt is thrown back, and it's empty. His whole face melts with relief.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana was gone. That was good. It meant she had spoken the Vanishing Name and escaped.",
+              "purpose": "Good, bad, very bad.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Good, bad, very bad.",
+          "visual_brief": "Low on the carpet: one dark gray laptop, open and running, seen from behind its blank lid. Beyond it, out of focus, Aaron's face turns toward it and begins to fall.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The computer was still there. That was bad.",
+              "purpose": "Good, bad, very bad.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Good, bad, very bad.",
+          "visual_brief": "From behind Aaron, who is small in the center with his shoulders rising toward his ears. Five UNSONG agents, large and close, stand in a half circle with five pistols pointed at his face. They look at him with professional disbelief.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Five UNSONG agents were pointing their guns at me. That was very bad.",
+              "purpose": "Good, bad, very bad.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch016.txt:L54-L61",
+      "story_job": "Aaron is caught, gagged and driven away.",
+      "required_information": [
+        "info-1105"
+      ],
+      "reader_state": {
+        "known_before": "Aaron is surrounded.",
+        "new_information": "Aaron is caught, gagged and driven away.",
+        "open_question": "Where are they taking him, and where is Ana?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "He's gagged, so he can't speak a Name."
+      ],
+      "source_lines": {
+        "kept": [
+          "Put your hands up and keep your mouth shut!",
+          "We drove off."
+        ],
+        "adapted": [
+          "My practice of magic had been impeccable. In terms of common sense, I had utterly dropped the ball."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Aaron is caught, gagged and driven away.",
+          "visual_brief": "Aaron, center, chest up, slowly raises both hands with a very small, very polite smile. Gun barrels poke into the frame from both sides.",
+          "dialogue": [
+            {
+              "speaker": "char-003",
+              "text": "Put your hands up and keep your mouth shut!",
+              "purpose": "Aaron is caught, gagged and driven away.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "My practice of magic had been impeccable. In terms of common sense, I had utterly dropped the ball.",
+              "purpose": "Aaron is caught, gagged and driven away.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Aaron is caught, gagged and driven away.",
+          "visual_brief": "Aaron's eyes, very close, look sideways as a black cloth comes down from above.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Aaron is caught, gagged and driven away.",
+          "visual_brief": "Aaron's face, blindfolded, in three-quarter view, as gloved hands tie a white gag across his mouth.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Aaron is caught, gagged and driven away.",
+          "visual_brief": "Extreme close-up of steel cuffs closing around his wrists.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "CLICK.",
+              "purpose": "Aaron is caught, gagged and driven away.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 5,
+          "story_function": "Aaron is caught, gagged and driven away.",
+          "visual_brief": "Inside the black van, almost in the dark. Aaron, blindfolded and gagged, chest up, left of center, sits very small and very straight between two large agents, who look ahead. One narrow bar of daylight from the closing doors lies across the three of them.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "We drove off.",
+              "purpose": "Aaron is caught, gagged and driven away.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

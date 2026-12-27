@@ -1,0 +1,1216 @@
+{
+  "chapter": "ch018",
+  "title": "Interlude ז: Man On The Sphere",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 14,
+  "source_page_story_plan": "chapters/ch018/chapter-plan.md",
+  "script_strategy": "Clarity before word count. The end of Book I mirrors its beginning. Bureaucratic apocalypse, a brave and silly mission, then one man steps into the light and the comedy opens into wonder. The last note is heard by a child.",
+  "critical_information": [
+    {
+      "id": "info-1801",
+      "description": "March 1969: Uriel cancels parts of reality to keep the rest running.",
+      "source_span": "source/chapters/ch026.txt:L11-L29"
+    },
+    {
+      "id": "info-1802",
+      "description": "Nixon decides to land men on the crystal sphere.",
+      "source_span": "source/chapters/ch026.txt:L30-L42"
+    },
+    {
+      "id": "info-1803",
+      "description": "The sphere is real, and people have walked on it.",
+      "source_span": "source/chapters/ch026.txt:L39-L54"
+    },
+    {
+      "id": "info-1804",
+      "description": "Armstrong climbs down into the light and is gone.",
+      "source_span": "source/chapters/ch026.txt:L55-L89"
+    },
+    {
+      "id": "info-1805",
+      "description": "“Nothing is wrong. William Blake was right about everything.”",
+      "source_span": "source/chapters/ch026.txt:L90-L107"
+    },
+    {
+      "id": "info-1806",
+      "description": "Armstrong's note of praise has never ended. Aaron heard it when he was ten.",
+      "source_span": "source/chapters/ch026.txt:L108-L125"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch026.txt:L3-L15",
+      "story_job": "March 1969 comes in like a biblical angel.",
+      "required_information": [
+        "info-1801"
+      ],
+      "reader_state": {
+        "known_before": "The sky cracked at Christmas 1968.",
+        "new_information": "March 1969 comes in like a biblical angel.",
+        "open_question": "Will it ever be normal again?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Time itself has come loose."
+      ],
+      "source_lines": {
+        "kept": [
+          "“Let’s play Twister, let’s play Risk. See you in Heaven if you make the list.” —R.E.M., “Man On The Sphere”",
+          "Entire weeks repeated themselves, or skipped around, or moved backwards."
+        ],
+        "adapted": [
+          "They say that March comes in like a lion and goes out like a lamb. March 1969 was more like this.",
+          "For an infinitely long moment they had touched Eternity. They didn’t want to talk about it."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "March 1969 comes in like a biblical angel.",
+          "visual_brief": "A mail carrier, large, left of center, waist up, stands frozen on a suburban front path with a letter held out, looking up. Above the neat houses turns a gigantic flaming wheel, with four lion heads, four lamb heads and a couple of dragon heads, all looking down at the mail.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "“Let’s play Twister, let’s play Risk. See you in Heaven if you make the list.” —R.E.M., “Man On The Sphere”",
+              "purpose": "March 1969 comes in like a biblical angel.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "They say that March comes in like a lion and goes out like a lamb. March 1969 was more like this.",
+              "purpose": "March 1969 comes in like a biblical angel.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "March 1969 comes in like a biblical angel.",
+          "visual_brief": "A family at breakfast, chest up. The father's hair has gone white, the mother is a girl of fifteen, and the baby has a long gray beard. They pass the marmalade and don't talk about it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Entire weeks repeated themselves, or skipped around, or moved backwards.",
+              "purpose": "March 1969 comes in like a biblical angel.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "March 1969 comes in like a biblical angel.",
+          "visual_brief": "A farmer, chest up, hat in hand, stares up at a completely blank, flat gray sky, with one neat rectangle of lighter gray in the middle of it.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "sky.smh not found, please repent transgressions and try again",
+              "purpose": "March 1969 comes in like a biblical angel.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "March 1969 comes in like a biblical angel.",
+          "visual_brief": "A crowded bus, everyone close together, chest up, faces of every kind. Each of them looks out of the window with the same soft, faraway, sorrowful eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "For an infinitely long moment they had touched Eternity. They didn’t want to talk about it.",
+              "purpose": "March 1969 comes in like a biblical angel.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch026.txt:L15-L19",
+      "story_job": "Uriel apologizes for the inconvenience.",
+      "required_information": [
+        "info-1801"
+      ],
+      "reader_state": {
+        "known_before": "Uriel is trying to save what he can.",
+        "new_information": "Uriel apologizes for the inconvenience.",
+        "open_question": "What will he cancel next?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Messages from Uriel turn up anywhere, and the news is rarely good."
+      ],
+      "source_lines": {
+        "kept": [
+          "DUE TO SYSTEM RESOURCES SHORTAGES, THE ISLAND OF TAIWAN HAS BEEN CANCELLED. WE APOLOGIZE FOR THE INCONVENIENCE.",
+          "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT.",
+          "PLEASE AVOID THE AREA WHERE TAIWAN USED TO BE."
+        ],
+        "adapted": [
+          "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Uriel apologizes for the inconvenience.",
+          "visual_brief": "A home cook, right of center, chest up, has cut open an enormous pumpkin on the kitchen table and is reading the inside of it with a sinking heart.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "DUE TO SYSTEM RESOURCES SHORTAGES, THE ISLAND OF TAIWAN HAS BEEN CANCELLED. WE APOLOGIZE FOR THE INCONVENIENCE.",
+              "purpose": "Uriel apologizes for the inconvenience.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Uriel apologizes for the inconvenience.",
+          "visual_brief": "A world leader in pajamas, chest up, in a canopy bed, listens to a ringing red telephone at arm's length. Behind him his wife is turning the clock to face the wall.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU.",
+              "purpose": "Uriel apologizes for the inconvenience.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Uriel apologizes for the inconvenience.",
+          "visual_brief": "A doctor, chest up, holds an X-ray up to the light, counts, stops, and counts again.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT.",
+              "purpose": "Uriel apologizes for the inconvenience.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Uriel apologizes for the inconvenience.",
+          "visual_brief": "Two fishermen, chest up, in a small boat, look over the side at a place where the sea stops in a perfectly straight line. One of them slowly starts to row backward.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "PLEASE AVOID THE AREA WHERE TAIWAN USED TO BE.",
+              "purpose": "Uriel apologizes for the inconvenience.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch026.txt:L20-L29",
+      "story_job": "The last cancellations, and the Long March ends.",
+      "required_information": [
+        "info-1801"
+      ],
+      "reader_state": {
+        "known_before": "Reality is being cut back.",
+        "new_information": "The last cancellations, and the Long March ends.",
+        "open_question": "What's left?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The moral arc of the universe no longer bends toward justice."
+      ],
+      "source_lines": {
+        "kept": [
+          "ATTENTION. DUE TO A SCALE BACK IN COVERAGE, THE MORAL ARC OF THE UNIVERSE NO LONGER BENDS TOWARD JUSTICE.",
+          "The next day was April 1. The Long March was finally over."
+        ],
+        "adapted": [
+          "THE FOLLOWING HAVE BEEN CANCELLED: THE LAST WEEK IN SEPTEMBER. THE EMOTION ENNUI. JAZZ. THE MATTERHORN. WHITE WINE. ALL VARIETIES OF COUSIN BEYOND THE FIRST. THANK YOU FOR BEARING WITH US DURING THIS DIFFICULT TIME.",
+          "It was like coming back from a really bad drug trip. The walls are still covered in snakes, but they’re smaller snakes now, and you start to wonder what’s for breakfast."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The last cancellations, and the Long March ends.",
+          "visual_brief": "On the steps of a courthouse, a group of civil rights marchers, Black and white, close together, chest up, stop singing and look up. An old woman in front takes the hand of the boy next to her and keeps hold of it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "ATTENTION. DUE TO A SCALE BACK IN COVERAGE, THE MORAL ARC OF THE UNIVERSE NO LONGER BENDS TOWARD JUSTICE.",
+              "purpose": "The last cancellations, and the Long March ends.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The last cancellations, and the Long March ends.",
+          "visual_brief": "A farm girl, at the right, chest up, reads the raised pattern on the side of a very large, patient cow at the left. The cow looks at us. Behind them, a jazz band in the middle of a tune has just forgotten what it was doing.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "text": "THE FOLLOWING HAVE BEEN CANCELLED: THE LAST WEEK IN SEPTEMBER. THE EMOTION ENNUI. JAZZ. THE MATTERHORN. WHITE WINE. ALL VARIETIES OF COUSIN BEYOND THE FIRST. THANK YOU FOR BEARING WITH US DURING THIS DIFFICULT TIME.",
+              "purpose": "The last cancellations, and the Long March ends.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The last cancellations, and the Long March ends.",
+          "visual_brief": "April 1. A mountaineer, chest up, in full climbing gear, stands in an empty green meadow and looks at the place where a mountain was.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The next day was April 1. The Long March was finally over.",
+              "purpose": "The last cancellations, and the Long March ends.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The last cancellations, and the Long March ends.",
+          "visual_brief": "A tired man in a bathrobe, chest up, opens his front door to a mild sunrise under a cracked sky, and scratches his chin. A small green snake is hanging from his hat stand, and he doesn't mind it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "It was like coming back from a really bad drug trip. The walls are still covered in snakes, but they’re smaller snakes now, and you start to wonder what’s for breakfast.",
+              "purpose": "The last cancellations, and the Long March ends.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch026.txt:L30-L38",
+      "story_job": "Nixon needs a goal.",
+      "required_information": [
+        "info-1802"
+      ],
+      "reader_state": {
+        "known_before": "The government has lost its grip.",
+        "new_information": "Nixon needs a goal.",
+        "open_question": "Where can America go now?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "A man on the giant crystal sphere, before the year is out."
+      ],
+      "source_lines": {
+        "kept": [
+          "…before this year is out, of landing a man on the giant crystal sphere surrounding the world, and returning him safely to Earth."
+        ],
+        "adapted": [
+          "This is not what I signed up for.",
+          "He had told Kissinger about thirty times.",
+          "People needed a goal. And NASA had a lunar module sitting in a warehouse.",
+          "If there was something beyond the sphere, then maybe it would help, if asked nicely. His advisors had warned him against using the G word."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Nixon needs a goal.",
+          "visual_brief": "Nixon, at the left, chest up, slumped at his desk with his tie undone, chin on the blotter, complains to Kissinger, at the right, chest up, who has heard this many times and is looking at the ceiling.",
+          "dialogue": [
+            {
+              "speaker": "char-006",
+              "text": "This is not what I signed up for.",
+              "purpose": "Nixon needs a goal.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "He had told Kissinger about thirty times.",
+              "purpose": "Nixon needs a goal.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Nixon needs a goal.",
+          "visual_brief": "Nixon, chest up, under television lights, sweating nobly, points at the heavens.",
+          "dialogue": [
+            {
+              "speaker": "char-006",
+              "text": "…before this year is out, of landing a man on the giant crystal sphere surrounding the world, and returning him safely to Earth.",
+              "purpose": "Nixon needs a goal.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Nixon needs a goal.",
+          "visual_brief": "A family on a sofa, chest up, lit blue by the television. For the first time in months, they're sitting forward.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "People needed a goal. And NASA had a lunar module sitting in a warehouse.",
+              "purpose": "Nixon needs a goal.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Nixon needs a goal.",
+          "visual_brief": "Nixon, right of center, chest up, alone at the White House window at night, looks up at the golden web with his hands clasped behind him. In this light he looks almost like a man at prayer.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If there was something beyond the sphere, then maybe it would help, if asked nicely. His advisors had warned him against using the G word.",
+              "purpose": "Nixon needs a goal.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch026.txt:L39-L46",
+      "story_job": "Apollo 11 leaves for the edge of the world.",
+      "required_information": [
+        "info-1802",
+        "info-1803"
+      ],
+      "reader_state": {
+        "known_before": "America is going to the sphere.",
+        "new_information": "Apollo 11 leaves for the edge of the world.",
+        "open_question": "What's up there?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Armstrong and Aldrin land with twenty-five seconds to spare."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "On July 16, 1969, Nixon wished them godspeed.",
+          "The sphere was 250,000 miles away in every direction, and made of perfect flawless crystal.",
+          "With twenty-five seconds of fuel to spare, they touched down."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Apollo 11 leaves for the edge of the world.",
+          "visual_brief": "Armstrong, center, and Aldrin, right, chest up, in white suits with their helmets under their arms, shake hands with Nixon, at the left, in the Florida sun. Nixon holds on slightly too long.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "On July 16, 1969, Nixon wished them godspeed.",
+              "purpose": "Apollo 11 leaves for the edge of the world.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Apollo 11 leaves for the edge of the world.",
+          "visual_brief": "A crowd on a beach, close together, chest up, faces lit orange, all lift their chins at once. A child on someone's shoulders covers her ears.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "RRRRRRRRRRRR",
+              "purpose": "Apollo 11 leaves for the edge of the world.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "Apollo 11 leaves for the edge of the world.",
+          "visual_brief": "Armstrong and Aldrin, chest up, helmets on, side by side in a tiny cabin full of dials, look out. On their visors hangs a blue Earth.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The sphere was 250,000 miles away in every direction, and made of perfect flawless crystal.",
+              "purpose": "Apollo 11 leaves for the edge of the world.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Apollo 11 leaves for the edge of the world.",
+          "visual_brief": "Armstrong, very close, sweat on his lip, hand on the stick. A red light blinks on his face.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BEEP BEEP BEEP",
+              "purpose": "Apollo 11 leaves for the edge of the world.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 5,
+          "story_function": "Apollo 11 leaves for the edge of the world.",
+          "visual_brief": "Aldrin, very close, eyes tight shut and then, cautiously, one of them open.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "With twenty-five seconds of fuel to spare, they touched down.",
+              "purpose": "Apollo 11 leaves for the edge of the world.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch026.txt:L47-L54",
+      "story_job": "Man on the sphere.",
+      "required_information": [
+        "info-1803"
+      ],
+      "reader_state": {
+        "known_before": "They've landed.",
+        "new_information": "Man on the sphere.",
+        "open_question": "Can you claim Heaven?"
+      },
+      "information_density_goal": "Low: a full-page splash.",
+      "non_omittable_causality": [
+        "People have walked on the crystal sphere."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "That’s one small step for a man, and one giant leap for mankind.",
+          "It might be literally the most hubris it was even conceptually possible to display. The argument in favor of planting the flag was, America."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Man on the sphere.",
+          "visual_brief": "Neil Armstrong, large, left of center, full figure, has just set one boot down on a flawless plain of dark crystal that stretches to every horizon. In one hand he holds a small American flag on a stiff wire. Deep inside the glass under his feet hang the painted stars and planets, tiny, glowing and unreal, like fish in ice. Behind him at the left stands the spidery lunar module with Aldrin on the ladder. At the right the plain is split by one gigantic crack, and warm white-gold light stands up out of it like a curtain into the black.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "That’s one small step for a man, and one giant leap for mankind.",
+              "purpose": "Man on the sphere.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "It might be literally the most hubris it was even conceptually possible to display. The argument in favor of planting the flag was, America.",
+              "purpose": "Man on the sphere.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch026.txt:L55-L58",
+      "story_job": "Somebody has to go down there.",
+      "required_information": [
+        "info-1804"
+      ],
+      "reader_state": {
+        "known_before": "There's light in the crack.",
+        "new_information": "Somebody has to go down there.",
+        "open_question": "Who goes first?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Aldrin lets Armstrong be first again."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "Houston, I’m looking into the crack. It’s very bright. It’s like a skin. I…I think we can reach the light with what we’ve got.",
+          "If Armstrong loved being first to do things so much, maybe he should show the same initiative when it was something important and scary instead of just a photo op."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Somebody has to go down there.",
+          "visual_brief": "Armstrong and Aldrin, side by side, chest up, lean forward and look down into the crack at the right. Gold light floods up over their suits and faces. Both have forgotten to close their mouths.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "Houston, I’m looking into the crack. It’s very bright. It’s like a skin. I…I think we can reach the light with what we’ve got.",
+              "purpose": "Somebody has to go down there.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Somebody has to go down there.",
+          "visual_brief": "They turn and look at each other, chest up. Each politely gestures: after you.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Somebody has to go down there.",
+          "visual_brief": "Aldrin, chest up, folds his arms. His face says that he has won.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If Armstrong loved being first to do things so much, maybe he should show the same initiative when it was something important and scary instead of just a photo op.",
+              "purpose": "Somebody has to go down there.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Somebody has to go down there.",
+          "visual_brief": "Armstrong, right of center, waist up, a climbing hook in each hand and a cable at his belt, lowers himself backward over the glowing edge and looks up at Aldrin, at the left, chest up, who is kneeling with the cable in both fists. Neither is joking any more.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch026.txt:L59-L70",
+      "story_job": "Down the crack, meter by meter.",
+      "required_information": [
+        "info-1804"
+      ],
+      "reader_state": {
+        "known_before": "Armstrong is climbing down.",
+        "new_information": "Down the crack, meter by meter.",
+        "open_question": "What is the light?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "His hook and then his finger pass right through."
+      ],
+      "source_lines": {
+        "kept": [
+          "Roger that, Commander Armstrong.",
+          "I’m going to touch the light source now…I don’t feel anything. My finger passes right through."
+        ],
+        "adapted": [
+          "Houston, I’m down about three meters now. I think it’s an object, or a barrier, or a transition or something.",
+          "The hook passes through. It is still intact."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Down the crack, meter by meter.",
+          "visual_brief": "Armstrong, chest up, between two sheer walls of glass, gold light on the soles of his boots and under his chin.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "Houston, I’m down about three meters now. I think it’s an object, or a barrier, or a transition or something.",
+              "purpose": "Down the crack, meter by meter.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Down the crack, meter by meter.",
+          "visual_brief": "Mission control. Rows of controllers, chest up, in headsets, no one breathing. The crew-cut man in front grips his microphone.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "text": "Roger that, Commander Armstrong.",
+              "purpose": "Down the crack, meter by meter.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Down the crack, meter by meter.",
+          "visual_brief": "The point of the climbing hook, close, dips into the surface of the light. There's no splash and no ripple. Armstrong's intent face is reflected upside down in it.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "The hook passes through. It is still intact.",
+              "purpose": "Down the crack, meter by meter.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Down the crack, meter by meter.",
+          "visual_brief": "Armstrong, left of center, large, waist up, hangs by one hand just above the light and stretches out one gloved finger to touch it. The glove passes in to the second knuckle. His face, lit gold through the visor, has lost every trace of the professional. He looks like a boy touching snow.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "I’m going to touch the light source now…I don’t feel anything. My finger passes right through.",
+              "purpose": "Down the crack, meter by meter.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch026.txt:L71-L81",
+      "story_job": "He climbs into the light, and doesn't answer.",
+      "required_information": [
+        "info-1804"
+      ],
+      "reader_state": {
+        "known_before": "The light can be touched.",
+        "new_information": "He climbs into the light, and doesn't answer.",
+        "open_question": "Is he alive?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Aldrin starts to pull up the cable."
+      ],
+      "source_lines": {
+        "kept": [
+          "Houston, I’m going to climb into the light source.",
+          "COME IN, COMMANDER ARMSTRONG."
+        ],
+        "adapted": [
+          "He’s not answering. I’m going to pull up the cable, bring him back."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "He climbs into the light, and doesn't answer.",
+          "visual_brief": "Armstrong, seen from above, is in the light up to his chest. He looks up at us one last time and gives a small, brisk nod.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "Houston, I’m going to climb into the light source.",
+              "purpose": "He climbs into the light, and doesn't answer.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "He climbs into the light, and doesn't answer.",
+          "visual_brief": "Exactly the same view. There's only the cable now, going down into smooth unbroken gold.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "…",
+              "purpose": "He climbs into the light, and doesn't answer.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "He climbs into the light, and doesn't answer.",
+          "visual_brief": "The crew-cut controller, very close, knuckles white on the microphone.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "text": "COME IN, COMMANDER ARMSTRONG.",
+              "purpose": "He climbs into the light, and doesn't answer.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "He climbs into the light, and doesn't answer.",
+          "visual_brief": "Aldrin, very close, gold light on his visor and real fear in his eyes.",
+          "dialogue": [
+            {
+              "speaker": "extra-aldrin",
+              "text": "He’s not answering. I’m going to pull up the cable, bring him back.",
+              "purpose": "He climbs into the light, and doesn't answer.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "He climbs into the light, and doesn't answer.",
+          "visual_brief": "Aldrin, center, large, waist up, on his knees at the edge, hauls the cable up hand over hand with his whole back. It comes much too easily. Loops of it are piling up round his knees.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "zzzzip zzzzip",
+              "purpose": "He climbs into the light, and doesn't answer.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch026.txt:L82-L93",
+      "story_job": "The cable is empty. Then he answers.",
+      "required_information": [
+        "info-1804",
+        "info-1805"
+      ],
+      "reader_state": {
+        "known_before": "Armstrong has gone into the light.",
+        "new_information": "The cable is empty. Then he answers.",
+        "open_question": "Where is he?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Nothing is on the end of the cable, and then his voice comes over the radio."
+      ],
+      "source_lines": {
+        "kept": [
+          "Houston, the end of the cable is no longer attached to Commander Armstrong.",
+          "Fuck.",
+          "I’m going down after him.",
+          "Your direct order is to collect the cable and leave the crack."
+        ],
+        "adapted": [
+          "Houston, this is Commander Armstrong. Nothing is wrong."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The cable is empty. Then he answers.",
+          "visual_brief": "The end of the cable, very close, center, lies across Aldrin's two open gloves: a neat, closed, undamaged clip with nothing in it. Above it, out of the dark, his face looks down at it through the visor.",
+          "dialogue": [
+            {
+              "speaker": "extra-aldrin",
+              "text": "Houston, the end of the cable is no longer attached to Commander Armstrong.",
+              "purpose": "The cable is empty. Then he answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The cable is empty. Then he answers.",
+          "visual_brief": "The crew-cut controller, chest up, takes his headset off one ear.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "text": "Fuck.",
+              "purpose": "The cable is empty. Then he answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The cable is empty. Then he answers.",
+          "visual_brief": "Aldrin, chest up, has one leg already over the edge.",
+          "dialogue": [
+            {
+              "speaker": "extra-aldrin",
+              "text": "I’m going down after him.",
+              "purpose": "The cable is empty. Then he answers.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-houston",
+              "text": "Your direct order is to collect the cable and leave the crack.",
+              "purpose": "The cable is empty. Then he answers.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The cable is empty. Then he answers.",
+          "visual_brief": "Mission control. Everyone, chest up, has turned at once toward a small loudspeaker at the right. A warm gold light that has no source has begun to fall across their faces.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "Houston, this is Commander Armstrong. Nothing is wrong.",
+              "purpose": "The cable is empty. Then he answers.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch026.txt:L94-L103",
+      "story_job": "Nothing has ever been wrong, anywhere.",
+      "required_information": [
+        "info-1805"
+      ],
+      "reader_state": {
+        "known_before": "Armstrong is speaking from the light.",
+        "new_information": "Nothing has ever been wrong, anywhere.",
+        "open_question": "What does he see?"
+      },
+      "information_density_goal": "Low: a splash with one small panel.",
+      "non_omittable_causality": [
+        "From outside time, everything is full and beautiful."
+      ],
+      "source_lines": {
+        "kept": [
+          "Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.",
+          "Commander Armstrong, you are ordered to return to the ship."
+        ],
+        "adapted": [
+          "The vessels didn’t shatter, they rearranged themselves. It’s so beautiful, Houston."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Nothing has ever been wrong, anywhere.",
+          "visual_brief": "Neil Armstrong floats at the center of the page, large, helmet gone, arms a little open, head back, smiling with his eyes full of tears. There's no up or down. Around him in every direction open endless facets of warm white and gold light, and in each facet, tiny and perfect, is a moment from this book: a girl in a flying kayak, a man in a hoodie asleep on a library book, an angel laughing in the air above a train, a fisherman, a cow, a mother with a child at the bottom of a cracked pot. All of them shine.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.",
+              "purpose": "Nothing has ever been wrong, anywhere.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "text": "The vessels didn’t shatter, they rearranged themselves. It’s so beautiful, Houston.",
+              "purpose": "Nothing has ever been wrong, anywhere.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Nothing has ever been wrong, anywhere.",
+          "visual_brief": "Mission control. The crew-cut man, at the left, chest up, tears running down his face without his noticing, speaks into the microphone because it's his job.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "text": "Commander Armstrong, you are ordered to return to the ship.",
+              "purpose": "Nothing has ever been wrong, anywhere.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch026.txt:L104-L117",
+      "story_job": "William Blake was right about everything.",
+      "required_information": [
+        "info-1805",
+        "info-1806"
+      ],
+      "reader_state": {
+        "known_before": "Armstrong won't come back.",
+        "new_information": "William Blake was right about everything.",
+        "open_question": "When will he stop?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "“Holy, holy, holy” stretches into one endless note."
+      ],
+      "source_lines": {
+        "kept": [
+          "Houston, William Blake was right about everything.",
+          "Holy, holy, holy is the Lord of Hosts. Holy, holy, holy.",
+          "Please return to the ship. Do you read me, Colonel Aldrin?",
+          "Loud and clear, Houston."
+        ],
+        "adapted": [
+          "Holy, holy, hooooly, hooooooooly, hoooooooooooooly"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "William Blake was right about everything.",
+          "visual_brief": "Armstrong's face, center, very close, radiant, laughing gently, like someone who has just been told the answer to a riddle.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "Houston, William Blake was right about everything.",
+              "purpose": "William Blake was right about everything.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "William Blake was right about everything.",
+          "visual_brief": "Aldrin, at the left, large, waist up, stands at the edge of the crack, seen in three-quarter back view with his face visible in profile. A thin ribbon of gold light, 40% of the way down the page, rises out of the crack, passes straight through his chest without hurting him, and runs on across the black sky to the right edge. The loose cable hangs from his hand.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "text": "Holy, holy, holy is the Lord of Hosts. Holy, holy, holy.",
+              "purpose": "William Blake was right about everything.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "text": "Holy, holy, hooooly, hooooooooly, hoooooooooooooly",
+              "purpose": "William Blake was right about everything.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "William Blake was right about everything.",
+          "visual_brief": "The controllers, chest up, have taken off their headsets. Some are standing. One has crossed himself.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "text": "Please return to the ship. Do you read me, Colonel Aldrin?",
+              "purpose": "William Blake was right about everything.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "William Blake was right about everything.",
+          "visual_brief": "Aldrin, chest up, walks away toward us, alone, helmet bowed, with the light behind him.",
+          "dialogue": [
+            {
+              "speaker": "extra-aldrin",
+              "text": "Loud and clear, Houston.",
+              "purpose": "William Blake was right about everything.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "oooooooooooooooooooooooooooooooo",
+              "purpose": "William Blake was right about everything.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch026.txt:L118-L122",
+      "story_job": "Years later, a boy turns the dial.",
+      "required_information": [
+        "info-1806"
+      ],
+      "reader_state": {
+        "known_before": "Armstrong's note went on.",
+        "new_information": "Years later, a boy turns the dial.",
+        "open_question": "What is that sound?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Aaron hears one pure note on a dead frequency."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "When I was ten years old, I got my first ham radio. I listened to boats off the coast, and policemen patrolling the local streets.",
+          "He told me a man had taken a radio into a crack in the sky, and it had started broadcasting with such power that the whole frequency had to be abandoned."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Years later, a boy turns the dial.",
+          "visual_brief": "Aaron at ten years old, center, chest up, in striped pajamas and big glasses, hair on end, sits in a tent made of a blanket with a battered ham radio in his lap and a flashlight between his knees. He's in Heaven. The ribbon of gold light comes in thinly from the left edge and touches the radio's dial.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "When I was ten years old, I got my first ham radio. I listened to boats off the coast, and policemen patrolling the local streets.",
+              "purpose": "Years later, a boy turns the dial.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Years later, a boy turns the dial.",
+          "visual_brief": "His small fingers, very close, turn the dial by a hair. The ribbon of light brightens.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "kssshhhh",
+              "purpose": "Years later, a boy turns the dial.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "story_function": "Years later, a boy turns the dial.",
+          "visual_brief": "Young Aaron's face, very close, headphones on over his glasses. He has gone completely still. His mouth has come open.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "oooooooooooooooooooooooooooooooo",
+              "purpose": "Years later, a boy turns the dial.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 4,
+          "story_function": "Years later, a boy turns the dial.",
+          "visual_brief": "Aaron's uncle, at the right, chest up, sits on the edge of the bed with one of the headphones held to his ear. His face has gone gentle and far away. Young Aaron, at the left, chest up, watches him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "He told me a man had taken a radio into a crack in the sky, and it had started broadcasting with such power that the whole frequency had to be abandoned.",
+              "purpose": "Years later, a boy turns the dial.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "source_span": "source/chapters/ch026.txt:L123-L125",
+      "story_job": "Praising God forever.",
+      "required_information": [
+        "info-1806"
+      ],
+      "reader_state": {
+        "known_before": "The note has never stopped.",
+        "new_information": "Praising God forever.",
+        "open_question": "The end of Book I."
+      },
+      "information_density_goal": "Low: one splash.",
+      "non_omittable_causality": [
+        "It's Neil Armstrong, beyond time."
+      ],
+      "source_lines": {
+        "kept": [
+          "My uncle told me it was Neil Armstrong, who had passed beyond time into Eternity, praising God forever.",
+          "End of Book 1"
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Praising God forever.",
+          "visual_brief": "Young Aaron, large, in the lower left, waist up, kneels on his bed at the open window in his striped pajamas, elbows on the sill, headphones round his neck, face lifted, glasses full of light. Outside, over the sleeping roofs, arches the whole night sky with its fine web of golden cracks. The ribbon of light, 40% of the way down the page, runs from the little radio beside him out of the window and up into the brightest crack, and never ends. He isn't frightened at all. He's listening.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "My uncle told me it was Neil Armstrong, who had passed beyond time into Eternity, praising God forever.",
+              "purpose": "Praising God forever.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "End of Book 1",
+              "purpose": "Praising God forever.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "oooooooooooooooooooooooooooooooo",
+              "purpose": "Praising God forever.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

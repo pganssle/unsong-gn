@@ -1,0 +1,985 @@
+{
+  "chapter": "ch013",
+  "title": "Interlude ה + Chapter 12: Borne On Angels’ Wings",
+  "status": "draft_for_review",
+  "page_count_policy": "story_first_variable",
+  "actual_page_count": 11,
+  "source_page_story_plan": "chapters/ch013/chapter-plan.md",
+  "script_strategy": "Clarity before word count. Two pages of real horror, then a caper told in Erica's own heroic key. The joke turns sad through Pirindiel, who trusts her, and whom she's using.",
+  "critical_information": [
+    {
+      "id": "info-1301",
+      "description": "Something calling itself the Right Hand of God takes over Ken Kesey.",
+      "source_span": "source/chapters/ch019.txt:L9-L32"
+    },
+    {
+      "id": "info-1302",
+      "description": "Erica escapes from Ithaca exactly as she'd always imagined.",
+      "source_span": "source/chapters/ch020.txt:L6-L33"
+    },
+    {
+      "id": "info-1303",
+      "description": "A fallen angel isn't a demon. He has been weighed down by sorrow.",
+      "source_span": "source/chapters/ch020.txt:L34-L50"
+    },
+    {
+      "id": "info-1304",
+      "description": "The Zephyr is the only fast way across a broken America.",
+      "source_span": "source/chapters/ch020.txt:L51-L53"
+    },
+    {
+      "id": "info-1305",
+      "description": "Erica uses holy water and a half-truth to make Pirindiel fly her to the train.",
+      "source_span": "source/chapters/ch020.txt:L54-L73"
+    },
+    {
+      "id": "info-1306",
+      "description": "Erica is heading for Brian and BOOJUM in New York.",
+      "source_span": "source/chapters/ch020.txt:L69-L78"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "source_span": "source/chapters/ch019.txt:L3-L19",
+      "story_job": "Something is wrong with Ken Kesey.",
+      "required_information": [
+        "info-1301"
+      ],
+      "reader_state": {
+        "known_before": "The sky cracked a year and a half ago.",
+        "new_information": "Something is wrong with Ken Kesey.",
+        "open_question": "What's looking out of his eyes?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Kesey hovers, with silver eyes."
+      ],
+      "source_lines": {
+        "kept": [
+          "June 20, 1970. San Francisco."
+        ],
+        "adapted": [
+          "LSD became illegal in California two years before the real world got so hallucinatory that it became redundant."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Something is wrong with Ken Kesey.",
+          "visual_brief": "A sunny, completely empty apartment. Ken Kesey lies on his back on the bare floor in the foreground, large, smiling at the ceiling, arms spread. Behind him at the right Paul sits against the wall with his nose in a paperback, bored. The air around Kesey's head has begun to swirl with soft rainbow colors.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "June 20, 1970. San Francisco.",
+              "purpose": "Something is wrong with Ken Kesey.",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "LSD became illegal in California two years before the real world got so hallucinatory that it became redundant.",
+              "purpose": "Something is wrong with Ken Kesey.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Something is wrong with Ken Kesey.",
+          "visual_brief": "Paul, chest up, turns a page. Behind him on the wall the rainbow light grows brighter, and the shadow of a man lying down slowly tilts upright.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Something is wrong with Ken Kesey.",
+          "visual_brief": "Paul, chest up, has looked up from his book. The colors have gone, and hard silver light falls on his face from in front. His mouth is opening.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Something is wrong with Ken Kesey.",
+          "visual_brief": "Ken Kesey, center, huge, seen from low down, hovers a foot above the floor, upright, perfectly still, arms hanging. His face has no expression at all. His eyes have no pupils, and they pour out silver light. In the foreground at the bottom is the back of Paul's head and one raised hand.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "AAAAAAAAH!",
+              "purpose": "Something is wrong with Ken Kesey.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "source_span": "source/chapters/ch019.txt:L20-L32",
+      "story_job": "It says that it's the Right Hand of God, and it wants him to kneel.",
+      "required_information": [
+        "info-1301"
+      ],
+      "reader_state": {
+        "known_before": "Something has taken over Kesey.",
+        "new_information": "It says that it's the Right Hand of God, and it wants him to kneel.",
+        "open_question": "What is it?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "\"I am the Right Hand of God. All the walls will fall around you.\""
+      ],
+      "source_lines": {
+        "kept": [
+          "DO NOT BE AFRAID.",
+          "I AM THE RIGHT HAND OF GOD. I BRING YOU ETERNITY. ALL THE WALLS WILL FALL AROUND YOU.",
+          "W…who are you?",
+          "KNEEL."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "It says that it's the Right Hand of God, and it wants him to kneel.",
+          "visual_brief": "Kesey's blank face, very close, right of center, silver light streaming from both eyes. Only the lips move. In the left corner Paul, small, has pressed himself into the angle of the walls.",
+          "dialogue": [
+            {
+              "speaker": "extra-kesey",
+              "text": "DO NOT BE AFRAID.",
+              "purpose": "It says that it's the Right Hand of God, and it wants him to kneel.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "extra-kesey",
+              "text": "I AM THE RIGHT HAND OF GOD. I BRING YOU ETERNITY. ALL THE WALLS WILL FALL AROUND YOU.",
+              "purpose": "It says that it's the Right Hand of God, and it wants him to kneel.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "It says that it's the Right Hand of God, and it wants him to kneel.",
+          "visual_brief": "Paul, chest up, glasses crooked, tries to push himself up the wall. His legs won't work.",
+          "dialogue": [
+            {
+              "speaker": "extra-paul",
+              "text": "W…who are you?",
+              "purpose": "It says that it's the Right Hand of God, and it wants him to kneel.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "It says that it's the Right Hand of God, and it wants him to kneel.",
+          "visual_brief": "Kesey's mouth only, very close, lit from above by its own eyes.",
+          "dialogue": [
+            {
+              "speaker": "extra-kesey",
+              "text": "KNEEL.",
+              "purpose": "It says that it's the Right Hand of God, and it wants him to kneel.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "It says that it's the Right Hand of God, and it wants him to kneel.",
+          "visual_brief": "Seen from behind the hovering figure: its hanging hand, large, at the right edge, and beyond it Paul, center, on his knees on the bare boards, head bowed, shaking, tears running down his nose. His long shadow stretches away behind him.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "source_span": "source/chapters/ch020.txt:L6-L21",
+      "story_job": "Erica writes the news as if it were the Crusades, and then it really happens.",
+      "required_information": [
+        "info-1302"
+      ],
+      "reader_state": {
+        "known_before": "UNSONG has raided Ithaca.",
+        "new_information": "Erica writes the news as if it were the Crusades, and then it really happens.",
+        "open_question": "How will she get out?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Erica was at home when UNSONG came."
+      ],
+      "source_lines": {
+        "kept": [
+          "UNSONG had finally found them. She had known this day would come."
+        ],
+        "adapted": [
+          "Erica Lowry watched the sun rise and wrote the news.",
+          "She had a gift for taking things seriously.",
+          "What happened.",
+          "What she wrote."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Erica writes the news as if it were the Crusades, and then it really happens.",
+          "visual_brief": "Sunrise. Erica, large, center, chest up, sits against her headboard in her plain dark T-shirt with a laptop on her knees, typing like a concert pianist, hair spiky from sleep, eyes shining with glory.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Erica Lowry watched the sun rise and wrote the news.",
+              "purpose": "Erica writes the news as if it were the Crusades, and then it really happens.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "She had a gift for taking things seriously.",
+              "purpose": "Erica writes the news as if it were the Crusades, and then it really happens.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Erica writes the news as if it were the Crusades, and then it really happens.",
+          "visual_brief": "What happened: five wet people in the rain, chest up, hold up drooping blank signs outside a sandwich shop. One of them is eating a sandwich.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "What happened.",
+              "purpose": "Erica writes the news as if it were the Crusades, and then it really happens.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Erica writes the news as if it were the Crusades, and then it really happens.",
+          "visual_brief": "What she wrote: the very same five people, in the same poses, as crusaders in shining armor on a mountaintop under a blazing sky. The sandwich is a holy relic.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "What she wrote.",
+              "purpose": "Erica writes the news as if it were the Crusades, and then it really happens.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Erica writes the news as if it were the Crusades, and then it really happens.",
+          "visual_brief": "Late morning. Erica, chest up, still typing. The window behind her has turned completely black, and her face is lit only by the screen. She hasn't noticed.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "BANG! BANG!",
+              "purpose": "Erica writes the news as if it were the Crusades, and then it really happens.",
+              "fidelity": "added"
+            }
+          ]
+        },
+        {
+          "panel": 5,
+          "story_function": "Erica writes the news as if it were the Crusades, and then it really happens.",
+          "visual_brief": "Erica, very close, lifts her eyes from the screen. Slowly, one corner of her mouth goes up. She has been waiting for this all her life.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "UNSONG had finally found them. She had known this day would come.",
+              "purpose": "Erica writes the news as if it were the Crusades, and then it really happens.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "source_span": "source/chapters/ch020.txt:L22-L28",
+      "story_job": "The perfect escape.",
+      "required_information": [
+        "info-1302"
+      ],
+      "reader_state": {
+        "known_before": "Erica has planned for this.",
+        "new_information": "The perfect escape.",
+        "open_question": "Are the others safe?"
+      },
+      "information_density_goal": "Low: nearly wordless.",
+      "non_omittable_causality": [
+        "She gets clean away."
+      ],
+      "source_lines": {
+        "kept": [
+          "Her emergency UNSONG-fleeing backpack.",
+          "The emergency UNSONG-fleeing tree.",
+          "That had gone exactly the way it did in her fantasies."
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The perfect escape.",
+          "visual_brief": "Erica, chest up, whistling, in her leather jacket, drags a very full black backpack out from under the bed. It's covered in dust and obviously much loved.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Her emergency UNSONG-fleeing backpack.",
+              "purpose": "The perfect escape.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The perfect escape.",
+          "visual_brief": "Erica, chest up, astride the window sill, reaches out with one hand and pats the trunk of a big tree like an old horse.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The emergency UNSONG-fleeing tree.",
+              "purpose": "The perfect escape.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The perfect escape.",
+          "visual_brief": "Erica, enormous, center, leaps out of the darkness into brilliant sunshine over a garden fence, straight toward us, mohawk and jacket flying, backpack bouncing, boots together, grinning from ear to ear. Below her a small dog and a man with a garden hose look up in wonder.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The perfect escape.",
+          "visual_brief": "Erica vaults a second fence, seen from behind, over a row of tomatoes.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "The perfect escape.",
+          "visual_brief": "Erica, chest up, strolls through a sunny park with her hands in her pockets, looking so casual that it's suspicious.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 6,
+          "story_function": "The perfect escape.",
+          "visual_brief": "Erica, chest up, at a small cafe table with her boots up, takes the first sip of a very good coffee.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "That had gone exactly the way it did in her fantasies.",
+              "purpose": "The perfect escape.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "source_span": "source/chapters/ch020.txt:L29-L33",
+      "story_job": "Nobody answers her coded message.",
+      "required_information": [
+        "info-1302"
+      ],
+      "reader_state": {
+        "known_before": "Erica is safe.",
+        "new_information": "Nobody answers her coded message.",
+        "open_question": "Where can she go?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Neither Ana nor Aaron replies."
+      ],
+      "source_lines": {
+        "kept": [
+          "If UNSONG had their phones, it would knock them off the trail."
+        ],
+        "adapted": [
+          "Hey. Santa Barbara is lovely this time of year. Wish you were here."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Nobody answers her coded message.",
+          "visual_brief": "Erica, left of center, chest up, hunched over a battered little phone behind a raised menu, types with her thumbs like a spy.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Hey. Santa Barbara is lovely this time of year. Wish you were here.",
+              "purpose": "Nobody answers her coded message.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "If UNSONG had their phones, it would knock them off the trail.",
+              "purpose": "Nobody answers her coded message.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Nobody answers her coded message.",
+          "visual_brief": "The phone lies beside an empty coffee cup, close. Its dark screen reflects Erica's waiting face.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Nobody answers her coded message.",
+          "visual_brief": "Erica, chest up, the phone forgotten in her hand. With no one watching, she has let her face go. She looks about nineteen, and very worried.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Nobody answers her coded message.",
+          "visual_brief": "In the cafe doorway Erica, at the left, comes nose to nose with a young policeman, at the right, who is carrying a paper bag of bagels. Both chest up. She gives him a sweet little smile. He smiles back, awkward and pink.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "source_span": "source/chapters/ch020.txt:L34-L42",
+      "story_job": "Pirindiel opens the door.",
+      "required_information": [
+        "info-1303"
+      ],
+      "reader_state": {
+        "known_before": "Erica needs to get out of California.",
+        "new_information": "Pirindiel opens the door.",
+        "open_question": "What does she want with him?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Pirindiel lives alone in an empty room."
+      ],
+      "source_lines": {
+        "kept": [
+          "Sorry! Oh, I’m so bad at this! Sorry!",
+          "Where did he sit?",
+          "I need you to help me get on the California Zephyr.",
+          "Aren’t you supposed to buy tickets?"
+        ],
+        "adapted": [
+          "If this is about letting God into my life, please don’t bother me. I’m already an angel.",
+          "Pirindiel. It’s me. Erica."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Pirindiel opens the door.",
+          "visual_brief": "A cheap apartment door, open by a crack. One sad blue eye, half a haloed head and the bent tip of a wing show in the gap.",
+          "dialogue": [
+            {
+              "speaker": "char-005",
+              "text": "If this is about letting God into my life, please don’t bother me. I’m already an angel.",
+              "purpose": "Pirindiel opens the door.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Pirindiel opens the door.",
+          "visual_brief": "Erica, chest up, on the walkway outside, waves with one hand and hides a smile. A huge airplane roars past low overhead.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Pirindiel. It’s me. Erica.",
+              "purpose": "Pirindiel opens the door.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Pirindiel opens the door.",
+          "visual_brief": "Inside, the one view of the room: four bare walls, a bare floor and a window. There's no furniture at all. Erica, at the left, waist up, turns slowly on the spot, looking for somewhere to sit. Pirindiel, at the right, waist up, wrings his hands, wings scraping both the wall and the ceiling, desperate to be a good host.",
+          "dialogue": [
+            {
+              "speaker": "char-005",
+              "text": "Sorry! Oh, I’m so bad at this! Sorry!",
+              "purpose": "Pirindiel opens the door.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Where did he sit?",
+              "purpose": "Pirindiel opens the door.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Pirindiel opens the door.",
+          "visual_brief": "Erica, chest up, brisk and bright.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "I need you to help me get on the California Zephyr.",
+              "purpose": "Pirindiel opens the door.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Pirindiel opens the door.",
+          "visual_brief": "Pirindiel, chest up, tilts his head, truly puzzled, halo slipping to one side.",
+          "dialogue": [
+            {
+              "speaker": "char-005",
+              "text": "Aren’t you supposed to buy tickets?",
+              "purpose": "Pirindiel opens the door.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "source_span": "source/chapters/ch020.txt:L43-L50",
+      "story_job": "What it means to be a fallen angel.",
+      "required_information": [
+        "info-1303"
+      ],
+      "reader_state": {
+        "known_before": "Pirindiel is an angel who can't live among people.",
+        "new_information": "What it means to be a fallen angel.",
+        "open_question": "Can an angel like this still fly?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "A fallen angel isn't a demon. He knew too much sorrow."
+      ],
+      "source_lines": {
+        "kept": [
+          "Imagine if that were true! Only rich people would be able to go on trains."
+        ],
+        "adapted": [
+          "Angels fly because they take themselves lightly. But what happens when an angel sees too much of the suffering of the world?",
+          "The difference between a demon and a fallen angel is the difference between a submarine captain and a sailor who’s pushed off the deck without a life jacket.",
+          "Oh. I guess I didn’t think of that."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "What it means to be a fallen angel.",
+          "visual_brief": "Pirindiel falls out of Heaven. He is huge in the frame, upside down, plunging toward us through torn golden clouds, hair and robe streaming upward, white feathers tearing loose, one hand still stretched back toward the light. He isn't screaming. He's looking down past us at the earth, where tiny fires burn, and he's weeping for it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Angels fly because they take themselves lightly. But what happens when an angel sees too much of the suffering of the world?",
+              "purpose": "What it means to be a fallen angel.",
+              "fidelity": "adapted"
+            },
+            {
+              "text": "The difference between a demon and a fallen angel is the difference between a submarine captain and a sailor who’s pushed off the deck without a life jacket.",
+              "purpose": "What it means to be a fallen angel.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "What it means to be a fallen angel.",
+          "visual_brief": "Back in the bare room. Erica, at the left, chest up, an arm around as much of him as she can reach, explains with total sincerity. Pirindiel, at the right, stooping, listens like a child.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "Imagine if that were true! Only rich people would be able to go on trains.",
+              "purpose": "What it means to be a fallen angel.",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-005",
+              "text": "Oh. I guess I didn’t think of that.",
+              "purpose": "What it means to be a fallen angel.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "What it means to be a fallen angel.",
+          "visual_brief": "Pirindiel, chest up, eyes lowered, embarrassed at his own ignorance. Behind him at the left Erica's smile has slipped for a second. She does like him.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "source_span": "source/chapters/ch020.txt:L51-L53",
+      "story_job": "The last fast train in America, and why there's only one.",
+      "required_information": [
+        "info-1304"
+      ],
+      "reader_state": {
+        "known_before": "Erica wants to catch the Zephyr.",
+        "new_information": "The last fast train in America, and why there's only one.",
+        "open_question": "How will she get aboard?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The train was built by the Comet King and now runs once a week."
+      ],
+      "source_lines": {
+        "kept": [
+          "The Other King seized Nevada, and demanded another toll."
+        ],
+        "adapted": [
+          "Planes only flew if Uriel was having a really good day. So the Comet King built a railroad from San Francisco to the Atlantic.",
+          "Then the Comet King died. Warlords took the Midwest, and wanted tolls.",
+          "Now the Zephyr was down to one trip a week. The tickets sold out months in advance."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The last fast train in America, and why there's only one.",
+          "visual_brief": "The late 1980s. A gleaming silver train noses out of a tunnel into sunrise. In front of it, large, chest up, cheering workers in hard hats of every color hug each other. At the right edge a tall figure in a dark cloak with white hair stands with their back to us, one hand resting on the engine.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Planes only flew if Uriel was having a really good day. So the Comet King built a railroad from San Francisco to the Atlantic.",
+              "purpose": "The last fast train in America, and why there's only one.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The last fast train in America, and why there's only one.",
+          "visual_brief": "A burning prairie at dusk. A warlord in football pads and a crown of twisted road signs with no writing, chest up, grins and holds out an open palm for the toll. Riders wait behind him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Then the Comet King died. Warlords took the Midwest, and wanted tolls.",
+              "purpose": "The last fast train in America, and why there's only one.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "The last fast train in America, and why there's only one.",
+          "visual_brief": "Desert night. A long line of silent figures in red hoods, chest up, stands along the track with lanterns, faces lost in shadow, as the train's light passes over them.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Other King seized Nevada, and demanded another toll.",
+              "purpose": "The last fast train in America, and why there's only one.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "The last fast train in America, and why there's only one.",
+          "visual_brief": "Today. The same train, scarred, armored and patched, bursts straight toward us out of the dark with one headlamp blazing. In the cab window the driver's tired, stubborn face.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Now the Zephyr was down to one trip a week. The tickets sold out months in advance.",
+              "purpose": "The last fast train in America, and why there's only one.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "source_span": "source/chapters/ch020.txt:L54-L73",
+      "story_job": "Erica offers a fallen angel a drink.",
+      "required_information": [
+        "info-1305",
+        "info-1306"
+      ],
+      "reader_state": {
+        "known_before": "Erica has two hours to catch the train.",
+        "new_information": "Erica offers a fallen angel a drink.",
+        "open_question": "Can he fly?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "She doesn't tell him that she's a fugitive."
+      ],
+      "source_lines": {
+        "kept": [
+          "Beer doesn’t work on angels, but holy water has much the same effect.",
+          "I don’t think I’m supposed to do that."
+        ],
+        "adapted": [
+          "I want to help, but I’m not very good at flying any more.",
+          "It’s for a good cause. It’s for true love. My boyfriend is in DC.",
+          "Sort of really. Brian had gone east to find BOOJUM.",
+          "Well. If it’s about true love…"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Erica offers a fallen angel a drink.",
+          "visual_brief": "Pirindiel, chest up, miserable, wraps his own ragged wings around himself.",
+          "dialogue": [
+            {
+              "speaker": "char-005",
+              "text": "I want to help, but I’m not very good at flying any more.",
+              "purpose": "Erica offers a fallen angel a drink.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Erica offers a fallen angel a drink.",
+          "visual_brief": "Erica's hand, close, holds up a small glass flask of clear water. Sunlight passes through it and throws a trembling patch of gold on Pirindiel's face, behind it. His eyes have fixed on it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Beer doesn’t work on angels, but holy water has much the same effect.",
+              "purpose": "Erica offers a fallen angel a drink.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Erica offers a fallen angel a drink.",
+          "visual_brief": "Pirindiel, chest up, leans away from the flask with his whole body while both his hands reach toward it.",
+          "dialogue": [
+            {
+              "speaker": "char-005",
+              "text": "I don’t think I’m supposed to do that.",
+              "purpose": "Erica offers a fallen angel a drink.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Erica offers a fallen angel a drink.",
+          "visual_brief": "Erica, chest up, hand on her heart, eyes big and wet. It's the performance of her career.",
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "text": "It’s for a good cause. It’s for true love. My boyfriend is in DC.",
+              "purpose": "Erica offers a fallen angel a drink.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Sort of really. Brian had gone east to find BOOJUM.",
+              "purpose": "Erica offers a fallen angel a drink.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Erica offers a fallen angel a drink.",
+          "visual_brief": "Pirindiel, center, chest up, head thrown back, drains the flask in one gulp with his eyes shut. The halo above him flares from dull brass to blazing gold, and every feather stands on end. At the left edge Erica, half in shadow, looks away.",
+          "dialogue": [
+            {
+              "speaker": "char-005",
+              "text": "Well. If it’s about true love…",
+              "purpose": "Erica offers a fallen angel a drink.",
+              "fidelity": "adapted"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch020.txt:L55-L73",
+      "story_job": "For a few seconds, Pirindiel flies.",
+      "required_information": [
+        "info-1305"
+      ],
+      "reader_state": {
+        "known_before": "Pirindiel is drunk on holy water.",
+        "new_information": "For a few seconds, Pirindiel flies.",
+        "open_question": "Will it last?"
+      },
+      "information_density_goal": "Low: one splash.",
+      "non_omittable_causality": [
+        "He carries her onto the moving train."
+      ],
+      "source_lines": {
+        "kept": [
+          "None"
+        ],
+        "adapted": [
+          "None"
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "For a few seconds, Pirindiel flies.",
+          "visual_brief": "Pirindiel in flight, enormous, filling the page. His vast white wings are spread edge to edge, halo blazing like a small sun, hair streaming, head back, roaring with laughter like a boy on a swing. In his arms Erica, clinging to his neck with one hand and punching the air with the other, whoops at the top of her voice. Directly beneath them the armored silver train thunders out of the station in a cloud of steam, and small guards on the platform point the wrong way. For once in his life he weighs nothing.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "WHOOOOOO!",
+              "purpose": "For a few seconds, Pirindiel flies.",
+              "fidelity": "added"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "source_span": "source/chapters/ch020.txt:L74-L78",
+      "story_job": "Erica is safe. The angel she used is left behind.",
+      "required_information": [
+        "info-1306"
+      ],
+      "reader_state": {
+        "known_before": "Erica is on the train.",
+        "new_information": "Erica is safe. The angel she used is left behind.",
+        "open_question": "What will she find in New York?"
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "She's really going to New York, and nobody has answered her."
+      ],
+      "source_lines": {
+        "kept": [
+          "Nothing from Aaron. Nothing from Ana.",
+          "They both had good heads on their shoulders. Well, sort of. Okay, not really. But they were book-smart. That had to be worth something, right?"
+        ],
+        "adapted": [
+          "She’d told him Washington. She’d get off in Manhattan and let UNSONG search DC to their hearts’ content."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Erica is safe. The angel she used is left behind.",
+          "visual_brief": "Beside the empty track at sunset, Pirindiel sits where he fell, large, right of center, waist up, in the gravel with his legs stuck out, feathers everywhere, halo guttering. He's still smiling and waving at a train that has already gone. The smile is just beginning to slip.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Erica is safe. The angel she used is left behind.",
+          "visual_brief": "In a dim luggage car stacked with trunks, Erica, chest up, slides down against a suitcase and lets out a long breath.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She’d told him Washington. She’d get off in Manhattan and let UNSONG search DC to their hearts’ content.",
+              "purpose": "Erica is safe. The angel she used is left behind.",
+              "fidelity": "adapted"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Erica is safe. The angel she used is left behind.",
+          "visual_brief": "Erica's phone, close, held in both hands. Its light on her face goes from pale blue to nothing.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Nothing from Aaron. Nothing from Ana.",
+              "purpose": "Erica is safe. The angel she used is left behind.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Erica is safe. The angel she used is left behind.",
+          "visual_brief": "Erica, large, center, asleep against the luggage with her mouth a little open and her arms around her backpack. All the toughness has gone out of her face. One long white feather is caught in her mohawk.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They both had good heads on their shoulders. Well, sort of. Okay, not really. But they were book-smart. That had to be worth something, right?",
+              "purpose": "Erica is safe. The angel she used is left behind.",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    }
+  ]
+}

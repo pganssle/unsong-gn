@@ -1,0 +1,1710 @@
+{
+  "chapter": "ch015",
+  "title": "Chapter 14: Cruelty Has A Human Heart",
+  "status": "draft_for_review",
+  "source_page_script": "chapters/ch015/page-script.json",
+  "reading_direction": "left-to-right",
+  "pages": [
+    {
+      "page": 1,
+      "layout_intent": "Aaron wakes in a cell, and that isn't what's wrong.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "eye_snaps_open",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron's face, sideways, very close, cheek on a white pillow. One eye has just snapped open.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Something was horribly wrong.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L3-L15",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "bolt_upright",
+              "position": "left"
+            },
+            {
+              "id": "extra-guard-serious",
+              "outfit": "as_card",
+              "expression": "at_window",
+              "position": "right"
+            },
+            {
+              "id": "extra-guard-scared",
+              "outfit": "as_card",
+              "expression": "at_window",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, left of center, large, waist up, sits bolt upright on a neat bunk, hoodie gray with plaster dust, a plain cloth gag across his mouth. Two guards' heads show in the small window of the door at the right. His shadow, and the shadow of everything else in the clean bare cell, lies toward the lamp instead of away from it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I was in an UNSONG cell. There were guards outside the window.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "This was not what was horribly wrong.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L3-L15",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "listening_to_pulse",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, gagged, two fingers on the pulse in his own neck, listening to it with growing alarm.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "It was like hearing your own heartbeat, except that it was off, in some way that you couldn’t explain.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L3-L15",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "resigned",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, seen past the straight edge of the door frame, which isn't quite straight. He touches the gag and looks at us with resignation.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "You capture a kabbalist, you don’t want them speaking.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L3-L15",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "layout_intent": "Aaron calls to Ana, then asks to be taken away.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "reaching_out",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, very close, eyes shut, gagged. A few threads of gold light leave his forehead.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[Ana, are you there? Where are you?]",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L16-L26",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "no_answer",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The same. The threads have faded, and his eyes are open and wet.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I would have felt it if she died. That, I told myself, is definitely how kabbalistic marriages work.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L16-L26",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "hammering",
+              "position": "left"
+            },
+            {
+              "id": "extra-guard-serious",
+              "outfit": "as_card",
+              "expression": "solemn",
+              "position": "right"
+            },
+            {
+              "id": "extra-guard-scared",
+              "outfit": "as_card",
+              "expression": "sweating",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, at the left, chest up, hammers on the cell door with both fists. Through its little window at the right the two guards turn to look at him: one solemn, one sweating.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I hoped they would take me to whatever awful fate was awaiting me, rather than leave me here.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "BAM BAM BAM",
+              "anchor": "left"
+            }
+          ],
+          "source_span": "source/chapters/ch023.txt:L16-L26",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "extra-guard-scared",
+              "outfit": "as_card",
+              "expression": "officially_frightened",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The sandy-haired guard, chest up, in the open doorway. He is trying to sound official, and he keeps wanting to look over his shoulder.",
+          "dialogue": [
+            {
+              "speaker": "extra-guard-scared",
+              "type": "speech",
+              "text": "Mr. Smith-Teller. You’re awake just in time. We’ll be taking you for debriefing now.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L16-L26",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "polite_wince",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, gagged, winces at the sound of his own name, then nods politely.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I kind of liked the guy. But something was nevertheless horribly wrong.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L16-L26",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "layout_intent": "Long corridors to a room that nobody has ever talked about.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "extra-guard-serious",
+              "outfit": "as_card",
+              "expression": "solemn",
+              "position": "left"
+            },
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "looking_everywhere",
+              "position": "center"
+            },
+            {
+              "id": "extra-guard-scared",
+              "outfit": "as_card",
+              "expression": "sweating",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, center, large, waist up, gagged, walks toward us between the two guards along a dim corridor. All three lean very slightly, as if the floor sloped. Doors without signs stretch away behind them, and every frame bends the same way.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If no one had ever revealed this place, either they were very good with the Amnestic Name, or no one had ever gotten out.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L27-L37",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-046",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "reading_as_he_passes",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron's face, chest up, in profile, turns as he's marched past a steel door with a round emblem on it: a plain globe with a wreath.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The motto of UNSONG is I TEGO ARCANA DEI. “Begone, I hide the secrets of God.”",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L27-L37",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "pressed_down",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, is pressed down into a chair by a hand on each shoulder. He's looking at something in front of him, off the panel.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L27-L37",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "from_behind_rigid",
+              "position": "left"
+            },
+            {
+              "id": "extra-guard-serious",
+              "outfit": "as_card",
+              "expression": "not_quite_running",
+              "position": "right"
+            },
+            {
+              "id": "extra-guard-scared",
+              "outfit": "as_card",
+              "expression": "not_quite_running",
+              "position": "right"
+            }
+          ],
+          "visual_description": "The one view of the conference room. Aaron, at the left, seen from behind, chest up, sits at a long bare table. At the right the only door has begun to open, and there's nothing in the gap but dark. The two guards are already hurrying out along the wall, not quite running. Every shadow in the room points to the door.",
+          "dialogue": [
+            {
+              "speaker": "extra-guard-serious",
+              "type": "speech",
+              "text": "Ma’am.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L27-L37",
+          "critical_info_ids": [
+            "info-1501"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Director-General Malia Ngo smiles at him.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "kind_smile",
+              "position": "center"
+            },
+            {
+              "id": "extra-ngo-guards",
+              "outfit": "as_card",
+              "expression": "pained_smiles",
+              "position": "sides"
+            }
+          ],
+          "visual_description": "Malia Ngo stands just inside the door, large, center, from the knees up. She's a very small woman in her early forties, in an elegant purple dress and a pearl necklace, dark hair streaked with silver, hands folded, smiling kindly at us. Her wide-set dark eyes catch no light. Her own two guards, new to us, tower on either side of her in the doorway with the fixed smiles of people in severe pain. The walls bend toward her like cloth toward a weight, and all the shadows in the room run to her feet.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "Mr. Smith-Teller. I’m Malia Ngo.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Huh, I’ve seen this person in the newspaper.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L38-L48",
+          "critical_info_ids": [
+            "info-1502"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "doomed",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, gagged. Behind his eyes, a man is watching his whole life go down a drain.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The head of UNSONG. If she was involved, they knew all about the Vital Name. So I was really, really doomed.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L38-L48",
+          "critical_info_ids": [
+            "info-1502"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "About 2012",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "signing",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A moment from the past. Ngo, chest up, sits at the head of a long table and signs a paper without looking at it. Around her, rich and powerful men twice her size stare at their own hands.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She had dozens of powerful enemies, all carefully outmaneuvered. UNSONG was her private fiefdom.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L38-L48",
+          "critical_info_ids": [
+            "info-1502"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "She takes the gag out, and she really does sound sorry.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "leaning_back",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "real_sympathy",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ngo, at the right, chest up, has sat down across the corner of the table from Aaron, much too close, and leans in with real sympathy. Aaron, at the left, gagged, leans back.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "I’m sorry you’re in this situation. As difficult as this may be to believe, we’re potentially on the same side.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L49-L55",
+          "critical_info_ids": [
+            "info-1502",
+            "info-1503"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "warm_smile_dead_eyes",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo's face, very close, seen from the front. The smile is warm. The eyes are a little too far apart and don't look quite like eyes.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She was doing everything she could not to look scary. And it wasn’t enough.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L49-L55",
+          "critical_info_ids": [
+            "info-1502",
+            "info-1503"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "May 11, 2017, night",
+          "characters": [],
+          "visual_description": "The same view exactly, but where her face was there's a nightjar in the dark, brown and mottled, with huge black eyes in the wrong place.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "One of those weird nightjar birds whose eyes don’t even look like real eyes.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L49-L55",
+          "critical_info_ids": [
+            "info-1502",
+            "info-1503"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "working_jaw",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "watching_his_lips",
+              "position": "right"
+            }
+          ],
+          "visual_description": "A guard's gloved hand pulls the cloth from Aaron's mouth. Aaron, at the left, chest up, works his jaw. Ngo, at the right, watches his lips.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "If you start speaking a Name, I’m afraid we’ll have you unconscious before you finish the second syllable.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L49-L55",
+          "critical_info_ids": [
+            "info-1502",
+            "info-1503"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "layout_intent": "She asks, and he tells the truth, which won't save him.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "patient",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo, chest up, hands folded on the table.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "Please tell me the truth. Do you know any Divine Names of potential military value?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L55-L67",
+          "critical_info_ids": [
+            "info-1503"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "sweating_honesty",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, sweating, meets her eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "No. I don’t know any such Name.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [
+            {
+              "text": "It was God’s own truth. Because I had forgotten it. Because I was a moron.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L55-L67",
+          "critical_info_ids": [
+            "info-1503"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "unblinking",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo's face, closer.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "Did you speak a Name that allowed you to find the location of the Moon?",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L55-L67",
+          "critical_info_ids": [
+            "info-1503"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "cornered",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron's face, closer. A drop of sweat runs down past his eye.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I did.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L55-L67",
+          "critical_info_ids": [
+            "info-1503"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "pinned",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "eyes_only",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Ngo's eyes, huge, black and lightless, fill the whole right side of the panel. Reflected in them, or rather not reflected at all, is the place where Aaron should be. He's small at the left edge, chest up, pinned to his chair.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "How did you learn that Name?",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L55-L67",
+          "critical_info_ids": [
+            "info-1503"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "layout_intent": "Aaron considers his options, and remembers how the sages broke out of prison.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-031",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "horrified",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "kind_smile",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron imagines it: he, chest up, is strapped in a chair and Ngo, smiling kindly, holds up a pair of pliers.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She doesn’t believe me and tortures me.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "critical_info_ids": [
+            "info-1503",
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "worried_in_jar",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron imagines it: his own face looks out worriedly from a large glass jar on Ngo's desk.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She does believe me and dissects my brain.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "critical_info_ids": [
+            "info-1503",
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "crowned",
+              "position": "center"
+            },
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "behind_bars",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron imagines it: Ngo, chest up, wears a crown over her sensible hair and rests her hand on the globe. Aaron, behind bars, looks on.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She takes over the world, and I’m still alive to see it.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "critical_info_ids": [
+            "info-1503",
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-031",
+          "setting_time": "Roman Judea",
+          "characters": [
+            {
+              "id": "extra-roman",
+              "outfit": "as_card",
+              "expression": "quietly_unlocking",
+              "position": "left"
+            }
+          ],
+          "visual_description": "A Talmud story. The prophet Elijah, a mighty old man with a white beard, center, large, hurls a Roman prosecutor over his head and clean out through a courtroom wall. The prosecutor sails off toward the horizon, toga flapping. A small rabbi in chains, at the left, watches with his mouth open, and a Roman guard has quietly begun unlocking him.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The sages of old were constantly breaking out of prison. Elijah threw one rabbi’s prosecutor five hundred miles. The Talmud is kind of crazy.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "critical_info_ids": [
+            "info-1503",
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "terrified_with_an_idea",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "waiting",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Back in the room. Aaron, at the left, chest up, has lifted his chin. He's terrified, and a tiny light has come on in his eyes. Ngo, at the right, waits.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "I had a prophetic dream.",
+              "anchor": "left, below"
+            }
+          ],
+          "captions": [
+            {
+              "text": "This was by far the stupidest thing I had ever done.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L62-L78",
+          "critical_info_ids": [
+            "info-1503",
+            "info-1504"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "He offers her bait, and starts the dream.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "talking_fast",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "head_tilts",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, at the left, chest up, talks fast. Ngo, at the right, hasn't moved, but her head has tilted a fraction.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "The dream told me how to use a computer program to discover new Names.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "Tell me more.",
+              "anchor": "top-right, below"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L77-L86",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "red_to_the_ears",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, hunches his shoulders and goes red to the ears.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "It was a really, really strange dream. This is going to sound so stupid.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L77-L86",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "says_nothing",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo, chest up. She says nothing whatever. The shadows lean.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L77-L86",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "getting_it_out",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, eyes squeezed shut, gets it out.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "It all started with…it started with a dog having sex with a tree.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L77-L86",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 5,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "blinks",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo's face, very close. For the first time, she blinks.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "blink",
+              "anchor": "right"
+            }
+          ],
+          "source_span": "source/chapters/ch023.txt:L77-L86",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "layout_intent": "The dream gets stranger, and Aaron gets bolder.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-024",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "warming_up",
+              "position": "left"
+            },
+            {
+              "id": "extra-story",
+              "outfit": "as_card",
+              "expression": "zeus_and_shamu",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Behind Aaron, who is at the left, chest up, hands starting to move as he talks, the wall has opened into a bright storybook scene: Zeus, chest up, flings a river from his hands, and Shamu the killer whale rolls down it with a skull in his teeth.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "And Zeus made a river, to drown the dog. And Shamu swam down the river, nibbling on somebody’s skull.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L87-L92",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-024",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "extra-story",
+              "outfit": "as_card",
+              "expression": "reciting",
+              "position": "center"
+            }
+          ],
+          "visual_description": "A storybook vampire, chest up, in a cape, holds a lantern and recites with one hand on his heart.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "voiceover",
+              "text": "It was the skull of a vampire, who had died reciting a poem about a lantern.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L87-L92",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "confused_not_suspicious",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo, chest up. She looks confused, but not suspicious. A little of the storybook light falls on her cheek and dies there.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L87-L92",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "born_storyteller",
+              "position": "center"
+            },
+            {
+              "id": "extra-ngo-guards",
+              "outfit": "as_card",
+              "expression": "hooked",
+              "position": "background"
+            }
+          ],
+          "visual_description": "Aaron, center, chest up, is leaning across the table now, eyes alight, both hands in the air, a born storyteller. The guards behind him, chest up, are leaning in too.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Sauron had knighted him once by speaking a secret Name. But it was the dog who killed him, by lancing him through the heart with a thumbtack.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L87-L92",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "The dream is a code, and Ngo is starting to doubt it.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-024",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "calm_mastery",
+              "position": "center"
+            },
+            {
+              "id": "extra-story",
+              "outfit": "as_card",
+              "expression": "dissolving_into_light",
+              "position": "around"
+            }
+          ],
+          "visual_description": "Inside Aaron's head. Aaron, center, chest up, eyes shut, smiling, calm for the first time. The storybook figures circle round him, and each one is dissolving into a point of bright light. The points join into a chain.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I had invented my mnemonic system to help remember Names. It was easy to remember a dog having sex with a tree.",
+              "anchor": "left"
+            },
+            {
+              "text": "Dalet, samech, tav. The first three letters of the Vanishing Name.",
+              "anchor": "right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L90-L102",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "top_speed",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up, eyes open and shining, talks at top speed.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Neptune got mad, and started terrorizing the river with a rake. Kim Jong-un flew overhead in a lantern.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L90-L102",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "smile_gone",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Ngo, chest up. The smile has gone. One small hand has begun to rise from the table, to signal to the guards.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ngo was starting to look very dubious now.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L90-L102",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "racing",
+              "position": "left"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "leaning_in",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Aaron, at the left, chest up, races on, sweat flying. Ngo, at the right, leans toward him, and the whole room leans with her.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Moses recited a poem about tacos.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L90-L102",
+          "critical_info_ids": [
+            "info-1504"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 11,
+      "layout_intent": "With one word to go, he hears Ana.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "interrupted",
+              "position": "right"
+            }
+          ],
+          "visual_description": "A detail close-up of Aaron's face, still in his seat and looking to the right, framed at the right of the panel, mouth open for the last word. A thread of pale blue light has touched his temple, and his eyes have gone wide.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "telepathy",
+              "text": "[Aaron. I’ve come to save you. Are you there?]",
+              "anchor": "left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L103-L105",
+          "critical_info_ids": [
+            "info-1505"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "horror",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, chest up. It's the one thing worse than Malia Ngo. Gold threads stream from his forehead.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[Ana? I can take care of myself…maybe…Ana, get out!]",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L103-L105",
+          "critical_info_ids": [
+            "info-1505"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "hand_only",
+              "position": "center"
+            },
+            {
+              "id": "extra-ngo-guards",
+              "outfit": "as_card",
+              "expression": "starting_forward",
+              "position": "background"
+            }
+          ],
+          "visual_description": "Ngo's raised hand, close. Two fingers begin to close. Behind it, a guard starts forward.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L103-L105",
+          "critical_info_ids": [
+            "info-1505"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "sorry_scared_grinning",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aaron, center, chest up, looks straight at us, which means straight at Ngo. He's sorry, he's scared to death, and he can't quite keep the grin off his face.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Neptune.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L103-L105",
+          "critical_info_ids": [
+            "info-1505"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Gone.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "dusty_gray_blue_hoodie_no_glasses",
+              "expression": "outline_of_glee",
+              "position": "center"
+            },
+            {
+              "id": "extra-ngo-guards",
+              "outfit": "as_card",
+              "expression": "grabbing_nothing",
+              "position": "sides"
+            }
+          ],
+          "visual_description": "An empty chair, still rocking, at the center of a burst of white-gold light and whirling plaster dust. A ghostly outline of Aaron, hands thrown up in glee, is already coming apart into sparks above it. On both sides guards, waist up and large, grab at nothing and collide with each other.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Vanishing Name takes you to a different band of hooligans than the ones who are currently accosting you. Right now, that was my heart’s fondest desire.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "DASAT-ZAM-RUSH-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN!",
+              "anchor": "top"
+            }
+          ],
+          "source_span": "source/chapters/ch023.txt:L106-L109",
+          "critical_info_ids": [
+            "info-1504",
+            "info-1505"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-047",
+          "setting_time": "May 11, 2017, night",
+          "characters": [
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "not_smiling_any_more",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Malia Ngo, right of center, chest up, sits quite still, looking at the empty chair. Dust settles on her pearls. The guards at the edges have backed against the walls. She isn't smiling any more, and every line in the room bends toward her.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch023.txt:L106-L109",
+          "critical_info_ids": [
+            "info-1504",
+            "info-1505"
+          ]
+        }
+      ]
+    }
+  ]
+}
