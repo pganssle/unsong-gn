@@ -1,206 +1,142 @@
 {
- "art": "chapters/ch010/clean-art/page-002.png",
- "panels": [
-  [
-   106,
-   106,
-   1941,
-   1904
+  "art": "chapters/ch010/clean-art/page-002.png",
+  "panels": [
+    [105, 105, 1941, 1280],
+    [105, 1316, 1006, 2109],
+    [1041, 1316, 1941, 2109],
+    [105, 2145, 1006, 2965],
+    [1041, 2145, 1941, 2965]
   ],
-  [
-   106,
-   1939,
-   1006,
-   2965
+  "keep_clear": [
+    [105, 500, 435, 960],
+    [525, 710, 795, 1090],
+    [1310, 225, 1500, 430],
+    [1100, 420, 1260, 620],
+    [285, 1445, 550, 1730],
+    [630, 1475, 850, 1705],
+    [590, 1715, 860, 1875],
+    [1390, 1390, 1740, 1785],
+    [1065, 1850, 1295, 2045],
+    [320, 2305, 515, 2505],
+    [515, 2345, 800, 2530]
   ],
-  [
-   1040,
-   1939,
-   1941,
-   2965
+  "items": [
+    {
+      "voice": "caption",
+      "at": [130, 128],
+      "lines": [
+        "October 3, 1990. Gulf of Mexico."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [755, 375],
+      "lines": [
+        "We Say That Man Was Made",
+        "In The Image Of God.",
+        "But God Is Ineffable And",
+        "Without Physical Form.",
+        "Resolve The Paradox."
+      ],
+      "size": 31,
+      "lead": 37,
+      "tail_width": 24,
+      "tail": [1100, 375]
+    },
+    {
+      "voice": "speech",
+      "at": [650, 615],
+      "lines": [
+        "I’m hungry."
+      ],
+      "size": 28,
+      "lead": 33,
+      "bend": 0.12,
+      "tail_width": 22,
+      "tail": [665, 700]
+    },
+    {
+      "voice": "speech",
+      "at": [285, 1385],
+      "join": "p2_sohu",
+      "lines": [
+        "I had manna",
+        "yesterday!"
+      ],
+      "size": 24,
+      "lead": 29,
+      "bend": 0.12,
+      "tail_width": 20,
+      "tail": [350, 1455]
+    },
+    {
+      "voice": "speech",
+      "at": [485, 1385],
+      "join": "p2_sohu",
+      "lines": [
+        "And the day",
+        "before!"
+      ],
+      "size": 24,
+      "lead": 29
+    },
+    {
+      "voice": "speech",
+      "at": [705, 1395],
+      "join": "p2_sohu",
+      "lines": [
+        "It doesn’t taste",
+        "like anything!"
+      ],
+      "size": 24,
+      "lead": 29
+    },
+    {
+      "voice": "uriel",
+      "at": [1235, 1423],
+      "lines": [
+        "Um. Sorry.",
+        "You Are",
+        "Very Picky."
+      ],
+      "size": 24,
+      "lead": 29,
+      "tail_width": 20,
+      "tail": [1405, 1445]
+    },
+    {
+      "voice": "speech",
+      "at": [370, 2220],
+      "join": "p4_sohu",
+      "lines": [
+        "We’re in the middle",
+        "of an ocean!"
+      ],
+      "size": 26,
+      "lead": 31,
+      "bend": 0.12,
+      "tail_width": 22,
+      "tail": [410, 2305]
+    },
+    {
+      "voice": "speech",
+      "at": [675, 2245],
+      "join": "p4_sohu",
+      "lines": [
+        "Aren’t there fish",
+        "or something?"
+      ],
+      "size": 26,
+      "lead": 31
+    },
+    {
+      "voice": "uriel",
+      "at": [890, 2665],
+      "lines": [
+        "Um."
+      ],
+      "size": 32,
+      "lead": 38
+    }
   ]
- ],
- "keep_clear": [
-  [
-   410,
-   1210,
-   645,
-   1460
-  ],
-  [
-   300,
-   1450,
-   740,
-   1830
-  ],
-  [
-   675,
-   1345,
-   920,
-   1530
-  ],
-  [
-   1485,
-   1045,
-   1630,
-   1200
-  ],
-  [
-   1310,
-   1030,
-   1870,
-   1710
-  ],
-  [
-   200,
-   2375,
-   460,
-   2665
-  ],
-  [
-   645,
-   2510,
-   810,
-   2675
-  ],
-  [
-   780,
-   2240,
-   925,
-   2345
-  ],
-  [
-   1235,
-   2440,
-   1320,
-   2530
-  ],
-  [
-   1580,
-   2060,
-   1930,
-   2435
-  ]
- ],
- "items": [
-  {
-   "voice": "caption",
-   "at": [
-    138,
-    138
-   ],
-   "lines": [
-    "October 3, 1990. Gulf of Mexico."
-   ]
-  },
-  {
-   "voice": "uriel",
-   "at": [
-    1390,
-    720
-   ],
-   "lines": [
-    "We Say That Man Was Made",
-    "In The Image Of God.",
-    "But God Is Ineffable And",
-    "Without Physical Form.",
-    "Resolve The Paradox."
-   ],
-   "size": 38,
-   "lead": 46,
-   "tail_width": 28,
-   "tail": [
-    1500,
-    1020
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    480,
-    1060
-   ],
-   "lines": [
-    "I’m hungry."
-   ],
-   "bend": 0.12,
-   "tail_width": 24,
-   "tail": [
-    515,
-    1185
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    365,
-    2115
-   ],
-   "lines": [
-    "I had manna yesterday",
-    "and the day before.",
-    "It doesn’t taste",
-    "like anything!"
-   ],
-   "bend": 0.12,
-   "tail_width": 24,
-   "tail": [
-    345,
-    2340
-   ]
-  },
-  {
-   "voice": "uriel",
-   "at": [
-    625,
-    2365
-   ],
-   "lines": [
-    "Um. Sorry.",
-    "You Are",
-    "Very Picky."
-   ],
-   "size": 34,
-   "lead": 40,
-   "tail_width": 24,
-   "tail": [
-    805,
-    2440
-   ]
-  },
-  {
-   "voice": "speech",
-   "at": [
-    1290,
-    2190
-   ],
-   "lines": [
-    "We’re in the middle",
-    "of an ocean!",
-    "Aren’t there fish",
-    "or something?"
-   ],
-   "bend": -0.1,
-   "tail_width": 24,
-   "tail": [
-    1275,
-    2405
-   ]
-  },
-  {
-   "voice": "uriel",
-   "at": [
-    1485,
-    2375
-   ],
-   "lines": [
-    "Um."
-   ],
-   "tail_width": 22,
-   "tail": [
-    1625,
-    2375
-   ]
-  }
- ]
 }
