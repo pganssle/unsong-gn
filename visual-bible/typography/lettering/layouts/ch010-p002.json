@@ -51,7 +51,7 @@
       ],
       "size": 28,
       "lead": 33,
-      "bend": 0.12,
+      "bend": 0,
       "tail_width": 22,
       "tail": [665, 700]
     },
@@ -102,7 +102,7 @@
       "size": 24,
       "lead": 29,
       "tail_width": 20,
-      "tail": [1405, 1445]
+      "tail": [1364, 1575]
     },
     {
       "voice": "speech",
@@ -116,7 +116,8 @@
       "lead": 31,
       "bend": 0.12,
       "tail_width": 22,
-      "tail": [410, 2305]
+      "tail_from": [308, 2270],
+      "tail": [329, 2319]
     },
     {
       "voice": "speech",
