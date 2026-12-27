@@ -289,6 +289,10 @@ class Piece:
     text: str
     font: ImageFont.FreeTypeFont
     advance: float
+    rise: float = 0.0
+
+
+SUPERSCRIPTS: Final = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
 
 
 @functools.cache
@@ -336,7 +340,13 @@ def pieces(line: str, item: Item) -> tuple[Piece, ...]:
     for text, path in zip(parts, fonts):
         if not text:
             continue
-        for run in re.findall(r"[\u0590-\u05ff]+|[^\u0590-\u05ff]+", text):
+        for run in re.findall(r"[\u0590-\u05ff]+|[⁰¹²³⁴⁵⁶⁷⁸⁹]+|[^\u0590-\u05ff⁰¹²³⁴⁵⁶⁷⁸⁹]+", text):
+            if run[0] in "⁰¹²³⁴⁵⁶⁷⁸⁹":
+                digits = run.translate(SUPERSCRIPTS)
+                f = font_at(path, size * 0.62 * SS)
+                rise = size * 0.36 * SS
+                out.append(Piece(digits, f, f.getlength(digits), rise))
+                continue
             chosen = HEBREW_FONT if is_hebrew(run[0]) and ord(run[0]) not in characters(path) else path
             f = font_at(chosen, size * SS)
             out.extend(spaced_letters(run, f, tracking_of(item) * size * SS) if tracking_of(item) else (Piece(run, f, f.getlength(run)),))
@@ -621,7 +631,7 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
     for item in layout.items:
         voice, box = VOICES[item.voice], outer_box(item)
         have = (characters(voice.regular) & characters(voice.accent or voice.regular)) | characters(HEBREW_FONT)
-        text = "".join(item.lines).upper() if voice.small_caps or voice.regular.parent == CUSTOM else "".join(item.lines)
+        text = ("".join(item.lines).upper() if voice.small_caps or voice.regular.parent == CUSTOM else "".join(item.lines)).translate(SUPERSCRIPTS)
         if missing := {c for c in text if ord(c) not in have and c not in "*_"}:
             found.append(f"{item.name}: missing from the font: {sorted(missing)}")
         if item.voice == "telepathy" and not (item.room or item.frame):
@@ -827,7 +837,7 @@ def draw_item(art: Image.Image, item: Item) -> None:
         x = cx - (line_width(line, item) if VOICES[item.voice].centred else width) / 2
         px, py = up(((x, baseline),))[0]
         for piece in pieces(line, item):
-            draw.text((px, py), piece.text, font=piece.font, fill=INK, anchor="ls")
+            draw.text((px, py - piece.rise), piece.text, font=piece.font, fill=INK, anchor="ls")
             px += piece.advance
         baseline += type_size(item)[1]
     art.paste(big.resize((area[2] - area[0], area[3] - area[1]), Image.Resampling.LANCZOS), area[:2])
@@ -869,7 +879,7 @@ def draw_joined_speech(art: Image.Image, group: Sequence[Item]) -> None:
             x = cx - (line_width(line, item) if VOICES[item.voice].centred else width) / 2
             px, py = up(((x, baseline),))[0]
             for piece in pieces(line, item):
-                draw.text((px, py), piece.text, font=piece.font, fill=INK, anchor="ls")
+                draw.text((px, py - piece.rise), piece.text, font=piece.font, fill=INK, anchor="ls")
                 px += piece.advance
             baseline += type_size(item)[1]
     art.paste(big.resize((area[2] - area[0], area[3] - area[1]), Image.Resampling.LANCZOS), area[:2])
