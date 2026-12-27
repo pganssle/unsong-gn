@@ -38,10 +38,10 @@
         "We’ve got a Movement. We think we’re on",
         "the side of Good."
       ],
-      "tail_from": [665, 330],
+      "tail_from": [575, 346],
       "tail_width": 28,
-      "bend": -0.15,
-      "tail": [695, 382],
+      "bend": 0.34,
+      "tail": [607, 413],
       "join": "p1_ana"
     },
     {

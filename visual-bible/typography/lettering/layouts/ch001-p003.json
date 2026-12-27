@@ -69,32 +69,30 @@
     {
       "voice": "caption",
       "at": [
-        1420,
-        787
+        1166,
+        893
       ],
       "lines": [
-        "This is the kabbalah.",
-        "The rest is just commentary.",
-        "Very, very difficult commentary,",
-        "written in Martian, waiting",
-        "to devour the unwary."
+        "Very, very difficult commentary, written in Martian,",
+        "waiting to devour the unwary."
       ]
     },
     {
       "voice": "caption",
       "at": [
-        131,
-        1104
+        122,
+        1091
       ],
       "size": 30,
-      "lead": 38,
+      "lead": 36,
+      "tracking": 0.05,
       "lines": [
-        "In general, the longer a Name, the",
-        "harder to discover but the more",
-        "powerful its effects.",
-        "The longest known was the Wrathful",
-        "Name, fifty letters.",
-        "When spoken it levelled cities."
+        "In general, the longer a Name,",
+        "the harder to discover but the",
+        "more powerful its effects. The",
+        "longest known was the Wrathful",
+        "Name, fifty letters. When spoken,",
+        "it levelled cities."
       ]
     },
     {
@@ -156,6 +154,16 @@
         "with holy light or summoning an angelic",
         "host. If so, copyright the Name and",
         "make a fortune."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1189,
+        792
+      ],
+      "lines": [
+        "This is the kabbalah. The rest is just commentary."
       ]
     }
   ]
