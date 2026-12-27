@@ -71,7 +71,7 @@
         92,
         112
       ],
-      "size": 30,
+      "size": 32,
       "lead": 37,
       "lines": [
         "In retrospect, there had been",
@@ -84,7 +84,7 @@
         242,
         256
       ],
-      "size": 30,
+      "size": 32,
       "lead": 37,
       "lines": [
         "All ten thousand lakes in",
@@ -97,7 +97,7 @@
         370,
         725
       ],
-      "size": 30,
+      "size": 32,
       "lead": 37,
       "lines": [
         "Scientists blamed",
@@ -110,7 +110,7 @@
         795,
         1152
       ],
-      "size": 30,
+      "size": 32,
       "lead": 37,
       "lines": [
         "A golden eagle flew onto the",
@@ -152,7 +152,7 @@
         92,
         1390
       ],
-      "size": 29,
+      "size": 32,
       "lead": 36,
       "lines": [
         "December 24, 1968.",
@@ -168,7 +168,7 @@
         1570,
         1742
       ],
-      "size": 27,
+      "size": 29,
       "lead": 33,
       "lines": [
         "“IN THE BEGINNING,",
@@ -178,11 +178,11 @@
       ]
     },
     {
-      "voice": "speech",
+      "voice": "voiceover",
       "radio": true,
       "at": [
-        525,
-        2165
+        235,
+        2075
       ],
       "tail": [
         985,
@@ -217,7 +217,7 @@
         1540,
         2820
       ],
-      "size": 31,
+      "size": 32,
       "lead": 39,
       "lines": [
         "Then they crashed into",

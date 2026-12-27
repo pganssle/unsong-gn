@@ -191,25 +191,32 @@ VOICES: Final[Mapping[str, Voice]] = {
         find_font(
             "UNSONG_FONT_TELEPATHY",
             (
+                "Adobe Caslon Pro:style=Semibold",
+                "Adobe Caslon Pro:style=Bold",
                 "Adobe Caslon Pro:style=Regular",
+                "Libre Caslon Text:style=Bold",
                 "Libre Caslon Text:style=Regular",
+                "EB Garamond:style=SemiBold",
                 "EB Garamond:style=Regular",
-                "Liberation Serif:style=Regular",
-                "DejaVu Serif:style=Book",
+                "Liberation Serif:style=Bold",
+                "DejaVu Serif:style=Bold",
             ),
         ),
-        34,
-        40,
-        24,
-        20,
+        36,
+        42,
+        16,
+        12,
         find_font(
             "UNSONG_FONT_TELEPATHY_ITALIC",
             (
+                "Adobe Caslon Pro:style=Semibold Italic",
+                "Adobe Caslon Pro:style=Bold Italic",
                 "Adobe Caslon Pro:style=Italic",
                 "Libre Caslon Text:style=Italic",
+                "EB Garamond:style=SemiBold Italic",
                 "EB Garamond:style=Italic",
-                "Liberation Serif:style=Italic",
-                "DejaVu Serif:style=Italic",
+                "Liberation Serif:style=Bold Italic",
+                "DejaVu Serif:style=Bold Italic",
             ),
         ),
     ),
@@ -487,7 +494,8 @@ def outer_box(item: Item) -> Box:
         return x - a - extra, y - b - extra, x + a + extra, y + b + extra
     if item.voice in BOXES:
         w, h = item.bubble or (width + 2 * voice.pad_x, height + 2 * voice.pad_y)
-        return x, y, x + w, y + h
+        extra = RADIO_SPIKE if item.radio else 0
+        return x - extra, y - extra, x + w + extra, y + h + extra
     if item.frame:
         scale = frame_scale(item)
         picture = framed(item.frame)
@@ -667,33 +675,72 @@ def curve(start: Point, control: Point, end: Point, steps: int = 40) -> tuple[Po
     return tuple(map(tuple, (1 - t) ** 2 * p0 + 2 * t * (1 - t) * p1 + t**2 * p2))
 
 
+def radio_box_outline(box: Box) -> tuple[Point, ...]:
+    """A sharp-edged rectangular radio/PA caption box with crisp jagged teeth along its four straight edges."""
+    x0, y0, x1, y1 = box[0] + RADIO_SPIKE, box[1] + RADIO_SPIKE, box[2] - RADIO_SPIKE, box[3] - RADIO_SPIKE
+    spike = RADIO_SPIKE * 0.72
+    pts: list[Point] = []
+    edges = (
+        ((x0, y0), (x1, y0), (0.0, -1.0)),
+        ((x1, y0), (x1, y1), (1.0, 0.0)),
+        ((x1, y1), (x0, y1), (0.0, 1.0)),
+        ((x0, y1), (x0, y0), (-1.0, 0.0)),
+    )
+    for edge_idx, (start, end, normal) in enumerate(edges):
+        sx, sy = start
+        ex, ey = end
+        length = math.hypot(ex - sx, ey - sy)
+        pts.append((sx + normal[0] * 3.0, sy + normal[1] * 3.0))
+        teeth = max(2, round(length / 72))
+        for k in range(1, 2 * teeth):
+            t = k / (2 * teeth)
+            px = sx + (ex - sx) * t
+            py = sy + (ey - sy) * t
+            if k % 2 == 1:
+                reach = spike * (0.7 + 0.3 * (0.5 + 0.5 * math.sin((edge_idx * 7 + k) * 2.1)))
+                pts.append((px + normal[0] * reach, py + normal[1] * reach))
+            else:
+                pts.append((px - normal[0] * 3.5, py - normal[1] * 3.5))
+    return tuple(pts)
+
+
+def radio_box_tail(item: Item, box: Box) -> tuple[Point, ...]:
+    """A crisp lightning-bolt zigzag tail extending from a rectangular radio/PA caption box."""
+    inner = (box[0] + RADIO_SPIKE, box[1] + RADIO_SPIKE, box[2] - RADIO_SPIKE, box[3] - RADIO_SPIKE)
+    base_pt, way, half = plaque_base(item, inner)
+    root = np.array(base_pt, float)
+    tip = np.array(item.tail, float)
+    stem = tip - root
+    length = float(np.linalg.norm(stem))
+    direction = stem / max(length, 1e-9)
+    side = np.array((-direction[1], direction[0]))
+    jog = min(22.0, max(12.0, length * 0.12))
+    mid_w = min(10.0, half * 0.55)
+    inward = -direction * 8.0
+    left_base = root + np.array(way, float) * half + inward
+    right_base = root - np.array(way, float) * half + inward
+
+    def loc(along_f: float, perp_px: float) -> Point:
+        p = root + direction * (along_f * length) + side * perp_px
+        return float(p[0]), float(p[1])
+
+    return (
+        (float(left_base[0]), float(left_base[1])),
+        loc(0.54, jog + mid_w),
+        loc(0.46, -jog + mid_w),
+        (float(tip[0]), float(tip[1])),
+        loc(0.36, -jog - mid_w),
+        loc(0.44, jog - mid_w),
+        (float(right_base[0]), float(right_base[1])),
+    )
+
+
 def balloon_outline(item: Item) -> tuple[Point, ...]:
     a, b = balloon_radii(item)
     t = np.linspace(0, 2 * math.pi, 720, endpoint=False)
     x = item.at[0] + a * np.sign(np.cos(t)) * np.abs(np.cos(t)) ** (2 / ROUND)
     y = item.at[1] + b * np.sign(np.sin(t)) * np.abs(np.sin(t)) ** (2 / ROUND)
-    if not item.radio:
-        return tuple(zip(x.tolist(), y.tolist()))
-    ring = np.column_stack([x, y])
-    closed = np.vstack([ring, ring[:1]])
-    along = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(closed, axis=0).T))])
-    perimeter = float(along[-1])
-    spikes = max(14, min(24, round(perimeter / 82)))
-    places = np.linspace(0.0, perimeter, 2 * spikes, endpoint=False)
-    centre = np.array(item.at, float)
-    pts: list[Point] = []
-    for k, place in enumerate(places):
-        pt = np.array([np.interp(place, along, closed[:, 0]), np.interp(place, along, closed[:, 1])])
-        away = pt - centre
-        norm = float(np.linalg.norm(away))
-        if norm > 0:
-            if k % 2 == 1:
-                reach = RADIO_SPIKE * (0.65 + 0.35 * (0.5 + 0.5 * math.sin(k * 2.3 + 0.7)))
-                pt = pt + away / norm * reach
-            else:
-                pt = pt - away / norm * 4.0
-        pts.append((float(pt[0]), float(pt[1])))
-    return tuple(pts)
+    return tuple(zip(x.tolist(), y.tolist()))
 
 
 def inside_balloon(point: np.ndarray, centre: np.ndarray, a: float, b: float) -> np.ndarray:
@@ -813,6 +860,8 @@ def tail_points(item: Item) -> tuple[Point, ...]:
     """Points along the edges of an item's tail."""
     if item.voice == "speech":
         return balloon_tail(item)
+    if item.voice in BOXES and item.radio:
+        return radio_box_tail(item, outer_box(item))
     shape = plaque_tail(item, outer_box(item))
     if len(shape) > 3:
         return shape
@@ -830,8 +879,9 @@ def draw_item(art: Image.Image, item: Item) -> None:
         return
     reach = (*box, *(item.tail or ()))
     area = (math.floor(min(reach[0::2])) - 12, math.floor(min(reach[1::2])) - 12, math.ceil(max(reach[0::2])) + 12, math.ceil(max(reach[1::2])) + 12)
-    if item.voice in USUAL_BEND and item.tail:  # a wide or strongly bent tail can bulge out further than its ends
-        xs, ys = zip(*tail_points(item), strict=True)
+    if (item.voice in USUAL_BEND or item.radio) and item.tail:  # a wide or strongly bent tail can bulge out further than its ends
+        pts = radio_box_tail(item, box) if (item.voice in BOXES and item.radio) else tail_points(item)
+        xs, ys = zip(*pts, strict=True)
         area = (min(area[0], math.floor(min(xs)) - 5), min(area[1], math.floor(min(ys)) - 5), max(area[2], math.ceil(max(xs)) + 5), max(area[3], math.ceil(max(ys)) + 5))
     big = art.crop(area).resize(((area[2] - area[0]) * SS, (area[3] - area[1]) * SS), Image.Resampling.LANCZOS)
     draw = ImageDraw.Draw(big)
@@ -851,7 +901,10 @@ def draw_item(art: Image.Image, item: Item) -> None:
     if item.voice == "speech":
         joined_shape((balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
     elif item.voice in BOXES:
-        draw.rectangle([*up(((x0, y0),))[0], *up(((x1, y1),))[0]], fill=BOXES[item.voice], outline=INK, width=4 * SS)
+        if item.radio:
+            joined_shape((radio_box_outline(box), *((radio_box_tail(item, box),) if item.tail else ())), BOXES[item.voice], INK, 3.5)
+        else:
+            draw.rectangle([*up(((x0, y0),))[0], *up(((x1, y1),))[0]], fill=BOXES[item.voice], outline=INK, width=4 * SS)
     elif item.voice == "uriel":
         inset = ((x0 + 5, y0 + 5), (x1 - 5, y0 + 5), (x1 - 5, y1 - 5), (x0 + 5, y1 - 5))
         draw.rectangle([*up(((x0, y0),))[0], *up(((x1, y1),))[0]], fill=GOLD)

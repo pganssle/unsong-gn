@@ -206,9 +206,8 @@
       "size": 25,
       "lead": 31,
       "lines": [
-        "You’re too stingy",
-        "for that unless",
-        "you’re sure.",
+        "You’re too stingy for",
+        "that unless you’re sure.",
         "Fess up!"
       ]
     },
@@ -267,11 +266,11 @@
       ]
     },
     {
-      "voice": "speech",
+      "voice": "voiceover",
       "radio": true,
       "at": [
-        525,
-        2385
+        345,
+        2325
       ],
       "tail": [
         455,
