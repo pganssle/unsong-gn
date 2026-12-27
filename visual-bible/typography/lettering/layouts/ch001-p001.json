@@ -1,0 +1,229 @@
+{
+  "art": "chapters/ch001/clean-art/page-001.png",
+  "panels": [
+    [
+      66,
+      86,
+      693,
+      1332
+    ],
+    [
+      723,
+      86,
+      1328,
+      1332
+    ],
+    [
+      1358,
+      86,
+      1979,
+      1332
+    ],
+    [
+      66,
+      1364,
+      1979,
+      1938
+    ],
+    [
+      0,
+      1965,
+      2048,
+      3072
+    ]
+  ],
+  "keep_clear": [
+    [
+      100,
+      860,
+      680,
+      1280
+    ],
+    [
+      820,
+      440,
+      1180,
+      950
+    ],
+    [
+      1400,
+      1545,
+      1615,
+      1730
+    ],
+    [
+      680,
+      1480,
+      1250,
+      1920
+    ],
+    [
+      1040,
+      2320,
+      1330,
+      2540
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        92,
+        112
+      ],
+      "size": 30,
+      "lead": 37,
+      "lines": [
+        "In retrospect, there had been",
+        "omens and portents."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        242,
+        256
+      ],
+      "size": 30,
+      "lead": 37,
+      "lines": [
+        "All ten thousand lakes in",
+        "Minnesota turned to blood."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        370,
+        725
+      ],
+      "size": 30,
+      "lead": 37,
+      "lines": [
+        "Scientists blamed",
+        "“phytoplankton.”"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        795,
+        1152
+      ],
+      "size": 30,
+      "lead": 37,
+      "lines": [
+        "A golden eagle flew onto the",
+        "Vatican balcony and removed",
+        "Pope Paul VI’s glasses."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1770,
+        520
+      ],
+      "size": 68,
+      "angle": -20,
+      "colour": "cream",
+      "swell": 0.15,
+      "lines": [
+        "KRAKOOM!"
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1670,
+        1185
+      ],
+      "size": 108,
+      "angle": 5,
+      "colour": "gold",
+      "swell": 0.0,
+      "lines": [
+        "OMEN"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        92,
+        1390
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "December 24, 1968.",
+        "One billion people listened as",
+        "three astronauts read Genesis",
+        "from a tiny metal can above",
+        "the moon."
+      ]
+    },
+    {
+      "voice": "voiceover",
+      "at": [
+        1570,
+        1742
+      ],
+      "size": 27,
+      "lead": 33,
+      "lines": [
+        "“IN THE BEGINNING,",
+        "GOD CREATED THE",
+        "HEAVEN AND THE",
+        "EARTH...”"
+      ]
+    },
+    {
+      "voice": "speech",
+      "radio": true,
+      "at": [
+        525,
+        2165
+      ],
+      "tail": [
+        985,
+        2345
+      ],
+      "size": 27,
+      "lead": 33,
+      "lines": [
+        "*“...GOOD NIGHT, GOOD LUCK,*",
+        "*A MERRY CHRISTMAS —*",
+        "*AND GOD BLESS ALL OF—”*",
+        "*[STATIC]*"
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1625,
+        2210
+      ],
+      "size": 98,
+      "angle": -6,
+      "colour": "gold",
+      "swell": 0.2,
+      "lines": [
+        "KRRR-SHAKK!"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1540,
+        2820
+      ],
+      "size": 31,
+      "lead": 39,
+      "lines": [
+        "Then they crashed into",
+        "the crystal sphere",
+        "surrounding the world."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "art": "chapters/ch001/clean-art/page-002.png",
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1235
+    ],
+    [
+      74,
+      1270,
+      1064,
+      2266
+    ],
+    [
+      1099,
+      1270,
+      1972,
+      2266
+    ],
+    [
+      74,
+      2300,
+      1972,
+      2995
+    ]
+  ],
+  "keep_clear": [
+    [
+      305,
+      1370,
+      515,
+      1630
+    ],
+    [
+      445,
+      1640,
+      695,
+      1860
+    ],
+    [
+      710,
+      1510,
+      1025,
+      1830
+    ],
+    [
+      1180,
+      1590,
+      1890,
+      2040
+    ],
+    [
+      395,
+      2300,
+      725,
+      2680
+    ],
+    [
+      680,
+      2490,
+      1065,
+      2850
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        92,
+        86
+      ],
+      "lines": [
+        "May 10, 2017. Palo Alto."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1630,
+        1085
+      ],
+      "lines": [
+        "The apocalypse",
+        "began in a cubicle."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        775,
+        1390
+      ],
+      "tail": [
+        545,
+        1505
+      ],
+      "lines": [
+        "AR-ASH-KON-CHEL-",
+        "NA-VAN-TSIS."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        98,
+        2022
+      ],
+      "lines": [
+        "My name is Aaron Smith-Teller.",
+        "Five hundred thousand words at two",
+        "cents a word, hunting hidden Names of",
+        "God for Countenance to copyright."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1220,
+        1304
+      ],
+      "size": 29,
+      "lead": 36,
+      "lines": [
+        "Seven minutes and thirty-nine",
+        "seconds until lunch.",
+        "459 seconds—the gematria of",
+        "_arei miklat_, “cities of refuge.”"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1310,
+        2050
+      ],
+      "lines": [
+        "Nothing is ever a coincidence."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1005,
+        2395
+      ],
+      "tail": [
+        745,
+        2505
+      ],
+      "lines": [
+        "BA-RACH-EL-SHAD-",
+        "DAI-NO-VEM..."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1670,
+        2326
+      ],
+      "size": 26,
+      "lead": 33,
+      "lines": [
+        "I snapped the",
+        "rubber band on",
+        "my wrist whenever",
+        "my mind started to",
+        "wander, counting",
+        "down seconds in",
+        "gematria just to",
+        "stay functional."
+      ]
+    }
+  ]
+}
