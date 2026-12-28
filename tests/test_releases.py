@@ -7,6 +7,7 @@ import json
 import os
 import pathlib
 import re
+import shutil
 import subprocess
 import xml.etree.ElementTree as ET
 import zipfile
@@ -15,6 +16,7 @@ from PIL import Image
 import pytest
 
 import build_site
+import deploy_site
 import publish_release
 import release_manifest
 import web_reader
@@ -454,6 +456,128 @@ def test_pages_feed(repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path
         assert image is not None
         for url in (item.findtext("link", ""), image[1]):
             assert (tmp_path / url.removeprefix(release_manifest.SITE_URL)).is_file()
+
+
+@pytest.fixture
+def base(repo: pathlib.Path, tmp_path: pathlib.Path, prepare: Prepare) -> str:
+    """Release three pages of ch001, publish them, and return the commit."""
+    for page, color in ((2, "green"), (3, "yellow")):
+        draw(repo, "ch001", color, page)
+    commit(repo)
+    release = prepare()
+    assert release is not None
+    shutil.copytree(build_site.REPO_ROOT / "scripts", repo / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
+    commit(repo)
+    git(tmp_path, "init", "-q", "--bare", "origin.git")
+    git(repo, "tag", release.tag)
+    git(repo, "remote", "add", "origin", str(tmp_path / "origin.git"))
+    git(repo, "push", "-q", "--tags", "origin", "main")
+    return git(repo, "rev-parse", "HEAD").strip()
+
+
+def remove(root: pathlib.Path, chapter: str, page: int) -> None:
+    (root / f"chapters/{chapter}/finished-pages/page-{page:03d}.png").unlink()
+
+
+def test_preview_finds_changed_pages(repo: pathlib.Path, base: str, tmp_path: pathlib.Path) -> None:
+    def changes() -> tuple[str, list[tuple[str, bool]], tuple[str, ...]]:
+        commit(repo)
+        result = build_site.build_preview(web_reader.Preview(7, "<Title>"), base, (), tmp_path / "site", repo)
+        return result.summary, [(change.page.path, bool(change.before)) for change in result.pages], result.removed
+
+    # Redraw page 1 of another issue, and insert a page that moves the later ones.
+    draw(repo, "ch002", "blue")
+    for page, color in ((2, "pink"), (3, "green"), (4, "yellow")):
+        draw(repo, "ch001", color, page)
+    assert changes() == (
+        "1 page changed, 1 page new", [("read/ch001/2.html", False), ("read/ch002/1.html", True)], ()
+    )
+    # Take out the original page 2 instead.
+    draw(repo, "ch002", "red")
+    draw(repo, "ch001", "yellow", 2)
+    remove(repo, "ch001", 3)
+    remove(repo, "ch001", 4)
+    assert changes() == ("1 page removed", [], ("Issue 1, page 2",))
+    # Remove a whole issue.
+    remove(repo, "ch002", 1)
+    assert changes()[2] == ("Issue 1, page 2", "ch002, page-001.png")
+
+
+def broken_links(site: pathlib.Path, folder: pathlib.Path) -> list[str]:
+    return [
+        f"{path.relative_to(site)}: {link}"
+        for path in folder.rglob("*.html")
+        for link in re.findall(r'(?:href|src)="([^":?]+)["?]', path.read_text())
+        if not (path.parent / link).is_file()
+    ]
+
+
+def test_deploy_builds_a_preview_of_each_pull_request(
+    repo: pathlib.Path, base: str, tmp_path: pathlib.Path, capsys: pytest.CaptureFixture[str]
+) -> None:
+    def pull(number: int, change: Callable[[], object], fork: bool = False) -> Mapping[str, object]:
+        git(repo, "checkout", "-q", "-b", f"pr-{number}", base)
+        change()
+        commit(repo)
+        git(repo, "push", "-q", "origin", f"pr-{number}")
+        head = git(repo, "rev-parse", "HEAD").strip()
+        git(repo, "checkout", "-q", "main")
+        return {"number": number, "title": f"<PR {number}>", "headRefOid": head, "isCrossRepository": fork}
+
+    def new_draft() -> None:
+        draw(repo, "ch002", "blue")
+        draw(repo, "ch002", "pink", 2)
+        (repo / "chapters/ch002/APPROVED").unlink()
+
+    pulls = [
+        pull(1, new_draft),
+        pull(2, lambda: (repo / "comic-plan.json").write_text("not the same")),
+        pull(3, lambda: (repo / "scripts/build_site.py").write_text("raise SystemExit('<broken> script')")),
+        pull(4, lambda: draw(repo, "ch001", "gray"), fork=True),
+        pull(5, lambda: (repo / "notes.txt").touch()),
+    ]
+    # Main has moved on since: it conflicts with #2, and has a release that isn't uploaded yet.
+    (repo / "comic-plan.json").write_text((repo / "comic-plan.json").read_text().replace("Book I", "Book One"))
+    draw(repo, "ch003", "white")
+    commit(repo)
+    publish_release.prepare(repo, "Not uploaded", (), False, NOW)
+    commit(repo)
+
+    site, comments = tmp_path / "site", tmp_path / "comments"
+    unused = site / "read/images/0123.webp"
+    unused.parent.mkdir(parents=True)
+    unused.touch()
+    (tmp_path / "pulls.json").write_text(json.dumps(pulls))
+    arguments = {"root": repo, "pull-requests": tmp_path / "pulls.json", "output-dir": site, "comments-dir": comments}
+    assert deploy_site.main([f"--{name}={value}" for name, value in arguments.items()]) == 0
+    capsys.readouterr()
+
+    public = (site / "index.html").read_text()
+    assert "unsong-ch003-v1.epub" in public and "unsong-ch003-v2" not in public and "Preview" not in public
+    assert not unused.exists()
+    assert not (site / "preview/pr-4").exists()
+    assert broken_links(site, site) == []
+    assert git(repo, "worktree", "list").count("\n") == 1
+
+    draft = site / "preview/pr-1"
+    index = (draft / "index.html").read_text()
+    assert "&lt;PR 1&gt;" in index and "noindex" in index and "RSS" not in index
+    assert '<a href="changes.html">1 page changed, 1 page new</a>' in index
+    assert "v2 draft · not released yet" in index
+    assert "unsong-ch001-v1.epub" in index and "unsong-ch002" not in index and "unsong-ch003" not in index
+    page = (draft / "read/ch002/1.html").read_text()
+    assert "Preview of #1" in page and 'src="../../../../read/images/' in page
+    assert not (draft / "read/images").exists()
+    compared = (draft / "changes.html").read_text()
+    assert [compared.count(f"<figcaption class=\"meta\">{name}<") for name in ("Before", "After", "New")] == [1, 1, 1]
+
+    messages = {path.stem: path.read_text() for path in comments.iterdir()}
+    assert messages.keys() == {"1", "2", "3", "5"}
+    assert all(message.startswith(deploy_site.COMMENT_MARKER) for message in messages.values())
+    assert "/preview/pr-1/changes.html)" in messages["1"]
+    assert "conflicts" in messages["2"]
+    assert "&lt;broken&gt; script" in (site / "preview/pr-3/index.html").read_text()
+    assert "No finished pages changed" in messages["5"]
 
 
 def test_empty_site(tmp_path: pathlib.Path) -> None:

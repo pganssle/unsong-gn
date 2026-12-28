@@ -4,6 +4,9 @@
 Writes ``index.html``, the RSS feeds ``chapters.xml``, ``books.xml`` and ``pages.xml``, and a
 web reader in ``read/``. Everything shows only the current version of each
 chapter or volume. The files to download stay on GitHub Releases.
+
+With ``--preview`` it builds a draft instead: the site as it would be if the
+current commit were released, with the pages that changed since ``--base``.
 """
 
 from __future__ import annotations
@@ -17,11 +20,13 @@ import html
 import pathlib
 import shutil
 import sys
+import tempfile
 from typing import Final
 import xml.etree.ElementTree as ET
 
 from PIL import Image
 
+import publish_release
 import release_manifest
 import web_reader
 
@@ -67,6 +72,11 @@ main.wrap { padding-block: 1.25rem .5rem; }
 main li { margin-bottom: .6rem; }
 .line { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: baseline; }
 footer.wrap { padding-block: .5rem 2rem; }
+.preview { background: var(--gold); color: var(--night); padding-block: .6rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 2rem; }
+.pair h3 { grid-column: 1 / -1; }
+.pair figure { margin: 0; }
+.pair img { display: block; width: 100%; height: auto; }
 @media (max-width: 30rem) {
   header .wrap { gap: 1rem; align-items: flex-start; }
   .cover { width: 7rem; }
@@ -266,10 +276,10 @@ def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
 def render_details(entry: Entry) -> str:
     draft = " draft" if entry.artifact.draft else ""
     contents = f"{html.escape(entry.contents)} · " if entry.contents else ""
-    return (
-        f'<p class="meta">{contents}v{entry.artifact.version}{draft} · '
-        f'<a href="{html.escape(entry.release.url)}">{entry.release.date:%Y-%m-%d}</a></p>'
-    )
+    released = "not released yet"
+    if entry.release.tag:
+        released = f'<a href="{html.escape(entry.release.url)}">{entry.release.date:%Y-%m-%d}</a>'
+    return f'<p class="meta">{contents}v{entry.artifact.version}{draft} · {released}</p>'
 
 
 def render_cover(entry: Entry, covers: Collection[str]) -> str:
@@ -301,7 +311,148 @@ def render_issue(entry: Entry) -> str:
     )
 
 
-def render_index(manifest: release_manifest.Manifest, covers: Collection[str] = ()) -> str:
+@dataclasses.dataclass(frozen=True)
+class PageChange:
+    """A finished page that a pull request adds or changes."""
+
+    page: web_reader.ComicPage
+    before: str
+    """The blob of the page it replaces. Empty for a new page."""
+
+
+@dataclasses.dataclass(frozen=True)
+class Changes:
+    pages: tuple[PageChange, ...]
+    removed: tuple[str, ...]
+    """Pages that no longer exist, such as ``Issue 3, page 7``."""
+
+    @property
+    def summary(self) -> str:
+        new = sum(not change.before for change in self.pages)
+        counts = ((len(self.pages) - new, "changed"), (new, "new"), (len(self.removed), "removed"))
+        parts = [f"{count} page{'s' if count != 1 else ''} {what}" for count, what in counts if count]
+        return ", ".join(parts) or "No finished pages changed"
+
+
+def find_changes(repository: pathlib.Path, base: str, manifest: release_manifest.Manifest) -> Changes:
+    """Compare the finished pages in the current commit with those in ``base``."""
+    before = publish_release.committed_chapters(repository, base)
+    after = publish_release.committed_chapters(repository)
+    issues = {artifact.id: artifact for _, artifact in manifest.latest().values()}
+    changed: list[PageChange] = []
+    removed: list[str] = []
+    for issue in sorted((issues[chapter_id] for chapter_id in after), key=web_reader.issue_order):
+        old = {page.name: page.blob for page in before[issue.id].pages} if issue.id in before else {}
+        new = {page.name: page.blob for page in after[issue.id].pages}
+        # A page that only moved to another number has the same image, so it didn't change.
+        gone = {name: blob for name, blob in old.items() if blob not in new.values()}
+        changed += (
+            PageChange(web_reader.ComicPage(issue, number, blob), gone.get(name, ""))
+            for number, (name, blob) in enumerate(new.items(), start=1)
+            if blob not in old.values()
+        )
+        heading = issue.title.partition(": ")[0]
+        removed += (
+            f"{heading}, page {number}"
+            for number, (name, blob) in enumerate(old.items(), start=1)
+            if name in gone and new.get(name, blob) in old.values()
+        )
+    for chapter_id in sorted(before.keys() - after.keys()):
+        removed += (f"{chapter_id}, {page.name}" for page in before[chapter_id].pages)
+    return Changes(tuple(changed), tuple(removed))
+
+
+def preview_manifest(
+    repository: pathlib.Path,
+    published: Collection[str],
+    covers_dir: pathlib.Path,
+    now: datetime.datetime,
+) -> release_manifest.Manifest:
+    """Return what the manifest would be if the current commit were released, drafts included.
+
+    Files that can't be downloaded yet are left out, and so are the tags of
+    releases that aren't in ``published``. New covers are saved in ``covers_dir``.
+    """
+    manifest = release_manifest.load(repository / publish_release.MANIFEST_NAME)
+    with tempfile.TemporaryDirectory() as temporary:
+        staging = pathlib.Path(temporary)
+        publish_release.write_shared_files(repository, staging)
+        plan = publish_release.make_plan(repository, staging, manifest, include_drafts=True)
+        artifacts = tuple(
+            release_manifest.Artifact(
+                id=planned.id,
+                kind=planned.kind,
+                version=planned.version,
+                title=publish_release.artifact_title(planned, staging),
+                fingerprint=planned.fingerprint,
+                draft=planned.draft,
+                files=(),
+                pages=planned.pages,
+                contents=planned.contents,
+            )
+            for planned in plan.artifacts
+        )
+        for planned in plan.artifacts:
+            if planned.kind is not release_manifest.Kind.CHAPTER:
+                publish_release.write_cover(staging, covers_dir / f"{planned.id}.jpg")
+    releases = (
+        release
+        if release.tag in published
+        else dataclasses.replace(
+            release,
+            tag="",
+            artifacts=tuple(dataclasses.replace(artifact, files=()) for artifact in release.artifacts),
+        )
+        for release in manifest.releases
+    )
+    return release_manifest.Manifest((*releases, release_manifest.Release("", now, "", "", artifacts)))
+
+
+def render_changes(changes: Changes, preview: web_reader.Preview) -> str:
+    """Render the changed pages next to the ones they replace."""
+
+    def figure(blob: str, caption: str, link: str = "") -> str:
+        image = (
+            f'<img src="{preview.image_base}{web_reader.image_path(blob)}" loading="lazy" '
+            f'width="1400" height="2100" alt="{caption}">'
+        )
+        return f'<figure>{f'<a href="{link}">{image}</a>' if link else image}<figcaption class="meta">{caption}</figcaption></figure>'
+
+    rows = "\n".join(
+        f'<section class="pair"><h3><a href="{change.page.path}">'
+        f"{html.escape(change.page.source.title)}, {change.page.label}</a></h3>"
+        f'{figure(change.before, "Before") if change.before else ""}'
+        f'{figure(change.page.blob, "After" if change.before else "New", change.page.path)}</section>'
+        for change in changes.pages
+    )
+    removed = f"<p>Removed: {html.escape('; '.join(changes.removed))}</p>" if changes.removed else ""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Changes in #{preview.number} – Unsong</title>
+<style>{STYLE}</style>
+</head>
+<body>
+<div class="preview"><p class="wrap"><a href="{preview.url}">#{preview.number}</a>: {html.escape(preview.title)}
+· {changes.summary} · <a href="index.html">Preview the site</a></p></div>
+<main class="wrap">
+{removed}
+{rows}
+</main>
+</body>
+</html>
+"""
+
+
+def render_index(
+    manifest: release_manifest.Manifest,
+    covers: Collection[str] = (),
+    preview: web_reader.Preview | None = None,
+    changes: Changes | None = None,
+) -> str:
     def entries(kind: release_manifest.Kind) -> tuple[Entry, ...]:
         return tuple(
             sorted(current_entries(manifest, {kind}), key=lambda entry: web_reader.issue_order(entry.artifact))
@@ -319,6 +470,18 @@ def render_index(manifest: release_manifest.Manifest, covers: Collection[str] = 
         f'<link rel="alternate" type="application/rss+xml" title="{feed.title}" href="{feed.filename}">'
         for feed in (*FEEDS, PAGES_FEED)
     )
+    feeds = ' ·\nRSS: <a href="pages.xml">pages</a>, <a href="chapters.xml">issues</a>, <a href="books.xml">books</a>'
+    banner = ""
+    if preview and changes:
+        feed_tags = '<meta name="robots" content="noindex">'
+        feeds = ""
+        summary = changes.summary
+        if changes.pages or changes.removed:
+            summary = f'<a href="changes.html">{summary}</a>'
+        banner = (
+            f'<div class="preview"><p class="wrap">Preview of <a href="{preview.url}">#{preview.number}</a>: '
+            f"{html.escape(preview.title)} · {summary}</p></div>"
+        )
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -329,6 +492,7 @@ def render_index(manifest: release_manifest.Manifest, covers: Collection[str] = 
 <style>{STYLE}</style>
 </head>
 <body>
+{banner}
 <header><div class="wrap">
 {cover}
 <div>
@@ -345,8 +509,7 @@ def render_index(manifest: release_manifest.Manifest, covers: Collection[str] = 
 </main>
 <footer class="wrap meta">
 <a href="{release_manifest.REPOSITORY_URL}">GitHub</a> ·
-<a href="{release_manifest.REPOSITORY_URL}/releases">Older versions</a> ·
-RSS: <a href="pages.xml">pages</a>, <a href="chapters.xml">issues</a>, <a href="books.xml">books</a>
+<a href="{release_manifest.REPOSITORY_URL}/releases">Older versions</a>{feeds}
 </footer>
 </body>
 </html>
@@ -359,6 +522,43 @@ def build_site(
     covers_dir: pathlib.Path | None = None,
     repository: pathlib.Path = REPO_ROOT,
 ) -> None:
+    """Build the public site. Images left by earlier builds are kept for reuse."""
+    cover_names = copy_covers(covers_dir, output_dir)
+    (output_dir / "index.html").write_text(render_index(manifest, cover_names), encoding="utf-8")
+    for feed in FEEDS:
+        (output_dir / feed.filename).write_bytes(render_feed(feed, manifest))
+    (output_dir / PAGES_FEED.filename).write_bytes(render_pages_feed(manifest))
+    web_reader.build_reader(manifest, repository, output_dir, cover_names)
+
+
+def build_preview(
+    preview: web_reader.Preview,
+    base: str,
+    published: Collection[str],
+    output_dir: pathlib.Path,
+    repository: pathlib.Path = REPO_ROOT,
+) -> Changes:
+    """Build a draft of the site from the current commit and return what changed since ``base``."""
+    now = datetime.datetime.now(datetime.UTC)
+    with tempfile.TemporaryDirectory() as temporary:
+        covers_dir = pathlib.Path(temporary)
+        for path in (repository / publish_release.COVERS_DIR).glob("*.jpg"):
+            shutil.copyfile(path, covers_dir / path.name)
+        manifest = preview_manifest(repository, published, covers_dir, now)
+        cover_names = copy_covers(covers_dir, output_dir)
+    changes = find_changes(repository, base, manifest)
+    index = render_index(manifest, cover_names, preview, changes)
+    (output_dir / "index.html").write_text(index, encoding="utf-8")
+    web_reader.build_reader(manifest, repository, output_dir, cover_names, preview)
+    if changes.pages or changes.removed:
+        blobs = {blob for change in changes.pages for blob in (change.before, change.page.blob) if blob}
+        web_reader.write_images(repository, blobs, output_dir / preview.image_base)
+        (output_dir / "changes.html").write_text(render_changes(changes, preview), encoding="utf-8")
+    return changes
+
+
+def copy_covers(covers_dir: pathlib.Path | None, output_dir: pathlib.Path) -> frozenset[str]:
+    """Copy the covers into the site in two sizes and return their filenames."""
     output_dir.mkdir(parents=True, exist_ok=True)
     covers = tuple(sorted(covers_dir.glob("*.jpg"))) if covers_dir is not None else ()
     for path in covers:
@@ -367,13 +567,7 @@ def build_site(
         with Image.open(path) as image:
             small = image.resize(INDEX_COVER_SIZE, Image.Resampling.LANCZOS)
         small.save(output_dir / "covers/small" / path.name, "JPEG", quality=82, optimize=True)
-    cover_names = frozenset(path.name for path in covers)
-    index = render_index(manifest, cover_names)
-    (output_dir / "index.html").write_text(index, encoding="utf-8")
-    for feed in FEEDS:
-        (output_dir / feed.filename).write_bytes(render_feed(feed, manifest))
-    (output_dir / PAGES_FEED.filename).write_bytes(render_pages_feed(manifest))
-    web_reader.build_reader(manifest, repository, output_dir, cover_names)
+    return frozenset(path.name for path in covers)
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -382,8 +576,20 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("--covers", type=pathlib.Path, default=REPO_ROOT / "site/covers")
     parser.add_argument("--repository", type=pathlib.Path, default=REPO_ROOT, help="where to read released pages from")
     parser.add_argument("--output-dir", type=pathlib.Path, default=REPO_ROOT / "output/site")
+    draft = parser.add_argument_group("previewing a pull request")
+    draft.add_argument("--preview", type=int, metavar="NUMBER", help="build a draft for this pull request")
+    draft.add_argument("--title", default="", help="the pull request's title")
+    draft.add_argument("--base", default="origin/main", help="the commit to compare pages with")
+    draft.add_argument("--image-base", default="", help="path from the output folder to a site to share images with")
     args = parser.parse_args(argv)
-    build_site(release_manifest.load(args.manifest), args.output_dir, args.covers, args.repository)
+    manifest = release_manifest.load(args.manifest)
+    if args.preview is None:
+        build_site(manifest, args.output_dir, args.covers, args.repository)
+        web_reader.remove_unused_images(args.output_dir)
+    else:
+        preview = web_reader.Preview(args.preview, args.title, args.image_base)
+        published = {release.tag for release in manifest.releases}
+        print(build_preview(preview, args.base, published, args.output_dir, args.repository).summary)
     return 0
 
 

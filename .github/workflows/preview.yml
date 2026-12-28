@@ -1,0 +1,20 @@
+name: Preview
+
+# Pages only accepts deployments from main, so this starts the workflow there.
+# That one builds a preview of every open pull request and comments with a link.
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, closed]
+
+permissions:
+  actions: write
+
+jobs:
+  start:
+    # Forks get a read-only token, and their code shouldn't run anyway.
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run pages.yml --ref main --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
