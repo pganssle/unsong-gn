@@ -246,6 +246,7 @@ VOICES: Final[Mapping[str, Voice]] = {
 EFFECTS: Final[Mapping[str, tuple[Colour, Colour]]] = {
     "cream": ((255, 252, 243), (247, 233, 204)),  # ordinary sounds
     "gold": ((255, 246, 200), (238, 146, 48)),  # supernatural ones
+    "ink": ((36, 32, 29), (36, 32, 29)),  # diegetic dark ink (T-shirt print, pen)
 }
 
 # Plain boxes with no tail: narration, and the words of a character who isn't in the scene shown.
@@ -459,8 +460,23 @@ RADIO_SPIKE: Final = 28  # outward reach of spikes on a jagged radio speech ball
 @functools.cache
 def effect(item: Item) -> Image.Image:
     """Draw a sound effect at twice its size: heavy, slightly uneven letters that grow as they rise."""
-    letters = "".join(item.lines).replace("I", "i")  # the font keeps the I without crossbars under i
     size = type_size(item)[0] * 2
+    if item.colour == "ink":
+        lines = [line.replace("I", "i") for line in item.lines]
+        font = font_at(VOICES["sfx"].regular, size)
+        lead = round(size * 1.15)
+        widths = [font.getlength(line) for line in lines]
+        canvas = Image.new("L", (round(max(widths) + size * 2), round(lead * len(lines) + size * 2)))
+        draw = ImageDraw.Draw(canvas)
+        for row, (line, w) in enumerate(zip(lines, widths, strict=True)):
+            draw.text(((canvas.width - w) / 2, size + row * lead), line, font=font, fill=255, anchor="lt")
+        box = canvas.getbbox()
+        alpha = np.asarray(canvas.crop(box), float)
+        colours = np.broadcast_to(np.array(EFFECTS["ink"][0], float), (*alpha.shape, 3))
+        picture = np.dstack([colours, alpha]).round().astype("uint8")
+        turned = Image.fromarray(picture, "RGBA").rotate(item.angle, Image.Resampling.BICUBIC, expand=True)
+        return turned.crop(turned.getchannel("A").getbbox())
+    letters = "".join(item.lines).replace("I", "i")  # the font keeps the I without crossbars under i
     canvas = Image.new("L", (round(size * (len(letters) + 2)), round(size * 3)))
     fill, edge = ImageDraw.Draw(canvas), canvas.copy()
     outline = ImageDraw.Draw(edge)
