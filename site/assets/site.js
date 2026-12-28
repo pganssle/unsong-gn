@@ -1,4 +1,4 @@
-// Reading works without this. It adds the arrow keys and "Continue reading".
+// Reading works without this. It adds the arrow keys and remembers the reader's place.
 const root = new URL(document.documentElement.dataset.root, location.href);
 const key = `unsong-place:${root.pathname}`;
 
@@ -9,18 +9,30 @@ function savePlace(place, hash = location.hash) {
 }
 
 const {place} = document.body.dataset;
-const link = document.querySelector("[data-continue]");
-if (link) {
-  try {
-    const saved = JSON.parse(localStorage.getItem(key));
-    if (saved?.path?.startsWith("read/")) {
-      link.href = new URL(saved.path, root);
-      link.querySelector("[data-place-name]").textContent = saved.place;
-      link.hidden = false;
-    }
-  } catch { /* As above. */ }
-}
 if (place && !document.querySelector("[data-page]")) savePlace(place);
+
+// "Read" and "Continue" go to the page the reader was on. Without one, "Read" starts from the beginning.
+async function resume() {
+  const {place: name, path} = JSON.parse(localStorage.getItem(key)) ?? {};
+  if (!path?.startsWith("read/")) return;
+  const url = new URL(path, root);
+  const links = [...document.querySelectorAll("[data-resume], [data-continue]")];
+  const starts = links.map(link => link.href);
+  for (const link of links) {
+    link.href = url;
+    link.hidden = false;
+    const label = link.querySelector("[data-place-name]");
+    if (label) label.textContent = name;
+  }
+  // The page is gone if its issue has become shorter.
+  if (place || (await fetch(url, {method: "HEAD"})).status !== 404) return;
+  localStorage.removeItem(key);
+  links.forEach((link, index) => {
+    link.href = starts[index];
+    if ("continue" in link.dataset) link.hidden = true;
+  });
+}
+resume().catch(() => { /* Storage can be turned off, and the network can fail. */ });
 
 // In an issue that scrolls, keep the address and the saved place on the page being read.
 const pages = document.querySelectorAll("[data-page]");
