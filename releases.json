@@ -1688,6 +1688,127 @@
           }
         }
       ]
+    },
+    {
+      "tag": "2026.12.28",
+      "date": "2026-12-28T17:54:37+00:00",
+      "title": "2026.12.28: Issues 11–12",
+      "notes": "Added Chapter 11 (Bring The Swift Arrows Of Light, 8 pages) and Chapter 12 (Interlude Dalet + Drive The Just Man Into Barren Climes, 12 pages), plus reusable 3D Pleasanton hotel room staging and lettering upgrades ('ink' diegetic SFX and automatic caption line-balancing).",
+      "artifacts": [
+        {
+          "id": "ch011",
+          "kind": "chapter",
+          "version": 0,
+          "title": "Issue 11: Chapter 10: Bring The Swift Arrows Of Light",
+          "fingerprint": "1e2d92a67907408652aa3d75fa12c1fdd1649265fa703ef05552d243bdb63363",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch011-v0.pdf",
+              "size": 4647236,
+              "sha256": "4fdabb7a6d4956a5216513c0b014b9a2f81f991e4a8741ec1c0e6dcf9a364c4e"
+            },
+            {
+              "name": "unsong-ch011-v0.cbz",
+              "size": 7252381,
+              "sha256": "11a30f29e7ddc114e93e23fa2183789547db4c8f08c4259dbd2a7a02dd51091b"
+            },
+            {
+              "name": "unsong-ch011-v0.epub",
+              "size": 6625441,
+              "sha256": "97c20076cef89619f54c0a911bfb7b84e72686894495b204f4ec72d4f520a86a"
+            }
+          ],
+          "pages": {
+            "page-001.png": "01ac9feab3e3b13e806bcebc111affc2330df49d59925a86c4f5f5d486487fde",
+            "page-002.png": "618864ad39601f0924bfe1cfb42a3cb9829385c1e590bcb88b381c5ed5dec678",
+            "page-003.png": "e142f822aee4c279312b6a171b5d44cd26dc175bdfccb36a8c01e5c9b0feacb2",
+            "page-004.png": "967b5be89b24e8ef6aefbeecc7c291f7ae8db8cd313d3bd92bd413424c5199fe",
+            "page-005.png": "bce04531c3f8a894f0d7a68e4bd5222fa30237b1636c7fad53097211df4c02c6",
+            "page-006.png": "6ba96abcd9bcffd8b44ae83c4d4165e998578426b4d38f73bf31fecaf7b520ad",
+            "page-007.png": "4315946313c649b3e66ddda4c341b3f9518aa22b80178970f136465a6fde6f92",
+            "page-008.png": "4f089e8f9d7edb79d46d9f6e047c7d82ae47e22b99f9219adfe5e0ce88bbaca9"
+          }
+        },
+        {
+          "id": "ch012",
+          "kind": "chapter",
+          "version": 0,
+          "title": "Issue 12: Interlude ד + Chapter 11: Drive The Just Man Into Barren Climes",
+          "fingerprint": "a00dd13492dac5e5f17a0aef294e5e98eebb284d6bc29a2532a4ad0087e307ab",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch012-v0.pdf",
+              "size": 6662708,
+              "sha256": "2cf88bf4fe566db0dde9485bf1533f728c0d78847dc06399c412e7169b593369"
+            },
+            {
+              "name": "unsong-ch012-v0.cbz",
+              "size": 10513923,
+              "sha256": "2ec81f3a69f4e7174fd5dbb9b8f0672664ed9d1a87c7076427341aefa3c0b133"
+            },
+            {
+              "name": "unsong-ch012-v0.epub",
+              "size": 9593581,
+              "sha256": "fd0682da38d6ceccac18ad33f17af47d10679117f088450458e521e9e6a8281c"
+            }
+          ],
+          "pages": {
+            "page-001.png": "458a5b06b5f0c92b78a5e4546653edb84a3426ef2c9d53815a37f1884f2db997",
+            "page-002.png": "943ba05ff280c479165be35632d2ffabc801eee2eb922a6162198beb34c15d6f",
+            "page-003.png": "97190bbf93912605ddad80dd7b4179ae6bb00492a3bd26a1bd6b80090f32932d",
+            "page-004.png": "3248e87fad3b42ee0a52ede5c2f58a2cc3d1929c56ed8cc606a714e0450374d7",
+            "page-005.png": "359340f77ce273eac9fd852c5e8897917077d8993f9b6aefa0d88679e422e821",
+            "page-006.png": "fa98f184e29d0a3f208b8ed8ce245bc71ce34fedbf35048ea297a96c7edb76bc",
+            "page-007.png": "ab6ff4dd9e1560e00ee67903e5f39a2fbb69d7e288530ce1b6501ad3c729a864",
+            "page-008.png": "e3c4a7f9a2ebf0d43ea327d546ad8bdad46a7584c83bf692f40a060a2326ff5d",
+            "page-009.png": "c287c08fc717be8802678bbd37e0971176e4e661be67cb4889a89ed8707bf53e",
+            "page-010.png": "9dadca1b6657f17d5a2b153315163ce136856bdf0eed1872ec410d247bfd152c",
+            "page-011.png": "0a321f9f16d980bd8f23fe35c7a442b2e69d0ef2e3ad2f3f0ab5f602aaa009f2",
+            "page-012.png": "3bad460253f37715a9c9ecc6098d862fa78bf17c12f93fa2a59199ac36cf7a68"
+          }
+        },
+        {
+          "id": "book-1",
+          "kind": "book",
+          "version": 10,
+          "title": "Book I: Genesis",
+          "fingerprint": "3aad5c9f1018af39163bacb6b4f7e22f7af90429fcdf92d529c93c546da3a4d3",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-book-1-v10.pdf",
+              "size": 91093431,
+              "sha256": "57159a57b77b3cce36d84fbaa5b9586177c0cbc21925e9557ed9a1408d89aa5e"
+            },
+            {
+              "name": "unsong-book-1-v10.cbz",
+              "size": 144090839,
+              "sha256": "ed7a8f9d6764f3caee3cd68b7162aa06b2232c2bd70ca72a3985c07627e9772f"
+            },
+            {
+              "name": "unsong-book-1-v10.epub",
+              "size": 131585276,
+              "sha256": "affa26f323e213daca09f8d99a417d7d69e5d2593f5331edd25e1d2b7336b779"
+            }
+          ],
+          "contents": {
+            "ch001": 4,
+            "ch002": 0,
+            "ch003": 3,
+            "ch004": 0,
+            "ch005": 1,
+            "ch006": 6,
+            "ch007": 3,
+            "ch008": 2,
+            "ch009": 1,
+            "ch010": 1,
+            "ch011": 0,
+            "ch012": 0
+          }
+        }
+      ]
     }
   ]
 }
