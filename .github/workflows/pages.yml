@@ -72,6 +72,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       pull-requests: write
+      statuses: write
     steps:
       # With a pattern, it isn't an error if there are no comments.
       - uses: actions/download-artifact@v8
@@ -81,6 +82,9 @@ jobs:
           path: comments
       - run: |
           shopt -s nullglob
+          for file in comments/*.json; do
+            gh api --silent "repos/$GITHUB_REPOSITORY/statuses/$(basename "$file" .json)" --input "$file"
+          done
           for file in comments/*.md; do
             issues="repos/$GITHUB_REPOSITORY/issues"
             number=$(basename "$file" .md)

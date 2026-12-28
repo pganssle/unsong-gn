@@ -1,7 +1,8 @@
-name: Preview
+name: Start preview build
 
 # Pages only accepts deployments from main, so this starts the workflow there.
-# That one builds a preview of every open pull request and comments with a link.
+# That one builds a preview of every open pull request and adds a
+# comment and a "Site preview" check that link to it.
 on:
   pull_request:
     types: [opened, reopened, synchronize, closed]
