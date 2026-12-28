@@ -14,6 +14,7 @@ import dataclasses
 import html
 import io
 import pathlib
+import re
 import subprocess
 from typing import Final
 
@@ -24,6 +25,7 @@ import release_manifest
 IMAGE_WIDTH: Final = 1400
 IMAGE_QUALITY: Final = 80
 WORKERS: Final = 4
+IMAGE_NAME_RE: Final = re.compile(r"read/images/([0-9a-f]+\.webp)")
 STYLE: Final = """
 :root { color-scheme: dark; --night: #0c1a2c; --gold: #e3bf72; --pale: #dfe6ee; --soft: #9dabba; }
 * { box-sizing: border-box; }
@@ -58,6 +60,7 @@ details .issues a { text-align: left; }
   linear-gradient(#a8823a, #a8823a) center / calc(100% - 10cqw) calc(100% - 10cqw) no-repeat; }
 .title b { display: block; margin-bottom: 3.5cqw; color: #261c12; font-size: 5.75cqw; line-height: 1.15; }
 .title i { display: block; font-style: normal; font-size: max(3.25cqw, 1rem); line-height: 1.46; text-wrap: balance; }
+.preview { color: var(--gold); }
 main img { display: block; width: 100%; height: auto; background: var(--night); }
 """
 # The arrow keys are the only thing that needs a script.
@@ -69,6 +72,10 @@ addEventListener("keydown", event => {
   if (link) { event.preventDefault(); location.href = link.href; }
 });
 """
+
+
+def image_path(blob: str) -> str:
+    return f"read/images/{blob[:20]}.webp"
 
 
 @dataclasses.dataclass(frozen=True)
@@ -108,7 +115,21 @@ class ComicPage:
             return ""
         if self.is_cover:
             return f"covers/{self.source.id}.jpg?v={self.source.version}"
-        return f"read/images/{self.blob[:20]}.webp"
+        return image_path(self.blob)
+
+
+@dataclasses.dataclass(frozen=True)
+class Preview:
+    """A pull request that a draft of the site is built for."""
+
+    number: int
+    title: str
+    image_base: str = ""
+    """The path from the draft to the folder whose ``read/images`` it shares."""
+
+    @property
+    def url(self) -> str:
+        return f"{release_manifest.REPOSITORY_URL}/pull/{self.number}"
 
 
 def issue_order(artifact: release_manifest.Artifact) -> tuple[bool, str]:
@@ -160,19 +181,23 @@ def write_image(repository: pathlib.Path, blob: str, target: pathlib.Path) -> tu
 
 
 def write_images(
-    repository: pathlib.Path, pages: Sequence[ComicPage], output_dir: pathlib.Path
+    repository: pathlib.Path, blobs: Collection[str], output_dir: pathlib.Path
 ) -> Mapping[str, tuple[int, int]]:
-    """Make all the images, delete ones no longer used, and return each one's size."""
-    images = {page.image: page.blob for page in pages if page.blob}
+    """Make the images of these pages and return the size of each."""
+    images = {image_path(blob): blob for blob in blobs}
     folder = output_dir / "read/images"
     folder.mkdir(parents=True, exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(WORKERS) as pool:
         sizes = pool.map(lambda item: write_image(repository, item[1], output_dir / item[0]), images.items())
-        result = dict(zip(images, sizes, strict=True))
-    for path in folder.glob("*.webp"):
-        if path.relative_to(output_dir).as_posix() not in images:
+        return dict(zip(images, sizes, strict=True))
+
+
+def remove_unused_images(output_dir: pathlib.Path) -> None:
+    """Delete images from earlier builds that no HTML page in the site mentions."""
+    used = {name for path in output_dir.rglob("*.html") for name in IMAGE_NAME_RE.findall(path.read_text("utf-8"))}
+    for path in (output_dir / "read/images").glob("*.webp"):
+        if path.name not in used:
             path.unlink()
-    return result
 
 
 def render_menu(page: ComicPage, pages: Sequence[ComicPage]) -> str:
@@ -194,12 +219,18 @@ def render_menu(page: ComicPage, pages: Sequence[ComicPage]) -> str:
     )
 
 
-def render_art(page: ComicPage, size: tuple[int, int] | None) -> str:
+def image_link(page: ComicPage, preview: Preview | None) -> str:
+    """Return the path to a page's image from any page of the reader."""
+    shared = preview.image_base if preview and page.blob else ""
+    return f"../../{shared}{page.image}"
+
+
+def render_art(page: ComicPage, size: tuple[int, int] | None, preview: Preview | None) -> str:
     if size is None:
         heading, _, subtitle = page.source.title.partition(": ")
         return f"<span><b>{html.escape(heading)}</b> <i>{html.escape(subtitle)}</i></span>"
     return (
-        f'<img src="../../{page.image}" width="{size[0]}" height="{size[1]}" '
+        f'<img src="{image_link(page, preview)}" width="{size[0]}" height="{size[1]}" '
         f'alt="{html.escape(page.source.title)}, {page.label}">'
     )
 
@@ -210,6 +241,7 @@ def render_page(
     following: ComicPage | None,
     pages: Sequence[ComicPage],
     size: tuple[int, int] | None,
+    preview: Preview | None = None,
 ) -> str:
     def link(target: ComicPage | None, rel: str, text: str, issue_text: str, cover_text: str) -> str:
         if target is None:
@@ -229,10 +261,13 @@ def render_page(
         f"{link(following, 'next', 'Next →', 'Next issue →', 'Next book →')}"
     )
     after = f"../../{following.path}" if following else "../../index.html"
-    preload = f'<link rel="prefetch" as="image" href="../../{following.image}">' if following and following.image else ""
-    social_image = (
-        f'<meta property="og:image" content="{html.escape(release_manifest.SITE_URL + page.image)}">' if page.image else ""
-    )
+    preload = f'<link rel="prefetch" as="image" href="{image_link(following, preview)}">' if following and following.image else ""
+    head_tag = ""
+    if preview:
+        head_tag = '<meta name="robots" content="noindex">'
+    elif page.image:
+        head_tag = f'<meta property="og:image" content="{html.escape(release_manifest.SITE_URL + page.image)}">'
+    notice = f'<span class="preview">Preview of #{preview.number}</span>' if preview else ""
     title_class = ' class="title"' if page.is_title else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -241,14 +276,14 @@ def render_page(
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}, {page.label} – Unsong</title>
 <meta property="og:title" content="Unsong – {title}, {page.label}">
-{social_image}
+{head_tag}
 {preload}
 <style>{STYLE}</style>
 </head>
 <body>
-<header><a href="../../index.html">Unsong</a><h1>{title}{draft}</h1></header>
+<header><a href="../../index.html">Unsong</a><h1>{title}{draft}</h1>{notice}</header>
 <nav aria-label="Pages, top">{nav}</nav>
-<main><a{title_class} href="{after}">{render_art(page, size)}</a></main>
+<main><a{title_class} href="{after}">{render_art(page, size, preview)}</a></main>
 <nav aria-label="Pages, bottom">{nav}</nav>
 <script>{SCRIPT}</script>
 </body>
@@ -261,13 +296,15 @@ def build_reader(
     repository: pathlib.Path,
     output_dir: pathlib.Path,
     covers: Collection[str] = (),
+    preview: Preview | None = None,
 ) -> None:
-    """Write the reader into ``read/``. Images from an earlier build there are reused.
+    """Write the reader into ``read/``. Images from an earlier build are reused.
 
     The covers have to be in ``covers/`` already.
     """
     pages = released_pages(manifest, covers)
-    sizes = dict(write_images(repository, pages, output_dir))
+    image_root = output_dir / preview.image_base if preview else output_dir
+    sizes = dict(write_images(repository, {page.blob for page in pages if page.blob}, image_root))
     for page in pages:
         if page.is_cover:
             with Image.open(output_dir / "covers" / f"{page.source.id}.jpg") as cover:
@@ -276,4 +313,5 @@ def build_reader(
     for previous, page, following in neighbors:
         target = output_dir / page.path
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(render_page(page, previous, following, pages, sizes.get(page.image)), encoding="utf-8")
+        content = render_page(page, previous, following, pages, sizes.get(page.image), preview)
+        target.write_text(content, encoding="utf-8")

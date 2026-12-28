@@ -96,7 +96,11 @@ make publish                                         # upload it and refresh the
 - Add `CHAPTERS="ch001 ch003"` to release only some of the changed chapters. The others go into the books as they were last released.
 - After changing how files are rendered, increase `RENDER_VERSION` in `scripts/publish_release.py` to re-release everything.
 
-`publish-prepare` also saves copies of the book covers for the site in `site/covers/`. The index site lists the current version of everything and has three RSS feeds: `pages.xml`, `chapters.xml` and `books.xml`. It also has a page-by-page web reader, which always shows the latest released pages. Its images are made when the site is deployed, so there is nothing extra to commit. `make site` previews the site in `output/site/`. To deploy it, set the source to "GitHub Actions" under Settings → Pages (once per repository).
+`publish-prepare` also saves copies of the book covers for the site in `site/covers/`. The index site lists the current version of everything and has three RSS feeds: `pages.xml`, `chapters.xml` and `books.xml`. It also has a page-by-page web reader, which always shows the latest released pages. Its images are made when the site is deployed, so there is nothing extra to commit. `make site` previews the site in `output/site/`.
+
+Every pull request from a branch in this repository gets a draft of the whole site at `preview/pr-N/`, as it would be if the pull request were merged and released, and a comment with the link. It shows changed pages next to the ones they replace. Downloads aren't included, because they're only built for a release. Drafts are public, and are removed at the next deployment after the pull request closes.
+
+ To deploy it, set the source to "GitHub Actions" under Settings → Pages (once per repository).
 
 ## Programmatic lettering and checks
 

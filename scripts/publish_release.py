@@ -90,16 +90,16 @@ def run(root: pathlib.Path, *command: str) -> bytes:
     return result.stdout
 
 
-def committed_files(root: pathlib.Path, folder: str) -> Mapping[pathlib.PurePosixPath, str]:
+def committed_files(root: pathlib.Path, folder: str, revision: str = "HEAD") -> Mapping[pathlib.PurePosixPath, str]:
     """Map each file committed under a folder to its blob ID."""
-    listing = run(root, "git", "ls-tree", "-r", "-z", "HEAD", "--", folder).decode()
+    listing = run(root, "git", "ls-tree", "-r", "-z", revision, "--", folder).decode()
     entries = (entry.split("\t", 1) for entry in listing.split("\0") if entry)
     return {pathlib.PurePosixPath(name): details.split()[2] for details, name in entries}
 
 
-def committed_chapters(root: pathlib.Path) -> Mapping[str, ChapterState]:
-    """Find every chapter with finished pages in the current commit."""
-    files = committed_files(root, "chapters")
+def committed_chapters(root: pathlib.Path, revision: str = "HEAD") -> Mapping[str, ChapterState]:
+    """Find every chapter with finished pages in a commit."""
+    files = committed_files(root, "chapters", revision)
     pages: dict[str, list[release_manifest.Page]] = {}
     for path, blob in sorted(files.items()):
         match path.parts:
@@ -237,6 +237,14 @@ def describe(planned: Planned) -> str:
     return f"{planned.id}-v{planned.version}{draft}" + (f": {contents}" if contents else "")
 
 
+def artifact_title(planned: Planned, staging: pathlib.Path) -> str:
+    plans, chapter_index = build_release.load_book_plans(staging)
+    if planned.kind is release_manifest.Kind.CHAPTER:
+        heading, subtitle = build_release.chapter_heading(planned.id, chapter_index.get(planned.id))
+        return f"{heading}: {subtitle}"
+    return next(volume.title for volume in volumes(plans) if volume.slug == planned.id)
+
+
 def build_artifact(
     planned: Planned,
     staging: pathlib.Path,
@@ -249,14 +257,11 @@ def build_artifact(
     formats = tuple(build_release.OutputFormat)
     stamp = build_release.BuildStamp(built_at, planned.version, describe(planned))
     if planned.kind is release_manifest.Kind.CHAPTER:
-        heading, subtitle = build_release.chapter_heading(planned.id, chapter_index.get(planned.id))
-        title = f"{heading}: {subtitle}"
         built = build_release.build_chapter_release(
             staging, planned.id, chapter_index, staging / "built", formats, fonts, stamp
         )
     else:
         volume = next(volume for volume in volumes(plans) if volume.slug == planned.id)
-        title = volume.title
         built = build_release.build_book_release(
             staging,
             volume,
@@ -277,7 +282,7 @@ def build_artifact(
         id=planned.id,
         kind=planned.kind,
         version=planned.version,
-        title=title,
+        title=artifact_title(planned, staging),
         fingerprint=planned.fingerprint,
         draft=planned.draft,
         files=tuple(files),
