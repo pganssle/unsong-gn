@@ -20,7 +20,7 @@ import re
 from typing import Any, Final
 
 REPOSITORY_URL: Final = "https://github.com/pganssle/unsong-gn"
-SITE_URL: Final = "https://pganssle.github.io/unsong-gn/"
+SITE_URL: Final = "https://unsong.ganssle.io/"
 
 
 class Kind(enum.StrEnum):
