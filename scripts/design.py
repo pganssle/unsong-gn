@@ -42,7 +42,10 @@ def render_tabs(site: site_model.Site, root: str, current: str) -> str:
         tabs.append((site.pages[0].path, "Read"))
     tabs.append(("archive.html", "Full index"))
     links = "".join(
-        f'<a href="{root}{path}"{" aria-current=page" if path == current else ""}>{label}</a>' for path, label in tabs
+        f'<a href="{root}{path}"{" aria-current=page" if path == current else ""}'
+        # The script points this one at the page the reader was on.
+        f'{" data-resume" if label == "Read" else ""}>{label}</a>'
+        for path, label in tabs
     )
     return f'<nav class="tabs" aria-label="Site">{links}<a class="skip" href="#downloads">Downloads</a></nav>'
 
