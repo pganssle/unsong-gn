@@ -94,10 +94,6 @@ def file_links(entry: site_model.Entry) -> str:
     )
 
 
-def reader_path(issue: release_manifest.Artifact) -> str:
-    return web_reader.ComicPage(issue, 0).path
-
-
 def start_feed(feed: Feed, updated: datetime.datetime | None) -> tuple[ET.Element, ET.Element]:
     """Return a new RSS 2.0 document and the channel to put its items in."""
     ET.register_namespace("atom", ATOM)
@@ -190,7 +186,7 @@ def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
         item = ET.SubElement(channel, "item")
         draft = ", draft" if artifact.draft else ""
         ET.SubElement(item, "title").text = f"{artifact.title} (v{artifact.version}{draft})"
-        read_url = release_manifest.SITE_URL + reader_path(artifact) if artifact.pages else ""
+        read_url = release_manifest.SITE_URL + web_reader.issue_path(artifact) if artifact.pages else ""
         ET.SubElement(item, "link").text = read_url or entry.release.url
         ET.SubElement(item, "guid", isPermaLink="false").text = f"{release_manifest.REPOSITORY_URL}#{artifact.label}"
         ET.SubElement(item, "pubDate").text = email.utils.format_datetime(entry.release.date)

@@ -66,7 +66,7 @@ dd { font-family: "Courier Prime", monospace; font-size: 1.0625rem; line-height:
 .log li span { font-family: "Courier Prime", monospace; }
 
 .turns { display: grid; grid-template-columns: auto 1fr auto; gap: .75rem; align-items: start; padding: 0 0 .75rem; }
-.art + .turns, .title + .turns { padding: .75rem 0 0; }
+.art + .turns { padding: .75rem 0 0; }
 .turn { padding: .6rem 1.1rem; background: var(--ink); color: #fff; font-weight: 700; text-decoration: none; }
 .turn:hover { background: var(--stamp); }
 .turns > span { align-self: center; text-align: center; }
@@ -74,21 +74,10 @@ dd { font-family: "Courier Prime", monospace; font-size: 1.0625rem; line-height:
 .turns li a { display: block; min-width: 2.1rem; padding: .6rem .3rem; text-align: center; text-decoration: none; }
 .turns li a:hover { text-decoration: underline; }
 .turns [aria-current] { background: var(--form); font-weight: 900; }
-.where { display: none; padding: .6rem 0; text-align: center; }
+.where { display: none; line-height: 1.35; text-align: center; }
 time { white-space: nowrap; }
 .end { margin-top: 1.5rem; padding: 1.5rem; background: var(--form); }
 .end p { margin-top: .5rem; }
-/* The same design as the title pages build_release.py draws, in the same proportions. */
-.title { display: block; container-type: inline-size; aspect-ratio: 2 / 3; background: #f6eede; color: #5c4424;
-  text-align: center; text-decoration: none; font-family: "Liberation Serif", "Times New Roman", Times, serif; }
-.title > span { display: block; height: 100%; padding: 60cqw 8.75cqw 0; background:
-  linear-gradient(#f6eede, #f6eede) center / calc(100% - 12.9cqw) calc(100% - 12.9cqw) no-repeat,
-  linear-gradient(#a8823a, #a8823a) center / calc(100% - 12.5cqw) calc(100% - 12.5cqw) no-repeat,
-  linear-gradient(#f6eede, #f6eede) center / calc(100% - 10.7cqw) calc(100% - 10.7cqw) no-repeat,
-  linear-gradient(#a8823a, #a8823a) center / calc(100% - 10cqw) calc(100% - 10cqw) no-repeat; }
-.title b { display: block; margin-bottom: 3.5cqw; color: #261c12; font-size: 5.75cqw; line-height: 1.15; }
-.title i { display: block; font-style: normal; font-size: max(3.25cqw, 1rem); line-height: 1.46; text-wrap: balance; }
-
 .archive { grid-column: 1 / -1; background: #fbfaf4; padding: 2rem 2.5rem; }
 .archive h1 { font-size: 3rem; }
 .volume { margin: 1.75rem 0 2.5rem; }

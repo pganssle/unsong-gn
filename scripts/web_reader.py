@@ -31,7 +31,7 @@ def image_path(blob: str) -> str:
 
 @dataclasses.dataclass(frozen=True)
 class ComicPage:
-    """A page of an issue. Page 0 is an issue's title page or a book's cover."""
+    """A page of an issue, or a book's cover, which is page 0."""
 
     source: release_manifest.Artifact
     number: int
@@ -39,17 +39,11 @@ class ComicPage:
 
     @property
     def is_cover(self) -> bool:
-        return self.number == 0 and self.source.kind is release_manifest.Kind.BOOK
-
-    @property
-    def is_title(self) -> bool:
-        return self.number == 0 and not self.is_cover
+        return self.number == 0
 
     @property
     def label(self) -> str:
-        if self.number:
-            return f"page {self.number}"
-        return "cover" if self.is_cover else "title page"
+        return f"page {self.number}" if self.number else "cover"
 
     @property
     def path(self) -> str:
@@ -58,15 +52,15 @@ class ComicPage:
 
     @property
     def image(self) -> str:
-        """Where its image is. The name follows the content, so caches never show an old page.
-
-        Title pages are text, so theirs is empty.
-        """
-        if self.is_title:
-            return ""
+        """Where its image is. The name follows the content, so caches never show an old page."""
         if self.is_cover:
             return f"covers/{self.source.id}.jpg?v={self.source.version}"
         return image_path(self.blob)
+
+
+def issue_path(issue: release_manifest.Artifact) -> str:
+    """Where an issue starts, relative to the top of the site."""
+    return ComicPage(issue, 1).path
 
 
 @dataclasses.dataclass(frozen=True)
@@ -106,7 +100,6 @@ def released_pages(manifest: release_manifest.Manifest, covers: Collection[str] 
     for issue in issues:
         if issue.id in books:
             pages.append(ComicPage(books[issue.id], 0))
-        pages.append(ComicPage(issue, 0))
         pages.extend(ComicPage(issue, number, page.blob) for number, page in enumerate(issue.pages, start=1))
     return tuple(pages)
 
