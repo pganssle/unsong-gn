@@ -308,18 +308,15 @@ def test_site_lists_only_current_versions(repo: pathlib.Path, prepare: Prepare, 
     site = tmp_path / "site"
     assert build_site.main(("--manifest", str(repo / "releases.json"), "--covers", str(repo / "site/covers"), "--repository", str(repo), "--output-dir", str(site))) == 0
 
-    index = (site / "index.html").read_text()
+    index = (site / "archive.html").read_text()
     assert "2026.12.26.2/unsong-ch001-v2.epub" in index
     assert "2026.12.26/unsong-ch002-v1.epub" in index
     assert "unsong-ch001-v1" not in index
     assert "&lt;ch001&gt; &amp; more" in index
 
-    assert index.count("Issues 1–2 ·") == 1
-    assert "Issue ·" not in index
-    assert 'src="covers/small/omnibus.jpg?v=2"' in index
-    assert index.count("<img") == 1
-    with Image.open(site / "covers/small/omnibus.jpg") as cover:
-        assert cover.size == (480, 720)
+    assert index.count("Issues 1–2. ") == 1
+    assert "Issue 3. " in index
+    assert index.count("<img") == 2, "each book should have its cover"
 
     guids = {}
     for name in ("chapters", "books"):
@@ -348,7 +345,7 @@ def test_describe_issues(ids: tuple[str, ...], expected: str) -> None:
     assert release_manifest.describe_issues(ids) == expected
 
 
-def test_web_reader_opens_each_book_with_its_cover(
+def test_index_shows_each_books_cover(
     repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path
 ) -> None:
     cover = repo / publish_release.COVER
@@ -359,15 +356,8 @@ def test_web_reader_opens_each_book_with_its_cover(
     manifest = release_manifest.load(repo / "releases.json")
     build_site.build_site(manifest, tmp_path, repo / "site/covers", repo)
 
-    assert 'class="read" href="read/book-1/cover.html"' in (tmp_path / "index.html").read_text()
-    names = ("book-1/cover", "ch001/cover", "ch002/1", "book-2/cover")
-    first, page, before, second = ((tmp_path / f"read/{name}.html").read_text() for name in names)
-    assert 'src="../../covers/book-1.jpg?v=1" width="832" height="1248"' in first
-    assert "<summary>Cover</summary>" in first
-    assert 'rel="next" href="../../read/ch001/cover.html">Next →' in first
-    assert 'rel="prev" href="../../read/book-1/cover.html">← Cover' in page
-    assert 'rel="next" href="../../read/book-2/cover.html">Next book →' in before
-    assert 'rel="prev" href="../../read/ch002/1.html">← Previous issue' in second
+    archive = (tmp_path / "archive.html").read_text()
+    assert [f'src="covers/{book}.jpg?v=1"' in archive for book in ("book-1", "book-2")] == [True, True]
 
 
 def test_web_reader(repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path) -> None:
@@ -383,28 +373,26 @@ def test_web_reader(repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path
 
     build()
     read = tmp_path / "site/read"
-    first, second, last = ((read / name).read_text() for name in ("ch001/1.html", "ch001/2.html", "ch003/1.html"))
-    title = (read / "ch001/cover.html").read_text()
-    assert 'rel="prev"' not in title
-    assert "<img" not in title
-    assert "<b>Issue 1</b> <i>&lt;ch001&gt; &amp; more</i>" in title
-    assert 'rel="next" href="../../read/ch001/1.html">Next →' in title
-    assert 'rel="prev" href="../../read/ch001/cover.html">← Previous' in first
-    assert 'rel="next" href="../../read/ch001/2.html">Next →' in first
-    assert "Page 2 of 2" in second
-    assert 'rel="next" href="../../read/ch002/cover.html">Next issue →' in second
+    first, middle, last = ((read / f"{issue}/index.html").read_text() for issue in ("ch001", "ch002", "ch003"))
+    assert "<h1>Issue 1</h1><p>&lt;ch001&gt; &amp; more</p>" in first
+    assert re.findall(r'<figure id="(p\d+)"', first) == ["p1", "p2"]
+    assert 'rel="prev"' not in first and 'rel="next" href="../../read/ch002/index.html"' in first
+    assert 'rel="prev" href="../../read/ch001/index.html"' in middle
     assert 'rel="next"' not in last
-    assert '<main><a href="../../index.html">' in last
-    assert "&lt;ch001&gt; &amp; more" in first
+    assert "caught up" in last and "caught up" not in middle
+    # Links to the old page for each page still work.
+    assert "url=../../read/ch001/index.html#p2" in (read / "ch001/2.html").read_text()
+    home = (tmp_path / "site/index.html").read_text()
+    assert home.count("<img") == 1 and 'href="read/ch001/index.html#p2">Keep reading' in home
 
     pages = {page.path: page for page in web_reader.released_pages(release_manifest.load(repo / "releases.json"))}
-    with Image.open(tmp_path / "site" / pages["read/ch001/1.html"].image) as image:
+    with Image.open(tmp_path / "site" / pages["read/ch001/index.html#p1"].image) as image:
         red, _, blue = image.convert("RGB").getpixel((5, 5))
         assert red > 200 and blue < 50, "an unreleased change is showing"
-    with Image.open(tmp_path / "site" / pages["read/ch001/2.html"].image) as image:
+    with Image.open(tmp_path / "site" / pages["read/ch001/index.html#p2"].image) as image:
         assert image.size == (1400, 2100)
     for path in (tmp_path / "site").rglob("*.html"):
-        for link in re.findall(r'(?:href|src)="(?!https:)([^"?]+)', path.read_text()):
+        for link in re.findall(r'(?:href|src)="(?!https:)([^"?#]+)', path.read_text()):
             assert (path.parent / link).exists(), f"{path.name} links to {link}"
 
     # A rebuild keeps images that are still used and removes the rest.
@@ -455,7 +443,7 @@ def test_pages_feed(repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path
         image = re.search(r'src="([^"]+)"', item.findtext("description", ""))
         assert image is not None
         for url in (item.findtext("link", ""), image[1]):
-            assert (tmp_path / url.removeprefix(release_manifest.SITE_URL)).is_file()
+            assert (tmp_path / url.removeprefix(release_manifest.SITE_URL).partition("#")[0]).is_file()
 
 
 @pytest.fixture
@@ -467,6 +455,7 @@ def base(repo: pathlib.Path, tmp_path: pathlib.Path, prepare: Prepare) -> str:
     release = prepare()
     assert release is not None
     shutil.copytree(build_site.REPO_ROOT / "scripts", repo / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
+    shutil.copytree(build_site.ASSETS_DIR, repo / "site/assets")
     commit(repo)
     git(tmp_path, "init", "-q", "--bare", "origin.git")
     git(repo, "tag", release.tag)
@@ -490,7 +479,7 @@ def test_preview_finds_changed_pages(repo: pathlib.Path, base: str, tmp_path: pa
     for page, color in ((2, "pink"), (3, "green"), (4, "yellow")):
         draw(repo, "ch001", color, page)
     assert changes() == (
-        "1 page changed, 1 page new", [("read/ch001/2.html", False), ("read/ch002/1.html", True)], ()
+        "1 page changed, 1 page new", [("read/ch001/index.html#p2", False), ("read/ch002/index.html#p1", True)], ()
     )
     # Take out the original page 2 instead.
     draw(repo, "ch002", "red")
@@ -507,7 +496,7 @@ def broken_links(site: pathlib.Path, folder: pathlib.Path) -> list[str]:
     return [
         f"{path.relative_to(site)}: {link}"
         for path in folder.rglob("*.html")
-        for link in re.findall(r'(?:href|src)="([^":?]+)["?]', path.read_text())
+        for link in re.findall(r'(?:href|src)="([^":?#]+)["?#]', path.read_text())
         if not (path.parent / link).is_file()
     ]
 
@@ -561,7 +550,7 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     assert deploy_site.main([f"--{name}={value}" for name, value in arguments.items()]) == 0
     capsys.readouterr()
 
-    public = (site / "index.html").read_text()
+    public = (site / "archive.html").read_text()
     assert "unsong-ch003-v1.epub" in public and "unsong-ch003-v2" not in public and "Preview" not in public
     assert not unused.exists()
     assert not (site / "preview/pr-4").exists()
@@ -570,12 +559,13 @@ def test_deploy_builds_a_preview_of_each_pull_request(
 
     draft = site / "preview/pr-1"
     index = (draft / "index.html").read_text()
-    assert "&lt;PR 1&gt;" in index and "noindex" in index and "RSS" not in index
+    assert "&lt;PR 1&gt;" in index and "noindex" in index and "application/rss+xml" not in index
     assert '<a href="changes.html">1 page changed, 1 page new</a>' in index
-    assert "v2 draft · not released yet" in index
+    index = (draft / "archive.html").read_text()
+    assert "Version 2, draft, not released yet" in index
     assert "unsong-ch001-v1.epub" in index and "unsong-ch002" not in index and "unsong-ch003" not in index
-    page = (draft / "read/ch002/1.html").read_text()
-    assert "Preview of #1" in page and 'src="../../../../read/images/' in page
+    page = (draft / "read/ch002/index.html").read_text()
+    assert 'class="preview"' in page and 'src="../../../../read/images/' in page
     assert not (draft / "read/images").exists()
     compared = (draft / "changes.html").read_text()
     assert [compared.count(f"<figcaption class=\"meta\">{name}<") for name in ("Before", "After", "New")] == [1, 1, 1]
@@ -597,7 +587,7 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     assert "No finished pages changed" in messages["5"]
     # A stacked pull request shows the pages of the one below it, but lists only its own changes.
     assert "[1 page changed]" in messages["6"]
-    assert (site / "preview/pr-6/read/ch002/2.html").is_file()
+    assert 'id="p2"' in (site / "preview/pr-6/read/ch002/index.html").read_text()
 
 
 def test_empty_site(tmp_path: pathlib.Path) -> None:
