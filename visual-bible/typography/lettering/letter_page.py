@@ -106,6 +106,9 @@ SMALL_CAPS: Final = 0.78
 USUAL_TRACKING: Final[Mapping[str, float]] = {"uriel": 0.03, "sfx": 0.075}
 WORD_SPACE: Final = 0.125  # added to each of Uriel's word spaces, as a share of the type size
 BEFORE_T_AND_Y: Final = 0.07  # these letters leave less visible space before them
+STRANDED: Final = 0.12  # how strongly to avoid starting a sentence at the end of a line
+UNEVEN: Final = 0.8  # a line of narration this much shorter than the widest one is worth a note, unless it is the last
+LEAST_GAIN: Final = 0.1  # how much closer to the widest line the shortest one must get, for other breaks to be worth a note
 LEAST_ROOM: Final = 10  # between the words and the edge of a "bubble"
 LEAST_PADDING: Final = (35, 26)  # beside and above the words in a balloon
 
@@ -626,6 +629,56 @@ def stranded(lines: Sequence[str]) -> tuple[str, ...]:
     return tuple(line for line in lines[:-1] if re.search(r"[.!?…][”’\"']?(?: [^\s.!?…]+){1,3}$", line))
 
 
+def even_breaks(words: Sequence[str], count: int, item: Item) -> tuple[int, ...]:
+    """The number of words on each of "count" lines that makes them as even as possible, in the type of the item."""
+
+    def width(start: int, end: int) -> float:
+        return line_width(" ".join(words[start:end]).replace("- ", "-").replace(GLUE + " ", "").removesuffix(GLUE), item)
+
+    total = len(words)
+    goal = width(0, total) / count
+
+    def cost_of(start: int, end: int) -> float:
+        strands = end < total and stranded((" ".join(words[start:end]), ""))
+        return (width(start, end) - goal) ** 2 + (STRANDED * goal**2 if strands else 0)
+
+    best: dict[int, tuple[float, tuple[int, ...]]] = {0: (0.0, ())}
+    for _ in range(count):
+        best = {
+            end: min((cost + cost_of(start, end), (*parts, end - start)) for start, (cost, parts) in best.items() if start < end)
+            for end in range(1, total + 1)
+            if any(start < end for start in best)
+        }
+    return best[total][1]
+
+
+def shortest_share(lines: Sequence[str], item: Item) -> float:
+    """The shortest line's share of the widest one. The last line doesn't count, because it may end early."""
+    widths = tuple(line_width(line, item) for line in lines)
+    return min(widths[:-1], default=0) / max(widths) if len(widths) > 1 else 1
+
+
+def pauses(lines: Sequence[str]) -> int:
+    """How many lines before the last end at a pause, such as a sentence or a line of verse. Those breaks are usually meant."""
+    return sum(bool(re.search(r"[.!?…,;:–—][”’\"']*$", line)) for line in lines[:-1])
+
+
+def better_breaks(item: Item) -> tuple[int, ...] | None:
+    """Breaks that make uneven narration clearly more even on as many lines, in a box that is no wider."""
+    if item.voice not in BOXES or shortest_share(item.lines, item) >= UNEVEN:
+        return None
+    words = tuple(" ".join(item.lines).split())
+    if any(mark in word for word in words for mark in "*_") or len(words) < len(item.lines):
+        return None  # emphasis can run over several words, and a break inside it would lose its partner
+    breaks = even_breaks(words, len(item.lines), item)
+    lines = tuple(" ".join(words[end - n : end]) for end, n in zip(itertools.accumulate(breaks), breaks, strict=True))
+    narrower = max(line_width(line, item) for line in lines) <= text_size(item)[0]
+    gains = shortest_share(lines, item) >= shortest_share(item.lines, item) + LEAST_GAIN
+    keeps_sense = pauses(lines) >= pauses(item.lines) and len(stranded(lines)) <= len(stranded(item.lines))
+    opens_quote = any(re.search(r"(?:^| )[“‘][^ ”’]+$", line) for line in lines[:-1])
+    return breaks if narrower and gains and keeps_sense and not opens_quote else None
+
+
 def overlap(a: Box, b: Box, gap: float = 0) -> bool:
     return a[0] < b[2] + gap and b[0] < a[2] + gap and a[1] < b[3] + gap and b[1] < a[3] + gap
 
@@ -636,6 +689,8 @@ def advisories(layout: Layout, height: float) -> tuple[str, ...]:
     notes.extend(f"{a.name} and {b.name} are too close" for a, b in itertools.combinations(layout.items, 2) if not (a.join and a.join == b.join) and overlap(outer_box(a), outer_box(b), GAP))
     for item in layout.items:
         box = outer_box(item)
+        if breaks := better_breaks(item):
+            notes.append(f"{item.name}: its lines are uneven; \"breaks\": {list(breaks)} would be more even")
         if layout.script and item.stands_for is not None:
             notes.append(f"{item.name}: its words were changed from the script's {item.stands_for!r}" if item.stands_for else f"{item.name}: it isn't in the script")
         if item.tail and not item.frame:
