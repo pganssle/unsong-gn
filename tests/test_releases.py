@@ -515,14 +515,22 @@ def broken_links(site: pathlib.Path, folder: pathlib.Path) -> list[str]:
 def test_deploy_builds_a_preview_of_each_pull_request(
     repo: pathlib.Path, base: str, tmp_path: pathlib.Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
-    def pull(number: int, change: Callable[[], object], fork: bool = False) -> Mapping[str, object]:
-        git(repo, "checkout", "-q", "-b", f"pr-{number}", base)
+    def pull(
+        number: int, change: Callable[[], object], fork: bool = False, target: str = base
+    ) -> Mapping[str, object]:
+        git(repo, "checkout", "-q", "-b", f"pr-{number}", target)
         change()
         commit(repo)
         git(repo, "push", "-q", "origin", f"pr-{number}")
         head = git(repo, "rev-parse", "HEAD").strip()
         git(repo, "checkout", "-q", "main")
-        return {"number": number, "title": f"<PR {number}>", "headRefOid": head, "isCrossRepository": fork}
+        return {
+            "number": number,
+            "title": f"<PR {number}>",
+            "headRefOid": head,
+            "baseRefOid": git(repo, "rev-parse", target).strip(),
+            "isCrossRepository": fork,
+        }
 
     def new_draft() -> None:
         draw(repo, "ch002", "blue")
@@ -535,6 +543,7 @@ def test_deploy_builds_a_preview_of_each_pull_request(
         pull(3, lambda: (repo / "scripts/build_site.py").write_text("raise SystemExit('<broken> script')")),
         pull(4, lambda: draw(repo, "ch001", "gray"), fork=True),
         pull(5, lambda: (repo / "notes.txt").touch()),
+        pull(6, lambda: draw(repo, "ch001", "gray"), target="pr-1"),
     ]
     # Main has moved on since: it conflicts with #2, and has a release that isn't uploaded yet.
     (repo / "comic-plan.json").write_text((repo / "comic-plan.json").read_text().replace("Book I", "Book One"))
@@ -574,18 +583,21 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     checks = {path.stem: json.loads(path.read_text()) for path in comments.glob("*.json")}
     heads = {str(pull["headRefOid"]): pull["number"] for pull in pulls if not pull["isCrossRepository"]}
     assert {heads[head]: check["state"] for head, check in checks.items()} == {
-        1: "success", 2: "failure", 3: "failure", 5: "success"
+        1: "success", 2: "failure", 3: "failure", 5: "success", 6: "success"
     }
     for head, check in checks.items():
         assert check["target_url"] == f"{release_manifest.SITE_URL}preview/pr-{heads[head]}/"
 
     messages = {path.stem: path.read_text() for path in comments.glob("*.md")}
-    assert messages.keys() == {"1", "2", "3", "5"}
+    assert messages.keys() == {"1", "2", "3", "5", "6"}
     assert all(message.startswith(deploy_site.COMMENT_MARKER) for message in messages.values())
     assert "/preview/pr-1/changes.html)" in messages["1"]
     assert "conflicts" in messages["2"]
     assert "&lt;broken&gt; script" in (site / "preview/pr-3/index.html").read_text()
     assert "No finished pages changed" in messages["5"]
+    # A stacked pull request shows the pages of the one below it, but lists only its own changes.
+    assert "[1 page changed]" in messages["6"]
+    assert (site / "preview/pr-6/read/ch002/2.html").is_file()
 
 
 def test_empty_site(tmp_path: pathlib.Path) -> None:

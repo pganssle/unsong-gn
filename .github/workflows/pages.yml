@@ -39,7 +39,7 @@ jobs:
       - run: |
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install --quiet pillow
-          gh pr list --base main --limit 50 --json number,title,headRefOid,isCrossRepository > "$RUNNER_TEMP/pulls.json"
+          gh pr list --limit 50 --json number,title,headRefOid,baseRefOid,isCrossRepository > "$RUNNER_TEMP/pulls.json"
           "$RUNNER_TEMP/venv/bin/python" scripts/deploy_site.py --pull-requests "$RUNNER_TEMP/pulls.json" \
             --output-dir _site --comments-dir "$RUNNER_TEMP/comments"
         env:

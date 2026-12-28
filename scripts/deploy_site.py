@@ -36,6 +36,8 @@ class PullRequest:
     number: int
     title: str
     head: str
+    base: str
+    """The tip of the branch it targets. For a stacked pull request, that isn't main."""
 
     @property
     def folder(self) -> str:
@@ -49,7 +51,7 @@ class PullRequest:
 def load_pull_requests(path: pathlib.Path) -> tuple[PullRequest, ...]:
     """Read the output of ``gh pr list``, leaving out forks, whose code mustn't run here."""
     return tuple(
-        PullRequest(raw["number"], raw["title"], raw["headRefOid"])
+        PullRequest(raw["number"], raw["title"], raw["headRefOid"], raw["baseRefOid"])
         for raw in json.loads(path.read_text(encoding="utf-8"))
         if not raw["isCrossRepository"]
     )
@@ -63,23 +65,30 @@ def published_manifest(root: pathlib.Path) -> release_manifest.Manifest:
     return release_manifest.Manifest(tuple(release for release in manifest.releases if release.tag in tags))
 
 
+def merge(worktree: pathlib.Path, commit: str) -> str:
+    """Merge a commit and return the result."""
+    identity = ("-c", "user.name=preview", "-c", "user.email=preview@localhost", "-c", "commit.gpgsign=false")
+    # Looking for renames would download the artwork to compare it.
+    command = ("merge", "--quiet", "--no-edit", "-X", "no-renames", commit)
+    result = subprocess.run(("git", *identity, *command), cwd=worktree, capture_output=True, text=True, check=False)
+    if result.returncode:
+        print(result.stdout, result.stderr, file=sys.stderr)
+        raise publish_release.ReleaseError("It couldn't be merged into main. It probably has conflicts.")
+    return publish_release.run(worktree, "git", "rev-parse", "HEAD").decode().strip()
+
+
 def build_preview(
     root: pathlib.Path, pull: PullRequest, published: pathlib.Path, output_dir: pathlib.Path
 ) -> str:
     """Build one draft with the pull request's own scripts and return a summary of its changes."""
-    base = publish_release.run(root, "git", "rev-parse", "HEAD").decode().strip()
     with tempfile.TemporaryDirectory() as temporary:
         merged = pathlib.Path(temporary) / "merged"
-        publish_release.run(root, "git", "fetch", "--quiet", "origin", pull.head)
-        publish_release.run(root, "git", "worktree", "add", "--quiet", "--detach", str(merged), base)
+        publish_release.run(root, "git", "fetch", "--quiet", "origin", pull.base, pull.head)
+        publish_release.run(root, "git", "worktree", "add", "--quiet", "--detach", str(merged), "HEAD")
         try:
-            # Looking for renames would download the artwork to compare it.
-            identity = ("-c", "user.name=preview", "-c", "user.email=preview@localhost", "-c", "commit.gpgsign=false")
-            merge = ("merge", "--quiet", "--no-edit", "-X", "no-renames", pull.head)
-            result = subprocess.run(("git", *identity, *merge), cwd=merged, capture_output=True, text=True, check=False)
-            if result.returncode:
-                print(result.stdout, result.stderr, file=sys.stderr)
-                raise publish_release.ReleaseError("It couldn't be merged into main. It probably has conflicts.")
+            # A stacked pull request includes the ones below it, but only its own changes are listed.
+            base = merge(merged, pull.base)
+            merge(merged, pull.head)
             result = subprocess.run(
                 (
                     sys.executable,
