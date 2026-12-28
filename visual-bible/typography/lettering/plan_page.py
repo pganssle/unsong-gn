@@ -40,32 +40,13 @@ INSET: Final = 26  # from the edge of the panel to the box
 QUIET: Final = 22  # empty space to ask for around each box
 VOICE: Final[Mapping[str, str]] = {"angelic": "uriel", "speech": "speech", "off_panel": "speech", "voiceover": "voiceover", "telepathy": "telepathy", "verse": "speech"}
 CROWDED: Final = 0.40
-STRANDED: Final = 0.12  # how strongly to avoid starting a sentence at the end of a line
 
 
 def even_breaks(script: tuple[str, int], voice: str, place: tuple[int, str, int], count: int, *, split: bool = False) -> tuple[int, ...]:
     """Split a line of the script into a number of lines that are as even as possible."""
     total = word_count(script, place, split=split)
-    probe = letter_page.Item(voice, (0, 0), ("",))
     single = letter_page.from_script(script, voice, place, (1,) * total, split=split)
-
-    def width(start: int, end: int) -> float:
-        return letter_page.line_width(" ".join(single[start:end]).replace("- ", "-"), probe)
-
-    goal = width(0, total) / count
-
-    def cost_of(start: int, end: int) -> float:
-        strands = end < total and letter_page.stranded((" ".join(single[start:end]), ""))
-        return (width(start, end) - goal) ** 2 + (STRANDED * goal**2 if strands else 0)
-
-    best: dict[int, tuple[float, tuple[int, ...]]] = {0: (0.0, ())}
-    for _ in range(count):
-        best = {
-            end: min((cost + cost_of(start, end), (*parts, end - start)) for start, (cost, parts) in best.items() if start < end)
-            for end in range(1, total + 1)
-            if any(start < end for start in best)
-        }
-    return best[total][1]
+    return letter_page.even_breaks(single, count, letter_page.Item(voice, (0, 0), ("",)))
 
 
 def word_count(script: tuple[str, int], place: tuple[int, str, int], *, split: bool = False) -> int:
