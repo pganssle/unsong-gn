@@ -1,0 +1,129 @@
+/* Design C, Bureau. A manila folder on a green blotter, with forms and their colored copies. */
+@font-face { font-family: "Public Sans"; src: url(fonts/public-sans-400.woff2); font-display: swap; }
+@font-face { font-family: "Public Sans"; font-weight: 700; src: url(fonts/public-sans-700.woff2); font-display: swap; }
+@font-face { font-family: "Public Sans"; font-weight: 900; src: url(fonts/public-sans-900.woff2); font-display: swap; }
+@font-face { font-family: "Courier Prime"; src: url(fonts/courier-prime.woff2); font-display: swap; }
+:root { color-scheme: light; --blotter: #23382f; --folder: #e3c98f; --crease: #c9a961; --form: #e6efe2; --ink: #17221d;
+  --rule: #6f8a7b; --stamp: #b0202c; --white: #fff; --yellow: #f8e58c; --pink: #f6c9cd; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--blotter); color: var(--ink); font: 1rem/1.45 "Public Sans", system-ui, sans-serif; }
+h1, h2, p, ul, ol, dl, dd { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2 { font-weight: 900; line-height: 1.1; }
+h2 { font-size: 1.25rem; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--stamp); outline-offset: 2px; }
+img { display: block; width: 100%; height: auto; }
+.unseen { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+.preview { background: var(--form); padding: .4rem 1.5rem; }
+
+.tabs { display: flex; gap: .25rem; padding: .75rem 1.5rem 0; max-width: 84rem; margin: 0 auto; }
+.tabs a { padding: .55rem 1.5rem .45rem; background: var(--crease); border-radius: .6rem .6rem 0 0; font-weight: 700; text-decoration: none; }
+.tabs a:hover { text-decoration: underline; }
+.tabs [aria-current] { background: var(--folder); }
+.tabs a:first-child { font-weight: 900; }
+.tabs .skip { display: none; }
+.folder { display: grid; grid-template-columns: minmax(0, 1000px) 18.5rem; justify-content: center; gap: 1.5rem; align-items: start;
+  max-width: 84rem; margin: 0 auto; padding: 1.25rem 1.5rem 3rem; background: var(--folder); min-height: 100vh; }
+
+.form { background: var(--form); padding: 1.25rem; }
+.form section + section { margin-top: 1.75rem; }
+.form dl { margin: .6rem 0; border: 1px solid var(--rule); }
+.field { padding: .3rem .6rem .35rem; }
+.field + .field { border-top: 1px solid var(--rule); }
+dt { font-size: .8125rem; }
+dd { font-family: "Courier Prime", monospace; font-size: 1.0625rem; line-height: 1.25; }
+.form section > p { margin-top: .4rem; }
+/* Each format is a different copy of the form, as with carbon paper. */
+.downloads a { display: grid; grid-template-columns: 3.6rem 1fr; padding: .55rem .75rem .5rem; background: var(--white);
+  border: 1px solid var(--rule); text-decoration: none; line-height: 1.25; }
+.downloads li + li a { border-top: 0; }
+.downloads li:nth-child(2) a { background: var(--yellow); }
+.downloads li:nth-child(3) a { background: var(--pink); }
+.downloads b { font-weight: 900; grid-row: span 2; }
+.downloads a:hover b, .downloads a:hover span { text-decoration: underline; }
+.downloads small { font-size: .875rem; }
+.no-files { font-family: "Courier Prime", monospace; }
+.credit { margin-top: 1.5rem; font-size: .9375rem; }
+
+.button { display: inline-block; padding: .75rem 1.5rem; background: var(--ink); color: #fff; font-weight: 700; font-size: 1.125rem;
+  text-decoration: none; }
+.button:hover { background: var(--stamp); }
+.home { background: #fbfaf4; padding: 2.5rem; }
+.lead { display: grid; grid-template-columns: 1fr 1.15fr; gap: 2.5rem; align-items: center; }
+.lead h1 { font-size: clamp(3rem, 7vw, 5.5rem); letter-spacing: -.03em; }
+.subject { font: 1.375rem/1.25 "Courier Prime", monospace; margin: .75rem 0 1.5rem; }
+.stamp { display: inline-block; transform: rotate(-5deg); margin: 0 0 1.25rem; padding: .1em .5em; border: 3px solid var(--stamp);
+  border-radius: .2em; color: var(--stamp); font-weight: 900; font-size: 1.375rem; }
+.photo { display: block; }
+.lead .photo { aspect-ratio: 1; overflow: hidden; transform: rotate(1.5deg); border: .75rem solid #fff; box-shadow: 0 2px 10px #17221d55; }
+.intake, .log { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); }
+.intake p { max-width: 42rem; margin-top: .6rem; }
+.intake p + p { margin-top: 1.25rem; }
+.intake [data-continue] { margin-left: 1rem; }
+.log li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding: .5rem 0; }
+.log li span { font-family: "Courier Prime", monospace; }
+
+.turns { display: grid; grid-template-columns: auto 1fr auto; gap: .75rem; align-items: start; padding: 0 0 .75rem; }
+.art + .turns, .title + .turns { padding: .75rem 0 0; }
+.turn { padding: .6rem 1.1rem; background: var(--ink); color: #fff; font-weight: 700; text-decoration: none; }
+.turn:hover { background: var(--stamp); }
+.turns > span { align-self: center; text-align: center; }
+.turns ol { display: flex; flex-wrap: wrap; justify-content: center; font-variant-numeric: tabular-nums; }
+.turns li a { display: block; min-width: 2.1rem; padding: .6rem .3rem; text-align: center; text-decoration: none; }
+.turns li a:hover { text-decoration: underline; }
+.turns [aria-current] { background: var(--form); font-weight: 900; }
+.where { display: none; padding: .6rem 0; text-align: center; }
+time { white-space: nowrap; }
+.end { margin-top: 1.5rem; padding: 1.5rem; background: var(--form); }
+.end p { margin-top: .5rem; }
+/* The same design as the title pages build_release.py draws, in the same proportions. */
+.title { display: block; container-type: inline-size; aspect-ratio: 2 / 3; background: #f6eede; color: #5c4424;
+  text-align: center; text-decoration: none; font-family: "Liberation Serif", "Times New Roman", Times, serif; }
+.title > span { display: block; height: 100%; padding: 60cqw 8.75cqw 0; background:
+  linear-gradient(#f6eede, #f6eede) center / calc(100% - 12.9cqw) calc(100% - 12.9cqw) no-repeat,
+  linear-gradient(#a8823a, #a8823a) center / calc(100% - 12.5cqw) calc(100% - 12.5cqw) no-repeat,
+  linear-gradient(#f6eede, #f6eede) center / calc(100% - 10.7cqw) calc(100% - 10.7cqw) no-repeat,
+  linear-gradient(#a8823a, #a8823a) center / calc(100% - 10cqw) calc(100% - 10cqw) no-repeat; }
+.title b { display: block; margin-bottom: 3.5cqw; color: #261c12; font-size: 5.75cqw; line-height: 1.15; }
+.title i { display: block; font-style: normal; font-size: max(3.25cqw, 1rem); line-height: 1.46; text-wrap: balance; }
+
+.archive { grid-column: 1 / -1; background: #fbfaf4; padding: 2rem 2.5rem; }
+.archive h1 { font-size: 3rem; }
+.volume { margin: 1.75rem 0 2.5rem; }
+.volume header { display: flex; gap: 1.5rem; align-items: end; margin-bottom: 1rem; }
+.volume .photo { flex: none; width: 7rem; }
+.volume h2 { font-size: 1.75rem; }
+.files a { white-space: nowrap; margin-right: .75rem; }
+.files small { font-size: .875rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .55rem .75rem; border: 1px solid var(--rule); text-align: left; vertical-align: baseline; font-weight: 400; }
+thead th { background: var(--form); font-weight: 700; }
+tbody th { font-weight: 700; }
+td:first-child { font-family: "Courier Prime", monospace; text-align: right; }
+.jumps { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: .5rem; }
+
+@media (max-width: 64rem) {
+  .tabs { padding: .5rem .5rem 0; }
+  .tabs a { padding-inline: .9rem; }
+  .reader .skip { display: block; margin-left: auto; }
+  .folder { display: block; padding: .75rem 0 2rem; }
+  .reader main { max-width: 1000px; margin: 0 auto; }
+  .turns { padding-inline: .5rem !important; }
+  .form { margin-top: 1.5rem; }
+}
+@media (max-width: 48rem) {
+  .turns ol { display: none; }
+  .turns .where { display: block; }
+  .tabs a { padding-inline: .7rem; font-size: .9375rem; white-space: nowrap; }
+  .home, .archive { padding: 1.5rem 1.25rem; }
+  .lead { grid-template-columns: 1fr; gap: 1.5rem; }
+  .intake [data-continue] { display: block; margin: 1rem 0 0; }
+  .intake [hidden] { display: none; }
+  thead { display: none; }
+  table, tbody, tr, tbody th, td { display: block; border: 0; padding: 0; }
+  tr { display: grid; grid-template-columns: 2rem 1fr; gap: 0 .75rem; padding: .75rem 0; border-top: 1px solid var(--rule); }
+  tr > :not(:first-child) { grid-column: 2; }
+  td:first-child { grid-row: 1; }
+}
