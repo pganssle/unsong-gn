@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the GitHub Pages site from ``releases.json``.
 
-Writes ``index.html``, the RSS feeds ``chapters.xml``, ``books.xml`` and ``pages.xml``, and a
-web reader in ``read/``. Everything shows only the current version of each
+Writes the pages that ``design.py`` renders, their images, and the RSS feeds
+``chapters.xml``, ``books.xml`` and ``pages.xml``. Everything shows only the current version of each
 chapter or volume. The files to download stay on GitHub Releases.
 
 With ``--preview`` it builds a draft instead: the site as it would be if the
@@ -24,83 +24,26 @@ import tempfile
 from typing import Final
 import xml.etree.ElementTree as ET
 
-from PIL import Image
-
+import design
 import publish_release
 import release_manifest
+import site_model
 import web_reader
 
 REPO_ROOT: Final = pathlib.Path(__file__).resolve().parents[1]
 ATOM: Final = "http://www.w3.org/2005/Atom"
-INDEX_COVER_SIZE: Final = (480, 720)
-FORMAT_ORDER: Final = ("epub", "cbz", "pdf")
+ASSETS_DIR: Final = REPO_ROOT / "site/assets"
 MIME_TYPES: Final = {"epub": "application/epub+zip", "cbz": "application/vnd.comicbook+zip", "pdf": "application/pdf"}
-STYLE: Final = """
-:root {
-  color-scheme: light dark;
-  --night: #0c1a2c; --gold: #e3bf72; --pale: #dfe6ee;
-  --page: light-dark(#fff, #08111d); --ink: light-dark(#14202f, #e8ecf1); --soft: light-dark(#54616f, #9dabba);
-}
-* { box-sizing: border-box; min-width: 0; }
-body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.4 system-ui, sans-serif; }
-h1, h2, h3, p, ul { margin: 0; padding: 0; }
-ul { list-style: none; }
-a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-a:hover { text-decoration-thickness: 2px; }
-a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
-.wrap { max-width: 48rem; margin: 0 auto; padding: 0 1.25rem; }
-header { background: var(--night); color: var(--pale); }
-header .wrap { display: flex; gap: 2rem; align-items: center; padding-block: 1.5rem; }
-header > .wrap > div { flex: 1; }
-.cover { flex: none; width: 11.5rem; height: auto; display: block; }
-h1 { font: 600 2.5rem/1.05 "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", serif; color: var(--gold); }
-h1 + p { margin-top: .4rem; text-wrap: balance; }
-header li { margin-top: 1.1rem; }
-h2 { font-size: 1.15rem; margin-bottom: .6rem; }
-h3 { font-size: 1rem; line-height: 1.3; }
-h3 span { font-weight: 400; }
-.meta { color: var(--soft); font-size: .875rem; }
-header .meta { color: inherit; }
-.files { display: flex; flex-wrap: wrap; gap: 0 .75rem; font-size: .875rem; font-variant-numeric: tabular-nums; }
-.files span { white-space: nowrap; padding: .25rem 0; }
-.files a { font-weight: 600; }
-header .files a { color: var(--gold); }
-.read { display: inline-block; margin-top: 1rem; padding: .5rem 1rem; background: var(--gold); color: var(--night);
-  font-weight: 600; text-decoration: none; }
-.read:hover { background: var(--pale); }
-main.wrap { padding-block: 1.25rem .5rem; }
-main li { margin-bottom: .6rem; }
-.line { display: flex; flex-wrap: wrap; gap: 0 1rem; align-items: baseline; }
-footer.wrap { padding-block: .5rem 2rem; }
-.preview { background: var(--gold); color: var(--night); padding-block: .6rem; }
+CHANGES_STYLE: Final = """
+:root { color-scheme: light dark; }
+body { margin: 0; font: 16px/1.4 system-ui, sans-serif; }
+main, .preview { max-width: 60rem; margin: 0 auto; padding: .75rem 1.25rem; }
+h3, p { margin: 0 0 .5rem; font-size: 1rem; }
 .pair { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 2rem; }
 .pair h3 { grid-column: 1 / -1; }
 .pair figure { margin: 0; }
 .pair img { display: block; width: 100%; height: auto; }
-@media (max-width: 30rem) {
-  header .wrap { gap: 1rem; align-items: flex-start; }
-  .cover { width: 7rem; }
-  h1 { font-size: 1.9rem; }
-}
 """
-
-
-@dataclasses.dataclass(frozen=True)
-class Entry:
-    """The current version of an artifact and the release it came from."""
-
-    release: release_manifest.Release
-    artifact: release_manifest.Artifact
-
-    @property
-    def files(self) -> tuple[release_manifest.ReleaseFile, ...]:
-        return tuple(sorted(self.artifact.files, key=lambda file: FORMAT_ORDER.index(file.format)))
-
-    @property
-    def contents(self) -> str:
-        if not self.artifact.contents:
-            return ""
-        return release_manifest.describe_issues([chapter_id for chapter_id, _ in self.artifact.contents])
 
 
 @dataclasses.dataclass(frozen=True)
@@ -137,20 +80,16 @@ PAGES_FEED: Final = Feed(
 
 def current_entries(
     manifest: release_manifest.Manifest, kinds: Collection[release_manifest.Kind]
-) -> tuple[Entry, ...]:
+) -> tuple[site_model.Entry, ...]:
     return tuple(
-        Entry(release, artifact) for release, artifact in manifest.latest().values() if artifact.kind in kinds
+        site_model.Entry(release, artifact) for release, artifact in manifest.latest().values() if artifact.kind in kinds
     )
 
 
-def readable_size(size: int) -> str:
-    return f"{max(size / 1_000_000, 0.1):.1f} MB"
-
-
-def file_links(entry: Entry) -> str:
+def file_links(entry: site_model.Entry) -> str:
     return " ".join(
         f'<span><a href="{html.escape(entry.release.file_url(file))}">{file.format.upper()}</a> '
-        f"({readable_size(file.size)})</span>"
+        f"({site_model.readable_size(file.size)})</span>"
         for file in entry.files
     )
 
@@ -271,44 +210,6 @@ def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
             type=MIME_TYPES[preferred.format],
         )
     return finish_feed(rss)
-
-
-def render_details(entry: Entry) -> str:
-    draft = " draft" if entry.artifact.draft else ""
-    contents = f"{html.escape(entry.contents)} · " if entry.contents else ""
-    released = "not released yet"
-    if entry.release.tag:
-        released = f'<a href="{html.escape(entry.release.url)}">{entry.release.date:%Y-%m-%d}</a>'
-    return f'<p class="meta">{contents}v{entry.artifact.version}{draft} · {released}</p>'
-
-
-def render_cover(entry: Entry, covers: Collection[str]) -> str:
-    """Render a volume's cover. The version in the URL stops browsers showing an old one."""
-    artifact = entry.artifact
-    if f"{artifact.id}.jpg" not in covers:
-        return ""
-    return (
-        f'<img class="cover" src="covers/small/{artifact.id}.jpg?v={artifact.version}" '
-        f'width="{INDEX_COVER_SIZE[0]}" height="{INDEX_COVER_SIZE[1]}" alt="Cover of {html.escape(artifact.title)}">'
-    )
-
-
-def render_volume(entry: Entry) -> str:
-    return (
-        f'<li id="{entry.artifact.id}"><h3>{html.escape(entry.artifact.title)}</h3>'
-        f'{render_details(entry)}<p class="files">{file_links(entry)}</p></li>'
-    )
-
-
-def render_issue(entry: Entry) -> str:
-    number, _, title = entry.artifact.title.partition(": ")
-    heading = f"{html.escape(number)} <span>{html.escape(title)}</span>"
-    if entry.artifact.pages:
-        heading = f'<a href="{reader_path(entry.artifact)}">{heading}</a>'
-    return (
-        f'<li id="{entry.artifact.id}"><h3>{heading}</h3>'
-        f'<div class="line">{render_details(entry)}<p class="files">{file_links(entry)}</p></div></li>'
-    )
 
 
 @dataclasses.dataclass(frozen=True)
@@ -433,12 +334,12 @@ def render_changes(changes: Changes, preview: web_reader.Preview) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Changes in #{preview.number} – Unsong</title>
-<style>{STYLE}</style>
+<style>{CHANGES_STYLE}</style>
 </head>
 <body>
-<div class="preview"><p class="wrap"><a href="{preview.url}">#{preview.number}</a>: {html.escape(preview.title)}
+<div class="preview"><p><a href="{preview.url}">#{preview.number}</a>: {html.escape(preview.title)}
 · {changes.summary} · <a href="index.html">Preview the site</a></p></div>
-<main class="wrap">
+<main>
 {removed}
 {rows}
 </main>
@@ -447,73 +348,12 @@ def render_changes(changes: Changes, preview: web_reader.Preview) -> str:
 """
 
 
-def render_index(
-    manifest: release_manifest.Manifest,
-    covers: Collection[str] = (),
-    preview: web_reader.Preview | None = None,
-    changes: Changes | None = None,
-) -> str:
-    def entries(kind: release_manifest.Kind) -> tuple[Entry, ...]:
-        return tuple(
-            sorted(current_entries(manifest, {kind}), key=lambda entry: web_reader.issue_order(entry.artifact))
-        )
-
-    volumes = (*entries(release_manifest.Kind.OMNIBUS), *entries(release_manifest.Kind.BOOK))
-    volume_list = "\n".join(render_volume(entry) for entry in volumes)
-    issues = "\n".join(render_issue(entry) for entry in entries(release_manifest.Kind.CHAPTER))
-    comic_pages = web_reader.released_pages(manifest, covers)
-    read = f'<a class="read" href="{comic_pages[0].path}">Read online</a>' if comic_pages else ""
-    cover = render_cover(volumes[0], covers) if volumes else ""
-    if cover and comic_pages:
-        cover = f'<a href="{comic_pages[0].path}">{cover}</a>'
-    feed_tags = "\n".join(
-        f'<link rel="alternate" type="application/rss+xml" title="{feed.title}" href="{feed.filename}">'
-        for feed in (*FEEDS, PAGES_FEED)
-    )
-    feeds = ' ·\nRSS: <a href="pages.xml">pages</a>, <a href="chapters.xml">issues</a>, <a href="books.xml">books</a>'
-    banner = ""
-    if preview and changes:
-        feed_tags = '<meta name="robots" content="noindex">'
-        feeds = ""
-        summary = changes.summary
-        if changes.pages or changes.removed:
-            summary = f'<a href="changes.html">{summary}</a>'
-        banner = (
-            f'<div class="preview"><p class="wrap">Preview of <a href="{preview.url}">#{preview.number}</a>: '
-            f"{html.escape(preview.title)} · {summary}</p></div>"
-        )
-    return f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unsong graphic novel</title>
-{feed_tags}
-<style>{STYLE}</style>
-</head>
-<body>
-{banner}
-<header><div class="wrap">
-{cover}
-<div>
-<h1>Unsong</h1>
-<p>An unofficial, non-commercial graphic novel of <a href="https://unsongbook.com/">Scott Alexander's book</a></p>
-{read}
-<ul>
-{volume_list}
-</ul>
-</div>
-</div></header>
-<main class="wrap">
-{f"<h2>Issues</h2>\n<ul>\n{issues}\n</ul>" if issues else "<p>Nothing has been released yet.</p>"}
-</main>
-<footer class="wrap meta">
-<a href="{release_manifest.REPOSITORY_URL}">GitHub</a> ·
-<a href="{release_manifest.REPOSITORY_URL}/releases">Older versions</a>{feeds}
-</footer>
-</body>
-</html>
-"""
+def write_pages(site: site_model.Site, output_dir: pathlib.Path) -> None:
+    shutil.copytree(ASSETS_DIR, output_dir / "assets", dirs_exist_ok=True)
+    for path, content in design.render(site).items():
+        target = output_dir / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(content, encoding="utf-8")
 
 
 def build_site(
@@ -524,11 +364,11 @@ def build_site(
 ) -> None:
     """Build the public site. Images left by earlier builds are kept for reuse."""
     cover_names = copy_covers(covers_dir, output_dir)
-    (output_dir / "index.html").write_text(render_index(manifest, cover_names), encoding="utf-8")
+    pages, sizes = web_reader.make_images(manifest, repository, output_dir, cover_names)
+    write_pages(site_model.Site(manifest, pages, sizes), output_dir)
     for feed in FEEDS:
         (output_dir / feed.filename).write_bytes(render_feed(feed, manifest))
     (output_dir / PAGES_FEED.filename).write_bytes(render_pages_feed(manifest))
-    web_reader.build_reader(manifest, repository, output_dir, cover_names)
 
 
 def build_preview(
@@ -547,9 +387,8 @@ def build_preview(
         manifest = preview_manifest(repository, published, covers_dir, now)
         cover_names = copy_covers(covers_dir, output_dir)
     changes = find_changes(repository, base, manifest)
-    index = render_index(manifest, cover_names, preview, changes)
-    (output_dir / "index.html").write_text(index, encoding="utf-8")
-    web_reader.build_reader(manifest, repository, output_dir, cover_names, preview)
+    pages, sizes = web_reader.make_images(manifest, repository, output_dir, cover_names, preview)
+    write_pages(site_model.Site(manifest, pages, sizes, preview, changes.summary), output_dir)
     if changes.pages or changes.removed:
         blobs = {blob for change in changes.pages for blob in (change.before, change.page.blob) if blob}
         web_reader.write_images(repository, blobs, output_dir / preview.image_base)
@@ -558,15 +397,12 @@ def build_preview(
 
 
 def copy_covers(covers_dir: pathlib.Path | None, output_dir: pathlib.Path) -> frozenset[str]:
-    """Copy the covers into the site in two sizes and return their filenames."""
+    """Copy the covers into the site and return their filenames."""
     output_dir.mkdir(parents=True, exist_ok=True)
     covers = tuple(sorted(covers_dir.glob("*.jpg"))) if covers_dir is not None else ()
     for path in covers:
-        (output_dir / "covers/small").mkdir(parents=True, exist_ok=True)
+        (output_dir / "covers").mkdir(exist_ok=True)
         shutil.copyfile(path, output_dir / "covers" / path.name)
-        with Image.open(path) as image:
-            small = image.resize(INDEX_COVER_SIZE, Image.Resampling.LANCZOS)
-        small.save(output_dir / "covers/small" / path.name, "JPEG", quality=82, optimize=True)
     return frozenset(path.name for path in covers)
 
 
