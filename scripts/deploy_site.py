@@ -6,7 +6,7 @@ the drafts are rebuilt each time and go in ``preview/pr-N/``. Each one shows the
 result of merging the pull request into the current commit. A pull request that
 can't be built gets a page saying so, and doesn't stop the rest.
 
-The Pages workflow runs this. It also writes a comment for each pull request.
+The Pages workflow runs this. It also writes a comment and a check for each pull request.
 """
 
 from __future__ import annotations
@@ -105,6 +105,17 @@ def build_preview(
             publish_release.run(root, "git", "worktree", "remove", "--force", str(merged))
 
 
+def write_check(pull: PullRequest, succeeded: bool, summary: str, comments_dir: pathlib.Path) -> None:
+    """Write the check shown on a pull request, which links to its draft. It's named after the commit it's for."""
+    check = {
+        "state": "success" if succeeded else "failure",
+        "context": "Site preview",
+        "description": summary[:140],  # GitHub refuses longer ones.
+        "target_url": pull.url,
+    }
+    (comments_dir / f"{pull.head}.json").write_text(json.dumps(check), encoding="utf-8")
+
+
 def write_failure(pull: PullRequest, reason: str, output_dir: pathlib.Path) -> None:
     folder = output_dir / pull.folder
     folder.mkdir(parents=True, exist_ok=True)
@@ -128,12 +139,14 @@ def deploy(
         for pull in pulls:
             try:
                 summary = build_preview(root, pull, published, output_dir)
+                write_check(pull, True, summary, comments_dir)
                 if (output_dir / pull.folder / "changes.html").exists():
                     summary = f"[{summary}]({pull.url}changes.html)"
                 message = f"**[Preview the site]({pull.url})** · {summary}"
             except publish_release.ReleaseError as error:
                 print(f"#{pull.number}: {error}", file=sys.stderr)
                 write_failure(pull, str(error), output_dir)
+                write_check(pull, False, str(error), comments_dir)
                 message = f"This can't be previewed: {error}"
             comment = f"{COMMENT_MARKER}\n{message}\n\nBuilt from {pull.head} merged into `main`.\n"
             (comments_dir / f"{pull.number}.md").write_text(comment, encoding="utf-8")

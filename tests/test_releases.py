@@ -571,7 +571,15 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     compared = (draft / "changes.html").read_text()
     assert [compared.count(f"<figcaption class=\"meta\">{name}<") for name in ("Before", "After", "New")] == [1, 1, 1]
 
-    messages = {path.stem: path.read_text() for path in comments.iterdir()}
+    checks = {path.stem: json.loads(path.read_text()) for path in comments.glob("*.json")}
+    heads = {str(pull["headRefOid"]): pull["number"] for pull in pulls if not pull["isCrossRepository"]}
+    assert {heads[head]: check["state"] for head, check in checks.items()} == {
+        1: "success", 2: "failure", 3: "failure", 5: "success"
+    }
+    for head, check in checks.items():
+        assert check["target_url"] == f"{release_manifest.SITE_URL}preview/pr-{heads[head]}/"
+
+    messages = {path.stem: path.read_text() for path in comments.glob("*.md")}
     assert messages.keys() == {"1", "2", "3", "5"}
     assert all(message.startswith(deploy_site.COMMENT_MARKER) for message in messages.values())
     assert "/preview/pr-1/changes.html)" in messages["1"]
