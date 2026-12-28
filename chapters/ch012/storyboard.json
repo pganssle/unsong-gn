@@ -793,7 +793,12 @@
           ],
           "visual_description": "Ana, chest up, notices with surprise that she's still carrying a box of donuts.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "Also, she realized for the first time that she was still carrying a bag of milk and donuts.",
+              "anchor": "top"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch018.txt:L16-L23",
           "critical_info_ids": [
@@ -1213,7 +1218,12 @@
           ],
           "visual_description": "Ana, chest up, seen in the bathroom mirror, frowns with concentration and speaks. A shimmer like heat haze starts at the top of her head.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "So she started in the obvious place. She spoke the first Name.",
+              "anchor": "top-left"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch018.txt:L34-L39",
           "critical_info_ids": [
@@ -1330,12 +1340,7 @@
               "anchor": "top-right"
             }
           ],
-          "captions": [
-            {
-              "text": "She put Sarah in her bag and spoke the Name. Bag and contents became invisible.",
-              "anchor": "top-left"
-            }
-          ],
+          "captions": [],
           "sfx": [],
           "source_span": "source/chapters/ch018.txt:L34-L39",
           "critical_info_ids": [
@@ -1557,7 +1562,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "She took $300 from the cash drawer. In her defense, the hotel was a giant evil corporation.",
+              "text": "She took $300 from the cash drawer, plus a backpack for the donuts. In her defense, the hotel was a giant evil corporation.",
               "anchor": "top"
             }
           ],
