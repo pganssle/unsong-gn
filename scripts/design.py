@@ -19,6 +19,19 @@ def render(site: site_model.Site) -> Mapping[str, str]:
         "index.html": render_home(site),
         "archive.html": render_archive(site),
         **{page.path: render_page(site, page) for page in site.pages},
+        **render_old_addresses(site),
+    }
+
+
+def render_old_addresses(site: site_model.Site) -> Mapping[str, str]:
+    """Issues used to open with a title page, which feeds and links may still point to. Send those to page 1."""
+    return {
+        f"read/{issue.artifact.id}/cover.html": (
+            f'<!DOCTYPE html>\n<html lang="en">\n<meta charset="utf-8">\n<title>{html.escape(issue.artifact.title)}</title>\n'
+            '<meta http-equiv="refresh" content="0; url=1.html">\n'
+            f'<a href="1.html">{html.escape(issue.artifact.title)}</a>\n</html>\n'
+        )
+        for issue in site.issues
     }
 
 
@@ -71,18 +84,18 @@ def render_home(site: site_model.Site) -> str:
     if not (site.pages and site.latest):
         main = f"<h1>Unsong</h1><p>{site_model.PREMISE}</p><p>Nothing has been released yet.</p>"
     else:
-        title, opening, *_ = (*site.pages_of(site.latest), site.pages[0])
+        opening = site.pages_of(site.latest)[0]
         recent = sorted(site.issues, key=lambda entry: entry.release.date, reverse=True)[:5]
         rows = "".join(
-            f'<li><a href="{web_reader.ComicPage(entry.artifact, 0).path}"><b>{html.escape(entry.number)}</b> '
+            f'<li><a href="{web_reader.issue_path(entry.artifact)}"><b>{html.escape(entry.number)}</b> '
             f"{html.escape(entry.subtitle)}</a> <span>{site_model.render_version(entry)}</span></li>"
             for entry in recent
         )
         main = (
             '<section class="lead"><div><p class="stamp">Latest</p>'
             f"<h1>{html.escape(site.latest.number)}</h1><p class=\"subject\">{html.escape(site.latest.subtitle)}</p>"
-            f'<a class="button" href="{title.path}">Read {html.escape(site.latest.number.lower())}</a></div>'
-            f'<a class="photo" href="{title.path}">{site.image(opening, "")}</a></section>'
+            f'<a class="button" href="{opening.path}">Read {html.escape(site.latest.number.lower())}</a></div>'
+            f'<a class="photo" href="{opening.path}">{site.image(opening, "")}</a></section>'
             '<section class="intake"><h2>New here?</h2>'
             f"<p>{site_model.PREMISE}</p>"
             f'<p><a class="button" href="{site.pages[0].path}">Start at the beginning</a> '
@@ -104,7 +117,7 @@ def render_archive(site: site_model.Site) -> str:
     for volume, issues in volumes:
         rows = "".join(
             f'<tr id="{entry.artifact.id}"><td>{html.escape(entry.number.removeprefix("Issue "))}</td>'
-            f'<th scope="row"><a href="{web_reader.ComicPage(entry.artifact, 0).path}">{html.escape(entry.subtitle)}</a></th>'
+            f'<th scope="row"><a href="{web_reader.issue_path(entry.artifact)}">{html.escape(entry.subtitle)}</a></th>'
             f"<td>{len(entry.artifact.pages)} pages</td><td>{site_model.render_version(entry)}</td>"
             f'<td class="files">{site_model.render_file_links(entry)}</td></tr>'
             for entry in issues
@@ -154,8 +167,8 @@ def render_turns(site: site_model.Site, page: web_reader.ComicPage, root: str, w
     boxes = f"<span>{page.label.capitalize()}</span>"
     if not page.is_cover:
         pages = site.pages_of(site.entry_of(page))
-        where_now = f"Page {page.number} of {len(pages) - 1}" if page.number else "Title page"
-        # Phones have no room for the numbers.
+        # Phones have no room for the numbers, and the form with the issue's title is below the page there.
+        where_now = f"{html.escape(page.source.title.partition(': ')[0])}<br>Page {page.number} of {len(pages)}"
         boxes = f'<div><ol>{site_model.page_numbers(pages, page, root)}</ol><p class="where">{where_now}</p></div>'
     return f'<nav class="turns" aria-label="Pages, {where}">{back}{boxes}{forward}</nav>'
 
@@ -164,11 +177,8 @@ def render_page(site: site_model.Site, page: web_reader.ComicPage) -> str:
     root = "../../"
     _, following = site_model.neighbors(site, page)
     after = f"{root}{following.path}" if following else f"{root}archive.html"
-    number, _, title = page.source.title.partition(": ")
-    if page.is_title:
-        art = f'<a class="title" href="{after}"><span><b>{html.escape(number)}</b> <i>{html.escape(title)}</i></span></a>'
-    else:
-        art = f'<a class="art" href="{after}">{site.image(page, root, attributes="fetchpriority=high")}</a>'
+    number = page.source.title.partition(": ")[0]
+    art = f'<a class="art" href="{after}">{site.image(page, root, attributes="fetchpriority=high")}</a>'
     end = ""
     if following is None:
         end = (

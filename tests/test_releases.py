@@ -357,11 +357,11 @@ def test_web_reader_opens_each_book_with_its_cover(
     build_site.build_site(manifest, tmp_path, repo / "site/covers", repo)
 
     assert 'class="button" href="read/book-1/cover.html">Start at the beginning' in (tmp_path / "index.html").read_text()
-    names = ("book-1/cover", "ch001/cover", "ch002/1", "book-2/cover")
+    names = ("book-1/cover", "ch001/1", "ch002/1", "book-2/cover")
     first, page, before, second = ((tmp_path / f"read/{name}.html").read_text() for name in names)
     assert 'src="../../covers/book-1.jpg?v=1" width="832" height="1248"' in first
     assert "<span>Cover</span>" in first
-    assert 'rel="next" href="../../read/ch001/cover.html">Issue 1 →' in first
+    assert 'rel="next" href="../../read/ch001/1.html">Issue 1 →' in first
     assert 'rel="prev" href="../../read/book-1/cover.html">← Book I' in page
     assert 'rel="next" href="../../read/book-2/cover.html">Book II →' in before
     assert 'rel="prev" href="../../read/ch002/1.html">← Issue 2' in second
@@ -381,15 +381,11 @@ def test_web_reader(repo: pathlib.Path, prepare: Prepare, tmp_path: pathlib.Path
     build()
     read = tmp_path / "site/read"
     first, second, last = ((read / name).read_text() for name in ("ch001/1.html", "ch001/2.html", "ch003/1.html"))
-    title = (read / "ch001/cover.html").read_text()
-    assert 'rel="prev"' not in title
-    assert "<img" not in title
-    assert "<b>Issue 1</b> <i>&lt;ch001&gt; &amp; more</i>" in title
-    assert 'rel="next" href="../../read/ch001/1.html">Next →' in title
-    assert 'rel="prev" href="../../read/ch001/cover.html">← Previous' in first
+    assert 'rel="prev"' not in first
+    assert "url=1.html" in (read / "ch001/cover.html").read_text()
     assert 'rel="next" href="../../read/ch001/2.html">Next →' in first
-    assert "Page 2 of 2" in second
-    assert 'rel="next" href="../../read/ch002/cover.html">Issue 2 →' in second
+    assert "Issue 1<br>Page 2 of 2" in second
+    assert 'rel="next" href="../../read/ch002/1.html">Issue 2 →' in second
     assert 'rel="next"' not in last
     assert "End of file" in last and "End of file" not in second
     assert "&lt;ch001&gt; &amp; more" in first

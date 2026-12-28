@@ -104,7 +104,7 @@ class Site:
         return Entry(*self.manifest.latest()[page.source.id])
 
     def pages_of(self, entry: Entry) -> tuple[web_reader.ComicPage, ...]:
-        """An issue's title page and pages, or a book's cover."""
+        """An issue's pages, or a book's cover."""
         return tuple(page for page in self.pages if page.source.id == entry.artifact.id)
 
     def cover_of(self, entry: Entry) -> web_reader.ComicPage | None:
@@ -240,6 +240,6 @@ def neighbors(
 def page_numbers(pages: Sequence[web_reader.ComicPage], current: web_reader.ComicPage | None, root: str) -> str:
     """Render links to an issue's pages."""
     return "".join(
-        f'<li><a href="{root}{page.path}"{" aria-current=page" if page == current else ""}>{page.number or "Title"}</a></li>'
+        f'<li><a href="{root}{page.path}"{" aria-current=page" if page == current else ""}>{page.number}</a></li>'
         for page in pages
     )
