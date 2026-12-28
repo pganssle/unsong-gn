@@ -1063,12 +1063,7 @@
           ],
           "visual_description": "Inside the black van, almost in the dark. Aaron, blindfolded and gagged, chest up, left of center, sits very small and very straight between two large agents, who look ahead. One narrow bar of daylight from the closing doors lies across the three of them.",
           "dialogue": [],
-          "captions": [
-            {
-              "text": "We drove off.",
-              "anchor": "right"
-            }
-          ],
+          "captions": [],
           "sfx": [],
           "source_span": "source/chapters/ch016.txt:L54-L61",
           "critical_info_ids": [
