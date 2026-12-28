@@ -21,7 +21,7 @@
   "items": [
     {"voice": "caption", "at": [127, 127], "from": [1, "captions", 0], "breaks": [8, 8, 6]},
     {"voice": "caption", "at": [1065, 127], "from": [2, "captions", 0], "breaks": [6, 7]},
-    {"voice": "caption", "at": [127, 1116], "from": [3, "captions", 0], "breaks": [7, 6, 10]},
+    {"voice": "caption", "at": [127, 1116], "from": [3, "captions", 0], "breaks": [13, 10]},
     {"voice": "speech", "at": [755, 2245], "from": [4, "dialogue", 0], "breaks": [2, 4, 3], "tail": [1035, 2305], "bend": -0.14}
   ]
 }
