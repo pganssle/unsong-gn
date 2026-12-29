@@ -44,7 +44,7 @@
       "voice": "caption",
       "at": [128, 1102],
       "from": [3, "captions", 0],
-      "breaks": [12, 14]
+      "breaks": [6, 6, 7, 7]
     },
     {
       "voice": "caption",
