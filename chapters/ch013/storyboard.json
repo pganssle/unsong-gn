@@ -530,8 +530,8 @@
               "anchor": "top-left"
             },
             {
-              "text": "She had a gift for taking things seriously. Her heart was convinced that whatever she and anyone in her vicinity were doing was the most important thing.",
-              "anchor": "top-right"
+              "text": "Erica’s _Stevensite Standard_ was one of the most popular magazines of the Bay Area countercultural scene. She had a gift at taking things seriously.",
+              "anchor": "bottom-left"
             }
           ],
           "sfx": [],
@@ -552,7 +552,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "What happened.",
+              "text": "If someone organized a protest, and only five people attended, and then it started raining and so they all went inside and had lunch…",
               "anchor": "top"
             }
           ],
@@ -574,7 +574,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "What she wrote.",
+              "text": "…Erica could make it sound slightly more heroic and monumental than the First Crusade. She wrote from the heart, and her heart was convinced that whatever she and anyone in her vicinity were doing was the most important thing.",
               "anchor": "top"
             }
           ],
@@ -601,7 +601,12 @@
           ],
           "visual_description": "Late morning. Erica, chest up, still typing. The window behind her has turned completely black, and her face is lit only by the screen. She hasn't noticed.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "It had suddenly become dark outside. Somebody had used the Tenebrous Name.",
+              "anchor": "bottom-left"
+            }
+          ],
           "sfx": [
             {
               "text": "BANG! BANG!",
@@ -632,8 +637,8 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "UNSONG had finally found them. She had known this day would come.",
-              "anchor": "top"
+              "text": "She didn’t need to see the street below to know what was going on. UNSONG had finally found them. She had known this day would come.",
+              "anchor": "bottom"
             }
           ],
           "sfx": [],
@@ -724,7 +729,16 @@
           ],
           "visual_description": "Erica, enormous, center, leaps out of the darkness into brilliant sunshine over a garden fence, straight toward us, mohawk and jacket flying, backpack bouncing, boots together, grinning from ear to ear. Below her a small dog and a man with a garden hose look up in wonder.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "Erica was a good magazine editor because she lived in a slightly different world than everyone else, a world where enemies lurked behind every corner and anybody could be a hero.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Very occasionally, her world intersected the real world, and then she was like a fish in water.",
+              "anchor": "top-right"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch020.txt:L22-L28",
           "critical_info_ids": [
@@ -836,7 +850,7 @@
               "speaker": "char-004",
               "type": "voiceover",
               "text": "Hey. Santa Barbara is lovely this time of year. Wish you were here.",
-              "anchor": "right"
+              "anchor": "top-right"
             }
           ],
           "captions": [
@@ -868,7 +882,16 @@
           ],
           "visual_description": "The phone lies beside an empty coffee cup, close. Its dark screen reflects Erica's waiting face.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "If either of them had their phones – well, judging by what had happened when she had laboriously explained this system to them earlier, they would roll their eyes and tell her that real life didn’t work like that and code words were stupid.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "But hopefully they would at least text her back and tell her if they were safe.",
+              "anchor": "left, below"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch020.txt:L29-L33",
           "critical_info_ids": [
@@ -877,30 +900,6 @@
         },
         {
           "panel": 3,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-040",
-          "setting_time": "May 11, 2017",
-          "characters": [
-            {
-              "id": "char-004",
-              "outfit": "plain_dark_tshirt_leather_jacket",
-              "expression": "worried_unguarded",
-              "position": "center"
-            }
-          ],
-          "visual_description": "Erica, chest up, the phone forgotten in her hand. With no one watching, she has let her face go. She looks about nineteen, and very worried.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L29-L33",
-          "critical_info_ids": [
-            "info-1302"
-          ]
-        },
-        {
-          "panel": 4,
           "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -1022,18 +1021,19 @@
           "visual_description": "Inside, the one view of the room: four bare walls, a bare floor and a window. There's no furniture at all. Erica, at the left, waist up, turns slowly on the spot, looking for somewhere to sit. Pirindiel, at the right, waist up, wrings his hands, wings scraping both the wall and the ceiling, desperate to be a good host.",
           "dialogue": [
             {
+              "speaker": "char-004",
+              "type": "thought",
+              "text": "Where does he sit?",
+              "anchor": "top-left"
+            },
+            {
               "speaker": "char-005",
               "type": "speech",
               "text": "Sorry! Oh, I’m so bad at this! Sorry!",
               "anchor": "top-right"
             }
           ],
-          "captions": [
-            {
-              "text": "Where did he sit?",
-              "anchor": "top-left"
-            }
-          ],
+          "captions": [],
           "sfx": [],
           "source_span": "source/chapters/ch020.txt:L34-L42",
           "critical_info_ids": [
@@ -1166,16 +1166,22 @@
           "visual_description": "Back in the bare room. Erica, at the left, chest up, an arm around as much of him as she can reach, explains with total sincerity. Pirindiel, at the right, stooping, listens like a child.",
           "dialogue": [
             {
+              "speaker": "char-005",
+              "type": "speech",
+              "text": "I still think if you want to get on a train, you’re supposed to buy a ticket.",
+              "anchor": "top-right"
+            },
+            {
               "speaker": "char-004",
               "type": "speech",
-              "text": "Imagine if that were true! Only rich people would be able to go on trains.",
+              "text": "Nonsense! Imagine if that were true! Only rich people would be able to go on trains.",
               "anchor": "top-left"
             },
             {
               "speaker": "char-005",
               "type": "speech",
               "text": "Oh. I guess I didn’t think of that.",
-              "anchor": "top-right, below"
+              "anchor": "middle-right"
             }
           ],
           "captions": [],
@@ -1207,7 +1213,20 @@
             }
           ],
           "visual_description": "Pirindiel, chest up, eyes lowered, embarrassed at his own ignorance. Behind him at the left Erica's smile has slipped for a second. She does like him.",
-          "dialogue": [],
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "It’s all right. You’re new to this kind of thing.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Now, here’s what I need you to do…",
+              "anchor": "bottom-left"
+            }
+          ],
           "captions": [],
           "sfx": [],
           "source_span": "source/chapters/ch020.txt:L43-L50",
@@ -1374,7 +1393,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Beer doesn’t work on angels, but holy water has much the same effect.",
+              "text": "A couple of pints of beer will help the most jaded of men take themselves lightly again. Beer doesn’t work on angels, but holy water has much the same effect.",
               "anchor": "top"
             }
           ],
@@ -1409,7 +1428,12 @@
               "anchor": "top"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "He was right. Churches had very strict policies on giving holy water to angels. Erica had only gotten a vial by seducing a seminary student and promising not to do exactly what she was doing right now.",
+              "anchor": "bottom"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch020.txt:L54-L73",
           "critical_info_ids": [
@@ -1443,7 +1467,7 @@
           ],
           "captions": [
             {
-              "text": "Sort of really. Brian had gone east to find BOOJUM.",
+              "text": "Sort of really. Erica’s sometime boyfriend, Brian Young, had left Ithaca three months ago to find BOOJUM, the terrorist cell that had already killed one President.",
               "anchor": "bottom"
             }
           ],
@@ -1484,7 +1508,16 @@
               "anchor": "top-right"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "If UNSONG was looking for her, BOOJUM probably knew a thing or two about avoiding manhunts.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "And then he drank the entire flagon of holy water in one gulp. There were ways of dealing with conscience.",
+              "anchor": "bottom-left"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch020.txt:L54-L73",
           "critical_info_ids": [

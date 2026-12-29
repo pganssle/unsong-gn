@@ -38,27 +38,61 @@
     },
     {
       "voice": "speech",
-      "at": [362, 1930],
-      "size": 25,
-      "lead": 30,
+      "at": [755, 1912],
+      "size": 22,
+      "lead": 26,
       "from": [2, "dialogue", 0],
-      "breaks": [5, 5, 5],
-      "tail_from": [355, 1998],
-      "tail_width": 24,
+      "breaks": [6, 6, 5],
+      "tail_from": [825, 1968],
+      "tail_width": 22,
       "bend": 0,
-      "tail": [370, 2088]
+      "tail": [812, 2076]
     },
     {
       "voice": "speech",
-      "at": [812, 1946],
-      "size": 25,
-      "lead": 30,
+      "at": [342, 2032],
+      "size": 22,
+      "lead": 26,
       "from": [2, "dialogue", 1],
-      "breaks": [5, 3],
-      "tail_from": [832, 1992],
-      "tail_width": 24,
+      "breaks": [4, 4, 4, 4],
+      "tail_from": [350, 2092],
+      "tail_width": 20,
       "bend": 0,
-      "tail": [806, 2075]
+      "tail": [356, 2122]
+    },
+    {
+      "voice": "speech",
+      "at": [764, 2598],
+      "size": 22,
+      "lead": 26,
+      "from": [2, "dialogue", 2],
+      "breaks": [5, 3],
+      "tail_from": [718, 2548],
+      "tail_width": 22,
+      "bend": 0,
+      "tail": [696, 2418]
+    },
+    {
+      "voice": "speech",
+      "join": "p3-erica",
+      "at": [1265, 1918],
+      "size": 24,
+      "lead": 28,
+      "from": [3, "dialogue", 0],
+      "breaks": [3, 4, 3]
+    },
+    {
+      "voice": "speech",
+      "join": "p3-erica",
+      "at": [1248, 2026],
+      "size": 24,
+      "lead": 28,
+      "from": [3, "dialogue", 1],
+      "breaks": [4, 4],
+      "tail_from": [1242, 2078],
+      "tail_width": 22,
+      "bend": 0,
+      "tail": [1232, 2168]
     }
   ]
 }

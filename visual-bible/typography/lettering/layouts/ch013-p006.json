@@ -27,6 +27,8 @@
   "items": [
     {"voice": "caption", "at": [140, 142], "from": [1, "captions", 0], "breaks": [4]},
     {"voice": "caption", "at": [1072, 142], "from": [2, "captions", 0], "breaks": [4]},
+    {"voice": "caption", "at": [42, 1110], "from": [3, "captions", 0], "breaks": [6, 7, 6, 5, 7]},
+    {"voice": "caption", "at": [1496, 1110], "from": [3, "captions", 1], "breaks": [4, 5, 8]},
     {"voice": "caption", "at": [1375, 2063], "from": [6, "captions", 0], "breaks": [5, 6]}
   ]
 }
