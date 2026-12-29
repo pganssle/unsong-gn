@@ -1,0 +1,612 @@
+{
+  "title": "Unsong",
+  "chapter_count": 101,
+  "chapters": [
+    {
+      "index": 1,
+      "title": "Unsong",
+      "path": "chapters/ch001.txt",
+      "characters": 3946
+    },
+    {
+      "index": 2,
+      "title": "Unsong",
+      "path": "chapters/ch002.txt",
+      "characters": 5078
+    },
+    {
+      "index": 3,
+      "title": "Unsong",
+      "path": "chapters/ch003.txt",
+      "characters": 15
+    },
+    {
+      "index": 4,
+      "title": "Chapter 1: Dark Satanic Mills",
+      "path": "chapters/ch004.txt",
+      "characters": 16092
+    },
+    {
+      "index": 5,
+      "title": "Unsong",
+      "path": "chapters/ch005.txt",
+      "characters": 7059
+    },
+    {
+      "index": 6,
+      "title": "Chapter 2: Arise To Spiritual Strife",
+      "path": "chapters/ch006.txt",
+      "characters": 19217
+    },
+    {
+      "index": 7,
+      "title": "Unsong",
+      "path": "chapters/ch007.txt",
+      "characters": 10154
+    },
+    {
+      "index": 8,
+      "title": "Chapter 3: On A Cloud I Saw A Child",
+      "path": "chapters/ch008.txt",
+      "characters": 11088
+    },
+    {
+      "index": 9,
+      "title": "Chapter 4: Tools Were Made And Born Were Hands",
+      "path": "chapters/ch009.txt",
+      "characters": 7690
+    },
+    {
+      "index": 10,
+      "title": "Chapter 5: Never Seek To Tell Thy Love",
+      "path": "chapters/ch010.txt",
+      "characters": 62154
+    },
+    {
+      "index": 11,
+      "title": "Unsong",
+      "path": "chapters/ch011.txt",
+      "characters": 6846
+    },
+    {
+      "index": 12,
+      "title": "Chapter 6: Till We Have Built Jerusalem",
+      "path": "chapters/ch012.txt",
+      "characters": 18968
+    },
+    {
+      "index": 13,
+      "title": "Chapter 7: The Perishing Vegetable Memory",
+      "path": "chapters/ch013.txt",
+      "characters": 19279
+    },
+    {
+      "index": 14,
+      "title": "Chapter 8: Laughing To Scorn Thy Laws And Terrors",
+      "path": "chapters/ch014.txt",
+      "characters": 27358
+    },
+    {
+      "index": 15,
+      "title": "Chapter 9: With Art Celestial",
+      "path": "chapters/ch015.txt",
+      "characters": 11270
+    },
+    {
+      "index": 16,
+      "title": "Chapter 10: Bring The Swift Arrows Of Light",
+      "path": "chapters/ch016.txt",
+      "characters": 7826
+    },
+    {
+      "index": 17,
+      "title": "Unsong",
+      "path": "chapters/ch017.txt",
+      "characters": 8636
+    },
+    {
+      "index": 18,
+      "title": "Chapter 11: Drive The Just Man Into Barren Climes",
+      "path": "chapters/ch018.txt",
+      "characters": 11065
+    },
+    {
+      "index": 19,
+      "title": "Unsong",
+      "path": "chapters/ch019.txt",
+      "characters": 2359
+    },
+    {
+      "index": 20,
+      "title": "Unsong",
+      "path": "chapters/ch020.txt",
+      "characters": 14049
+    },
+    {
+      "index": 21,
+      "title": "Unsong",
+      "path": "chapters/ch021.txt",
+      "characters": 10934
+    },
+    {
+      "index": 22,
+      "title": "Chapter 13: The Image Of Eternal Death",
+      "path": "chapters/ch022.txt",
+      "characters": 16201
+    },
+    {
+      "index": 23,
+      "title": "Chapter 14: Cruelty Has A Human Heart",
+      "path": "chapters/ch023.txt",
+      "characters": 17094
+    },
+    {
+      "index": 24,
+      "title": "Unsong",
+      "path": "chapters/ch024.txt",
+      "characters": 9215
+    },
+    {
+      "index": 25,
+      "title": "Chapter 16: If Perchance With Iron Power He Might Avert His Own Despair",
+      "path": "chapters/ch025.txt",
+      "characters": 11873
+    },
+    {
+      "index": 26,
+      "title": "Unsong",
+      "path": "chapters/ch026.txt",
+      "characters": 15687
+    },
+    {
+      "index": 27,
+      "title": "Unsong",
+      "path": "chapters/ch027.txt",
+      "characters": 504
+    },
+    {
+      "index": 28,
+      "title": "Chapter 17: No Earthly Parents I Confess",
+      "path": "chapters/ch028.txt",
+      "characters": 5052
+    },
+    {
+      "index": 29,
+      "title": "Unsong",
+      "path": "chapters/ch029.txt",
+      "characters": 26737
+    },
+    {
+      "index": 30,
+      "title": "Chapter 19: The Form Of The Angelic Land",
+      "path": "chapters/ch030.txt",
+      "characters": 29000
+    },
+    {
+      "index": 31,
+      "title": "Chapter 20: When The Stars Threw Down Their Spears",
+      "path": "chapters/ch031.txt",
+      "characters": 39433
+    },
+    {
+      "index": 32,
+      "title": "Chapter 21: Thou Also Dwellest In Eternity",
+      "path": "chapters/ch032.txt",
+      "characters": 16800
+    },
+    {
+      "index": 33,
+      "title": "Unsong",
+      "path": "chapters/ch033.txt",
+      "characters": 19743
+    },
+    {
+      "index": 34,
+      "title": "Chapter 22: Whose Ears Have Heard The Holy Word",
+      "path": "chapters/ch034.txt",
+      "characters": 13496
+    },
+    {
+      "index": 35,
+      "title": "Chapter 23: Now Descendeth Out Of Heaven A City",
+      "path": "chapters/ch035.txt",
+      "characters": 9857
+    },
+    {
+      "index": 36,
+      "title": "Unsong",
+      "path": "chapters/ch036.txt",
+      "characters": 4774
+    },
+    {
+      "index": 37,
+      "title": "Unsong",
+      "path": "chapters/ch037.txt",
+      "characters": 10178
+    },
+    {
+      "index": 38,
+      "title": "Unsong",
+      "path": "chapters/ch038.txt",
+      "characters": 7769
+    },
+    {
+      "index": 39,
+      "title": "Unsong",
+      "path": "chapters/ch039.txt",
+      "characters": 29513
+    },
+    {
+      "index": 40,
+      "title": "Chapter 26: For Not One Sparrow Can Suffer And The Whole Universe Not Suffer Also",
+      "path": "chapters/ch040.txt",
+      "characters": 10635
+    },
+    {
+      "index": 41,
+      "title": "Unsong",
+      "path": "chapters/ch041.txt",
+      "characters": 12949
+    },
+    {
+      "index": 42,
+      "title": "Unsong",
+      "path": "chapters/ch042.txt",
+      "characters": 23674
+    },
+    {
+      "index": 43,
+      "title": "Chapter 28: Hid As In An Ark",
+      "path": "chapters/ch043.txt",
+      "characters": 7881
+    },
+    {
+      "index": 44,
+      "title": "Unsong",
+      "path": "chapters/ch044.txt",
+      "characters": 16374
+    },
+    {
+      "index": 45,
+      "title": "Unsong",
+      "path": "chapters/ch045.txt",
+      "characters": 24291
+    },
+    {
+      "index": 46,
+      "title": "Chapter 30: Over The Dark Deserts",
+      "path": "chapters/ch046.txt",
+      "characters": 16184
+    },
+    {
+      "index": 47,
+      "title": "Chapter 31: The Foundation Of Empire",
+      "path": "chapters/ch047.txt",
+      "characters": 16112
+    },
+    {
+      "index": 48,
+      "title": "Chapter 32: The Human Form Divine",
+      "path": "chapters/ch048.txt",
+      "characters": 8632
+    },
+    {
+      "index": 49,
+      "title": "Chapter 33: The Doors Of Perception",
+      "path": "chapters/ch049.txt",
+      "characters": 19120
+    },
+    {
+      "index": 50,
+      "title": "Unsong",
+      "path": "chapters/ch050.txt",
+      "characters": 19372
+    },
+    {
+      "index": 51,
+      "title": "Chapter 35: The Voices Of Children In His Tents",
+      "path": "chapters/ch051.txt",
+      "characters": 9481
+    },
+    {
+      "index": 52,
+      "title": "Unsong",
+      "path": "chapters/ch052.txt",
+      "characters": 15909
+    },
+    {
+      "index": 53,
+      "title": "Unsong",
+      "path": "chapters/ch053.txt",
+      "characters": 14876
+    },
+    {
+      "index": 54,
+      "title": "Chapter 37: Love That Never Told Can Be",
+      "path": "chapters/ch054.txt",
+      "characters": 17256
+    },
+    {
+      "index": 55,
+      "title": "Chapter 38: I Will Not Cease From Mental Fight",
+      "path": "chapters/ch055.txt",
+      "characters": 22695
+    },
+    {
+      "index": 56,
+      "title": "Chapter 39: Fearful Symmetry",
+      "path": "chapters/ch056.txt",
+      "characters": 26554
+    },
+    {
+      "index": 57,
+      "title": "Chapter 40: In Terrible Majesty",
+      "path": "chapters/ch057.txt",
+      "characters": 11340
+    },
+    {
+      "index": 58,
+      "title": "Unsong",
+      "path": "chapters/ch058.txt",
+      "characters": 409
+    },
+    {
+      "index": 59,
+      "title": "Chapter 41: Go Love Without The Help Of Any Thing On Earth",
+      "path": "chapters/ch059.txt",
+      "characters": 5793
+    },
+    {
+      "index": 60,
+      "title": "Unsong",
+      "path": "chapters/ch060.txt",
+      "characters": 5602
+    },
+    {
+      "index": 61,
+      "title": "Chapter 42: Whose Whole Delight Is In Destroying",
+      "path": "chapters/ch061.txt",
+      "characters": 11754
+    },
+    {
+      "index": 62,
+      "title": "Chapter 43: Lest They Be Annihilated In Thy Annihilation",
+      "path": "chapters/ch062.txt",
+      "characters": 10421
+    },
+    {
+      "index": 63,
+      "title": "Chapter 44: A World Within Opening Its Gates",
+      "path": "chapters/ch063.txt",
+      "characters": 11547
+    },
+    {
+      "index": 64,
+      "title": "Chapter 45: In The Remotest Bottoms Of The Caves",
+      "path": "chapters/ch064.txt",
+      "characters": 12455
+    },
+    {
+      "index": 65,
+      "title": "Chapter 46: To Talk Of Patience To The Afflicted",
+      "path": "chapters/ch065.txt",
+      "characters": 17435
+    },
+    {
+      "index": 66,
+      "title": "Chapter 47: For He Beheld New Female Forms",
+      "path": "chapters/ch066.txt",
+      "characters": 7607
+    },
+    {
+      "index": 67,
+      "title": "Chapter 48: Bring Me My Chariot Of Fire",
+      "path": "chapters/ch067.txt",
+      "characters": 16086
+    },
+    {
+      "index": 68,
+      "title": "Unsong",
+      "path": "chapters/ch068.txt",
+      "characters": 8113
+    },
+    {
+      "index": 69,
+      "title": "Chapter 49: Terrors Of The Sun And Moon",
+      "path": "chapters/ch069.txt",
+      "characters": 9017
+    },
+    {
+      "index": 70,
+      "title": "Unsong",
+      "path": "chapters/ch070.txt",
+      "characters": 8984
+    },
+    {
+      "index": 71,
+      "title": "Chapter 50: Silent As Despairing Love",
+      "path": "chapters/ch071.txt",
+      "characters": 15670
+    },
+    {
+      "index": 72,
+      "title": "Unsong",
+      "path": "chapters/ch072.txt",
+      "characters": 10591
+    },
+    {
+      "index": 73,
+      "title": "Chapter 51: He Wondered That He Felt Love",
+      "path": "chapters/ch073.txt",
+      "characters": 6848
+    },
+    {
+      "index": 74,
+      "title": "Chapter 52: The King Of Light Beheld Her Mourning",
+      "path": "chapters/ch074.txt",
+      "characters": 13061
+    },
+    {
+      "index": 75,
+      "title": "Chapter 53: Lover Of Wild Rebellion",
+      "path": "chapters/ch075.txt",
+      "characters": 12284
+    },
+    {
+      "index": 76,
+      "title": "Unsong",
+      "path": "chapters/ch076.txt",
+      "characters": 9009
+    },
+    {
+      "index": 77,
+      "title": "Chapter 54: My Course Among the Stars",
+      "path": "chapters/ch077.txt",
+      "characters": 3208
+    },
+    {
+      "index": 78,
+      "title": "Chapter 55: None Can Visit His Regions",
+      "path": "chapters/ch078.txt",
+      "characters": 12765
+    },
+    {
+      "index": 79,
+      "title": "Unsong",
+      "path": "chapters/ch079.txt",
+      "characters": 3656
+    },
+    {
+      "index": 80,
+      "title": "Chapter 56: Agony In The Garden",
+      "path": "chapters/ch080.txt",
+      "characters": 9419
+    },
+    {
+      "index": 81,
+      "title": "Unsong",
+      "path": "chapters/ch081.txt",
+      "characters": 4562
+    },
+    {
+      "index": 82,
+      "title": "Unsong",
+      "path": "chapters/ch082.txt",
+      "characters": 10451
+    },
+    {
+      "index": 83,
+      "title": "Unsong",
+      "path": "chapters/ch083.txt",
+      "characters": 15932
+    },
+    {
+      "index": 84,
+      "title": "Unsong",
+      "path": "chapters/ch084.txt",
+      "characters": 10411
+    },
+    {
+      "index": 85,
+      "title": "Chapter 59: Clothe Yourself In Golden Arms",
+      "path": "chapters/ch085.txt",
+      "characters": 14241
+    },
+    {
+      "index": 86,
+      "title": "Unsong",
+      "path": "chapters/ch086.txt",
+      "characters": 4994
+    },
+    {
+      "index": 87,
+      "title": "Unsong",
+      "path": "chapters/ch087.txt",
+      "characters": 5551
+    },
+    {
+      "index": 88,
+      "title": "Chapter 62: That The Wide World Might Fly From Its Hinges",
+      "path": "chapters/ch088.txt",
+      "characters": 13036
+    },
+    {
+      "index": 89,
+      "title": "Chapter 63: My Wrath Burns To The Top Of Heaven",
+      "path": "chapters/ch089.txt",
+      "characters": 2995
+    },
+    {
+      "index": 90,
+      "title": "Chapter 64: Another Better World Shall Be",
+      "path": "chapters/ch090.txt",
+      "characters": 6449
+    },
+    {
+      "index": 91,
+      "title": "Chapter 65: The Fruit Of My Mysterious Tree",
+      "path": "chapters/ch091.txt",
+      "characters": 10829
+    },
+    {
+      "index": 92,
+      "title": "Chapter 66: In The Forests Of The Night",
+      "path": "chapters/ch092.txt",
+      "characters": 10782
+    },
+    {
+      "index": 93,
+      "title": "Unsong",
+      "path": "chapters/ch093.txt",
+      "characters": 21583
+    },
+    {
+      "index": 94,
+      "title": "Unsong",
+      "path": "chapters/ch094.txt",
+      "characters": 6028
+    },
+    {
+      "index": 95,
+      "title": "Unsong",
+      "path": "chapters/ch095.txt",
+      "characters": 566
+    },
+    {
+      "index": 96,
+      "title": "Chapter 69: Love Seeketh Not Itself To Please",
+      "path": "chapters/ch096.txt",
+      "characters": 9619
+    },
+    {
+      "index": 97,
+      "title": "Chapter 70: Nor For Itself Hath Any Care",
+      "path": "chapters/ch097.txt",
+      "characters": 18116
+    },
+    {
+      "index": 98,
+      "title": "Chapter 71: But For Another Gives Its Ease",
+      "path": "chapters/ch098.txt",
+      "characters": 29857
+    },
+    {
+      "index": 99,
+      "title": "Unsong",
+      "path": "chapters/ch099.txt",
+      "characters": 27473
+    },
+    {
+      "index": 100,
+      "title": "Unsong",
+      "path": "chapters/ch100.txt",
+      "characters": 8580
+    },
+    {
+      "index": 101,
+      "title": "Unsong",
+      "path": "chapters/ch101.txt",
+      "characters": 3339
+    }
+  ]
+}

@@ -1,10 +1,8 @@
 # Generated release binaries
 /output/
 
-# Third-party reference comics and local source novel (copyrighted / large)
+# Third-party reference comics (copyrighted / large)
 /art_styles/
-/Scott Alexander - Unsong.epub
-/source/
 
 # Cloned upstream skill repo and local tool state
 /.agents/
