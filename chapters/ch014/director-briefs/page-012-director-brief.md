@@ -1,29 +1,33 @@
-# Director Brief — ch014, Page 012
+# Director Brief — ch014, Page 011
 
 ## Page purpose
-The visitor is polite.
+The lesson stops in the middle of a list.
 
 ## Source trace
-- `source/chapters/ch022.txt:L70-L75`
+- `source/chapters/ch022.txt:L66-L69`
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
 - Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png` and `chapters/ch006/finished-pages/page-001.png`.
 - Character references:
-  - `visual-bible/characters/char-016/reference-card.png` (Thamiel)
   - `visual-bible/characters/char-008/reference-card.png` (Uriel)
-- Clothes: Thamiel: very black suit, white shirt, black tie, close-cropped hair.
+  - `visual-bible/characters/char-009/reference-card.png` (Sohu, eight years old)
+  - `visual-bible/characters/char-016/reference-card.png` (Thamiel)
 - Clothes: Uriel: exactly as on the reference card: long WHITE hair (never blond), skin as white as marble, a gold laurel in the hair, glowing gold eyes with no pupils, white robe with gold trim, great golden wings.
-- Art output, unlettered: `chapters/ch014/clean-art/page-012.png`
-- Finished page, after lettering: `chapters/ch014/finished-pages/page-012.png`
+- Clothes: Sohu: exactly the clothes on her reference card, black hair in braids.
+- Clothes: Thamiel: very black suit, white shirt, black tie, close-cropped hair.
+- Art output, unlettered: `chapters/ch014/clean-art/page-011.png`
+- Finished page, after lettering: `chapters/ch014/finished-pages/page-011.png`
 
 ## Page layout
-Portrait 2:3 comic page, left-hand side. 3 panels, with the exact sizes in `visual-bible/seating/ch014-panels.json`.
+Portrait 2:3 comic page, right-hand side. 5 panels, with the exact sizes in `visual-bible/seating/ch014-panels.json`.
 
 ## Panel directives
-- Panel 1 (top, full bleed to the page edges, 64% of the page height): Seen from behind and close to the visitor, who stands in the air in the left foreground, large, waist up: a lean man in a very black suit, close-cropped hair, a two-pointed iron staff held loosely at his side. Two bat wings no bigger than a real bat's flutter between his shoulder blades. On the left of his head, as seen from behind, is the back of a second, much smaller head. In front of him at the right, Uriel's face fills the whole sky, golden and terrible. He is up to his waist in the sea far below.
-- Panel 2 (bottom left, 44% of the page width, 31% of its height): Uriel's face, close, all the softness gone.
-- Panel 3 (bottom right, 44% of the page width, 31% of its height): Both of them have taken one step sideways out of the world. Uriel, at the right, and the man in black, at the left, both waist up and folded like paper at the edges, slip into a slit of deep indigo in the bright air.
+- Panel 1 (top left, 28% of the page width, 22% of its height): Uriel's face, close, in the calm rhythm of a lesson.
+- Panel 2 (top center, 28% of the page width, 22% of its height): Exactly the same view of Uriel's face.
+- Panel 3 (top right, 28% of the page width, 22% of its height): Exactly the same view of Uriel's face. Only the eyes have moved. They're looking past us, and the pupils have shrunk to points.
+- Panel 4 (middle, full bleed to the page edges, 36% of the page height): Uriel's huge finger points, at the right edge. Sohu, center, large, is thrown flat on her back as her cloud shoots away toward us with her on it, braids and arms flying, mouth open. The cottage and Uriel's face shrink behind her.
+- Panel 5 (bottom, full width, 32% of the page height): Sohu, at the left, chest up, is squashed between two walls of white cloud and tears a small hole in it with her fingers. Her eye and cheek are lit by the daylight outside. Through the hole at the right, very small against Uriel's enormous gold eye, a black figure hangs in the air.
 
 ## Staging (overrides any conflicting placement in this brief)
 - People are the subject of every panel.
@@ -37,11 +41,13 @@ Portrait 2:3 comic page, left-hand side. 3 panels, with the exact sizes in `visu
 ## Text directives
 These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.
 
-- Panel 1, 1 (top-left), Thamiel, speech balloon: `Would you like to get this over with and kill me now? Or do we have to do it the hard way?`
-- Panel 2, 1 (top), Uriel, Uriel's plaque: `THE HARD WAY.`
+- Panel 1, 1 (top), Uriel, Uriel's plaque: `BALANCE.`
+- Panel 2, 1 (top), Uriel, Uriel's plaque: `UNION.`
+- Panel 3, 1 (top), Uriel, Uriel's plaque: `HIDE.`
+- Panel 4, 1 (top-left), Sohu, speech balloon: `Um, what do you mean by hide?`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, the warmth goes out of every color; huge, quiet and formal. Clothes and hair, identical in every panel unless a panel says otherwise. Thamiel: very black suit, white shirt, black tie, close-cropped hair. Uriel: exactly as on the reference card: long WHITE hair (never blond), skin as white as marble, a gold laurel in the hair, glowing gold eyes with no pupils, white robe with gold trim, great golden wings. Places, unless a panel says otherwise. Each place is one and the same room or location in every panel and on every page. Panels 1, 2, 3: Sohu's cloud and cottage beside Uriel, in the eye of the hurricane. Panel 1 (top, full bleed to the page edges, 64% of the page height): Seen from behind and close to the visitor, who stands in the air in the left foreground, large, waist up: a lean man in a very black suit, close-cropped hair, a two-pointed iron staff held loosely at his side. Two bat wings no bigger than a real bat's flutter between his shoulder blades. On the left of his head, as seen from behind, is the back of a second, much smaller head. In front of him at the right, Uriel's face fills the whole sky, golden and terrible. He is up to his waist in the sea far below. Panel 2 (bottom left, 44% of the page width, 31% of its height): Uriel's face, close, all the softness gone. Panel 3 (bottom right, 44% of the page width, 31% of its height): Both of them have taken one step sideways out of the world. Uriel, at the right, and the man in black, at the left, both waist up and folded like paper at the edges, slip into a slit of deep indigo in the bright air. Threads of light have no readable letters in them. Uriel stands waist-deep in the sea and never floats. Uriel is five hundred feet tall, the size of a skyscraper: next to Uriel, Sohu is as small as a bird, and in close shots Uriel's face or hands overfill the panel. Never show Uriel and Sohu at similar sizes unless Sohu is very close to us and Uriel is far behind her. No blood and no wounds. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the top 16%, full width, over storm cloud. Panel 2: the top 30%, full width, over gold light. Panel 3: the top 22%, full width, over storm cloud. Output: `chapters/ch014/clean-art/page-012.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing and bright colorful Juanjo Guarnido European hand-painted watercolor palette on cold-press paper. Portrait 2:3 comic page, character-first framing, ordinary light, then a rush, then cramped white dark. Clothes and hair, identical in every panel unless a panel says otherwise. Uriel: exactly as on the reference card: long WHITE hair (never blond), skin as white as marble, a gold laurel in the hair, glowing gold eyes with no pupils, white robe with gold trim, great golden wings. Sohu: exactly the clothes on her reference card, black hair in braids. Thamiel: very black suit, white shirt, black tie, close-cropped hair. Places, unless a panel says otherwise. Each place is one and the same room or location in every panel and on every page. Panels 1, 2, 3, 4, 5: Sohu's cloud and cottage beside Uriel, in the eye of the hurricane. Panel 1 (top left, 28% of the page width, 22% of its height): Uriel's face, close, in the calm rhythm of a lesson. Panel 2 (top center, 28% of the page width, 22% of its height): Exactly the same view of Uriel's face. Panel 3 (top right, 28% of the page width, 22% of its height): Exactly the same view of Uriel's face. Only the eyes have moved. They're looking past us, and the pupils have shrunk to points. Panel 4 (middle, full bleed to the page edges, 36% of the page height): Uriel's huge finger points, at the right edge. Sohu, center, large, is thrown flat on her back as her cloud shoots away toward us with her on it, braids and arms flying, mouth open. The cottage and Uriel's face shrink behind her. Panel 5 (bottom, full width, 32% of the page height): Sohu, at the left, chest up, is squashed between two walls of white cloud and tears a small hole in it with her fingers. Her eye and cheek are lit by the daylight outside. Through the hole at the right, very small against Uriel's enormous gold eye, a black figure hangs in the air. Threads of light have no readable letters in them. Uriel stands waist-deep in the sea and never floats. Uriel is five hundred feet tall, the size of a skyscraper: next to Uriel, Sohu is as small as a bird, and in close shots Uriel's face or hands overfill the panel. Never show Uriel and Sohu at similar sizes unless Sohu is very close to us and Uriel is far behind her. No blood and no wounds. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames or sound effects. Where a reference image contains lettering, copy only its painting style. Reserve the quiet space by composing the scene so that these areas hold only simple background, painted right up to the panel borders. Keep faces, hands and important objects out of them. Sizes are rough shares of each panel. Panel 1: the top 30%, full width, over gold light. Panel 2: the top 30%, full width, over gold light. Panel 3: the top 30%, full width, over gold light. Panel 4: the top 24%, full width, over streaking storm cloud. Panel 5: the top 22%, full width, over white cloud. Output: `chapters/ch014/clean-art/page-011.png`.
 
 ## QC checklist
 - Art: it has no writing, balloons, boxes, frames or sound effects.

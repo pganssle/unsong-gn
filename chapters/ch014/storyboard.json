@@ -190,6 +190,10 @@
             {
               "text": "So how does God create the universe?",
               "anchor": "left, below"
+            },
+            {
+              "text": "If electricity went straight from a nuclear plant to the light bulb in your house, your light bulb would blow up.",
+              "anchor": "inset-top"
             }
           ],
           "sfx": [],
@@ -200,35 +204,6 @@
         },
         {
           "panel": 2,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-016",
-          "setting_time": "Aaron's essay",
-          "characters": [
-            {
-              "id": "char-001",
-              "outfit": "gray_blue_hoodie_glasses",
-              "expression": "singed",
-              "position": "center"
-            }
-          ],
-          "visual_description": "Aaron, chest up, in glasses, singed, hair on end, holds the smoking stump of a light bulb. Through the kitchen window behind him we can see that he has run a cable straight to a nuclear power station.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "If electricity went straight from a nuclear plant to the light bulb in your house, your light bulb would blow up.",
-              "anchor": "top"
-            }
-          ],
-          "sfx": [],
-          "source_span": "source/chapters/ch021.txt:L17-L19",
-          "critical_info_ids": [
-            "info-1401"
-          ]
-        },
-        {
-          "panel": 3,
           "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -257,7 +232,7 @@
           ]
         },
         {
-          "panel": 4,
+          "panel": 3,
           "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -858,6 +833,12 @@
               "type": "speech",
               "text": "Good morning.",
               "anchor": "left, below"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "KNOCK KNOCK.",
+              "anchor": "top-right"
             }
           ],
           "captions": [
@@ -890,10 +871,22 @@
           "visual_description": "Uriel's face, very close, filling the panel, enormously pleased with himself.",
           "dialogue": [
             {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "…what?",
+              "anchor": "top-left"
+            },
+            {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "KNOCK KNOCK.",
-              "anchor": "top"
+              "text": "LAST WEEK I SAID YOUR HOMEWORK ASSIGNMENT WAS TO LEARN EVERY LANGUAGE. DID YOU—",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Wait. What was with the knock knock?",
+              "anchor": "left, below"
             }
           ],
           "captions": [],
@@ -905,37 +898,6 @@
         },
         {
           "panel": 3,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-008",
-          "setting_time": "October 10, 1990",
-          "characters": [
-            {
-              "id": "char-009",
-              "outfit": "life_jacket_braids",
-              "expression": "not_ready_for_that",
-              "position": "center"
-            }
-          ],
-          "visual_description": "Sohu, chest up, has let out her breath. Whatever she was ready for, it wasn't that.",
-          "dialogue": [
-            {
-              "speaker": "char-009",
-              "type": "speech",
-              "text": "…what?",
-              "anchor": "top"
-            }
-          ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch022.txt:L3-L16",
-          "critical_info_ids": [
-            "info-1403"
-          ]
-        },
-        {
-          "panel": 4,
           "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -960,14 +922,20 @@
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "YOU HAVE SEEMED SOMEWHAT LOST RECENTLY. I BORROWED A HUMAN BOOK ON EDUCATION. IT SAYS THAT YOU SHOULD TELL JOKES THROUGHOUT YOUR LESSON.",
-              "anchor": "top-right"
+              "text": "YOU HAVE SEEMED SOMEWHAT LOST RECENTLY. I BORROWED A HUMAN BOOK ON EDUCATION. IT SAYS THAT IN ORDER TO KEEP CHILDREN ENGAGED, YOU SHOULD TELL JOKES THROUGHOUT YOUR LESSON.",
+              "anchor": "top-left"
             },
             {
               "speaker": "char-009",
               "type": "speech",
               "text": "And someone told you that was how jokes work?",
               "anchor": "left, below"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "NO, BUT I WAS ABLE TO FIGURE IT OUT MYSELF AFTER READING SEVERAL EXAMPLES.",
+              "anchor": "bottom-center"
             }
           ],
           "captions": [],
@@ -981,6 +949,117 @@
     },
     {
       "page": 8,
+      "layout_intent": "5-panel comedic back-and-forth grid: 2x2 medium/close-up alternating Sohu and Uriel over a wide bottom panel.",
+      "page_turn_beat": "Uriel insists it would be more efficient to start with the joke, setting up Sohu's actual knock-knock example on Page 9.",
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "Medium shot, Sohu on cloud gesturing patiently with open hands",
+          "characters": [
+            "char-009"
+          ],
+          "captions": [],
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "No. You have to—here, let me show you. Knock knock.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "shot": "Close-up, alabaster Uriel looking blankly down",
+          "characters": [
+            "char-008"
+          ],
+          "captions": [],
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-009",
+              "type": "off_panel",
+              "text": "Now you say ‘who’s there’. It’s a joke.",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "IT IS NOT VERY FUNNY.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "shot": "Medium shot, Sohu holding up one finger emphatically",
+          "characters": [
+            "char-009"
+          ],
+          "captions": [],
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "That’s not the joke. When I say ‘knock knock’, you say ‘who’s there?’ Knock knock.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "shot": "Close-up, deadpan unimpressed Uriel",
+          "characters": [
+            "char-008"
+          ],
+          "captions": [],
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "WHO’S THERE? THIS IS STILL NOT VERY FUNNY.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "shot": "Wide shot, Sohu waving hands in exasperation on cloud while colossal Uriel rests his chin on his hand",
+          "characters": [
+            "char-009",
+            "char-008"
+          ],
+          "captions": [],
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Slow down! I say knock knock. You say who’s there. I say a name. You say that same name, and then you add ‘who’. And then I make a joke.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I THINK IT WOULD BE MORE EFFICIENT IF YOU STARTED BY MAKING THE JOKE.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 9,
       "layout_intent": "Sohu teaches an archangel a knock knock joke.",
       "page_turn_beat": false,
       "panels": [
@@ -1004,7 +1083,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "When I say ‘knock knock’, you say ‘who’s there?’ Knock knock.",
+              "text": "It wouldn’t work that way! Knock knock!",
               "anchor": "top"
             }
           ],
@@ -1035,7 +1114,7 @@
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "WHO’S THERE? THIS IS STILL NOT VERY FUNNY.",
+              "text": "WHO’S THERE?",
               "anchor": "top"
             }
           ],
@@ -1068,6 +1147,12 @@
               "type": "speech",
               "text": "Avery.",
               "anchor": "top-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "AVERY WHO?",
+              "anchor": "top-center"
             },
             {
               "speaker": "char-009",
@@ -1160,7 +1245,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 10,
       "layout_intent": "Uriel's own joke, which isn't one.",
       "page_turn_beat": false,
       "panels": [
@@ -1334,7 +1419,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 11,
       "layout_intent": "Homework, and the two hands of God.",
       "page_turn_beat": false,
       "panels": [
@@ -1430,12 +1515,7 @@
               "anchor": "top"
             }
           ],
-          "captions": [
-            {
-              "text": "Was she disappointing him?",
-              "anchor": "bottom"
-            }
-          ],
+          "captions": [],
           "sfx": [],
           "source_span": "source/chapters/ch022.txt:L58-L66",
           "critical_info_ids": [
@@ -1525,7 +1605,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 12,
       "layout_intent": "The lesson stops in the middle of a list.",
       "page_turn_beat": true,
       "panels": [
@@ -1698,7 +1778,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 13,
       "layout_intent": "The visitor is polite.",
       "page_turn_beat": false,
       "panels": [
@@ -1803,7 +1883,7 @@
       ]
     },
     {
-      "page": 13,
+      "page": 14,
       "layout_intent": "First exchange: hurricane into Hell, and Hell into light.",
       "page_turn_beat": false,
       "panels": [
@@ -1932,7 +2012,7 @@
       ]
     },
     {
-      "page": 14,
+      "page": 15,
       "layout_intent": "Second exchange: chaos and ruin against the machine.",
       "page_turn_beat": false,
       "panels": [
@@ -2070,7 +2150,7 @@
       ]
     },
     {
-      "page": 15,
+      "page": 16,
       "layout_intent": "Third exchange: the letters give Sohu away.",
       "page_turn_beat": true,
       "panels": [
@@ -2224,7 +2304,7 @@
       ]
     },
     {
-      "page": 16,
+      "page": 17,
       "layout_intent": "He flies straight at her, and introduces himself.",
       "page_turn_beat": false,
       "panels": [
@@ -2365,7 +2445,7 @@
       ]
     },
     {
-      "page": 17,
+      "page": 18,
       "layout_intent": "All the light goes out of the world.",
       "page_turn_beat": false,
       "panels": [
@@ -2486,7 +2566,7 @@
       ]
     },
     {
-      "page": 18,
+      "page": 19,
       "layout_intent": "Thamiel tells her what Hell is.",
       "page_turn_beat": false,
       "panels": [
@@ -2622,7 +2702,7 @@
       ]
     },
     {
-      "page": 19,
+      "page": 20,
       "layout_intent": "Uriel watches, and does nothing.",
       "page_turn_beat": false,
       "panels": [
@@ -2790,7 +2870,7 @@
       ]
     },
     {
-      "page": 20,
+      "page": 21,
       "layout_intent": "Sohu forgives him, and asks to learn how to fight.",
       "page_turn_beat": false,
       "panels": [
