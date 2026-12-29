@@ -19,10 +19,11 @@
   ],
   "items": [
     {"voice": "caption", "at": [132, 134], "from": [1, "captions", 0], "breaks": [6, 6]},
-    {"voice": "caption", "at": [132, 822], "from": [1, "captions", 1], "breaks": [8, 6, 7, 6]},
-    {"voice": "caption", "at": [132, 1103], "from": [2, "captions", 0], "breaks": [2]},
-    {"voice": "caption", "at": [1065, 1103], "from": [3, "captions", 0], "breaks": [3]},
-    {"voice": "sfx", "at": [365, 2170], "from": [4, "sfx", 0], "breaks": [2], "size": 56, "angle": -8, "swell": 0.1, "colour": "cream"},
-    {"voice": "caption", "at": [1330, 2816], "from": [5, "captions", 0], "breaks": [5, 7]}
+    {"voice": "caption", "at": [132, 818], "from": [1, "captions", 1], "breaks": [5, 6, 5, 8]},
+    {"voice": "caption", "at": [132, 1103], "from": [2, "captions", 0], "breaks": [8, 8, 8]},
+    {"voice": "caption", "at": [1065, 1103], "from": [3, "captions", 0], "breaks": [9, 10, 10, 10], "size": 28, "lead": 34},
+    {"voice": "caption", "at": [132, 2055], "from": [4, "captions", 0], "breaks": [6, 6]},
+    {"voice": "sfx", "at": [370, 2325], "from": [4, "sfx", 0], "breaks": [2], "size": 56, "angle": -8, "swell": 0.1, "colour": "cream"},
+    {"voice": "caption", "at": [1460, 2705], "from": [5, "captions", 0], "breaks": [6, 5, 5, 5, 5], "size": 28, "lead": 34}
   ]
 }

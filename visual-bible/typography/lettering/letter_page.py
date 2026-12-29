@@ -278,6 +278,8 @@ class Item:
     join: str | None = None
     stands_for: str | None = None
     radio: bool = False
+    thought: bool = False
+    sms: bool = False
     tail_behind: bool = False
 
     @property
@@ -809,6 +811,18 @@ def radio_box_tail(item: Item, box: Box) -> tuple[Point, ...]:
     )
 
 
+def thought_outline(item: Item) -> tuple[Point, ...]:
+    """A scalloped cloud-like thought balloon contour."""
+    a, b = balloon_radii(item)
+    perimeter = math.pi * (3 * (a + b) - math.sqrt((3 * a + b) * (a + 3 * b)))
+    bumps = max(10, round(perimeter / 72))
+    t = np.linspace(0, 2 * math.pi, 720, endpoint=False)
+    wave = 1.0 + 0.045 * np.abs(np.sin(bumps * t / 2))
+    x = item.at[0] + a * wave * np.sign(np.cos(t)) * np.abs(np.cos(t)) ** (2 / ROUND)
+    y = item.at[1] + b * wave * np.sign(np.sin(t)) * np.abs(np.sin(t)) ** (2 / ROUND)
+    return tuple(zip(x.tolist(), y.tolist()))
+
+
 def balloon_outline(item: Item) -> tuple[Point, ...]:
     a, b = balloon_radii(item)
     t = np.linspace(0, 2 * math.pi, 720, endpoint=False)
@@ -973,9 +987,33 @@ def draw_item(art: Image.Image, item: Item) -> None:
 
     x0, y0, x1, y1 = box
     if item.voice == "speech":
-        joined_shape((balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
+        if item.thought:
+            joined_shape((thought_outline(item),), WHITE, INK, 3.5)
+            if item.tail:
+                start = np.array(item.at, float)
+                tip = np.array(item.tail, float)
+                a, b = balloon_radii(item)
+                away = tip - start
+                norm = float(np.linalg.norm(away))
+                if norm > 1e-6:
+                    u = away / norm
+                    reach = (abs(u[0] / a) ** ROUND + abs(u[1] / b) ** ROUND) ** (-1 / ROUND)
+                    edge_pt = start + u * (reach + 10)
+                    for share, radius in ((0.18, 12), (0.55, 8.5), (0.90, 5.5)):
+                        (px, py), r = up((tuple(edge_pt + (tip - edge_pt) * share),))[0], radius * SS
+                        draw.ellipse((px - r, py - r, px + r, py + r), fill=WHITE, outline=INK, width=round(3.0 * SS))
+        else:
+            joined_shape((balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
     elif item.voice in BOXES:
-        if item.radio:
+        if item.sms:
+            sms_blue: Colour = (25, 130, 252)
+            r = 26 * SS
+            p0, p1 = up(((x0, y0), (x1, y1)))
+            draw.rounded_rectangle([p0[0], p0[1], p1[0], p1[1]], radius=r, fill=sms_blue)
+            # Small iMessage-style tick at bottom-right
+            tick = up(((x1 - 24, y1 - 8), (x1 + 10, y1 + 4), (x1 - 4, y1 - 22)))
+            draw.polygon(tick, fill=sms_blue)
+        elif item.radio:
             joined_shape((radio_box_outline(box), *((radio_box_tail(item, box),) if item.tail else ())), BOXES[item.voice], INK, 3.5)
         else:
             draw.rectangle([*up(((x0, y0),))[0], *up(((x1, y1),))[0]], fill=BOXES[item.voice], outline=INK, width=4 * SS)
@@ -1001,6 +1039,7 @@ def draw_item(art: Image.Image, item: Item) -> None:
                 (px, py), r = up((tuple(start + away * (edge + (1 - edge) * share)),))[0], radius * SS
                 draw.ellipse((px - r, py - r, px + r, py + r), fill=FRAME_FILL[item.frame], outline=INK, width=round(2.5 * SS))
 
+    text_fill = WHITE if item.sms else INK
     cx, cy = text_centre(item)
     width, height = text_size(item)
     baseline = cy - height / 2 + capital_height(item)
@@ -1008,7 +1047,7 @@ def draw_item(art: Image.Image, item: Item) -> None:
         x = cx - (line_width(line, item) if VOICES[item.voice].centred else width) / 2
         px, py = up(((x, baseline),))[0]
         for piece in pieces(line, item):
-            draw.text((px, py - piece.rise), piece.text, font=piece.font, fill=INK, anchor="ls")
+            draw.text((px, py - piece.rise), piece.text, font=piece.font, fill=text_fill, anchor="ls")
             px += piece.advance
         baseline += type_size(item)[1]
     art.paste(big.resize((area[2] - area[0], area[3] - area[1]), Image.Resampling.LANCZOS), area[:2])

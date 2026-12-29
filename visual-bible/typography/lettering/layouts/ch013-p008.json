@@ -50,15 +50,17 @@
       "tail": [1298, 378]
     },
     {
-      "voice": "caption",
-      "at": [132, 1086],
-      "from": [3, "captions", 0],
-      "breaks": [4]
+      "voice": "speech",
+      "thought": true,
+      "at": [345, 1145],
+      "from": [3, "dialogue", 0],
+      "breaks": [4],
+      "tail": [450, 1265]
     },
     {
       "voice": "speech",
       "at": [1135, 1148],
-      "from": [3, "dialogue", 0],
+      "from": [3, "dialogue", 1],
       "breaks": [5, 3],
       "tail_from": [1265, 1185],
       "tail_width": 24,
