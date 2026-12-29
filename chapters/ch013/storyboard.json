@@ -932,25 +932,16 @@
     },
     {
       "page": 8,
-      "layout_intent": "Pirindiel opens the door.",
-      "page_turn_beat": false,
+      "layout_intent": "4-panel page: paired doorway & balcony panels over wide bare-room panel and merged wide conversation two-shot.",
+      "page_turn_beat": "Erica asks Pirindiel to help her board the California Zephyr.",
       "panels": [
         {
           "panel": 1,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "scene-to-scene",
-          "setting_id": "set-041",
-          "setting_time": "May 11, 2017, about noon",
+          "shot": "Medium close-up, Pirindiel peeking out door 3A",
           "characters": [
-            {
-              "id": "char-005",
-              "outfit": "denim_jacket_dim_halo",
-              "expression": "forlorn",
-              "position": "center"
-            }
+            "char-005"
           ],
-          "visual_description": "A cheap apartment door, open by a crack. One sad blue eye, half a haloed head and the bent tip of a wing show in the gap.",
+          "captions": [],
           "dialogue": [
             {
               "speaker": "char-005",
@@ -959,66 +950,50 @@
               "anchor": "top"
             }
           ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L34-L42",
-          "critical_info_ids": [
-            "info-1303"
-          ]
+          "sfx": []
         },
         {
           "panel": 2,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-041",
-          "setting_time": "May 11, 2017, about noon",
+          "shot": "Medium shot from doorway looking out, Erica waving with railing behind her waist and jet overhead",
           "characters": [
+            "char-004"
+          ],
+          "captions": [
             {
-              "id": "char-004",
-              "outfit": "plain_dark_tshirt_leather_jacket",
-              "expression": "hiding_a_smile",
-              "position": "center"
+              "text": "Angels weren’t very good at distinguishing human faces, but they never forgot a name.",
+              "anchor": "bottom-right"
             }
           ],
-          "visual_description": "Erica, chest up, on the walkway outside, waves with one hand and hides a smile. A huge airplane roars past low overhead.",
           "dialogue": [
             {
               "speaker": "char-004",
               "type": "speech",
-              "text": "Pirindiel. It’s me. Erica.",
-              "anchor": "top"
+              "text": "Pirindiel.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "It’s me.",
+              "anchor": "top-center"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "Erica.",
+              "anchor": "top-right"
             }
           ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L34-L42",
-          "critical_info_ids": [
-            "info-1303"
-          ]
+          "sfx": []
         },
         {
           "panel": 3,
-          "shot": "medium",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-041",
-          "setting_time": "May 11, 2017, about noon",
+          "shot": "Wide shot inside bare empty apartment, Erica glancing around room while Pirindiel rubs hands awkwardly",
           "characters": [
-            {
-              "id": "char-004",
-              "outfit": "plain_dark_tshirt_leather_jacket",
-              "expression": "looking_for_a_chair",
-              "position": "left"
-            },
-            {
-              "id": "char-005",
-              "outfit": "denim_jacket_dim_halo",
-              "expression": "anxious_host",
-              "position": "right"
-            }
+            "char-004",
+            "char-005"
           ],
-          "visual_description": "Inside, the one view of the room: four bare walls, a bare floor and a window. There's no furniture at all. Erica, at the left, waist up, turns slowly on the spot, looking for somewhere to sit. Pirindiel, at the right, waist up, wrings his hands, wings scraping both the wall and the ceiling, desperate to be a good host.",
+          "captions": [],
           "dialogue": [
             {
               "speaker": "char-004",
@@ -1033,137 +1008,113 @@
               "anchor": "top-right"
             }
           ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L34-L42",
-          "critical_info_ids": [
-            "info-1303"
-          ]
+          "sfx": []
         },
         {
           "panel": 4,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-041",
-          "setting_time": "May 11, 2017, about noon",
+          "shot": "Wide two-shot conversation in bare apartment",
           "characters": [
-            {
-              "id": "char-004",
-              "outfit": "plain_dark_tshirt_leather_jacket",
-              "expression": "brisk",
-              "position": "center"
-            }
+            "char-004",
+            "char-005"
           ],
-          "visual_description": "Erica, chest up, brisk and bright.",
+          "captions": [],
           "dialogue": [
             {
               "speaker": "char-004",
               "type": "speech",
               "text": "I need you to help me get on the California Zephyr.",
-              "anchor": "top"
-            }
-          ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L34-L42",
-          "critical_info_ids": [
-            "info-1303"
-          ]
-        },
-        {
-          "panel": 5,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-041",
-          "setting_time": "May 11, 2017, about noon",
-          "characters": [
-            {
-              "id": "char-005",
-              "outfit": "denim_jacket_dim_halo",
-              "expression": "truly_puzzled",
-              "position": "center"
-            }
-          ],
-          "visual_description": "Pirindiel, chest up, tilts his head, truly puzzled, halo slipping to one side.",
-          "dialogue": [
+              "anchor": "top-left"
+            },
             {
               "speaker": "char-005",
               "type": "speech",
               "text": "Aren’t you supposed to buy tickets?",
-              "anchor": "top"
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "The tickets are sold out months in advance, silly.",
+              "anchor": "middle-left"
             }
           ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L34-L42",
-          "critical_info_ids": [
-            "info-1303"
-          ]
+          "sfx": []
         }
       ]
     },
     {
       "page": 9,
-      "layout_intent": "What it means to be a fallen angel.",
-      "page_turn_beat": false,
+      "layout_intent": "3-tier page: dramatic falling angel splash over plummeting skyline panel and slumped Pirindiel in bare room.",
+      "page_turn_beat": "Why fallen angels can never take themselves lightly again.",
       "panels": [
         {
           "panel": 1,
-          "shot": "medium",
-          "angle": "high",
-          "transition": "scene-to-scene",
-          "setting_id": "set-043",
-          "setting_time": "Long ago",
+          "shot": "Wide dramatic shot, Pirindiel tumbling from golden clouds into dark storm clouds",
           "characters": [
-            {
-              "id": "char-005",
-              "outfit": "denim_jacket_dim_halo",
-              "expression": "weeping_for_the_world",
-              "position": "center"
-            }
+            "char-005"
           ],
-          "visual_description": "Pirindiel falls out of Heaven. He is huge in the frame, upside down, plunging toward us through torn golden clouds, hair and robe streaming upward, white feathers tearing loose, one hand still stretched back toward the light. He isn't screaming. He's looking down past us at the earth, where tiny fires burn, and he's weeping for it.",
-          "dialogue": [],
           "captions": [
             {
-              "text": "Angels fly because they take themselves lightly. But what happens when an angel sees too much of the suffering of the world?",
+              "text": "Pirindiel was a fallen angel. Not a demon, mind you. The difference between a demon and a fallen angel is the difference between a submarine captain and a sailor who’s pushed off the deck of a ship without a life jacket.",
               "anchor": "top-left"
             },
             {
-              "text": "The difference between a demon and a fallen angel is the difference between a submarine captain and a sailor who’s pushed off the deck without a life jacket.",
+              "text": "G. K. Chesterton said that angels fly because they take themselves lightly. But what happens when an angel sees too much, gets too weighed down by the sins and suffering of the world?",
               "anchor": "bottom-right"
             }
           ],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L43-L50",
-          "critical_info_ids": [
-            "info-1303"
-          ]
+          "dialogue": [],
+          "sfx": []
         },
         {
           "panel": 2,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-041",
-          "setting_time": "May 11, 2017, about noon",
+          "shot": "Wide shot, weakening angel plummeting past storm clouds toward modern city skyline",
           "characters": [
+            "char-005"
+          ],
+          "captions": [
             {
-              "id": "char-004",
-              "outfit": "plain_dark_tshirt_leather_jacket",
-              "expression": "total_sincerity",
-              "position": "left"
-            },
-            {
-              "id": "char-005",
-              "outfit": "denim_jacket_dim_halo",
-              "expression": "like_a_child",
-              "position": "right"
+              "text": "The clouds stop supporting his weight, the wings that bore him aloft in the days of Abraham and Moses grow weaker, and he plummets earthward.",
+              "anchor": "top-left"
             }
           ],
-          "visual_description": "Back in the bare room. Erica, at the left, chest up, an arm around as much of him as she can reach, explains with total sincerity. Pirindiel, at the right, stooping, listens like a child.",
+          "dialogue": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "shot": "Wide shot, Pirindiel slumped on bare apartment floor with drooping wings",
+          "characters": [
+            "char-005"
+          ],
+          "captions": [
+            {
+              "text": "There, he gets stuck in a vicious cycle. No matter how cynical and jaded an angel becomes, it’s never enough. Angelic brains, or souls, or whatever they have, just aren’t built to hold the proper amount of cynicism for dealing with earthly existence.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "They end up hopelessly confused and constantly disappointed by everything around them, with almost no ability to adjust. There they will never take themselves lightly again.",
+              "anchor": "top-right"
+            }
+          ],
+          "dialogue": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "layout_intent": "2-tier spacious conversation page with generous headroom for normal-size speech balloons.",
+      "page_turn_beat": "Erica comforts sheepish Pirindiel and launches into her plan.",
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "Wide two-shot, Erica gesturing animatedly while Pirindiel touches neck sheepishly",
+          "characters": [
+            "char-004",
+            "char-005"
+          ],
+          "captions": [],
           "dialogue": [
             {
               "speaker": "char-005",
@@ -1184,35 +1135,16 @@
               "anchor": "middle-right"
             }
           ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L43-L50",
-          "critical_info_ids": [
-            "info-1303"
-          ]
+          "sfx": []
         },
         {
-          "panel": 3,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-041",
-          "setting_time": "May 11, 2017, about noon",
+          "panel": 2,
+          "shot": "Closer warm two-shot, Erica smiling warmly with hand on embarrassed Pirindiel's arm",
           "characters": [
-            {
-              "id": "char-004",
-              "outfit": "plain_dark_tshirt_leather_jacket",
-              "expression": "guilty_flicker",
-              "position": "left"
-            },
-            {
-              "id": "char-005",
-              "outfit": "denim_jacket_dim_halo",
-              "expression": "embarrassed",
-              "position": "right"
-            }
+            "char-004",
+            "char-005"
           ],
-          "visual_description": "Pirindiel, chest up, eyes lowered, embarrassed at his own ignorance. Behind him at the left Erica's smile has slipped for a second. She does like him.",
+          "captions": [],
           "dialogue": [
             {
               "speaker": "char-004",
@@ -1224,115 +1156,148 @@
               "speaker": "char-004",
               "type": "speech",
               "text": "Now, here’s what I need you to do…",
-              "anchor": "bottom-left"
+              "anchor": "middle-left"
             }
           ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L43-L50",
-          "critical_info_ids": [
-            "info-1303"
-          ]
-        }
-      ]
-    },
-    {
-      "page": 10,
-      "layout_intent": "The last fast train in America, and why there's only one.",
-      "page_turn_beat": false,
-      "panels": [
-        {
-          "panel": 1,
-          "shot": "medium",
-          "angle": "eye-level",
-          "transition": "scene-to-scene",
-          "setting_id": "set-042",
-          "setting_time": "Late 1980s",
-          "characters": [],
-          "visual_description": "The late 1980s. A gleaming silver train noses out of a tunnel into sunrise. In front of it, large, chest up, cheering workers in hard hats of every color hug each other. At the right edge a tall figure in a dark cloak with white hair stands with their back to us, one hand resting on the engine.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "Planes only flew if Uriel was having a really good day. So the Comet King built a railroad from San Francisco to the Atlantic.",
-              "anchor": "top"
-            }
-          ],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L51-L53",
-          "critical_info_ids": [
-            "info-1304"
-          ]
-        },
-        {
-          "panel": 2,
-          "shot": "medium close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-042",
-          "setting_time": "1990s",
-          "characters": [],
-          "visual_description": "A burning prairie at dusk. A warlord in football pads and a crown of twisted road signs with no writing, chest up, grins and holds out an open palm for the toll. Riders wait behind him.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "Then the Comet King died. Warlords took the Midwest, and wanted tolls.",
-              "anchor": "top"
-            }
-          ],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L51-L53",
-          "critical_info_ids": [
-            "info-1304"
-          ]
-        },
-        {
-          "panel": 3,
-          "shot": "medium close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-042",
-          "setting_time": "2000s",
-          "characters": [],
-          "visual_description": "Desert night. A long line of silent figures in red hoods, chest up, stands along the track with lanterns, faces lost in shadow, as the train's light passes over them.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "The Other King seized Nevada, and demanded another toll.",
-              "anchor": "top"
-            }
-          ],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L51-L53",
-          "critical_info_ids": [
-            "info-1304"
-          ]
-        },
-        {
-          "panel": 4,
-          "shot": "medium",
-          "angle": "low",
-          "transition": "action-to-action",
-          "setting_id": "set-042",
-          "setting_time": "2017",
-          "characters": [],
-          "visual_description": "Today. The same train, scarred, armored and patched, bursts straight toward us out of the dark with one headlamp blazing. In the cab window the driver's tired, stubborn face.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "Now the Zephyr was down to one trip a week. The tickets sold out months in advance.",
-              "anchor": "top"
-            }
-          ],
-          "sfx": [],
-          "source_span": "source/chapters/ch020.txt:L51-L53",
-          "critical_info_ids": [
-            "info-1304"
-          ]
+          "sfx": []
         }
       ]
     },
     {
       "page": 11,
+      "layout_intent": "4-panel historical sequence: warped highway/jet, Comet King blueprints, US rail map, Motive Name refit.",
+      "page_turn_beat": "The golden five years of the Comet King's high-speed railroad.",
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "Wide surreal landscape, warped Midwest highway and grounded jet under Uriel's silhouette",
+          "characters": [],
+          "captions": [
+            {
+              "text": "It had taken a kabbalistic rearrangement of the Midwest’s spatial coordinate system, plus a collapse of technology so profound that airplanes were only able to fly if Uriel was having a really good day – but America had finally gotten its act together and created a decent rail system.",
+              "anchor": "top-left"
+            }
+          ],
+          "dialogue": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "shot": "Medium shot, Comet King leaning over rail blueprints with officials",
+          "characters": [],
+          "captions": [
+            {
+              "text": "As usual, it was the Comet King who had made it happen, brokering an agreement to upgrade one of the old Amtrak routes into a true high-speed railroad like the ones they’d had for decades in Asia.",
+              "anchor": "top"
+            }
+          ],
+          "dialogue": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "shot": "Stylized watercolor US map tracing golden route from SF to Atlantic",
+          "characters": [],
+          "captions": [
+            {
+              "text": "It started in San Francisco, crossed Nevada and Utah, continued on to Denver a hop and a skip from the Comet King’s capital in Colorado Springs, cut straight through the Midwest, and ended up on the Atlantic Coast.",
+              "anchor": "top"
+            }
+          ],
+          "dialogue": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "shot": "Wide shot, engineers and kabbalists inscribing Motive Name runes onto silver Zephyr",
+          "characters": [],
+          "captions": [
+            {
+              "text": "That worked for about five years. Then there had been another sudden drop in the efficiency of technology, and parts of the route needed costly refitting to use the Motive Name.",
+              "anchor": "top-left"
+            }
+          ],
+          "dialogue": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "4-panel sequence: smoking Midwest ruins, Nevada Other King banners, Appalachian guerrillas + scarred Zephyr, Erica's plan.",
+      "page_turn_beat": "Erica asks Pirindiel to fly her onto the moving Zephyr.",
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "Medium wide, smoking Midwest ruins with warlord tollgates",
+          "characters": [],
+          "captions": [
+            {
+              "text": "Then the Comet King died and the security situation went to hell, in some cases literally. The smoking ruins of the Midwest had been taken over by warlords and barbarian chiefdoms who wanted tolls to pass their territory.",
+              "anchor": "top"
+            }
+          ],
+          "dialogue": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "shot": "Medium wide, Nevada Other King banners with distant Colorado siege fires",
+          "characters": [],
+          "captions": [
+            {
+              "text": "The Other King seized Nevada and demanded another toll plus the promise that the train wouldn’t be used to lift the siege of the West children in Colorado.",
+              "anchor": "top"
+            }
+          ],
+          "dialogue": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "shot": "Wide panorama, foggy Appalachian guerrillas transitioning into scarred armored California Zephyr",
+          "characters": [],
+          "captions": [
+            {
+              "text": "The smouldering conflict that had troubled the East Coast after the election of 2000 had devolved into guerilla warfare that made the whole Appalachian area dangerous.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Now the Zephyr was down to one trip a week. Out of California on a Thursday afternoon, into DC Friday morning, then back in California by Saturday night. The tickets were expensive and sold out months in advance.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "dialogue": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "shot": "Wide two-shot in bare apartment, Erica explaining plan to anxious Pirindiel",
+          "characters": [
+            "char-004",
+            "char-005"
+          ],
+          "captions": [],
+          "dialogue": [
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "The Zephyr is going to leave the station in about two hours. The train is guarded at the station to make sure nobody climbs into the storage cars. But after it starts moving, there’s no problem.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-004",
+              "type": "speech",
+              "text": "I just need you to fly me onto the train as it leaves the station. I can take it from there.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 13,
       "layout_intent": "Erica offers a fallen angel a drink.",
       "page_turn_beat": false,
       "panels": [
@@ -1430,8 +1395,12 @@
           ],
           "captions": [
             {
-              "text": "He was right. Churches had very strict policies on giving holy water to angels. Erica had only gotten a vial by seducing a seminary student and promising not to do exactly what she was doing right now.",
-              "anchor": "bottom"
+              "text": "He was right. Churches had very strict policies on giving holy water to angels.",
+              "anchor": "left"
+            },
+            {
+              "text": "Erica had only gotten a vial by seducing a seminary student and promising not to do exactly what she was doing right now.",
+              "anchor": "bottom-left"
             }
           ],
           "sfx": [],
@@ -1467,8 +1436,12 @@
           ],
           "captions": [
             {
-              "text": "Sort of really. Erica’s sometime boyfriend, Brian Young, had left Ithaca three months ago to find BOOJUM, the terrorist cell that had already killed one President.",
-              "anchor": "bottom"
+              "text": "Sort of really.",
+              "anchor": "middle-right"
+            },
+            {
+              "text": "Erica’s sometime boyfriend, Brian Young, had left Ithaca three months ago to find BOOJUM, the terrorist cell that had already killed one President.",
+              "anchor": "bottom-right"
             }
           ],
           "sfx": [],
@@ -1510,7 +1483,7 @@
           ],
           "captions": [
             {
-              "text": "If UNSONG was looking for her, BOOJUM probably knew a thing or two about avoiding manhunts.",
+              "text": "If UNSONG was looking for her, she had better get as far away as she could. And if Brian really was with BOOJUM, they probably knew how to avoid a manhunt.",
               "anchor": "top-left"
             },
             {
@@ -1528,7 +1501,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 14,
       "layout_intent": "For a few seconds, Pirindiel flies.",
       "page_turn_beat": false,
       "panels": [
@@ -1570,7 +1543,7 @@
       ]
     },
     {
-      "page": 13,
+      "page": 15,
       "layout_intent": "Erica is safe. The angel she used is left behind.",
       "page_turn_beat": false,
       "panels": [
