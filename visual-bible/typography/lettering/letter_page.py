@@ -512,7 +512,7 @@ def outer_box(item: Item) -> Box:
     width, height = text_size(item)
     if item.voice == "speech":
         a, b = balloon_radii(item)
-        extra = RADIO_SPIKE if item.radio else 0
+        extra = RADIO_SPIKE if item.radio else (28 if item.thought else 0)
         return x - a - extra, y - b - extra, x + a + extra, y + b + extra
     if item.voice in BOXES:
         w, h = item.bubble or (width + 2 * voice.pad_x, height + 2 * voice.pad_y)
@@ -812,15 +812,57 @@ def radio_box_tail(item: Item, box: Box) -> tuple[Point, ...]:
 
 
 def thought_outline(item: Item) -> tuple[Point, ...]:
-    """A scalloped cloud-like thought balloon contour."""
+    """A classic comic fluffy cloud thought balloon with rounded outward puffs and crisp inward cusps."""
     a, b = balloon_radii(item)
     perimeter = math.pi * (3 * (a + b) - math.sqrt((3 * a + b) * (a + 3 * b)))
-    bumps = max(10, round(perimeter / 72))
-    t = np.linspace(0, 2 * math.pi, 720, endpoint=False)
-    wave = 1.0 + 0.045 * np.abs(np.sin(bumps * t / 2))
-    x = item.at[0] + a * wave * np.sign(np.cos(t)) * np.abs(np.cos(t)) ** (2 / ROUND)
-    y = item.at[1] + b * wave * np.sign(np.sin(t)) * np.abs(np.sin(t)) ** (2 / ROUND)
-    return tuple(zip(x.tolist(), y.tolist()))
+    puffs = max(10, round(perimeter / 84))
+    # Place puff centres evenly by arc-length around a slightly inset superellipse,
+    # then trace the outer envelope of those overlapping circles for crisp inward cusps.
+    t_dense = np.linspace(0, 2 * math.pi, 1440, endpoint=False)
+    ia, ib = a * 0.90, b * 0.86
+    rx = item.at[0] + ia * np.sign(np.cos(t_dense)) * np.abs(np.cos(t_dense)) ** (2 / ROUND)
+    ry = item.at[1] + ib * np.sign(np.sin(t_dense)) * np.abs(np.sin(t_dense)) ** (2 / ROUND)
+    arc = np.concatenate([[0.0], np.cumsum(np.hypot(np.diff(rx, append=rx[0]), np.diff(ry, append=ry[0])))])
+    targets = np.linspace(0.0, arc[-1], puffs, endpoint=False)
+    cx = np.interp(targets, arc[:-1], rx)
+    cy = np.interp(targets, arc[:-1], ry)
+    chord = arc[-1] / puffs
+    radius = chord * 0.64
+
+    pts: list[Point] = []
+    n = len(cx)
+    for i in range(n):
+        c0 = np.array([cx[i], cy[i]])
+        c_prev = np.array([cx[(i - 1) % n], cy[(i - 1) % n]])
+        c_next = np.array([cx[(i + 1) % n], cy[(i + 1) % n]])
+
+        def outer_intersection(ca: np.ndarray, cb: np.ndarray) -> np.ndarray:
+            d = cb - ca
+            dist = float(np.linalg.norm(d))
+            mid = (ca + cb) / 2
+            h = math.sqrt(max(radius * radius - (dist / 2) ** 2, 1.0))
+            # Normal pointing outward from balloon centre
+            nrm = np.array([d[1], -d[0]]) / max(dist, 1e-6)
+            p1, p2 = mid + nrm * h, mid - nrm * h
+            centre = np.array(item.at, float)
+            return p1 if np.linalg.norm(p1 - centre) > np.linalg.norm(p2 - centre) else p2
+
+        p_start = outer_intersection(c_prev, c0)
+        p_end = outer_intersection(c0, c_next)
+        a0 = math.atan2(p_start[1] - c0[1], p_start[0] - c0[0])
+        a1 = math.atan2(p_end[1] - c0[1], p_end[0] - c0[0])
+        # Choose the arc that bulges outward from the balloon centre
+        diff_ccw = (a1 - a0) % (2 * math.pi)
+        mid_ccw = c0 + radius * np.array([math.cos(a0 + diff_ccw / 2), math.sin(a0 + diff_ccw / 2)])
+        mid_cw = c0 + radius * np.array([math.cos(a0 - (2 * math.pi - diff_ccw) / 2), math.sin(a0 - (2 * math.pi - diff_ccw) / 2)])
+        centre = np.array(item.at, float)
+        if np.linalg.norm(mid_ccw - centre) >= np.linalg.norm(mid_cw - centre):
+            angles = np.linspace(a0, a0 + diff_ccw, 24, endpoint=False)
+        else:
+            angles = np.linspace(a0, a0 - (2 * math.pi - diff_ccw), 24, endpoint=False)
+        for ang in angles:
+            pts.append((float(c0[0] + radius * math.cos(ang)), float(c0[1] + radius * math.sin(ang))))
+    return tuple(pts)
 
 
 def balloon_outline(item: Item) -> tuple[Point, ...]:
@@ -998,8 +1040,8 @@ def draw_item(art: Image.Image, item: Item) -> None:
                 if norm > 1e-6:
                     u = away / norm
                     reach = (abs(u[0] / a) ** ROUND + abs(u[1] / b) ** ROUND) ** (-1 / ROUND)
-                    edge_pt = start + u * (reach + 10)
-                    for share, radius in ((0.18, 12), (0.55, 8.5), (0.90, 5.5)):
+                    edge_pt = start + u * (reach + 26)
+                    for share, radius in ((0.16, 11), (0.54, 8), (0.90, 5)):
                         (px, py), r = up((tuple(edge_pt + (tip - edge_pt) * share),))[0], radius * SS
                         draw.ellipse((px - r, py - r, px + r, py + r), fill=WHITE, outline=INK, width=round(3.0 * SS))
         else:
