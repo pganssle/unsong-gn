@@ -41,11 +41,16 @@ Keep plain cream paper margins (`#F8F1E2`) unless a full-bleed panel intentional
 - Erica wears a studded black leather punk jacket over a plain dark charcoal shirt with zero print or letters, which avoids garbled generated shirt text.
 - Zoe Farr wears a tight pink t-shirt with a single upright dark Hebrew yud (`י`).
 - Aaron wears his glasses through `ch007` Page 7 Panel 1, and they are permanently off from `ch007` Page 7 Panel 2 onward after he speaks the Vision Name.
-- Living real-world figures (such as Peter Singer in `ch007`) should be drawn as generic period-appropriate figures rather than real-person likenesses, and graphic depictions of violence or bodies should be avoided.
+- **Sohu's cottage in the hurricane**: Canonically reshaped by Uriel from cloud-stuff into a solid **wooden cottage** perched on her cloud from `ch014` onward (proper cottage scale — doorway roughly 2× taller than 8-year-old Sohu). Keep it wooden in all subsequent appearances.
+- Real-world public figures (such as Peter Singer in `ch007`, or historical figures like Richard Nixon and Edward Teller) should be drawn as recognizable period-accurate likenesses rather than generic stand-ins. Avoid gratuitous gore while keeping plot-relevant stakes honest.
 
 ## Writing and storyboarding
 
-Follow show-don't-tell and cut captions that repeat what the art already shows. Target `≤ 80` caption words per page, including titles and verses, written as crisp comic narration rather than raw novel paragraphs. For ensemble scenes around a table, seat people naturally on both sides with over-the-shoulder shots and foreground silhouettes instead of lining everyone up on one side facing the reader.
+- **Fidelity first (no arbitrary word caps):** Preserve Scott Alexander's arguments, jokes, comedic back-and-forths, extended metaphors (e.g., *Stevensite Standard* / First Crusade, *fish in water*), background setups, and recurring refrains (*"This is not a coincidence because nothing is ever a coincidence"*) verbatim. Do **not** compress or paraphrase vivid prose to hit a word-count target — add pages freely whenever a text-heavy interlude or rapid dialogue exchange needs breathing room.
+- **Show-don't-tell scope:** Apply show-don't-tell strictly to literal physical beats that the art already depicts (outfits, scenery, literal actions like vaulting a fence or sidestepping a cop), never to metaphors, irony, or narrator voice where the humor or meaning lives in the wording.
+- **Cold-reader check:** Before painting, read the storyboard as someone who has never read *Unsong* — verify every joke has its setup, every named reference (e.g., BOOJUM, holy water) has enough context to land, and every reaction shot has a clear visible cause.
+- **Internal thoughts, acting, and screens:** Do not put a character's internal question (*"Where did he sit?"*, *"Was she disappointing him?"*) in a third-person narration box; use a first-person thought bubble (`"thought": true`) or leave emotional beats unspoken to facial acting. Render text messages in period-accurate SMS bubbles (`"sms": true`) rather than generic voiceover boxes, and show key websites diegetically via lettering.
+- **Ensemble staging:** Seat people naturally on both sides of a table with over-the-shoulder shots and foreground silhouettes instead of lining everyone up on one side facing the reader.
 
 ## Production and 6-voice lettering pipeline
 
@@ -53,9 +58,9 @@ The target edition is a `2048 × 3072 px` (2:3 vertical portrait) screen and tab
 
 The locked 6-voice lettering system passed final independent typography review; full specs live in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`:
 
-1. Human dialogue: custom `UnsongComic` v6 (`Regular` and `Bold Italic` for shouts or emphasis, automatic OpenType `calt` crossbar-`I`, `[ ]` kept for Nixon). Only Uriel speaks in all-caps/small-caps, so mark human stress for Bold Italic.
-2. Voiceover dialogue (off-scene or flashback speaker): rectangular box with no tail, `UnsongComic`, pale cool-white tint (`#E8F0F7`).
-3. First-person narration: `Futura Std Book` (`Oblique` for publication titles), left-aligned ragged-right on warm parchment (`#F6ECD8`).
+1. Human dialogue: custom `UnsongComic` v6 (`Regular` and `Bold Italic` for shouts or emphasis, automatic OpenType `calt` crossbar-`I`, `[ ]` kept for Nixon). Only Uriel speaks in all-caps/small-caps, so mark human stress for Bold Italic. Use `"thought": true` for scalloped comic thought bubbles with trailing dots.
+2. Voiceover dialogue (off-scene or flashback speaker): rectangular box with no tail, `UnsongComic`, pale cool-white tint (`#E8F0F7`). For period-accurate text messages, use `"voice": "caption", "sms": true` (rounded blue 2017 iMessage bubble with white sans-serif text).
+3. First-person narration: `Futura Std Book` (`Oblique` for publication titles), left-aligned ragged-right on warm parchment (`#F6ECD8`). Keep caption font sizes uniform across a page rather than shrinking individual boxes to cram text.
 4. Telepathy: upright `Adobe Caslon Pro Regular`, no `[ ]` brackets, inside ornate scalloped Art Deco gold-filigree frames (`telepathy-frame-blue.png` for Ana, `telepathy-frame-cream.png` for Aaron) with floating circular thought-bubble dots rather than pointed speech tails.
-5. Archangel Uriel (`U6`): `Adobe Caslon Pro Bold` / `Semibold` Title-Case Small-Caps in square double-gilt pale ivory plaques with a unified gold tail.
+5. Archangel Uriel (`U6`): `Adobe Caslon Pro Bold` / `Semibold` Title-Case Small-Caps in square double-gilt pale ivory plaques with a unified gold tail. Keep Uriel's font size generous (typically `32–42 pt` with tight plaque padding) because serif small-caps are harder to read when shrunk.
 6. Scripture (`B1`): `Adobe Garamond Pro` Classic Renaissance Bible with a rubricated crimson drop-cap.

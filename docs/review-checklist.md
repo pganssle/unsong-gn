@@ -37,7 +37,10 @@ Look for worn plaster, visible wood grain, light with a clear direction, muted c
 
 ## 5. Words
 
-- Follow show-don't-tell and cut captions that repeat what the picture already shows. Keep to about 80 caption words per page in fresh wording rather than long runs copied from the novel.
+- **Fidelity over brevity:** Preserve Scott Alexander's arguments, jokes, comedic back-and-forths, extended metaphors, and recurring refrains verbatim — do **not** abridge or paraphrase to hit an arbitrary word cap; add pages instead. Apply show-don't-tell strictly to literal visible action, outfits, and scenery that the art already shows.
+- **Cold-reader check:** Read the page as someone who has never read *Unsong*. Verify every joke has its setup, every named reference has enough context to make sense, and every reaction shot has a clear visible cause.
+- **Thoughts, acting, and SMS:** Do not put a character's internal question in a third-person narration box; use a first-person thought bubble (`"thought": true`) or leave it unspoken to facial acting. Render text messages with `"sms": true` (2017 iMessage bubble) rather than generic voiceover boxes.
+- **Sizing & legibility:** Keep caption font sizes uniform across a page, and keep Uriel's plaques generously sized (typically `32–42 pt` with tight padding) so serif small-caps stay easy to read.
 - Copy quotations from real people verbatim.
 - Balloons must read in spoken order: top to bottom, then left to right.
 - Keep each tail short and unobtrusive, pointing in the general direction of the speaker's head (stopping cleanly outside the head or shoulder outline). Use straight wedges (`bend: 0`) for short direct drops (< ~140 px), gentle outward curves (`|bend|` around `0.15–0.32`) for longer or sweeping tails, explicit `tail_from` rim anchors, and `tail_width` scaled to the balloon (~22–40 px). Never run a tail across hair, a face, or a chin.
