@@ -2,7 +2,7 @@
   "chapter": "ch018",
   "title": "Interlude ז: Man On The Sphere",
   "status": "draft_for_review",
-  "source_page_script": "chapters/ch018/page-script.json",
+  "source_page_script": "chapters/ch018/page-script.md",
   "reading_direction": "left-to-right",
   "pages": [
     {
@@ -22,16 +22,20 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "“Let’s play Twister, let’s play Risk. See you in Heaven if you make the list.” —R.E.M., “Man On The Sphere”",
+              "text": "“Let’s play Twister, let’s play Risk. See you in Heaven if you make the list.” — R.E.M., “Man On The Sphere”",
               "anchor": "top-left"
             },
             {
-              "text": "They say that March comes in like a lion and goes out like a lamb. March 1969 was more like this.",
+              "text": "“I believe that this nation should commit itself to achieving the goal, until we’ve landed on the moon, of preventing this decade from ending” — @vesselofspirit",
+              "anchor": "top-right"
+            },
+            {
+              "text": "They say that March comes in like a lion and goes out like a lamb. March 1969 had been more like one of those Biblical angels with four lion heads and four lamb heads and a couple dragon heads for good measure, all spinning within a gigantic flaming wheel, and if you met its gaze for too long then you died.",
               "anchor": "left, below"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L3-L15",
+          "source_span": "source/chapters/ch026.txt:L3-L12",
           "critical_info_ids": [
             "info-1801"
           ]
@@ -48,12 +52,12 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Entire weeks repeated themselves, or skipped around, or moved backwards.",
+              "text": "Entire weeks repeated themselves, or skipped around, or moved backwards. Nobody knew how long it lasted. Probably had been different lengths of time for each person, each shunted on their own separate timelines into weird calendrical eddies and whorls.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L3-L15",
+          "source_span": "source/chapters/ch026.txt:L13-L14",
           "critical_info_ids": [
             "info-1801"
           ]
@@ -66,16 +70,24 @@
           "setting_id": "set-012",
           "setting_time": "March 1969",
           "characters": [],
-          "visual_description": "A farmer, chest up, hat in hand, stares up at a completely blank, flat gray sky, with one neat rectangle of lighter gray in the middle of it.",
+          "visual_description": "A farmer, chest up, hat in hand, stares up at a completely blank, flat gray sky with one neat rectangle of lighter gray in the middle of it. Beside him, a farm dog and a rooster open their mouths in bewildered distress.",
           "dialogue": [],
-          "captions": [],
-          "sfx": [
+          "captions": [
+            {
+              "text": "There was a week when the weather stopped, and it was an even twenty-two degrees Celsius across the entire planet. The heavens turned gray.",
+              "anchor": "top"
+            },
             {
               "text": "sky.smh not found, please repent transgressions and try again",
-              "anchor": "in the rectangle in the sky"
+              "anchor": "lettered directly into the rectangle in the sky"
+            },
+            {
+              "text": "All animal cries were replaced by discordant buzzing sounds.",
+              "anchor": "bottom"
             }
           ],
-          "source_span": "source/chapters/ch026.txt:L3-L15",
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L13",
           "critical_info_ids": [
             "info-1801"
           ]
@@ -88,16 +100,20 @@
           "setting_id": "set-012",
           "setting_time": "March 1969",
           "characters": [],
-          "visual_description": "A crowded bus, everyone close together, chest up, faces of every kind. Each of them looks out of the window with the same soft, faraway, sorrowful eyes.",
+          "visual_description": "A crowded bus, everyone close together, chest up, faces of every kind—gray-haired middle-aged passengers beside others who look unnaturally young. Each of them looks out of the window with the same soft, faraway, sorrowful eyes.",
           "dialogue": [],
           "captions": [
             {
-              "text": "For an infinitely long moment they had touched Eternity. They didn’t want to talk about it.",
+              "text": "Some people who had started off middle-aged ended the month with gray hair and soft, infinitely sorrowful voices. Others seemed to have grown younger.",
               "anchor": "top"
+            },
+            {
+              "text": "Most people looked about the same, but you could tell things had happened they didn’t want to talk about, days repeated dozens of times or weeks that happened backwards, or moments when timelessness had briefly encroached on time and for an infinitely long moment they had touched Eternity.",
+              "anchor": "bottom"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L3-L15",
+          "source_span": "source/chapters/ch026.txt:L14",
           "critical_info_ids": [
             "info-1801"
           ]
@@ -106,29 +122,27 @@
     },
     {
       "page": 2,
-      "layout_intent": "Uriel apologizes for the inconvenience.",
+      "layout_intent": "Uriel's communiques: Taiwan and the number eight.",
       "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
-          "shot": "medium close-up",
+          "shot": "medium",
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-012",
           "setting_time": "March 1969",
           "characters": [],
-          "visual_description": "A home cook, right of center, chest up, has cut open an enormous pumpkin on the kitchen table and is reading the inside of it with a sinking heart.",
-          "dialogue": [
+          "visual_description": "On a twilight city street, commuters stop and gaze upward at faint glowing gold bands across the sky and a crimson-streaked moon rising behind apartment roofs, while a greengrocer stands beside a monstrously oversized squash on his cart.",
+          "dialogue": [],
+          "captions": [
             {
-              "speaker": "char-008",
-              "type": "off_panel",
-              "text": "DUE TO SYSTEM RESOURCES SHORTAGES, THE ISLAND OF TAIWAN HAS BEEN CANCELLED. WE APOLOGIZE FOR THE INCONVENIENCE.",
-              "anchor": "left"
+              "text": "The bizarre communiques from the archangel Uriel had become an accepted feature of daily life. Sometimes they would appear in the sky, or writ in blood on the surface of the moon, or spoken in unexpected phone calls to world leaders with unlisted numbers, or spotted on vegetables that had grown to enormous size. The news was rarely good.",
+              "anchor": "top"
             }
           ],
-          "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L15-L19",
+          "source_span": "source/chapters/ch026.txt:L15",
           "critical_info_ids": [
             "info-1801"
           ]
@@ -141,66 +155,42 @@
           "setting_id": "set-012",
           "setting_time": "March 1969",
           "characters": [],
-          "visual_description": "A world leader in pajamas, chest up, in a canopy bed, listens to a ringing red telephone at arm's length. Behind him his wife is turning the clock to face the wall.",
+          "visual_description": "A home cook, right of center, chest up, has cut open an enormous pumpkin on the kitchen table and stares with a sinking heart at pale carved markings along its glowing orange rind.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "type": "off_panel",
-              "text": "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING FOR EMERGENCY REPAIRS. PLEASE TURN ALL CLOCK FACES AWAY FROM YOU. AS COMPENSATION FOR YOUR TROUBLES, WE HAVE CURED ALL VALVULAR HEART DISEASE.",
-              "anchor": "top"
+              "type": "diegetic_plaque",
+              "text": "DUE TO SYSTEM RESOURCES SHORTAGES, THE ISLAND OF TAIWAN HAS BEEN CANCELLED. WE APOLOGIZE FOR THE INCONVENIENCE.",
+              "anchor": "left, linked to the carved pumpkin"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L15-L19",
+          "source_span": "source/chapters/ch026.txt:L16",
           "critical_info_ids": [
             "info-1801"
           ]
         },
         {
           "panel": 3,
-          "shot": "close-up",
+          "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-012",
           "setting_time": "March 1969",
           "characters": [],
-          "visual_description": "A doctor, chest up, holds an X-ray up to the light, counts, stops, and counts again.",
+          "visual_description": "A world leader in pajamas, chest up, in a canopy bed, holds an unlisted red telephone at arm's length with wide eyes. Behind him his wife is turning the bedside clock to face the wall.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "type": "off_panel",
-              "text": "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT. THE PREVALENCE OF SKELETAL DISEASES WILL NOT CHANGE. HOWEVER, DIFFERENT PEOPLE WILL HAVE THEM.",
-              "anchor": "top"
+              "type": "voiceover",
+              "text": "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING FOR EMERGENCY REPAIRS. PLEASE DO NOT PERFORM ANY CALCULATIONS THAT REQUIRE THE NUMBER EIGHT DURING THAT TIME. ALSO, PLEASE TURN ALL CLOCK FACES AWAY FROM YOU, ESPECIALLY IF THEY INCLUDE THE NUMBER EIGHT. THANK YOU FOR YOUR COOPERATION. AS COMPENSATION FOR YOUR TROUBLES, WE HAVE CURED ALL VALVULAR HEART DISEASE.",
+              "anchor": "top, spoken from the red telephone"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L15-L19",
-          "critical_info_ids": [
-            "info-1801"
-          ]
-        },
-        {
-          "panel": 4,
-          "shot": "medium",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-012",
-          "setting_time": "March 1969",
-          "characters": [],
-          "visual_description": "Two fishermen, chest up, in a small boat, look over the side at a place where the sea stops in a perfectly straight line. One of them slowly starts to row backward.",
-          "dialogue": [
-            {
-              "speaker": "char-008",
-              "type": "off_panel",
-              "text": "PLEASE AVOID THE AREA WHERE TAIWAN USED TO BE.",
-              "anchor": "top"
-            }
-          ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L15-L19",
+          "source_span": "source/chapters/ch026.txt:L17",
           "critical_info_ids": [
             "info-1801"
           ]
@@ -209,7 +199,7 @@
     },
     {
       "page": 3,
-      "layout_intent": "The last cancellations, and the Long March ends.",
+      "layout_intent": "Uriel's communiques: one hundred eighty bones and the empty sea.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -218,88 +208,44 @@
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-012",
-          "setting_time": "March 31 to April 1, 1969",
+          "setting_time": "March 1969",
           "characters": [],
-          "visual_description": "On the steps of a courthouse, a group of civil rights marchers, Black and white, close together, chest up, stop singing and look up. An old woman in front takes the hand of the boy next to her and keeps hold of it.",
+          "visual_description": "In a bright clinic room, a doctor, lower right, chest up, holds a human ribcage X-ray up to a light box, counts with a pencil, stops, and counts again. Through the tall window behind him, luminous golden bands hang across the afternoon sky.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "type": "off_panel",
-              "text": "ATTENTION. DUE TO A SCALE BACK IN COVERAGE, THE MORAL ARC OF THE UNIVERSE NO LONGER BENDS TOWARD JUSTICE.",
-              "anchor": "top"
+              "type": "diegetic_plaque",
+              "text": "HUMANS NOW HAVE ONLY ONE HUNDRED EIGHTY BONES. WE EXPECT THE NEW BONES TO BE UP TO 50% MORE EFFICIENT AND TO PERFORM AT THE SAME HIGH STANDARDS AS THE OLD TWO HUNDRED SIX BONE SYSTEM. THE PREVALENCE OF SKELETAL DISEASES WILL NOT CHANGE. HOWEVER, DIFFERENT PEOPLE WILL HAVE THEM. IF YOU THINK YOU HAVE A NEW SKELETAL DISEASE, PLEASE CONSULT YOUR DOCTOR.",
+              "anchor": "top, linked to the sky message outside the window"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L20-L29",
+          "source_span": "source/chapters/ch026.txt:L18",
           "critical_info_ids": [
             "info-1801"
           ]
         },
         {
           "panel": 2,
-          "shot": "medium close-up",
+          "shot": "medium",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-012",
-          "setting_time": "March 31 to April 1, 1969",
+          "setting_time": "March 1969",
           "characters": [],
-          "visual_description": "A farm girl, at the right, chest up, reads the raised pattern on the side of a very large, patient cow at the left. The cow looks at us. Behind them, a jazz band in the middle of a tune has just forgotten what it was doing.",
+          "visual_description": "Two fishermen, lower left, chest up, in a small wooden boat at night, look over the side at a place where the sea stops in a perfectly straight line of empty mist. One slowly starts to row backward. High above them hangs a huge full moon streaked with crimson bands.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "type": "off_panel",
-              "text": "THE FOLLOWING HAVE BEEN CANCELLED: THE LAST WEEK IN SEPTEMBER. THE EMOTION ENNUI. JAZZ. THE MATTERHORN. WHITE WINE. ALL VARIETIES OF COUSIN BEYOND THE FIRST. THANK YOU FOR BEARING WITH US DURING THIS DIFFICULT TIME.",
-              "anchor": "top"
+              "type": "diegetic_plaque",
+              "text": "PLEASE AVOID THE AREA WHERE TAIWAN USED TO BE. IN ADDITION, PLEASE AVOID AREAS CLOSE TO WHERE TAIWAN USED TO BE, IN PARTICULAR, THE EAST CHINA SEA, THE SOUTH CHINA SEA, THE PHILIPPINE SEA, JAPAN, KOREA, AND ALL PARTS OF CHINA WITHIN ONE THOUSAND MILES OF A COAST. THANK YOU FOR YOUR COOPERATION.",
+              "anchor": "top, linked to the blood-writ moon"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L20-L29",
-          "critical_info_ids": [
-            "info-1801"
-          ]
-        },
-        {
-          "panel": 3,
-          "shot": "medium close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-012",
-          "setting_time": "March 31 to April 1, 1969",
-          "characters": [],
-          "visual_description": "April 1. A mountaineer, chest up, in full climbing gear, stands in an empty green meadow and looks at the place where a mountain was.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "The next day was April 1. The Long March was finally over.",
-              "anchor": "top"
-            }
-          ],
-          "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L20-L29",
-          "critical_info_ids": [
-            "info-1801"
-          ]
-        },
-        {
-          "panel": 4,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-012",
-          "setting_time": "March 31 to April 1, 1969",
-          "characters": [],
-          "visual_description": "A tired man in a bathrobe, chest up, opens his front door to a mild sunrise under a cracked sky, and scratches his chin. A small green snake is hanging from his hat stand, and he doesn't mind it.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "It was like coming back from a really bad drug trip. The walls are still covered in snakes, but they’re smaller snakes now, and you start to wonder what’s for breakfast.",
-              "anchor": "top"
-            }
-          ],
-          "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L20-L29",
+          "source_span": "source/chapters/ch026.txt:L19",
           "critical_info_ids": [
             "info-1801"
           ]
@@ -308,6 +254,161 @@
     },
     {
       "page": 4,
+      "layout_intent": "The moral arc of the universe, and the final livestock cutbacks.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "March 1969",
+          "characters": [],
+          "visual_description": "On the steps of a courthouse, a group of civil rights marchers, Black and white, close together, chest up, stop singing and look up at pale golden bands across the sky. An old woman in front takes the hand of the boy next to her and keeps hold of it.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "diegetic_plaque",
+              "text": "ATTENTION. DUE TO A SCALE BACK IN COVERAGE, THE MORAL ARC OF THE UNIVERSE NO LONGER BENDS TOWARD JUSTICE. WE APOLOGIZE FOR THE INCONVENIENCE.",
+              "anchor": "top, linked to the sky"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L20",
+          "critical_info_ids": [
+            "info-1801"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-012",
+          "setting_time": "March 31, 1969",
+          "characters": [],
+          "visual_description": "In a wide green pasture, a farm girl at the lower right reads raised pale welts patterned across the flanks of a whole herd of patient cows, sheep, and a farm horse. Behind them on a distant porch, a jazz band in the middle of a tune has frozen with bewildered faces.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "diegetic_plaque",
+              "text": "THE FOLLOWING HAVE BEEN CANCELLED AS PART OF THE RECENT CUTBACKS: THE LAST WEEK IN SEPTEMBER. THE EMOTION ENNUI. THE GALL BLADDER. ALL NUMBERS BETWEEN 405,668,922 AND 407,215,810. JAZZ. THE MATTERHORN. ALL DRAVIDIAN LANGUAGES EXCEPT TELUGU. THE CRESCENT MOON. WHITE WINE. AMETHYST. ALL VARIETIES OF COUSIN BEYOND THE FIRST. THE SYSTEM WILL REGAIN TEMPORARY STABILITY AFTER THE CURRENT ROUND OF CHANGES. THANK YOU FOR BEARING WITH US DURING THIS DIFFICULT TIME.",
+              "anchor": "top, below caption, linked to the raised welts on the livestock"
+            }
+          ],
+          "captions": [
+            {
+              "text": "Seventy-one days after the chaos had begun, a message from Uriel appeared in raised welts on the skin of all of the livestock in the world:",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L21-L22",
+          "critical_info_ids": [
+            "info-1801"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "April 1: the Long March ends, the real cost, and smaller snakes.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "April 1, 1969",
+          "characters": [],
+          "visual_description": "A mountaineer, chest up, in full climbing gear with ice axe and rope, stands in an empty green Alpine meadow and stares at the flat empty horizon where the Matterhorn used to be.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The next day was April 1. The Long March was finally over.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L23",
+          "critical_info_ids": [
+            "info-1801"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-012",
+          "setting_time": "April 1969",
+          "characters": [],
+          "visual_description": "A deserted main street in a depopulated town: parked cars dusty and motionless, dead dark streetlights, a dark silent radio tower against an overcast sky.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Things weren’t back to normal. Not by a long shot. Large areas had apparently been depopulated, whether by direct action of the Archangel or by failure of their communities to survive the tribulations, no one knew. A good amount of technological infrastructure had just plain stopped working, apparently no longer supported by the leaner, less flashy laws of physics Uriel had been forced to scale down to.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L24",
+          "critical_info_ids": [
+            "info-1801"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "April 1969",
+          "characters": [],
+          "visual_description": "Siberian tundra at dusk: orange fires glow along a distant horizon beneath a dark sky split by noticeably wider, glowing golden cracks. Tiny figures in heavy coats trudge away from the smoke.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Russians were saying awful things, demons pouring forth from the ground, Yakutsk the site of a great massacre, fires that could be seen for hundreds of miles. The cracks in the sky had grown noticeably wider.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L24",
+          "critical_info_ids": [
+            "info-1801"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "April 1969",
+          "characters": [],
+          "visual_description": "A tired man in a bathrobe, chest up, opens his front door to a mild sunrise under the cracked sky and scratches his chin. A small green snake hangs lazily from his hat stand, and he doesn't mind it.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But for the first time, people were starting to feel some optimism, like when you’re starting to come back from a really bad drug trip and the walls are still covered in snakes, but they’re smaller snakes now, and your skin is still bubbling but it’s bubbling less and your grip on the real world is a little better and you start to wonder what’s for breakfast.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L25-L29",
+          "critical_info_ids": [
+            "info-1801"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
       "layout_intent": "Nixon needs a goal.",
       "page_turn_beat": false,
       "panels": [
@@ -332,7 +433,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Nixon, at the left, chest up, slumped at his desk with his tie undone, chin on the blotter, complains to Kissinger, at the right, chest up, who has heard this many times and is looking at the ceiling.",
+          "visual_description": "Nixon, at the left, chest up, slumped at his Oval Office desk with his tie undone, chin on the blotter, complains to Kissinger, at the right, chest up, who has heard this many times and is looking at the ceiling.",
           "dialogue": [
             {
               "speaker": "char-006",
@@ -343,12 +444,12 @@
           ],
           "captions": [
             {
-              "text": "He had told Kissinger about thirty times.",
+              "text": "Richard Nixon had told Kissinger about thirty times. He realized that people needed a goal, something to shake them back into public consciousness, make them realize that America was still on its feet and the government was still in control.",
               "anchor": "top-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L30-L38",
+          "source_span": "source/chapters/ch026.txt:L31-L32",
           "critical_info_ids": [
             "info-1802"
           ]
@@ -368,18 +469,23 @@
               "position": "center"
             }
           ],
-          "visual_description": "Nixon, chest up, under television lights, sweating nobly, points at the heavens.",
+          "visual_description": "Nixon, chest up, under bright television studio lights, sweating nobly, points up toward the heavens.",
           "dialogue": [
             {
               "speaker": "char-006",
               "type": "speech",
-              "text": "…before this year is out, of landing a man on the giant crystal sphere surrounding the world, and returning him safely to Earth.",
+              "text": "…commit itself to achieving the goal, before this year is out, of landing a man on the giant crystal sphere surrounding the world, and returning him safely to Earth.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [
+            {
+              "text": "So he appeared on national television – which was working during even-numbered hours only, the eggheads hadn’t quite figured out why that was, but they assured him it would be fixable – and declared that the country would:",
               "anchor": "top"
             }
           ],
-          "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L30-L38",
+          "source_span": "source/chapters/ch026.txt:L33",
           "critical_info_ids": [
             "info-1802"
           ]
@@ -392,16 +498,16 @@
           "setting_id": "set-054",
           "setting_time": "Spring 1969",
           "characters": [],
-          "visual_description": "A family on a sofa, chest up, lit blue by the television. For the first time in months, they're sitting forward.",
+          "visual_description": "A family on a sofa, chest up, lit blue by the television. For the first time in months, they are leaning forward with hope.",
           "dialogue": [],
           "captions": [
             {
-              "text": "People needed a goal. And NASA had a lunar module sitting in a warehouse.",
+              "text": "It had been a politically savvy move. NASA had a lunar module all ready to go and sitting in a warehouse. After what had happened last time they’d tried to get to the moon, the newly discovered crystal sphere presented an attractive alternative target.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L30-L38",
+          "source_span": "source/chapters/ch026.txt:L35",
           "critical_info_ids": [
             "info-1802"
           ]
@@ -421,16 +527,16 @@
               "position": "right"
             }
           ],
-          "visual_description": "Nixon, right of center, chest up, alone at the White House window at night, looks up at the golden web with his hands clasped behind him. In this light he looks almost like a man at prayer.",
+          "visual_description": "Nixon, right of center, chest up, alone at the White House window at night, looks up at the golden web of cracks with his hands clasped behind him. In this light he looks almost like a man at prayer.",
           "dialogue": [],
           "captions": [
             {
-              "text": "If there was something beyond the sphere, then maybe it would help, if asked nicely. His advisors had warned him against using the G word.",
+              "text": "But it wasn’t just political grandstanding. Breaking the crystal sphere had caused all these problems in the first place. If they could figure out what it was and why it was there, maybe they could fix it. And if there was an entity beyond the crystal sphere – his advisors had warned him against using the G word, sounded too unscientific – then maybe it would help, if asked nicely.",
               "anchor": "left"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L30-L38",
+          "source_span": "source/chapters/ch026.txt:L36",
           "critical_info_ids": [
             "info-1802"
           ]
@@ -438,17 +544,44 @@
       ]
     },
     {
-      "page": 5,
-      "layout_intent": "Apollo 11 leaves for the edge of the world.",
-      "page_turn_beat": true,
+      "page": 7,
+      "layout_intent": "Scouting the sphere, Nixon meets all three astronauts, and liftoff.",
+      "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-055",
+          "setting_time": "May–June 1969",
+          "characters": [],
+          "visual_description": "An Apollo command module drifts far from a small blue Earth toward the vast curving wall of flawless crystal. Inside the glass, tiny luminous stars and planets hang suspended with illusory holographic depth, beside a distant golden crack.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "NASA didn’t want to go in blind. First in May, then June, they launched manned missions to investigate the extent and composition of the sphere. As far as they could tell, it was about 250,000 miles in radius, centered on the Earth, and made of perfect flawless crystal except in the vicinity of the cracks. The eidolons of stars and planets seemed to be projected on it in some kind of holographic manner that gave them the illusion of depth.",
+              "anchor": "top"
+            },
+            {
+              "text": "In early June, NASA told Nixon it had reached the limit of what it could determine about the sphere from remote observation.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L37-L40",
+          "critical_info_ids": [
+            "info-1802",
+            "info-1803"
+          ]
+        },
+        {
+          "panel": 2,
           "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-054",
-          "setting_time": "July 16 to 20, 1969",
+          "setting_time": "July 16, 1969",
           "characters": [
             {
               "id": "char-006",
@@ -460,48 +593,31 @@
               "id": "extra-armstrong",
               "outfit": "as_card",
               "expression": "calm",
-              "position": "center"
+              "position": "center-left"
             },
             {
               "id": "extra-aldrin",
               "outfit": "as_card",
               "expression": "game",
+              "position": "center-right"
+            },
+            {
+              "id": "extra-collins",
+              "outfit": "as_card",
+              "expression": "steady",
               "position": "right"
             }
           ],
-          "visual_description": "Armstrong, center, and Aldrin, right, chest up, in white suits with their helmets under their arms, shake hands with Nixon, at the left, in the Florida sun. Nixon holds on slightly too long.",
+          "visual_description": "In the bright Florida sun at Cape Canaveral, three astronauts—Armstrong, Aldrin, and Michael Collins—stand chest up in white suits with helmets under their arms as Nixon, at the left, shakes Armstrong's hand and holds on slightly too long.",
           "dialogue": [],
           "captions": [
             {
-              "text": "On July 16, 1969, Nixon wished them godspeed.",
+              "text": "On July 16, 1969, President Nixon travelled to Cape Canaveral, where he met personally with three astronauts whom NASA had assured him were the best of the best. He wished them godspeed, and told them that the hopes of American people and the people of the whole world were fixed on them.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L39-L46",
-          "critical_info_ids": [
-            "info-1802",
-            "info-1803"
-          ]
-        },
-        {
-          "panel": 2,
-          "shot": "medium close-up",
-          "angle": "low",
-          "transition": "action-to-action",
-          "setting_id": "set-054",
-          "setting_time": "July 16 to 20, 1969",
-          "characters": [],
-          "visual_description": "A crowd on a beach, close together, chest up, faces lit orange, all lift their chins at once. A child on someone's shoulders covers her ears.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": [
-            {
-              "text": "RRRRRRRRRRRR",
-              "anchor": "top"
-            }
-          ],
-          "source_span": "source/chapters/ch026.txt:L39-L46",
+          "source_span": "source/chapters/ch026.txt:L41",
           "critical_info_ids": [
             "info-1802",
             "info-1803"
@@ -509,9 +625,44 @@
         },
         {
           "panel": 3,
+          "shot": "medium close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-054",
+          "setting_time": "July 16, 1969",
+          "characters": [],
+          "visual_description": "A crowd on a Florida beach, close together, chest up, faces lit bright orange by the rising Saturn V, all lift their chins at once. A child on someone's shoulders covers her ears.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Later that afternoon, Apollo 11 took off.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "RRRRRRRRRRRR",
+              "anchor": "top-right"
+            }
+          ],
+          "source_span": "source/chapters/ch026.txt:L42",
+          "critical_info_ids": [
+            "info-1802",
+            "info-1803"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "The treacherous descent and touchdown at Tranquility Base.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
           "shot": "close-up",
           "angle": "eye-level",
-          "transition": "action-to-action",
+          "transition": "scene-to-scene",
           "setting_id": "set-055",
           "setting_time": "July 20, 1969",
           "characters": [
@@ -528,23 +679,22 @@
               "position": "right"
             }
           ],
-          "visual_description": "Armstrong and Aldrin, chest up, helmets on, side by side in a tiny cabin full of dials, look out. On their visors hangs a blue Earth.",
+          "visual_description": "Armstrong and Aldrin, chest up, helmets on, side by side in the tiny Eagle cabin full of dials, look out through the triangular window. On their visors hangs a small blue Earth and the shimmering glass horizon below.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The sphere was 250,000 miles away in every direction, and made of perfect flawless crystal.",
+              "text": "Four days and 250,000 miles later, the lunar module Eagle detached from its mother ship. Inside were Neil Armstrong and Buzz Aldrin, who had accepted the task of landing on the crystal sphere and taking mankind’s first steps upon another heavenly body. Such as it was.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L39-L46",
+          "source_span": "source/chapters/ch026.txt:L43-L45",
           "critical_info_ids": [
-            "info-1802",
             "info-1803"
           ]
         },
         {
-          "panel": 4,
+          "panel": 2,
           "shot": "extreme close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -558,24 +708,28 @@
               "position": "center"
             }
           ],
-          "visual_description": "Armstrong, very close, sweat on his lip, hand on the stick. A red light blinks on his face.",
+          "visual_description": "Armstrong, very close inside his visor, sweat beading on his upper lip, gloved hand steady on the thruster stick. A red warning light blinks across his face.",
           "dialogue": [],
-          "captions": [],
-          "sfx": [
+          "captions": [
             {
-              "text": "BEEP BEEP BEEP",
+              "text": "The descent proved more treacherous than expected, and the two came perilously close to running out of fuel for the thrusters and crashing into the crystal at enormous velocity…",
               "anchor": "top"
             }
           ],
-          "source_span": "source/chapters/ch026.txt:L39-L46",
+          "sfx": [
+            {
+              "text": "BEEP BEEP BEEP",
+              "anchor": "bottom-right"
+            }
+          ],
+          "source_span": "source/chapters/ch026.txt:L46",
           "critical_info_ids": [
-            "info-1802",
             "info-1803"
           ]
         },
         {
-          "panel": 5,
-          "shot": "extreme close-up",
+          "panel": 3,
+          "shot": "close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-055",
@@ -585,28 +739,135 @@
               "id": "extra-aldrin",
               "outfit": "as_card",
               "expression": "one_eye_open",
-              "position": "center"
+              "position": "right"
+            },
+            {
+              "id": "extra-armstrong",
+              "outfit": "as_card",
+              "expression": "exhaling_calm",
+              "position": "left"
             }
           ],
-          "visual_description": "Aldrin, very close, eyes tight shut and then, cautiously, one of them open.",
-          "dialogue": [],
+          "visual_description": "Aldrin, right, eyes tight shut and then cautiously opening one eye; Armstrong, left, exhales calmly and keys his radio as warm golden light from the nearby crack washes across the cabin window.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "Tranquility base here. The Eagle has landed.",
+              "anchor": "bottom-left"
+            }
+          ],
           "captions": [
             {
-              "text": "With twenty-five seconds of fuel to spare, they touched down.",
+              "text": "…but with twenty-five seconds to spare they touched down at the chosen landing site right on the edge of one of the humongous cracks.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L39-L46",
+          "source_span": "source/chapters/ch026.txt:L46-L47",
           "critical_info_ids": [
-            "info-1802",
             "info-1803"
           ]
         }
       ]
     },
     {
-      "page": 6,
+      "page": 9,
+      "layout_intent": "The White House debate over planting the flag on Heaven.",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-054",
+          "setting_time": "Summer 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "listening",
+              "position": "left"
+            },
+            {
+              "id": "extra-kissinger",
+              "outfit": "as_card",
+              "expression": "grave",
+              "position": "right"
+            }
+          ],
+          "visual_description": "Around a long White House conference table, seated on both sides, Nixon and Kissinger listen while two anxious advisors gesture toward a small tabletop American flag on a wire stand.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "There had been a brief debate in the Nixon White House over whether or not it was tasteful to plant the American flag on the giant crystal sphere surrounding the world.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L48",
+          "critical_info_ids": [
+            "info-1803"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-054",
+          "setting_time": "Summer 1969",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "unmoved",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Close on Nixon's face, chin propped on his knuckles, utterly unmoved as an aide's hands wave earnestly in the foreground.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The argument against was that the sphere appeared to be some sort of celestial mechanism created directly by God that either separated Earth from Heaven or in some complicated sense was itself Heaven, and that for a human nation to claim Heaven might be literally the most hubris it was even conceptually possible to display.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L49-L50",
+          "critical_info_ids": [
+            "info-1803"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium",
+          "angle": "low",
+          "transition": "scene-to-scene",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-armstrong",
+              "outfit": "as_card",
+              "expression": "stepping_out",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Outside the Eagle lunar module, Armstrong descends the last rungs of the ladder toward the dark, flawless glass plain, a folded stiff-wired flag gripped in one gloved hand. Far to the right, golden light rises from the crack.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L51-L52",
+          "critical_info_ids": [
+            "info-1803"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
       "layout_intent": "Man on the sphere.",
       "page_turn_beat": false,
       "panels": [
@@ -631,23 +892,23 @@
               "position": "background"
             }
           ],
-          "visual_description": "Neil Armstrong, large, left of center, full figure, has just set one boot down on a flawless plain of dark crystal that stretches to every horizon. In one hand he holds a small American flag on a stiff wire. Deep inside the glass under his feet hang the painted stars and planets, tiny, glowing and unreal, like fish in ice. Behind him at the left stands the spidery lunar module with Aldrin on the ladder. At the right the plain is split by one gigantic crack, and warm white-gold light stands up out of it like a curtain into the black.",
+          "visual_description": "Neil Armstrong, large, left of center, full figure, has just set one boot down on a flawless plain of dark crystal that stretches to every horizon. In one hand he holds a small American flag on a stiff wire. Deep inside the glass under his feet hang the holographic stars and planets, tiny, glowing and unreal, like fish in ice. Behind him at the left stands the spidery lunar module with Aldrin on the ladder. At the right the plain is split by one gigantic crack, and warm white-gold light stands up out of it like a curtain into the black.",
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
+              "type": "radio",
               "text": "That’s one small step for a man, and one giant leap for mankind.",
               "anchor": "top-left"
             }
           ],
           "captions": [
             {
-              "text": "It might be literally the most hubris it was even conceptually possible to display. The argument in favor of planting the flag was, America.",
+              "text": "The argument in favor of planting the flag was, America.",
               "anchor": "top-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L47-L54",
+          "source_span": "source/chapters/ch026.txt:L51-L54",
           "critical_info_ids": [
             "info-1803"
           ]
@@ -655,13 +916,13 @@
       ]
     },
     {
-      "page": 7,
-      "layout_intent": "Somebody has to go down there.",
+      "page": 11,
+      "layout_intent": "Looking into the crack, and deciding who goes first.",
       "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
-          "shot": "medium close-up",
+          "shot": "medium",
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-055",
@@ -680,24 +941,53 @@
               "position": "center"
             }
           ],
-          "visual_description": "Armstrong and Aldrin, side by side, chest up, lean forward and look down into the crack at the right. Gold light floods up over their suits and faces. Both have forgotten to close their mouths.",
+          "visual_description": "Having wheeled a great spool of cable to the edge of the crack, Armstrong and Aldrin lean forward side by side, chest up, looking down into the chasm at the right. Warm gold light floods up over their suits and visors. Both have forgotten to close their mouths.",
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
-              "text": "Houston, I’m looking into the crack. It’s very bright. It’s like a skin. I…I think we can reach the light with what we’ve got.",
-              "anchor": "top"
+              "type": "radio",
+              "text": "Houston, I’m looking into the crack. It’s very bright, maybe not as bright as the sun but close. I can’t see anything down there. The edge of the cliff is almost perfectly vertical. It seems a couple hundred meters wide – I can just barely see the other side, looks about the same.",
+              "anchor": "top-right"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "The formalities being over, it was time to get down to business.",
+              "anchor": "top-left"
+            }
+          ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L55-L58",
+          "source_span": "source/chapters/ch026.txt:L55-L57",
           "critical_info_ids": [
             "info-1804"
           ]
         },
         {
           "panel": 2,
+          "shot": "medium",
+          "angle": "high",
+          "transition": "action-to-action",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [],
+          "visual_description": "Looking straight down between the two sheer, glassy vertical walls of the crack: only a few meters below sits an unbroken, luminous golden skin of light with no terrain or irregularity.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "There’s no terrain here, no irregularity. Houston, I think the light source might be only a couple of meters down. It’s like a skin. I…I think we can reach the light with what we’ve got.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L57",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        },
+        {
+          "panel": 3,
           "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -707,50 +997,26 @@
             {
               "id": "extra-aldrin",
               "outfit": "as_card",
-              "expression": "after_you",
+              "expression": "has_won",
               "position": "left"
             },
             {
               "id": "extra-armstrong",
               "outfit": "as_card",
-              "expression": "after_you",
+              "expression": "resigned",
               "position": "right"
             }
           ],
-          "visual_description": "They turn and look at each other, chest up. Each politely gestures: after you.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L55-L58",
-          "critical_info_ids": [
-            "info-1804"
-          ]
-        },
-        {
-          "panel": 3,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-055",
-          "setting_time": "July 20, 1969",
-          "characters": [
-            {
-              "id": "extra-aldrin",
-              "outfit": "as_card",
-              "expression": "has_won",
-              "position": "center"
-            }
-          ],
-          "visual_description": "Aldrin, chest up, folds his arms. His face says that he has won.",
+          "visual_description": "Aldrin, left, folds his arms with a triumphant look; Armstrong, right, sighs inside his visor and gestures toward the cable spool.",
           "dialogue": [],
           "captions": [
             {
-              "text": "If Armstrong loved being first to do things so much, maybe he should show the same initiative when it was something important and scary instead of just a photo op.",
+              "text": "There followed a short argument over which of the two had to actually climb down into the thing. Aldrin won the argument with his very reasonable position that if Armstrong loved being first to do things so much, maybe he should show the same kind of initiative when it was something important and scary instead of just a photo op.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L55-L58",
+          "source_span": "source/chapters/ch026.txt:L58",
           "critical_info_ids": [
             "info-1804"
           ]
@@ -776,11 +1042,11 @@
               "position": "right"
             }
           ],
-          "visual_description": "Armstrong, right of center, waist up, a climbing hook in each hand and a cable at his belt, lowers himself backward over the glowing edge and looks up at Aldrin, at the left, chest up, who is kneeling with the cable in both fists. Neither is joking any more.",
+          "visual_description": "Armstrong, right of center, waist up, cable clipped to his spacesuit and a climbing hook in each hand, lowers himself backward over the glowing edge and looks up at Aldrin, at the left, kneeling with the cable braced in both fists. Neither is joking anymore.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L55-L58",
+          "source_span": "source/chapters/ch026.txt:L58",
           "critical_info_ids": [
             "info-1804"
           ]
@@ -788,8 +1054,8 @@
       ]
     },
     {
-      "page": 8,
-      "layout_intent": "Down the crack, meter by meter.",
+      "page": 12,
+      "layout_intent": "Down the crack, meter by meter: flat radio procedure.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -807,18 +1073,24 @@
               "position": "center"
             }
           ],
-          "visual_description": "Armstrong, chest up, between two sheer walls of glass, gold light on the soles of his boots and under his chin.",
+          "visual_description": "Armstrong, chest up, suspended between two sheer walls of dark glass, warm gold light illuminating the soles of his boots and the underside of his chin.",
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
-              "text": "Houston, I’m down about three meters now. I think it’s an object, or a barrier, or a transition or something.",
-              "anchor": "top"
+              "type": "radio",
+              "text": "Houston, I’m in the crack. I’m down about three meters now, out of a hundred meters of cable. The light is noticeably closer. I don’t think it’s far off. I think it’s an object, or a barrier, or a transition or something.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "Houston, the light source is definitely getting closer. I think it’s only another couple of meters down.",
+              "anchor": "bottom-right"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L59-L70",
+          "source_span": "source/chapters/ch026.txt:L59-L60",
           "critical_info_ids": [
             "info-1804"
           ]
@@ -843,19 +1115,56 @@
             {
               "speaker": "extra-houston",
               "type": "speech",
-              "text": "Roger that, Commander Armstrong.",
+              "text": "Roger that, Commander Armstrong. Colonel Aldrin, is everything all right from your perspective?",
               "anchor": "top"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L59-L70",
+          "source_span": "source/chapters/ch026.txt:L61",
           "critical_info_ids": [
             "info-1804"
           ]
         },
         {
           "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-aldrin",
+              "outfit": "as_card",
+              "expression": "steady",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aldrin kneeling at the edge of the crack, hands braced firmly on the taut cable, peering down into the warm gold light.",
+          "dialogue": [
+            {
+              "speaker": "extra-aldrin",
+              "type": "radio",
+              "text": "Houston, cable is fixed in place. Commander Armstrong is still within visual range.",
+              "anchor": "top"
+            },
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Roger that, Colonel Aldrin.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L62-L63",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        },
+        {
+          "panel": 4,
           "shot": "close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -869,24 +1178,74 @@
               "position": "center"
             }
           ],
-          "visual_description": "The point of the climbing hook, close, dips into the surface of the light. There's no splash and no ripple. Armstrong's intent face is reflected upside down in it.",
+          "visual_description": "The steel point of the climbing hook, close, dips into the smooth surface of the gold light. There is no splash and no ripple. Armstrong's intent face is reflected upside down in the glass beside it.",
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
-              "text": "The hook passes through. It is still intact.",
-              "anchor": "top"
+              "type": "radio",
+              "text": "Houston, I’m going to touch the light source with my climbing hook and see if anything happens.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Proceed as you see fit, Commander.",
+              "anchor": "top-right"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L59-L70",
+          "source_span": "source/chapters/ch026.txt:L64-L65",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout_intent": "Touching the light, and climbing in.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-armstrong",
+              "outfit": "as_card",
+              "expression": "studying_hook",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Armstrong holds the climbing hook up in front of his visor, turning its untouched steel point in the gold light.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "The hook passes through the light source. I’ve pulled it back and it is still intact. It seems to be like a skin or a transition zone of some sort, like I said before.",
+              "anchor": "top"
+            },
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Roger that, Commander Armstrong.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L66-L67",
           "critical_info_ids": [
             "info-1804"
           ]
         },
         {
-          "panel": 4,
+          "panel": 2,
           "shot": "medium",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -900,34 +1259,64 @@
               "position": "left"
             }
           ],
-          "visual_description": "Armstrong, left of center, large, waist up, hangs by one hand just above the light and stretches out one gloved finger to touch it. The glove passes in to the second knuckle. His face, lit gold through the visor, has lost every trace of the professional. He looks like a boy touching snow.",
+          "visual_description": "Armstrong, left of center, waist up, hangs by one hand just above the light and stretches out one gloved finger to touch it. The glove passes in to the second knuckle. His face, lit gold through the visor, has lost every trace of the professional. He looks like a boy touching snow.",
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
+              "type": "radio",
               "text": "I’m going to touch the light source now…I don’t feel anything. My finger passes right through.",
               "anchor": "top"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L59-L70",
+          "source_span": "source/chapters/ch026.txt:L68",
           "critical_info_ids": [
             "info-1804"
           ]
-        }
-      ]
-    },
-    {
-      "page": 9,
-      "layout_intent": "He climbs into the light, and doesn't answer.",
-      "page_turn_beat": true,
-      "panels": [
+        },
         {
-          "panel": 1,
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-aldrin",
+              "outfit": "as_card",
+              "expression": "focused_watching",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aldrin at the rim of the crack, gold light reflecting across his clear visor, peering steadily downward.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Colonel Aldrin, from where you are standing, any change in the light source?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-aldrin",
+              "type": "radio",
+              "text": "No, Houston. I can see Commander Armstrong. There’s no disturbance or change. The light source is still uniform throughout the crack.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L69-L70",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        },
+        {
+          "panel": 4,
           "shot": "medium close-up",
           "angle": "high",
-          "transition": "scene-to-scene",
+          "transition": "action-to-action",
           "setting_id": "set-055",
           "setting_time": "July 20, 1969",
           "characters": [
@@ -938,31 +1327,44 @@
               "position": "center"
             }
           ],
-          "visual_description": "Armstrong, seen from above, is in the light up to his chest. He looks up at us one last time and gives a small, brisk nod.",
+          "visual_description": "Armstrong, seen from above, is in the golden light up to his chest. He looks up one last time and gives a small, brisk nod.",
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
+              "type": "radio",
               "text": "Houston, I’m going to climb into the light source.",
-              "anchor": "top"
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Proceed as you see fit, Commander.",
+              "anchor": "top-right"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L71-L81",
+          "source_span": "source/chapters/ch026.txt:L71-L72",
           "critical_info_ids": [
             "info-1804"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout_intent": "Silence. Ground control calls three times.",
+      "page_turn_beat": false,
+      "panels": [
         {
-          "panel": 2,
+          "panel": 1,
           "shot": "medium close-up",
           "angle": "high",
           "transition": "action-to-action",
           "setting_id": "set-055",
           "setting_time": "July 20, 1969",
           "characters": [],
-          "visual_description": "Exactly the same view. There's only the cable now, going down into smooth unbroken gold.",
+          "visual_description": "Exactly the same high view down the crack. There is only the cable now, going straight down into smooth, unbroken warm gold.",
           "dialogue": [],
           "captions": [],
           "sfx": [
@@ -971,13 +1373,86 @@
               "anchor": "center"
             }
           ],
-          "source_span": "source/chapters/ch026.txt:L71-L81",
+          "source_span": "source/chapters/ch026.txt:L73",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-056",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-houston",
+              "outfit": "as_card",
+              "expression": "leaning_tense",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The crew-cut controller leans into his desk microphone, eyes fixed on the dead green telemetry trace.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "type": "speech",
+              "text": "Ground control to Commander Armstrong. Come in, Commander Armstrong.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "…",
+              "anchor": "bottom"
+            }
+          ],
+          "source_span": "source/chapters/ch026.txt:L74-L75",
           "critical_info_ids": [
             "info-1804"
           ]
         },
         {
           "panel": 3,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-aldrin",
+              "outfit": "as_card",
+              "expression": "strained",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aldrin leans further over the crystal edge, one hand on the cable, staring down into the blindingly smooth gold.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Ground control to Colonel Aldrin. Come in, Colonel Aldrin.",
+              "anchor": "top"
+            },
+            {
+              "speaker": "extra-aldrin",
+              "type": "radio",
+              "text": "Colonel Aldrin here, Houston. Commander Armstrong has disappeared below the light barrier.",
+              "anchor": "bottom"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L76-L77",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        },
+        {
+          "panel": 4,
           "shot": "extreme close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -991,24 +1466,29 @@
               "position": "center"
             }
           ],
-          "visual_description": "The crew-cut controller, very close, knuckles white on the microphone.",
+          "visual_description": "The crew-cut controller, very close, knuckles white on the microphone, jaw tight.",
           "dialogue": [
             {
               "speaker": "extra-houston",
               "type": "speech",
-              "text": "COME IN, COMMANDER ARMSTRONG.",
+              "text": "Ground control to Commander Armstrong. COME IN, COMMANDER ARMSTRONG.",
               "anchor": "top"
             }
           ],
           "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L71-L81",
+          "sfx": [
+            {
+              "text": "…",
+              "anchor": "bottom"
+            }
+          ],
+          "source_span": "source/chapters/ch026.txt:L78-L79",
           "critical_info_ids": [
             "info-1804"
           ]
         },
         {
-          "panel": 4,
+          "panel": 5,
           "shot": "extreme close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
@@ -1022,24 +1502,37 @@
               "position": "center"
             }
           ],
-          "visual_description": "Aldrin, very close, gold light on his visor and real fear in his eyes.",
+          "visual_description": "Aldrin, very close, gold light on his visor and real fear in his eyes, tightening both gloves on the cable.",
           "dialogue": [
             {
               "speaker": "extra-aldrin",
-              "type": "speech",
-              "text": "He’s not answering. I’m going to pull up the cable, bring him back.",
+              "type": "radio",
+              "text": "He’s not answering. Houston, I’m going to pull up the cable, bring him back.",
               "anchor": "top"
+            },
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Do that immediately, Colonel.",
+              "anchor": "bottom"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L71-L81",
+          "source_span": "source/chapters/ch026.txt:L80-L81",
           "critical_info_ids": [
             "info-1804"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "layout_intent": "The cable comes up empty.",
+      "page_turn_beat": false,
+      "panels": [
         {
-          "panel": 5,
+          "panel": 1,
           "shot": "medium",
           "angle": "low",
           "transition": "action-to-action",
@@ -1053,7 +1546,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Aldrin, center, large, waist up, on his knees at the edge, hauls the cable up hand over hand with his whole back. It comes much too easily. Loops of it are piling up round his knees.",
+          "visual_description": "Aldrin, center, large, waist up, on his knees at the edge, hauls the cable up hand over hand with his whole back. It comes much too easily. Loops of it pile up around his knees.",
           "dialogue": [],
           "captions": [],
           "sfx": [
@@ -1062,23 +1555,16 @@
               "anchor": "right"
             }
           ],
-          "source_span": "source/chapters/ch026.txt:L71-L81",
+          "source_span": "source/chapters/ch026.txt:L82-L83",
           "critical_info_ids": [
             "info-1804"
           ]
-        }
-      ]
-    },
-    {
-      "page": 10,
-      "layout_intent": "The cable is empty. Then he answers.",
-      "page_turn_beat": false,
-      "panels": [
+        },
         {
-          "panel": 1,
+          "panel": 2,
           "shot": "close-up",
           "angle": "low",
-          "transition": "scene-to-scene",
+          "transition": "action-to-action",
           "setting_id": "set-055",
           "setting_time": "July 20, 1969",
           "characters": [
@@ -1093,16 +1579,192 @@
           "dialogue": [
             {
               "speaker": "extra-aldrin",
-              "type": "speech",
+              "type": "radio",
               "text": "Houston, the end of the cable is no longer attached to Commander Armstrong.",
               "anchor": "top"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L82-L93",
+          "source_span": "source/chapters/ch026.txt:L84",
           "critical_info_ids": [
             "info-1804",
+            "info-1805"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-056",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-houston",
+              "outfit": "as_card",
+              "expression": "lost_him",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The crew-cut controller, chest up, takes his headset off one ear, staring at nothing as the room behind him goes dead silent.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "type": "speech",
+              "text": "Fuck.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L85",
+          "critical_info_ids": [
+            "info-1804",
+            "info-1805"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "layout_intent": "Aldrin tries to go after him; Houston orders him back.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-aldrin",
+              "outfit": "as_card",
+              "expression": "going_after_him",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aldrin, chest up, has one boot already braced over the glowing edge of the crack, gripping the empty cable clip.",
+          "dialogue": [
+            {
+              "speaker": "extra-aldrin",
+              "type": "radio",
+              "text": "I never should have let him…I’m going down after him.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L86",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-056",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-houston",
+              "outfit": "as_card",
+              "expression": "barking_order",
+              "position": "center"
+            }
+          ],
+          "visual_description": "The crew-cut controller slaps his headset back on, leaning hard over the console with a senior flight director's hand on his shoulder.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "type": "speech",
+              "text": "No, Colonel Aldrin, this is Ground Control. You are ordered to collect the cable and leave the crack. I repeat, collect the cable and leave the crack.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L87",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "medium close-up",
+          "angle": "low",
+          "transition": "action-to-action",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-aldrin",
+              "outfit": "as_card",
+              "expression": "pleading",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Aldrin pauses half-knelt at the edge, holding the coil of cable out toward the golden abyss, pleading through his visor.",
+          "dialogue": [
+            {
+              "speaker": "extra-aldrin",
+              "type": "radio",
+              "text": "Wait, what if I lower the cable back down to him, maybe if he’s down there he can grab on to…",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Colonel Aldrin, I repeat, your direct order is to collect the cable and leave the crack.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L88-L89",
+          "critical_info_ids": [
+            "info-1804"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "layout_intent": "The hinge: 'Nothing is wrong. Everything is okay.'",
+      "page_turn_beat": true,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-056",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-houston",
+              "outfit": "as_card",
+              "expression": "turning_at_once",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mission control. Everyone, chest up, turns at once toward a small loudspeaker at the right. A warm gold light that has no source begins to fall softly across their faces.",
+          "dialogue": [
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "Houston, this is Commander Armstrong.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L90",
+          "critical_info_ids": [
             "info-1805"
           ]
         },
@@ -1117,68 +1779,35 @@
             {
               "id": "extra-houston",
               "outfit": "as_card",
-              "expression": "lost_him",
+              "expression": "frantic_hope",
               "position": "center"
             }
           ],
-          "visual_description": "The crew-cut controller, chest up, takes his headset off one ear.",
+          "visual_description": "The crew-cut controller lunges back to his microphone, shouting with desperate relief.",
           "dialogue": [
             {
               "speaker": "extra-houston",
               "type": "speech",
-              "text": "Fuck.",
+              "text": "COMMANDER ARMSTRONG! COME IN, COMMANDER ARMSTRONG! IS SOMETHING WRONG?",
               "anchor": "top"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "No, Houston. Nothing is wrong.",
+              "anchor": "bottom"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L82-L93",
+          "source_span": "source/chapters/ch026.txt:L91-L92",
           "critical_info_ids": [
-            "info-1804",
             "info-1805"
           ]
         },
         {
           "panel": 3,
-          "shot": "medium close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-055",
-          "setting_time": "July 20, 1969",
-          "characters": [
-            {
-              "id": "extra-aldrin",
-              "outfit": "as_card",
-              "expression": "going_after_him",
-              "position": "center"
-            }
-          ],
-          "visual_description": "Aldrin, chest up, has one leg already over the edge.",
-          "dialogue": [
-            {
-              "speaker": "extra-aldrin",
-              "type": "speech",
-              "text": "I’m going down after him.",
-              "anchor": "top"
-            },
-            {
-              "speaker": "extra-houston",
-              "type": "voiceover",
-              "text": "Your direct order is to collect the cable and leave the crack.",
-              "anchor": "right, below"
-            }
-          ],
-          "captions": [],
-          "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L82-L93",
-          "critical_info_ids": [
-            "info-1804",
-            "info-1805"
-          ]
-        },
-        {
-          "panel": 4,
-          "shot": "medium close-up",
+          "shot": "close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-056",
@@ -1187,31 +1816,73 @@
             {
               "id": "extra-houston",
               "outfit": "as_card",
-              "expression": "turning_at_once",
+              "expression": "scrambling_then_stopping",
               "position": "center"
             }
           ],
-          "visual_description": "Mission control. Everyone, chest up, has turned at once toward a small loudspeaker at the right. A warm gold light that has no source has begun to fall across their faces.",
+          "visual_description": "The controller gestures briskly to a colleague, already back in procedure—and then his hand stops in midair as the warm light brightens on his cheek.",
           "dialogue": [
             {
+              "speaker": "extra-houston",
+              "type": "speech",
+              "text": "All right, we’re going to get Colonel Aldrin to lower down the cable for you and…",
+              "anchor": "top"
+            },
+            {
               "speaker": "extra-armstrong",
-              "type": "voiceover",
-              "text": "Houston, this is Commander Armstrong. Nothing is wrong.",
-              "anchor": "top-right"
+              "type": "radio",
+              "text": "No, Houston. Literally. Nothing is wrong. Nothing.",
+              "anchor": "bottom"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L82-L93",
+          "source_span": "source/chapters/ch026.txt:L93-L94",
           "critical_info_ids": [
-            "info-1804",
+            "info-1805"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "extreme close-up",
+          "angle": "eye-level",
+          "transition": "action-to-action",
+          "setting_id": "set-056",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-houston",
+              "outfit": "as_card",
+              "expression": "hushed_awe",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Very close on the controller's quiet, shaken face, bathed in gentle gold light, speaking almost in a whisper.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "type": "speech",
+              "text": "Commander Armstrong, is everything okay?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "Exactly, Houston. Everything is okay.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L95-L97",
+          "critical_info_ids": [
             "info-1805"
           ]
         }
       ]
     },
     {
-      "page": 11,
+      "page": 18,
       "layout_intent": "Nothing has ever been wrong, anywhere.",
       "page_turn_beat": false,
       "panels": [
@@ -1230,24 +1901,62 @@
               "position": "center"
             }
           ],
-          "visual_description": "Neil Armstrong floats at the center of the page, large, helmet gone, arms a little open, head back, smiling with his eyes full of tears. There's no up or down. Around him in every direction open endless facets of warm white and gold light, and in each facet, tiny and perfect, is a moment from this book: a girl in a flying kayak, a man in a hoodie asleep on a library book, an angel laughing in the air above a train, a fisherman, a cow, a mother with a child at the bottom of a cracked pot. All of them shine.",
+          "visual_description": "Neil Armstrong floats at the center of the page, large, helmet gone, arms a little open, head back, smiling with his eyes full of tears. There is no up or down. Around him in every direction open endless facets of warm white and gold light, and in each facet, tiny and perfect, is a moment from this book: a girl in a flying kayak, a man in a hoodie asleep on a library book, an angel laughing in the air above a train, a fisherman, a cow, a mother with a child at the bottom of a cracked pot. All of them shine.",
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
+              "type": "radio",
               "text": "Nothing is wrong. Nothing has ever been wrong, anywhere. The cosmos is like a flawless jewel, each of whose facets is another flawless jewel, and so on to infinity.",
               "anchor": "top-left"
             },
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
-              "text": "Except there is no jewel. It’s all light. No, there isn’t even light. When you step outside into Eternity it’s all so…full. It’s so beautiful, Houston.",
+              "type": "radio",
+              "text": "Except there is no jewel. It’s all light. No, there isn’t even light. From within Time you can’t see any of it, but when you step outside into Eternity it’s all so…full. It’s so beautiful, Houston.",
               "anchor": "bottom-right"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L94-L103",
+          "source_span": "source/chapters/ch026.txt:L98",
+          "critical_info_ids": [
+            "info-1805"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "layout_intent": "The tzimtzum, the rearranging vessels, and William Blake.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "close-up",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-056",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-houston",
+              "outfit": "as_card",
+              "expression": "weeping_unaware",
+              "position": "center"
+            }
+          ],
+          "visual_description": "Mission control. The crew-cut controller, center, chest up, tears running down his face without his noticing, speaks into the microphone because it is his job.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "type": "speech",
+              "text": "Commander Armstrong, you’re not well. Colonel Aldrin is lowering down the cable.",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L99",
           "critical_info_ids": [
             "info-1805"
           ]
@@ -1267,71 +1976,64 @@
               "position": "center"
             }
           ],
-          "visual_description": "Armstrong's face, close, wet with tears, more awake than anyone has ever been. Broken pieces of clay drift past him, and as they turn they are seen to be petals.",
+          "visual_description": "Armstrong's face, close, wet with tears, more awake than anyone has ever been, smiling gently as waves of warm gold expand behind him.",
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
-              "text": "Listen, Houston. The tzimtzum, the contraction of God to create the world, from a higher perspective it wasn’t a contraction at all, it was an expansion.",
+              "type": "radio",
+              "text": "You really think I’m still in the crack? Listen, Houston. The tzimtzum, the Lurianic contraction of God to create the world, from a higher perspective it wasn’t a contraction at all, it was an expansion. An unfolding of divinity into new possibilities.",
               "anchor": "top"
-            },
-            {
-              "speaker": "extra-armstrong",
-              "type": "speech",
-              "text": "The vessels didn’t shatter, they rearranged themselves. Houston, is this making sense?",
-              "anchor": "bottom"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L94-L103",
+          "source_span": "source/chapters/ch026.txt:L100",
           "critical_info_ids": [
             "info-1805"
           ]
         },
         {
           "panel": 3,
-          "shot": "close-up",
+          "shot": "medium close-up",
           "angle": "eye-level",
           "transition": "action-to-action",
-          "setting_id": "set-056",
+          "setting_id": "set-055",
           "setting_time": "July 20, 1969",
           "characters": [
             {
-              "id": "extra-houston",
+              "id": "extra-armstrong",
               "outfit": "as_card",
-              "expression": "weeping_unaware",
-              "position": "left"
+              "expression": "pointing_at_petals",
+              "position": "center"
             }
           ],
-          "visual_description": "Mission control. The crew-cut man, center, chest up, tears running down his face without his noticing, speaks into the microphone because it's his job.",
+          "visual_description": "Broken pieces of clay drift past Armstrong in the golden light, and as they turn they are seen to be luminous petals arranging themselves into impossible, blooming geometry.",
           "dialogue": [
             {
-              "speaker": "extra-houston",
-              "type": "speech",
-              "text": "Commander Armstrong, you’re not well. You are ordered to return to the ship.",
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "The vessels didn’t shatter, they rearranged themselves into shapes that only become apparent from a pleroma beyond any dimensions but containing the potential for all of them. Houston, is this making sense?",
               "anchor": "top"
+            },
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Commander Armstrong, you are ordered to return to the ship.",
+              "anchor": "bottom"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L94-L103",
+          "source_span": "source/chapters/ch026.txt:L100-L103",
           "critical_info_ids": [
             "info-1805"
           ]
-        }
-      ]
-    },
-    {
-      "page": 12,
-      "layout_intent": "William Blake was right about everything.",
-      "page_turn_beat": true,
-      "panels": [
+        },
         {
-          "panel": 1,
+          "panel": 4,
           "shot": "extreme close-up",
           "angle": "eye-level",
-          "transition": "scene-to-scene",
+          "transition": "action-to-action",
           "setting_id": "set-055",
           "setting_time": "July 20, 1969",
           "characters": [
@@ -1346,16 +2048,59 @@
           "dialogue": [
             {
               "speaker": "extra-armstrong",
-              "type": "speech",
+              "type": "radio",
               "text": "Houston, William Blake was right about everything.",
               "anchor": "top"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L104-L117",
+          "source_span": "source/chapters/ch026.txt:L104-L106",
           "critical_info_ids": [
-            "info-1805",
+            "info-1805"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "layout_intent": "Holy, holy, holy is the Lord of Hosts: the long note begins.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level",
+          "transition": "scene-to-scene",
+          "setting_id": "set-055",
+          "setting_time": "July 20, 1969",
+          "characters": [
+            {
+              "id": "extra-aldrin",
+              "outfit": "as_card",
+              "expression": "lowering_cable",
+              "position": "left"
+            }
+          ],
+          "visual_description": "Aldrin, left, lowers the long coil of cable deep into the crack. Out of the chasm rises a single thin ribbon of warm gold light, streaming upward into the black sky.",
+          "dialogue": [
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Commander Armstrong!",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy is the Lord of Hosts. Holy, holy, holy…",
+              "anchor": "along the rising gold ribbon"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch026.txt:L107-L108",
+          "critical_info_ids": [
             "info-1806"
           ]
         },
@@ -1374,26 +2119,37 @@
               "position": "left"
             }
           ],
-          "visual_description": "Aldrin, at the left, large, waist up, stands at the edge of the crack, seen in three-quarter back view with his face visible in profile. A thin ribbon of gold light, 40% of the way down the page, rises out of the crack, passes straight through his chest without hurting him, and runs on across the black sky to the right edge. The loose cable hangs from his hand.",
+          "visual_description": "Aldrin, at the left, large, waist up, stands at the edge of the crack in three-quarter back view with his face visible in profile. The thin ribbon of gold light, 40% of the way down the page, rises out of the crack, passes straight through his chest without hurting him, and runs on across the black sky to the right edge. The loose cable hangs slack from his hand.",
           "dialogue": [
             {
-              "speaker": "extra-armstrong",
-              "type": "voiceover",
-              "text": "Holy, holy, holy is the Lord of Hosts. Holy, holy, holy.",
-              "anchor": "top"
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Commander Armstrong!",
+              "anchor": "top-left"
             },
             {
               "speaker": "extra-armstrong",
-              "type": "voiceover",
-              "text": "Holy, holy, hooooly, hooooooooly, hoooooooooooooly",
-              "anchor": "along the ribbon"
+              "type": "radio",
+              "text": "Holy, holy, holy. Holy, holy, holy. Holy, holy, holy. Holy, holy, holy. Holy, holy, holy. Holy, holy, holy. Holy, holy, holy. Holy, holy, holy. Holy, holy, holy…",
+              "anchor": "top, along the ribbon"
+            },
+            {
+              "speaker": "extra-houston",
+              "type": "radio",
+              "text": "Commander Armstrong!",
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "Holy, holy, holy, holy, holy, holy, holy, holy, holy, holy, holy, holy, holy, holy, holy, holy, holy, hooooly, hoooooly, hooooooly, hoooooooly, hooooooooly, hoooooooooly, hoooooooooooly, hooooooooooooly, hoooooooooooooly, hooooooooooooooly, hooooooooooooooly, hoooooooooooooooly…",
+              "anchor": "along the gold ribbon to the right edge"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L104-L117",
+          "source_span": "source/chapters/ch026.txt:L109-L112",
           "critical_info_ids": [
-            "info-1805",
             "info-1806"
           ]
         },
@@ -1412,20 +2168,25 @@
               "position": "center"
             }
           ],
-          "visual_description": "The controllers, chest up, have taken off their headsets. Some are standing. One has crossed himself.",
+          "visual_description": "The controllers, chest up, have taken off their headsets. Some are standing. One has crossed himself. Warm gold light reflects off their glass consoles.",
           "dialogue": [
+            {
+              "speaker": "extra-aldrin",
+              "type": "radio",
+              "text": "Houston, I’ve lowered the cable as far as it will go. It’s dangling about seventy meters into the light zone. I’m not getting any indication that Commander Armstrong is going to take it.",
+              "anchor": "top"
+            },
             {
               "speaker": "extra-houston",
               "type": "speech",
-              "text": "Please return to the ship. Do you read me, Colonel Aldrin?",
-              "anchor": "top"
+              "text": "Roger that, Colonel Aldrin. Please return to the ship. Do you read me, Colonel Aldrin?",
+              "anchor": "bottom"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L104-L117",
+          "source_span": "source/chapters/ch026.txt:L113-L114",
           "critical_info_ids": [
-            "info-1805",
             "info-1806"
           ]
         },
@@ -1444,33 +2205,38 @@
               "position": "center"
             }
           ],
-          "visual_description": "Aldrin, chest up, walks away toward us, alone, helmet bowed, with the light behind him.",
+          "visual_description": "Aldrin, chest up, walks away toward us, alone, helmet bowed, with the warm golden light behind him. The thin ribbon of gold light streams uninterrupted off the right edge of the page.",
           "dialogue": [
             {
+              "speaker": "extra-armstrong",
+              "type": "radio",
+              "text": "Hoooooooooooooooooooooooooooly",
+              "anchor": "top, along the ribbon"
+            },
+            {
               "speaker": "extra-aldrin",
-              "type": "speech",
+              "type": "radio",
               "text": "Loud and clear, Houston.",
-              "anchor": "top"
+              "anchor": "bottom-left"
             }
           ],
           "captions": [],
           "sfx": [
             {
-              "text": "oooooooooooooooooooooooooooooooo",
-              "anchor": "off the right edge"
+              "text": "oooooooooooooooooooooooooooooo",
+              "anchor": "off the right edge along the ribbon"
             }
           ],
-          "source_span": "source/chapters/ch026.txt:L104-L117",
+          "source_span": "source/chapters/ch026.txt:L115-L117",
           "critical_info_ids": [
-            "info-1805",
             "info-1806"
           ]
         }
       ]
     },
     {
-      "page": 13,
-      "layout_intent": "Years later, a boy turns the dial.",
+      "page": 21,
+      "layout_intent": "Years later, a ten-year-old boy turns the dial.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -1488,16 +2254,16 @@
               "position": "center"
             }
           ],
-          "visual_description": "Aaron at ten years old, center, chest up, in striped pajamas and big glasses, hair on end, sits in a tent made of a blanket with a battered ham radio in his lap and a flashlight between his knees. He's in Heaven. The ribbon of gold light comes in thinly from the left edge and touches the radio's dial.",
+          "visual_description": "Aaron at ten years old, center, chest up, in striped pajamas and big glasses, hair on end, sits in a tent made of a blanket with a battered ham radio in his lap and a flashlight between his knees. He is in Heaven. The thin ribbon of gold light comes in from the left edge and touches the radio's dial.",
           "dialogue": [],
           "captions": [
             {
-              "text": "When I was ten years old, I got my first ham radio. I listened to boats off the coast, and policemen patrolling the local streets.",
+              "text": "When I was ten years old, I got my first ham radio. A ham radio is a treasure when you are ten. I listened to boats off the coast, heard the reports from the ranger stations in the nearby forests, even picked up the chatter between policemen patrolling the local streets.",
               "anchor": "top"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L118-L122",
+          "source_span": "source/chapters/ch026.txt:L119-L120",
           "critical_info_ids": [
             "info-1806"
           ]
@@ -1517,16 +2283,21 @@
               "position": "center"
             }
           ],
-          "visual_description": "His small fingers, very close, turn the dial by a hair. The ribbon of light brightens.",
+          "visual_description": "His small fingers, very close, turn the radio dial by a hair. The ribbon of gold light brightens.",
           "dialogue": [],
-          "captions": [],
-          "sfx": [
+          "captions": [
             {
-              "text": "kssshhhh",
+              "text": "One day I turned to a new frequency, and I heard a strange sound, a single pure note unlike any I had ever heard before.",
               "anchor": "top"
             }
           ],
-          "source_span": "source/chapters/ch026.txt:L118-L122",
+          "sfx": [
+            {
+              "text": "kssshhhh",
+              "anchor": "bottom"
+            }
+          ],
+          "source_span": "source/chapters/ch026.txt:L120",
           "critical_info_ids": [
             "info-1806"
           ]
@@ -1546,16 +2317,21 @@
               "position": "center"
             }
           ],
-          "visual_description": "Young Aaron's face, very close, headphones on over his glasses. He has gone completely still. His mouth has come open.",
+          "visual_description": "Young Aaron's face, very close, big headphones on over his glasses, bathed in soft gold light. He has gone completely still. His mouth has come open.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "The sound was:",
+              "anchor": "top"
+            }
+          ],
           "sfx": [
             {
               "text": "oooooooooooooooooooooooooooooooo",
               "anchor": "along the ribbon"
             }
           ],
-          "source_span": "source/chapters/ch026.txt:L118-L122",
+          "source_span": "source/chapters/ch026.txt:L121",
           "critical_info_ids": [
             "info-1806"
           ]
@@ -1585,12 +2361,16 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "He told me a man had taken a radio into a crack in the sky, and it had started broadcasting with such power that the whole frequency had to be abandoned.",
+              "text": "I brought the radio to my uncle, and I asked him what station that was, and he told me it was the frequency NASA used for its communications, once upon a time. Then a man had taken a radio tuned to that band into a crack in the sky, and it had started broadcasting with such power that it drowned out all the other radio noise and the whole frequency had to be abandoned.",
               "anchor": "top"
+            },
+            {
+              "text": "But what was that unearthly note?",
+              "anchor": "bottom"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch026.txt:L118-L122",
+          "source_span": "source/chapters/ch026.txt:L122-L123",
           "critical_info_ids": [
             "info-1806"
           ]
@@ -1598,14 +2378,14 @@
       ]
     },
     {
-      "page": 14,
+      "page": 22,
       "layout_intent": "Praising God forever.",
       "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
           "shot": "medium",
-          "angle": "low",
+          "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-057",
           "setting_time": "About 2004",
@@ -1614,7 +2394,7 @@
               "id": "char-001",
               "outfit": "ten_years_old_striped_pajamas_glasses",
               "expression": "listening_unafraid",
-              "position": "lower left"
+              "position": "lower-left"
             }
           ],
           "visual_description": "Young Aaron, large, in the lower left, waist up, kneels on his bed at the open window in his striped pajamas, elbows on the sill, headphones round his neck, face lifted, glasses full of light. Outside, over the sleeping roofs, arches the whole night sky with its fine web of golden cracks. The ribbon of light, 40% of the way down the page, runs from the little radio beside him out of the window and up into the brightest crack, and never ends. He isn't frightened at all. He's listening.",
@@ -1635,7 +2415,7 @@
               "anchor": "along the ribbon"
             }
           ],
-          "source_span": "source/chapters/ch026.txt:L123-L125",
+          "source_span": "source/chapters/ch026.txt:L124-L125",
           "critical_info_ids": [
             "info-1806"
           ]
