@@ -243,6 +243,23 @@ VOICES: Final[Mapping[str, Voice]] = {
         one_line_size=46,
     ),
     "sfx": Voice(CUSTOM / "UnsongComic-BoldItalic.ttf", 90, 100, 0, 0),
+    "ring": Voice(
+        find_font(
+            "UNSONG_FONT_URIEL",
+            (
+                "Adobe Caslon Pro:style=Bold",
+                "Adobe Caslon Pro:style=Semibold",
+                "Libre Caslon Text:style=Bold",
+                "EB Garamond:style=Bold",
+                "Liberation Serif:style=Bold",
+                "DejaVu Serif:style=Bold",
+            ),
+        ),
+        25,
+        30,
+        0,
+        0,
+    ),
 }
 
 # Sound effects: the colour at the top of the letters, and at the bottom.
@@ -281,6 +298,7 @@ class Item:
     thought: bool = False
     sms: bool = False
     tail_behind: bool = False
+    radius: float | None = None
 
     @property
     def name(self) -> str:
@@ -481,18 +499,43 @@ def effect(item: Item) -> Image.Image:
         picture = np.dstack([colours, alpha]).round().astype("uint8")
         turned = Image.fromarray(picture, "RGBA").rotate(item.angle, Image.Resampling.BICUBIC, expand=True)
         return turned.crop(turned.getchannel("A").getbbox())
-    letters = "".join(item.lines).replace("I", "i")  # the font keeps the I without crossbars under i
-    canvas = Image.new("L", (round(size * (len(letters) + 2)), round(size * 3)))
-    fill, edge = ImageDraw.Draw(canvas), canvas.copy()
-    outline = ImageDraw.Draw(edge)
-    x, baseline = size, size * 2
-    for i, letter in enumerate(letters):
-        grown = size * (1 + item.swell * (i / max(len(letters) - 1, 1) - 0.5))
-        font = font_at(VOICES["sfx"].regular, grown)
-        y = baseline + grown * (0.035 if i % 2 else -0.035)
-        fill.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.035), stroke_fill=255)
-        outline.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.105), stroke_fill=255)
-        x += font.getlength(letter) + size * tracking_of(item)
+    lines = [line.replace("I", "i") for line in item.lines]  # the font keeps the I without crossbars under i
+    if len(lines) == 1:
+        letters = lines[0]
+        canvas = Image.new("L", (round(size * (len(letters) + 2)), round(size * 3)))
+        fill, edge = ImageDraw.Draw(canvas), canvas.copy()
+        outline = ImageDraw.Draw(edge)
+        x, baseline = size, size * 2
+        for i, letter in enumerate(letters):
+            grown = size * (1 + item.swell * (i / max(len(letters) - 1, 1) - 0.5))
+            font = font_at(VOICES["sfx"].regular, grown)
+            y = baseline + grown * (0.035 if i % 2 else -0.035)
+            fill.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.035), stroke_fill=255)
+            outline.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.105), stroke_fill=255)
+            x += font.getlength(letter) + size * tracking_of(item)
+    else:
+        max_len = max(len(ln) for ln in lines)
+        lead = round(size * 1.18)
+        canvas = Image.new("L", (round(size * (max_len + 3)), round(lead * len(lines) + size * 2.5)))
+        fill, edge = ImageDraw.Draw(canvas), canvas.copy()
+        outline = ImageDraw.Draw(edge)
+        total_chars = max(sum(len(ln) for ln in lines) - 1, 1)
+        seen = 0
+        for row, letters in enumerate(lines):
+            # Measure line width first to centre each stacked row
+            widths = []
+            for j, letter in enumerate(letters):
+                grown = size * (1 + item.swell * ((seen + j) / total_chars - 0.5))
+                widths.append((letter, grown, font_at(VOICES["sfx"].regular, grown)))
+            row_w = sum(f.getlength(ch) + size * tracking_of(item) for ch, _, f in widths) - size * tracking_of(item)
+            x = (canvas.width - row_w) / 2
+            baseline = size * 1.6 + row * lead
+            for j, (letter, grown, font) in enumerate(widths):
+                y = baseline + grown * (0.035 if (seen + j) % 2 else -0.035)
+                fill.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.035), stroke_fill=255)
+                outline.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.105), stroke_fill=255)
+                x += font.getlength(letter) + size * tracking_of(item)
+            seen += len(letters)
     box = edge.getbbox()
     top, bottom = (np.array(c, float) for c in EFFECTS[item.colour])
     down = np.linspace(0, 1, box[3] - box[1])[:, None, None] ** 1.3
@@ -505,14 +548,21 @@ def effect(item: Item) -> Image.Image:
 
 def outer_box(item: Item) -> Box:
     x, y = item.at
+    if item.voice == "ring":
+        r = item.radius or 240.0
+        return x - r - 24, y - r - 24, x + r + 24, y + r + 24
     if item.voice == "sfx":
         picture = effect(item)
         return x - picture.width / 4, y - picture.height / 4, x + picture.width / 4, y + picture.height / 4
     voice = VOICES[item.voice]
     width, height = text_size(item)
     if item.voice == "speech":
+        if item.thought:
+            pts = thought_outline(item)
+            xs, ys = zip(*pts, strict=True)
+            return min(xs) - 8, min(ys) - 8, max(xs) + 8, max(ys) + 8
         a, b = balloon_radii(item)
-        extra = RADIO_SPIKE if item.radio else (28 if item.thought else 0)
+        extra = RADIO_SPIKE if item.radio else 0
         return x - a - extra, y - b - extra, x + a + extra, y + b + extra
     if item.voice in BOXES:
         w, h = item.bubble or (width + 2 * voice.pad_x, height + 2 * voice.pad_y)
@@ -700,7 +750,7 @@ def advisories(layout: Layout, height: float) -> tuple[str, ...]:
             if length > LONGEST_TAIL:
                 notes.append(f"{item.name}: its tail is {length:.0f} px long, over {LONGEST_TAIL}")
         middle = (box[0] + box[2]) / 2, (box[1] + box[3]) / 2
-        for panel in (q for q in layout.panels if item.voice != "sfx" and q[0] <= middle[0] <= q[2] and q[1] <= middle[1] <= q[3]):
+        for panel in (q for q in layout.panels if item.voice not in ("sfx", "ring") and q[0] <= middle[0] <= q[2] and q[1] <= middle[1] <= q[3]):
             gaps = box[0] - panel[0], box[1] - panel[1], panel[2] - box[2], panel[3] - box[3]
             notes.extend(f"{item.name}: {gap:.0f} px from the {side} panel line" for side, gap in zip(("left", "top", "right", "bottom"), gaps, strict=True) if abs(gap) < BORDER_GAP)
     return tuple(notes)
@@ -999,8 +1049,62 @@ def tail_points(item: Item) -> tuple[Point, ...]:
     return tuple((base[0] + (tip[0] - base[0]) * t, base[1] + (tip[1] - base[1]) * t) for base in (left, right) for t in np.linspace(0, 1, 40))
 
 
+def draw_ring(art: Image.Image, item: Item) -> None:
+    """Draw circular emblem ring text: lines[0] clockwise along top arc, optional lines[1] upright along bottom arc."""
+    cx, cy = item.at
+    radius = item.radius or 250.0
+    size = (item.size or VOICES["ring"].size) * SS
+    track = item.tracking if item.tracking is not None else 0.08
+    font = font_at(VOICES["ring"].regular, size)
+    pad = round(size * 1.4 / SS) + 12
+    area = (math.floor(cx - radius - pad), math.floor(cy - radius - pad), math.ceil(cx + radius + pad), math.ceil(cy + radius + pad))
+    big = art.crop(area).resize(((area[2] - area[0]) * SS, (area[3] - area[1]) * SS), Image.Resampling.LANCZOS).convert("RGBA")
+    rcx, rcy = (cx - area[0]) * SS, (cy - area[1]) * SS
+    R = radius * SS
+
+    def place_arc(text: str, bottom: bool) -> None:
+        if not text:
+            return
+        advs = [font.getlength(ch) + size * track for ch in text]
+        total_w = sum(advs) - size * track
+        total_ang = total_w / R
+        # Top arc runs left-to-right clockwise around -pi/2; bottom arc runs left-to-right counter-clockwise around +pi/2
+        ang = (math.pi / 2 + total_ang / 2) if bottom else (-math.pi / 2 - total_ang / 2)
+        for ch, adv in zip(text, advs, strict=True):
+            ch_w = font.getlength(ch)
+            mid_ang = ang - (ch_w / 2) / R if bottom else ang + (ch_w / 2) / R
+            if ch.strip():
+                cell = round(size * 2.2)
+                glyph = Image.new("RGBA", (cell, cell), (0, 0, 0, 0))
+                gd = ImageDraw.Draw(glyph)
+                gd.text((cell / 2, cell / 2), ch, font=font, fill=(*INK, 255), anchor="mm")
+                # Rotate so baseline tangents the circle cleanly
+                deg = -math.degrees(mid_ang + math.pi / 2) if not bottom else -math.degrees(mid_ang - math.pi / 2)
+                rot = glyph.rotate(deg, Image.Resampling.BICUBIC, expand=True)
+                px = rcx + R * math.cos(mid_ang) - rot.width / 2
+                py = rcy + R * math.sin(mid_ang) - rot.height / 2
+                big.alpha_composite(rot, (round(px), round(py)))
+            ang = ang - adv / R if bottom else ang + adv / R
+
+    if len(item.lines) >= 1:
+        place_arc(item.lines[0], bottom=False)
+    if len(item.lines) >= 2:
+        place_arc(item.lines[1], bottom=True)
+        # Small separator dots at 3 o'clock and 9 o'clock
+        draw = ImageDraw.Draw(big)
+        dot_r = size * 0.14
+        for a_deg in (180.0, 0.0):
+            dx = rcx + R * math.cos(math.radians(a_deg))
+            dy = rcy + R * math.sin(math.radians(a_deg))
+            draw.ellipse((dx - dot_r, dy - dot_r, dx + dot_r, dy + dot_r), fill=(*INK, 255))
+    art.paste(big.convert("RGB").resize((area[2] - area[0], area[3] - area[1]), Image.Resampling.LANCZOS), area[:2])
+
+
 def draw_item(art: Image.Image, item: Item) -> None:
     """Draw one item, with its words, onto the page."""
+    if item.voice == "ring":
+        draw_ring(art, item)
+        return
     box = outer_box(item)
     if item.voice == "sfx":
         picture = effect(item)
@@ -1030,20 +1134,27 @@ def draw_item(art: Image.Image, item: Item) -> None:
     x0, y0, x1, y1 = box
     if item.voice == "speech":
         if item.thought:
-            joined_shape((thought_outline(item),), WHITE, INK, 3.5)
+            cloud = thought_outline(item)
+            joined_shape((cloud,), WHITE, INK, 3.5)
             if item.tail:
                 start = np.array(item.at, float)
                 tip = np.array(item.tail, float)
-                a, b = balloon_radii(item)
                 away = tip - start
                 norm = float(np.linalg.norm(away))
                 if norm > 1e-6:
                     u = away / norm
-                    reach = (abs(u[0] / a) ** ROUND + abs(u[1] / b) ** ROUND) ** (-1 / ROUND)
-                    edge_pt = start + u * (reach + 26)
-                    for share, radius in ((0.16, 11), (0.54, 8), (0.90, 5)):
-                        (px, py), r = up((tuple(edge_pt + (tip - edge_pt) * share),))[0], radius * SS
-                        draw.ellipse((px - r, py - r, px + r, py + r), fill=WHITE, outline=INK, width=round(3.0 * SS))
+                    # Find farthest cloud boundary point near direction u so dots never touch the puffs.
+                    cpts = np.asarray(cloud, float) - start
+                    proj = cpts @ u
+                    perp = np.abs(cpts[:, 0] * (-u[1]) + cpts[:, 1] * u[0])
+                    near = proj[(proj > 0) & (perp < 42.0)]
+                    edge_reach = float(near.max()) if len(near) else float(np.hypot(*balloon_radii(item)))
+                    edge_pt = start + u * (edge_reach + 16.0)
+                    span = tip - edge_pt
+                    if float(span @ u) > 20.0:
+                        for share, radius in ((0.18, 11), (0.55, 8), (0.90, 5)):
+                            (px, py), r = up((tuple(edge_pt + span * share),))[0], radius * SS
+                            draw.ellipse((px - r, py - r, px + r, py + r), fill=WHITE, outline=INK, width=round(3.0 * SS))
         else:
             joined_shape((balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
     elif item.voice in BOXES:

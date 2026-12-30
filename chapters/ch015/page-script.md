@@ -4,13 +4,13 @@
 
 *Aaron wakes in an UNSONG cell, and that isn't what's wrong.*
 
-**Panel 1.** Aaron's face, sideways, very close, cheek on a white pillow. One eye has just snapped open.
+**Panel 1.** Aaron's face, sideways, very close, cheek on a white pillow with the edge of a plain white cloth gag visible across his mouth. One eye has just snapped open.
 
 - CAPTION: “Because the law worketh wrath: for where no law is, there is power: and who may stand in thy sight are but as yesterday when it is applied. These two rules describe the essence of a computer programmer trainee” — kingjamesprogramming.tumblr.com
 - CAPTION: May 11, 2017. Ione, California.
 - CAPTION: Something was horribly wrong.
 
-**Panel 2.** Aaron, left of center, large, waist up, sits bolt upright on a neat bunk, hoodie gray with plaster dust, a plain cloth gag across his mouth. Two guards' heads show in the small window of the door at the right. His shadow, and the shadow of everything else in the clean bare cell, lies toward the lamp instead of away from it.
+**Panel 2.** Aaron, left of center, large, waist up, sits bolt upright on a neat bunk, hoodie gray with plaster dust, a plain white cloth gag tied across his mouth. Two guards' heads show in the small window of the door at the right. His shadow, and the shadow of everything else in the clean bare cell, lies toward the lamp instead of away from it.
 
 - CAPTION: Gradually it came back to me. I’d tried to fight UNSONG and failed miserably. They’d seized me and presumably my computer too, driven goodness knows how many hours with me in the back of a black van, then deposited me in a cell somewhere. I had fallen asleep. Now I had woken up. I was still in an UNSONG cell. There were guards outside the window.
 - CAPTION: This was not what was horribly wrong.
@@ -92,7 +92,7 @@
 
 - CAPTION: We came to a room. A conference room, it looked like. They motioned me to sit down.
 
-**Panel 2.** Both guards, chest up, looking toward the closed conference room door. The serious guard's jaw is clenched tight; sweat beads on the younger guard's temple. Behind them the upright doorjamb bends visibly.
+**Panel 2.** Both guards, chest up, looking toward the closed conference room door. The serious guard's jaw is clenched tight; sweat beads on the younger guard's temple. Behind them the upright corner of the wall bends visibly.
 
 - CAPTION: The sense that something was horribly wrong got stronger. The guards could feel it too. I could tell.
 
@@ -158,7 +158,7 @@
 
 - NGO (speech): I’m going to take your gag out. If you start speaking a Name, I’m afraid we’ll have you unconscious before you finish the second syllable, and the gag will go back in. I’m sure you can imagine the reasons we have these precautions. Nod if you understand.
 
-**Panel 5.** A guard's gloved hand pulls the cloth gag away from Aaron's mouth. Aaron, at the left, chest up, works his jaw; Ngo, at the right, watches his lips without blinking.
+**Panel 5.** A guard's gloved hand pulls the plain white cloth gag away from Aaron's mouth. Aaron, at the left, chest up, works his jaw; Ngo, at the right, watches his lips without blinking.
 
 
 ## Page 9
@@ -167,7 +167,7 @@
 
 **Panel 1.** Ngo, chest up, hands folded neatly on the table, leaning slightly forward with grave courtesy. Shadows along the wall angle steadily toward her.
 
-- NGO (speech): Mr. Smith-Teller, I’m sorry you’re in this situation, but as you can tell from my presence here we do have to take this very seriously, and I have to ask you a few questions. The Keller-Stern Act of 1988 states that anyone who discovers a Divine Name of potential military value is legally obligated to turn it over to the United States government in exchange for fair monetary compensation.
+- NGO (speech): Mr. Smith-Teller, I’m sorry you’re in this situation, but as you can tell from my presence here we do have to take this very seriously, and I have to ask you a few questions. The Keller-Stern Act of 1988 states that anyone who discovers a Divine Name of potential military value is legally obligated to turn it over to the Untied States government in exchange for fair monetary compensation.
 
 **Panel 2.** Closer on Ngo's face, smiling politely while her lightless dark eyes lock onto Aaron.
 
@@ -223,7 +223,7 @@
 
 - CAPTION: She goes to an error correction specialist, fixes the Name, and takes over the world, and I’m still alive to see it.
 
-**Panel 5.** Aaron, center, chest up, in the gray-green light of the conference room, considers himself. Beside him, as he remembers it: Aaron on a bar stool with two black eyes and a paper umbrella behind one ear.
+**Panel 5.** Aaron, left of center, chest up, in the gray-green light of the conference room (no glasses, dusty hoodie), considers himself. Beside him on the right in a soft memory vignette: drunk Aaron from the past wearing his canonical dark-rimmed glasses (knocked askew) getting punched out mid-punch in a bar fight.
 
 - CAPTION: I am definitely not a hero. I’ve been in one fight, but only because I was drunk, and I ended up with two black eyes. The only thing I’ve ever been good at is studying things and comparing them and trying to understand them.
 
@@ -231,7 +231,7 @@
 
 *How the sages of old broke out of prison: Rabbi Meir and Onkelos.*
 
-**Panel 1.** A bright Talmud story. A Roman prison guard, chest up, dangles unhurt from a broken gallows rope with his eyes shut and hands clasped, just realizing he isn't dead, while his commander gapes at the snapped end and the freed prisoner slips away in the sunlit background.
+**Panel 1.** A bright Talmud story. A Roman prison guard stands upright on a wooden gallows platform with his eyes shut and hands clasped, a snapped slack hemp rope looped loosely around his neck as he realizes he isn't dead, while his commander gapes at the frayed cut end dangling from the crossbar above and the freed prisoner slips away in the sunlit background.
 
 - CAPTION: But the sages of old weren’t your typical heroes either, and they were constantly breaking out of prison by one miracle or another.
 - CAPTION: Rabbi Meir convinced a Roman prison guard to free his friend by reassuring him that if anyone tried to punish his disobedience, he could say “God of Meir, help me!” and God would keep him from harm; when his commander tried to hang him for his role in the escape, the guard cried “God of Meir, help me!”, the rope broke, and he managed to run away to safety.
@@ -269,7 +269,7 @@
 
 **Panel 2.** Ngo, chest up. She hasn't moved her hands, but her head has tilted a fraction—hooked by the interesting lie.
 
-- CAPTION: Maybe she still thought I was lying. But at least she knew it was an interesting lie. One that paralleled the truth. Maybe she’d want to hear me out.
+- CAPTION: There. If I was right, and she’d researched the Moon-Finding Name specifically to catch people using Llull, I’d just told her something she already knew was true, redeemed myself. Maybe she still thought I was lying. But at least she knew it was an interesting lie. One that paralleled the truth. Maybe she’d want to hear me out.
 - NGO (speech): Tell me more.
 
 **Panel 3.** Aaron, chest up, hunches his shoulders and waves a hesitant hand, pretending to object while sweating through his collar.
@@ -315,7 +315,7 @@
 
 - AARON (voiceover): It was the skull of a vampire, who had died reciting a poem about a lantern.
 
-**Panel 3.** Across the table, Ngo, at the right, chest up, sees only a babbling young man. Aaron, at the left, chest up, leans forward with fierce, bright-eyed confidence. Between them, invisible to Ngo, hang six glowing points of gold light in a row.
+**Panel 3.** Across the table, Ngo, at the right, chest up, listens with polite, slightly puzzled stillness. Aaron, at the left, chest up, leans forward with fierce, bright-eyed confidence. Between them, invisible to Ngo, hangs a growing row of glowing points of gold light.
 
 - CAPTION: I know as much about klipot as any man alive. I was the one who broke NEHEMOTH, I was the one who taught the Singers’ cryptographers half the things they knew, I could see possibilities that everyone else would have thought insane. I was going to do this. I was making it happen.
 
@@ -336,7 +336,7 @@
 
 - CAPTION: That there be a one-to-one correspondence between the klipah being uttered and the letters of the Name being concealed, one which the speaker understands at the deepest level.
 
-**Panel 3.** Abstract storybook diagram: three mismatched speech ribbons dissolving into gray smoke on the left, contrasted with neat, interlocking golden gears on the right.
+**Panel 3.** Abstract storybook diagram: four mismatched blank speech ribbons dissolving into gray smoke on the left, contrasted with neat, interlocking golden gears on the right.
 
 - CAPTION: That the correspondence not be ad hoc – you can’t turn “Hello how are you” into the Tetragrammaton by declaring on the spot that “Hello” equals yud, “How” equals hay, and so on. There has to be at least an intention or possibility of consistency, rather than a deliberate mapping on to a preexisting pattern.
 
@@ -351,7 +351,7 @@
 **Panel 1.** Inside Aaron's head, reusing the ch008 memory-story look. Aaron, center, chest up, eyes shut, smiling, calm for the first time. Six stylized storybook medallions arc around him in sequence—a dog's head, a coy abstract spark emblem (never illustrating the act), a leafy tree, Zeus, outstretched creating hands, and a rushing river—each dissolving into a glowing gold node with clean quiet space beside each figure for the lettering tool to label the six Hebrew letters.
 
 - CAPTION: I had invented my mnemonic system to help remember Names through weird stories. It was hard to remember that the first three letters in the Vanishing Name were dalet-samech-tav. But it was easy to remember a dog having sex with a tree.
-- CAPTION: dog = dalet · sex = samech · tree = tav · Zeus = zayin · making = mem · river = resh
+- CAPTION: dog = dalet (ד) · sex = samech (ס) · tree = tav (ת) · Zeus = zayin (ז) · making = mem (מ) · river = resh (ר)
 - CAPTION: Given an appreciation of my mnemonic system, a story about a dog having sex with a tree and Zeus making a river was equivalent on a phonetic level to dalet samech tav zayin mem resh. The first six letters of the Vanishing Name.
 
 **Panel 2.** Aaron, chest up, eyes open and shining, talks at top speed.

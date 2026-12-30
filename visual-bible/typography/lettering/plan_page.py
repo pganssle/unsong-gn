@@ -38,7 +38,7 @@ import letter_page
 PAGE: Final = (2048, 3072)
 INSET: Final = 26  # from the edge of the panel to the box
 QUIET: Final = 22  # empty space to ask for around each box
-VOICE: Final[Mapping[str, str]] = {"angelic": "uriel", "speech": "speech", "off_panel": "speech", "voiceover": "voiceover", "telepathy": "telepathy", "verse": "speech"}
+VOICE: Final[Mapping[str, str]] = {"angelic": "uriel", "speech": "speech", "thought": "speech", "off_panel": "speech", "voiceover": "voiceover", "telepathy": "telepathy", "verse": "speech"}
 CROWDED: Final = 0.40
 
 
@@ -89,10 +89,13 @@ def main() -> None:
     items: list[tuple[int, letter_page.Item, dict[str, object]]] = []
     for entry in plan["place"]:
         place = tuple(entry["from"])
-        voice = {"captions": "caption", "sfx": "sfx"}.get(place[1]) or VOICE[script_entry(script, place)["type"]]
+        src_entry = script_entry(script, place)
+        voice = {"captions": "caption", "sfx": "sfx"}.get(place[1]) or VOICE[src_entry["type"]]
         breaks = tuple(entry.get("breaks") or even_breaks(script, voice, place, entry["lines"], split=entry.get("split", False)))
         wording = {key: entry[key] for key in ("split", "shout", "stress") if key in entry}
-        look = {key: entry[key] for key in ("frame", "size", "lead", "angle", "colour", "swell") if key in entry}
+        look = {key: entry[key] for key in ("frame", "size", "lead", "angle", "colour", "swell", "thought") if key in entry}
+        if isinstance(src_entry, Mapping) and (src_entry.get("type") == "thought" or src_entry.get("thought")):
+            look.setdefault("thought", True)
         item = letter_page.Item(voice, (0, 0), letter_page.from_script(script, voice, place, breaks, **wording), **look)
         item = positioned(item, panels[place[0]], entry["corner"], entry.get("shift", (0, 0)))
         items.append((place[0], item, {"voice": voice, "at": list(item.at), "from": list(place), "breaks": list(breaks), **wording, **look}))
