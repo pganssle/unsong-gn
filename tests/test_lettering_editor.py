@@ -79,6 +79,7 @@ def described(item: letter_page.Item) -> Mapping[str, object]:
         "tail_from": item.tail_from,
         "tail_width": item.tail_width,
         "bend": item.bend,
+        "radio": item.radio,
         "frame": item.frame,
         "radii": tuple(map(float, letter_page.balloon_radii(item))) if speech else None,
         "box": tuple(map(float, letter_page.outer_box(item))),
