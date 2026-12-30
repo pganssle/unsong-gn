@@ -1,0 +1,174 @@
+{
+  "art": "chapters/ch017/clean-art/page-007.png",
+  "script": [
+    "ch017",
+    7
+  ],
+  "panels": [
+    [
+      110,
+      111,
+      1937,
+      1201
+    ],
+    [
+      110,
+      1237,
+      1005,
+      2145
+    ],
+    [
+      1042,
+      1237,
+      1937,
+      2145
+    ],
+    [
+      110,
+      2181,
+      1937,
+      2961
+    ]
+  ],
+  "keep_clear": [
+    [
+      485,
+      670,
+      630,
+      1030
+    ],
+    [
+      1095,
+      275,
+      1365,
+      545
+    ],
+    [
+      760,
+      610,
+      1425,
+      965
+    ],
+    [
+      325,
+      1415,
+      660,
+      1785
+    ],
+    [
+      1265,
+      1320,
+      1715,
+      1880
+    ],
+    [
+      500,
+      2240,
+      955,
+      2550
+    ]
+  ],
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [
+        548,
+        360
+      ],
+      "lines": [
+        "Um, Actually, Though The Flow Of Unconditioned",
+        "Light Emanating From The Upper Spheres Is",
+        "In Theory Perfectly Matched By The Flow",
+        "Of Conditioned Light Reflecting From The Lower,",
+        "The Channels Are Not Symmetrical, And By",
+        "A Spiritual Law Isomorphic To The Second",
+        "Law Of Thermodynamics It Is Not Always",
+        "Possible To Retrace A Particular Combination Of",
+        "Spiritual Paths Without Solving An NP-Complete",
+        "Problem With A Size Approximately Equal To",
+        "The Number Of Atoms In The Universe",
+        "Times The Number Of Divine Nitzutzot."
+      ],
+      "size": 28,
+      "lead": 32,
+      "tail_from": [
+        950,
+        395
+      ],
+      "tail": [
+        1085,
+        420
+      ],
+      "tail_width": 28,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        560,
+        1325
+      ],
+      "from": [
+        2,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        4,
+        4
+      ],
+      "tail_from": [
+        540,
+        1380
+      ],
+      "tail": [
+        520,
+        1410
+      ],
+      "tail_width": 24,
+      "bend": 0.14
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1490,
+        2048
+      ],
+      "from": [
+        3,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        4
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1345,
+        2405
+      ],
+      "from": [
+        4,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        4,
+        5,
+        5
+      ],
+      "tail_from": [
+        1100,
+        2415
+      ],
+      "tail": [
+        965,
+        2410
+      ],
+      "tail_width": 26,
+      "bend": -0.15
+    }
+  ]
+}
