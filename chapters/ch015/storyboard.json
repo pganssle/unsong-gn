@@ -25,7 +25,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Aaron's face, sideways, very close, cheek on a white pillow. One eye has just snapped open.",
+          "visual_description": "Aaron's face, sideways, very close, cheek on a white pillow with the edge of a plain white cloth gag visible across his mouth. One eye has just snapped open.",
           "dialogue": [],
           "captions": [
             {
@@ -74,7 +74,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Aaron, left of center, large, waist up, sits bolt upright on a neat bunk, hoodie gray with plaster dust, a plain cloth gag across his mouth. Two guards' heads show in the small window of the door at the right. His shadow, and the shadow of everything else in the clean bare cell, lies toward the lamp instead of away from it.",
+          "visual_description": "Aaron, left of center, large, waist up, sits bolt upright on a neat bunk, hoodie gray with plaster dust, a plain white cloth gag tied across his mouth. Two guards' heads show in the small window of the door at the right. His shadow, and the shadow of everything else in the clean bare cell, lies toward the lamp instead of away from it.",
           "dialogue": [],
           "captions": [
             {
@@ -605,7 +605,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Both guards, chest up, looking toward the closed conference room door. The serious guard's jaw is clenched tight; sweat beads on the younger guard's temple. Behind them the upright doorjamb bends visibly.",
+          "visual_description": "Both guards, chest up, looking toward the closed conference room door. The serious guard's jaw is clenched tight; sweat beads on the younger guard's temple. Behind them the upright corner of the wall bends visibly.",
           "dialogue": [],
           "captions": [
             {
@@ -1046,7 +1046,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "A guard's gloved hand pulls the cloth gag away from Aaron's mouth. Aaron, at the left, chest up, works his jaw; Ngo, at the right, watches his lips without blinking.",
+          "visual_description": "A guard's gloved hand pulls the plain white cloth gag away from Aaron's mouth. Aaron, at the left, chest up, works his jaw; Ngo, at the right, watches his lips without blinking.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -1082,7 +1082,7 @@
             {
               "speaker": "char-017",
               "type": "speech",
-              "text": "Mr. Smith-Teller, I’m sorry you’re in this situation, but as you can tell from my presence here we do have to take this very seriously, and I have to ask you a few questions. The Keller-Stern Act of 1988 states that anyone who discovers a Divine Name of potential military value is legally obligated to turn it over to the United States government in exchange for fair monetary compensation.",
+              "text": "Mr. Smith-Teller, I’m sorry you’re in this situation, but as you can tell from my presence here we do have to take this very seriously, and I have to ask you a few questions. The Keller-Stern Act of 1988 states that anyone who discovers a Divine Name of potential military value is legally obligated to turn it over to the Untied States government in exchange for fair monetary compensation.",
               "anchor": "top"
             }
           ],
@@ -1173,6 +1173,12 @@
               "outfit": "dusty_gray_blue_hoodie_no_glasses",
               "expression": "desperate_hope",
               "position": "center"
+            },
+            {
+              "id": "char-017",
+              "outfit": "purple_dress_pearls",
+              "expression": "still",
+              "position": "right"
             }
           ],
           "visual_description": "Aaron, chest up, eyes darting down to his own tense hands on the table, clinging to a fragile, terrified hope.",
@@ -1494,7 +1500,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Aaron, center, chest up, in the gray-green light of the conference room, considers himself. Beside him, as he remembers it: Aaron on a bar stool with two black eyes and a paper umbrella behind one ear.",
+          "visual_description": "Aaron, left of center, chest up, in the gray-green light of the conference room (no glasses, dusty hoodie), considers himself. Beside him on the right in a soft memory vignette: drunk Aaron from the past wearing his canonical dark-rimmed glasses (knocked askew) getting punched out mid-punch in a bar fight.",
           "dialogue": [],
           "captions": [
             {
@@ -1531,7 +1537,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "A bright Talmud story. A Roman prison guard, chest up, dangles unhurt from a broken gallows rope with his eyes shut and hands clasped, just realizing he isn't dead, while his commander gapes at the snapped end and the freed prisoner slips away in the sunlit background.",
+          "visual_description": "A bright Talmud story. A Roman prison guard stands upright on a wooden gallows platform with his eyes shut and hands clasped, a snapped slack hemp rope looped loosely around his neck as he realizes he isn't dead, while his commander gapes at the frayed cut end dangling from the crossbar above and the freed prisoner slips away in the sunlit background.",
           "dialogue": [],
           "captions": [
             {
@@ -1764,7 +1770,7 @@
           ],
           "captions": [
             {
-              "text": "Maybe she still thought I was lying. But at least she knew it was an interesting lie. One that paralleled the truth. Maybe she’d want to hear me out.",
+              "text": "There. If I was right, and she’d researched the Moon-Finding Name specifically to catch people using Llull, I’d just told her something she already knew was true, redeemed myself. Maybe she still thought I was lying. But at least she knew it was an interesting lie. One that paralleled the truth. Maybe she’d want to hear me out.",
               "anchor": "top-left"
             }
           ],
@@ -2083,7 +2089,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Across the table, Ngo, at the right, chest up, sees only a babbling young man. Aaron, at the left, chest up, leans forward with fierce, bright-eyed confidence. Between them, invisible to Ngo, hang six glowing points of gold light in a row.",
+          "visual_description": "Across the table, Ngo, at the right, chest up, listens with polite, slightly puzzled stillness. Aaron, at the left, chest up, leans forward with fierce, bright-eyed confidence. Between them, invisible to Ngo, hangs a growing row of glowing points of gold light.",
           "dialogue": [],
           "captions": [
             {
@@ -2224,7 +2230,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Abstract storybook diagram: three mismatched speech ribbons dissolving into gray smoke on the left, contrasted with neat, interlocking golden gears on the right.",
+          "visual_description": "Abstract storybook diagram: four mismatched blank speech ribbons dissolving into gray smoke on the left, contrasted with neat, interlocking golden gears on the right.",
           "dialogue": [],
           "captions": [
             {
@@ -2303,7 +2309,7 @@
               "anchor": "top"
             },
             {
-              "text": "dog = dalet · sex = samech · tree = tav · Zeus = zayin · making = mem · river = resh",
+              "text": "dog = dalet (ד) · sex = samech (ס) · tree = tav (ת) · Zeus = zayin (ז) · making = mem (מ) · river = resh (ר)",
               "anchor": "middle, on figure nodes"
             },
             {
@@ -2399,13 +2405,13 @@
               "speaker": "char-001",
               "type": "speech",
               "text": "Moses recited a poem about tacos.",
-              "anchor": "top-left"
+              "anchor": "top-center"
             }
           ],
           "captions": [
             {
               "text": "I didn’t have much time.",
-              "anchor": "top-right"
+              "anchor": "top-left"
             }
           ],
           "sfx": [],

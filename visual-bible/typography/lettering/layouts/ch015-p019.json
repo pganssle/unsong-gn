@@ -1,0 +1,158 @@
+{
+  "art": "chapters/ch015/clean-art/page-019.png",
+  "script": [
+    "ch015",
+    19
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1939,
+      960
+    ],
+    [
+      109,
+      1002,
+      1060,
+      1980
+    ],
+    [
+      1102,
+      1002,
+      1939,
+      1980
+    ],
+    [
+      109,
+      2022,
+      1939,
+      2958
+    ]
+  ],
+  "keep_clear": [
+    [
+      1030,
+      115,
+      1755,
+      955
+    ],
+    [
+      360,
+      1140,
+      825,
+      1730
+    ],
+    [
+      1110,
+      1110,
+      1930,
+      1970
+    ],
+    [
+      785,
+      2115,
+      1250,
+      2700
+    ]
+  ],
+  "items": [
+    {
+      "voice": "telepathy",
+      "at": [
+        535,
+        625
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        1,
+        5,
+        3
+      ],
+      "frame": "blue",
+      "size": 26,
+      "lead": 31
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        1022
+      ],
+      "from": [
+        2,
+        "captions",
+        0
+      ],
+      "breaks": [
+        8
+      ],
+      "size": 26,
+      "lead": 31
+    },
+    {
+      "voice": "telepathy",
+      "at": [
+        584,
+        1858
+      ],
+      "lines": [
+        "Ana?",
+        "Ana, I can take",
+        "care of myself\u2026",
+        "maybe\u2026Ana, get out!"
+      ],
+      "frame": "cream",
+      "size": 26,
+      "lead": 31
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        2050
+      ],
+      "from": [
+        4,
+        "captions",
+        0
+      ],
+      "breaks": [
+        7
+      ],
+      "size": 26,
+      "lead": 31
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1435,
+        2320
+      ],
+      "from": [
+        4,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        1
+      ],
+      "size": 32,
+      "lead": 36,
+      "tail": [
+        1265,
+        2485
+      ],
+      "tail_from": [
+        1365,
+        2370
+      ],
+      "tail_width": 26,
+      "bend": -0.14
+    }
+  ]
+}

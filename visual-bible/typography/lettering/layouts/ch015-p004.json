@@ -1,0 +1,143 @@
+{
+  "art": "chapters/ch015/clean-art/page-004.png",
+  "script": [
+    "ch015",
+    4
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1939,
+      1120
+    ],
+    [
+      109,
+      1162,
+      1939,
+      1960
+    ],
+    [
+      109,
+      2002,
+      1939,
+      2958
+    ]
+  ],
+  "keep_clear": [
+    [
+      540,
+      445,
+      1500,
+      1110
+    ],
+    [
+      785,
+      1205,
+      1255,
+      1785
+    ],
+    [
+      415,
+      2240,
+      855,
+      2765
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        136
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "breaks": [
+        19,
+        15
+      ],
+      "size": 27,
+      "lead": 33
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        1188
+      ],
+      "from": [
+        2,
+        "captions",
+        0
+      ],
+      "breaks": [
+        9,
+        6,
+        6,
+        7,
+        6,
+        7
+      ],
+      "size": 27,
+      "lead": 33
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1285,
+        1505
+      ],
+      "from": [
+        2,
+        "captions",
+        1
+      ],
+      "breaks": [
+        7,
+        6,
+        7,
+        5
+      ],
+      "size": 27,
+      "lead": 33
+    },
+    {
+      "voice": "ring",
+      "at": [
+        1522,
+        2471
+      ],
+      "radius": 268,
+      "size": 21,
+      "tracking": 0.06,
+      "lines": [
+        "UNITED NATIONS SUBCOMMITTEE ON NAMES OF GOD",
+        "I TEGO ARCANA DEI"
+      ],
+      "stands_for": "UNITED NATIONS SUBCOMMITTEE ON NAMES OF GOD — I TEGO ARCANA DEI"
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        2026
+      ],
+      "from": [
+        3,
+        "captions",
+        1
+      ],
+      "breaks": [
+        11,
+        12,
+        7
+      ],
+      "size": 27,
+      "lead": 33
+    }
+  ]
+}

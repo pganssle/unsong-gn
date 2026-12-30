@@ -1,0 +1,242 @@
+{
+  "art": "chapters/ch015/clean-art/page-009.png",
+  "script": [
+    "ch015",
+    9
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1939,
+      1020
+    ],
+    [
+      109,
+      1062,
+      1135,
+      1980
+    ],
+    [
+      1177,
+      1062,
+      1939,
+      1980
+    ],
+    [
+      109,
+      2022,
+      1939,
+      2958
+    ]
+  ],
+  "keep_clear": [
+    [
+      500,
+      405,
+      730,
+      680
+    ],
+    [
+      1300,
+      425,
+      1555,
+      685
+    ],
+    [
+      385,
+      1370,
+      830,
+      1840
+    ],
+    [
+      1390,
+      1370,
+      1715,
+      1805
+    ],
+    [
+      495,
+      2295,
+      755,
+      2625
+    ],
+    [
+      1300,
+      2315,
+      1570,
+      2615
+    ],
+    [
+      670,
+      2750,
+      860,
+      2905
+    ],
+    [
+      1220,
+      2750,
+      1450,
+      2905
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "join": "p9-1",
+      "at": [
+        705,
+        250
+      ],
+      "lines": [
+        "MR. SMITH-TELLER, I’M SORRY",
+        "YOU’RE IN THIS SITUATION, BUT AS YOU",
+        "CAN TELL FROM MY PRESENCE HERE WE DO",
+        "HAVE TO TAKE THIS VERY SERIOUSLY, AND",
+        "I HAVE TO ASK YOU A FEW QUESTIONS."
+      ],
+      "size": 26,
+      "lead": 31,
+      "stands_for": "Mr. Smith-Teller, I’m sorry you’re in this situation, but as you can tell from my presence here we do have to take this very seriously, and I have to ask you a few questions. The Keller-Stern Act of 1988 states that anyone who discovers a Divine Name of potential military value is legally obligated to turn it over to the Untied States government in exchange for fair monetary compensation."
+    },
+    {
+      "voice": "speech",
+      "join": "p9-1",
+      "at": [
+        1425,
+        254
+      ],
+      "lines": [
+        "THE KELLER-STERN ACT OF 1988 STATES",
+        "THAT ANYONE WHO DISCOVERS A DIVINE NAME",
+        "OF POTENTIAL MILITARY VALUE IS LEGALLY",
+        "OBLIGATED TO TURN IT OVER TO THE UNTIED STATES",
+        "GOVERNMENT IN EXCHANGE FOR FAIR MONETARY COMPENSATION."
+      ],
+      "size": 26,
+      "lead": 31,
+      "stands_for": "",
+      "tail_from": [
+        1380,
+        345
+      ],
+      "tail": [
+        1375,
+        412
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        622,
+        1200
+      ],
+      "from": [
+        2,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "size": 26,
+      "lead": 31,
+      "tail": [
+        620,
+        1338
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1200,
+        1084
+      ],
+      "from": [
+        3,
+        "captions",
+        0
+      ],
+      "breaks": [
+        9,
+        7,
+        7,
+        5
+      ],
+      "size": 25,
+      "lead": 30
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1558,
+        1900
+      ],
+      "from": [
+        3,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        7
+      ],
+      "size": 26,
+      "lead": 31,
+      "tail": [
+        1558,
+        1822
+      ],
+      "tail_width": 22,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        2042
+      ],
+      "from": [
+        4,
+        "captions",
+        0
+      ],
+      "breaks": [
+        16,
+        17,
+        14
+      ],
+      "size": 25,
+      "lead": 30
+    },
+    {
+      "voice": "caption",
+      "at": [
+        815,
+        2440
+      ],
+      "from": [
+        4,
+        "captions",
+        1
+      ],
+      "breaks": [
+        6,
+        7,
+        5,
+        9,
+        4,
+        6
+      ],
+      "size": 25,
+      "lead": 30
+    }
+  ]
+}

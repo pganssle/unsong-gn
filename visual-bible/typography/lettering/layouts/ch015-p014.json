@@ -1,0 +1,294 @@
+{
+  "art": "chapters/ch015/clean-art/page-014.png",
+  "script": [
+    "ch015",
+    14
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1939,
+      1060
+    ],
+    [
+      109,
+      1102,
+      1939,
+      1940
+    ],
+    [
+      109,
+      1982,
+      1140,
+      2958
+    ],
+    [
+      1182,
+      1982,
+      1939,
+      2958
+    ]
+  ],
+  "keep_clear": [
+    [
+      440,
+      310,
+      710,
+      620
+    ],
+    [
+      575,
+      735,
+      950,
+      960
+    ],
+    [
+      1435,
+      325,
+      1715,
+      620
+    ],
+    [
+      1180,
+      1155,
+      1525,
+      1505
+    ],
+    [
+      1085,
+      1485,
+      1665,
+      1915
+    ],
+    [
+      495,
+      2110,
+      775,
+      2505
+    ],
+    [
+      695,
+      2480,
+      845,
+      2685
+    ],
+    [
+      1445,
+      2090,
+      1735,
+      2255
+    ],
+    [
+      1270,
+      2255,
+      1855,
+      2715
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        134
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "breaks": [
+        20,
+        19
+      ],
+      "size": 24,
+      "lead": 29
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1065,
+        455
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        6,
+        4,
+        4
+      ],
+      "size": 26,
+      "lead": 31,
+      "tail": [
+        725,
+        505
+      ],
+      "tail_from": [
+        865,
+        480
+      ],
+      "tail_width": 26,
+      "bend": -0.1
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        1124
+      ],
+      "from": [
+        2,
+        "captions",
+        0
+      ],
+      "breaks": [
+        9,
+        7,
+        10,
+        9,
+        11,
+        12
+      ],
+      "size": 24,
+      "lead": 29
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1735,
+        1300
+      ],
+      "from": [
+        2,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        2,
+        1
+      ],
+      "size": 26,
+      "lead": 31,
+      "tail": [
+        1530,
+        1385
+      ],
+      "tail_from": [
+        1630,
+        1335
+      ],
+      "tail_width": 22,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        310,
+        2175
+      ],
+      "lines": [
+        "IT WAS A REALLY,",
+        "REALLY STRANGE DREAM.",
+        "FULL OF BIZARRE IMAGERY.",
+        "IT WAS ONLY THIS WEIRD",
+        "SIXTH SENSE THAT HELPED",
+        "ME UNDERSTAND ANY",
+        "OF IT AT ALL."
+      ],
+      "size": 26,
+      "lead": 31,
+      "stands_for": "It was a really, really strange dream. Full of bizarre imagery. It was only this weird sixth sense that helped me understand any of it at all. If I told you, it would just sound like random noise.",
+      "tail_from": [
+        430,
+        2275
+      ],
+      "tail": [
+        495,
+        2360
+      ],
+      "tail_width": 22,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        955,
+        2075
+      ],
+      "lines": [
+        "IF I TOLD YOU,",
+        "IT WOULD JUST SOUND",
+        "LIKE RANDOM NOISE."
+      ],
+      "size": 26,
+      "lead": 31,
+      "stands_for": "",
+      "tail_from": [
+        845,
+        2115
+      ],
+      "tail": [
+        780,
+        2180
+      ],
+      "tail_width": 22,
+      "bend": 0.1
+    },
+    {
+      "voice": "caption",
+      "at": [
+        814,
+        2195
+      ],
+      "from": [
+        3,
+        "captions",
+        0
+      ],
+      "breaks": [
+        4,
+        3,
+        3,
+        5,
+        3,
+        3,
+        2,
+        2
+      ],
+      "size": 24,
+      "lead": 29
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1320,
+        2068
+      ],
+      "from": [
+        4,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        2,
+        2
+      ],
+      "size": 26,
+      "lead": 31,
+      "tail": [
+        1405,
+        2180
+      ],
+      "tail_from": [
+        1355,
+        2105
+      ],
+      "tail_width": 20,
+      "bend": 0
+    }
+  ]
+}
