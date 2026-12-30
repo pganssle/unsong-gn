@@ -27,7 +27,7 @@
   ],
   "items": [
     {"voice": "caption", "at": [132, 134], "from": [1, "captions", 0], "breaks": [9, 9, 12, 12, 7]},
-    {"voice": "caption", "at": [141, 1103], "from": [2, "captions", 0], "breaks": [11, 9, 10, 7]},
+    {"voice": "caption", "at": [132, 1103], "from": [2, "captions", 0], "breaks": [11, 7, 10, 10, 10]},
     {"voice": "caption", "at": [1068, 1103], "from": [3, "captions", 0], "breaks": [9, 12, 8, 9]},
     {"voice": "caption", "at": [133, 2056], "from": [4, "captions", 0], "breaks": [6, 9, 8, 8]}
   ]
