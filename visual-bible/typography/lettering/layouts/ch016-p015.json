@@ -1,0 +1,85 @@
+{
+  "art": "chapters/ch016/clean-art/page-015.png",
+  "script": [
+    "ch016",
+    15
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1003,
+      898
+    ],
+    [
+      1045,
+      113,
+      1939,
+      898
+    ],
+    [
+      0,
+      940,
+      2048,
+      3072
+    ]
+  ],
+  "keep_clear": [],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        1068,
+        134
+      ],
+      "from": [
+        2,
+        "captions",
+        0
+      ],
+      "size": 26,
+      "lead": 32,
+      "breaks": [
+        8,
+        9,
+        6,
+        8,
+        8
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        723,
+        1020
+      ],
+      "from": [
+        3,
+        "captions",
+        0
+      ],
+      "breaks": [
+        8
+      ],
+      "size": 31,
+      "lead": 39
+    },
+    {
+      "voice": "caption",
+      "at": [
+        767,
+        2970
+      ],
+      "from": [
+        3,
+        "captions",
+        1
+      ],
+      "breaks": [
+        6
+      ],
+      "size": 31,
+      "lead": 39
+    }
+  ]
+}

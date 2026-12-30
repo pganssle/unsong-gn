@@ -1,123 +1,48 @@
 {
   "chapter": "ch016",
   "title": "Chapter 15: O Where Shall I Hide My Face?",
-  "status": "draft_for_review",
-  "page_count_policy": "story_first_variable",
-  "actual_page_count": 11,
-  "source_page_story_plan": "chapters/ch016/chapter-plan.md",
-  "script_strategy": "Clarity before word count. Ana's rescue starts as a comedy of invisible errors, turns into the same dread that Aaron felt, and becomes a chase. It ends with her walking out of the known world.",
-  "critical_information": [
-    {
-      "id": "info-1601",
-      "description": "Ana uses Names as bait to find the UNSONG site.",
-      "source_span": "source/chapters/ch024.txt:L16-L38"
-    },
-    {
-      "id": "info-1602",
-      "description": "Ana arrives just as Aaron vanishes.",
-      "source_span": "source/chapters/ch024.txt:L39-L46"
-    },
-    {
-      "id": "info-1603",
-      "description": "Malia Ngo can see her, and is what's horribly wrong.",
-      "source_span": "source/chapters/ch024.txt:L47-L55"
-    },
-    {
-      "id": "info-1604",
-      "description": "Ngo says that they're on the same side.",
-      "source_span": "source/chapters/ch024.txt:L56-L63"
-    },
-    {
-      "id": "info-1605",
-      "description": "A wind from nowhere saves Ana.",
-      "source_span": "source/chapters/ch024.txt:L63-L65"
-    },
-    {
-      "id": "info-1606",
-      "description": "Sarah is gone, and Ana heads for San Francisco.",
-      "source_span": "source/chapters/ch024.txt:L66-L73"
-    }
-  ],
+  "reading_direction": "left-to-right",
   "pages": [
     {
       "page": 1,
-      "source_span": "source/chapters/ch024.txt:L3-L29",
-      "story_job": "Ana reaches Ione and lets the enemy come to her.",
-      "required_information": [
-        "info-1601"
-      ],
-      "reader_state": {
-        "known_before": "Ana knows roughly where Aaron is.",
-        "new_information": "Ana reaches Ione and lets the enemy come to her.",
-        "open_question": "How do you find a secret base?"
-      },
-      "information_density_goal": "Medium",
-      "non_omittable_causality": [
-        "UNSONG comes to anyone who speaks a stolen Name."
-      ],
-      "source_lines": {
-        "kept": [
-          "“In America, you can always find a party. In Soviet Russia, Party can always find you!” Ana spoke the Bulletproof Name.",
-          "Then she spoke the Spectral Name and became invisible."
-        ],
-        "adapted": [
-          "We Bay Arians think of the Central Valley as a nightmarish stretch of endless farms. So far nothing Ana had seen had changed her mind.",
-          "There wasn’t anything that looked like a secret detention facility. She supposed that was what made it secret."
-        ]
-      },
+      "layout_intent": "Ana rides into the Central Valley and arrives in Ione at night.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "Ana reaches Ione and lets the enemy come to her.",
-          "visual_brief": "Ana, left of center, chest up, in the back of a cab, forehead on the window, stares out in deep horror at mile after mile of moonlit cabbages.",
+          "visual_description": "A yellow cab's headlights cut across mile after mile of flat moonlit Central Valley cabbage fields. In the foreground back seat at the left, Ana, chest up, presses her forehead against the window, staring out in deep horror at the endless rows of farms.",
           "dialogue": [],
           "captions": [
             {
-              "text": "We Bay Arians think of the Central Valley as a nightmarish stretch of endless farms. So far nothing Ana had seen had changed her mind.",
-              "purpose": "Ana reaches Ione and lets the enemy come to her.",
-              "fidelity": "adapted"
+              "text": "“You saved your shillings and your last six pence / Cause in God’s Name they built a barbed wire fence / Be glad you sail for a better day / But don’t forget there’ll be Hell to pay / Rebels are we / Though heavy our hearts shall always be / Ah, no ball or chain no prison shall keep / We’re the rebels of the sacred heart” — Rebels Of The Sacred Heart",
+              "anchor": "top-left"
+            },
+            {
+              "text": "May 11–12, 2017. Ione, California.",
+              "anchor": "top-right"
             }
           ],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Ana reaches Ione and lets the enemy come to her.",
-          "visual_brief": "Under the lights of a lonely gas station, Ana, chest up, donut-stained, looks up and down an empty street with her thumbs in her backpack straps.",
+          "visual_description": "Ana, left of center, chest up, slumps in the cab's back seat as dark silhouettes of barns and irrigation sprinklers slide past the window. Her dark charcoal-gray backpack rests on her lap.",
           "dialogue": [],
           "captions": [
             {
-              "text": "There wasn’t anything that looked like a secret detention facility. She supposed that was what made it secret.",
-              "purpose": "Ana reaches Ione and lets the enemy come to her.",
-              "fidelity": "adapted"
+              "text": "We Bay Arians (Ana and I had debated multiple demonyms, including Bay Arean and Bay Aryan, before deciding we were more heretical than warlike, and definitely not the master race) tend to think of the Central Valley as a nightmarish stretch of endless farms inhabited by people who, while not exactly dead, could hardly be called living. So far nothing Ana had seen in the two hour taxi ride to Ione had changed her mind.",
+              "anchor": "right"
             }
           ],
           "sfx": []
         },
         {
           "panel": 3,
-          "story_function": "Ana reaches Ione and lets the enemy come to her.",
-          "visual_brief": "Ana, chest up, takes a deep breath and starts to smile. A thin skin of silver light runs over her cheek.",
+          "visual_description": "Under the sodium lights of a lonely gas station, Ana, chest up, thumbs hooked in her dark charcoal-gray backpack straps, looks up and down an empty dark country street as the cab's taillights shrink into the distance.",
           "dialogue": [],
           "captions": [
             {
-              "text": "“In America, you can always find a party. In Soviet Russia, Party can always find you!” Ana spoke the Bulletproof Name.",
-              "purpose": "Ana reaches Ione and lets the enemy come to her.",
-              "fidelity": "verbatim"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 4,
-          "story_function": "Ana reaches Ione and lets the enemy come to her.",
-          "visual_brief": "Headlights sweep in. Ana, at the left, chest up, is a faint see-through outline leaning on a gas pump with her arms folded, pleased with herself. At the right three officers climb out of a white van and shine flashlights straight through her.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "Then she spoke the Spectral Name and became invisible.",
-              "purpose": "Ana reaches Ione and lets the enemy come to her.",
-              "fidelity": "verbatim"
+              "text": "Now here was the town itself, in all its glory. There wasn’t anything that looked like a secret detention facility, although she supposed that was what made it a secret detention facility.",
+              "anchor": "top"
             }
           ],
           "sfx": []
@@ -126,85 +51,62 @@
     },
     {
       "page": 2,
-      "source_span": "source/chapters/ch024.txt:L30-L35",
-      "story_job": "Breaking in turns out to be harder than it is in stories.",
-      "required_information": [
-        "info-1601"
-      ],
-      "reader_state": {
-        "known_before": "UNSONG has taken the bait.",
-        "new_information": "Breaking in turns out to be harder than it is in stories.",
-        "open_question": "How does she get into the van?"
-      },
-      "information_density_goal": "Low: mostly pantomime.",
-      "non_omittable_causality": [
-        "It doesn't work the first time."
-      ],
-      "source_lines": {
-        "kept": [
-          "She was worried someone would try to sit in her lap.",
-          "This was harder than it was in stories.",
-          "In America, Mohammed goes to mountain. In Soviet Russia, mountain comes to you. Or whatever."
-        ],
-        "adapted": [
-          "None"
-        ]
-      },
+      "layout_intent": "Ana decides to lure the dragon from its den.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "Breaking in turns out to be harder than it is in stories.",
-          "visual_brief": "Ana, a faint outline, chest up, reaches for the handle of the van's door. Through the window the driver, an inch away, is looking right at it and eating a sandwich.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 2,
-          "story_function": "Breaking in turns out to be harder than it is in stories.",
-          "visual_brief": "Ana imagines it: she, a faint outline, sits rigid on the van's bench while a very large officer lowers himself into her lap.",
+          "visual_description": "Ana, left of center, chest up, stands at the edge of the gas station pool of light, hugging her cardigan around herself as she peers into the unlit darkness of Ione.",
           "dialogue": [],
           "captions": [
             {
-              "text": "She was worried someone would try to sit in her lap.",
-              "purpose": "Breaking in turns out to be harder than it is in stories.",
-              "fidelity": "verbatim"
+              "text": "But it was already dark, and she didn’t fancy looking. She also didn’t fancy waiting until morning; she wasn’t really an expert in infiltrating secret facilities, but night seemed like potentially the best time, even if you could turn invisible.",
+              "anchor": "top"
             }
           ],
           "sfx": []
         },
         {
+          "panel": 2,
+          "visual_description": "Close-up of Ana, chest up, tapping one finger near her chin with eyes glancing upward and a crooked, mischievous grin as an idea clicks. Keep top 32% and bottom 24% clean night background for both thought balloons.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "thought",
+              "text": "What was the saying? If Mohammed cannot go to the mountain, the mountain must come to Mohammed? No, not that one. The other one.",
+              "anchor": "top",
+              "thought": true
+            },
+            {
+              "speaker": "char-002",
+              "type": "thought",
+              "text": "“In America, you can always find a party. In Soviet Russia, Party can always find you!”",
+              "anchor": "bottom",
+              "thought": true
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
           "panel": 3,
-          "story_function": "Breaking in turns out to be harder than it is in stories.",
-          "visual_brief": "Red tail lights. Ana, a faint outline, chest up, stands alone in the exhaust with her arms hanging.",
+          "visual_description": "Ana, chest up, takes a deep breath and speaks a Name. A thin skin of metallic silver light ripples over her cheek and throat.",
           "dialogue": [],
           "captions": [
             {
-              "text": "This was harder than it was in stories.",
-              "purpose": "Breaking in turns out to be harder than it is in stories.",
-              "fidelity": "verbatim"
+              "text": "Ana spoke the Bulletproof Name. It was a calculated choice. New enough that the theonomics were still guarding it closely, but old enough that it had leaked to a few singer groups and the UNSONG sentinels were listening for it. Chosen to lure the dragon from its den.",
+              "anchor": "top"
             }
           ],
           "sfx": []
         },
         {
           "panel": 4,
-          "story_function": "Breaking in turns out to be harder than it is in stories.",
-          "visual_brief": "In the bright shop, Ana, solid again, chest up, slaps a crumpled banknote on the counter in front of a box of chocolate donuts with grim determination.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 5,
-          "story_function": "Breaking in turns out to be harder than it is in stories.",
-          "visual_brief": "Ana, center, chest up, trudges toward us down a moonlit road with chocolate all over her mouth, chewing. An idea has just landed, and she has stopped with one foot in the air.",
+          "visual_description": "Headlights sweep in. Ana, at the left, chest up, is a faint see-through outline leaning on a gas pump with her arms folded, pleased with herself. At the right three officers in plain badge-free black UNSONG uniforms climb out of an unmarked white van and shine flashlights straight through her.",
           "dialogue": [],
           "captions": [
             {
-              "text": "In America, Mohammed goes to mountain. In Soviet Russia, mountain comes to you. Or whatever.",
-              "purpose": "Breaking in turns out to be harder than it is in stories.",
-              "fidelity": "verbatim"
+              "text": "Then she spoke the Spectral Name and became invisible.",
+              "anchor": "top"
             }
           ],
           "sfx": []
@@ -213,69 +115,52 @@
     },
     {
       "page": 3,
-      "source_span": "source/chapters/ch024.txt:L36-L38",
-      "story_job": "From the sky she sees a van drive into a hill.",
-      "required_information": [
-        "info-1601"
-      ],
-      "reader_state": {
-        "known_before": "The van will always come.",
-        "new_information": "From the sky she sees a van drive into a hill.",
-        "open_question": "Where does it go home to?"
-      },
-      "information_density_goal": "Low: splash.",
-      "non_omittable_causality": [
-        "The base is inside a hillside."
-      ],
-      "source_lines": {
-        "kept": [
-          "She spoke the Ascending Name.",
-          "Bingo.",
-          "Ana Thurmond started walking on air."
-        ],
-        "adapted": [
-          "None"
-        ]
-      },
+      "layout_intent": "Breaking in turns out to be harder than it is in stories.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "From the sky she sees a van drive into a hill.",
-          "visual_brief": "Ana, chest up, shoots up out of the frame, cardigan flying over her head, eyes squeezed shut.",
+          "visual_description": "Ana, a faint outline, chest up, reaches for the handle of the white van's door. Through the window an inch away, the driver sits looking right toward the door while eating a sandwich.",
           "dialogue": [],
           "captions": [
             {
-              "text": "She spoke the Ascending Name.",
-              "purpose": "From the sky she sees a van drive into a hill.",
-              "fidelity": "verbatim"
+              "text": "The process of infiltrating them was harder than Ana expected; she couldn’t just open the door of the van and walk in; there was still someone inside and he might notice the doors opening of their own accord.",
+              "anchor": "top"
             }
           ],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "From the sky she sees a van drive into a hill.",
-          "visual_brief": "Very far below, a white van the size of a toy drives straight into the side of a hill. In the foreground at the top are the toes of Ana's boots, a faint outline.",
+          "visual_description": "Ana imagines it: she, a faint outline, sits rigid on the van's bench while a very large officer lowers himself into her lap.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Bingo.",
-              "purpose": "From the sky she sees a van drive into a hill.",
-              "fidelity": "verbatim"
+              "text": "And if the van was full, she was worried someone would try to sit in her lap on the way back to headquarters. And starting any other Names would break her invisibility, so…",
+              "anchor": "top"
             }
           ],
           "sfx": []
         },
         {
           "panel": 3,
-          "story_function": "From the sky she sees a van drive into a hill.",
-          "visual_brief": "Ana walks on air. She's large, center, seen from slightly below, a luminous see-through outline striding across the night with her arms out for balance, one foot confidently ahead of the other on nothing at all. The moon shines through her. Far beneath her are the sleeping valley, tiny lights and dark hills, and above her is the fine golden web of the sky. She's terrified, and she is grinning like a six-year-old.",
+          "visual_description": "Red taillights recede down the dark highway. Ana, a faint outline, chest up, stands alone in the exhaust with her arms hanging in disgust.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Ana Thurmond started walking on air.",
-              "purpose": "From the sky she sees a van drive into a hill.",
-              "fidelity": "verbatim"
+              "text": "This was harder than it was in stories.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "visual_description": "Inside the bright gas station shop, Ana, solid again, chest up, slaps a crumpled banknote on the counter in front of a box of chocolate frosted donuts with grim determination. Her dark charcoal-gray backpack sits unzipped on the counter beside her elbow with the sleek silver aluminum edge of her laptop (Sarah) clearly visible inside.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "So she rematerialized, spent some of her remaining money on some chocolate frosted donuts from the gas station, and decided to think of a better plan.",
+              "anchor": "top"
             }
           ],
           "sfx": []
@@ -284,76 +169,63 @@
     },
     {
       "page": 4,
-      "source_span": "source/chapters/ch024.txt:L39-L43",
-      "story_job": "She slips inside, and something is terribly wrong.",
-      "required_information": [
-        "info-1602"
-      ],
-      "reader_state": {
-        "known_before": "The base is in the hill.",
-        "new_information": "She slips inside, and something is terribly wrong.",
-        "open_question": "What is that feeling?"
-      },
-      "information_density_goal": "Medium",
-      "non_omittable_causality": [
-        "She follows the wrongness, because she has nothing else to follow."
-      ],
-      "source_lines": {
-        "kept": [
-          "She wished she’d eaten more donuts when she had the chance.",
-          "She wondered if the Comet King ever rode into battle wishing he’d eaten more donuts beforehand."
-        ],
-        "adapted": [
-          "It was like a heartbeat slightly out of rhythm. It was like a black hole just out of view, sucking in everything good about the universe."
-        ]
-      },
+      "layout_intent": "Ana repeats the trap from the sky and watches the van drive into a hillside.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "She slips inside, and something is terribly wrong.",
-          "visual_brief": "Ana, a faint outline, chest up, sits behind a bush on the hillside, eyes ringed with tiredness, shaking the last crumbs from the donut box into her mouth.",
-          "dialogue": [],
-          "captions": [
+          "visual_description": "Ana, center, chest up, trudges toward us down a moonlit road south of town with chocolate frosting around her mouth, chewing. An idea has just landed, and she has stopped mid-stride with one foot lifted.",
+          "dialogue": [
             {
-              "text": "She wished she’d eaten more donuts when she had the chance.",
-              "purpose": "She slips inside, and something is terribly wrong.",
-              "fidelity": "verbatim"
+              "speaker": "char-002",
+              "type": "thought",
+              "text": "In America, Mohammed goes to mountain. In Soviet Russia, mountain comes to you. Or whatever.",
+              "anchor": "top",
+              "thought": true
             }
           ],
+          "captions": [],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "She slips inside, and something is terribly wrong.",
-          "visual_brief": "As Ana imagines it: a tall crowned figure on a white horse, seen only from behind, lifts a flaming sword before an army, and has one hand in a box of donuts.",
+          "visual_description": "Ana, chest up, shoots straight up out of the frame, cardigan flying over her head, eyes squeezed shut, faint silver air swirling around her.",
           "dialogue": [],
           "captions": [
             {
-              "text": "She wondered if the Comet King ever rode into battle wishing he’d eaten more donuts beforehand.",
-              "purpose": "She slips inside, and something is terribly wrong.",
-              "fidelity": "verbatim"
+              "text": "She walked vaguely southward. When she felt like it was vaguely southward enough, she spoke the Ascending Name, then the Spectral Name again.",
+              "anchor": "bottom"
             }
           ],
           "sfx": []
         },
         {
           "panel": 3,
-          "story_function": "She slips inside, and something is terribly wrong.",
-          "visual_brief": "A door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard, chest up at the right, yawns.",
+          "visual_description": "Bird's-eye view from high in the night air, with the faint translucent edge of Ana's dark brown ankle boots offset cleanly to the bottom-left foreground edge so the upper night sky stays clear. Far below on the moonlit country road, the unmarked white van has returned and tiny plain badge-free black-uniformed officers fan out with flashlight cones, combing empty ditches.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "Sure enough, back came her friends in the white van. More fruitless ground-combing. Back in the van again. But this time, she was higher than the hills and could see for miles.",
+              "anchor": "top"
+            }
+          ],
           "sfx": []
         },
         {
           "panel": 4,
-          "story_function": "She slips inside, and something is terribly wrong.",
-          "visual_brief": "Inside. Ana, a faint outline, center, chest up, has stopped as if she'd walked into a wall. The long concrete corridor behind her bends very slightly, and every shadow in it leans the same way, away from her and down into the dark.",
-          "dialogue": [],
+          "visual_description": "Very far below, an unmarked white van the size of a toy turns down a narrow country road and drives straight into the side of a dark hillside. In the bottom-right foreground edge are the toes of Ana's dark brown ankle boots, a faint outline, leaving the top sky open.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "thought",
+              "text": "Bingo.",
+              "anchor": "top-right",
+              "thought": true
+            }
+          ],
           "captions": [
             {
-              "text": "It was like a heartbeat slightly out of rhythm. It was like a black hole just out of view, sucking in everything good about the universe.",
-              "purpose": "She slips inside, and something is terribly wrong.",
-              "fidelity": "adapted"
+              "text": "A little south of town, the van turned west onto a little country road, went down a couple of miles, and then drove right into a hillside.",
+              "anchor": "top-left"
             }
           ],
           "sfx": []
@@ -362,86 +234,40 @@
     },
     {
       "page": 5,
-      "source_span": "source/chapters/ch024.txt:L44-L47",
-      "story_job": "She finds Aaron, and loses him in the same breath.",
-      "required_information": [
-        "info-1602",
-        "info-1603"
-      ],
-      "reader_state": {
-        "known_before": "Ana is inside.",
-        "new_information": "She finds Aaron, and loses him in the same breath.",
-        "open_question": "Where has he gone?"
-      },
-      "information_density_goal": "Medium",
-      "non_omittable_causality": [
-        "Ana's call, Aaron's answer, then nothing."
-      ],
-      "source_lines": {
-        "kept": [
-          "[Ana! I can take care of myself…maybe…Ana, get out!]",
-          "Holy euphemism, thought Ana, that’s Director-General Malia Ngo."
-        ],
-        "adapted": [
-          "[Aaron? I’ve come to save you. Are you there?]",
-          "And then his mental trace vanished from her mind."
-        ]
-      },
+      "layout_intent": "Ana walks on air across the night sky, then waits on the hillside wishing for more donuts.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "She finds Aaron, and loses him in the same breath.",
-          "visual_brief": "Ana, a faint outline, at the left, chest up, feels her way along the corridor wall with one hand. A thread of pale blue light runs from her temple into the dark ahead.",
-          "dialogue": [
+          "visual_description": "Ana walks on air. She's large, center, seen from slightly below, a luminous see-through outline striding across the night with her arms out for balance, one foot confidently ahead of the other on nothing at all. The moon shines through her. Far beneath her are the sleeping valley, tiny lights and dark hills, and above her is the fine golden web of the sky. She's terrified, and she is grinning like a six-year-old.",
+          "dialogue": [],
+          "captions": [
             {
-              "speaker": "char-002",
-              "text": "[Aaron? I’ve come to save you. Are you there?]",
-              "purpose": "She finds Aaron, and loses him in the same breath.",
-              "fidelity": "adapted"
+              "text": "Ana Thurmond started walking on air.",
+              "anchor": "top-left"
             }
           ],
-          "captions": [],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "She finds Aaron, and loses him in the same breath.",
-          "visual_brief": "Ana, a faint outline, very close. A thread of gold light answers and touches her forehead. Her whole face lights up.",
-          "dialogue": [
+          "visual_description": "Kneeling medium-full shot of Ana, a faint see-through outline, crouching behind a bush on the hillside, eyes ringed with tiredness, shaking the last crumbs from the donut box into her mouth. Beside her knee, her dark charcoal-gray backpack sits partly unzipped with the sleek silver aluminum corner of Sarah's laptop clearly visible inside.",
+          "dialogue": [],
+          "captions": [
             {
-              "speaker": "char-001",
-              "text": "[Ana! I can take care of myself…maybe…Ana, get out!]",
-              "purpose": "She finds Aaron, and loses him in the same breath.",
-              "fidelity": "verbatim"
+              "text": "By the time she reached the hillside it was into the wee hours of the morning, and she was tired, and she wished she’d eaten more donuts when she had the chance. Such the regrets of a heroine.",
+              "anchor": "top"
             }
           ],
-          "captions": [],
           "sfx": []
         },
         {
           "panel": 3,
-          "story_function": "She finds Aaron, and loses him in the same breath.",
-          "visual_brief": "The same. The gold thread snaps like a hair. Her smile is still there, with nothing behind it.",
+          "visual_description": "As Ana imagines it: a tall crowned figure on a white horse, seen only from behind, lifts a flaming sword before an army, and has one hand dipped into a box of donuts.",
           "dialogue": [],
           "captions": [
             {
-              "text": "And then his mental trace vanished from her mind.",
-              "purpose": "She finds Aaron, and loses him in the same breath.",
-              "fidelity": "adapted"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 4,
-          "story_function": "She finds Aaron, and loses him in the same breath.",
-          "visual_brief": "A steel door has swung open. Malia Ngo, at the right, chest up, very small, in her purple dress and pearls, steps out with a grim face, looking at the floor. Ana, a faint outline, at the left, chest up, has flattened herself against the opposite wall two feet away with both hands over her mouth. Every line in the corridor leans toward Ngo.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "Holy euphemism, thought Ana, that’s Director-General Malia Ngo.",
-              "purpose": "She finds Aaron, and loses him in the same breath.",
-              "fidelity": "verbatim"
+              "text": "She wondered if the Comet King ever rode into battle wishing he’d eaten more donuts beforehand.",
+              "anchor": "top"
             }
           ],
           "sfx": []
@@ -450,156 +276,102 @@
     },
     {
       "page": 6,
-      "source_span": "source/chapters/ch024.txt:L48-L52",
-      "story_job": "Ngo looks her in the eye.",
-      "required_information": [
-        "info-1603"
-      ],
-      "reader_state": {
-        "known_before": "Nobody can see Ana.",
-        "new_information": "Ngo looks her in the eye.",
-        "open_question": "How can Ngo see her?"
-      },
-      "information_density_goal": "Medium: a splash and three quick beats.",
-      "non_omittable_causality": [
-        "“Who are you and why are you invisible?”"
-      ],
-      "source_lines": {
-        "kept": [
-          "Who are you and why are you invisible?",
-          "Lock down everything!"
-        ],
-        "adapted": [
-          "Malia Ngo was what was horribly wrong. Ana ran."
-        ]
-      },
+      "layout_intent": "She slips inside the hillside facility, and something is terribly wrong.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "Ngo looks her in the eye.",
-          "visual_brief": "Malia Ngo's face, enormous, looks straight up into ours. Dark, wide-set, lightless, unblinking eyes, silver-streaked hair, pearls. She isn't angry. She's interested. The walls curve in around her. At the left edge is Ana's faint outline in profile, recoiling, eyes huge.",
-          "dialogue": [
+          "visual_description": "A heavy steel door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard in plain badge-free black uniform, chest up at the right, yawns.",
+          "dialogue": [],
+          "captions": [
             {
-              "speaker": "char-017",
-              "text": "Who are you and why are you invisible?",
-              "purpose": "Ngo looks her in the eye.",
-              "fidelity": "verbatim"
+              "text": "An armored car drove up. The entryway opened to accept it. Ana Thurmond slipped in unseen, and something was terribly wrong.",
+              "anchor": "top"
             }
           ],
-          "captions": [],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Ngo looks her in the eye.",
-          "visual_brief": "Ana's boots, a faint outline, skid round on the concrete.",
+          "visual_description": "Inside. Ana, a faint outline, center, chest up, has stopped dead as if she'd walked into a wall, one hand pressed against her ribs. The long concrete corridor behind her bends very slightly out of true, and every shadow in it leans the same way, against the overhead lights and down into the dark.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Malia Ngo was what was horribly wrong. Ana ran.",
-              "purpose": "Ngo looks her in the eye.",
-              "fidelity": "adapted"
+              "text": "It was heavy and oppressive, like a heartbeat slightly out of rhythm, but also not like that at all. She couldn’t tell if it was auditory, or tactile, or olfactory. It was just this sense like there was a black hole just out of view, sucking in everything good about the universe.",
+              "anchor": "top"
             }
           ],
           "sfx": []
         },
         {
           "panel": 3,
-          "story_function": "Ngo looks her in the eye.",
-          "visual_brief": "Ngo, chest up, points at what looks like empty air.",
-          "dialogue": [
+          "visual_description": "Ana, a faint outline, left of center, swallows hard and walks forward into the deeper corridor, following the pull of the slanted shadows.",
+          "dialogue": [],
+          "captions": [
             {
-              "speaker": "char-017",
-              "text": "Lock down everything!",
-              "purpose": "Ngo looks her in the eye.",
-              "fidelity": "verbatim"
+              "text": "For lack of any better form of navigation, she followed the wrongness.",
+              "anchor": "top"
             }
           ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 4,
-          "story_function": "Ngo looks her in the eye.",
-          "visual_brief": "Four officers, chest up, turn in four different directions with their guns drawn, completely lost.",
-          "dialogue": [],
-          "captions": [],
           "sfx": []
         }
       ]
     },
     {
       "page": 7,
-      "source_span": "source/chapters/ch024.txt:L53-L55",
-      "story_job": "Out of the hill, past bad shooting and one unlucky guard.",
-      "required_information": [
-        "info-1603"
-      ],
-      "reader_state": {
-        "known_before": "Only Ngo can see Ana.",
-        "new_information": "Out of the hill, past bad shooting and one unlucky guard.",
-        "open_question": "Can she get out?"
-      },
-      "information_density_goal": "Medium",
-      "non_omittable_causality": [
-        "Ngo misses. Ana punches a guard and opens the door."
-      ],
-      "source_lines": {
-        "kept": [
-          "None"
-        ],
-        "adapted": [
-          "A guard was clearly doing his best to watch out for invisible people."
-        ]
-      },
+      "layout_intent": "She finds Aaron, loses him in the same breath, and comes face to face with Malia Ngo.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "Out of the hill, past bad shooting and one unlucky guard.",
-          "visual_brief": "Ngo, center, waist up, has snatched a pistol from an officer and fired it with both hands. The recoil throws her backward off her feet into the arms of two startled guards, one shoe in the air. The bullet has hit a lamp, miles off target.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": [
+          "visual_description": "Ana, a faint outline, at the left, chest up, feels her way along the corridor wall with one hand. A thread of pale blue light runs from her temple into the dark ahead.",
+          "dialogue": [
             {
-              "text": "BANG!",
-              "purpose": "Out of the hill, past bad shooting and one unlucky guard.",
-              "fidelity": "added"
+              "speaker": "char-002",
+              "type": "telepathy",
+              "text": "[Aaron. I’ve come to save you. Are you there?]",
+              "anchor": "right"
             }
-          ]
+          ],
+          "captions": [],
+          "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Out of the hill, past bad shooting and one unlucky guard.",
-          "visual_brief": "A guard on a stool by the exit, chest up, squints hard at empty air, on the alert for invisible people.",
+          "visual_description": "Ana, a faint see-through outline, framed in the lower half of the panel so the upper 46% dark corridor stays completely open. A thread of gold light answers and touches her forehead. Her whole face lights up.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "telepathy",
+              "text": "[Ana? Ana, I can take care of myself…maybe…Ana, get out!]",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "visual_description": "The same. The gold thread snaps like a hair. Her smile is still there, with nothing behind it.",
           "dialogue": [],
           "captions": [
             {
-              "text": "A guard was clearly doing his best to watch out for invisible people.",
-              "purpose": "Out of the hill, past bad shooting and one unlucky guard.",
-              "fidelity": "adapted"
+              "text": "And then she felt my mental trace suddenly vanish from her mind.",
+              "anchor": "top"
             }
           ],
           "sfx": []
         },
         {
-          "panel": 3,
-          "story_function": "Out of the hill, past bad shooting and one unlucky guard.",
-          "visual_brief": "The same guard's face, squashed sideways by a faint see-through fist.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": [
-            {
-              "text": "POW!",
-              "purpose": "Out of the hill, past bad shooting and one unlucky guard.",
-              "fidelity": "added"
-            }
-          ]
-        },
-        {
           "panel": 4,
-          "story_function": "Out of the hill, past bad shooting and one unlucky guard.",
-          "visual_brief": "Night air. Ana, a faint outline, large, at the right, bursts out of the opening door in the hillside toward us, nursing her knuckles, half laughing with fright. Behind her at the left, small in the lit doorway, Ngo is already pointing.",
-          "dialogue": [],
+          "visual_description": "A heavy steel door bearing the round UNSONG seal (a bold Hebrew aleph א superimposed on the UN globe with olive wreaths and a clean blank circular border ring) has swung open. Petite adult ~45-50yo Malia Ngo, at the right, chest up, 5'0\" tall, in her muted purple 3/4-sleeve dress and single string of pearls, steps out with a very grim look on her face, looking at the floor. Ana, a faint see-through outline, at the left across the narrow 2.2 m corridor, chest up, has flattened herself against the opposite concrete wall with both hands over her mouth. Every line and shadow in the corridor leans toward Ngo.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "thought",
+              "text": "Holy euphemism, that’s Director-General Malia Ngo.",
+              "anchor": "top",
+              "thought": true
+            }
+          ],
           "captions": [],
           "sfx": []
         }
@@ -607,76 +379,43 @@
     },
     {
       "page": 8,
-      "source_span": "source/chapters/ch024.txt:L55-L62",
-      "story_job": "Ngo calls after her, and sounds as if she means it.",
-      "required_information": [
-        "info-1604"
-      ],
-      "reader_state": {
-        "known_before": "Ana is outside.",
-        "new_information": "Ngo calls after her, and sounds as if she means it.",
-        "open_question": "Is Ngo lying?"
-      },
-      "information_density_goal": "Medium",
-      "non_omittable_causality": [
-        "“We’re on the same side.”"
-      ],
-      "source_lines": {
-        "kept": [
-          "Please, I just want to talk!",
-          "Right. She believed that one."
-        ],
-        "adapted": [
-          "Ngo, a quick learner, used the Fulminant Name.",
-          "Who are you? I won’t hurt you! We’re on the same side. This is important, I swear!"
-        ]
-      },
+      "layout_intent": "Ngo looks her straight in the eye, and Ana runs.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "Ngo calls after her, and sounds as if she means it.",
-          "visual_brief": "Ana, a faint outline, right of center, large, waist up, crashes through dry brush, arms over her face. A ball of white fire from the left goes past her ear and singes her loose hair. In the distance flashlights bob the wrong way.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "Ngo, a quick learner, used the Fulminant Name.",
-              "purpose": "Ngo calls after her, and sounds as if she means it.",
-              "fidelity": "adapted"
-            }
-          ],
-          "sfx": [
-            {
-              "text": "FWOOOSH!",
-              "purpose": "Ngo calls after her, and sounds as if she means it.",
-              "fidelity": "added"
-            }
-          ]
-        },
-        {
-          "panel": 2,
-          "story_function": "Ngo calls after her, and sounds as if she means it.",
-          "visual_brief": "Ngo, chest up, at the edge of the scrub, purple dress caught on thorns, out of breath, hair coming down, calls into the dark with her hand held out, palm up. There's nothing false in her face.",
+          "visual_description": "Close-up inside the narrow concrete corridor: adult ~45-50yo petite 5'0\" Malia Ngo on the right-center looks straight up slightly into 5'4\" Ana's eyes with wide-set, 100% human dark lightless eyes (clear off-white scleras, zero white catchlights), silver-streaked dark bob, and pearls. She isn't angry; she's intently interested. The walls curve subtly in around her. At the left edge is Ana's faint translucent outline in profile, recoiling, eyes huge.",
           "dialogue": [
             {
               "speaker": "char-017",
-              "text": "Who are you? I won’t hurt you! We’re on the same side. This is important, I swear!",
-              "purpose": "Ngo calls after her, and sounds as if she means it.",
-              "fidelity": "adapted"
+              "type": "speech",
+              "text": "Who are you and why are you invisible?",
+              "anchor": "top"
             }
           ],
           "captions": [],
           "sfx": []
         },
         {
+          "panel": 2,
+          "visual_description": "Ana's boots, a faint outline, skid round on the concrete floor.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Something was horribly wrong, and Malia Ngo was that something. Ana ran.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
           "panel": 3,
-          "story_function": "Ngo calls after her, and sounds as if she means it.",
-          "visual_brief": "Ana, a faint outline, chest up, flat against a rock with cold creek water up to her knees, listens over her shoulder.",
+          "visual_description": "Adult ~45-50yo Malia Ngo, chest up on the left facing right, points sharply to the right down the corridor at what looks like empty air.",
           "dialogue": [
             {
               "speaker": "char-017",
-              "text": "Please, I just want to talk!",
-              "purpose": "Ngo calls after her, and sounds as if she means it.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "Lock down everything!",
+              "anchor": "top"
             }
           ],
           "captions": [],
@@ -684,14 +423,12 @@
         },
         {
           "panel": 4,
-          "story_function": "Ngo calls after her, and sounds as if she means it.",
-          "visual_brief": "Ana, a faint outline, center, chest up, runs toward us again, jaw set, with the deepest skepticism.",
+          "visual_description": "Ana, a faint outline, sprints left to right down the corridor, ducking past plain badge-free black-uniformed guards who charge past without seeing her.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Right. She believed that one.",
-              "purpose": "Ngo calls after her, and sounds as if she means it.",
-              "fidelity": "verbatim"
+              "text": "This would have been a good time for Ana to use the Vanishing Name, except that starting it would break whatever was left of her invisibility, and whatever advantage she had came from nobody but Ngo being able to see her. So she just ran.",
+              "anchor": "top"
             }
           ],
           "sfx": []
@@ -700,154 +437,116 @@
     },
     {
       "page": 9,
-      "source_span": "source/chapters/ch024.txt:L63-L65",
-      "story_job": "A wind comes from nowhere.",
-      "required_information": [
-        "info-1605"
-      ],
-      "reader_state": {
-        "known_before": "One more Name will bring Ana down.",
-        "new_information": "A wind comes from nowhere.",
-        "open_question": "Who did that?"
-      },
-      "information_density_goal": "Low: a splash.",
-      "non_omittable_causality": [
-        "A gust knocks Ngo down, and nobody is there to have made it."
-      ],
-      "source_lines": {
-        "kept": [
-          "The Tempestuous Name. But how?"
-        ],
-        "adapted": [
-          "None"
-        ]
-      },
+      "layout_intent": "Confused goons, bad shooting, and one unlucky guard by the lever.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "A wind comes from nowhere.",
-          "visual_brief": "Ngo, very close, lips moving, white light gathering between her raised hands.",
+          "visual_description": "Single frozen moment in the corridor: four plain badge-free black-uniformed UNSONG officers fan out in four different directions with pistols drawn, completely lost, around frustrated petite adult Malia Ngo standing in the middle.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "Several officers – soldiers – let’s stick with goons – congregated around the Director, only to uncongregate and fan out, confused.",
+              "anchor": "top"
+            }
+          ],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "A wind comes from nowhere.",
-          "visual_brief": "Ana, a faint outline, very close, running, teeth clenched and eyes screwed shut, waiting for it.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 3,
-          "story_function": "A wind comes from nowhere.",
-          "visual_brief": "The wind. Grass, dust, branches and leaves explode in a great spiral round Ana, at the right, large, a faint outline whose hair and cardigan stand straight up, and who is perfectly untouched at the center of it. At the left Ngo is hurled backward off her feet, arms wide, pearls flying up, and guards tumble like bowling pins.",
+          "visual_description": "Medium-wide full-body shot in the corridor: petite adult Malia Ngo has snatched a pistol from an officer and fired it with both hands; the recoil throws her backward off her feet into the arms of two startled plain badge-free black-uniformed guards, one low black heel shoe kicked up in the air. High above on the right, the stray bullet shatters a ceiling fluorescent lamp miles off target.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The Tempestuous Name. But how?",
-              "purpose": "A wind comes from nowhere.",
-              "fidelity": "verbatim"
+              "text": "No soldier, she.",
+              "anchor": "bottom"
             }
           ],
           "sfx": [
             {
-              "text": "WHOOOOOM",
-              "purpose": "A wind comes from nowhere.",
-              "fidelity": "added"
+              "text": "BANG!",
+              "anchor": "top-right"
             }
           ]
         },
         {
-          "panel": 4,
-          "story_function": "A wind comes from nowhere.",
-          "visual_brief": "Sunrise over bare golden hills. Ana, center, chest up, solid again, walks backward toward us, looking back the way she came. The grass is perfectly still, and there's nobody there.",
+          "panel": 3,
+          "visual_description": "A guard sits on a stool beside the heavy steel exit door, chest up, squinting hard at empty air, on the alert for invisible people. Right beside his shoulder on the concrete wall sits a prominent red-handled door-release lever.",
           "dialogue": [],
-          "captions": [],
+          "captions": [
+            {
+              "text": "A guard sat by the entryway, clearly doing his best to watch out for invisible people sneaking towards him.",
+              "anchor": "top"
+            }
+          ],
           "sfx": []
+        },
+        {
+          "panel": 4,
+          "visual_description": "The same guard's face is squashed sideways by Ana's faint see-through fist, while Ana's other translucent hand reaches past him and slams down the red-handled door lever on the wall.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana punched him in the face, then hit the lever his presence was lampshading.",
+              "anchor": "top-right"
+            }
+          ],
+          "sfx": [
+            {
+              "text": "POW!",
+              "anchor": "top-left"
+            }
+          ]
         }
       ]
     },
     {
       "page": 10,
-      "source_span": "source/chapters/ch024.txt:L66-L69",
-      "story_job": "Ana wakes up in Oakland, and Sarah has gone.",
-      "required_information": [
-        "info-1606"
-      ],
-      "reader_state": {
-        "known_before": "Ana has escaped, but without Aaron.",
-        "new_information": "Ana wakes up in Oakland, and Sarah has gone.",
-        "open_question": "Who is using her?"
-      },
-      "information_density_goal": "Medium",
-      "non_omittable_causality": [
-        "The laptop has vanished from her bag. She's finished with being used."
-      ],
-      "source_lines": {
-        "kept": [
-          "Let the conspirators play their games. She was done."
-        ],
-        "adapted": [
-          "In Oakland she got a hotel room and lay in bed without talking or moving or really thinking for a few hours.",
-          "Sarah was no longer in her bag. She was a little surprised, but only a little.",
-          "Ithaca wasn’t safe. Her parents’ house wasn’t safe. Nowhere in the global community was safe for her. But there were other options."
-        ]
-      },
+      "layout_intent": "Ana bursts into the night, dodges the Fulminant Name, and takes to the scrub.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "Ana wakes up in Oakland, and Sarah has gone.",
-          "visual_brief": "Ana, center, chest up, lies on her side on top of a hotel bedspread in her muddy clothes, eyes open, looking at nothing. There are leaves in her hair.",
+          "visual_description": "Night air. Ana, a faint outline, large, at the right, bursts out of the opening door in the hillside running left to right, nursing her knuckles, half laughing with fright. Behind her at the left, small in the lit doorway, Ngo is already pointing a platoon of guards after her.",
           "dialogue": [],
-          "captions": [
-            {
-              "text": "In Oakland she got a hotel room and lay in bed without talking or moving or really thinking for a few hours.",
-              "purpose": "Ana wakes up in Oakland, and Sarah has gone.",
-              "fidelity": "adapted"
-            }
-          ],
+          "captions": [],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Ana wakes up in Oakland, and Sarah has gone.",
-          "visual_brief": "Seen from inside the open backpack: Ana's face, chest up, hair wet from the shower, looks down at us. There's nothing in here but an empty donut box.",
+          "visual_description": "Ana, a faint outline, right of center, large, waist up, crashes through dry brush running left to right, arms over her face. A ball of white fire from the left shoots past her ear and singes her loose pale hair. In the distance, guards' flashlights bob wildly the wrong way.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Sarah was no longer in her bag. She was a little surprised, but only a little.",
-              "purpose": "Ana wakes up in Oakland, and Sarah has gone.",
-              "fidelity": "adapted"
+              "text": "Ngo, a quick learner after her firearm mishap, used the Fulminant Name.",
+              "anchor": "top"
             }
           ],
-          "sfx": []
+          "sfx": [
+            {
+              "text": "FWOOOSH!",
+              "anchor": "left"
+            }
+          ]
         },
         {
           "panel": 3,
-          "story_function": "Ana wakes up in Oakland, and Sarah has gone.",
-          "visual_brief": "In a sunny diner, Ana, chest up, bruised and clean, eats an enormous stack of pancakes with great seriousness.",
+          "visual_description": "Ana, a faint outline, scrambles left to right through thorny brush and splashes across a shallow creek, mud and scratches on her jeans and cardigan.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Let the conspirators play their games. She was done.",
-              "purpose": "Ana wakes up in Oakland, and Sarah has gone.",
-              "fidelity": "verbatim"
+              "text": "Her slight advantage was that the Director-General couldn’t really run through scrub in that dress, and was about twenty years older than she.",
+              "anchor": "top"
             }
           ],
           "sfx": []
         },
         {
           "panel": 4,
-          "story_function": "Ana wakes up in Oakland, and Sarah has gone.",
-          "visual_brief": "Ana, left of center, chest up, steps out of the diner into the wind and turns up the collar of her cardigan. She's looking west, down a long street that ends in white fog. She has thought of somewhere.",
+          "visual_description": "Back on the left edge of the dirt road facing right, adult ~45-50yo Malia Ngo tugs her purple dress free from thorny brambles, out of breath, glaring rightward down into the dark creek bed as the gap widens.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Ithaca wasn’t safe. Her parents’ house wasn’t safe. Nowhere in the global community was safe for her. But there were other options.",
-              "purpose": "Ana wakes up in Oakland, and Sarah has gone.",
-              "fidelity": "adapted"
+              "text": "The Fulminant Name was short range, and she was increasing the distance between herself and Ms. Ngo with every step.",
+              "anchor": "top"
             }
           ],
           "sfx": []
@@ -856,68 +555,255 @@
     },
     {
       "page": 11,
-      "source_span": "source/chapters/ch024.txt:L70-L73",
-      "story_job": "Ana walks out of the lands of men.",
-      "required_information": [
-        "info-1606"
-      ],
-      "reader_state": {
-        "known_before": "Ana has nowhere left to go.",
-        "new_information": "Ana walks out of the lands of men.",
-        "open_question": "What's in San Francisco?"
-      },
-      "information_density_goal": "Low: a splash and three quiet beats.",
-      "non_omittable_causality": [
-        "Nobody goes there. She's going."
-      ],
-      "source_lines": {
-        "kept": [
-          "The eye in the Transamerica Pyramid fixed its gaze on her for an instant.",
-          "She was finished with the lands of men.",
-          "She was going to San Francisco."
-        ],
-        "adapted": [
-          "None"
-        ]
-      },
+      "layout_intent": "Ngo calls after her sincerely, Ana doesn't buy it, and Ngo prepares another strike.",
       "panels": [
         {
           "panel": 1,
-          "story_function": "Ana walks out of the lands of men.",
-          "visual_brief": "Ana, a faint outline, chest up, walks between two guards in a watchtower's shadow. They look out over her head with binoculars.",
-          "dialogue": [],
+          "visual_description": "Adult ~45-50yo Malia Ngo on the left facing right at the edge of the scrub, purple dress caught on thorns, out of breath, silver-streaked dark hair coming slightly loose, calls rightward into the dark with one hand held out, palm up. There's nothing false in her face.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "Who are you?",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-017",
+              "type": "speech",
+              "text": "I won’t hurt you! I know you won’t believe me, but we’re on the same side. This is important, I swear!",
+              "anchor": "top-right"
+            }
+          ],
           "captions": [],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Ana walks out of the lands of men.",
-          "visual_brief": "Ana, a faint outline, chest up, stops. Far off above the fog, a single gigantic eye at the tip of a pyramid tower has turned and is looking straight at her.",
+          "visual_description": "Medium knees-up shot of Ana, a faint see-through outline, pressed flat against a dark boulder with cold creek water splashing up to her knees, looking back over her left shoulder toward the left.",
+          "dialogue": [
+            {
+              "speaker": "char-017",
+              "type": "off_panel",
+              "text": "Please, I just want to talk!",
+              "anchor": "top"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "visual_description": "Ana, a faint outline, center, chest up, runs left to right again, jaw set, muddy and scratched, with the deepest skepticism.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The eye in the Transamerica Pyramid fixed its gaze on her for an instant.",
-              "purpose": "Ana walks out of the lands of men.",
-              "fidelity": "verbatim"
+              "text": "Right. She believed that one.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "visual_description": "Extreme close-up of adult ~45-50yo Malia Ngo on the left facing right, expression turning cold and focused, mouth open speaking the Fulminant Name aloud while white light gathers between her raised hands.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Just before she got out of range, Ngo went silent, started saying the Fulminant Name again.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "A wind comes from nowhere, and Ana escapes into the sunrise.",
+      "panels": [
+        {
+          "panel": 1,
+          "visual_description": "Ana, a faint see-through outline, very close, sprinting hard from left to right with loose blonde strands flying, teeth clenched and eyes screwed shut, bracing for the hit.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Ana braced herself – it was anybody’s guess whether the Director-General could hit from this distance, and though the Name was rarely fatal, it would certainly knock her out long enough to be captured.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "visual_description": "The wind. Grass, dust, branches and leaves explode in a great spiral round Ana, at the right, large, a faint outline whose hair and cardigan stand straight up, and who is perfectly untouched at the center of it. At the left Ngo is hurled backward off her feet, arms wide, pearls flying up, and guards tumble like bowling pins. Nobody else and no source for the wind is visible.",
+          "dialogue": [
+            {
+              "speaker": "char-002",
+              "type": "thought",
+              "text": "The Tempestuous Name. But how?",
+              "anchor": "bottom-right",
+              "thought": true
+            }
+          ],
+          "captions": [],
+          "sfx": [
+            {
+              "text": "WHOOOOOM",
+              "anchor": "top"
+            }
+          ]
+        },
+        {
+          "panel": 3,
+          "visual_description": "Sunrise over bare golden California hills. Ana, center, chest up, STILL a faint see-through translucent outline (still invisible until Oakland!), muddy and scratched, pauses mid-stride looking back left the way she came. The golden grass is perfectly still, and there's nobody there.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "layout_intent": "Ana wakes up in Oakland, finds Sarah gone, and decides she is done with everyone's games.",
+      "panels": [
+        {
+          "panel": 1,
+          "visual_description": "Ana, solid again, center, chest up, lies on her side on top of a cheap hotel bedspread in her muddy cream cardigan and pale gray T-shirt (no backpack on her), eyes open, looking at nothing. There are dry leaves in her hair.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The back of a pickup truck took her as far as Sacramento, and a train took her to Oakland. In Oakland she broke her invisibility, got a hotel room, and stayed there for a few hours.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "visual_description": "Seen looking up from inside her wide-open dark charcoal-gray backpack sitting on the bed: the dark canvas interior is completely empty except for a single flattened empty white paper donut box. Above the open zipper, Ana's face, chest up, blonde hair wet and loose from the shower (no backpack on her shoulders), peers down into the empty bag in quiet resignation.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She was a little surprised to see that Sarah was no longer in her bag when she woke, but only a little.",
+              "anchor": "top"
             }
           ],
           "sfx": []
         },
         {
           "panel": 3,
-          "story_function": "Ana walks out of the lands of men.",
-          "visual_brief": "Ana, solid again, large, center, seen from behind in three-quarter view with her face turned to the light, walks down the middle of the empty upper deck of the Bay Bridge into a wall of glowing golden fog. Her cardigan and pale hair stream out behind her, and her backpack hangs empty. Overhead the great cables sweep up and vanish. Far ahead, the tips of a few towers float on the fog like islands. She's small against all of this, she's completely alone, and she isn't afraid.",
+          "visual_description": "In a sunny diner, Ana, chest up, bruised and clean, eats an enormous stack of pancakes with great seriousness.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She took a shower and bought herself a nice breakfast with the last of the hotel till money. Let the conspirators play their games. She was done. If she hadn’t already been a fugitive, she was one now. Director-General Malia Ngo herself had seen her; if she didn’t already know who she was she would soon figure it out.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "visual_description": "Ana, left of center, chest up, steps out of the diner into the bay wind and turns up the collar of her cardigan. She's looking west, down a long street that ends in white fog. She has thought of somewhere.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "And someone else, someone who could seize Sarah from underneath UNSONG’s nose, was manipulating her in a way she didn’t much like.",
+              "anchor": "top-right"
+            },
+            {
+              "text": "Ithaca wasn’t safe, her parents’ house wasn’t safe, nowhere in the Untied States or the global community was safe for her. But there were other options.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "layout_intent": "Ana walks west across Oakland to the barricaded Bay Bridge and goes invisible.",
+      "panels": [
+        {
+          "panel": 1,
+          "visual_description": "Ana, center, waist up, walks steadily left to right down a quiet Oakland residential street lined with old Victorian houses, the golden East Bay hills rising behind her in late-afternoon light.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She started walking west. She walked past the hills, walked past old houses,",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "visual_description": "Ana, left of center, walks left to right past the shimmering water of the lake and the glass-and-concrete edge of the Emeryville shopping district, hands tucked in her cardigan pockets, harbor cranes rising in the distance.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "walked past the lake and the Emeryville Mall, walked past the harbor.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "visual_description": "Ana, small at the left walking left to right, approaches the concrete ramp of the Bay Bridge. Ahead on the right, the roadway is sealed off with barbed-wire barricades, blank red-and-white warning signboards, and tall concrete guard towers silhouetted against a rising bank of fog.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "visual_description": "Beside a concrete abutment at the foot of the barricades, Ana walks left to right, exhaling as she fades from solid watercolor into her faint see-through outline, stepping calmly past the razor wire and blank warning posts toward the empty bridge.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "She reached the Bay Bridge, went invisible, walked right past the warning signs, past the barricades and the guard towers.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "layout_intent": "Ana walks out of the lands of men.",
+      "panels": [
+        {
+          "panel": 1,
+          "visual_description": "Ana, a faint outline, chest up, walks between two guards in a watchtower's shadow. They look out over her head with binoculars.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "visual_description": "Ana, a faint outline, chest up, stops. Far off above the billowing fog, a single gigantic eye at the tip of a pyramid tower has turned and is looking straight at her.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "In front of her, a few towers peeked out of the billowing fog. The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "visual_description": "Full-bleed mythic closing splash: Ana, solid again, roughly 24% of the panel height, centered in the lower-middle third, seen from behind in three-quarter view with her face turned toward the light, walks away down the middle of the empty upper deck of the San Francisco-Oakland Bay Bridge into a vast wall of glowing golden fog. Her cream cardigan and loose pale blonde hair stream out behind her, and her dark charcoal-gray backpack hangs empty. Overhead the massive steel suspension cables sweep up and vanish into light. Far ahead, the tips of a few San Francisco towers and the Transamerica Pyramid float on the fog like islands. Reserve clean golden sky/fog in the top 16% and clean empty foreground bridge asphalt in the bottom 14% for the final captions. She's small against all of this, she's completely alone, and she isn't afraid.",
           "dialogue": [],
           "captions": [
             {
               "text": "She was finished with the lands of men.",
-              "purpose": "Ana walks out of the lands of men.",
-              "fidelity": "verbatim"
+              "anchor": "top"
             },
             {
               "text": "She was going to San Francisco.",
-              "purpose": "Ana walks out of the lands of men.",
-              "fidelity": "verbatim"
+              "anchor": "bottom"
             }
           ],
           "sfx": []

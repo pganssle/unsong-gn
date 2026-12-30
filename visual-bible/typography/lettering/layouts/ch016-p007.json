@@ -1,0 +1,112 @@
+{
+  "art": "chapters/ch016/clean-art/page-007.png",
+  "script": [
+    "ch016",
+    7
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1939,
+      941
+    ],
+    [
+      109,
+      983,
+      1003,
+      1867
+    ],
+    [
+      1045,
+      983,
+      1939,
+      1867
+    ],
+    [
+      109,
+      1909,
+      1939,
+      2958
+    ]
+  ],
+  "keep_clear": [],
+  "items": [
+    {
+      "voice": "telepathy",
+      "frame": "blue",
+      "at": [
+        1490,
+        285
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        1,
+        5,
+        3
+      ],
+      "size": 27,
+      "lead": 32
+    },
+    {
+      "voice": "telepathy",
+      "frame": "cream",
+      "at": [
+        470,
+        1134
+      ],
+      "lines": [
+        "Ana? Ana, I can take",
+        "care of myself\u2026maybe\u2026",
+        "Ana, get out!"
+      ],
+      "size": 27,
+      "lead": 32
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1068,
+        1004
+      ],
+      "from": [
+        3,
+        "captions",
+        0
+      ],
+      "size": 27,
+      "lead": 32,
+      "breaks": [
+        7,
+        5
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "at": [
+        735,
+        2036
+      ],
+      "from": [
+        4,
+        "dialogue",
+        0
+      ],
+      "size": 27,
+      "lead": 32,
+      "tail": [
+        585,
+        2190
+      ],
+      "breaks": [
+        3,
+        3
+      ]
+    }
+  ]
+}

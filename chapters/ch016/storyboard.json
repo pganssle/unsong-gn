@@ -58,7 +58,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Ana, left of center, chest up, slumps in the cab's back seat as dark silhouettes of barns and irrigation sprinklers slide past the window. Her olive backpack rests on her lap.",
+          "visual_description": "Ana, left of center, chest up, slumps in the cab's back seat as dark silhouettes of barns and irrigation sprinklers slide past the window. Her dark charcoal-gray backpack rests on her lap.",
           "dialogue": [],
           "captions": [
             {
@@ -87,7 +87,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Under the sodium lights of a lonely gas station, Ana, chest up, thumbs hooked in her olive backpack straps, looks up and down an empty dark country street as the cab's taillights shrink into the distance.",
+          "visual_description": "Under the sodium lights of a lonely gas station, Ana, chest up, thumbs hooked in her dark charcoal-gray backpack straps, looks up and down an empty dark country street as the cab's taillights shrink into the distance.",
           "dialogue": [],
           "captions": [
             {
@@ -152,7 +152,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Close-up of Ana, chest up, tapping a finger to her chin, eyes glancing upward as she tries to remember a proverb, then breaking into a crooked, mischievous grin.",
+          "visual_description": "Close-up of Ana, chest up, tapping one finger near her chin with eyes glancing upward and a crooked, mischievous grin as an idea clicks. Keep top 32% and bottom 24% clean night background for both thought balloons.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -226,7 +226,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Headlights sweep in. Ana, at the left, chest up, is a faint see-through outline leaning on a gas pump with her arms folded, pleased with herself. At the right three officers in black UNSONG uniforms climb out of an unmarked white van and shine flashlights straight through her.",
+          "visual_description": "Headlights sweep in. Ana, at the left, chest up, is a faint see-through outline leaning on a gas pump with her arms folded, pleased with herself. At the right three officers in plain badge-free black UNSONG uniforms climb out of an unmarked white van and shine flashlights straight through her.",
           "dialogue": [],
           "captions": [
             {
@@ -361,7 +361,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Inside the bright gas station shop, Ana, solid again, chest up, slaps a crumpled banknote on the counter in front of a box of chocolate frosted donuts with grim determination. Her olive backpack sits unzipped on the counter beside her elbow with the silver-gray edge of her laptop (Sarah) clearly visible inside.",
+          "visual_description": "Inside the bright gas station shop, Ana, solid again, chest up, slaps a crumpled banknote on the counter in front of a box of chocolate frosted donuts with grim determination. Her dark charcoal-gray backpack sits unzipped on the counter beside her elbow with the sleek silver aluminum edge of her laptop (Sarah) clearly visible inside.",
           "dialogue": [],
           "captions": [
             {
@@ -465,7 +465,7 @@
               "position": "bottom"
             }
           ],
-          "visual_description": "Bird's-eye view from high in the night air, past the faint translucent edge of Ana's boots at the top. Far below on the moonlit country road, the white van has returned and tiny black-uniformed officers fan out with flashlight cones, combing empty ditches.",
+          "visual_description": "Bird's-eye view from high in the night air, with the faint translucent edge of Ana's dark brown ankle boots offset cleanly to the bottom-left foreground edge so the upper night sky stays clear. Far below on the moonlit country road, the unmarked white van has returned and tiny plain badge-free black-uniformed officers fan out with flashlight cones, combing empty ditches.",
           "dialogue": [],
           "captions": [
             {
@@ -494,7 +494,7 @@
               "position": "top"
             }
           ],
-          "visual_description": "Very far below, a white van the size of a toy turns down a narrow country road and drives straight into the side of a dark hillside. In the foreground at the top are the toes of Ana's boots, a faint outline.",
+          "visual_description": "Very far below, an unmarked white van the size of a toy turns down a narrow country road and drives straight into the side of a dark hillside. In the bottom-right foreground edge are the toes of Ana's dark brown ankle boots, a faint outline, leaving the top sky open.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -554,7 +554,7 @@
         },
         {
           "panel": 2,
-          "shot": "medium close-up",
+          "shot": "medium",
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-049",
@@ -567,7 +567,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana, a faint outline, chest up, crouches behind a bush on the hillside, eyes ringed with tiredness, shaking the last crumbs from the donut box into her mouth. Beside her knee, her olive backpack sits partly unzipped with the corner of Sarah's laptop clearly visible inside.",
+          "visual_description": "Kneeling medium-full shot of Ana, a faint see-through outline, crouching behind a bush on the hillside, eyes ringed with tiredness, shaking the last crumbs from the donut box into her mouth. Beside her knee, her dark charcoal-gray backpack sits partly unzipped with the sleek silver aluminum corner of Sarah's laptop clearly visible inside.",
           "dialogue": [],
           "captions": [
             {
@@ -632,7 +632,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "A heavy steel door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard in black uniform, chest up at the right, yawns.",
+          "visual_description": "A heavy steel door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard in plain badge-free black uniform, chest up at the right, yawns.",
           "dialogue": [],
           "captions": [
             {
@@ -758,12 +758,12 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana, a faint outline, very close. A thread of gold light answers and touches her forehead. Her whole face lights up.",
+          "visual_description": "Ana, a faint see-through outline, framed in the lower half of the panel so the upper 46% dark corridor stays completely open. A thread of gold light answers and touches her forehead. Her whole face lights up.",
           "dialogue": [
             {
               "speaker": "char-001",
               "type": "telepathy",
-              "text": "[Ana? I can take care of myself…maybe…Ana, get out!]",
+              "text": "[Ana? Ana, I can take care of myself…maybe…Ana, get out!]",
               "anchor": "top"
             }
           ],
@@ -826,7 +826,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "A heavy steel door has swung open. Malia Ngo, at the right, chest up, very short, in her purple dress and single string of pearls, steps out with a very grim look on her face, looking at the floor. Ana, a faint outline, at the left, chest up, has flattened herself against the opposite wall two feet away with both hands over her mouth. Every line and shadow in the corridor leans toward Ngo.",
+          "visual_description": "A heavy steel door bearing the round UNSONG seal (a bold Hebrew aleph א superimposed on the UN globe with olive wreaths and a clean blank circular border ring) has swung open. Petite adult ~45-50yo Malia Ngo, at the right, chest up, 5'0\" tall, in her muted purple 3/4-sleeve dress and single string of pearls, steps out with a very grim look on her face, looking at the floor. Ana, a faint see-through outline, at the left across the narrow 2.2 m corridor, chest up, has flattened herself against the opposite concrete wall with both hands over her mouth. Every line and shadow in the corridor leans toward Ngo.",
           "dialogue": [
             {
               "speaker": "char-002",
@@ -872,7 +872,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Malia Ngo's face, enormous, looks straight up into ours. Dark, wide-set, lightless, unblinking eyes, silver-streaked hair, pearls. She isn't angry. She's interested. The walls curve in around her. At the left edge is Ana's faint outline in profile, recoiling, eyes huge.",
+          "visual_description": "Close-up inside the narrow concrete corridor: adult ~45-50yo petite 5'0\" Malia Ngo on the right-center looks straight up slightly into 5'4\" Ana's eyes with wide-set, 100% human dark lightless eyes (clear off-white scleras, zero white catchlights), silver-streaked dark bob, and pearls. She isn't angry; she's intently interested. The walls curve subtly in around her. At the left edge is Ana's faint translucent outline in profile, recoiling, eyes huge.",
           "dialogue": [
             {
               "speaker": "char-017",
@@ -932,7 +932,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ngo, chest up, points sharply down the corridor at what looks like empty air.",
+          "visual_description": "Adult ~45-50yo Malia Ngo, chest up on the left facing right, points sharply to the right down the corridor at what looks like empty air.",
           "dialogue": [
             {
               "speaker": "char-017",
@@ -969,7 +969,7 @@
               "position": "sides"
             }
           ],
-          "visual_description": "Ana, a faint outline, sprints left to right down the corridor, ducking past black-uniformed guards who charge past without seeing her.",
+          "visual_description": "Ana, a faint outline, sprints left to right down the corridor, ducking past plain badge-free black-uniformed guards who charge past without seeing her.",
           "dialogue": [],
           "captions": [
             {
@@ -1011,7 +1011,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Four black-uniformed officers crowd around Ngo, then immediately fan out in four different directions with guns drawn, completely lost.",
+          "visual_description": "Single frozen moment in the corridor: four plain badge-free black-uniformed UNSONG officers fan out in four different directions with pistols drawn, completely lost, around frustrated petite adult Malia Ngo standing in the middle.",
           "dialogue": [],
           "captions": [
             {
@@ -1027,7 +1027,7 @@
         },
         {
           "panel": 2,
-          "shot": "medium",
+          "shot": "medium-wide",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-046",
@@ -1046,7 +1046,7 @@
               "position": "sides"
             }
           ],
-          "visual_description": "Ngo, center, waist up, has snatched a pistol from an officer and fired it with both hands. The recoil throws her backward off her feet into the arms of two startled guards, one low black shoe in the air. The bullet shatters a ceiling lamp miles off target.",
+          "visual_description": "Medium-wide full-body shot in the corridor: petite adult Malia Ngo has snatched a pistol from an officer and fired it with both hands; the recoil throws her backward off her feet into the arms of two startled plain badge-free black-uniformed guards, one low black heel shoe kicked up in the air. High above on the right, the stray bullet shatters a ceiling fluorescent lamp miles off target.",
           "dialogue": [],
           "captions": [
             {
@@ -1256,7 +1256,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Back on the edge of the dirt road, Ngo tugs her purple dress free from thorny brambles, out of breath, glaring down into the dark creek bed as the gap widens.",
+          "visual_description": "Back on the left edge of the dirt road facing right, adult ~45-50yo Malia Ngo tugs her purple dress free from thorny brambles, out of breath, glaring rightward down into the dark creek bed as the gap widens.",
           "dialogue": [],
           "captions": [
             {
@@ -1292,7 +1292,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ngo, chest up, at the edge of the scrub, purple dress caught on thorns, out of breath, silver-streaked hair coming down, calls into the dark with her hand held out, palm up. There's nothing false in her face.",
+          "visual_description": "Adult ~45-50yo Malia Ngo on the left facing right at the edge of the scrub, purple dress caught on thorns, out of breath, silver-streaked dark hair coming slightly loose, calls rightward into the dark with one hand held out, palm up. There's nothing false in her face.",
           "dialogue": [
             {
               "speaker": "char-017",
@@ -1316,7 +1316,7 @@
         },
         {
           "panel": 2,
-          "shot": "close-up",
+          "shot": "medium",
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-049",
@@ -1329,7 +1329,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana, a faint outline, chest up, flat against a rock with cold creek water up to her knees, listens over her shoulder.",
+          "visual_description": "Medium knees-up shot of Ana, a faint see-through outline, pressed flat against a dark boulder with cold creek water splashing up to her knees, looking back over her left shoulder toward the left.",
           "dialogue": [
             {
               "speaker": "char-017",
@@ -1389,7 +1389,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ngo, very close, expression turning cold and focused, lips moving silently, white light gathering between her raised hands.",
+          "visual_description": "Extreme close-up of adult ~45-50yo Malia Ngo on the left facing right, expression turning cold and focused, mouth open speaking the Fulminant Name aloud while white light gathers between her raised hands.",
           "dialogue": [],
           "captions": [
             {
@@ -1425,7 +1425,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana, a faint outline, very close, running hard, teeth clenched and eyes screwed shut, bracing for the hit.",
+          "visual_description": "Ana, a faint see-through outline, very close, sprinting hard from left to right with loose blonde strands flying, teeth clenched and eyes screwed shut, bracing for the hit.",
           "dialogue": [],
           "captions": [
             {
@@ -1503,7 +1503,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Sunrise over bare golden hills. Ana, center, chest up, solid again, muddy and scratched, walks backward toward us, looking back the way she came. The grass is perfectly still, and there's nobody there.",
+          "visual_description": "Sunrise over bare golden California hills. Ana, center, chest up, STILL a faint see-through translucent outline (still invisible until Oakland!), muddy and scratched, pauses mid-stride looking back left the way she came. The golden grass is perfectly still, and there's nobody there.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -1534,7 +1534,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana, center, chest up, lies on her side on top of a cheap hotel bedspread in her muddy clothes, eyes open, looking at nothing. There are dry leaves in her hair.",
+          "visual_description": "Ana, solid again, center, chest up, lies on her side on top of a cheap hotel bedspread in her muddy cream cardigan and pale gray T-shirt (no backpack on her), eyes open, looking at nothing. There are dry leaves in her hair.",
           "dialogue": [],
           "captions": [
             {
@@ -1563,7 +1563,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Seen from inside the open olive backpack: Ana's face, chest up, hair wet from the shower, looks down at us. There's nothing inside except a flattened empty donut box; Sarah's laptop is gone.",
+          "visual_description": "Seen looking up from inside her wide-open dark charcoal-gray backpack sitting on the bed: the dark canvas interior is completely empty except for a single flattened empty white paper donut box. Above the open zipper, Ana's face, chest up, blonde hair wet and loose from the shower (no backpack on her shoulders), peers down into the empty bag in quiet resignation.",
           "dialogue": [],
           "captions": [
             {
@@ -1596,7 +1596,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "Let the conspirators play their games. She was done. If she hadn’t already been a fugitive, she was one now. Director-General Malia Ngo herself had seen her; if she didn’t already know who she was she would soon figure it out.",
+              "text": "She took a shower and bought herself a nice breakfast with the last of the hotel till money. Let the conspirators play their games. She was done. If she hadn’t already been a fugitive, she was one now. Director-General Malia Ngo herself had seen her; if she didn’t already know who she was she would soon figure it out.",
               "anchor": "top"
             }
           ],
@@ -1661,7 +1661,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana, center, waist up, walks west down a quiet Oakland residential street lined with old Victorian houses, the golden East Bay hills rising behind her in late-afternoon light.",
+          "visual_description": "Ana, center, waist up, walks steadily left to right down a quiet Oakland residential street lined with old Victorian houses, the golden East Bay hills rising behind her in late-afternoon light.",
           "dialogue": [],
           "captions": [
             {
@@ -1690,7 +1690,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Ana, left of center, walks past the shimmering water of the lake and the glass-and-concrete edge of the Emeryville shopping district, hands tucked in her cardigan pockets, harbor cranes rising in the distance.",
+          "visual_description": "Ana, left of center, walks left to right past the shimmering water of the lake and the glass-and-concrete edge of the Emeryville shopping district, hands tucked in her cardigan pockets, harbor cranes rising in the distance.",
           "dialogue": [],
           "captions": [
             {
@@ -1719,7 +1719,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Ana, small at the left, approaches the concrete ramp of the Bay Bridge. Ahead, the roadway is sealed off with barbed-wire barricades, blank red-and-white warning signboards, and tall concrete guard towers silhouetted against a rising bank of fog.",
+          "visual_description": "Ana, small at the left walking left to right, approaches the concrete ramp of the Bay Bridge. Ahead on the right, the roadway is sealed off with barbed-wire barricades, blank red-and-white warning signboards, and tall concrete guard towers silhouetted against a rising bank of fog.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -1743,7 +1743,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Beside a concrete abutment at the foot of the barricades, Ana exhales and fades from solid watercolor into her faint see-through outline, stepping calmly past the razor wire and blank warning posts toward the empty bridge.",
+          "visual_description": "Beside a concrete abutment at the foot of the barricades, Ana walks left to right, exhaling as she fades from solid watercolor into her faint see-through outline, stepping calmly past the razor wire and blank warning posts toward the empty bridge.",
           "dialogue": [],
           "captions": [
             {
@@ -1813,7 +1813,7 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.",
+              "text": "In front of her, a few towers peeked out of the billowing fog. The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.",
               "anchor": "top"
             }
           ],
@@ -1838,7 +1838,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana, solid again, large, center, seen from behind in three-quarter view with her face turned to the light, walks down the middle of the empty upper deck of the Bay Bridge into a wall of glowing golden fog. Her cardigan and pale hair stream out behind her, and her olive backpack hangs empty. Overhead the great cables sweep up and vanish. Far ahead, the tips of a few towers float on the fog like islands. She's small against all of this, she's completely alone, and she isn't afraid.",
+          "visual_description": "Full-bleed mythic closing splash: Ana, solid again, roughly 24% of the panel height, centered in the lower-middle third, seen from behind in three-quarter view with her face turned toward the light, walks away down the middle of the empty upper deck of the San Francisco-Oakland Bay Bridge into a vast wall of glowing golden fog. Her cream cardigan and loose pale blonde hair stream out behind her, and her dark charcoal-gray backpack hangs empty. Overhead the massive steel suspension cables sweep up and vanish into light. Far ahead, the tips of a few San Francisco towers and the Transamerica Pyramid float on the fog like islands. Reserve clean golden sky/fog in the top 16% and clean empty foreground bridge asphalt in the bottom 14% for the final captions. She's small against all of this, she's completely alone, and she isn't afraid.",
           "dialogue": [],
           "captions": [
             {

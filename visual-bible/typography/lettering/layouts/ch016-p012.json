@@ -1,0 +1,93 @@
+{
+  "art": "chapters/ch016/clean-art/page-012.png",
+  "script": [
+    "ch016",
+    12
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1939,
+      890
+    ],
+    [
+      0,
+      932,
+      2048,
+      2240
+    ],
+    [
+      109,
+      2282,
+      1939,
+      2958
+    ]
+  ],
+  "keep_clear": [],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        134
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "size": 26,
+      "lead": 31,
+      "breaks": [
+        7,
+        5,
+        7,
+        7,
+        8
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1495,
+        1025
+      ],
+      "from": [
+        2,
+        "sfx",
+        0
+      ],
+      "breaks": [
+        1
+      ],
+      "size": 60,
+      "angle": -5,
+      "swell": 0.1,
+      "colour": "gold"
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "at": [
+        1090,
+        1365
+      ],
+      "from": [
+        2,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        3,
+        2
+      ],
+      "size": 27,
+      "lead": 32,
+      "tail": [
+        1380,
+        1335
+      ]
+    }
+  ]
+}

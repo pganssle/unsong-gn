@@ -9,11 +9,11 @@
 - CAPTION: “You saved your shillings and your last six pence / Cause in God’s Name they built a barbed wire fence / Be glad you sail for a better day / But don’t forget there’ll be Hell to pay / Rebels are we / Though heavy our hearts shall always be / Ah, no ball or chain no prison shall keep / We’re the rebels of the sacred heart” — Rebels Of The Sacred Heart
 - CAPTION: May 11–12, 2017. Ione, California.
 
-**Panel 2.** Ana, left of center, chest up, slumps in the cab's back seat as dark silhouettes of barns and irrigation sprinklers slide past the window. Her olive backpack rests on her lap.
+**Panel 2.** Ana, left of center, chest up, slumps in the cab's back seat as dark silhouettes of barns and irrigation sprinklers slide past the window. Her dark charcoal-gray backpack rests on her lap.
 
 - CAPTION: We Bay Arians (Ana and I had debated multiple demonyms, including Bay Arean and Bay Aryan, before deciding we were more heretical than warlike, and definitely not the master race) tend to think of the Central Valley as a nightmarish stretch of endless farms inhabited by people who, while not exactly dead, could hardly be called living. So far nothing Ana had seen in the two hour taxi ride to Ione had changed her mind.
 
-**Panel 3.** Under the sodium lights of a lonely gas station, Ana, chest up, thumbs hooked in her olive backpack straps, looks up and down an empty dark country street as the cab's taillights shrink into the distance.
+**Panel 3.** Under the sodium lights of a lonely gas station, Ana, chest up, thumbs hooked in her dark charcoal-gray backpack straps, looks up and down an empty dark country street as the cab's taillights shrink into the distance.
 
 - CAPTION: Now here was the town itself, in all its glory. There wasn’t anything that looked like a secret detention facility, although she supposed that was what made it a secret detention facility.
 
@@ -25,7 +25,7 @@
 
 - CAPTION: But it was already dark, and she didn’t fancy looking. She also didn’t fancy waiting until morning; she wasn’t really an expert in infiltrating secret facilities, but night seemed like potentially the best time, even if you could turn invisible.
 
-**Panel 2.** Close-up of Ana, chest up, tapping a finger to her chin, eyes glancing upward as she tries to remember a proverb, then breaking into a crooked, mischievous grin.
+**Panel 2.** Close-up of Ana, chest up, tapping one finger near her chin with eyes glancing upward and a crooked, mischievous grin as an idea clicks. Keep top 32% and bottom 24% clean night background for both thought balloons.
 
 - ANA (thought): What was the saying? If Mohammed cannot go to the mountain, the mountain must come to Mohammed? No, not that one. The other one.
 - ANA (thought): “In America, you can always find a party. In Soviet Russia, Party can always find you!”
@@ -34,7 +34,7 @@
 
 - CAPTION: Ana spoke the Bulletproof Name. It was a calculated choice. New enough that the theonomics were still guarding it closely, but old enough that it had leaked to a few singer groups and the UNSONG sentinels were listening for it. Chosen to lure the dragon from its den.
 
-**Panel 4.** Headlights sweep in. Ana, at the left, chest up, is a faint see-through outline leaning on a gas pump with her arms folded, pleased with herself. At the right three officers in black UNSONG uniforms climb out of an unmarked white van and shine flashlights straight through her.
+**Panel 4.** Headlights sweep in. Ana, at the left, chest up, is a faint see-through outline leaning on a gas pump with her arms folded, pleased with herself. At the right three officers in plain badge-free black UNSONG uniforms climb out of an unmarked white van and shine flashlights straight through her.
 
 - CAPTION: Then she spoke the Spectral Name and became invisible.
 
@@ -54,7 +54,7 @@
 
 - CAPTION: This was harder than it was in stories.
 
-**Panel 4.** Inside the bright gas station shop, Ana, solid again, chest up, slaps a crumpled banknote on the counter in front of a box of chocolate frosted donuts with grim determination. Her olive backpack sits unzipped on the counter beside her elbow with the silver-gray edge of her laptop (Sarah) clearly visible inside.
+**Panel 4.** Inside the bright gas station shop, Ana, solid again, chest up, slaps a crumpled banknote on the counter in front of a box of chocolate frosted donuts with grim determination. Her dark charcoal-gray backpack sits unzipped on the counter beside her elbow with the sleek silver aluminum edge of her laptop (Sarah) clearly visible inside.
 
 - CAPTION: So she rematerialized, spent some of her remaining money on some chocolate frosted donuts from the gas station, and decided to think of a better plan.
 
@@ -70,11 +70,11 @@
 
 - CAPTION: She walked vaguely southward. When she felt like it was vaguely southward enough, she spoke the Ascending Name, then the Spectral Name again.
 
-**Panel 3.** Bird's-eye view from high in the night air, past the faint translucent edge of Ana's boots at the top. Far below on the moonlit country road, the white van has returned and tiny black-uniformed officers fan out with flashlight cones, combing empty ditches.
+**Panel 3.** Bird's-eye view from high in the night air, with the faint translucent edge of Ana's dark brown ankle boots offset cleanly to the bottom-left foreground edge so the upper night sky stays clear. Far below on the moonlit country road, the unmarked white van has returned and tiny plain badge-free black-uniformed officers fan out with flashlight cones, combing empty ditches.
 
 - CAPTION: Sure enough, back came her friends in the white van. More fruitless ground-combing. Back in the van again. But this time, she was higher than the hills and could see for miles.
 
-**Panel 4.** Very far below, a white van the size of a toy turns down a narrow country road and drives straight into the side of a dark hillside. In the foreground at the top are the toes of Ana's boots, a faint outline.
+**Panel 4.** Very far below, an unmarked white van the size of a toy turns down a narrow country road and drives straight into the side of a dark hillside. In the bottom-right foreground edge are the toes of Ana's dark brown ankle boots, a faint outline, leaving the top sky open.
 
 - CAPTION: A little south of town, the van turned west onto a little country road, went down a couple of miles, and then drove right into a hillside.
 - ANA (thought): Bingo.
@@ -87,7 +87,7 @@
 
 - CAPTION: Ana Thurmond started walking on air.
 
-**Panel 2.** Ana, a faint outline, chest up, crouches behind a bush on the hillside, eyes ringed with tiredness, shaking the last crumbs from the donut box into her mouth. Beside her knee, her olive backpack sits partly unzipped with the corner of Sarah's laptop clearly visible inside.
+**Panel 2.** Kneeling medium-full shot of Ana, a faint see-through outline, crouching behind a bush on the hillside, eyes ringed with tiredness, shaking the last crumbs from the donut box into her mouth. Beside her knee, her dark charcoal-gray backpack sits partly unzipped with the sleek silver aluminum corner of Sarah's laptop clearly visible inside.
 
 - CAPTION: By the time she reached the hillside it was into the wee hours of the morning, and she was tired, and she wished she’d eaten more donuts when she had the chance. Such the regrets of a heroine.
 
@@ -99,7 +99,7 @@
 
 *She slips inside the hillside facility, and something is terribly wrong.*
 
-**Panel 1.** A heavy steel door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard in black uniform, chest up at the right, yawns.
+**Panel 1.** A heavy steel door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard in plain badge-free black uniform, chest up at the right, yawns.
 
 - CAPTION: An armored car drove up. The entryway opened to accept it. Ana Thurmond slipped in unseen, and something was terribly wrong.
 
@@ -119,15 +119,15 @@
 
 - ANA (telepathy): [Aaron. I’ve come to save you. Are you there?]
 
-**Panel 2.** Ana, a faint outline, very close. A thread of gold light answers and touches her forehead. Her whole face lights up.
+**Panel 2.** Ana, a faint see-through outline, framed in the lower half of the panel so the upper 46% dark corridor stays completely open. A thread of gold light answers and touches her forehead. Her whole face lights up.
 
-- AARON (telepathy): [Ana? I can take care of myself…maybe…Ana, get out!]
+- AARON (telepathy): [Ana? Ana, I can take care of myself…maybe…Ana, get out!]
 
 **Panel 3.** The same. The gold thread snaps like a hair. Her smile is still there, with nothing behind it.
 
 - CAPTION: And then she felt my mental trace suddenly vanish from her mind.
 
-**Panel 4.** A heavy steel door has swung open. Malia Ngo, at the right, chest up, very short, in her purple dress and single string of pearls, steps out with a very grim look on her face, looking at the floor. Ana, a faint outline, at the left, chest up, has flattened herself against the opposite wall two feet away with both hands over her mouth. Every line and shadow in the corridor leans toward Ngo.
+**Panel 4.** A heavy steel door bearing the round UNSONG seal (a bold Hebrew aleph א superimposed on the UN globe with olive wreaths and a clean blank circular border ring) has swung open. Petite adult ~45-50yo Malia Ngo, at the right, chest up, 5'0" tall, in her muted purple 3/4-sleeve dress and single string of pearls, steps out with a very grim look on her face, looking at the floor. Ana, a faint see-through outline, at the left across the narrow 2.2 m corridor, chest up, has flattened herself against the opposite concrete wall with both hands over her mouth. Every line and shadow in the corridor leans toward Ngo.
 
 - ANA (thought): Holy euphemism, that’s Director-General Malia Ngo.
 
@@ -135,7 +135,7 @@
 
 *Ngo looks her straight in the eye, and Ana runs.*
 
-**Panel 1.** Malia Ngo's face, enormous, looks straight up into ours. Dark, wide-set, lightless, unblinking eyes, silver-streaked hair, pearls. She isn't angry. She's interested. The walls curve in around her. At the left edge is Ana's faint outline in profile, recoiling, eyes huge.
+**Panel 1.** Close-up inside the narrow concrete corridor: adult ~45-50yo petite 5'0" Malia Ngo on the right-center looks straight up slightly into 5'4" Ana's eyes with wide-set, 100% human dark lightless eyes (clear off-white scleras, zero white catchlights), silver-streaked dark bob, and pearls. She isn't angry; she's intently interested. The walls curve subtly in around her. At the left edge is Ana's faint translucent outline in profile, recoiling, eyes huge.
 
 - NGO (speech): Who are you and why are you invisible?
 
@@ -143,11 +143,11 @@
 
 - CAPTION: Something was horribly wrong, and Malia Ngo was that something. Ana ran.
 
-**Panel 3.** Ngo, chest up, points sharply down the corridor at what looks like empty air.
+**Panel 3.** Adult ~45-50yo Malia Ngo, chest up on the left facing right, points sharply to the right down the corridor at what looks like empty air.
 
 - NGO (speech): Lock down everything!
 
-**Panel 4.** Ana, a faint outline, sprints left to right down the corridor, ducking past black-uniformed guards who charge past without seeing her.
+**Panel 4.** Ana, a faint outline, sprints left to right down the corridor, ducking past plain badge-free black-uniformed guards who charge past without seeing her.
 
 - CAPTION: This would have been a good time for Ana to use the Vanishing Name, except that starting it would break whatever was left of her invisibility, and whatever advantage she had came from nobody but Ngo being able to see her. So she just ran.
 
@@ -155,14 +155,14 @@
 
 *Confused goons, bad shooting, and one unlucky guard by the lever.*
 
-**Panel 1.** Four black-uniformed officers crowd around Ngo, then immediately fan out in four different directions with guns drawn, completely lost.
+**Panel 1.** Single frozen moment in the corridor: four plain badge-free black-uniformed UNSONG officers fan out in four different directions with pistols drawn, completely lost, around frustrated petite adult Malia Ngo standing in the middle.
 
 - CAPTION: Several officers – soldiers – let’s stick with goons – congregated around the Director, only to uncongregate and fan out, confused.
 
-**Panel 2.** Ngo, center, waist up, has snatched a pistol from an officer and fired it with both hands. The recoil throws her backward off her feet into the arms of two startled guards, one low black shoe in the air. The bullet shatters a ceiling lamp miles off target.
+**Panel 2.** Medium-wide full-body shot in the corridor: petite adult Malia Ngo has snatched a pistol from an officer and fired it with both hands; the recoil throws her backward off her feet into the arms of two startled plain badge-free black-uniformed guards, one low black heel shoe kicked up in the air. High above on the right, the stray bullet shatters a ceiling fluorescent lamp miles off target.
 
-- SFX: BANG!
 - CAPTION: No soldier, she.
+- SFX: BANG!
 
 **Panel 3.** A guard sits on a stool beside the heavy steel exit door, chest up, squinting hard at empty air, on the alert for invisible people. Right beside his shoulder on the concrete wall sits a prominent red-handled door-release lever.
 
@@ -170,8 +170,8 @@
 
 **Panel 4.** The same guard's face is squashed sideways by Ana's faint see-through fist, while Ana's other translucent hand reaches past him and slams down the red-handled door lever on the wall.
 
-- SFX: POW!
 - CAPTION: Ana punched him in the face, then hit the lever his presence was lampshading.
+- SFX: POW!
 
 ## Page 10
 
@@ -182,14 +182,14 @@
 
 **Panel 2.** Ana, a faint outline, right of center, large, waist up, crashes through dry brush running left to right, arms over her face. A ball of white fire from the left shoots past her ear and singes her loose pale hair. In the distance, guards' flashlights bob wildly the wrong way.
 
-- SFX: FWOOOSH!
 - CAPTION: Ngo, a quick learner after her firearm mishap, used the Fulminant Name.
+- SFX: FWOOOSH!
 
 **Panel 3.** Ana, a faint outline, scrambles left to right through thorny brush and splashes across a shallow creek, mud and scratches on her jeans and cardigan.
 
 - CAPTION: Her slight advantage was that the Director-General couldn’t really run through scrub in that dress, and was about twenty years older than she.
 
-**Panel 4.** Back on the edge of the dirt road, Ngo tugs her purple dress free from thorny brambles, out of breath, glaring down into the dark creek bed as the gap widens.
+**Panel 4.** Back on the left edge of the dirt road facing right, adult ~45-50yo Malia Ngo tugs her purple dress free from thorny brambles, out of breath, glaring rightward down into the dark creek bed as the gap widens.
 
 - CAPTION: The Fulminant Name was short range, and she was increasing the distance between herself and Ms. Ngo with every step.
 
@@ -197,12 +197,12 @@
 
 *Ngo calls after her sincerely, Ana doesn't buy it, and Ngo prepares another strike.*
 
-**Panel 1.** Ngo, chest up, at the edge of the scrub, purple dress caught on thorns, out of breath, silver-streaked hair coming down, calls into the dark with her hand held out, palm up. There's nothing false in her face.
+**Panel 1.** Adult ~45-50yo Malia Ngo on the left facing right at the edge of the scrub, purple dress caught on thorns, out of breath, silver-streaked dark hair coming slightly loose, calls rightward into the dark with one hand held out, palm up. There's nothing false in her face.
 
 - NGO (speech): Who are you?
 - NGO (speech): I won’t hurt you! I know you won’t believe me, but we’re on the same side. This is important, I swear!
 
-**Panel 2.** Ana, a faint outline, chest up, flat against a rock with cold creek water up to her knees, listens over her shoulder.
+**Panel 2.** Medium knees-up shot of Ana, a faint see-through outline, pressed flat against a dark boulder with cold creek water splashing up to her knees, looking back over her left shoulder toward the left.
 
 - NGO (off_panel): Please, I just want to talk!
 
@@ -210,7 +210,7 @@
 
 - CAPTION: Right. She believed that one.
 
-**Panel 4.** Ngo, very close, expression turning cold and focused, lips moving silently, white light gathering between her raised hands.
+**Panel 4.** Extreme close-up of adult ~45-50yo Malia Ngo on the left facing right, expression turning cold and focused, mouth open speaking the Fulminant Name aloud while white light gathers between her raised hands.
 
 - CAPTION: Just before she got out of range, Ngo went silent, started saying the Fulminant Name again.
 
@@ -218,33 +218,33 @@
 
 *A wind comes from nowhere, and Ana escapes into the sunrise.*
 
-**Panel 1.** Ana, a faint outline, very close, running hard, teeth clenched and eyes screwed shut, bracing for the hit.
+**Panel 1.** Ana, a faint see-through outline, very close, sprinting hard from left to right with loose blonde strands flying, teeth clenched and eyes screwed shut, bracing for the hit.
 
 - CAPTION: Ana braced herself – it was anybody’s guess whether the Director-General could hit from this distance, and though the Name was rarely fatal, it would certainly knock her out long enough to be captured.
 
 **Panel 2.** The wind. Grass, dust, branches and leaves explode in a great spiral round Ana, at the right, large, a faint outline whose hair and cardigan stand straight up, and who is perfectly untouched at the center of it. At the left Ngo is hurled backward off her feet, arms wide, pearls flying up, and guards tumble like bowling pins. Nobody else and no source for the wind is visible.
 
-- SFX: WHOOOOOM
 - ANA (thought): The Tempestuous Name. But how?
+- SFX: WHOOOOOM
 
-**Panel 3.** Sunrise over bare golden hills. Ana, center, chest up, solid again, muddy and scratched, walks backward toward us, looking back the way she came. The grass is perfectly still, and there's nobody there.
+**Panel 3.** Sunrise over bare golden California hills. Ana, center, chest up, STILL a faint see-through translucent outline (still invisible until Oakland!), muddy and scratched, pauses mid-stride looking back left the way she came. The golden grass is perfectly still, and there's nobody there.
 
 
 ## Page 13
 
 *Ana wakes up in Oakland, finds Sarah gone, and decides she is done with everyone's games.*
 
-**Panel 1.** Ana, center, chest up, lies on her side on top of a cheap hotel bedspread in her muddy clothes, eyes open, looking at nothing. There are dry leaves in her hair.
+**Panel 1.** Ana, solid again, center, chest up, lies on her side on top of a cheap hotel bedspread in her muddy cream cardigan and pale gray T-shirt (no backpack on her), eyes open, looking at nothing. There are dry leaves in her hair.
 
 - CAPTION: The back of a pickup truck took her as far as Sacramento, and a train took her to Oakland. In Oakland she broke her invisibility, got a hotel room, and stayed there for a few hours.
 
-**Panel 2.** Seen from inside the open olive backpack: Ana's face, chest up, hair wet from the shower, looks down at us. There's nothing inside except a flattened empty donut box; Sarah's laptop is gone.
+**Panel 2.** Seen looking up from inside her wide-open dark charcoal-gray backpack sitting on the bed: the dark canvas interior is completely empty except for a single flattened empty white paper donut box. Above the open zipper, Ana's face, chest up, blonde hair wet and loose from the shower (no backpack on her shoulders), peers down into the empty bag in quiet resignation.
 
 - CAPTION: She was a little surprised to see that Sarah was no longer in her bag when she woke, but only a little.
 
 **Panel 3.** In a sunny diner, Ana, chest up, bruised and clean, eats an enormous stack of pancakes with great seriousness.
 
-- CAPTION: Let the conspirators play their games. She was done. If she hadn’t already been a fugitive, she was one now. Director-General Malia Ngo herself had seen her; if she didn’t already know who she was she would soon figure it out.
+- CAPTION: She took a shower and bought herself a nice breakfast with the last of the hotel till money. Let the conspirators play their games. She was done. If she hadn’t already been a fugitive, she was one now. Director-General Malia Ngo herself had seen her; if she didn’t already know who she was she would soon figure it out.
 
 **Panel 4.** Ana, left of center, chest up, steps out of the diner into the bay wind and turns up the collar of her cardigan. She's looking west, down a long street that ends in white fog. She has thought of somewhere.
 
@@ -255,18 +255,18 @@
 
 *Ana walks west across Oakland to the barricaded Bay Bridge and goes invisible.*
 
-**Panel 1.** Ana, center, waist up, walks west down a quiet Oakland residential street lined with old Victorian houses, the golden East Bay hills rising behind her in late-afternoon light.
+**Panel 1.** Ana, center, waist up, walks steadily left to right down a quiet Oakland residential street lined with old Victorian houses, the golden East Bay hills rising behind her in late-afternoon light.
 
 - CAPTION: She started walking west. She walked past the hills, walked past old houses,
 
-**Panel 2.** Ana, left of center, walks past the shimmering water of the lake and the glass-and-concrete edge of the Emeryville shopping district, hands tucked in her cardigan pockets, harbor cranes rising in the distance.
+**Panel 2.** Ana, left of center, walks left to right past the shimmering water of the lake and the glass-and-concrete edge of the Emeryville shopping district, hands tucked in her cardigan pockets, harbor cranes rising in the distance.
 
 - CAPTION: walked past the lake and the Emeryville Mall, walked past the harbor.
 
-**Panel 3.** Ana, small at the left, approaches the concrete ramp of the Bay Bridge. Ahead, the roadway is sealed off with barbed-wire barricades, blank red-and-white warning signboards, and tall concrete guard towers silhouetted against a rising bank of fog.
+**Panel 3.** Ana, small at the left walking left to right, approaches the concrete ramp of the Bay Bridge. Ahead on the right, the roadway is sealed off with barbed-wire barricades, blank red-and-white warning signboards, and tall concrete guard towers silhouetted against a rising bank of fog.
 
 
-**Panel 4.** Beside a concrete abutment at the foot of the barricades, Ana exhales and fades from solid watercolor into her faint see-through outline, stepping calmly past the razor wire and blank warning posts toward the empty bridge.
+**Panel 4.** Beside a concrete abutment at the foot of the barricades, Ana walks left to right, exhaling as she fades from solid watercolor into her faint see-through outline, stepping calmly past the razor wire and blank warning posts toward the empty bridge.
 
 - CAPTION: She reached the Bay Bridge, went invisible, walked right past the warning signs, past the barricades and the guard towers.
 
@@ -279,9 +279,9 @@
 
 **Panel 2.** Ana, a faint outline, chest up, stops. Far off above the billowing fog, a single gigantic eye at the tip of a pyramid tower has turned and is looking straight at her.
 
-- CAPTION: The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.
+- CAPTION: In front of her, a few towers peeked out of the billowing fog. The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.
 
-**Panel 3.** Ana, solid again, large, center, seen from behind in three-quarter view with her face turned to the light, walks down the middle of the empty upper deck of the Bay Bridge into a wall of glowing golden fog. Her cardigan and pale hair stream out behind her, and her olive backpack hangs empty. Overhead the great cables sweep up and vanish. Far ahead, the tips of a few towers float on the fog like islands. She's small against all of this, she's completely alone, and she isn't afraid.
+**Panel 3.** Full-bleed mythic closing splash: Ana, solid again, roughly 24% of the panel height, centered in the lower-middle third, seen from behind in three-quarter view with her face turned toward the light, walks away down the middle of the empty upper deck of the San Francisco-Oakland Bay Bridge into a vast wall of glowing golden fog. Her cream cardigan and loose pale blonde hair stream out behind her, and her dark charcoal-gray backpack hangs empty. Overhead the massive steel suspension cables sweep up and vanish into light. Far ahead, the tips of a few San Francisco towers and the Transamerica Pyramid float on the fog like islands. Reserve clean golden sky/fog in the top 16% and clean empty foreground bridge asphalt in the bottom 14% for the final captions. She's small against all of this, she's completely alone, and she isn't afraid.
 
 - CAPTION: She was finished with the lands of men.
 - CAPTION: She was going to San Francisco.

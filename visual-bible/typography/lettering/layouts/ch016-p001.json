@@ -1,0 +1,115 @@
+{
+  "art": "chapters/ch016/clean-art/page-001.png",
+  "script": [
+    "ch016",
+    1
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1939,
+      1340
+    ],
+    [
+      109,
+      1382,
+      1939,
+      2140
+    ],
+    [
+      109,
+      2182,
+      1939,
+      2958
+    ]
+  ],
+  "keep_clear": [],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        134
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "breaks": [
+        9,
+        10,
+        8,
+        8,
+        3,
+        7,
+        9,
+        7,
+        6
+      ],
+      "size": 22,
+      "lead": 27
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1465,
+        134
+      ],
+      "from": [
+        1,
+        "captions",
+        1
+      ],
+      "breaks": [
+        5
+      ],
+      "size": 22,
+      "lead": 27
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1015,
+        1404
+      ],
+      "from": [
+        2,
+        "captions",
+        0
+      ],
+      "size": 22,
+      "lead": 27,
+      "breaks": [
+        10,
+        11,
+        9,
+        11,
+        10,
+        11,
+        13
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1175,
+        2204
+      ],
+      "from": [
+        3,
+        "captions",
+        0
+      ],
+      "size": 22,
+      "lead": 27,
+      "breaks": [
+        10,
+        8,
+        6,
+        8
+      ]
+    }
+  ]
+}
