@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Nothing inline runs, and the page only talks to itself and to GitHub: comments and titles come from strangers. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' blob: data: https://raw.githubusercontent.com; font-src 'self' blob:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>{{title}}</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{app}}css/app.css">
+<!-- The browser would otherwise find each module only after parsing the one that imports it. -->
+<link rel="modulepreload" href="{{app}}js/main.js">
+<link rel="modulepreload" href="{{app}}js/dom.js">
+<link rel="modulepreload" href="{{app}}js/icons.js">
+<link rel="modulepreload" href="{{app}}js/data.js">
+<link rel="modulepreload" href="{{app}}js/images.js">
+<link rel="modulepreload" href="{{app}}js/stage.js">
+<link rel="modulepreload" href="{{app}}js/geometry.js">
+<link rel="modulepreload" href="{{app}}js/markup.js">
+<link rel="modulepreload" href="{{app}}js/store.js">
+<link rel="modulepreload" href="{{app}}js/pagelist.js">
+<link rel="modulepreload" href="{{app}}js/comments.js">
+<link rel="modulepreload" href="{{app}}js/differ.js">
+<link rel="modulepreload" href="{{app}}js/format.js">
+<link rel="preload" as="fetch" href="{{data}}" crossorigin>
+<script type="module" src="{{app}}js/main.js"></script>
+</head>
+<body data-review="{{data}}">
+<div id="app" class="app">
+<p class="loading" id="loading">Loading the pages…</p>
+<noscript><p class="loading">This page needs JavaScript.</p></noscript>
+</div>
+<div id="live" class="visually-hidden" role="status" aria-live="polite"></div>
+</body>
+</html>

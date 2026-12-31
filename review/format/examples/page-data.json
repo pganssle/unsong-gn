@@ -1,0 +1,52 @@
+{
+ "link": "https://example.github.io/comic/preview/pr-7/changes.html",
+ "data": {
+  "format": "unsong-review-data/1",
+  "repository": "example/comic",
+  "pull": {
+   "number": 7,
+   "title": "Issue 1",
+   "url": "https://github.com/example/comic/pull/7"
+  },
+  "base": {
+   "commit": "cae662172fd450bb0cd710a769079c05bfc5d8e35efa6576edc7d0377afdd4a2",
+   "label": "main"
+  },
+  "head": {
+   "commit": "9f2e6d33a3717ee826353a404ba4618d1aeeb6879ad7936bce8ed5f46814924d",
+   "label": "issue-1"
+  },
+  "pages": [
+   {
+    "id": "ch001/page-001",
+    "label": "Issue 1, page 1",
+    "before": null,
+    "after": {
+     "blob": "2caf767aa0a1dc4247210e3c2cfd50b6321a91dd49ff5ee0fe8d2b8b52317d67",
+     "path": "chapters/ch001/finished-pages/page-001.png",
+     "image": "review/2caf767aa0a1dc42.webp",
+     "width": 2048,
+     "height": 3072
+    }
+   },
+   {
+    "id": "ch001/page-002",
+    "label": "Issue 1, page 2",
+    "before": {
+     "blob": "b2239ae33d9bc5614aeb2e439e5032b1fe77c32f7080d3211c1d03f1b17ffcf6",
+     "path": "chapters/ch001/finished-pages/page-002.png",
+     "image": "review/b2239ae33d9bc561.webp",
+     "width": 2048,
+     "height": 3072
+    },
+    "after": {
+     "blob": "ecc2853c85e37f5544d87b8c8322b33bcb8986bf36e480d404da04bc221adb04",
+     "path": "chapters/ch001/finished-pages/page-002.png",
+     "image": "review/ecc2853c85e37f55.webp",
+     "width": 2048,
+     "height": 3072
+    }
+   }
+  ]
+ }
+}

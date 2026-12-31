@@ -28,22 +28,47 @@ jobs:
           sparse-checkout: |
             scripts
             site
-      - uses: actions/cache@v6
+            review
+      # Caches can't be changed once saved, so a run that made something new
+      # saves its own, and each run starts from the newest. Change "v1" after
+      # changing how the images are made in scripts/web_reader.py.
+      - uses: actions/cache/restore@v6
+        id: images
         with:
           path: _site/read/images
-          # Caches can't be changed once saved, so each run saves its own and
-          # starts from the newest. Change "v1" after changing how the images
-          # are made in scripts/web_reader.py.
           key: web-pages-v1-${{ github.run_id }}
           restore-keys: web-pages-v1-
-      - run: |
+      # The review tool's compiled engine, named after its source code, and
+      # what cargo needs to compile another version of it quickly.
+      - uses: actions/cache/restore@v6
+        id: engine
+        with:
+          path: review-build
+          key: review-build-v1-${{ github.run_id }}
+          restore-keys: review-build-v1-
+      - id: build
+        run: |
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install --quiet pillow
-          gh pr list --limit 50 --json number,title,headRefOid,baseRefOid,isCrossRepository > "$RUNNER_TEMP/pulls.json"
+          gh pr list --limit 50 --json number,title,headRefOid,baseRefOid,isCrossRepository,headRefName,baseRefName > "$RUNNER_TEMP/pulls.json"
           "$RUNNER_TEMP/venv/bin/python" scripts/deploy_site.py --pull-requests "$RUNNER_TEMP/pulls.json" \
-            --output-dir _site --comments-dir "$RUNNER_TEMP/comments"
+            --output-dir _site --comments-dir "$RUNNER_TEMP/comments" --build-cache review-build
+          echo "images=$(ls _site/read/images | sha256sum | cut -c1-20)" >> "$GITHUB_OUTPUT"
+          echo "engine=$(ls review-build/engine review-build/frames | sha256sum | cut -c1-20)" >> "$GITHUB_OUTPUT"
+          du -sh _site
         env:
           GH_TOKEN: ${{ github.token }}
+          CARGO_HOME: ${{ github.workspace }}/review-build/cargo
+      - if: ${{ !startsWith(steps.images.outputs.cache-matched-key, format('web-pages-v1-{0}-', steps.build.outputs.images)) }}
+        uses: actions/cache/save@v6
+        with:
+          path: _site/read/images
+          key: web-pages-v1-${{ steps.build.outputs.images }}-${{ github.run_id }}
+      - if: ${{ !startsWith(steps.engine.outputs.cache-matched-key, format('review-build-v1-{0}-', steps.build.outputs.engine)) }}
+        uses: actions/cache/save@v6
+        with:
+          path: review-build
+          key: review-build-v1-${{ steps.build.outputs.engine }}-${{ github.run_id }}
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

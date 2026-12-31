@@ -1,0 +1,521 @@
+"""The review tool's viewer in a real browser, with small made-up pages."""
+
+from __future__ import annotations
+
+from collections.abc import Iterator, Mapping, Sequence
+import functools
+import http.server
+import io
+import json
+import pathlib
+import re
+import shutil
+import threading
+from typing import Any, Final
+
+from PIL import Image, ImageDraw
+import pytest
+
+sync_api = pytest.importorskip("playwright.sync_api")
+
+APP: Final = pathlib.Path(__file__).resolve().parents[2] / "review/app"
+CHROMIUM: Final = shutil.which("chromium") or shutil.which("google-chrome")
+REPOSITORY: Final = "someone/comic"
+KEY: Final = f"unsong-review:{REPOSITORY}:7"
+
+pytestmark = pytest.mark.skipif(CHROMIUM is None, reason="needs Chromium")
+
+
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, ".js": "text/javascript", ".webp": "image/webp"}
+
+    def log_message(self, *args: object) -> None:
+        pass
+
+
+def draw_page(root: pathlib.Path, name: str, spots: Sequence[tuple[int, int, int, int]] = ()) -> dict[str, Any]:
+    image = Image.new("RGB", (700, 1050), "#f4ecd8")
+    draw = ImageDraw.Draw(image)
+    draw.rectangle((40, 40, 660, 500), fill="#4a6a8a")
+    for spot in spots:
+        draw.rectangle(spot, fill="#a02020")
+    # The viewer only looks for a larger picture if this one has the usual width of a preview.
+    image.resize((1400, 2100)).save(root / f"{name}.webp", quality=90)
+    return {"blob": (name.encode().hex() + "0" * 40)[:40], "path": f"pages/{name}.png", "image": f"{name}.webp", "width": 1400, "height": 2100}
+
+
+def make_page(number: int, status: str, before: Mapping[str, Any] | None, after: Mapping[str, Any] | None) -> dict[str, Any]:
+    return {
+        "id": f"ch001/page-{number:03d}", "issue": "ch001", "label": f"Issue 1, page {number}", "title": "Issue 1: Beginnings",
+        "status": status, "before": before, "after": after, "layout": None, "details": None, "reader": None,
+    }  # fmt: skip
+
+
+@pytest.fixture(scope="module")
+def data() -> dict[str, Any]:
+    return {
+        "format": "unsong-review-data/1", "repository": REPOSITORY,
+        "pull": {"number": 7, "title": "New <b>pages</b>", "url": f"https://github.com/{REPOSITORY}/pull/7"},
+        "base": {"commit": "a" * 40, "label": "main"}, "head": {"commit": "b" * 40, "label": "pages"},
+        "imageBase": "./", "site": None, "local": None, "pages": [],
+    }  # fmt: skip
+
+
+@pytest.fixture(scope="module")
+def site(tmp_path_factory: pytest.TempPathFactory, data: dict[str, Any]) -> Iterator[str]:
+    root = tmp_path_factory.mktemp("site")
+    shutil.copytree(APP, root / "app")
+    changed = [(100, 700, 200, 760), (450, 900, 560, 980)]
+    data["pages"] = [
+        make_page(1, "changed", draw_page(root, "a1"), draw_page(root, "b1", changed)),
+        make_page(2, "added", None, draw_page(root, "b2")),
+        make_page(3, "removed", draw_page(root, "a3"), None),
+        make_page(4, "changed", draw_page(root, "a4"), draw_page(root, "b4", changed[:1])),
+    ]
+    (root / "review.json").write_text(json.dumps(data))
+    page = (APP / "index.html").read_text()
+    for name, value in {"title": "Changes", "app": "app/", "data": "review.json"}.items():
+        page = page.replace("{{" + name + "}}", value)
+    (root / "changes.html").write_text(page)
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(QuietHandler, directory=root))
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    yield f"http://127.0.0.1:{server.server_port}/changes.html"
+    server.shutdown()
+    server.server_close()
+
+
+@pytest.fixture(scope="module")
+def browser() -> Iterator[Any]:
+    with sync_api.sync_playwright() as playwright:
+        browser = playwright.chromium.launch(executable_path=CHROMIUM)
+        yield browser
+        browser.close()
+
+
+def make_review(data: Mapping[str, Any]) -> dict[str, Any]:
+    page = data["pages"][0]
+    comment = {
+        "id": "22222222-2222-4222-8222-222222222222", "side": "after", "text": "<img src=x onerror=alert(1)> too red",
+        "created": "2026-12-30T10:00:00Z", "marks": [{"type": "box", "box": [300, 2000, 700, 2300], "colour": "yellow"}],
+    }  # fmt: skip
+    return {
+        "format": "unsong-review/1", "id": "11111111-1111-4111-8111-111111111111",
+        "created": "2026-12-30T10:00:00Z", "updated": "2026-12-30T10:00:00Z", "repository": REPOSITORY, "pull": 7,
+        "base": "a" * 40, "head": "b" * 40, "summary": "Nearly there.",
+        "pages": {page["id"]: {
+            "verdict": "changes", "blobs": {side: page[side]["blob"] for side in ("before", "after")}, "comments": [comment], "layout": None,
+        }},
+    }  # fmt: skip
+
+
+@pytest.fixture
+def context(browser: Any, data: Mapping[str, Any], site: str) -> Iterator[Any]:
+    context = browser.new_context(viewport={"width": 1440, "height": 900}, permissions=["clipboard-read", "clipboard-write"])
+    context.set_default_timeout(8000)
+    buffer = io.BytesIO()
+    Image.new("RGB", (2048, 3072), "#406080").save(buffer, "PNG")
+    full = buffer.getvalue()
+    posted = {
+        "id": 77, "body": f"A review\n\n```json unsong-review\n{json.dumps(make_review(data))}\n```\n",
+        "created_at": "2026-12-30T10:00:00Z", "updated_at": "2026-12-30T10:00:00Z",
+        "html_url": f"https://github.com/{REPOSITORY}/pull/7#issuecomment-77", "user": {"login": "reader-two"},
+    }  # fmt: skip
+    context.route("https://api.github.com/**", lambda route: route.fulfill(json=posted if route.request.url.endswith("/77") else [posted]))
+    context.route("https://raw.githubusercontent.com/**", lambda route: route.fulfill(body=full, content_type="image/png"))
+    yield context
+    context.close()
+
+
+@pytest.fixture
+def page(context: Any, site: str) -> Iterator[Any]:
+    page = context.new_page()
+    problems: list[str] = []
+    page.on("pageerror", lambda error: problems.append(str(error)))
+    page.on("console", lambda message: problems.append(message.text) if message.type in ("error", "warning") else None)
+    page.goto(site)
+    ready(page)
+    yield page
+    assert problems == []
+
+
+def ready(page: Any) -> None:
+    """Wait until every visible page has its picture. The page's CSP rules out wait_for_function()."""
+    page.locator(".pane:visible .picture img").first.wait_for(state="attached")
+    page.locator(".pane:visible .picture.loading").first.wait_for(state="detached")
+
+
+def saved(page: Any) -> Any:
+    page.locator(".saved").get_by_text("Saved", exact=True).wait_for()
+    return json.loads(page.evaluate("key => localStorage.getItem(key)", KEY))
+
+
+def drag(page: Any, start: tuple[float, float], end: tuple[float, float], pane: int = 1) -> None:
+    """Drag between two places in a pane, given as shares of its size."""
+    box = page.locator(".pane").nth(pane).bounding_box()
+    points = [(box["x"] + x * box["width"], box["y"] + y * box["height"]) for x, y in (start, end)]
+    page.mouse.move(*points[0])
+    page.mouse.down()
+    page.mouse.move(*points[1], steps=4)
+    page.mouse.up()
+
+
+def comments(review: Mapping[str, Any], number: int = 1) -> Sequence[Mapping[str, Any]]:
+    return review["pages"][f"ch001/page-{number:03d}"]["comments"]
+
+
+def test_shows_untrusted_text_as_text(page: Any) -> None:
+    assert page.locator(".title").inner_text().endswith("New <b>pages</b>")
+
+
+def test_one_page_for_added_and_removed(page: Any) -> None:
+    panes = page.locator(".pane:visible")
+    assert panes.count() == 2
+    page.keyboard.press("j")
+    assert panes.count() == 1
+    assert page.locator(".strip").get_by_text("New page").is_visible()
+    page.keyboard.press("j")
+    assert panes.count() == 1
+    assert page.locator(".strip").get_by_text("Removed page").is_visible()
+    page.keyboard.press("k")
+    page.keyboard.press("k")
+    assert panes.count() == 2
+    assert page.url.endswith("#ch001/page-001")
+
+
+@pytest.mark.parametrize("key, mode", [("3", "swipe"), ("4", "overlay"), ("5", "difference")])
+def test_modes_with_one_pane(page: Any, key: str, mode: str) -> None:
+    page.keyboard.press(key)
+    assert page.locator(".panes").get_attribute("data-mode") == mode
+    assert page.locator(".pane:visible").count() == 1
+    assert page.locator(".divider").is_visible() == (mode == "swipe")
+    if mode == "difference":
+        page.locator("canvas.difference").nth(1).wait_for()
+
+
+def test_flip_stays_after_a_press_and_not_after_holding(page: Any) -> None:
+    page.get_by_label("Single page").click()
+    before = page.get_by_role("button", name="Before", exact=True)
+    assert before.get_attribute("aria-pressed") == "false"
+    page.keyboard.press("1")
+    assert before.get_attribute("aria-pressed") == "true"
+    page.keyboard.down("1")
+    assert before.get_attribute("aria-pressed") == "false"
+    page.wait_for_timeout(400)
+    page.keyboard.up("1")
+    assert before.get_attribute("aria-pressed") == "true"
+
+
+def test_finds_the_changes(page: Any) -> None:
+    page.get_by_text("2 changes").wait_for()
+    page.keyboard.press("n")
+    page.locator(".region-tools").get_by_text("1 of 2").wait_for()
+    x, y, width, height = page.locator(".layer-regions rect.current").last.evaluate("e => ['x', 'y', 'width', 'height'].map(n => Number(e.getAttribute(n)))")
+    # The first spot, in pixels of a page 2048 px wide.
+    assert x <= 100 * 2048 / 700 and y <= 700 * 2048 / 700
+    assert x + width >= 200 * 2048 / 700 and y + height >= 760 * 2048 / 700
+    assert width < 600 and height < 500
+
+
+def test_both_panes_zoom_together_and_load_the_full_size(page: Any) -> None:
+    box = page.locator(".pane").nth(1).bounding_box()
+    at = (box["x"] + 150, box["y"] + 350)
+    page.mouse.move(*at)
+    under = "([x, y]) => { const b = document.querySelectorAll('.world')[1].getBoundingClientRect(); return [(x - b.x) / b.width, (y - b.y) / b.height]; }"
+    before = page.evaluate(under, at)
+    for _ in range(8):
+        page.mouse.wheel(0, -120)
+    page.locator(".picture .full").nth(1).wait_for(state="attached")
+    x, y = page.evaluate(under, at)
+    assert x == pytest.approx(before[0], abs=0.002)
+    # The empty space above the page closes on the way.
+    assert y == pytest.approx(before[1], abs=0.03)
+    first, second = page.locator(".world").evaluate_all("all => all.map(e => e.style.transform)")
+    assert first == second
+    page.keyboard.press("j")
+    page.wait_for_timeout(50)
+    assert page.locator(".picture .full").count() == 0
+
+
+def test_comment_with_a_mark(page: Any) -> None:
+    page.keyboard.press("b")
+    drag(page, (0.3, 0.4), (0.6, 0.5))
+    page.keyboard.type("jk: too dark")
+    page.keyboard.press("Escape")
+    (comment,) = comments(saved(page))
+    assert comment["text"] == "jk: too dark" and comment["side"] == "after"
+    (mark,) = comment["marks"]
+    assert mark["type"] == "box" and mark["colour"] == "red"
+    # Moving, making it bigger, undo and redo.
+    page.keyboard.press("ArrowRight")
+    page.keyboard.press("Alt+ArrowDown")
+    page.wait_for_timeout(700)
+    x0, y0, x1, y1 = mark["box"]
+    assert comments(saved(page))[0]["marks"][0]["box"] == [x0 + 4, y0, x1 + 4, y1 + 4]
+    page.keyboard.press("Control+z")
+    page.wait_for_timeout(700)
+    assert comments(saved(page))[0]["marks"][0]["box"] == [x0, y0, x1, y1]
+    page.keyboard.press("Control+Shift+z")
+    page.keyboard.press("Delete")
+    page.wait_for_timeout(700)
+    assert comments(saved(page))[0]["marks"] == []
+
+
+@pytest.mark.parametrize("key, kind", [("c", "pin"), ("o", "ellipse"), ("a", "arrow"), ("l", "line"), ("d", "pen")])
+def test_kinds_of_marks_on_the_old_version(page: Any, key: str, kind: str) -> None:
+    page.keyboard.press(key)
+    drag(page, (0.3, 0.4), (0.6, 0.5), pane=0)
+    page.wait_for_timeout(100)
+    (comment,) = comments(saved(page))
+    assert comment["side"] == "before"
+    assert [mark["type"] for mark in comment["marks"]] == [kind]
+
+
+def test_text_on_the_page(page: Any) -> None:
+    page.keyboard.press("t")
+    drag(page, (0.4, 0.4), (0.4, 0.4))
+    page.locator(".page-text").fill("crop here")
+    page.keyboard.press("Enter")
+    assert comments(saved(page))[0]["marks"][0]["text"] == "crop here"
+    assert page.locator(".mark .words").inner_html() != ""
+
+
+def drag_handle(page: Any, name: str, by: tuple[float, float]) -> None:
+    box = page.locator(f'[data-handle="{name}"] .reach').first.bounding_box()
+    x, y = box["x"] + box["width"] / 2, box["y"] + box["height"] / 2
+    page.mouse.move(x, y)
+    page.mouse.down()
+    page.mouse.move(x + by[0], y + by[1], steps=4)
+    page.mouse.up()
+
+
+@pytest.mark.parametrize("again", [False, True], ids=["straight away", "after clicking inside it"])
+def test_resizes_a_circle(page: Any, again: bool) -> None:
+    page.get_by_role("button", name="Ellipse").click()
+    drag(page, (0.3, 0.3), (0.6, 0.5))
+    assert page.locator('.tools [aria-pressed="true"]').get_attribute("aria-label") == "Select"
+    x0, y0, x1, y1 = comments(saved(page))[0]["marks"][0]["box"]
+    if again:
+        page.keyboard.press("Escape")
+        page.keyboard.press("Escape")
+        page.locator("[data-handle]").first.wait_for(state="detached")
+        drag(page, (0.45, 0.4), (0.45, 0.4))
+    page.locator("[data-handle]").first.wait_for()
+    assert page.locator("[data-handle]").count() == 8
+    drag_handle(page, "4", (40, 40))
+    page.wait_for_timeout(700)
+    (comment,) = comments(saved(page))
+    after = comment["marks"][0]["box"]
+    assert after[:2] == [x0, y0] and after[2] > x1 + 50 and after[3] > y1 + 50
+
+
+def test_undo_and_redo_buttons(page: Any) -> None:
+    undo, redo = (page.locator(".history").get_by_role("button", name=name) for name in ("Undo", "Redo"))
+    assert undo.is_disabled() and redo.is_disabled()
+    page.keyboard.press("o")
+    drag(page, (0.3, 0.3), (0.6, 0.5))
+    undo.click()
+    assert page.locator(".card").count() == 0
+    redo.click()
+    assert page.locator(".card").count() == 1
+    page.get_by_role("button", name="Delete comment").click()
+    page.locator(".toast").get_by_role("button", name="Undo").click()
+    assert page.locator(".card").count() == 1
+
+
+def test_two_clicks_make_a_box(page: Any) -> None:
+    page.keyboard.press("b")
+    drag(page, (0.3, 0.4), (0.3, 0.4))
+    assert page.locator(".card").count() == 0
+    drag(page, (0.6, 0.6), (0.6, 0.6))
+    x0, y0, x1, y1 = comments(saved(page))[0]["marks"][0]["box"]
+    assert x1 - x0 > 300 and y1 - y0 > 300
+
+
+def test_swipe_marks_the_side_under_the_pointer(page: Any) -> None:
+    page.keyboard.press("3")
+    page.keyboard.press("c")
+    drag(page, (0.4, 0.5), (0.4, 0.5))
+    page.keyboard.press("Escape")
+    page.keyboard.press("c")
+    drag(page, (0.6, 0.5), (0.6, 0.5))
+    assert [comment["side"] for comment in comments(saved(page))] == ["before", "after"]
+
+
+def test_marks_without_a_pointer(page: Any) -> None:
+    page.locator(".pane").nth(1).focus()
+    page.keyboard.press("a")
+    page.keyboard.press("Enter")
+    page.wait_for_timeout(100)
+    page.keyboard.type("here")
+    page.keyboard.press("Control+Enter")
+    (comment,) = comments(saved(page))
+    assert comment["text"] == "here" and comment["marks"][0]["type"] == "arrow"
+
+
+def test_verdicts_go_on_to_the_next_page(page: Any) -> None:
+    page.keyboard.press("g")
+    assert page.url.endswith("page-002")
+    page.keyboard.press("x")
+    assert page.url.endswith("page-003")
+    assert "2 of 4 reviewed" in page.locator(".progress").inner_text()
+    review = saved(page)
+    assert [review["pages"][f"ch001/page-00{number}"]["verdict"] for number in (1, 2)] == ["approved", "changes"]
+    page.get_by_label("Filter pages").select_option("unreviewed")
+    assert page.locator(".page-row:visible").count() == 2
+
+
+def test_survives_a_reload_and_can_be_discarded(page: Any) -> None:
+    page.keyboard.press("m")
+    page.keyboard.type("Lovely page")
+    page.reload()  # sooner than the usual delay before saving
+    ready(page)
+    assert page.locator(".card textarea").input_value() == "Lovely page"
+    page.get_by_label("More").click()
+    page.get_by_role("button", name="Discard review…").click()
+    page.get_by_role("button", name="Discard", exact=True).click()
+    sync_api.expect(page.locator(".card")).to_have_count(0)
+    assert page.evaluate("key => localStorage.getItem(key)", KEY) is None
+    page.reload()
+    ready(page)
+    page.get_by_label("More").click()
+    page.get_by_role("button", name="Restore discarded review").click()
+    assert page.locator(".card textarea").input_value() == "Lovely page"
+
+
+def test_two_tabs_keep_each_others_comments(context: Any, page: Any, site: str) -> None:
+    other = context.new_page()
+    other.goto(site)
+    ready(other)
+    page.keyboard.press("m")
+    page.keyboard.type("from the first")
+    other.keyboard.press("m")
+    other.keyboard.type("from the second")
+    page.wait_for_timeout(900)
+    other.wait_for_timeout(900)
+    texts = {comment["text"] for comment in comments(saved(other))}
+    assert texts == {"from the first", "from the second"}
+
+
+def test_says_when_the_store_is_full(context: Any, site: str) -> None:
+    page = context.new_page()
+    page.add_init_script(
+        "const set = Storage.prototype.setItem; Storage.prototype.setItem = function (key, value) {"
+        " if (key.startsWith('unsong-review:someone')) throw new DOMException('full', 'QuotaExceededError'); return set.call(this, key, value); };"
+    )
+    page.goto(site)
+    ready(page)
+    page.keyboard.press("m")
+    page.keyboard.type("lost?")
+    page.locator(".saved").get_by_text("Not saved").wait_for()
+    with page.expect_download() as download:
+        page.locator(".saved").get_by_role("button").click()
+    assert "lost?" in pathlib.Path(download.value.path()).read_text()
+
+
+def test_warns_about_pictures_that_changed_since(context: Any, page: Any, site: str, data: Mapping[str, Any]) -> None:
+    review = make_review(data)
+    review["pages"]["ch001/page-001"]["blobs"]["after"] = "c" * 40
+    page.evaluate("([key, text]) => localStorage.setItem(key, text)", [KEY, json.dumps(review)])
+    # A page that is open saves its own review when it closes, so this needs a new one.
+    other = context.new_page()
+    other.goto(site)
+    ready(other)
+    assert other.get_by_text("This page has changed since you reviewed it").is_visible()
+    assert other.locator(".card").get_by_text("The page has changed since this comment").is_visible()
+    assert "0 of 4 reviewed" in other.locator(".progress").inner_text()
+    other.keyboard.press("Shift+G")
+    # The verdict is about the new picture, but the comment is still about the old one.
+    assert "1 of 4 reviewed" in other.locator(".progress").inner_text()
+    assert other.locator(".card").get_by_text("The page has changed since this comment").is_visible()
+    assert comments(saved(other))[0]["blob"] == "c" * 40
+
+
+@pytest.mark.parametrize("address", ["#?comment=77", "#ch001/page-001?review=11111111-1111-4111-8111-111111111111"])
+def test_loads_someones_review_from_a_link(context: Any, site: str, address: str) -> None:
+    page = context.new_page()
+    page.goto(site + address)
+    guest = page.locator(".guest-comments")
+    guest.wait_for()
+    assert "reader-two" in guest.inner_text() and "<img src=x onerror=alert(1)> too red" in guest.inner_text()
+    assert page.locator(".mark.guest .ink").count() == 1
+    assert page.evaluate("key => localStorage.getItem(key)", KEY) is None
+    guest.get_by_label("Copy to my review").click()
+    (comment,) = comments(saved(page))
+    assert comment["marks"][0]["box"] == [300, 2000, 700, 2300]
+    assert comment["id"] != "22222222-2222-4222-8222-222222222222"
+
+
+def test_lists_reviews_and_reads_pasted_ones(page: Any, data: Mapping[str, Any]) -> None:
+    page.get_by_label("Reviews", exact=True).click()
+    row = page.locator(".review-row")
+    row.wait_for()
+    assert "reader-two" in row.inner_text()
+    row.get_by_role("checkbox").check()
+    page.locator(".mark.guest").first.wait_for(state="attached")
+    pasted = make_review(data) | {"id": "33333333-3333-4333-8333-333333333333", "author": "Third"}
+    page.get_by_label("Review to load").fill(json.dumps(pasted))
+    page.get_by_role("button", name="Load", exact=True).click()
+    row.nth(1).wait_for()
+    assert "Third" in row.nth(1).inner_text()
+    page.get_by_label("Review to load").fill("nothing here")
+    page.get_by_role("button", name="Load", exact=True).click()
+    page.get_by_text("No review found in that text.").wait_for()
+
+
+def test_copies_for_github_and_as_a_link(context: Any, page: Any) -> None:
+    page.keyboard.press("m")
+    page.keyboard.type("Good, but slow")
+    page.keyboard.press("Escape")
+    page.keyboard.press("s")
+    page.get_by_role("button", name="Copy for GitHub").click()
+    page.get_by_role("button", name="Copied").wait_for()
+    text = page.evaluate("navigator.clipboard.readText()")
+    assert ":** Good, but slow" in text and "```json unsong-review" in text
+    page.get_by_role("button", name="Copy link").click()
+    page.get_by_role("button", name="Link copied").wait_for()
+    link = page.evaluate("navigator.clipboard.readText()")
+    other = context.new_page()
+    other.goto(link)
+    other.locator(".guest-comments").get_by_text("Good, but slow").wait_for()
+
+
+def test_offline_github_is_explained(context: Any, site: str) -> None:
+    context.route("https://api.github.com/**", lambda route: route.fulfill(status=403, json={}, headers={"x-ratelimit-reset": "1798761600"}))
+    page = context.new_page()
+    page.goto(site)
+    ready(page)
+    page.get_by_label("Reviews", exact=True).click()
+    page.get_by_text(re.compile("rate limit was reached")).wait_for()
+
+
+def test_shortcuts_can_be_turned_off(page: Any) -> None:
+    page.keyboard.press("?")
+    page.get_by_role("dialog", name="Keyboard shortcuts").wait_for()
+    page.keyboard.press("Escape")
+    page.get_by_label("More").click()
+    page.get_by_label("Single-key shortcuts").select_option("off")
+    page.keyboard.press("Escape")
+    page.locator(".pane").nth(1).focus()
+    page.keyboard.press("j")
+    assert page.url.endswith("page-001")
+
+
+def test_pinch_and_drawers_on_a_phone(browser: Any, site: str) -> None:
+    context = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
+    context.route("https://**", lambda route: route.fulfill(json=[]))
+    page = context.new_page()
+    page.goto(site)
+    ready(page)
+    assert page.locator(".pane:visible").count() == 1
+    assert not page.locator(".panel").first.is_visible()
+    session = context.new_cdp_session(page)
+    width = page.locator(".world").nth(1).bounding_box()["width"]
+    for kind, gap in (("touchStart", 40), ("touchMove", 60), ("touchMove", 120), ("touchEnd", None)):
+        points = [] if gap is None else [{"x": 195 - gap, "y": 400, "id": 1}, {"x": 195 + gap, "y": 400, "id": 2}]
+        session.send("Input.dispatchTouchEvent", {"type": kind, "touchPoints": points})
+    assert page.locator(".world").nth(1).bounding_box()["width"] == pytest.approx(3 * width, rel=0.05)
+    page.locator(".page-bar").get_by_label("Approve").click()
+    page.get_by_label("Comments", exact=True).first.click()
+    assert page.locator(".panel").first.is_visible()
+    assert page.evaluate("document.documentElement.scrollWidth") == 390
+    context.close()

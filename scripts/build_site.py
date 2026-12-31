@@ -6,7 +6,7 @@ Writes the pages that ``design.py`` renders, their images, and the RSS feeds
 chapter or volume. The files to download stay on GitHub Releases.
 
 With ``--preview`` it builds a draft instead: the site as it would be if the
-current commit were released, with the pages that changed since ``--base``.
+current commit were released, and the review tool for the pages that changed since ``--base``.
 """
 
 from __future__ import annotations
@@ -27,23 +27,17 @@ import xml.etree.ElementTree as ET
 import design
 import publish_release
 import release_manifest
+import review_app
+import review_data
 import site_model
 import web_reader
 
 REPO_ROOT: Final = pathlib.Path(__file__).resolve().parents[1]
 ATOM: Final = "http://www.w3.org/2005/Atom"
 ASSETS_DIR: Final = REPO_ROOT / "site/assets"
+BUILD_CACHE: Final = REPO_ROOT / "output/review-build"
+"""Where the review tool's compiled parts are kept."""
 MIME_TYPES: Final = {"epub": "application/epub+zip", "cbz": "application/vnd.comicbook+zip", "pdf": "application/pdf"}
-CHANGES_STYLE: Final = """
-:root { color-scheme: light dark; }
-body { margin: 0; font: 16px/1.4 system-ui, sans-serif; }
-main, .preview { max-width: 60rem; margin: 0 auto; padding: .75rem 1.25rem; }
-h3, p { margin: 0 0 .5rem; font-size: 1rem; }
-.pair { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-bottom: 2rem; }
-.pair h3 { grid-column: 1 / -1; }
-.pair figure { margin: 0; }
-.pair img { display: block; width: 100%; height: auto; }
-"""
 
 
 @dataclasses.dataclass(frozen=True)
@@ -208,57 +202,6 @@ def render_feed(feed: Feed, manifest: release_manifest.Manifest) -> bytes:
     return finish_feed(rss)
 
 
-@dataclasses.dataclass(frozen=True)
-class PageChange:
-    """A finished page that a pull request adds or changes."""
-
-    page: web_reader.ComicPage
-    before: str
-    """The blob of the page it replaces. Empty for a new page."""
-
-
-@dataclasses.dataclass(frozen=True)
-class Changes:
-    pages: tuple[PageChange, ...]
-    removed: tuple[str, ...]
-    """Pages that no longer exist, such as ``Issue 3, page 7``."""
-
-    @property
-    def summary(self) -> str:
-        new = sum(not change.before for change in self.pages)
-        counts = ((len(self.pages) - new, "changed"), (new, "new"), (len(self.removed), "removed"))
-        parts = [f"{count} page{'s' if count != 1 else ''} {what}" for count, what in counts if count]
-        return ", ".join(parts) or "No finished pages changed"
-
-
-def find_changes(repository: pathlib.Path, base: str, manifest: release_manifest.Manifest) -> Changes:
-    """Compare the finished pages in the current commit with those in ``base``."""
-    before = publish_release.committed_chapters(repository, base)
-    after = publish_release.committed_chapters(repository)
-    issues = {artifact.id: artifact for _, artifact in manifest.latest().values()}
-    changed: list[PageChange] = []
-    removed: list[str] = []
-    for issue in sorted((issues[chapter_id] for chapter_id in after), key=web_reader.issue_order):
-        old = {page.name: page.blob for page in before[issue.id].pages} if issue.id in before else {}
-        new = {page.name: page.blob for page in after[issue.id].pages}
-        # A page that only moved to another number has the same image, so it didn't change.
-        gone = {name: blob for name, blob in old.items() if blob not in new.values()}
-        changed += (
-            PageChange(web_reader.ComicPage(issue, number, blob), gone.get(name, ""))
-            for number, (name, blob) in enumerate(new.items(), start=1)
-            if blob not in old.values()
-        )
-        heading = issue.title.partition(": ")[0]
-        removed += (
-            f"{heading}, page {number}"
-            for number, (name, blob) in enumerate(old.items(), start=1)
-            if name in gone and new.get(name, blob) in old.values()
-        )
-    for chapter_id in sorted(before.keys() - after.keys()):
-        removed += (f"{chapter_id}, {page.name}" for page in before[chapter_id].pages)
-    return Changes(tuple(changed), tuple(removed))
-
-
 def preview_manifest(
     repository: pathlib.Path,
     published: Collection[str],
@@ -305,43 +248,63 @@ def preview_manifest(
     return release_manifest.Manifest((*releases, release_manifest.Release("", now, "", "", artifacts)))
 
 
-def render_changes(changes: Changes, preview: web_reader.Preview) -> str:
-    """Render the changed pages next to the ones they replace."""
+@dataclasses.dataclass(frozen=True)
+class Draft:
+    """What the review tool shows about a pull request, besides its pages."""
 
-    def figure(blob: str, caption: str, link: str = "") -> str:
-        image = (
-            f'<img src="{preview.image_base}{web_reader.image_path(blob)}" loading="lazy" '
-            f'width="1400" height="2100" alt="{caption}">'
-        )
-        return f'<figure>{f'<a href="{link}">{image}</a>' if link else image}<figcaption class="meta">{caption}</figcaption></figure>'
+    head: str = ""
+    """The commit that was merged into the target branch. Only this one can be linked to."""
+    target: str = ""
+    """The tip of the branch that it targets."""
+    main: str = ""
+    head_label: str = ""
+    base_label: str = ""
 
-    rows = "\n".join(
-        f'<section class="pair"><h3><a href="{change.page.path}">'
-        f"{html.escape(change.page.source.title)}, {change.page.label}</a></h3>"
-        f'{figure(change.before, "Before") if change.before else ""}'
-        f'{figure(change.page.blob, "After" if change.before else "New", change.page.path)}</section>'
-        for change in changes.pages
+
+def write_review(
+    preview: web_reader.Preview,
+    base: str,
+    output_dir: pathlib.Path,
+    repository: pathlib.Path,
+    draft: Draft,
+    build_cache: pathlib.Path,
+) -> review_data.Comparison:
+    """Write the review tool as ``changes.html``, unless no page changed. Return the changes."""
+    head = review_data.resolve(repository, "HEAD")
+    comparison = review_data.compare(
+        review_data.snapshot(repository, base, draft.base_label),
+        review_data.snapshot(repository, head, draft.head_label or f"#{preview.number}"),
     )
-    removed = f"<p>Removed: {html.escape('; '.join(changes.removed))}</p>" if changes.removed else ""
-    return f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Changes in #{preview.number} – Unsong</title>
-<style>{CHANGES_STYLE}</style>
-</head>
-<body>
-<div class="preview"><p><a href="{preview.url}">#{preview.number}</a>: {html.escape(preview.title)}
-· {changes.summary} · <a href="index.html">Preview the site</a></p></div>
-<main>
-{removed}
-{rows}
-</main>
-</body>
-</html>
-"""
+    if not comparison.pages:
+        return comparison
+    apps = output_dir / preview.image_base / "review-app"
+    sources = review_app.Sources.at(repository, head)
+    app = review_app.build(sources, build_cache, apps)
+
+    def public(*commits: str) -> tuple[review_data.Snapshot, ...]:
+        return tuple(review_data.snapshot(repository, commit) for commit in dict.fromkeys(commits) if commit)
+
+    review_data.write_files(
+        repository,
+        comparison,
+        review_data.Context(
+            pull=review_data.PullRequest(preview.number, preview.title),
+            image_base=preview.image_base,
+            site="index.html",
+            engine_error=app.engine_error,
+        ),
+        review_data.issue_titles(repository, head),
+        output_dir,
+        (public(draft.target, draft.main), public(draft.head, draft.target, draft.main)),
+    )
+    page = review_app.render_page(
+        sources,
+        f"Changes in #{preview.number} – Unsong",
+        f"{preview.image_base}review-app/{app.key}/",
+        "review.json",
+    )
+    (output_dir / "changes.html").write_text(page, encoding="utf-8")
+    return comparison
 
 
 def write_pages(site: site_model.Site, output_dir: pathlib.Path) -> None:
@@ -373,7 +336,9 @@ def build_preview(
     published: Collection[str],
     output_dir: pathlib.Path,
     repository: pathlib.Path = REPO_ROOT,
-) -> Changes:
+    draft: Draft = Draft(),
+    build_cache: pathlib.Path = BUILD_CACHE,
+) -> review_data.Comparison:
     """Build a draft of the site from the current commit and return what changed since ``base``."""
     now = datetime.datetime.now(datetime.UTC)
     with tempfile.TemporaryDirectory() as temporary:
@@ -382,13 +347,9 @@ def build_preview(
             shutil.copyfile(path, covers_dir / path.name)
         manifest = preview_manifest(repository, published, covers_dir, now)
         cover_names = copy_covers(covers_dir, output_dir)
-    changes = find_changes(repository, base, manifest)
     pages, sizes = web_reader.make_images(manifest, repository, output_dir, cover_names, preview)
+    changes = write_review(preview, base, output_dir, repository, draft, build_cache)
     write_pages(site_model.Site(manifest, pages, sizes, preview, changes.summary), output_dir)
-    if changes.pages or changes.removed:
-        blobs = {blob for change in changes.pages for blob in (change.before, change.page.blob) if blob}
-        web_reader.write_images(repository, blobs, output_dir / preview.image_base)
-        (output_dir / "changes.html").write_text(render_changes(changes, preview), encoding="utf-8")
     return changes
 
 
@@ -413,6 +374,12 @@ def main(argv: Sequence[str] | None = None) -> int:
     draft.add_argument("--title", default="", help="the pull request's title")
     draft.add_argument("--base", default="origin/main", help="the commit to compare pages with")
     draft.add_argument("--image-base", default="", help="path from the output folder to a site to share images with")
+    draft.add_argument("--pull-head", default="", help="the newest commit of the pull request, to link to")
+    draft.add_argument("--pull-base", default="", help="the newest commit of the branch it targets")
+    draft.add_argument("--main", default="", help="the commit of main that both were merged into")
+    draft.add_argument("--head-label", default="", help="the pull request's branch")
+    draft.add_argument("--base-label", default="", help="the branch it targets")
+    draft.add_argument("--build-cache", type=pathlib.Path, default=BUILD_CACHE, help="where to keep the compiled review tool")
     args = parser.parse_args(argv)
     manifest = release_manifest.load(args.manifest)
     if args.preview is None:
@@ -421,7 +388,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     else:
         preview = web_reader.Preview(args.preview, args.title, args.image_base)
         published = {release.tag for release in manifest.releases}
-        print(build_preview(preview, args.base, published, args.output_dir, args.repository).summary)
+        details = Draft(args.pull_head, args.pull_base, args.main, args.head_label, args.base_label)
+        changes = build_preview(
+            preview, args.base, published, args.output_dir, args.repository, details, args.build_cache
+        )
+        print(changes.summary)
     return 0
 
 

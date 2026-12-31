@@ -25,6 +25,7 @@ See [STATUS.md](STATUS.md) before editing or rendering anything — it tracks wh
 │   ├── settings/               # Setting reference cards
 │   ├── reference-cards/        # Relative symlinks to canonical character and setting cards
 │   └── typography/             # Custom UnsongComic font, lettering brief, and layout pipeline
+├── review/                     # Review tool: page, caption editor and lettering engine (see DESIGN.md)
 ├── chapters/
 │   └── chNNN/                  # Plans, scripts, storyboards, director briefs, clean art, finished pages
 └── scripts/
@@ -32,6 +33,7 @@ See [STATUS.md](STATUS.md) before editing or rendering anything — it tracks wh
     ├── publish_release.py      # Versioned GitHub releases
     ├── build_site.py           # Index site and RSS feeds
     ├── web_reader.py           # Pages for reading the comic in a browser
+    ├── review_server.py        # Runs the review tool on this computer
     └── release_manifest.py     # Reads and writes releases.json
 ```
 
@@ -98,9 +100,46 @@ make publish                                         # upload it and refresh the
 
 `publish-prepare` also saves copies of the book covers for the site in `site/covers/`. The index site lists the current version of everything and has three RSS feeds: `pages.xml`, `chapters.xml` and `books.xml`. It also has a page-by-page web reader, which always shows the latest released pages. Its images are made when the site is deployed, so there is nothing extra to commit. `make site` previews the site in `output/site/`.
 
-Every pull request from a branch in this repository gets a draft of the whole site at `preview/pr-N/`, as it would be if the pull request were merged and released, and a comment and a "Site preview" check that link to it. It shows changed pages next to the ones they replace. Downloads aren't included, because they're only built for a release. Drafts are public, and are removed at the next deployment after the pull request closes.
+Every pull request from a branch in this repository gets a draft of the whole site at `preview/pr-N/`, as it would be if the pull request were merged and released, and a comment and a "Site preview" check that link to it. The comment also links to the review tool, described below. Downloads aren't included, because they're only built for a release. Drafts are public, and are removed at the next deployment after the pull request closes.
 
  To deploy it, set the source to "GitHub Actions" under Settings → Pages (once per repository).
+
+## Reviewing changes
+
+GitHub can't show a comic page next to the one it replaces with room for notes on the picture, so each pull request's preview has a page that can. Follow "Review the changes" in the preview comment. There you can:
+
+- compare each changed page with the old one, side by side or on top of each other
+- draw on a page and comment on what you marked
+- edit the lettering: words, bubbles, tails, rotation and joined balloons
+- approve a page or ask for changes
+
+Your review is saved in your browser as you go, and only there. To hand it in, choose "Share", copy the text and post it as a comment on the pull request. The text is readable on its own, for people and for language models, and ends with the same review as data. The review tool finds the reviews in a pull request's comments, so anyone can open yours on top of the pages. Nothing is ever posted for you.
+
+Lettering edits in a review are only suggestions until someone applies them. `scripts/review_file.py` does that from a posted comment (`python3 scripts/review_file.py --help`). Then `make letter` draws the pages again.
+
+### On your own computer
+
+```bash
+make review                              # uncommitted work, compared with origin/main
+make review BASE=main HEAD=my-branch     # any two branches, tags or commits
+make review PR=24                        # a pull request (needs GitHub's gh program)
+```
+
+Then open the address it prints. "Compare…" switches to other versions without a restart. Like a pull request, this shows what changed since the two split. Add `DIRECT=1` to compare the two exactly as they are.
+
+When you compare uncommitted work, the caption editor can also save to the layout file and draw the finished page again. The page it replaces goes to `chapters/chNNN/archive/`. The editor uses the fonts installed on your computer, so lines are as wide as in the finished page. On GitHub it uses open fonts in place of the commercial ones, unless you give it yours.
+
+This needs `pillow`, `numpy` and `fonttools`, and [Rust](https://rustup.rs/) to compile the caption editor's engine the first time. Without Rust everything else works.
+
+### In another project
+
+The review tool is plain files with no server behind it, so it works on any GitHub Pages site. To use it for your own comic, copy `review/`, `scripts/` and the workflows in `.github/workflows/`, and then:
+
+1. Change the repository and site addresses at the top of `scripts/release_manifest.py`.
+2. Keep pages in `chapters/<chapter>/finished-pages/page-NNN.png`, or change the paths at the top of `scripts/review_data.py`.
+3. Set the source to "GitHub Actions" under Settings → Pages.
+
+Comparing and commenting work with any pictures. The caption editor only works on pages lettered with this project's layout files. `review/DESIGN.md` describes the parts and the data that connects them.
 
 ## Programmatic lettering and checks
 
@@ -119,6 +158,15 @@ make editor
 ```
 
 It saves to the layout file, so run `make letter` afterwards. When you change a line's words, the layout keeps the script's version in `stands_for`, and `letter_page.py` prints a note about it instead of refusing the page. Restart the editor after updating the repository.
+
+To run the tests, which need [uv](https://docs.astral.sh/uv/), Node.js, Rust and Chromium (tests that miss one of these are skipped):
+
+```bash
+make test
+make test TESTS=tests/test_releases.py
+```
+
+Pull requests run them too, and there a skipped test counts as a failure.
 
 To check for absolute paths, broken or absolute symlinks, and director-brief errors:
 
