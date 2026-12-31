@@ -634,12 +634,7 @@
           ],
           "visual_description": "A heavy steel door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard in plain badge-free black uniform, chest up at the right, yawns.",
           "dialogue": [],
-          "captions": [
-            {
-              "text": "An armored car drove up. The entryway opened to accept it. Ana Thurmond slipped in unseen, and something was terribly wrong.",
-              "anchor": "top"
-            }
-          ],
+          "captions": [],
           "sfx": [],
           "source_span": "source/chapters/ch024.txt:L41-L42",
           "critical_info_ids": [
@@ -992,26 +987,7 @@
       "panels": [
         {
           "panel": 1,
-          "shot": "medium close-up",
-          "angle": "eye-level",
-          "transition": "scene-to-scene",
-          "setting_id": "set-046",
-          "setting_time": "May 12, 2017, small hours",
-          "characters": [
-            {
-              "id": "char-017",
-              "outfit": "purple_dress_pearls",
-              "expression": "frustrated",
-              "position": "left"
-            },
-            {
-              "id": "extra-officers",
-              "outfit": "as_card",
-              "expression": "completely_lost",
-              "position": "center"
-            }
-          ],
-          "visual_description": "Single frozen moment in the corridor: four plain badge-free black-uniformed UNSONG officers fan out in four different directions with pistols drawn, completely lost, around frustrated petite adult Malia Ngo standing in the middle.",
+          "visual_description": "Concrete black-site corridor: UNSONG goons rush in around petite adult Malia Ngo and then fan out confusedly in different directions with handguns drawn, peering at empty air, while Malia reaches to grab a guard's holstered pistol.",
           "dialogue": [],
           "captions": [
             {
@@ -1019,39 +995,20 @@
               "anchor": "top"
             }
           ],
-          "sfx": [],
-          "source_span": "source/chapters/ch024.txt:L53",
-          "critical_info_ids": [
-            "info-1603"
-          ]
+          "sfx": []
         },
         {
           "panel": 2,
-          "shot": "medium-wide",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-046",
-          "setting_time": "May 12, 2017, small hours",
-          "characters": [
-            {
-              "id": "char-017",
-              "outfit": "purple_dress_pearls",
-              "expression": "thrown_backward",
-              "position": "center"
-            },
-            {
-              "id": "extra-officers",
-              "outfit": "as_card",
-              "expression": "startled",
-              "position": "sides"
-            }
-          ],
-          "visual_description": "Medium-wide full-body shot in the corridor: petite adult Malia Ngo has snatched a pistol from an officer and fired it with both hands; the recoil throws her backward off her feet into the arms of two startled plain badge-free black-uniformed guards, one low black heel shoe kicked up in the air. High above on the right, the stray bullet shatters a ceiling fluorescent lamp miles off target.",
+          "visual_description": "Dynamic recoil shot down the corridor: Malia Ngo fires the snatched handgun wildly up into the ceiling fluorescent light in a shower of sparks, the unexpected recoil knocking her backward off her feet onto the concrete floor while a startled guard recoils beside her.",
           "dialogue": [],
           "captions": [
             {
+              "text": "Ngo grabbed a gun from one of them, and shot at Ana. She missed by a mile, and the recoil knocked her off her feet.",
+              "anchor": "top"
+            },
+            {
               "text": "No soldier, she.",
-              "anchor": "bottom"
+              "anchor": "bottom-right"
             }
           ],
           "sfx": [
@@ -1059,28 +1016,11 @@
               "text": "BANG!",
               "anchor": "top-right"
             }
-          ],
-          "source_span": "source/chapters/ch024.txt:L53",
-          "critical_info_ids": [
-            "info-1603"
           ]
         },
         {
           "panel": 3,
-          "shot": "medium close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-046",
-          "setting_time": "May 12, 2017, small hours",
-          "characters": [
-            {
-              "id": "extra-officers",
-              "outfit": "as_card",
-              "expression": "squinting",
-              "position": "center"
-            }
-          ],
-          "visual_description": "A guard sits on a stool beside the heavy steel exit door, chest up, squinting hard at empty air, on the alert for invisible people. Right beside his shoulder on the concrete wall sits a prominent red-handled door-release lever.",
+          "visual_description": "At the heavy riveted steel entryway exit door: a single plain black-uniformed UNSONG guard sits alertly on a folding metal chair directly in front of the wall beside the door, blocking the hidden lever behind him while squinting earnestly down the empty corridor for invisible intruders; faint translucent Ana creeps in from the left.",
           "dialogue": [],
           "captions": [
             {
@@ -1088,51 +1028,36 @@
               "anchor": "top"
             }
           ],
-          "sfx": [],
-          "source_span": "source/chapters/ch024.txt:L54",
-          "critical_info_ids": [
-            "info-1603"
-          ]
+          "sfx": []
         },
         {
           "panel": 4,
-          "shot": "close-up",
-          "angle": "eye-level",
-          "transition": "action-to-action",
-          "setting_id": "set-046",
-          "setting_time": "May 12, 2017, small hours",
-          "characters": [
-            {
-              "id": "extra-officers",
-              "outfit": "as_card",
-              "expression": "punched",
-              "position": "center"
-            },
-            {
-              "id": "char-002",
-              "outfit": "theodicy_tshirt_cream_cardigan_backpack",
-              "expression": "fist_and_hand",
-              "position": "left"
-            }
-          ],
-          "visual_description": "The same guard's face is squashed sideways by Ana's faint see-through fist, while Ana's other translucent hand reaches past him and slams down the red-handled door lever on the wall.",
+          "visual_description": "Translucent invisible Ana steps in and punches the guard cleanly in the face, knocking him sideways off his chair and exposing the wall-mounted lever box behind him.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Ana punched him in the face, then hit the lever his presence was lampshading.",
-              "anchor": "top-right"
+              "text": "Ana punched him in the face,",
+              "anchor": "top-left"
             }
           ],
           "sfx": [
             {
               "text": "POW!",
+              "anchor": "top-right"
+            }
+          ]
+        },
+        {
+          "panel": 5,
+          "visual_description": "With the dazed guard slumped on the floor beside his overturned chair, translucent invisible Ana pulls down the newly revealed red-handled wall lever as the heavy steel exit door swings open onto the starry California night.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "then hit the lever his presence was lampshading.",
               "anchor": "top-left"
             }
           ],
-          "source_span": "source/chapters/ch024.txt:L54",
-          "critical_info_ids": [
-            "info-1603"
-          ]
+          "sfx": []
         }
       ]
     },
@@ -1391,12 +1316,7 @@
           ],
           "visual_description": "Extreme close-up of adult ~45-50yo Malia Ngo on the left facing right, expression turning cold and focused, mouth open speaking the Fulminant Name aloud while white light gathers between her raised hands.",
           "dialogue": [],
-          "captions": [
-            {
-              "text": "Just before she got out of range, Ngo went silent, started saying the Fulminant Name again.",
-              "anchor": "top"
-            }
-          ],
+          "captions": [],
           "sfx": [],
           "source_span": "source/chapters/ch024.txt:L63",
           "critical_info_ids": [
@@ -1813,8 +1733,8 @@
           "dialogue": [],
           "captions": [
             {
-              "text": "In front of her, a few towers peeked out of the billowing fog. The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.",
-              "anchor": "top"
+              "text": "The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.",
+              "anchor": "top-left"
             }
           ],
           "sfx": [],

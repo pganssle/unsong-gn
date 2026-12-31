@@ -29,8 +29,8 @@
     {
       "voice": "caption",
       "at": [
-        132,
-        134
+        130,
+        132
       ],
       "from": [
         1,
@@ -48,14 +48,14 @@
         7,
         6
       ],
-      "size": 22,
-      "lead": 27
+      "size": 29,
+      "lead": 34
     },
     {
       "voice": "caption",
       "at": [
-        1465,
-        134
+        1347,
+        132
       ],
       "from": [
         1,
@@ -65,36 +65,45 @@
       "breaks": [
         5
       ],
-      "size": 22,
-      "lead": 27
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        1015,
+        1030,
         1404
       ],
-      "from": [
-        2,
-        "captions",
-        0
+      "size": 30,
+      "lead": 35,
+      "lines": [
+        "We Bay Arians (Ana and I had debated multiple demonyms,",
+        "including Bay Arean and Bay Aryan, before deciding we",
+        "were more heretical than warlike, and definitely not the master",
+        "race)"
       ],
-      "size": 22,
-      "lead": 27,
-      "breaks": [
-        10,
-        11,
-        9,
-        11,
-        10,
-        11,
-        13
-      ]
+      "stands_for": "We Bay Arians (Ana and I had debated multiple demonyms, including Bay Arean and Bay Aryan, before deciding we were more heretical than warlike, and definitely not the master race) tend to think of the Central Valley as a nightmarish stretch of endless farms inhabited by people who, while not exactly dead, could hardly be called living. So far nothing Ana had seen in the two hour taxi ride to Ione had changed her mind."
     },
     {
       "voice": "caption",
       "at": [
-        1175,
+        1010,
+        1934
+      ],
+      "size": 30,
+      "lead": 35,
+      "lines": [
+        "tend to think of the Central Valley as a nightmarish stretch of",
+        "endless farms inhabited by people who, while not exactly dead,",
+        "could hardly be called living. So far nothing Ana had seen in",
+        "the two hour taxi ride to Ione had changed her mind."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1221,
         2204
       ],
       "from": [
@@ -102,8 +111,8 @@
         "captions",
         0
       ],
-      "size": 22,
-      "lead": 27,
+      "size": 31,
+      "lead": 36,
       "breaks": [
         10,
         8,

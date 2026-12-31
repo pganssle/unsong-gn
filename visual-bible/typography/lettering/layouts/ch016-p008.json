@@ -35,61 +35,62 @@
     {
       "voice": "speech",
       "at": [
-        1045,
-        345
+        1145,
+        195
       ],
       "from": [
         1,
         "dialogue",
         0
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 35,
+      "lead": 40,
       "tail": [
-        1200,
-        565
+        1435,
+        365
       ],
-      "bend": 0.12,
+      "bend": 0.1,
       "breaks": [
-        5,
-        3
+        4,
+        4
       ]
     },
     {
       "voice": "caption",
       "at": [
         128,
-        1714
+        1712
       ],
       "from": [
         2,
         "captions",
         0
       ],
-      "size": 24,
-      "lead": 29,
+      "size": 30,
+      "lead": 35,
       "breaks": [
         3,
-        5,
-        4
+        4,
+        3,
+        2
       ]
     },
     {
       "voice": "speech",
       "at": [
-        798,
-        1935
+        800,
+        1930
       ],
       "from": [
         3,
         "dialogue",
         0
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 30,
+      "lead": 35,
       "tail": [
-        815,
-        2170
+        812,
+        2160
       ],
       "bend": -0.08,
       "breaks": [
@@ -100,22 +101,22 @@
     {
       "voice": "caption",
       "at": [
-        1086,
-        1714
+        1084,
+        1712
       ],
       "from": [
         4,
         "captions",
         0
       ],
-      "size": 24,
-      "lead": 29,
+      "size": 30,
+      "lead": 35,
       "breaks": [
-        11,
+        12,
         8,
-        7,
         8,
-        11
+        9,
+        8
       ]
     }
   ]

@@ -49,28 +49,28 @@
         5,
         3
       ],
-      "size": 27,
-      "lead": 32
+      "size": 35,
+      "lead": 45
     },
     {
       "voice": "telepathy",
       "frame": "cream",
       "at": [
         470,
-        1134
+        1164
       ],
       "lines": [
         "Ana? Ana, I can take",
-        "care of myself\u2026maybe\u2026",
+        "care of myself…maybe…",
         "Ana, get out!"
       ],
-      "size": 27,
-      "lead": 32
+      "size": 35,
+      "lead": 43
     },
     {
       "voice": "caption",
       "at": [
-        1068,
+        1066,
         1004
       ],
       "from": [
@@ -78,11 +78,11 @@
         "captions",
         0
       ],
-      "size": 27,
-      "lead": 32,
+      "size": 32,
+      "lead": 37,
       "breaks": [
-        7,
-        5
+        8,
+        4
       ]
     },
     {
@@ -90,18 +90,18 @@
       "thought": true,
       "at": [
         735,
-        2036
+        2042
       ],
       "from": [
         4,
         "dialogue",
         0
       ],
-      "size": 27,
-      "lead": 32,
+      "size": 30,
+      "lead": 35,
       "tail": [
         585,
-        2190
+        2195
       ],
       "breaks": [
         3,

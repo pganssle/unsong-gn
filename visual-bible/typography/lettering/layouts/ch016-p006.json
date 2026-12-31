@@ -29,55 +29,48 @@
     {
       "voice": "caption",
       "at": [
-        132,
-        134
+        64,
+        1182
       ],
-      "from": [
-        1,
-        "captions",
-        0
+      "size": 34,
+      "lines": [
+        "As soon as Ana got inside, she could feel that",
+        "something was immediately wrong. It was heavy",
+        "and oppressive, like a heartbeat slightly out of",
+        "rhythm, but also not like that at all."
       ],
-      "size": 24,
-      "lead": 29,
-      "breaks": [
-        11,
-        10
-      ]
+      "stands_for": "It was heavy and oppressive, like a heartbeat slightly out of rhythm, but also not like that at all. She couldn’t tell if it was auditory, or tactile, or olfactory. It was just this sense like there was a black hole just out of view, sucking in everything good about the universe.",
+      "lead": 35
     },
     {
       "voice": "caption",
       "at": [
-        1040,
-        1188
+        1274,
+        1997
       ],
-      "from": [
-        2,
-        "captions",
-        0
+      "size": 34,
+      "lead": 35,
+      "lines": [
+        "She couldn’t tell if it was auditory, or tactile,",
+        "or olfactory. It was just this sense like there",
+        "was a black hole just out of view, sucking",
+        "in everything good about the universe."
       ],
-      "size": 24,
-      "lead": 29,
-      "breaks": [
-        11,
-        12,
-        11,
-        11,
-        7
-      ]
+      "stands_for": ""
     },
     {
       "voice": "caption",
       "at": [
-        1145,
-        2310
+        1232,
+        2822
       ],
       "from": [
         3,
         "captions",
         0
       ],
-      "size": 24,
-      "lead": 29,
+      "size": 35,
+      "lead": 35,
       "breaks": [
         7,
         5

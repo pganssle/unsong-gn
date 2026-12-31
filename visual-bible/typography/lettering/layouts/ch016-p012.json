@@ -32,20 +32,29 @@
         132,
         134
       ],
-      "from": [
-        1,
-        "captions",
-        0
+      "size": 31,
+      "lines": [
+        "Ana braced herself – it was anybody’s guess",
+        "whether the Director-General could hit from this",
+        "distance."
       ],
-      "size": 26,
-      "lead": 31,
-      "breaks": [
-        7,
-        5,
-        7,
-        7,
-        8
-      ]
+      "stands_for": "Ana braced herself – it was anybody’s guess whether the Director-General could hit from this distance, and though the Name was rarely fatal, it would certainly knock her out long enough to be captured.",
+      "lead": 36
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1193,
+        717
+      ],
+      "size": 31,
+      "lead": 36,
+      "lines": [
+        "The Fulminant Name was rarely fatal, but it",
+        "would certainly knock her out long enough to be",
+        "captured."
+      ],
+      "stands_for": ""
     },
     {
       "voice": "sfx",
@@ -70,8 +79,8 @@
       "voice": "speech",
       "thought": true,
       "at": [
-        1090,
-        1365
+        1024,
+        1415
       ],
       "from": [
         2,
@@ -82,8 +91,8 @@
         3,
         2
       ],
-      "size": 27,
-      "lead": 32,
+      "size": 31,
+      "lead": 36,
       "tail": [
         1380,
         1335

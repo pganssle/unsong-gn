@@ -15,19 +15,13 @@
       109,
       1062,
       1939,
-      2020
+      2000
     ],
     [
-      109,
-      2062,
-      1003,
-      2958
-    ],
-    [
-      1045,
-      2062,
+      105,
+      2030,
       1939,
-      2958
+      2963
     ]
   ],
   "keep_clear": [],
@@ -36,15 +30,15 @@
       "voice": "caption",
       "at": [
         132,
-        1086
+        1084
       ],
       "from": [
         2,
         "captions",
         0
       ],
-      "size": 26,
-      "lead": 31,
+      "size": 31,
+      "lead": 36,
       "breaks": [
         7,
         5
@@ -53,8 +47,8 @@
     {
       "voice": "sfx",
       "at": [
-        595,
-        1300
+        625,
+        1320
       ],
       "from": [
         2,
@@ -64,7 +58,7 @@
       "breaks": [
         1
       ],
-      "size": 56,
+      "size": 58,
       "angle": -13,
       "swell": 0.12,
       "colour": "gold"
@@ -72,40 +66,30 @@
     {
       "voice": "caption",
       "at": [
-        132,
-        2086
+        128,
+        2054
       ],
-      "from": [
-        3,
-        "captions",
-        0
+      "size": 31,
+      "lead": 36,
+      "lines": [
+        "Ana’s one advantage: the Director-General was twenty",
+        "years older and trying to run through scrub in a dress."
       ],
-      "size": 26,
-      "lead": 31,
-      "breaks": [
-        7,
-        8,
-        8
-      ]
+      "stands_for": "Her slight advantage was that the Director-General couldn’t really run through scrub in that dress, and was about twenty years older than she."
     },
     {
       "voice": "caption",
       "at": [
-        1068,
-        2086
+        1223,
+        2054
       ],
-      "from": [
-        4,
-        "captions",
-        0
+      "size": 31,
+      "lead": 36,
+      "lines": [
+        "The Fulminant Name was short-range, and the",
+        "gap widened with every step."
       ],
-      "size": 26,
-      "lead": 31,
-      "breaks": [
-        7,
-        6,
-        7
-      ]
+      "stands_for": "The Fulminant Name was short range, and she was increasing the distance between herself and Ms. Ngo with every step."
     }
   ]
 }

@@ -101,8 +101,6 @@
 
 **Panel 1.** A heavy steel door in the hillside is closing behind an armored car. Ana, a faint outline, left of center, large, turns sideways and slips through the gap with her stomach pulled in. A guard in plain badge-free black uniform, chest up at the right, yawns.
 
-- CAPTION: An armored car drove up. The entryway opened to accept it. Ana Thurmond slipped in unseen, and something was terribly wrong.
-
 **Panel 2.** Inside. Ana, a faint outline, center, chest up, has stopped dead as if she'd walked into a wall, one hand pressed against her ribs. The long concrete corridor behind her bends very slightly out of true, and every shadow in it leans the same way, against the overhead lights and down into the dark.
 
 - CAPTION: It was heavy and oppressive, like a heartbeat slightly out of rhythm, but also not like that at all. She couldn’t tell if it was auditory, or tactile, or olfactory. It was just this sense like there was a black hole just out of view, sucking in everything good about the universe.
@@ -153,25 +151,30 @@
 
 ## Page 9
 
-*Confused goons, bad shooting, and one unlucky guard by the lever.*
+*Confused goons, Malia's wild recoil shot, a vigilant guard hiding the exit lever, Ana punching him off his seat, and pulling the revealed lever to open the night exit.*
 
-**Panel 1.** Single frozen moment in the corridor: four plain badge-free black-uniformed UNSONG officers fan out in four different directions with pistols drawn, completely lost, around frustrated petite adult Malia Ngo standing in the middle.
+**Panel 1.** Concrete black-site corridor: UNSONG goons rush in around petite adult Malia Ngo and then fan out confusedly in different directions with handguns drawn, peering at empty air, while Malia reaches to grab a guard's holstered pistol.
 
 - CAPTION: Several officers – soldiers – let’s stick with goons – congregated around the Director, only to uncongregate and fan out, confused.
 
-**Panel 2.** Medium-wide full-body shot in the corridor: petite adult Malia Ngo has snatched a pistol from an officer and fired it with both hands; the recoil throws her backward off her feet into the arms of two startled plain badge-free black-uniformed guards, one low black heel shoe kicked up in the air. High above on the right, the stray bullet shatters a ceiling fluorescent lamp miles off target.
+**Panel 2.** Dynamic recoil shot down the corridor: Malia Ngo fires the snatched handgun wildly up into the ceiling fluorescent light in a shower of sparks, the unexpected recoil knocking her backward off her feet onto the concrete floor while a startled guard recoils beside her.
 
+- CAPTION: Ngo grabbed a gun from one of them, and shot at Ana. She missed by a mile, and the recoil knocked her off her feet.
 - CAPTION: No soldier, she.
 - SFX: BANG!
 
-**Panel 3.** A guard sits on a stool beside the heavy steel exit door, chest up, squinting hard at empty air, on the alert for invisible people. Right beside his shoulder on the concrete wall sits a prominent red-handled door-release lever.
+**Panel 3.** At the heavy riveted steel entryway exit door: a single plain black-uniformed UNSONG guard sits alertly on a folding metal chair directly in front of the wall beside the door, blocking the hidden lever behind him while squinting earnestly down the empty corridor for invisible intruders; faint translucent Ana creeps in from the left.
 
 - CAPTION: A guard sat by the entryway, clearly doing his best to watch out for invisible people sneaking towards him.
 
-**Panel 4.** The same guard's face is squashed sideways by Ana's faint see-through fist, while Ana's other translucent hand reaches past him and slams down the red-handled door lever on the wall.
+**Panel 4.** Translucent invisible Ana steps in and punches the guard cleanly in the face, knocking him sideways off his chair and exposing the wall-mounted lever box behind him.
 
-- CAPTION: Ana punched him in the face, then hit the lever his presence was lampshading.
+- CAPTION: Ana punched him in the face,
 - SFX: POW!
+
+**Panel 5.** With the dazed guard slumped on the floor beside his overturned chair, translucent invisible Ana pulls down the newly revealed red-handled wall lever as the heavy steel exit door swings open onto the starry California night.
+
+- CAPTION: then hit the lever his presence was lampshading.
 
 ## Page 10
 
@@ -211,8 +214,6 @@
 - CAPTION: Right. She believed that one.
 
 **Panel 4.** Extreme close-up of adult ~45-50yo Malia Ngo on the left facing right, expression turning cold and focused, mouth open speaking the Fulminant Name aloud while white light gathers between her raised hands.
-
-- CAPTION: Just before she got out of range, Ngo went silent, started saying the Fulminant Name again.
 
 ## Page 12
 
@@ -279,7 +280,7 @@
 
 **Panel 2.** Ana, a faint outline, chest up, stops. Far off above the billowing fog, a single gigantic eye at the tip of a pyramid tower has turned and is looking straight at her.
 
-- CAPTION: In front of her, a few towers peeked out of the billowing fog. The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.
+- CAPTION: The eye in the Transamerica Pyramid fixed its gaze on her for an instant, its emotions – if it had them – as inscrutable as ever.
 
 **Panel 3.** Full-bleed mythic closing splash: Ana, solid again, roughly 24% of the panel height, centered in the lower-middle third, seen from behind in three-quarter view with her face turned toward the light, walks away down the middle of the empty upper deck of the San Francisco-Oakland Bay Bridge into a vast wall of glowing golden fog. Her cream cardigan and loose pale blonde hair stream out behind her, and her dark charcoal-gray backpack hangs empty. Overhead the massive steel suspension cables sweep up and vanish into light. Far ahead, the tips of a few San Francisco towers and the Transamerica Pyramid float on the fog like islands. Reserve clean golden sky/fog in the top 16% and clean empty foreground bridge asphalt in the bottom 14% for the final captions. She's small against all of this, she's completely alone, and she isn't afraid.
 
