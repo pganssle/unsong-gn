@@ -224,5 +224,9 @@ their pages and a link to the viewer, then the whole review as JSON in a collaps
 reviews by reading the pull request's comments. GitHub limits a comment to 65,536
 characters, so a long review becomes several comments with the same id.
 
+Exporting doesn't end a review: comments made afterwards join it, and the next export has the same id and
+replaces the earlier one in the viewer. For a new round, "Start new review" appears once every part is
+copied. It empties the review in the browser and gives the next one its own id. The old one can still be restored.
+
 The viewer autosaves to localStorage under `unsong-review:<repository>:<pull number or base..head>`. `base` and
 `head` are the labels here, so that a review of a branch survives a new commit on it.

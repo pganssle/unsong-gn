@@ -502,6 +502,57 @@ def test_copies_for_github_and_as_a_link(context: Any, page: Any) -> None:
     other.locator(".guest-comments").get_by_text("Good, but slow").wait_for()
 
 
+def share(page: Any, text: str) -> None:
+    page.keyboard.press("m")
+    page.keyboard.type(text)
+    page.keyboard.press("Escape")
+    page.keyboard.press("s")
+
+
+def test_starts_a_new_review_after_copying(page: Any) -> None:
+    share(page, "From the first round")
+    start = page.get_by_role("button", name="Start new review")
+    copy = page.get_by_role("button", name="Copy for GitHub")
+    copy.wait_for()
+    sync_api.expect(start).to_be_hidden()
+    copy.click()
+    first = saved(page)
+    start.click()
+    sync_api.expect(page.locator("dialog")).to_have_count(0)
+    sync_api.expect(page.locator(".card")).to_have_count(0)
+
+    page.locator(".toast").get_by_role("button", name="Undo").click()
+    assert page.locator(".card textarea").input_value() == "From the first round"
+    page.keyboard.press("s")
+    copy.click()
+    start.click()
+
+    share(page, "From the second round")
+    copy.click()
+    page.get_by_role("button", name="Copied").wait_for()
+    text = page.evaluate("navigator.clipboard.readText()")
+    assert "From the second round" in text and "From the first round" not in text
+    assert first["id"] not in text
+
+
+def test_long_reviews_need_every_part_copied_first(page: Any) -> None:
+    for _ in range(6):
+        page.keyboard.press("m")
+        page.locator(".card textarea").last.fill("word " * 1_550)
+        page.keyboard.press("Escape")
+    page.keyboard.press("s")
+    parts = page.get_by_role("button", name="Copy part")
+    parts.first.wait_for()
+    start = page.get_by_role("button", name="Start new review")
+    assert parts.count() > 1
+    while parts.count():
+        sync_api.expect(start).to_be_hidden()
+        left = parts.count()
+        parts.first.click()
+        sync_api.expect(parts).to_have_count(left - 1)
+    sync_api.expect(start).to_be_visible()
+
+
 def test_offline_github_is_explained(context: Any, site: str) -> None:
     context.route("https://api.github.com/**", lambda route: route.fulfill(status=403, json={}, headers={"x-ratelimit-reset": "1798761600"}))
     page = context.new_page()
