@@ -58,6 +58,7 @@
 .ed-item:hover { background: var(--ed-raised); }
 .ed-item > span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ed-item[aria-current="true"] { border-color: var(--ed-good); }
+.ed-item[aria-pressed="true"] { border-color: var(--ed-accent); background: var(--ed-raised); }
 .ed-items-list { max-height: 45vh; overflow-y: auto; margin: 0 -8px !important; }
 .ed-badge { width: 18px; height: 18px; flex: none; text-align: center; line-height: 18px; font-size: 12px; color: #fff; background: #b3261e; border-radius: 50%; }
 

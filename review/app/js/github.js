@@ -19,12 +19,12 @@ const MOST_PAGES = 10;
 /** An error with a message for the reader. */
 export class GitHubError extends Error {}
 
-/** @param {string} url @returns {Promise<Response>} */
-async function get(url) {
+/** @param {string} url @param {boolean} [again]  ask GitHub even if there is a recent answer @returns {Promise<Response>} */
+async function get(url, again = false) {
   // The cache is missing in some private windows and on plain http. It works without, too.
   const cache = await globalThis.caches?.open(CACHE).catch(() => null);
   const old = (await cache?.match(url).catch(() => null)) ?? null;
-  if (old && Date.now() - Number(old.headers.get("x-kept")) < FRESH) return old;
+  if (old && !again && Date.now() - Number(old.headers.get("x-kept")) < FRESH) return old;
   /** @type {Record<string, string>} */
   const headers = { Accept: "application/vnd.github+json" };
   const etag = old?.headers.get("etag");
@@ -77,13 +77,13 @@ export function findReviews(comments) {
   ).sort((a, b) => b.date.localeCompare(a.date));
 }
 
-/** The reviews in a pull request's comments, newest first. @param {ReviewData} data @returns {Promise<PostedReview[]>} */
-export async function listReviews(data) {
+/** The reviews in a pull request's comments, newest first. @param {ReviewData} data @param {{again?: boolean}} [options]  again: don't settle for a recent answer @returns {Promise<PostedReview[]>} */
+export async function listReviews(data, { again = false } = {}) {
   if (!data.pull) return [];
   /** @type {GitHubComment[]} */
   const comments = [];
   for (let page = 1; page <= MOST_PAGES; page += 1) {
-    const response = await get(`${API}/repos/${data.repository}/issues/${data.pull.number}/comments?per_page=100&page=${page}`);
+    const response = await get(`${API}/repos/${data.repository}/issues/${data.pull.number}/comments?per_page=100&page=${page}`, again);
     comments.push(...(await response.json()));
     if (!response.headers.get("link")?.includes('rel="next"')) break;
   }

@@ -184,13 +184,18 @@ export function listen(session, canvas, {editWords}) {
       if (many) {
         event.preventDefault();
         element.focus({preventScroll: true});
-        return session.select(session.selected.includes(id) ? session.selected.filter(other => other !== id) : [...session.selected.filter(other => session.entry(other)), id]);
+        return session.toggle(id);
+      }
+      if (session.several) {
+        // Only on release, because the first finger of a pinch may land on an item.
+        begin(event, {move() {}, end(moved) { if (!moved) session.toggle(id); }});
+        return;
       }
       if (!session.selected.includes(id) || session.region) session.select([id]); else session.handle = "body";
       if (!session.readOnly) begin(event, moveItems(event, id)); else event.preventDefault();
       return;
     }
-    const region = target.closest?.("[data-region]")?.getAttribute("data-region");
+    const region = !session.several && target.closest?.("[data-region]")?.getAttribute("data-region");
     if (region && svg.contains(target)) {
       const chosen = /** @type {Region} */ (JSON.parse(region));
       session.selectRegion(chosen);
@@ -224,7 +229,7 @@ export function listen(session, canvas, {editWords}) {
 
   const onRelease = (/** @type {PointerEvent} */ event) => {
     if (gesture && event.pointerId === gesture.id) return finish(true);
-    if (pressed && Math.hypot(event.clientX - pressed[0], event.clientY - pressed[1]) < 4 && (session.selected.length || session.region)) session.select([]);
+    if (pressed && Math.hypot(event.clientX - pressed[0], event.clientY - pressed[1]) < 4 && !session.several && (session.selected.length || session.region)) session.select([]);
     pressed = null;
   };
 

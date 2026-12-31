@@ -297,6 +297,26 @@ def test_joining_and_parting(open_editor: Open) -> None:
     assert editor.page.locator(".ed-items > g").count() == 3
 
 
+def test_joining_by_touch(open_editor: Open, browser: Any) -> None:
+    context = browser.new_context(viewport={"width": 1500, "height": 1300}, has_touch=True)
+    editor = open_editor([SPEECH, OTHER, SOUND], context=context)
+    tap = editor.page.touchscreen.tap
+    tap(*editor.body(0))
+    several = editor.page.get_by_role("button", name="Select several", exact=True)
+    several.tap()
+    assert editor.page.locator("[data-handle]").count() == 0, "handles would cover the other balloon"
+    tap(*editor.on_page((1000, 2800)))
+    tap(*editor.body(1))
+    assert editor.page.locator('.ed-item[aria-pressed="true"]').count() == 2, "a tap next to the balloons keeps the selection"
+    tap(*editor.body(2))
+    assert editor.page.get_by_role("button", name="Join", exact=True).is_disabled()
+    editor.page.locator(".ed-item", has_text="KRAKK").tap()
+    editor.page.get_by_role("button", name="Join", exact=True).tap()
+    assert editor.changes == [{"index": i, "fields": {"join": "join1"}} for i in (0, 1)]
+    assert several.get_attribute("aria-pressed") == "false"
+    context.close()
+
+
 def test_a_balloon_cant_be_joined_to_a_sound(open_editor: Open) -> None:
     editor = open_editor([SPEECH, SOUND])
     editor.keys.press("Control+a")
@@ -751,6 +771,25 @@ def test_edits_show_while_commenting_after_a_reload(viewer: Any) -> None:
     assert not viewer.locator(".edits-note").is_visible()
     viewer.get_by_role("button", name="Comment", exact=True).first.click()
     viewer.get_by_text("Showing your 1 lettering edit").wait_for()
+
+
+def test_undo_and_redo_on_a_phone(viewer: Any) -> None:
+    viewer.set_viewport_size({"width": 390, "height": 844})
+    viewer.reload()
+    viewer.get_by_label("More").click()
+    viewer.locator("#more-menu").get_by_role("button", name="Edit lettering").click()
+    viewer.locator(".ed-item").first.click()
+    viewer.get_by_role("button", name="Duplicate").click()
+    undo, redo = (viewer.locator(".tools").get_by_role("button", name=name, exact=True) for name in ("Undo", "Redo"))
+    items = viewer.locator(".ed-hit")
+    several = items.count()
+    assert "Undo" in undo.inner_text() and not viewer.locator(".tool-group").is_visible()
+    undo.click()
+    assert items.count() < several
+    redo.click()
+    assert items.count() == several
+    viewer.get_by_role("button", name="Done", exact=True).click()
+    assert viewer.locator(".tool-group .button").first.is_visible()
 
 
 def test_edits_from_another_tab_survive_a_comment(viewer: Any) -> None:

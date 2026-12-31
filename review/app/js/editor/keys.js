@@ -18,6 +18,7 @@ export function makeKeys({session, canvas, panel, addCheckpoint, compare}) {
   const escape = () => {
     if (session.cancel()) return true;
     if (session.drawing) { session.draw(null); return true; }
+    if (session.several) { session.selectSeveral(false); return true; }
     if (!chosen()) return false;
     session.select([]);
     return true;
