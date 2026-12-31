@@ -167,9 +167,9 @@ class App {
     this.commentButton = activity("comments", "Comment", false);
     this.editButton = activity("lettering", "Edit lettering", true);
     // Small screens have no room for these at the top, so there the pair in the toolbar shows instead.
-    this.historyButtons = [true, false].map((text) => ({
-      undo: iconButton("undo", "Undo", () => this.undo(), { key: "Ctrl+Z", text }),
-      redo: iconButton("redo", "Redo", () => this.redo(), { key: "Ctrl+Shift+Z", text }),
+    this.historyButtons = [0, 1].map(() => ({
+      undo: iconButton("undo", "Undo", () => this.undo(), { key: "Ctrl+Z", text: true }),
+      redo: iconButton("redo", "Redo", () => this.redo(), { key: "Ctrl+Shift+Z", text: true }),
     }));
     this.listButton = iconButton("pages", "Page list", () => this.toggleDrawer("list"), { key: "P" });
     this.panelButton = iconButton("comments", "Comments", () => this.toggleDrawer("panel"), { key: "\\" });
@@ -204,7 +204,7 @@ class App {
     }));
     this.colourButtons = new Map(COLOURS.map((colour) => [colour, h("button", { type: "button", role: "menuitemradio", class: `swatch ${colour}`, title: colour[0].toUpperCase() + colour.slice(1), "aria-label": colour, onclick: () => (this.markup.setColour(colour), settings.set("colour", colour), document.getElementById("colour-menu")?.hidePopover()) })]));
     this.colourButton = h("button", { type: "button", class: "button button-icon colour-button", popovertarget: "colour-menu", title: "Mark color", "aria-label": "Mark color" }, h("span", { class: "swatch" }));
-    this.tools = h("div", { class: "tools", role: "toolbar", "aria-label": "Marks", "aria-orientation": "vertical" }, h("div", { class: "tool-group" }, ...this.toolButtons.values()), this.colourButton, h("div", { class: "history-small" }, this.historyButtons[1].undo, this.historyButtons[1].redo));
+    this.tools = h("div", { class: "tools", role: "toolbar", "aria-label": "Marks", "aria-orientation": "vertical" }, h("div", { class: "tool-group" }, ...this.toolButtons.values()), this.colourButton, h("div", { class: "history-small" }, this.historyButtons[1].undo, this.historyButtons[1].redo), h("button", { type: "button", class: "button button-main edit-done", onclick: () => this.toggleEditor() }, "Done"));
 
     // The strip above the pages says what is what, and has the controls of the comparing mode.
     this.blend = h("input", { type: "range", min: 0, max: 100, value: 50, "aria-label": "New version opacity", oninput: () => stage.show({ blend: Number(this.blend.value) / 100 }) });
@@ -483,7 +483,10 @@ class App {
       const review = parameters.get("review");
       if (!comment && !review) return;
       const github = await import("./github.js");
-      const found = comment ? await github.readComment(this.data, comment) : (await github.listReviews(this.data)).filter((each) => each.review.id === review);
+      const posted = async (again = false) => (await github.listReviews(this.data, { again })).filter((each) => each.review.id === review);
+      let found = comment ? await github.readComment(this.data, comment) : await posted();
+      // The review may have been posted since the last answer from GitHub.
+      if (!found.length && !comment) found = await posted(true);
       if (!found.length) toast("That review wasn't found in the pull request's comments.");
       for (const each of found) this.addGuest(each, true);
       if (found.length) this.showFirst(found[0].review, index >= 0);
@@ -515,9 +518,10 @@ class App {
     if (this.page) this.editing.showEdits(this.page);
   }
 
-  /** Goes to the first page that a review says something about. @param {Review} review @param {boolean} stay */
+  /** Goes to the first page that a review has a comment on, or else to the first that it says anything about. @param {Review} review @param {boolean} stay */
   showFirst(review, stay) {
-    const where = this.pages.findIndex((page) => review.pages[page.id]);
+    const commented = this.pages.findIndex((page) => review.pages[page.id]?.comments.length);
+    const where = commented >= 0 ? commented : this.pages.findIndex((page) => review.pages[page.id]);
     if (!stay && where >= 0) this.go(where);
     const elsewhere = Object.keys(review.pages).filter((id) => !this.known.has(id)).length;
     if (elsewhere) toast(`That review also covers ${plural(elsewhere, "page")} not in this comparison.`);

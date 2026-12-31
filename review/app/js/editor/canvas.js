@@ -199,7 +199,8 @@ export class Canvas {
 
   showHandles() {
     const {session} = this, {only, region} = session, wanted = new Set();
-    this.current = only && !region && !session.readOnly && !session.drawing ? handlesOf(session, only) : [];
+    // While selecting several, handles would only cover the other items.
+    this.current = only && !region && !session.several && !session.readOnly && !session.drawing ? handlesOf(session, only) : [];
     const box = region && !session.readOnly && session.regionBox(region);
     const shown = box ? boxHandles(box, session.pane.scale).map(handle => ({...handle, title: "Drag to resize", away: undefined})) : this.current;
     for (const handle of shown) {
@@ -227,7 +228,7 @@ export class Canvas {
   /** A button between two joined balloons, to part them. */
   showLinks() {
     const {session} = this, {only} = session;
-    const mates = only && !session.readOnly && !session.draft ? session.joinedWith(only) : [];
+    const mates = only && !session.several && !session.readOnly && !session.draft ? session.joinedWith(only) : [];
     for (const node of [...this.handles.querySelectorAll(".ed-link")]) node.remove();
     for (let i = 1; i < mates.length; i++) {
       const [a, b] = [mates[i - 1], mates[i]].map(id => session.info.get(id));

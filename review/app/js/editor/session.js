@@ -40,6 +40,7 @@ export class Session {
     /** @type {Region | null} */ this.region = null;
     /** @type {Drawing | null} */ this.drawing = null;
     /** The handle that the arrow keys move. */ this.handle = "body";
+    /** Whether a click or tap adds to the selection, as with Shift. Fingers have no Shift. */ this.several = false;
     this.showRegions = false;
     this.snapping = true;
     /** Lines that show what a drag snapped to. @type {readonly import("./snapping.js").Guide[]} */ this.guides = [];
@@ -198,6 +199,16 @@ export class Session {
     this.show(false);
   }
 
+  /** Add an item to the selection, or take it out. @param {string} id */
+  toggle(id) { this.select(this.selected.includes(id) ? this.selected.filter(other => other !== id) : [...this.selected.filter(other => this.entry(other)), id]); }
+
+  /** @param {boolean} on */
+  selectSeveral(on) {
+    this.several = on;
+    if (on) { this.region = null; this.drawing = null; this.pane.suspendPan(false); }
+    this.show(false);
+  }
+
   /** @param {Region | null} region */
   selectRegion(region) {
     this.region = region;
@@ -209,6 +220,7 @@ export class Session {
   /** @param {Drawing | null} drawing */
   draw(drawing) {
     this.drawing = drawing;
+    if (drawing) this.several = false;
     this.pane.suspendPan(Boolean(drawing));
     this.show(false);
   }

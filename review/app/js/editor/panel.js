@@ -90,19 +90,21 @@ export class Panel {
     const {session} = this;
     const regions = button({icon: "regions", text: "Areas", title: "Show panels, keep-clear areas and masks", keys: "R", press: () => { session.showRegions = !session.showRegions; if (!session.showRegions) session.region = null; session.show(false); }});
     const snap = button({text: "Snap", title: "Snap to panels and other items. Hold Ctrl to turn it off while dragging.", press: () => { session.snapping = !session.snapping; settings.set("editor snapping", session.snapping); session.show(false); }});
+    const several = button({text: "Select several", title: "Click or tap items to select more than one, for example to join them", press: () => session.selectSeveral(!session.several)});
     const adding = kinds(session).map(kind => ({kind, node: h("button", {
       type: "button", class: "ed-kind", "data-voice": kind.voice, title: `Add ${kind.label.toLowerCase()}`,
       onclick: () => session.draw(chosen(kind) ? null : {kind}),
     }, h("i", {class: "ed-swatch", "data-voice": kind.voice, "data-frame": kind.fields.frame ?? ""}), h("span", {}, kind.label))}));
     const chosen = (/** @type {import("./session.js").Kind} */ {voice, fields}) => session.drawing?.kind?.voice === voice && same(session.drawing.kind.fields, fields);
     const palette = h("div", {class: "ed-palette"}, h("h2", {id: "ed-add"}, "Add"), h("div", {class: "ed-kinds", role: "group", "aria-labelledby": "ed-add"}, ...adding.map(({node}) => node)));
-    const node = h("div", {class: "ed-bar"}, palette, h("span", {class: "ed-group"}, regions, snap));
+    const node = h("div", {class: "ed-bar"}, palette, h("span", {class: "ed-group"}, several, regions, snap));
     if (session.readOnly) node.hidden = true;
     return {node, refresh() {
+      several.setAttribute("aria-pressed", String(session.several));
       regions.setAttribute("aria-pressed", String(session.showRegions));
       snap.setAttribute("aria-pressed", String(session.snapping));
       // A selected item needs the room for its own controls.
-      palette.hidden = session.selected.length > 0 && !session.drawing;
+      palette.hidden = (session.selected.length > 0 || session.several) && !session.drawing;
       for (const {kind, node} of adding) node.setAttribute("aria-pressed", String(chosen(kind)));
     }};
   }
@@ -151,13 +153,18 @@ export class Panel {
   /** @param {boolean} dragging */
   show(dragging) {
     const {session} = this, {only, region, selected} = session, raw = only && session.raw(only);
-    const key = session.drawing ? `drawing ${session.drawing.field ?? session.drawing.kind?.label}` : region && region.id === null ? "page" : region || only ? `item ${only} ${raw && raw.voice}` : selected.length ? `several ${selected.join()}` : "page";
+    const key = session.drawing ? `drawing ${session.drawing.field ?? session.drawing.kind?.label}` : session.several ? `choosing ${selected.join()}` : region && region.id === null ? "page" : region || only ? `item ${only} ${raw && raw.voice}` : selected.length ? `several ${selected.join()}` : "page";
     if (key !== this.built) {
       this.built = key;
       this.controls = [];
       this.words = null;
-      const scroll = this.element.scrollTop, focus = this.root.contains(document.activeElement);
-      this.body.replaceChildren(...(session.drawing ? this.buildDrawing() : key === "page" ? this.buildPage() : only ? this.buildItem(only) : this.buildSeveral()));
+      const scroll = this.element.scrollTop, listed = this.body.querySelector(".ed-items-list")?.scrollTop ?? 0, focused = document.activeElement?.getAttribute("data-item"), focus = this.root.contains(document.activeElement);
+      this.body.replaceChildren(...(session.drawing ? this.buildDrawing() : key === "page" ? this.buildPage() : only && !session.several ? this.buildItem(only) : this.buildSeveral()));
+      if (session.several) {
+        const list = this.body.querySelector(".ed-items-list");
+        if (list) list.scrollTop = listed;
+        if (focus && focused) /** @type {HTMLElement | null} */ (this.body.querySelector(`[data-item="${CSS.escape(focused)}"]`))?.focus({preventScroll: true});
+      }
       if (focus && !this.root.contains(document.activeElement)) this.body.querySelector("h2")?.focus({preventScroll: true});
       this.element.scrollTop = key.startsWith("item") ? 0 : scroll;
     }
@@ -364,7 +371,7 @@ export class Panel {
   buildSeveral() {
     const {session} = this, count = session.selected.length;
     const why = h("p", {class: "ed-hint"});
-    const joining = button({icon: "join", text: "Join", title: "Merge balloons into one shape", keys: "J", class: "button-main", press: () => join(session)});
+    const joining = button({icon: "join", text: "Join", title: "Merge balloons into one shape", keys: "J", class: "button-main", press: () => { if (join(session)) session.selectSeveral(false); }});
     const parting = button({icon: "unjoin", text: "Unjoin", title: "Separate joined balloons", keys: "U", press: () => unjoin(session)});
     const refresh = () => {
       why.textContent = joinTrouble(session) ?? "";
@@ -374,10 +381,11 @@ export class Panel {
     const row = (/** @type {any[]} */ entries) => h("div", {class: "ed-buttons"}, ...entries.map(([name, title, press]) => button({icon: name, title, press})));
     const spread = row([["spreadAcross", "Distribute horizontally", () => distribute(session, 0)], ["spreadDown", "Distribute vertically", () => distribute(session, 1)]]);
     if (count < 3) for (const node of /** @type {Iterable<any>} */ (spread.children)) { node.disabled = true; node.title += " (needs three or more)"; }
+    if (session.several && count < 2) return [this.heading("Select several"), h("p", {}, "Select items on the page or in this list."), this.notes, this.use(this.items(), null, true)];
     const parts = [
       this.heading(`${count} items`), h("div", {class: "ed-top"}, button({text: "‹ All items", title: "Back to all items", keys: "Esc", press: () => session.select([])}), this.itemActions()), this.use(this.copying()), this.notes,
       h("h3", {}, "Join"), this.use({node: h("div", {class: "ed-buttons"}, joining, parting), refresh}), why,
-      h("h3", {}, "Align"),
+      ...(session.several ? [this.use(this.items(), null, true)] : []), h("h3", {}, "Align"),
       row([["alignLeft", "Align left", () => align(session, "left")], ["alignCentre", "Align center", () => align(session, "centre")], ["alignRight", "Align right", () => align(session, "right")],
         ["alignTop", "Align top", () => align(session, "top")], ["alignMiddle", "Align middle", () => align(session, "middle")], ["alignBottom", "Align bottom", () => align(session, "bottom")]]),
       spread, h("h3", {}, "Type"), ...["size", "lead", "tracking"].flatMap(name => this.sharedNumber(name)),
@@ -401,7 +409,8 @@ export class Panel {
 
   // ---- The page ----
 
-  buildPage() {
+  /** The list of everything on the page. @returns {Control} */
+  items() {
     const {session} = this;
     const items = h("ol", {class: "ed-items-list"});
     let key = "";
@@ -411,10 +420,15 @@ export class Panel {
       const now = JSON.stringify(entries);
       if (now === key) return;
       key = now;
-      items.replaceChildren(...entries.map(({id, voice, frame, words, trouble}) => h("li", {}, h("button", {type: "button", class: "ed-item", "data-item": id, title: `${session.voice(voice)?.label ?? voice}: ${words}`, onclick: () => session.select([id])},
+      items.replaceChildren(...entries.map(({id, voice, frame, words, trouble}) => h("li", {}, h("button", {type: "button", class: "ed-item", "data-item": id, title: `${session.voice(voice)?.label ?? voice}: ${words}`, "aria-pressed": session.several ? String(session.selected.includes(id)) : null, onclick: () => session.several ? session.toggle(id) : session.select([id])},
         h("i", {class: "ed-swatch", "data-voice": voice, "data-frame": frame}), h("span", {}, words || "(no words)"), trouble && h("b", {class: "ed-badge", title: "Has an error"}, "!")))));
     }};
-    const parts = [this.heading("Lettering", ""), this.use(this.copying()), this.notes, this.use(list, null, true)];
+    return list;
+  }
+
+  buildPage() {
+    const {session} = this;
+    const parts = [this.heading("Lettering", ""), this.use(this.copying()), this.notes, this.use(this.items(), null, true)];
 
     const areas = this.section("areas", "Areas and script", session.showRegions);
     for (const field of session.schema.fields.filter(({scope}) => scope === "layout")) areas.append(this.use(makeControl(contextFor(session, field, null)), areas));

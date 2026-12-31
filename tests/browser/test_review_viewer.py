@@ -445,6 +445,29 @@ def test_loads_someones_review_from_a_link(context: Any, site: str, address: str
     assert comment["id"] != "22222222-2222-4222-8222-222222222222"
 
 
+def test_finds_a_review_posted_after_the_last_answer(context: Any, site: str, data: Mapping[str, Any]) -> None:
+    review = make_review(data)
+    first, fourth = data["pages"][0]["id"], data["pages"][3]["id"]
+    entry = review["pages"][first]
+    review["pages"] = {first: entry | {"comments": []}, fourth: entry}
+    posted: list[dict[str, Any]] = []
+    context.route("https://api.github.com/**", lambda route: route.fulfill(json=posted))
+    page = context.new_page()
+    page.goto(site)
+    ready(page)
+    page.get_by_label("Reviews", exact=True).click()
+    page.get_by_text("No reviews posted yet.").wait_for()
+    posted.append({
+        "id": 78, "body": f"```json unsong-review\n{json.dumps(review)}\n```", "created_at": "2026-12-30T10:00:00Z", "updated_at": "2026-12-30T10:00:00Z",
+        "html_url": "https://github.com/", "user": {"login": "reader-two"},
+    })  # fmt: skip
+    other = context.new_page()
+    other.goto(f"{site}#?review={review['id']}")
+    other.locator(".guest-comments").wait_for()
+    # Page 1 only has a verdict, so the link opens the page with the comment.
+    assert "page-004" in other.url
+
+
 def test_lists_reviews_and_reads_pasted_ones(page: Any, data: Mapping[str, Any]) -> None:
     page.get_by_label("Reviews", exact=True).click()
     row = page.locator(".review-row")
