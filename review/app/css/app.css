@@ -252,6 +252,8 @@ progress::-moz-progress-bar { background: var(--good); }
 .dialog-actions, .share-actions, .share-others { display: flex; flex-wrap: wrap; gap: 8px; }
 .dialog-actions { justify-content: flex-end; }
 .share-parts { display: grid; gap: 12px; }
+.share-next { display: grid; gap: 8px; justify-items: start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 6px; }
+.share-next[hidden] { display: none; }
 .share-parts summary { cursor: pointer; color: var(--quiet); }
 .preview { margin-top: 8px; max-height: 40vh; font: 12px/1.45 ui-monospace, monospace; field-sizing: fixed; }
 .review-list { display: grid; }

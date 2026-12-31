@@ -583,7 +583,10 @@ class App {
     this.markup.commitText();
     this.store.save();
     const { openShare } = await import("./share.js");
-    openShare(this.store, this.source);
+    openShare(this.store, this.source, () => {
+      this.store.reset();
+      toast("New review started.", { label: "Undo", action: () => this.store.restore() });
+    });
   }
 
   async reset() {

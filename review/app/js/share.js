@@ -55,8 +55,9 @@ export function downloadReview(store) {
 /**
  * @param {Store} store
  * @param {import("./data.js").Source} source
+ * @param {() => void} startNew puts the review away and starts an empty one
  */
-export async function openShare(store, source) {
+export async function openShare(store, source, startNew) {
   const { data } = source;
   if (isEmpty(store.review)) {
     openDialog("Share review", [h("p", null, "Your review is empty. Comment on a page or approve one first.")]);
@@ -79,6 +80,17 @@ export async function openShare(store, source) {
     const link = address(data);
     parts = format.toMarkdown(signed(store.review), data, { link: link && /^https?:/.test(link) ? link : null, panels });
     const copied = new Set();
+    // Only offered once every part is copied. Until then, part of the review is nowhere but in this browser.
+    const next = h(
+      "div",
+      { class: "share-next", hidden: true },
+      h("p", null, "Once you've posted it, you can start a new review, so that your next export leaves these comments out. To get this one back, choose “Restore discarded review” from the ⋯ menu."),
+      h("button", { type: "button", class: "button", onclick: () => (dialog.close(), startNew()) }, "Start new review"),
+    );
+    const took = (/** @type {number} */ index) => {
+      copied.add(index);
+      next.hidden = copied.size < parts.length;
+    };
     const buttons = parts.map((part, index) => {
       const label = parts.length === 1 ? "Copy for GitHub" : `Copy part ${index + 1} of ${parts.length}`;
       const button = h(
@@ -91,10 +103,12 @@ export async function openShare(store, source) {
             if (!done) {
               toast("Couldn't copy automatically. Copy the text below instead.");
               preview.parentElement?.setAttribute("open", "");
+              preview.value = part;
               preview.select();
+              took(index);
               return;
             }
-            copied.add(index);
+            took(index);
             button.replaceChildren(icon("check"), h("span", null, parts.length === 1 ? "Copied" : `Part ${index + 1} copied`));
             announce("Copied.");
             preview.value = part;
@@ -122,6 +136,7 @@ export async function openShare(store, source) {
         data.pull && h("a", { class: "button", href: `${data.pull.url}#new_comment_field`, target: "_blank", rel: "noopener" }, `Open pull request #${data.pull.number}`),
       ),
       h("details", null, h("summary", null, "Preview"), preview),
+      next,
     );
   };
   try {
@@ -143,7 +158,7 @@ export async function openShare(store, source) {
       announce("Link copied.");
     }
   });
-  openDialog("Share review", [
+  const dialog = openDialog("Share review", [
     h("p", { class: "hint" }, `${describeReview(store.review)}. Not posted yet.`),
     body,
     h("hr"),
