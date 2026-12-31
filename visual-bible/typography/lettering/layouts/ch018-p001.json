@@ -97,15 +97,15 @@
       "voice": "caption",
       "at": [
         42,
-        36
+        34
       ],
       "from": [
         1,
         "captions",
         0
       ],
-      "size": 24,
-      "lead": 30,
+      "size": 29,
+      "lead": 34,
       "breaks": [
         11,
         10
@@ -114,40 +114,42 @@
     {
       "voice": "caption",
       "at": [
-        1090,
-        36
+        1127,
+        34
       ],
       "from": [
         1,
         "captions",
         1
       ],
-      "size": 24,
-      "lead": 30,
+      "size": 29,
+      "lead": 34,
       "breaks": [
-        14,
-        12
+        11,
+        11,
+        4
       ]
     },
     {
       "voice": "caption",
       "at": [
         42,
-        165
+        164
       ],
       "from": [
         1,
         "captions",
         2
       ],
-      "size": 24,
-      "lead": 30,
+      "size": 29,
+      "lead": 34,
       "breaks": [
         14,
         11,
         12,
         10,
-        14
+        13,
+        1
       ]
     },
     {
@@ -223,8 +225,8 @@
     {
       "voice": "caption",
       "at": [
-        1132,
-        2248
+        1119,
+        2246
       ],
       "from": [
         3,
@@ -234,52 +236,43 @@
       "breaks": [
         9
       ],
-      "size": 24,
-      "lead": 30,
-      "bubble": [
-        717,
-        56
-      ]
+      "size": 25,
+      "lead": 29
     },
     {
       "voice": "caption",
       "at": [
-        132,
-        2374
+        124,
+        2372
       ],
       "from": [
         4,
         "captions",
         0
       ],
-      "size": 24,
-      "lead": 30,
+      "size": 29,
+      "lead": 34,
       "breaks": [
-        13,
-        11
+        15,
+        9
       ]
     },
     {
       "voice": "caption",
       "at": [
-        132,
-        2822
+        124,
+        2848
       ],
       "from": [
         4,
         "captions",
         1
       ],
-      "size": 24,
+      "size": 26,
       "lead": 30,
-      "bubble": [
-        1158,
-        126
-      ],
       "breaks": [
-        17,
-        15,
-        16
+        27,
+        21
       ]
     }
   ]
