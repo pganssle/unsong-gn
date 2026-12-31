@@ -183,9 +183,9 @@ Keyboard: the viewer sends key events to the editor first while it is open.
 ## Reviews
 
 `js/format.js` exports `newReview(data)`, `validate(value) -> {review, warnings}` (throws on bad input),
-`toMarkdown(reviews | review, data, {link}) -> string[]` (one string for each comment to post) and
-`fromMarkdown(texts: string[], {onProblem}) -> Review[]`. `link` is the viewer's address, and `details` has the
-details files that are loaded, by page id: with them the text names panels and captions. `fromMarkdown` never
+`toMarkdown(reviews | review, data, {link, panels}) -> string[]` (one string for each comment to post) and
+`fromMarkdown(texts: string[], {onProblem}) -> Review[]`. `link` is the viewer's address, and `panels` has
+what `panelsIn(layout, script)` returns for each version of a page, by page id: with it the text names panels. `fromMarkdown` never
 throws; it leaves out what it can't read and tells `onProblem(message)`. Call it once for each GitHub user's
 comments, because anyone can post a comment with the id of someone else's review.
 

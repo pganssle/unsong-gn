@@ -119,7 +119,7 @@ def test_examples_follow_the_schema(name: str) -> None:
 @pytest.mark.parametrize("name", EXAMPLES)
 def test_examples_are_up_to_date(js: Format, name: str) -> None:
     context = example("page-data")
-    written = js("toMarkdown", example(name), context["data"], {"link": context["link"]})
+    written = js("toMarkdown", example(name), context["data"], {"link": context["link"], "panels": context["panels"]})
     assert written == [(FORMAT / f"examples/{name}.md").read_text(encoding="utf-8")]
 
 
@@ -188,43 +188,63 @@ def test_round_trip(js: Format, given: Mapping[str, object]) -> None:
     assert [c["text"] for p in again["pages"].values() for c in p["comments"]] == clean
 
 
-class Reader(html.parser.HTMLParser):
-    """Collects the words in the lists of a page, and the elements that they are in."""
+class Outline(html.parser.HTMLParser):
+    """The elements of a page, and what is outside its lists."""
 
     def __init__(self, text: str) -> None:
         super().__init__()
-        self.words, self.elements, self.depth = "", set(), 0
+        self.elements: set[str] = set()
+        self.outside, self.depth = "", 0
         self.feed(text)
 
     def handle_starttag(self, tag: str, attrs: object) -> None:
-        self.depth += tag == "li"
-        if self.depth:
-            self.elements.add(tag)
+        self.elements.add(tag)
+        self.depth += tag in ("ul", "ol")
 
     def handle_endtag(self, tag: str) -> None:
-        self.depth -= tag == "li"
+        self.depth -= tag in ("ul", "ol")
 
     def handle_data(self, data: str) -> None:
-        self.words += data if self.depth else ""
+        self.outside += "" if self.depth else data
 
 
-def without_spaces(text: str) -> str:
-    return re.sub(r"[\s\u2060]", "", text)
+def rendered(markdown: str) -> str:
+    markdown_it = pytest.importorskip("markdown_it")
+    return markdown_it.MarkdownIt("commonmark", {"html": True}).enable(("table", "strikethrough")).render(prose(markdown))
+
+
+INLINE: Final = {"h2", "ul", "ol", "li", "p", "br", "a", "em", "strong", "s", "code", "img", "blockquote", "hr", "pre"}
 
 
 @hypothesis.settings(max_examples=300, deadline=None)
-@hypothesis.example("\n===\n---\na | b\n:-:\n1. x\n1) y\n+ z\n    code\n[a]: http://b\n[x](y) ![z](w) *a* __b__ ~~c~~ [^1]\n- [ ] d")
-@hypothesis.example("see http://example.org/a_b_*c*`d`, <http://x.y/> https://example.org/`\n`")
-@hypothesis.given(texts)
-def test_words_look_as_they_were_typed(js: Format, text: str) -> None:
-    markdown_it = pytest.importorskip("markdown_it")
+@hypothesis.example("\n===\n---\na | b\n:-:\n# x\n###### y\n<details>\n[a]: http://b\n```\nopen")
+@hypothesis.example("`\n`<details>`")
+@hypothesis.example("\\<details> \\\\<details> \\`<details>`")
+@hypothesis.example("a\n\n    ```json unsong-review\n~~~")
+@hypothesis.given(st.lists(texts, min_size=1, max_size=3))
+def test_words_stay_in_their_list(js: Format, words: Sequence[str]) -> None:
+    given = review({"ch001/page-001": page(*(comment(text, name=f"c{i}") for i, text in enumerate(words)))})
+    [written] = js("toMarkdown", given, None, {"link": LINK})
+    seen = Outline(rendered(written))
+    assert seen.elements <= INLINE
+    assert " ".join(seen.outside.split()) == "Comic review See these comments in the viewer"
+    assert len(js("fromMarkdown", [written])) == 1
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("**Bold**, _italic_, ~~gone~~ and `<b> #1 @x`", "**Bold**, _italic_, ~~gone~~ and `<b> #1 @x`"),
+        ("See [the card](https://example.org/a_b#12) or https://example.org/#12", "See [the card](https://example.org/a_b#12) or https://example.org/#12"),
+        ("Ask @octocat about #12", "Ask @\u2060octocat about #\u206012"),
+        ("a <b>tag</b>", "a \\<b>tag\\</b>"),
+        ("One:\n- two\n  - three\n\nFour", "One:\n  - two\n    - three\n\n  Four"),
+        ("One\n# Two", "One\n  \\# Two"),
+    ],
+)
+def test_markdown_in_comments(js: Format, text: str, expected: str) -> None:
     [written] = js("toMarkdown", review({"ch001/page-001": page(comment(text))}), None)
-    visible = prose(written)
-    assert not re.search(r"@[A-Za-z0-9]|#[0-9]", re.sub(r"<https?:[^>]*>", "", visible))
-    seen = Reader(markdown_it.MarkdownIt("commonmark", {"html": True}).enable(("table", "strikethrough")).render(visible))
-    assert seen.elements <= {"li", "strong", "p", "br", "a"}
-    typed = without_spaces(review_file.plain_text(text, "", 10**6))
-    assert without_spaces(seen.words) == "ch001/page-001:" + (typed or "(notext)")
+    assert f"\n- Page 1: {expected}\n\n<details>" in written
 
 
 # --- Long reviews ---
@@ -437,34 +457,78 @@ def test_a_link_without_a_review(js: Format) -> None:
 # --- The words ---
 
 
-def test_comments_are_a_list_with_a_link_at_the_end(js: Format) -> None:
-    circle = {"type": "ellipse", "colour": "red", "box": [1, 2, 300, 400]}
-    note = {"type": "text", "colour": "red", "at": [5, 5], "text": "crop here"}
-    given = review({
-        "ch001/page-001": page(comment("Too dark", [circle]), comment("One\n\nTwo", name="c2", side="before"), verdict="changes"),
-        "ch001/page-002": page(comment("", [note]), comment("", [circle], name="c2", resolved=True), verdict="approved"),
-    })  # fmt: skip
-    data = {"pages": [{"id": f"ch001/page-00{i}", "label": f"Issue 1, page {i}", "before": None, "after": None} for i in (1, 2)]}
-    [text] = js("toMarkdown", given, data, {"link": LINK})
-    _, _, body = prose(text).partition("\n\n")
-    assert body == f"""**Approved:** Issue 1, page 2
-
-**Changes requested:** Issue 1, page 1
-
-- **Issue 1, page 1:** Too dark
-- **Issue 1, page 1 (old version):** One
-
-  Two
-- **Issue 1, page 2:** crop here
-- **Issue 1, page 2 (resolved):** (no text)
-
-[See these comments in the viewer]({LINK}#?review={given["id"]})
-
-"""
+def box_mark(*box: int) -> object:
+    return {"type": "box", "colour": "red", "box": list(box)}
 
 
-def test_lettering_edits_are_counted_and_only_the_data_has_them(js: Format) -> None:
+PANELS: Final = [[0, 0, 1000, 1000], [1000, 0, 2000, 1000], [0, 1000, 2000, 3000], [1500, 2500, 1900, 2900]]
+EDIT: Final = {"path": "a/b.json", "base": "c" * 40, "changes": [{"index": 0, "remove": True}]}
+
+
+def body_of(js: Format, pages: Mapping[str, object], known: Mapping[str, int]) -> str:
+    """The part of the text after its title. known: how many pages of each issue are in the comparison."""
+    data = {"pages": [{"id": f"{issue}/page-{n:03}", "label": f"Issue {int(issue[2:])}, page {n}", "before": None, "after": None} for issue, count in known.items() for n in range(1, count + 1)]}
+    panels = {f"{issue}/page-001": {"before": None, "after": PANELS} for issue in known}
+    [text] = js("toMarkdown", review(pages), data, {"link": LINK, "panels": panels})
+    return prose(text).partition("\n\n")[2].rpartition("\n\n[See ")[0]
+
+
+def test_comments_are_grouped_by_issue_and_page(js: Format) -> None:
+    given = {
+        "ch002/page-006": page(comment("Looks weird")),
+        "ch001/page-002": page(comment("Red sweater", [box_mark(1100, 100, 1300, 300)])),
+        "ch001/page-001": page(comment("Build a model"), comment("Other colour", [box_mark(10, 10, 90, 90)], name="c2"), comment("Colder", name="c3", side="before"), verdict="changes"),
+        **{f"ch001/page-{n:03}": page(layout=EDIT, verdict="approved" if n > 4 else None) for n in (4, 5, 6)},
+        **{f"ch001/page-{n:03}": page(verdict="approved") for n in (12, 7, 8, 11)},
+        "ch002/page-001": page(verdict="approved"),
+        "ch002/page-002": page(verdict="changes"),
+    }  # fmt: skip
+    assert body_of(js, given, {"ch001": 12, "ch002": 6}) == """### Issue 1
+
+- Page 1:
+  - Overall: Build a model
+  - Panel 1: Other colour
+  - Overall (old version): Colder
+- Page 2: Red sweater
+
+Lettering changes requested on pages 4–6
+
+Approved: Pages 5–8, 11 and 12
+
+### Issue 2
+
+- Page 2: Changes requested
+- Page 6: Looks weird
+
+Approved: Page 1"""
+
+
+@pytest.mark.parametrize(
+    ("marks", "place"),
+    [
+        pytest.param([box_mark(1100, 100, 1300, 300)], ", Panel 2", id="inside"),
+        pytest.param([box_mark(500, 100, 1500, 300)], ", Panels 1 and 2", id="across two"),
+        pytest.param([box_mark(100, 100, 1900, 2400)], ", Panels 1–3", id="across three"),
+        pytest.param([box_mark(900, 100, 1900, 300)], ", Panel 2", id="mostly in one"),
+        pytest.param([box_mark(1600, 2600, 1700, 2700)], ", Panel 4", id="in an inset"),
+        pytest.param([{"type": "arrow", "colour": "red", "from": [10, 10], "to": [1500, 500]}], ", Panel 2", id="arrow"),
+        pytest.param([{"type": "text", "colour": "red", "at": [10, 10], "text": "x"}, box_mark(1100, 100, 1300, 300)], ", Panel 2", id="words next to a box"),
+        pytest.param([{"type": "pin", "colour": "red", "at": [2040, 10]}], "", id="outside the panels"),
+    ],
+)
+def test_panels_are_named(js: Format, marks: Sequence[object], place: str) -> None:
+    assert body_of(js, {"ch001/page-001": page(comment("Hm", marks))}, {"ch001": 1}) == f"- Page 1{place}: Hm"
+
+
+def test_panels_have_to_agree_with_the_script(js: Format) -> None:
+    layout = json.dumps({"panels": PANELS})
+    assert js("panelsIn", layout, [{}] * 4) == PANELS
+    for text, script in ((layout, [{}] * 3), (layout, None), (None, [{}]), ("{", [{}]), ('{"panels": [[1, 2]]}', [{}])):
+        assert js("panelsIn", text, script) is None
+
+
+def test_lettering_edits_are_mentioned_and_only_the_data_has_them(js: Format) -> None:
     [text] = js("toMarkdown", with_change({"index": 4, "fields": {"angle": 3}}, names={"4": "caption @octocat"}), None)
-    assert "- **ch001/page-001:** 1 lettering edit\n" in prose(text)
+    assert "\nLettering changes requested on page 1\n" in prose(text)
     assert "octocat" not in prose(text)
     assert '{"index":4,"fields":{"angle":3}}' in text

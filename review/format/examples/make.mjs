@@ -4,8 +4,8 @@ import {readFileSync, writeFileSync} from "node:fs";
 import {toMarkdown} from "../../app/js/format.js";
 
 const read = name => JSON.parse(readFileSync(new URL(name, import.meta.url), "utf8"));
-const {data, link} = read("page-data.json");
+const {data, link, panels} = read("page-data.json");
 for (const name of ["comments", "lettering", "approval"]) {
-  const [text] = toMarkdown(read(`${name}.json`), data, {link});
+  const [text] = toMarkdown(read(`${name}.json`), data, {link, panels});
   writeFileSync(new URL(`${name}.md`, import.meta.url), text);
 }

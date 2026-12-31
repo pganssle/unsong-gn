@@ -470,7 +470,7 @@ def test_copies_for_github_and_as_a_link(context: Any, page: Any) -> None:
     page.get_by_role("button", name="Copy for GitHub").click()
     page.get_by_role("button", name="Copied").wait_for()
     text = page.evaluate("navigator.clipboard.readText()")
-    assert ":** Good, but slow" in text and "```json unsong-review" in text
+    assert "- Page 1: Good, but slow" in text and "```json unsong-review" in text
     page.get_by_role("button", name="Copy link").click()
     page.get_by_role("button", name="Link copied").wait_for()
     link = page.evaluate("navigator.clipboard.readText()")

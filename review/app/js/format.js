@@ -419,13 +419,43 @@ function literal(text) {
     .replace(/\$/g, maths ? `${JOINER}$$${JOINER}` : "$$")).join("");
 }
 
+const CODE = /(?<![`\\])(`+)(?!`)(.*?[^`])\1(?!`)/g;
+const LINKS = /(\]\([^()<>\s]*\)|<https?:[^<>\s]*>|https?:\/\/[^\s<>]*)/;
+
+/** Someone's words as lines of Markdown. Their formatting works, but nothing that would break out of the list they are
+ * put in: no HTML, headings, tables or code fences. Names and numbers don't become links to people or issues, which
+ * would notify them. @param {string} text @returns {string[]} */
+function markdownLines(text) {
+  const maths = text.split("$").length > 2;  // GitHub reads $x$ as a formula, and a backslash doesn't stop it
+  const lines = text.trim().replace(/\n{3,}/g, "\n\n").split("\n");
+  // A backtick without a partner could turn what looks like code here into text, and the other way round.
+  const paired = lines.every(line => !line.replace(CODE, "").includes("`"));
+  const safe = (/** @type {string} */ piece) => piece.split(LINKS).map((part, i) => i % 2 ? part : part
+    .replace(/(\\*)([<|])/g, (_, slashes, letter) => `${slashes}${slashes.length % 2 ? "" : "\\"}${letter}`)
+    .replace(/@(?=[\w-])/g, `@${JOINER}`)
+    .replace(/#(?=\d)/g, `#${JOINER}`)
+    .replace(/\b(GH-)(?=\d)/gi, `$1${JOINER}`)
+    .replace(/\$/g, maths ? `${JOINER}$$${JOINER}` : "$$")).join("");
+  return lines.map(line => {
+    const [, space, rest] = /** @type {RegExpExecArray} */ (/^(\s*)(.*)$/s.exec(line));
+    if (!rest) return "";
+    let words = "", place = 0;
+    if (paired) for (const found of rest.matchAll(CODE)) {
+      words += safe(rest.slice(place, found.index)) + found[0];
+      place = found.index + found[0].length;
+    }
+    words += safe(rest.slice(place));
+    const listed = /^([-+*]|\d{1,9}[.)])\s/.test(rest);
+    const start = words
+      .replace(/^(`{3,})(?=[^`]*$)|^(~{3,})/, run => run.replace(/./g, "\\$&"))
+      .replace(/^(?=#{1,6}(\s|$)|=+\s*$|-+\s*$|:?-+:?\s*(\\\||$)|\[[^\]]*\]:)/, "\\");
+    // Four spaces would make a code block, so indentation is kept with spaces that Markdown doesn't count.
+    return (listed ? " " : "\u00a0").repeat(Math.min(space.length, 20)) + start;
+  });
+}
+
 /** @param {string} text @returns {string} */
-const quoted = text => text.trim().replace(/\n{3,}/g, "\n\n").split("\n").map(line => {
-  const [, space, rest] = /** @type {RegExpExecArray} */ (/^(\s*)(.*)$/s.exec(line));
-  // Four spaces would make a code block, so indentation is kept with spaces that Markdown doesn't count.
-  const start = literal(rest).replace(/^[#+=:>-]/, "\\$&").replace(/^(\d+)([.)])/, "$1\\$2");
-  return rest ? `> ${"\u00a0".repeat(Math.min(space.length, 20))}${start}` : ">";
-}).join("\n");
+const quoted = text => markdownLines(text).map(line => line ? `> ${line}` : ">").join("\n");
 
 /** @param {string} text @param {number} longest */
 function shortened(text, longest) {
@@ -439,7 +469,9 @@ const inline = (text, longest = 60) => literal(shortened(text, longest));
 // --- Writing Markdown ---
 
 /** One thing that has to stay together in a part. @typedef {{page: string, comment?: Comment, number?: number, continued?: boolean, change?: Change}} Piece */
-/** @typedef {{review: Review, data: Data | null, link: string | null}} Context */
+/** The outlines of a page's panels in each version, where they are known.
+ * @typedef {{before: readonly Box[] | null, after: readonly Box[] | null}} Panels */
+/** @typedef {{review: Review, data: Data | null, link: string | null, panels: Readonly<Record<string, Panels>>}} Context */
 
 /** @param {string} text  how much of GitHub's limit it takes, if a browser sends each line break as two characters */
 const size = text => text.length + (text.match(/\n/g)?.length ?? 0);
@@ -452,48 +484,149 @@ const json = value => JSON.stringify(value)
 /** @param {Context} context */
 const viewerLink = ({review, link}) => link && `${link}#?review=${review.id}`;
 
-/** @param {Context} context @param {string} page @returns {string} */
-const labelOf = ({data}, page) => inline(data?.pages.find(entry => entry.id === page)?.label ?? page, 100);
+/** The issue of a page and its name there, such as "Issue 2" and "Page 3". @param {Context} context @param {string} id */
+function placeOf({data}, id) {
+  const label = data?.pages.find(entry => entry.id === id)?.label ?? "";
+  const [, issue, page] = /^(.*), (page .*)$/.exec(label) ?? [null, id.split("/")[0], label || id.slice(id.indexOf("/") + 1)];
+  const number = /^page[- ]0*(\d+)$/.exec(page)?.[1];
+  return {issue: inline(issue, 100), page: number ? `Page ${number}` : inline(page[0].toUpperCase() + page.slice(1), 100), number: number ? Number(number) : null};
+}
 
-/** One comment, as an item of the list. The marks are only in the data. @param {Context} context @param {Piece} piece @returns {string} */
-function listItem(context, {page, comment, continued}) {
-  if (!comment || continued) return "";
-  const notes = [comment.side === "before" && "old version", comment.resolved && "resolved"].filter(Boolean).join(", ");
+/** Numbers as people write them: 1–4, 6 and 7. @param {readonly number[]} numbers @returns {string[]} */
+function runs(numbers) {
+  /** @type {number[][]} */ const found = [];
+  for (const n of [...new Set(numbers)].sort((a, b) => a - b)) {
+    const last = found.at(-1);
+    if (last && last[last.length - 1] === n - 1) last.push(n); else found.push([n]);
+  }
+  return found.flatMap(run => run.length > 2 ? [`${run[0]}–${run[run.length - 1]}`] : run.map(String));
+}
+
+/** @param {readonly string[]} parts */
+const listed = parts => parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}` : parts.join("");
+/** @param {string} noun @param {readonly number[]} numbers */
+const counted = (noun, numbers) => numbers.length ? `${noun}${new Set(numbers).size > 1 ? "s" : ""} ${listed(runs(numbers))}` : "";
+
+/** @param {Context} context @param {readonly string[]} ids @param {string} noun  "page" or "Page" */
+function pagesNamed(context, ids, noun) {
+  const places = ids.map(id => placeOf(context, id)), named = places.filter(({number}) => number === null).map(({page}) => page);
+  return listed([counted(noun, places.flatMap(({number}) => number === null ? [] : [number])), ...named].filter(Boolean));
+}
+
+/**
+ * The outlines of the panels, if they are certain. Some layouts only have those that matter for the lettering, so their
+ * numbers only count if there are as many as in the script.
+ * @param {string | null | undefined} layout  the text of the file @param {readonly unknown[] | null | undefined} script @returns {readonly Box[] | null}
+ */
+export function panelsIn(layout, script) {
+  try {
+    const {panels} = JSON.parse(layout ?? "{}");
+    const boxes = Array.isArray(panels) && panels.length > 0 && panels.every(box => Array.isArray(box) && box.length === 4 && box.every(Number.isFinite));
+    return boxes && script?.length === panels.length ? panels : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Points that are spread over what a mark is about. For an arrow that is the place it points at. @param {Mark} mark @returns {readonly (readonly number[])[]} */
+function pointsOf(mark) {
+  const steps = [0.1, 0.3, 0.5, 0.7, 0.9];
+  switch (mark.type) {
+    case "box": case "ellipse": {
+      const [x0, y0, x1, y1] = mark.box;
+      return steps.flatMap(x => steps.map(y => [x0 + x * (x1 - x0), y0 + y * (y1 - y0)]));
+    }
+    case "line": return steps.map(share => [0, 1].map(i => mark.from[i] + share * (mark.to[i] - mark.from[i])));
+    case "pen": return mark.points;
+    case "arrow": return [mark.to];
+    default: return [mark.at];
+  }
+}
+
+/** The numbers of the panels that a comment is about. @param {Context} context @param {string} page @param {Comment} comment @returns {number[]} */
+function panelsOf({panels}, page, {side, marks}) {
+  const boxes = Object.hasOwn(panels, page) ? panels[page][side] : null;
+  if (!boxes) return [];
+  // Words are often written next to what they are about.
+  const drawn = marks.filter(({type}) => type !== "text"), size = (/** @type {Box} */ [x0, y0, x1, y1]) => (x1 - x0) * (y1 - y0);
+  /** @type {Set<number>} */ const found = new Set();
+  for (const mark of drawn.length ? drawn : marks) {
+    const points = pointsOf(mark), counts = boxes.map(() => 0);
+    for (const [x, y] of points) {
+      // A panel can be inside another one.
+      const at = boxes.flatMap((box, i) => box[0] <= x && x <= box[2] && box[1] <= y && y <= box[3] ? [i] : []).sort((a, b) => size(boxes[a]) - size(boxes[b]))[0];
+      if (at !== undefined) counts[at]++;
+    }
+    counts.forEach((count, i) => {
+      // A small panel can be a small part of a large box and still be all inside it.
+      const [x0, y0, x1, y1] = boxes[i], [a, b, c, d] = mark.type === "box" || mark.type === "ellipse" ? mark.box : [0, 0, 0, 0];
+      const covered = Math.max(0, Math.min(x1, c) - Math.max(x0, a)) * Math.max(0, Math.min(y1, d) - Math.max(y0, b));
+      if (count >= points.length / 4 || covered > size(boxes[i]) / 2) found.add(i + 1);
+    });
+  }
+  return [...found];
+}
+
+/** The words of a comment as lines of Markdown. @param {Comment} comment */
+function wordsOf(comment) {
   const written = comment.marks.flatMap(mark => mark.type === "text" ? [mark.text] : []).join("\n");
-  const text = comment.text.trim() ? comment.text : shortened(written, 1000) || "(no text)";
-  // Further lines line up with the first one, so that they belong to the same item.
-  const lines = quoted(text).split("\n").map(line => line.replace(/^> ?/, "")).map((line, i) => i && line ? `  ${line}` : line);
-  return `- **${labelOf(context, page)}${notes ? ` (${notes})` : ""}:** ${lines.join("\n")}`;
+  return markdownLines(comment.text.trim() ? comment.text : shortened(written, 1000) || "(no text)");
+}
+
+/** What was said about a page, as an item of the list. The marks are only in the data. @param {Context} context @param {string} id @param {readonly Piece[]} pieces @returns {string[]} */
+function pageItem(context, id, pieces) {
+  const {page} = placeOf(context, id), said = pieces.flatMap(({comment, continued}) => comment && !continued ? [comment] : []);
+  /** @param {string} indent @param {string} label @param {Comment} comment */
+  const item = (indent, label, comment) => {
+    const notes = [comment.side === "before" && "old version", comment.resolved && "resolved"].filter(Boolean).join(", ");
+    // Further lines line up with the first one, so that they belong to the same item.
+    const words = wordsOf(comment).map((line, i) => i && line ? `${indent}  ${line}` : line).join("\n");
+    const name = `${label}${notes ? `${label ? " " : ""}(${notes})` : ""}`;
+    return `${indent}- ${name ? `${name}: ` : ""}${words}`;
+  };
+  const where = (/** @type {Comment} */ comment) => counted("Panel", panelsOf(context, id, comment));
+  if (said.length === 1) return [item("", [page, where(said[0])].filter(Boolean).join(", "), said[0])];
+  return said.length ? [`- ${page}:`, ...said.map(comment => item("  ", where(comment) || (comment.marks.length ? "" : "Overall"), comment))] : [];
 }
 
 /** @param {Context} context @param {readonly Piece[]} pieces @param {number} number @param {number} of @returns {string} */
 function writePart(context, pieces, number, of) {
-  const {review} = context, link = viewerLink(context);
-  const ids = [...new Set(pieces.map(piece => piece.page))];
-  const having = (/** @type {string} */ verdict) => ids.filter(id => review.pages[id].verdict === verdict).map(id => labelOf(context, id)).join("; ");
-  const approved = having("approved"), wanting = having("changes");
-  const edited = ids.filter(id => pieces.some(piece => piece.page === id && piece.change));
-  const items = ids.flatMap(id => {
-    const {length} = review.pages[id].layout?.changes ?? [];
+  const {review, data: known} = context, link = viewerLink(context);
+  const ids = [...new Set(pieces.map(piece => piece.page))], edited = new Set(pieces.filter(piece => piece.change).map(piece => piece.page));
+  // A review has its pages in the order in which they were read.
+  const order = new Map(known?.pages.map((page, i) => [page.id, i])), last = order.size;
+  const sorted = [...ids].sort((a, b) => (order.get(a) ?? last) - (order.get(b) ?? last) || (a < b ? -1 : 1));
+  /** @type {Map<string, string[]>} */ const issues = new Map();
+  for (const id of sorted) {
+    const {issue} = placeOf(context, id);
+    issues.set(issue, [...issues.get(issue) ?? [], id]);
+  }
+  const several = new Set([...known?.pages.map(({id}) => id) ?? [], ...Object.keys(review.pages)].map(id => placeOf(context, id).issue)).size > 1;
+  const sections = [...issues].flatMap(([issue, pages]) => {
+    const items = pages.flatMap(id => {
+      const here = pieces.filter(piece => piece.page === id), {verdict, comments, layout} = review.pages[id];
+      // Otherwise nothing would say that something is wrong with this page.
+      if (verdict === "changes" && !comments.length && !layout) return [`- ${placeOf(context, id).page}: Changes requested`];
+      return pageItem(context, id, here);
+    });
+    const lettering = pagesNamed(context, pages.filter(id => edited.has(id)), "page"), approved = pagesNamed(context, pages.filter(id => review.pages[id].verdict === "approved"), "Page");
     return [
-      ...pieces.filter(piece => piece.page === id).map(piece => listItem(context, piece)).filter(Boolean),
-      ...(edited.includes(id) ? [`- **${labelOf(context, id)}:** ${length} lettering ${length === 1 ? "edit" : "edits"}`] : []),
+      ...(several ? [`### ${issue}`] : []), ...(items.length ? [items.join("\n")] : []),
+      ...(lettering ? [`Lettering changes requested on ${lettering}`] : []), ...(approved ? [`Approved: ${approved}`] : []),
     ];
   });
+  const commented = pieces.some(({comment}) => comment);
   const blocks = [
     `## Comic review${review.author ? ` by ${inline(review.author, 100)}` : ""}${of > 1 ? `, part ${number} of ${of}` : ""}`,
-    ...(number === 1 && review.summary.trim() ? [quoted(review.summary)] : []),
-    ...(approved ? [`**Approved:** ${approved}`] : []),
-    ...(wanting ? [`**Changes requested:** ${wanting}`] : []),
-    ...(items.length ? [items.join("\n")] : []),
-    ...(link ? [`[See ${items.length ? "these comments" : "this review"} in the viewer](${link})`] : []),
+    ...(number === 1 && review.summary.trim() ? [quoted(review.summary)] : []), ...sections,
+    ...(link ? [`[See ${commented ? "these comments" : "this review"} in the viewer](${link})`] : []),
   ];
   const {pages: _, missing: __, summary, ...head} = review;
   const start = json({...head, summary: number === 1 ? summary : "", ...(of > 1 ? {part: {number, of}} : {})}).slice(0, -1);
   const body = ids.map(id => pageJson(review, id, pieces.filter(piece => piece.page === id))).join(",\n");
   const data = `${start},"pages":{\n${body}\n}}`;
   const fence = "`".repeat(Math.max(3, ...(data.match(/`+/g) ?? []).map(run => run.length + 1)));
-  const about = `Marks are in pixels from the top left corner of a page ${PAGE_WIDTH} px wide.${edited.length ? " To apply the lettering edits, run `python3 scripts/review_file.py apply <URL of this comment>`." : ""}`;
+  const about = `Marks are in pixels from the top left corner of a page ${PAGE_WIDTH} px wide.${edited.size ? " To apply the lettering edits, run `python3 scripts/review_file.py apply <URL of this comment>`." : ""}`;
   blocks.push(`<details>\n<summary>Review data (JSON)</summary>\n\n${about}\n\n${fence}${FENCE_INFO}\n${data}\n${fence}\n\n</details>`);
   return `${blocks.join("\n\n")}\n`;
 }
@@ -544,8 +677,8 @@ function writeReview(context) {
       ...page.comments.flatMap((comment, i) => commentPieces(id, comment, i + 1)),
       ...(page.layout?.changes ?? []).map(change => ({page: id, change})),
     ];
-    const heading = 2 * size(labelOf(context, id)) + size(pageJson(review, id, [])) + (page.layout ? size(json({...page.layout, changes: []})) : 0) + 100;
-    const costs = pieces.map(piece => size(listItem(context, piece)) + size(json(piece.comment ?? piece.change)) + 12);
+    const heading = 3 * size(Object.values(placeOf(context, id)).join()) + size(pageJson(review, id, [])) + (page.layout ? size(json({...page.layout, changes: []})) : 0) + 100;
+    const costs = pieces.map(piece => (piece.comment && !piece.continued ? size(wordsOf(piece.comment).join("\n")) + 4 * wordsOf(piece.comment).length + 80 : 0) + size(json(piece.comment ?? piece.change)) + 12);
     const total = heading + costs.reduce((sum, cost) => sum + cost, 0);
     // A page moves to the next part as a whole if it fits there. Only a page that fits nowhere is divided.
     if (used + total > PART_SIZE && used > frame && (total + frame <= PART_SIZE || used + heading + (costs[0] ?? 0) > PART_SIZE)) next();
@@ -572,12 +705,13 @@ function writeReview(context) {
  * pages without a verdict, comments or edits are left out.
  * @param {Review | readonly Review[]} reviews
  * @param {Data | null} data
- * @param {{link?: string | null}} [options]  link: address of the viewer
+ * @param {{link?: string | null, panels?: Readonly<Record<string, Panels>>}} [options]
+ *   link: address of the viewer. panels: from panelsIn(), by page id.
  * @returns {string[]}
  */
-export function toMarkdown(reviews, data, {link = null} = {}) {
+export function toMarkdown(reviews, data, {link = null, panels = {}} = {}) {
   const viewer = link ? viewerAddress(link) : null;
-  return (Array.isArray(reviews) ? reviews : [reviews]).flatMap(review => writeReview({review: compact(review), data, link: viewer}));
+  return (Array.isArray(reviews) ? reviews : [reviews]).flatMap(review => writeReview({review: compact(review), data, link: viewer, panels}));
 }
 
 /** @param {string} link */

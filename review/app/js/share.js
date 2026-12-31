@@ -54,19 +54,30 @@ export function downloadReview(store) {
 
 /**
  * @param {Store} store
- * @param {ReviewData} data
+ * @param {import("./data.js").Source} source
  */
-export async function openShare(store, data) {
+export async function openShare(store, source) {
+  const { data } = source;
   if (isEmpty(store.review)) {
     openDialog("Share review", [h("p", null, "Your review is empty. Comment on a page or approve one first.")]);
     return;
   }
   const body = h("div", { class: "share-parts" });
+  // Comments name the panels they are about. That is nice to have, but not worth a long wait.
+  /** @type {Record<string, import("./format.js").Panels>} */
+  const panels = {};
+  const loading = data.pages
+    .filter((page) => store.review.pages[page.id]?.comments.some((comment) => comment.marks.length))
+    .map(async (page) => {
+      const details = await source.getDetails(page);
+      if (details) panels[page.id] = { before: format.panelsIn(details.layoutBefore, details.scriptBefore), after: format.panelsIn(details.layoutAfter, details.script) };
+    });
+  await Promise.race([Promise.allSettled(loading), new Promise((resolve) => setTimeout(resolve, 3000))]);
   /** @type {string[]} */
   let parts = [];
   const write = () => {
     const link = address(data);
-    parts = format.toMarkdown(signed(store.review), data, { link: link && /^https?:/.test(link) ? link : null });
+    parts = format.toMarkdown(signed(store.review), data, { link: link && /^https?:/.test(link) ? link : null, panels });
     const copied = new Set();
     const buttons = parts.map((part, index) => {
       const label = parts.length === 1 ? "Copy for GitHub" : `Copy part ${index + 1} of ${parts.length}`;

@@ -65,7 +65,7 @@ points in a pen stroke. Control characters, and characters that reverse the dire
 ## In a pull request comment
 
 The comment starts with a list of the comments and their pages, which is written for reading and never parsed. The
-reviewer's words are escaped so that they look as they were typed. An invisible character (U+2060) splits `@name` and `#12`, so that
+reviewer's words can use Markdown, except for HTML, headings, tables and code fences, which would break the list. An invisible character (U+2060) splits `@name` and `#12`, so that
 nobody is notified. Then comes the data, in a collapsed block:
 
     <details>
