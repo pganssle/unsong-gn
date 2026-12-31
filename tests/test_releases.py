@@ -461,6 +461,12 @@ def base(repo: pathlib.Path, tmp_path: pathlib.Path, prepare: Prepare) -> str:
     assert release is not None
     shutil.copytree(build_site.REPO_ROOT / "scripts", repo / "scripts", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(build_site.ASSETS_DIR, repo / "site/assets")
+    # The real page isn't needed here. Without an engine it also shows that the previews don't depend on one.
+    (repo / "review/app").mkdir(parents=True)
+    (repo / "review/app/index.html").write_text(
+        '<title>{{title}}</title><script src="{{app}}main.js"></script><body data-review="{{data}}">'
+    )
+    (repo / "review/app/main.js").touch()
     commit(repo)
     git(tmp_path, "init", "-q", "--bare", "origin.git")
     git(repo, "tag", release.tag)
@@ -474,27 +480,37 @@ def remove(root: pathlib.Path, chapter: str, page: int) -> None:
 
 
 def test_preview_finds_changed_pages(repo: pathlib.Path, base: str, tmp_path: pathlib.Path) -> None:
-    def changes() -> tuple[str, list[tuple[str, bool]], tuple[str, ...]]:
+    def changes() -> tuple[str, list[tuple[str, str]]]:
         commit(repo)
-        result = build_site.build_preview(web_reader.Preview(7, "<Title>"), base, (), tmp_path / "site", repo)
-        return result.summary, [(change.page.path, bool(change.before)) for change in result.pages], result.removed
+        result = build_site.build_preview(
+            web_reader.Preview(7, "<Title>"), base, (), tmp_path / "site", repo, build_cache=tmp_path / "cache"
+        )
+        return result.summary, [(change.id, change.status.value) for change in result.pages]
 
     # Redraw page 1 of another issue, and insert a page that moves the later ones.
     draw(repo, "ch002", "blue")
     for page, color in ((2, "pink"), (3, "green"), (4, "yellow")):
         draw(repo, "ch001", color, page)
     assert changes() == (
-        "1 page changed, 1 page new", [("read/ch001/2.html", False), ("read/ch002/1.html", True)], ()
+        "1 page changed, 1 page new, 2 pages moved",
+        [
+            ("ch001/page-002", "added"),
+            ("ch001/page-003", "moved"),
+            ("ch001/page-004", "moved"),
+            ("ch002/page-001", "changed"),
+        ],
     )
     # Take out the original page 2 instead.
     draw(repo, "ch002", "red")
     draw(repo, "ch001", "yellow", 2)
     remove(repo, "ch001", 3)
     remove(repo, "ch001", 4)
-    assert changes() == ("1 page removed", [], ("Issue 1, page 2",))
+    assert changes() == (
+        "1 page removed, 1 page moved", [("ch001/page-002", "moved"), ("ch001/page-002-removed", "removed")]
+    )
     # Remove a whole issue.
     remove(repo, "ch002", 1)
-    assert changes()[2] == ("Issue 1, page 2", "ch002, page-001.png")
+    assert changes()[1][-1] == ("ch002/page-001", "removed")
 
 
 def broken_links(site: pathlib.Path, folder: pathlib.Path) -> list[str]:
@@ -523,6 +539,8 @@ def test_deploy_builds_a_preview_of_each_pull_request(
             "title": f"<PR {number}>",
             "headRefOid": head,
             "baseRefOid": git(repo, "rev-parse", target).strip(),
+            "headRefName": f"pr-{number}",
+            "baseRefName": "main" if target == base else target,
             "isCrossRepository": fork,
         }
 
@@ -551,13 +569,24 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     unused.parent.mkdir(parents=True)
     unused.touch()
     (tmp_path / "pulls.json").write_text(json.dumps(pulls))
-    arguments = {"root": repo, "pull-requests": tmp_path / "pulls.json", "output-dir": site, "comments-dir": comments}
+    cache = tmp_path / "cache"
+    (cache / "engine").mkdir(parents=True)
+    old_engine = cache / "engine/0123.wasm"
+    old_engine.touch()
+    os.utime(old_engine, (0, 0))
+    arguments = {
+        "root": repo,
+        "pull-requests": tmp_path / "pulls.json",
+        "output-dir": site,
+        "comments-dir": comments,
+        "build-cache": cache,
+    }
     assert deploy_site.main([f"--{name}={value}" for name, value in arguments.items()]) == 0
     capsys.readouterr()
 
     public = (site / "archive.html").read_text()
     assert "unsong-ch003-v1.epub" in public and "unsong-ch003-v2" not in public and "Preview" not in public
-    assert not unused.exists()
+    assert not unused.exists() and not old_engine.exists()
     assert not (site / "preview/pr-4").exists()
     assert broken_links(site, site) == []
     assert git(repo, "worktree", "list").count("\n") == 1
@@ -572,8 +601,26 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     page = (draft / "read/ch002/1.html").read_text()
     assert 'class="preview"' in page and 'src="../../../../read/images/' in page
     assert not (draft / "read/images").exists()
-    compared = (draft / "changes.html").read_text()
-    assert [compared.count(f"<figcaption class=\"meta\">{name}<") for name in ("Before", "After", "New")] == [1, 1, 1]
+
+    changes = (draft / "changes.html").read_text()
+    apps = list((site / "review-app").iterdir())
+    assert len(apps) == 1, "the previews should share one build of the review tool"
+    assert "<title>Changes in #1 – Unsong</title>" in changes
+    assert f'src="../../review-app/{apps[0].name}/main.js"' in changes
+    review = json.loads((draft / "review.json").read_text())
+    assert [(page["id"], page["status"]) for page in review["pages"]] == [
+        ("ch002/page-001", "changed"), ("ch002/page-002", "added")
+    ]
+    assert "source code is missing" in review["engineError"]
+    assert review["pull"]["title"] == "<PR 1>"
+    # The merged commits only exist during the build, so it names the ones that were pushed.
+    assert review["head"] == {"commit": pulls[0]["headRefOid"], "label": "pr-1"}
+    assert review["base"] == {"commit": base, "label": "main"}
+    for page in review["pages"]:
+        assert (draft / page["reader"]).is_file()
+        for picture in filter(None, (page["before"], page["after"])):
+            assert (draft / review["imageBase"] / picture["image"]).is_file()
+            assert "commit" not in picture
 
     checks = {path.stem: json.loads(path.read_text()) for path in comments.glob("*.json")}
     heads = {str(pull["headRefOid"]): pull["number"] for pull in pulls if not pull["isCrossRepository"]}
@@ -591,7 +638,10 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     assert "&lt;broken&gt; script" in (site / "preview/pr-3/index.html").read_text()
     assert "No finished pages changed" in messages["5"]
     # A stacked pull request shows the pages of the one below it, but lists only its own changes.
-    assert "[1 page changed]" in messages["6"]
+    assert messages["6"].count("changes.html): 1 page changed\n") == 1
+    stacked = json.loads((site / "preview/pr-6/review.json").read_text())
+    assert stacked["base"] == {"commit": pulls[5]["baseRefOid"], "label": "pr-1"}
+    assert [page["id"] for page in stacked["pages"]] == ["ch001/page-001"]
     assert (site / "preview/pr-6/read/ch002/2.html").is_file()
 
 

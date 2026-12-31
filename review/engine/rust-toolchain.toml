@@ -1,0 +1,5 @@
+# rustup reads this file from the folder that cargo runs in, so run cargo from here.
+[toolchain]
+channel = "1.101.0"
+profile = "minimal"
+targets = ["wasm32-unknown-unknown"]

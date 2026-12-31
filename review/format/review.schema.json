@@ -1,0 +1,118 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "urn:unsong-review:1",
+ "title": "A review of comic pages, version 1",
+ "description": "README.md explains the fields. Readers ignore fields that they don't know, so this allows them.",
+ "type": "object",
+ "required": ["format", "id", "created", "updated", "repository", "base", "head", "pages"],
+ "properties": {
+  "format": {"const": "unsong-review/1"},
+  "id": {"type": "string", "pattern": "^[0-9a-fA-F]{8}(-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}$"},
+  "author": {"type": ["string", "null"], "maxLength": 100, "description": "What the reviewer calls themself. Nothing proves it."},
+  "created": {"$ref": "#/$defs/time"},
+  "updated": {"$ref": "#/$defs/time"},
+  "repository": {"type": "string", "pattern": "^(?!\\.+/)[A-Za-z0-9_.-]{1,100}/(?!\\.+$)[A-Za-z0-9_.-]{1,100}$"},
+  "pull": {"type": ["integer", "null"], "minimum": 1, "maximum": 1000000000},
+  "base": {"$ref": "#/$defs/commit"},
+  "head": {"$ref": "#/$defs/commit"},
+  "summary": {"type": ["string", "null"], "maxLength": 8000},
+  "part": {
+   "description": "Only in a review that takes several comments.",
+   "type": "object",
+   "required": ["number", "of"],
+   "properties": {"number": {"type": "integer", "minimum": 1, "maximum": 1000}, "of": {"type": "integer", "minimum": 1, "maximum": 1000}}
+  },
+  "missing": {
+   "description": "The parts that weren't found when this review was put together. Never in a comment.",
+   "type": "array",
+   "items": {"type": "integer", "minimum": 1}
+  },
+  "pages": {
+   "type": "object",
+   "maxProperties": 500,
+   "propertyNames": {"pattern": "^[A-Za-z0-9][A-Za-z0-9_-]*(/[A-Za-z0-9][A-Za-z0-9_-]*)+$", "maxLength": 100},
+   "additionalProperties": {"$ref": "#/$defs/page"}
+  }
+ },
+ "$defs": {
+  "time": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d(:\\d\\d(\\.\\d{1,9})?)?Z$"},
+  "commit": {"description": "Empty for the working tree.", "type": "string", "pattern": "^([0-9a-f]{7,64})?$"},
+  "blob": {"type": ["string", "null"], "pattern": "^[0-9a-f]{7,64}$"},
+  "coordinate": {"type": "number", "minimum": -10000, "maximum": 10000},
+  "point": {"type": "array", "items": {"$ref": "#/$defs/coordinate"}, "minItems": 2, "maxItems": 2},
+  "box": {"description": "Left, top, right, bottom.", "type": "array", "items": {"$ref": "#/$defs/coordinate"}, "minItems": 4, "maxItems": 4},
+  "page": {
+   "type": "object",
+   "properties": {
+    "verdict": {"enum": ["approved", "changes", null]},
+    "blobs": {
+     "description": "The pictures that the reviewer was looking at.",
+     "type": ["object", "null"],
+     "properties": {"before": {"$ref": "#/$defs/blob"}, "after": {"$ref": "#/$defs/blob"}}
+    },
+    "comments": {"type": ["array", "null"], "maxItems": 300, "items": {"$ref": "#/$defs/comment"}},
+    "layout": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/layoutEdit"}]}
+   }
+  },
+  "comment": {
+   "type": "object",
+   "required": ["id", "side", "text", "created", "marks"],
+   "properties": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9_-]{1,64}$"},
+    "side": {"enum": ["before", "after"]},
+    "text": {"type": "string", "maxLength": 8000},
+    "created": {"$ref": "#/$defs/time"},
+    "resolved": {"type": "boolean"},
+    "blob": {"$ref": "#/$defs/blob"},
+    "marks": {"type": "array", "maxItems": 200, "items": {"$ref": "#/$defs/mark"}}
+   }
+  },
+  "mark": {
+   "type": "object",
+   "required": ["type"],
+   "properties": {"colour": {"enum": ["red", "yellow", "green", "blue", "magenta", "white"], "default": "red"}},
+   "oneOf": [
+    {"required": ["at"], "properties": {"type": {"const": "pin"}, "at": {"$ref": "#/$defs/point"}}},
+    {"required": ["box"], "properties": {"type": {"enum": ["box", "ellipse"]}, "box": {"$ref": "#/$defs/box"}}},
+    {"required": ["from", "to"], "properties": {"type": {"enum": ["arrow", "line"]}, "from": {"$ref": "#/$defs/point"}, "to": {"$ref": "#/$defs/point"}}},
+    {"required": ["points"], "properties": {"type": {"const": "pen"}, "points": {"type": "array", "minItems": 1, "maxItems": 5000, "items": {"$ref": "#/$defs/point"}}}},
+    {"required": ["at", "text"], "properties": {"type": {"const": "text"}, "at": {"$ref": "#/$defs/point"}, "text": {"type": "string", "maxLength": 500}}}
+   ]
+  },
+  "fields": {
+   "type": "object",
+   "maxProperties": 60,
+   "propertyNames": {"pattern": "^[A-Za-z][A-Za-z0-9_]{0,39}$"}
+  },
+  "layoutEdit": {
+   "type": "object",
+   "required": ["path", "base", "changes"],
+   "properties": {
+    "path": {"type": "string", "maxLength": 300, "pattern": "\\.json$"},
+    "base": {"description": "The complete git blob hash of the file that the changes are for.", "type": "string", "pattern": "^([0-9a-f]{40}|[0-9a-f]{64})$"},
+    "names": {
+     "description": "What the changed items are, by their index.",
+     "type": "object",
+     "propertyNames": {"pattern": "^[0-9]{1,5}$"},
+     "additionalProperties": {"type": "string", "maxLength": 500}
+    },
+    "changes": {"type": "array", "maxItems": 500, "items": {"$ref": "#/$defs/change"}}
+   }
+  },
+  "index": {"type": "integer", "minimum": 0, "maximum": 10000},
+  "change": {
+   "type": "object",
+   "oneOf": [
+    {"required": ["index", "fields"], "not": {"required": ["remove"]}, "properties": {"index": {"$ref": "#/$defs/index"}, "fields": {"$ref": "#/$defs/fields"}}},
+    {"required": ["index", "remove"], "properties": {"index": {"$ref": "#/$defs/index"}, "remove": {"const": true}}},
+    {"required": ["insert", "at"], "properties": {"insert": {"$ref": "#/$defs/fields"}, "at": {"$ref": "#/$defs/index"}}},
+    {
+     "required": ["layout"],
+     "properties": {
+      "layout": {"type": "object", "properties": {"panels": true, "keep_clear": true, "elsewhere": true}, "additionalProperties": false}
+     }
+    }
+   ]
+  }
+ }
+}

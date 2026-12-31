@@ -1,0 +1,39 @@
+[package]
+name = "unsong-lettering"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Measures, checks and lays out the lettering of the comic, as letter_page.py does"
+publish = false
+
+[lib]
+name = "unsong_lettering"
+# The page loads the cdylib. The tests and the example link to the rlib.
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+rustybuzz = { version = "0.20.1", default-features = false, features = ["std"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+# Most of the size is the shaper's support for scripts that the comic never uses, so that part is built to be small.
+# What runs for every frame of a drag is built to be fast.
+[profile.release.package.rustybuzz]
+opt-level = "z"
+
+[profile.release.package.ttf-parser]
+opt-level = "z"
+
+[profile.release.package.serde_json]
+opt-level = "z"
+
+# The dependencies hardly change, so the example that the tests run is worth building with some speed.
+[profile.dev]
+opt-level = 1
+debug = false
