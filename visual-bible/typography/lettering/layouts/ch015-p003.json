@@ -78,8 +78,8 @@
         7,
         5
       ],
-      "size": 27,
-      "lead": 33
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "speech",
@@ -113,22 +113,19 @@
       "voice": "caption",
       "at": [
         922,
-        136
+        134
       ],
-      "from": [
-        2,
-        "captions",
-        0
-      ],
-      "breaks": [
-        11,
-        14,
-        14,
-        12,
-        11
-      ],
-      "size": 27,
-      "lead": 33
+      "size": 31,
+      "lead": 36,
+      "stands_for": "I winced internally. Kabbalists are notoriously fussy about who knows their true name. When an angel or demon is hidden in some sort of incarnate form, knowing their true name gives you power over them. I don’t think there’s anything like this for humans, but there’s still just something that feels very careless about letting your enemies have such an important word.",
+      "lines": [
+        "Kabbalists are notoriously fussy about who knows their true",
+        "name. When an angel or demon is hidden in some sort of",
+        "incarnate form, knowing their true name gives you power over",
+        "them. I don’t think there’s anything like this for humans, but",
+        "there’s still just something that feels very careless about",
+        "letting your enemies have such an important word."
+      ]
     },
     {
       "voice": "speech",
@@ -174,11 +171,11 @@
       ],
       "breaks": [
         9,
-        6,
-        6
+        8,
+        4
       ],
-      "size": 27,
-      "lead": 33
+      "size": 31,
+      "lead": 36
     }
   ]
 }

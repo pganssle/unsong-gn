@@ -109,33 +109,58 @@
         15,
         18
       ],
-      "size": 25,
-      "lead": 30
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "speech",
       "at": [
-        1024,
-        2155
+        629,
+        2106
       ],
-      "from": [
-        4,
-        "dialogue",
-        0
-      ],
-      "breaks": [
-        9,
-        12,
-        10
-      ],
-      "size": 27,
+      "size": 32,
       "lead": 32,
+      "lines": [
+        "SAURON HAD KNIGHTED HIM ONCE BY SPEAKING",
+        "A SECRET NAME, BUT IT DIDN’T SAVE HIM."
+      ],
+      "stands_for": "SAURON HAD KNIGHTED HIM ONCE BY SPEAKING A SECRET NAME, BUT IT DIDN’T SAVE HIM. IT WAS THE DOG WHO KILLED HIM, BY LANCING HIM THROUGH THE HEART WITH A THUMBTACK.",
+      "bubble": [
+        872,
+        128
+      ],
+      "join": "join1",
       "tail": [
         1024,
         2358
       ],
       "tail_width": 26,
-      "bend": 0
+      "bend": 0.31
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1352,
+        2224
+      ],
+      "size": 32,
+      "lead": 32,
+      "lines": [
+        "IT WAS THE DOG WHO KILLED HIM, BY LANCING",
+        "HIM THROUGH THE HEART WITH A THUMBTACK."
+      ],
+      "stands_for": "",
+      "tail": [
+        758,
+        2110
+      ],
+      "tail_from": [
+        1158,
+        2172
+      ],
+      "tail_width": 49,
+      "bend": 0.28,
+      "join": "join1"
     }
   ]
 }

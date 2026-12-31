@@ -77,13 +77,13 @@
       "breaks": [
         10
       ],
-      "size": 25,
-      "lead": 30
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        1090,
+        1084,
         240
       ],
       "from": [
@@ -94,8 +94,8 @@
       "breaks": [
         11
       ],
-      "size": 25,
-      "lead": 30
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
@@ -109,12 +109,13 @@
         0
       ],
       "breaks": [
-        9,
-        10,
-        9
+        6,
+        8,
+        7,
+        7
       ],
-      "size": 25,
-      "lead": 30
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
@@ -135,8 +136,8 @@
         7,
         8
       ],
-      "size": 25,
-      "lead": 30
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
@@ -153,8 +154,8 @@
         15,
         13
       ],
-      "size": 25,
-      "lead": 30
+      "size": 31,
+      "lead": 36
     }
   ]
 }
