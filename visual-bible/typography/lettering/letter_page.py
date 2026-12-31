@@ -923,6 +923,41 @@ def balloon_outline(item: Item) -> tuple[Point, ...]:
     return tuple(zip(x.tolist(), y.tolist()))
 
 
+def radio_balloon_outline(item: Item) -> tuple[Point, ...]:
+    """A superellipse speech balloon with crisp electric-radio jagged teeth around its rim."""
+    ring = np.array(balloon_outline(item), float)
+    closed = np.vstack([ring, ring[:1]])
+    along = np.concatenate([[0.0], np.cumsum(np.hypot(*np.diff(closed, axis=0).T))])
+    total = float(along[-1])
+    teeth = max(12, round(total / 76.0))
+    if teeth % 2 == 1:
+        teeth += 1
+    cx, cy = item.at
+    spike = RADIO_SPIKE * 0.64  # ~18 px outward reach, safely inside RADIO_SPIKE outer_box margin
+    pts: list[Point] = []
+    for k in range(2 * teeth):
+        dist = (k / (2 * teeth)) * total
+        px = float(np.interp(dist, along, closed[:, 0]))
+        py = float(np.interp(dist, along, closed[:, 1]))
+        # Outward normal from local tangent along the superellipse rim
+        d_prev = (dist - 4.0) % total
+        d_next = (dist + 4.0) % total
+        tx = float(np.interp(d_next, along, closed[:, 0]) - np.interp(d_prev, along, closed[:, 0]))
+        ty = float(np.interp(d_next, along, closed[:, 1]) - np.interp(d_prev, along, closed[:, 1]))
+        nx, ny = ty, -tx
+        norm = math.hypot(nx, ny) or 1.0
+        nx, ny = nx / norm, ny / norm
+        # Ensure normal points outward from balloon centre
+        if nx * (px - cx) + ny * (py - cy) < 0:
+            nx, ny = -nx, -ny
+        if k % 2 == 1:
+            reach = spike * (0.72 + 0.28 * (0.5 + 0.5 * math.sin(k * 2.3)))
+            pts.append((px + nx * reach, py + ny * reach))
+        else:
+            pts.append((px - nx * 2.5, py - ny * 2.5))
+    return tuple(pts)
+
+
 def inside_balloon(point: np.ndarray, centre: np.ndarray, a: float, b: float) -> np.ndarray:
     """Move a point toward the centre until it is well inside the outline, so that no corner shows."""
     offset = point - centre
@@ -1155,6 +1190,8 @@ def draw_item(art: Image.Image, item: Item) -> None:
                         for share, radius in ((0.18, 11), (0.55, 8), (0.90, 5)):
                             (px, py), r = up((tuple(edge_pt + span * share),))[0], radius * SS
                             draw.ellipse((px - r, py - r, px + r, py + r), fill=WHITE, outline=INK, width=round(3.0 * SS))
+        elif item.radio:
+            joined_shape((radio_balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
         else:
             joined_shape((balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
     elif item.voice in BOXES:

@@ -6,7 +6,7 @@ pub const PAGE_WIDTH: f64 = 2048.0;
 /// Whether to follow the shapes that the branch of issues 15 to 18 (PR 18) gives letter_page.py: teeth on radio balloons,
 /// boxes around thoughts that fit the cloud, dots further from it, and one line of a sound effect under another.
 /// Set this to true once that version is the one on main. tests/test_review_engine.py fails until they agree.
-pub const NEWER_SHAPES: bool = false;
+pub const NEWER_SHAPES: bool = true;
 
 pub const INK: &str = "#1e1916";
 pub const WHITE: &str = "#fffdf8";
