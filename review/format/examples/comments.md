@@ -2,15 +2,14 @@
 
 > The new lighthouse is great. Two things to fix on page 2.
 
-**Approved:** Issue 1, page 1
+- Page 2:
+  - Panel 2: Their left hand has six fingers.
+  - Panel 1: Move the gull to here, so that it doesn't touch the lamp:
+    - same size
+    - same direction
+  - Overall (old version): I liked the colder light in the old version.
 
-**Changes requested:** Issue 1, page 2
-
-- **Issue 1, page 2:** Their left hand has six fingers.
-- **Issue 1, page 2:** Move the gull to here, so that it doesn't touch the lamp:
-  \- same size
-  \- same direction
-- **Issue 1, page 2 (old version):** I liked the colder light in the old version.
+Approved: Page 1
 
 [See these comments in the viewer](https://example.github.io/comic/preview/pr-7/changes.html#?review=11c0f1de-5a3b-4c1d-8e2f-000000000001)
 

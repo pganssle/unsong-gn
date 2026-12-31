@@ -579,7 +579,7 @@ class App {
     this.markup.commitText();
     this.store.save();
     const { openShare } = await import("./share.js");
-    openShare(this.store, this.data);
+    openShare(this.store, this.source);
   }
 
   async reset() {

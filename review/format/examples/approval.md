@@ -1,6 +1,6 @@
 ## Comic review by Robin
 
-**Approved:** Issue 1, page 1; Issue 1, page 2
+Approved: Pages 1 and 2
 
 [See this review in the viewer](https://example.github.io/comic/preview/pr-7/changes.html#?review=31c0f1de-5a3b-4c1d-8e2f-000000000003)
 
