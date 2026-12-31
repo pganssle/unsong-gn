@@ -36,7 +36,7 @@
       "voice": "speech",
       "at": [
         1165,
-        245
+        240
       ],
       "from": [
         1,
@@ -46,8 +46,8 @@
       "breaks": [
         3
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 29,
+      "lead": 34,
       "tail": [
         926,
         424
@@ -58,16 +58,16 @@
     {
       "voice": "speech",
       "at": [
-        1375,
-        360
+        1415,
+        378
       ],
       "from": [
         1,
         "dialogue",
         1
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 29,
+      "lead": 34,
       "join": "p11-1",
       "breaks": [
         4,
@@ -87,8 +87,8 @@
         "dialogue",
         0
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 29,
+      "lead": 34,
       "tail": [
         126,
         1275
@@ -100,39 +100,22 @@
       ]
     },
     {
-      "voice": "caption",
+      "voice": "speech",
+      "thought": true,
+      "lines": [
+        "RIGHT. I believe that one."
+      ],
+      "stands_for": "RIGHT. SHE BELIEVED THAT ONE.",
+      "tail": [
+        1415,
+        1412
+      ],
       "at": [
-        1410,
-        1146
+        1325,
+        1225
       ],
-      "from": [
-        3,
-        "captions",
-        0
-      ],
-      "breaks": [
-        5
-      ],
-      "size": 24,
-      "lead": 29
-    },
-    {
-      "voice": "caption",
-      "at": [
-        990,
-        2088
-      ],
-      "from": [
-        4,
-        "captions",
-        0
-      ],
-      "size": 24,
-      "lead": 29,
-      "breaks": [
-        9,
-        7
-      ]
+      "size": 29,
+      "lead": 34
     }
   ]
 }

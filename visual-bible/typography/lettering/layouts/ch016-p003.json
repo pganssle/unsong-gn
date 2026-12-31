@@ -35,7 +35,7 @@
     {
       "voice": "caption",
       "at": [
-        132,
+        130,
         134
       ],
       "from": [
@@ -43,19 +43,19 @@
         "captions",
         0
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 31,
+      "lead": 36,
       "breaks": [
         9,
+        11,
         10,
-        10,
-        9
+        8
       ]
     },
     {
       "voice": "caption",
       "at": [
-        1068,
+        1066,
         134
       ],
       "from": [
@@ -63,20 +63,20 @@
         "captions",
         0
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 31,
+      "lead": 36,
       "breaks": [
-        9,
         11,
-        7,
-        6
+        12,
+        8,
+        2
       ]
     },
     {
       "voice": "caption",
       "at": [
-        132,
-        1142
+        130,
+        1144
       ],
       "from": [
         3,
@@ -86,26 +86,26 @@
       "breaks": [
         8
       ],
-      "size": 25,
-      "lead": 30
+      "size": 32,
+      "lead": 37
     },
     {
       "voice": "caption",
       "at": [
-        1015,
-        2020
+        1025,
+        2024
       ],
       "from": [
         4,
         "captions",
         0
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 32,
+      "lead": 37,
       "breaks": [
-        8,
-        8,
-        10
+        9,
+        10,
+        7
       ]
     }
   ]

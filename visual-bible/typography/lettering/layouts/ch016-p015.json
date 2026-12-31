@@ -29,29 +29,23 @@
     {
       "voice": "caption",
       "at": [
-        1068,
-        134
+        1065,
+        133
       ],
-      "from": [
-        2,
-        "captions",
-        0
-      ],
-      "size": 26,
-      "lead": 32,
-      "breaks": [
-        8,
-        9,
-        6,
-        8,
-        8
+      "size": 31,
+      "lead": 36,
+      "lines": [
+        "The eye in the Transamerica Pyramid",
+        "fixed its gaze on her for an instant, its",
+        "emotions – if it had them – as",
+        "inscrutable as ever."
       ]
     },
     {
       "voice": "caption",
       "at": [
-        723,
-        1020
+        705,
+        1016
       ],
       "from": [
         3,
@@ -61,14 +55,14 @@
       "breaks": [
         8
       ],
-      "size": 31,
+      "size": 33,
       "lead": 39
     },
     {
       "voice": "caption",
       "at": [
-        767,
-        2970
+        753,
+        2962
       ],
       "from": [
         3,
@@ -78,7 +72,7 @@
       "breaks": [
         6
       ],
-      "size": 31,
+      "size": 33,
       "lead": 39
     }
   ]

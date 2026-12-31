@@ -36,19 +36,19 @@
       "voice": "speech",
       "thought": true,
       "at": [
-        1545,
-        310
+        1535,
+        315
       ],
       "from": [
         1,
         "dialogue",
         0
       ],
-      "size": 26,
-      "lead": 31,
+      "size": 30,
+      "lead": 35,
       "tail": [
         1170,
-        350
+        355
       ],
       "breaks": [
         3,
@@ -60,29 +60,40 @@
     {
       "voice": "caption",
       "at": [
-        528,
-        1745
+        128,
+        1012
       ],
-      "from": [
-        2,
-        "captions",
-        0
+      "size": 30,
+      "lead": 35,
+      "lines": [
+        "She walked vaguely",
+        "southward. When she",
+        "felt like it was vaguely",
+        "southward enough,"
       ],
-      "size": 26,
-      "lead": 31,
-      "breaks": [
-        4,
-        6,
-        3,
-        5,
-        5
-      ]
+      "stands_for": "She walked vaguely southward. When she felt like it was vaguely southward enough, she spoke the Ascending Name, then the Spectral Name again."
     },
     {
       "voice": "caption",
       "at": [
-        1068,
-        1008
+        612,
+        1764
+      ],
+      "size": 30,
+      "lead": 35,
+      "lines": [
+        "she spoke the",
+        "Ascending Name, then",
+        "the Spectral Name",
+        "again."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1066,
+        1012
       ],
       "from": [
         3,
@@ -90,38 +101,38 @@
         0
       ],
       "breaks": [
-        8,
-        5,
         10,
-        9
+        8,
+        12,
+        2
       ],
-      "size": 26,
-      "lead": 31
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        132,
-        2028
+        130,
+        2034
       ],
       "from": [
         4,
         "captions",
         0
       ],
-      "size": 26,
-      "lead": 31,
+      "size": 32,
+      "lead": 37,
       "breaks": [
-        9,
-        9,
-        9
+        12,
+        10,
+        5
       ]
     },
     {
       "voice": "speech",
       "thought": true,
       "at": [
-        1710,
+        1705,
         2320
       ],
       "from": [
@@ -132,8 +143,8 @@
       "breaks": [
         1
       ],
-      "size": 26,
-      "lead": 31,
+      "size": 30,
+      "lead": 35,
       "tail": [
         1945,
         2410
