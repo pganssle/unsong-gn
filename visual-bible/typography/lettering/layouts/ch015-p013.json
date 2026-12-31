@@ -56,16 +56,16 @@
       1675
     ],
     [
-      365,
-      2415,
-      825,
-      2910
+      425,
+      2215,
+      725,
+      2530
     ],
     [
-      1245,
-      2450,
-      1740,
-      2915
+      1185,
+      2245,
+      1515,
+      2530
     ]
   ],
   "items": [
@@ -75,42 +75,33 @@
         134,
         134
       ],
-      "from": [
-        1,
-        "captions",
-        0
+      "size": 31,
+      "lines": [
+        "And when the Romans arrested Rabbi Eleazar ben Perata on",
+        "five charges, God helped him craft a plausible alibi for each."
       ],
-      "breaks": [
-        10,
-        11
-      ],
-      "size": 26,
-      "lead": 31
+      "stands_for": "And when the Romans arrested Rabbi Eleazar ben Perata on five charges, God helped him craft a plausible alibi for each;",
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        1145,
+        1053,
         1024
       ],
-      "from": [
-        2,
-        "captions",
-        0
+      "size": 31,
+      "lines": [
+        "When the plausible alibis didn’t work, the prophet Elijah appeared",
+        "at the end of the trial, lifted up the prosecutor, and threw him out",
+        "of the courtroom so hard that he landed five hundred miles away."
       ],
-      "breaks": [
-        10,
-        14,
-        12
-      ],
-      "size": 26,
-      "lead": 31
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
         1455,
-        1895
+        1903
       ],
       "from": [
         2,
@@ -121,33 +112,45 @@
         6,
         5
       ],
-      "size": 26,
-      "lead": 31
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        134,
-        2104
+        132,
+        2098
       ],
-      "from": [
-        3,
-        "captions",
-        0
+      "size": 29,
+      "lead": 33,
+      "stands_for": "So miraculously breaking out of prison is the sort of thing kabbalists are expected to be able to do, and I daydream a lot, and a long time ago I had come up with a fantasy about the sort of thing I would do if I were ever trapped in a prison, and this was by far the stupidest thing I had ever done, but something was terribly wrong and I needed to get out of here.",
+      "lines": [
+        "So miraculously breaking out of prison is the sort of thing kabbalists are expected to be able to do, and I daydream a lot,",
+        "and a long time ago I had come up with a fantasy about the sort of thing I would do if I were ever trapped in a prison,"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1534,
+        2248
       ],
-      "breaks": [
-        17,
-        21,
-        21,
-        18
-      ],
-      "size": 26,
-      "lead": 31
+      "size": 29,
+      "lead": 33,
+      "stands_for": "",
+      "lines": [
+        "and this was by far",
+        "the stupidest thing",
+        "I had ever done, but",
+        "something was terribly",
+        "wrong and I needed",
+        "to get out of here."
+      ]
     },
     {
       "voice": "speech",
       "at": [
-        1005,
+        955,
         2415
       ],
       "from": [
@@ -162,12 +165,12 @@
       "size": 28,
       "lead": 33,
       "tail": [
-        785,
-        2555
+        748,
+        2415
       ],
       "tail_from": [
-        895,
-        2455
+        865,
+        2425
       ],
       "tail_width": 24,
       "bend": -0.14

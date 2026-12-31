@@ -87,13 +87,13 @@
         0
       ],
       "breaks": [
-        14,
-        15,
         13,
-        11
+        15,
+        12,
+        13
       ],
-      "size": 27,
-      "lead": 33
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
@@ -110,8 +110,8 @@
         10,
         7
       ],
-      "size": 27,
-      "lead": 33
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "telepathy",
@@ -157,8 +157,8 @@
         13,
         6
       ],
-      "size": 27,
-      "lead": 33
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
@@ -172,11 +172,11 @@
         0
       ],
       "breaks": [
-        20,
-        17
+        21,
+        16
       ],
-      "size": 27,
-      "lead": 33
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "sfx",

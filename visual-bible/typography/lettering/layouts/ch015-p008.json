@@ -41,8 +41,8 @@
     {
       "voice": "caption",
       "at": [
-        134,
-        128
+        132,
+        132
       ],
       "from": [
         1,
@@ -50,17 +50,18 @@
         0
       ],
       "breaks": [
-        12,
-        12
+        8,
+        9,
+        7
       ],
-      "size": 25,
-      "lead": 30
+      "size": 30,
+      "lead": 35
     },
     {
       "voice": "caption",
       "at": [
         1070,
-        128
+        132
       ],
       "from": [
         2,
@@ -73,8 +74,8 @@
         10,
         10
       ],
-      "size": 25,
-      "lead": 30
+      "size": 30,
+      "lead": 35
     },
     {
       "voice": "speech",
@@ -85,13 +86,22 @@
       ],
       "lines": [
         "MR. SMITH-TELLER.",
-        "I\u2019M SORRY YOU\u2019RE IN THIS SITUATION.",
+        "I’M SORRY YOU’RE IN THIS SITUATION.",
         "I UNDERSTAND YOU ARE ASSOCIATED WITH SEVERAL",
         "UNITARIAN GROUPS WHO HAVE A DIM VIEW OF UNSONG,"
       ],
       "size": 23,
       "lead": 28,
-      "stands_for": "Mr. Smith-Teller. I\u2019m sorry you\u2019re in this situation. I understand you are associated with several Unitarian groups who have a dim view of UNSONG, and you\u2019re probably laboring under the misapprehension that I am here to hurt you. As difficult as this may be to believe, we\u2019re potentially on the same side."
+      "tail_from": [
+        1075,
+        1221
+      ],
+      "tail_width": 38,
+      "tail": [
+        1154,
+        1297
+      ],
+      "stands_for": "Mr. Smith-Teller. I’m sorry you’re in this situation. I understand you are associated with several Unitarian groups who have a dim view of UNSONG, and you’re probably laboring under the misapprehension that I am here to hurt you. As difficult as this may be to believe, we’re potentially on the same side."
     },
     {
       "voice": "speech",
@@ -101,55 +111,70 @@
         1138
       ],
       "lines": [
-        "AND YOU\u2019RE PROBABLY LABORING UNDER",
+        "AND YOU’RE PROBABLY LABORING UNDER",
         "THE MISAPPREHENSION THAT I AM HERE TO HURT YOU.",
         "AS DIFFICULT AS THIS MAY BE TO BELIEVE,",
-        "WE\u2019RE POTENTIALLY ON THE SAME SIDE."
+        "WE’RE POTENTIALLY ON THE SAME SIDE."
       ],
       "size": 23,
       "lead": 28,
-      "stands_for": "",
-      "tail_from": [
-        1255,
-        1195
-      ],
-      "tail": [
-        1195,
-        1282
-      ],
-      "tail_width": 24,
-      "bend": -0.1
+      "stands_for": ""
     },
     {
       "voice": "speech",
       "at": [
-        560,
-        2124
-      ],
-      "from": [
-        4,
-        "dialogue",
-        0
-      ],
-      "breaks": [
-        11,
-        9,
-        9,
-        10,
-        8
+        455,
+        2002
       ],
       "size": 23,
       "lead": 28,
+      "lines": [
+        "I’M GOING TO TAKE YOUR GAG OUT.",
+        "IF YOU START SPEAKING A NAME, I’M AFRAID WE’LL",
+        "HAVE YOU UNCONSCIOUS BEFORE YOU FINISH THE",
+        "SECOND SYLLABLE, AND THE GAG WILL GO BACK IN."
+      ],
+      "stands_for": "I’M GOING TO TAKE YOUR GAG OUT. IF YOU START SPEAKING A NAME, I’M AFRAID WE’LL HAVE YOU UNCONSCIOUS BEFORE YOU FINISH THE SECOND SYLLABLE, AND THE GAG WILL GO BACK IN. I’M SURE YOU CAN IMAGINE THE REASONS WE HAVE THESE PRECAUTIONS. NOD IF YOU UNDERSTAND.",
+      "join": "join1",
       "tail": [
-        718,
-        2295
+        852,
+        2167
       ],
       "tail_from": [
-        685,
-        2205
+        754,
+        2054
       ],
-      "tail_width": 24,
-      "bend": 0.1
+      "tail_width": 31,
+      "bend": -0.12
+    },
+    {
+      "voice": "speech",
+      "at": [
+        396,
+        2110
+      ],
+      "size": 23,
+      "lead": 28,
+      "lines": [
+        "I’M SURE YOU CAN IMAGINE THE",
+        "REASONS WE HAVE THESE PRECAUTIONS."
+      ],
+      "stands_for": "",
+      "join": "join1"
+    },
+    {
+      "voice": "speech",
+      "at": [
+        314,
+        2178
+      ],
+      "size": 23,
+      "lead": 28,
+      "lines": [
+        "NOD IF YOU UNDERSTAND."
+      ],
+      "stands_for": "",
+      "join": "join1"
     }
   ]
 }

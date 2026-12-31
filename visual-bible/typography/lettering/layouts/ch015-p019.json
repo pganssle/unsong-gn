@@ -74,7 +74,7 @@
         3
       ],
       "frame": "blue",
-      "size": 26,
+      "size": 34,
       "lead": 31
     },
     {
@@ -91,8 +91,8 @@
       "breaks": [
         8
       ],
-      "size": 26,
-      "lead": 31
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "telepathy",
@@ -103,12 +103,12 @@
       "lines": [
         "Ana?",
         "Ana, I can take",
-        "care of myself\u2026",
-        "maybe\u2026Ana, get out!"
+        "care of myself…",
+        "maybe…Ana, get out!"
       ],
       "frame": "cream",
-      "size": 26,
-      "lead": 31
+      "size": 28,
+      "lead": 30
     },
     {
       "voice": "caption",
@@ -124,8 +124,8 @@
       "breaks": [
         7
       ],
-      "size": 26,
-      "lead": 31
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "speech",

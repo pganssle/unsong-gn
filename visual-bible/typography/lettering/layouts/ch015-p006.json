@@ -117,32 +117,42 @@
       ],
       "breaks": [
         8,
-        7,
-        9
+        6,
+        5,
+        5
       ],
-      "size": 26,
-      "lead": 31
+      "size": 31,
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
         1070,
-        1972
+        1966
       ],
-      "from": [
-        3,
-        "captions",
-        0
+      "size": 28,
+      "lead": 32,
+      "stands_for": "If she was involved, they thought this was the most important thing happening in the world at this moment. Which of course it was. They knew all about the Vital Name and everything it could do, and they were going straight to the top. Okay. So I was really, really doomed.",
+      "lines": [
+        "If she was involved, they thought this was the most",
+        "important thing happening in the world at this moment.",
+        "Which of course it was. They knew all about the Vital",
+        "Name and everything it could do, and they were going",
+        "straight to the top."
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1320,
+        2852
       ],
-      "breaks": [
-        10,
-        9,
-        11,
-        10,
-        11
-      ],
-      "size": 26,
-      "lead": 31
+      "size": 30,
+      "lead": 35,
+      "stands_for": "",
+      "lines": [
+        "Okay. So I was really, really doomed."
+      ]
     }
   ]
 }
