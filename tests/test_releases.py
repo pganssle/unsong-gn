@@ -529,7 +529,7 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     repo: pathlib.Path, base: str, tmp_path: pathlib.Path, capsys: pytest.CaptureFixture[str]
 ) -> None:
     def pull(
-        number: int, change: Callable[[], object], fork: bool = False, target: str = base
+        number: int, change: Callable[[], object], fork: bool = False, target: str = base, comments: Sequence[object] = ()
     ) -> Mapping[str, object]:
         git(repo, "checkout", "-q", "-b", f"pr-{number}", target)
         change()
@@ -545,6 +545,7 @@ def test_deploy_builds_a_preview_of_each_pull_request(
             "headRefName": f"pr-{number}",
             "baseRefName": "main" if target == base else target,
             "isCrossRepository": fork,
+            "comments": comments,
         }
 
     def new_draft() -> None:
@@ -552,8 +553,22 @@ def test_deploy_builds_a_preview_of_each_pull_request(
         draw(repo, "ch002", "pink", 2)
         (repo / "chapters/ch002/APPROVED").unlink()
 
+    def review_of(head: str, association: str = "OWNER") -> Mapping[str, str]:
+        return {"authorAssociation": association, "body": f'Hm\n```json unsong-review\n{{"head":"{head}"}}\n```'}
+
+    # Versions of #1 that were reviewed before the branch was pushed again without them.
+    reviewed = {}
+    for color in ("purple", "orange"):
+        git(repo, "checkout", "-q", "-b", color, base)
+        draw(repo, "ch002", color)
+        commit(repo)
+        git(repo, "push", "-q", "origin", color)
+        reviewed[color] = git(repo, "rev-parse", "HEAD").strip()
+        git(repo, "checkout", "-q", "main")
+    reviews = [review_of(reviewed["purple"]), review_of("f" * len(base)), review_of(reviewed["orange"], "NONE")]
+
     pulls = [
-        pull(1, new_draft),
+        pull(1, new_draft, comments=reviews),
         pull(2, lambda: (repo / "comic-plan.json").write_text("not the same")),
         pull(3, lambda: (repo / "scripts/build_site.py").write_text("raise SystemExit('<broken> script')")),
         pull(4, lambda: draw(repo, "ch001", "gray"), fork=True),
@@ -619,6 +634,10 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     # The merged commits only exist during the build, so it names the ones that were pushed.
     assert review["head"] == {"commit": pulls[0]["headRefOid"], "label": "pr-1"}
     assert review["base"] == {"commit": base, "label": "main"}
+    # The version that can't be fetched any more and the one from a stranger are left out.
+    purple = git(repo, "rev-parse", f"{reviewed['purple']}:chapters/ch002/finished-pages/page-001.png").strip()
+    assert review["older"] == [web_reader.image_path(purple)]
+    assert (site / review["older"][0]).is_file()
     for page in review["pages"]:
         assert (draft / page["reader"]).is_file()
         for picture in filter(None, (page["before"], page["after"])):

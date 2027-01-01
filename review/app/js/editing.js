@@ -64,6 +64,7 @@ export class Editing {
   whyNot(page) {
     if (this.source.data.engineError) return `The caption editor failed to build: ${this.source.data.engineError}`;
     if (!page.after) return "This page was removed.";
+    if (page.outdated) return "This is an older version. Compare with the latest version to edit its lettering.";
     if (!page.layout?.after || !page.details) return "This page has no layout file, so its lettering can't be edited.";
     return "";
   }

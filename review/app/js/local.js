@@ -2,9 +2,11 @@
 // Chooses what to compare, when the page comes from the server on this computer.
 
 /** @import {Source} from "./data.js" */
+/** @import {Store} from "./store.js" */
 
 import { fetchJson } from "./data.js";
 import { h, openDialog } from "./dom.js";
+import { versionChoices } from "./versions.js";
 
 /** @typedef {{ref: string, label: string, detail?: string, pull?: number}} Option */
 /** @typedef {{current: {base: string, head: string, direct: boolean, pull: number | null}, groups: {label: string, options: Option[]}[]}} Refs */
@@ -17,12 +19,12 @@ function open(query) {
   location.assign(url);
 }
 
-/** @param {Source} source */
-export async function openPicker(source) {
+/** @param {Source} source @param {Store} store */
+export async function openPicker(source, store) {
   const { local } = source.data;
   if (!local) return;
   const body = h("div", null, h("p", { class: "hint" }, "Loading branches…"));
-  openDialog("Compare versions", [body]);
+  openDialog("Compare versions", [source.data.pull && versionChoices(source, store), source.data.pull && h("hr"), body]);
   /** @type {Refs} */
   let refs;
   try {
@@ -49,23 +51,24 @@ export async function openPicker(source) {
   const head = field("After", current.head);
   const direct = h("input", { type: "checkbox" });
   direct.checked = current.direct;
+  const form = h(
+    "form",
+    {
+      class: "picker",
+      onsubmit: (/** @type {Event} */ event) => {
+        event.preventDefault();
+        open({ base: base.input.value.trim(), head: head.input.value.trim(), ...(direct.checked ? { direct: "1" } : {}) });
+      },
+    },
+    base.element,
+    head.element,
+    h("p", { class: "hint" }, "Branch, tag or commit. WORKTREE means your uncommitted files."),
+    h("label", { class: "check" }, direct, h("span", null, "Compare directly instead of from the merge base")),
+    h("button", { type: "submit", class: "button button-main" }, "Compare"),
+  );
   body.replaceChildren(
     choices,
-    h(
-      "form",
-      {
-        class: "picker",
-        onsubmit: (/** @type {Event} */ event) => {
-          event.preventDefault();
-          open({ base: base.input.value.trim(), head: head.input.value.trim(), ...(direct.checked ? { direct: "1" } : {}) });
-        },
-      },
-      base.element,
-      head.element,
-      h("p", { class: "hint" }, "Branch, tag or commit. WORKTREE means your uncommitted files."),
-      h("label", { class: "check" }, direct, h("span", null, "Compare directly instead of from the merge base")),
-      h("button", { type: "submit", class: "button button-main" }, "Compare"),
-    ),
+    source.data.pull ? h("details", null, h("summary", null, "Compare other branches or files on this computer"), form) : form,
     ...(pulls.length
       ? [
           h("h3", null, "Open pull requests"),

@@ -277,7 +277,11 @@ progress::-moz-progress-bar { background: var(--good); }
 .review-row label > span:last-child { display: grid; }
 .picker { display: grid; gap: 10px; }
 .picker .button-main { justify-self: start; }
-.picker + h3 { margin-top: 16px; }
+.picker + h3, .versions h3 { margin-top: 16px; }
+.versions .picker, .versions .hint, details > .picker { margin-top: 8px; }
+.versions .picker { grid-template-columns: minmax(0, 1fr); }
+.versions select { width: 100%; }
+details + h3 { margin-top: 16px; }
 .pull-list { display: grid; gap: 8px; margin-top: 8px; }
 .pull-list small { display: block; }
 .shortcuts { columns: 3 230px; column-gap: 28px; }

@@ -13,6 +13,8 @@ export class Source {
   constructor(data, url) {
     this.data = data;
     this.url = url;
+    /** The pull request as a whole, if this only compares some versions of it. @type {Source} */
+    this.whole = this;
     this.images = new URL(data.imageBase, url).href;
     /** @type {Map<string, Promise<Details>>} */
     this.details = new Map();
@@ -37,11 +39,15 @@ export class Source {
   /** The PNG as it is in the repository. @param {Picture} picture @param {Side} side */
   full(picture, side) {
     // Previews are only made smaller, never larger. So a narrow one has all the pixels there are.
-    if (picture.width < PREVIEW_WIDTH) return this.preview(picture);
+    if (picture.width < PREVIEW_WIDTH || picture.remote) return this.preview(picture);
     if (this.data.local) return new URL(`full/${picture.blob}.png`, this.images).href;
     const commit = picture.commit ?? (side === "before" ? this.data.base.commit : this.data.head.commit);
-    const path = picture.path.split("/").map(encodeURIComponent).join("/");
-    return `https://raw.githubusercontent.com/${this.data.repository}/${commit}/${path}`;
+    return this.raw(commit, picture.path);
+  }
+
+  /** A file on GitHub. @param {string} commit @param {string} path */
+  raw(commit, path) {
+    return `https://raw.githubusercontent.com/${this.data.repository}/${commit}/${path.split("/").map(encodeURIComponent).join("/")}`;
   }
 
   /** The layouts, script and clean art of a page. @param {Page} page @returns {Promise<Details | null>} */
@@ -74,7 +80,7 @@ export async function loadSource(url) {
 }
 
 /** The status in words. @type {Record<Page["status"], string>} */
-export const STATUS = { changed: "Changed", added: "New", removed: "Removed", moved: "Moved", lettering: "Files only" };
+export const STATUS = { changed: "Changed", added: "New", removed: "Removed", moved: "Moved", lettering: "Files only", same: "Unchanged" };
 
 /** What a status means, for tooltips. @param {Page} page */
 export function describeStatus(page) {
@@ -87,6 +93,8 @@ export function describeStatus(page) {
       return `Moved from ${page.movedFrom ?? "another page"}, not changed`;
     case "lettering":
       return "Layout or clean art changed, finished page did not";
+    case "same":
+      return "Not changed since that version";
     default:
       return "Changed page";
   }

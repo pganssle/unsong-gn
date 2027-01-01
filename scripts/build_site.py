@@ -259,6 +259,8 @@ class Draft:
     main: str = ""
     head_label: str = ""
     base_label: str = ""
+    reviewed: tuple[str, ...] = ()
+    """Earlier commits of the pull request that the review tool can compare with."""
 
 
 def write_review(
@@ -296,6 +298,7 @@ def write_review(
         review_data.issue_titles(repository, head),
         output_dir,
         (public(draft.target, draft.main), public(draft.head, draft.target, draft.main)),
+        public(*draft.reviewed),
     )
     page = review_app.render_page(
         sources,
@@ -380,6 +383,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     draft.add_argument("--head-label", default="", help="the pull request's branch")
     draft.add_argument("--base-label", default="", help="the branch it targets")
     draft.add_argument("--build-cache", type=pathlib.Path, default=BUILD_CACHE, help="where to keep the compiled review tool")
+    draft.add_argument("--reviewed", action="append", default=[], help="an earlier commit that was reviewed (repeatable)")
     args = parser.parse_args(argv)
     manifest = release_manifest.load(args.manifest)
     if args.preview is None:
@@ -388,7 +392,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     else:
         preview = web_reader.Preview(args.preview, args.title, args.image_base)
         published = {release.tag for release in manifest.releases}
-        details = Draft(args.pull_head, args.pull_base, args.main, args.head_label, args.base_label)
+        details = Draft(args.pull_head, args.pull_base, args.main, args.head_label, args.base_label, tuple(args.reviewed))
         changes = build_preview(
             preview, args.base, published, args.output_dir, args.repository, details, args.build_cache
         )

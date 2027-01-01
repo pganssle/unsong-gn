@@ -46,9 +46,10 @@ function judged(entry, page, verdict) {
   return { ...entry, verdict, blobs, comments };
 }
 
-/** Whether the verdict was about other pictures than the ones here now. @param {PageReview | undefined} entry @param {Page} page */
+/** Whether the verdict was about another picture than the one here now. What that is compared with doesn't matter. @param {PageReview | undefined} entry @param {Page} page */
 export function verdictIsStale(entry, page) {
-  return Boolean(entry?.verdict) && (entry?.blobs.before !== blobsOf(page).before || entry?.blobs.after !== blobsOf(page).after);
+  const now = blobsOf(page);
+  return Boolean(entry?.verdict) && (entry?.blobs.after ?? entry?.blobs.before) !== (now.after ?? now.before);
 }
 
 /** The picture that a comment is about. @param {PageReview} entry @param {Comment} comment */
@@ -58,7 +59,24 @@ export function blobOf(entry, comment) {
 
 /** @param {PageReview} entry @param {Comment} comment @param {Page} page */
 export function commentIsStale(entry, comment, page) {
-  return blobOf(entry, comment) !== blobsOf(page)[comment.side];
+  return blobOf(entry, comment) !== blobsOf(page)[sideOf(entry, comment, page)];
+}
+
+/** The side that has the picture a comment is about. Next to a newer version, the one that was new then is the old one.
+ * @param {PageReview} entry @param {Comment} comment @param {Page} page @returns {Side} */
+export function sideOf(entry, comment, page) {
+  const now = blobsOf(page);
+  const blob = blobOf(entry, comment);
+  const other = comment.side === "after" ? "before" : "after";
+  return blob && now[comment.side] !== blob && now[other] === blob ? other : comment.side;
+}
+
+/** The comments on a page, each on the side where its picture is now. @param {PageReview | undefined} entry @param {Page} page @returns {Comment[]} */
+export function placedComments(entry, page) {
+  return (entry?.comments ?? []).map((comment) => {
+    const side = sideOf(/** @type {PageReview} */ (entry), comment, page);
+    return side === comment.side ? comment : { ...comment, side };
+  });
 }
 
 /**
