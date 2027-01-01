@@ -540,6 +540,36 @@ def test_going_back_to_the_original_checkpoint(open_editor: Open) -> None:
     assert editor.changes == [{"index": 0, "fields": {"at": [601, 500]}}]
 
 
+def test_discarding_changes(open_editor: Open) -> None:
+    editor = open_editor([SPEECH, CAPTION, OTHER])
+    discard = editor.page.get_by_role("button", name="Discard changes to this")
+    editor.click(0)
+    assert not discard.is_visible()
+    editor.keys.press("ArrowRight")
+    editor.click(1)
+    editor.keys.press("ArrowRight")
+    discard.click()
+    assert [change["index"] for change in editor.changes] == [0]
+    editor.keys.press("Delete")
+    assert {"index": 1, "remove": True} in editor.changes
+    assert editor.page.locator(".ed-edited").count() == 1
+    editor.button("Restore")
+    assert [change["index"] for change in editor.changes] == [0]
+    assert [item["voice"] for item in items_of(editor)] == ["speech", "caption", "speech"]
+    editor.page.evaluate("window.editor.discard()")
+    assert editor.edit is None
+    editor.page.evaluate("window.editor.undo()")
+    assert [change["index"] for change in editor.changes] == [0]
+
+
+def test_an_old_draft_can_give_way_to_the_newer_lettering(open_editor: Open) -> None:
+    draft = {"path": "layout.json", "base": "0" * 40, "names": {}, "changes": [{"index": 0, "fields": {"at": [700, 700]}}]}
+    editor = open_editor([SPEECH], draft=draft)
+    editor.page.get_by_text("changed since these edits were made").wait_for()
+    editor.button("Discard my edits")
+    assert editor.page.evaluate("window.edits") == [None]
+
+
 def test_text_from_a_layout_is_never_html(open_editor: Open) -> None:
     editor = open_editor([CAPTION | {"lines": ["<img src=x onerror=alert(1)>"]}])
     editor.click(0)
@@ -567,7 +597,7 @@ def test_a_draft_is_found_again_in_a_newer_layout(open_editor: Open) -> None:
     same.keys.press("Control+z")
     assert same.edit is None
     moved = open_editor([SOUND, SPEECH, CAPTION], draft=draft)
-    assert "The layout changed" in moved.page.locator(".ed-notices").inner_text()
+    assert "The lettering in the file changed" in moved.page.locator(".ed-notices").inner_text()
     moved.click(1)
     moved.keys.press("ArrowDown")
     assert moved.changes == [{"index": 0, "fields": {"at": [1401, 1500]}}, {"index": 1, "fields": {"at": [600, 501]}}]
@@ -830,6 +860,26 @@ def test_edits_show_while_commenting_after_a_reload(viewer: Any) -> None:
     assert not viewer.locator(".edits-note").is_visible()
     viewer.get_by_role("button", name="Comment", exact=True).first.click()
     viewer.get_by_text("Showing your 1 lettering edit").wait_for()
+
+
+@pytest.mark.parametrize("editing", [False, True])
+def test_edits_can_be_discarded(viewer: Any, editing: bool) -> None:
+    def kept() -> Any:
+        viewer.wait_for_timeout(800)
+        text = viewer.evaluate("key => localStorage.getItem(key)", VIEWER_KEY)
+        return json.loads(text)["pages"] if text else {}
+
+    store_review(viewer, viewer.saved_review)
+    viewer.reload()
+    viewer.get_by_text("made on an older version").wait_for()
+    if editing:
+        viewer.get_by_role("button", name="Edit lettering").first.click()
+        viewer.locator(".ed-hit").first.wait_for(state="attached")
+    viewer.get_by_role("button", name="Discard edits").click()
+    assert kept() == {}
+    assert not viewer.locator(".edits-note").is_visible()
+    viewer.locator(".toast").get_by_role("button", name="Undo").click()
+    assert kept()["ch001/page-001"]["layout"]["changes"] == viewer.saved_review["pages"]["ch001/page-001"]["layout"]["changes"]
 
 
 def test_undo_and_redo_on_a_phone(viewer: Any) -> None:

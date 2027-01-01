@@ -12,13 +12,13 @@ import { getImage } from "./images.js";
 
 const APP = new URL("../", import.meta.url).href;
 
-/** @type {Promise<{engine: any, mountEditor: (options: object) => any, drawLettering: (options: object) => () => void}> | null} */
+/** @type {Promise<{engine: any, mountEditor: (options: object) => any, drawLettering: (options: object) => () => void, blobHash: (text: string, length: number) => string}> | null} */
 let loading = null;
 
 function loadTools() {
   // Names in variables, because these files are other people's and the type checker needn't follow them.
   const [engineModule, editorModule] = ["./engine.js", "./editor/index.js"];
-  loading ??= Promise.all([import(engineModule).then((module) => module.loadEngine(APP)), import(editorModule)]).then(([engine, editor]) => ({ engine, mountEditor: editor.mountEditor, drawLettering: editor.drawLettering }));
+  loading ??= Promise.all([import(engineModule).then((module) => module.loadEngine(APP)), import(editorModule)]).then(([engine, editor]) => ({ engine, mountEditor: editor.mountEditor, drawLettering: editor.drawLettering, blobHash: editor.blobHash }));
   // After a failure, the next try starts afresh.
   loading.catch(() => (loading = null));
   return loading;
@@ -96,18 +96,20 @@ export class Editing {
     const shown = (this.shown = { page, layout });
     const whose = `${guest ? `${guest.author}'s` : "your"} ${plural(layout.changes.length, "lettering edit")}`;
     try {
-      const [{ engine, drawLettering }, details] = await Promise.all([loadTools(), this.source.getDetails(page)]);
+      const [{ engine, drawLettering, blobHash }, details] = await Promise.all([loadTools(), this.source.getDetails(page)]);
       if (this.shown !== shown || !details) return;
       const art = this.artOf(page, details) ?? this.stage.sources.after;
       // Otherwise the old lettering would show under the new for a moment.
       if (art) await getImage(art.url);
       if (this.shown !== shown) return;
       this.stopDrawing = drawLettering({ layer: this.stage.panes[1].lettering, height: this.stage.height, engine, page, details, draft: layout, local: this.source.data.local && { fonts: this.source.resolve(this.source.data.local.fonts) } });
+      const old = details.layoutAfter && blobHash(details.layoutAfter, layout.base.length) !== layout.base;
       const update = () => {
         this.stage.setEdited(this.hidden ? null : art);
         this.note.replaceChildren(
-          h("span", null, this.hidden ? `Hiding ${whose}` : `Showing ${whose}`),
+          h("span", null, `${this.hidden ? "Hiding" : "Showing"} ${whose}${old ? ", made on an older version" : ""}`),
           h("button", { type: "button", class: "link", onclick: () => { this.hidden = !this.hidden; update(); } }, this.hidden ? "Show edits" : "Hide edits"),
+          ...(own ? [h("button", { type: "button", class: "link", onclick: () => this.discard(page) }, "Discard edits")] : []),
         );
       };
       update();
@@ -126,6 +128,19 @@ export class Editing {
     this.note.hidden = true;
     this.stage.panes[1].lettering.replaceChildren();
     this.stage.setEdited(null);
+  }
+
+  /** Goes back to the lettering that is in the file now. @param {Page} page */
+  discard(page) {
+    const { editor, store } = this;
+    const { layout } = store.page(page);
+    if (this.open && editor) editor.discard();
+    else store.editPage(page, (entry) => ({ ...entry, layout: null }));
+    const undo = () => {
+      store.editPage(page, (entry) => ({ ...entry, layout }));
+      if (this.open && this.page === page) this.start(page);
+    };
+    toast("Lettering edits discarded.", { label: "Undo", action: undo });
   }
 
   /** @param {Page} page @param {Guest | null} [guest] */
@@ -215,6 +230,7 @@ export class Editing {
     this.head.replaceChildren(
       h("h2", null, page.label),
       h("p", { class: "page-note" }, layout ? `${plural(layout.changes.length, "lettering edit")}, saved with your review` : "Edits are saved with your review"),
+      ...(layout && !this.guest ? [h("button", { type: "button", class: "button", title: "Go back to the lettering in the file", onclick: () => this.discard(page) }, "Discard edits")] : []),
       ...(others.length ? [whose] : []),
       ...(canSave
         ? [

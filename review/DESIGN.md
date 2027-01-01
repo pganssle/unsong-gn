@@ -173,7 +173,7 @@ The viewer owns zooming and panning. It gives the editor and the markup tools a 
         // panel: element for the controls. draft: a LayoutEdit or null.
         // local: {fonts: URL} from the local server, or null. The editor gets the comic's own fonts from there.
         // onChange(LayoutEdit | null) after each committed change
-    Editor = {destroy(), undo(), redo(), canUndo, canRedo, handleKey(event) -> boolean}
+    Editor = {destroy(), undo(), redo(), discard(), canUndo, canRedo, handleKey(event) -> boolean}
 
 `js/editor/fonts.js` can also be used without the editor: `restoreFonts(engine, {url})` gives the engine the fonts that
 this browser kept or that the local server has, and `standIns(engine)` lists the roles that still have a stand-in.

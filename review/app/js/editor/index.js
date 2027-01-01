@@ -22,11 +22,12 @@ import {Session} from "./session.js";
 import {settings} from "../store.js";
 
 export {KEYS} from "./panel.js";
+export {blobHash};
 
 const STYLES = new URL("../../css/editor.css", import.meta.url).href;
 
 /**
- * @typedef {{destroy(): void, undo(): void, redo(): void, add(voice: string): void, readonly canUndo: boolean, readonly canRedo: boolean, handleKey(event: KeyboardEvent): boolean}} Editor
+ * @typedef {{destroy(): void, undo(): void, redo(): void, add(voice: string): void, discard(): void, readonly canUndo: boolean, readonly canRedo: boolean, handleKey(event: KeyboardEvent): boolean}} Editor
  *
  * @param {{pane: Pane, panel: HTMLElement, engine: Engine, page: any, details: any, draft: LayoutEdit | null,
  *   onChange: (edit: LayoutEdit | null) => void, readOnly?: boolean, local?: {fonts: string} | null}} options
@@ -44,7 +45,16 @@ export function mountEditor({pane, panel: element, engine, page, details, draft,
   const script = details.script ?? null;
   const session = new Session({engine, pane, script, original, steps: [original], readOnly});
   const names = nameItems(session);
-  const {steps, notices} = openDraft(original, draft, base, names);
+  const {steps, notices: found} = openDraft(original, draft, base, names);
+  const discard = () => {
+    session.select([]);
+    const before = session.current;
+    session.commit(/** @type {Snapshot} */ (original));
+    // If none of the edits fit the file any more, nothing on the page changes. They are still gone.
+    if (session.current === before) session.committed();
+  };
+  /** @type {(string | import("./panel.js").Notice)[]} */
+  const notices = found.map((text, i) => i || readOnly ? text : {text, label: "Discard my edits", press: discard});
   session.history.steps = steps;
   session.history.place = steps.length - 1;
   session.snapping = settings.get("editor snapping", true);
@@ -97,6 +107,7 @@ export function mountEditor({pane, panel: element, engine, page, details, draft,
       panel.remove();
       pane.setPicture("finished");
     },
+    discard,
     undo: () => { session.travel(-1); },
     redo: () => { session.travel(1); },
     add(voice) {
@@ -147,7 +158,7 @@ function openDraft(original, draft, base, names) {
   if (!draft?.changes?.length) return {steps: [original], notices: []};
   const old = draft.base !== base;
   const {snapshot, skipped} = applyChanges(original, draft.changes, old ? finder(draft.names ?? {}, names) : undefined, index => draft.names?.[index] ?? `item ${index + 1}`);
-  const notices = !old ? [] : [`The layout changed since these edits were made. ${skipped.length ? `These could not be applied and were left out: ${skipped.join("; ")}.` : "They were reapplied to the new version."}`];
+  const notices = !old ? [] : [`The lettering in the file changed since these edits were made. ${skipped.length ? `These could not be applied and were left out: ${skipped.join("; ")}.` : "They were reapplied to the new version."}`];
   if (!old && skipped.length) notices.push(`Some edits could not be applied and were left out: ${skipped.join("; ")}.`);
   return {steps: [original, snapshot], notices};
 }
@@ -156,5 +167,5 @@ function openDraft(original, draft, base, names) {
 function nothing(element, why) {
   const note = h("p", {class: "ed-notice"}, why);
   element.append(note);
-  return {destroy: () => note.remove(), undo() {}, redo() {}, add() {}, canUndo: false, canRedo: false, handleKey: () => false};
+  return {destroy: () => note.remove(), undo() {}, redo() {}, add() {}, discard() {}, canUndo: false, canRedo: false, handleKey: () => false};
 }

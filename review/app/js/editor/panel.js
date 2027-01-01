@@ -7,7 +7,7 @@
 /** @import {Session} from "./session.js" */
 /** @import {Control} from "./controls.js" */
 /** @import {Checkpoint, Checkpoints} from "./checkpoints.js" */
-import {align, distribute, join, joinTrouble, kinds, remove, reorder, setLines, setVoice, unjoin} from "./actions.js";
+import {align, distribute, join, joinTrouble, kinds, originalOf, remove, reorder, revert, setLines, setVoice, unjoin} from "./actions.js";
 import {REGION_NAMES} from "./canvas.js";
 import {copy, duplicate, hasCopy, paste, pasteStyle, split} from "./copying.js";
 import {choices, contextFor, makeControl, tailButtons, tailUses} from "./controls.js";
@@ -29,6 +29,8 @@ const SECTIONS = [
 /** These share one row of buttons, because a balloon can only have one shape. */
 const SHAPES = [["thought", "Thought"], ["burst", "Burst"], ["radio", "Radio"], ["sms", "Text message"]];
 
+/** Something to say at the top, and perhaps a button to do something about it. @typedef {{text: string, label: string, press: () => void}} Notice */
+
 /** What the keys do. The viewer can show this in its own help. */
 export const KEYS = [
   ["Arrows", "Move by 1 px (Shift: 10 px)"], ["Tab, Shift+Tab", "Next or previous item"], ["H", "Next handle (for arrow keys)"],
@@ -42,7 +44,7 @@ export const KEYS = [
 const bare = text => text.replace(/[*_{}\u2060]/g, "");
 
 export class Panel {
-  /** @param {{element: HTMLElement, session: Session, checkpoints: Checkpoints, restore: (checkpoint: Checkpoint) => void, addCheckpoint: () => void, notices: readonly string[]}} options */
+  /** @param {{element: HTMLElement, session: Session, checkpoints: Checkpoints, restore: (checkpoint: Checkpoint) => void, addCheckpoint: () => void, notices: readonly (string | Notice)[]}} options */
   constructor({element, session, checkpoints, restore, addCheckpoint, notices}) {
     this.element = element;
     this.session = session;
@@ -78,9 +80,10 @@ export class Panel {
     this.root.remove();
   }
 
-  /** @param {string} text */
-  notice(text) {
-    const node = h("div", {class: "ed-notice"}, h("span", {}, text), button({text: "Close", press: () => node.remove()}));
+  /** @param {string | Notice} notice */
+  notice(notice) {
+    const {text, label, press} = typeof notice === "string" ? {text: notice, label: "", press: () => {}} : notice;
+    const node = h("div", {class: "ed-notice"}, h("span", {}, text), h("span", {class: "ed-group"}, label && button({text: label, press: () => { press(); node.remove(); }}), button({text: "Close", press: () => node.remove()})));
     return node;
   }
 
@@ -208,7 +211,7 @@ export class Panel {
     const kind = {node: h("div", {class: "ed-row", "data-field": "voice"}, h("span", {class: "ed-label"}, "Kind"), h("div", {class: "ed-inputs"}, voices)), refresh: () => { voices.value = session.raw(id).voice; }};
     const parts = [
       h("div", {class: "ed-top"}, button({text: "‹ All items", title: "Back to all items", keys: "Esc", press: () => session.select([])}), this.itemActions()),
-      this.use(this.copying()), this.use(kind), ...this.buildWords(id), this.notes,
+      this.use(this.reverting()), this.use(this.copying()), this.use(kind), ...this.buildWords(id), this.notes,
     ];
     if (info?.unsupported.length) parts.push(h("p", {class: "ed-hint"}, `Not shown in this preview: ${info.unsupported.join(", ")}.`));
 
@@ -245,6 +248,13 @@ export class Panel {
       button({icon: "back", title: "Send backward", keys: "[", press: () => reorder(session, -1)}),
       button({icon: "forward", title: "Bring forward", keys: "]", press: () => reorder(session, 1)}),
       button({icon: "remove", title: "Delete", keys: "Delete", class: "ed-danger", press: () => remove(session)}));
+  }
+
+  /** Discarding one's changes to the selection. @returns {Control} */
+  reverting() {
+    const {session} = this;
+    const node = h("div", {class: "ed-buttons"}, button({text: session.selected.length > 1 ? "Discard changes to these" : "Discard changes to this", title: "Go back to the lettering in the file", press: () => revert(session, session.selected)}));
+    return {node, refresh() { node.hidden = session.readOnly || !session.selected.some(id => originalOf(session, id)); }};
   }
 
   /** Copying and pasting, for those who don't know the keys. @returns {Control} */
@@ -383,7 +393,7 @@ export class Panel {
     if (count < 3) for (const node of /** @type {Iterable<any>} */ (spread.children)) { node.disabled = true; node.title += " (needs three or more)"; }
     if (session.several && count < 2) return [this.heading("Select several"), h("p", {}, "Select items on the page or in this list."), this.notes, this.use(this.items(), null, true)];
     const parts = [
-      this.heading(`${count} items`), h("div", {class: "ed-top"}, button({text: "‹ All items", title: "Back to all items", keys: "Esc", press: () => session.select([])}), this.itemActions()), this.use(this.copying()), this.notes,
+      this.heading(`${count} items`), h("div", {class: "ed-top"}, button({text: "‹ All items", title: "Back to all items", keys: "Esc", press: () => session.select([])}), this.itemActions()), this.use(this.reverting()), this.use(this.copying()), this.notes,
       h("h3", {}, "Join"), this.use({node: h("div", {class: "ed-buttons"}, joining, parting), refresh}), why,
       ...(session.several ? [this.use(this.items(), null, true)] : []), h("h3", {}, "Align"),
       row([["alignLeft", "Align left", () => align(session, "left")], ["alignCentre", "Align center", () => align(session, "centre")], ["alignRight", "Align right", () => align(session, "right")],
@@ -413,15 +423,21 @@ export class Panel {
   items() {
     const {session} = this;
     const items = h("ol", {class: "ed-items-list"});
+    const deletedWords = (/** @type {string} */ id) => {
+      try { return bare(session.ask([id], session.original).items[0].lines.join(" ")); } catch { return ""; }
+    };
     let key = "";
     const list = {node: items, refresh: () => {
+      const kept = new Set(session.original.entries.map(({id}) => id));
       const troubled = new Set([...session.problems.flatMap(({ids}) => ids), ...[...session.info].flatMap(([id, info]) => info.error ? [id] : [])]);
-      const entries = session.current.entries.map(({id, raw}) => ({id, voice: raw.voice, frame: raw.frame ?? "", words: bare((session.info.get(id)?.lines ?? raw.lines ?? []).join(" ")), trouble: troubled.has(id)}));
-      const now = JSON.stringify(entries);
+      const entries = session.current.entries.map(({id, raw}) => ({id, voice: raw.voice, frame: raw.frame ?? "", words: bare((session.info.get(id)?.lines ?? raw.lines ?? []).join(" ")), trouble: troubled.has(id), edited: !kept.has(id) || Boolean(originalOf(session, id))}));
+      const here = new Set(session.current.entries.map(({id}) => id)), deleted = session.readOnly ? [] : session.original.entries.filter(({id}) => !here.has(id));
+      const now = JSON.stringify([entries, deleted]);
       if (now === key) return;
       key = now;
-      items.replaceChildren(...entries.map(({id, voice, frame, words, trouble}) => h("li", {}, h("button", {type: "button", class: "ed-item", "data-item": id, title: `${session.voice(voice)?.label ?? voice}: ${words}`, "aria-pressed": session.several ? String(session.selected.includes(id)) : null, onclick: () => session.several ? session.toggle(id) : session.select([id])},
-        h("i", {class: "ed-swatch", "data-voice": voice, "data-frame": frame}), h("span", {}, words || "(no words)"), trouble && h("b", {class: "ed-badge", title: "Has an error"}, "!")))));
+      items.replaceChildren(...entries.map(({id, voice, frame, words, trouble, edited}) => h("li", {}, h("button", {type: "button", class: "ed-item", "data-item": id, title: `${session.voice(voice)?.label ?? voice}: ${words}`, "aria-pressed": session.several ? String(session.selected.includes(id)) : null, onclick: () => session.several ? session.toggle(id) : session.select([id])},
+        h("i", {class: "ed-swatch", "data-voice": voice, "data-frame": frame}), h("span", {}, words || "(no words)"), edited && h("small", {class: "ed-edited"}, "Edited"), trouble && h("b", {class: "ed-badge", title: "Has an error"}, "!")))),
+        ...deleted.map(({id, raw}) => h("li", {class: "ed-deleted"}, h("span", {}, deletedWords(id) || raw.voice), h("small", {}, "Deleted"), button({text: "Restore", press: () => revert(session, [id])}))));
     }};
     return list;
   }
