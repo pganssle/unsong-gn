@@ -1,8 +1,8 @@
 // @ts-check
 // Everything that can be done to the selection with a button or a key.
-/** @import {Box, Point, RawItem} from "./types.js" */
+/** @import {Box, Entry, Point, RawItem} from "./types.js" */
 /** @import {Region, Session} from "./session.js" */
-import {add, around, centre, clamp, minus, shifted, whole} from "./geometry.js";
+import {add, around, centre, clamp, minus, same, shifted, whole} from "./geometry.js";
 import {angleOf, bodyBox, handlesOf, movedBy, reshaped, boxHandles, tailKind, tipFields, tipsOf} from "./handles.js";
 import {changed, withItems} from "./model.js";
 import {WORD_FIELDS, markOf, rebroken, remarked} from "./wording.js";
@@ -49,6 +49,29 @@ export function addItem(session, voice, fields = {}, at = middleOfView(session))
   session.commit({...session.current, entries: [...session.current.entries, {id, raw}]});
   session.select([id]);
   return id;
+}
+
+/** The item as it is in the file, if it is there and the user changed it. @param {Session} session @param {string} id @returns {Entry | null} */
+export function originalOf({original, current}, id) {
+  const before = original.entries.find(entry => entry.id === id), now = current.entries.find(entry => entry.id === id);
+  return before && !(now && same(before.raw, now.raw)) ? before : null;
+}
+
+/** Discard the changes to some items. Deleted ones come back where they were. @param {Session} session @param {readonly string[]} ids */
+export function revert(session, ids) {
+  const {original, current} = session, places = new Map(original.entries.map((entry, i) => [entry.id, i]));
+  let entries = [...current.entries];
+  for (const id of ids) {
+    const before = originalOf(session, id);
+    if (!before) continue;
+    const place = /** @type {number} */ (places.get(id));
+    if (entries.some(entry => entry.id === id)) entries = entries.map(entry => entry.id === id ? before : entry);
+    else {
+      const next = entries.findIndex(entry => (places.get(entry.id) ?? -1) > place);
+      entries.splice(next < 0 ? entries.length : next, 0, before);
+    }
+  }
+  session.commit({...current, entries});
 }
 
 /** @param {Session} session */

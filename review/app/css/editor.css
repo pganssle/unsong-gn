@@ -60,6 +60,9 @@
 .ed-item[aria-current="true"] { border-color: var(--ed-good); }
 .ed-item[aria-pressed="true"] { border-color: var(--ed-accent); background: var(--ed-raised); }
 .ed-items-list { max-height: 45vh; overflow-y: auto; margin: 0 -8px !important; }
+.ed-edited, .ed-deleted small { flex: none; opacity: .75; }
+.ed-deleted { display: flex; gap: 8px; align-items: center; padding: 2px 8px; }
+.ed-deleted > span { flex: 1; overflow: hidden; text-decoration: line-through; text-overflow: ellipsis; white-space: nowrap; }
 .ed-badge { width: 18px; height: 18px; flex: none; text-align: center; line-height: 18px; font-size: 12px; color: #fff; background: #b3261e; border-radius: 50%; }
 
 /* A small picture of what each kind of item looks like. */
