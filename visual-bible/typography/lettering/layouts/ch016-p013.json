@@ -43,8 +43,6 @@
         "captions",
         0
       ],
-      "size": 31,
-      "lead": 36,
       "breaks": [
         15,
         13,
@@ -62,8 +60,6 @@
         "captions",
         0
       ],
-      "size": 31,
-      "lead": 36,
       "breaks": [
         12,
         10
@@ -73,25 +69,25 @@
       "voice": "caption",
       "at": [
         1066,
-        984
+        978
       ],
-      "size": 30,
+      "lead": 35,
+      "margin": 0.85,
       "lines": [
-        "She took a shower and bought herself a nice breakfast with",
-        "the last of the hotel till money. Let the conspirators play their",
-        "games. She was done."
+        "She took a shower and bought herself a nice",
+        "breakfast with the last of the hotel till money.",
+        "Let the conspirators play their games. She was done."
       ],
-      "stands_for": "She took a shower and bought herself a nice breakfast with the last of the hotel till money. Let the conspirators play their games. She was done. If she hadn’t already been a fugitive, she was one now. Director-General Malia Ngo herself had seen her; if she didn’t already know who she was she would soon figure it out.",
-      "lead": 35
+      "stands_for": "She took a shower and bought herself a nice breakfast with the last of the hotel till money. Let the conspirators play their games. She was done. If she hadn’t already been a fugitive, she was one now. Director-General Malia Ngo herself had seen her; if she didn’t already know who she was she would soon figure it out."
     },
     {
       "voice": "caption",
       "at": [
-        1092,
-        1156
+        1066,
+        1134
       ],
-      "size": 30,
       "lead": 35,
+      "margin": 0.85,
       "lines": [
         "If she hadn’t already been a fugitive, she was one now.",
         "Director-General Malia Ngo herself had seen her; if she",
@@ -102,16 +98,14 @@
     {
       "voice": "caption",
       "at": [
-        132,
-        1984
+        1204,
+        1982
       ],
       "from": [
         4,
         "captions",
         0
       ],
-      "size": 31,
-      "lead": 36,
       "breaks": [
         7,
         6,
@@ -122,15 +116,13 @@
       "voice": "caption",
       "at": [
         1125,
-        2785
+        2779
       ],
       "from": [
         4,
         "captions",
         1
       ],
-      "size": 31,
-      "lead": 36,
       "breaks": [
         8,
         9,

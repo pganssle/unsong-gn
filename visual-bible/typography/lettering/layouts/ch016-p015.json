@@ -32,13 +32,14 @@
         1065,
         133
       ],
-      "size": 31,
-      "lead": 36,
+      "size": 32,
+      "lead": 37,
       "lines": [
-        "The eye in the Transamerica Pyramid",
-        "fixed its gaze on her for an instant, its",
-        "emotions – if it had them – as",
-        "inscrutable as ever."
+        "The eye in the Transamerica",
+        "Pyramid fixed its gaze on her",
+        "for an instant, its emotions –",
+        "if it had them – as inscrutable",
+        "as ever."
       ]
     },
     {
@@ -55,13 +56,13 @@
       "breaks": [
         8
       ],
-      "size": 33,
+      "size": 34,
       "lead": 39
     },
     {
       "voice": "caption",
       "at": [
-        753,
+        729,
         2962
       ],
       "from": [
@@ -72,7 +73,7 @@
       "breaks": [
         6
       ],
-      "size": 33,
+      "size": 35,
       "lead": 39
     }
   ]
