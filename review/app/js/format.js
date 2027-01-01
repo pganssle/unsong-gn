@@ -575,15 +575,15 @@ function wordsOf(comment) {
   return markdownLines(comment.text.trim() ? comment.text : shortened(written, 1000) || "(no text)");
 }
 
-/** What was said about a page, as an item of the list. The marks are only in the data. @param {Context} context @param {string} id @param {readonly Piece[]} pieces @returns {string[]} */
+/** What was said about a page, as an item of the list. The marks and resolved comments are only in the data. @param {Context} context @param {string} id @param {readonly Piece[]} pieces @returns {string[]} */
 function pageItem(context, id, pieces) {
-  const {page} = placeOf(context, id), said = pieces.flatMap(({comment, continued}) => comment && !continued ? [comment] : []);
+  const {page} = placeOf(context, id), said = pieces.flatMap(({comment, continued}) => comment && !continued && !comment.resolved ? [comment] : []);
   /** @param {string} indent @param {string} label @param {Comment} comment */
   const item = (indent, label, comment) => {
-    const notes = [comment.side === "before" && "old version", comment.resolved && "resolved"].filter(Boolean).join(", ");
+    const old = comment.side === "before";
     // Further lines line up with the first one, so that they belong to the same item.
     const words = wordsOf(comment).map((line, i) => i && line ? `${indent}  ${line}` : line).join("\n");
-    const name = `${label}${notes ? `${label ? " " : ""}(${notes})` : ""}`;
+    const name = `${label}${old ? `${label ? " " : ""}(old version)` : ""}`;
     return `${indent}- ${name ? `${name}: ` : ""}${words}`;
   };
   const where = (/** @type {Comment} */ comment) => counted("Panel", panelsOf(context, id, comment));
@@ -612,12 +612,13 @@ function writePart(context, pieces, number, of) {
       return pageItem(context, id, here);
     });
     const lettering = pagesNamed(context, pages.filter(id => edited.has(id)), "page"), approved = pagesNamed(context, pages.filter(id => review.pages[id].verdict === "approved"), "Page");
+    if (!items.length && !lettering && !approved) return [];
     return [
       ...(several ? [`### ${issue}`] : []), ...(items.length ? [items.join("\n")] : []),
       ...(lettering ? [`Lettering changes requested on ${lettering}`] : []), ...(approved ? [`Approved: ${approved}`] : []),
     ];
   });
-  const commented = pieces.some(({comment}) => comment);
+  const commented = pieces.some(({comment}) => comment && !comment.resolved);
   const blocks = [
     `## Comic review${review.author ? ` by ${inline(review.author, 100)}` : ""}${of > 1 ? `, part ${number} of ${of}` : ""}`,
     ...(number === 1 && review.summary.trim() ? [quoted(review.summary)] : []), ...sections,

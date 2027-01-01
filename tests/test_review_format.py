@@ -503,6 +503,22 @@ Approved: Pages 5–8, 11 and 12
 Approved: Page 1"""
 
 
+def test_resolved_comments_are_only_in_the_data(js: Format) -> None:
+    given = {
+        "ch001/page-001": page(comment("Done already", resolved=True), comment("Still wrong", name="c2")),
+        "ch001/page-002": page(comment("Also done", resolved=True), verdict="approved"),
+        "ch002/page-001": page(comment("Done too", resolved=True)),
+    }  # fmt: skip
+    assert body_of(js, given, {"ch001": 2, "ch002": 1}) == """### Issue 1
+
+- Page 1: Still wrong
+
+Approved: Page 2"""
+    [read] = js("fromMarkdown", js("toMarkdown", review(given), None))
+    assert read["pages"].keys() == given.keys()
+    assert [each.get("resolved") for each in read["pages"]["ch001/page-001"]["comments"]] == [True, None]
+
+
 @pytest.mark.parametrize(
     ("marks", "place"),
     [
