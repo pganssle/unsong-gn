@@ -1809,6 +1809,235 @@
           }
         }
       ]
+    },
+    {
+      "tag": "2027.01.01",
+      "date": "2027-01-01T00:02:12+00:00",
+      "title": "2027.01.01: Issues 3, 13–15",
+      "notes": "Add Chapters 13, 14, and 15 (Interlude ה + Borne On Angels' Wings, Interlude ו + The Image Of Eternal Death, and Cruelty Has A Human Heart), fix swapped pages 7–8 in Chapter 3, and update Book 1 volume.",
+      "artifacts": [
+        {
+          "id": "ch003",
+          "kind": "chapter",
+          "version": 4,
+          "title": "Issue 3: Interlude ב + Chapter 3: On A Cloud I Saw A Child",
+          "fingerprint": "288bcaf7f054710a79ebff17682ca91728faae0505a3aac10ac6897acfcb68b5",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch003-v4.pdf",
+              "size": 8815231,
+              "sha256": "c7b0999fe6ffe0c123a5900cf5912466415be53a2b73f017a2fb8caf008fc93d"
+            },
+            {
+              "name": "unsong-ch003-v4.cbz",
+              "size": 13907374,
+              "sha256": "6d74a016027c70c42feece82530ece4b3207769f905180902d5b06cc6c3f7ce3"
+            },
+            {
+              "name": "unsong-ch003-v4.epub",
+              "size": 12711663,
+              "sha256": "f9c4ceb5b97e991d6f9135d3bd4821cfbcb4af3476093f794ecf7ec37f57d1f2"
+            }
+          ],
+          "pages": {
+            "page-001.png": "1f68c12fadd6a9e6259cc1891a015ad4a6486e7f657928d18c24ceff501adc20",
+            "page-002.png": "c93a48ea1f0e495673358ad406264b5cece5c26b9d107e4101ea740e8dd8c27b",
+            "page-003.png": "91a159778f4608bd01cf55502e0e5ff2f507efe82e6562ef1a4a32b0d80f178e",
+            "page-004.png": "c0d9bb79bb61912c2e3b78c19ce649b071658b2050120d8a56364600a52e26ea",
+            "page-005.png": "1ca058f97c388466cf8de688202ccf7d9662a756bc127891b6c5f5b81f2b1193",
+            "page-006.png": "737be9059a36b8d653db715410f3ab938e1eefd26fd893d52e96e4aebe85f3f7",
+            "page-007.png": "6b7361468d1375125ff201bd72b6d7b2f91ee454a3256d70ebe86d39c7487c09",
+            "page-008.png": "6dc0868de7c7735250ecc457552527ee8a30d2951138d76daced1edbbe7e991f",
+            "page-009.png": "84d96427a2d922b8b3af9fff506d8cfe58e44a68b361bc75fb777594f18f6d69",
+            "page-010.png": "f3f63fb9c0292c76e925ad35b1d19adc36af3eff17e2dd833f1749195226a2c9",
+            "page-011.png": "9268eda6b4f2bb992a486a3c0bed5a1dc4755d921a1607fb8a59024a98a6742b",
+            "page-012.png": "cd79a5650c8894a803d44bc7641a645055264a761c17ea6eff03089a98ee5e92",
+            "page-013.png": "14b1fde10b4b062391b1a2b2b1209e08344d776417aa16ffb491beae0edbebcb",
+            "page-014.png": "fe268d5886e9b2c77652b8150d40b7743975121cd4c13bdcd672d0504fbdbc91",
+            "page-015.png": "3eb8dac6773a3e63fe9913028710d949e21f4f8fbba67c8be6c413dcd6da4421"
+          }
+        },
+        {
+          "id": "ch013",
+          "kind": "chapter",
+          "version": 0,
+          "title": "Issue 13: Interlude ה + Chapter 12: Borne On Angels' Wings",
+          "fingerprint": "d9794c8b06af8b30d9edb43fbe5784c98fe1353feddb85432715eea94a275418",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch013-v0.pdf",
+              "size": 8383396,
+              "sha256": "d68e34092aa5c8d8fc63e02e7d5edce6a169bf74f89259806dde7687b206efb5"
+            },
+            {
+              "name": "unsong-ch013-v0.cbz",
+              "size": 13316326,
+              "sha256": "f5d83183d1d14284218727f7a494031065822298c10d041c2ad9496358a8a4ec"
+            },
+            {
+              "name": "unsong-ch013-v0.epub",
+              "size": 12147367,
+              "sha256": "ec1232c4f987f070fcb6aeed1c8ce5aadb0ab8c7b5ad55415a31145a5cfb446e"
+            }
+          ],
+          "pages": {
+            "page-001.png": "a0c7766cb14bd8ef6c1f1d34902ecd05530e5b246647cb5c2675f80f34d4f380",
+            "page-002.png": "7de26839aa0563d1b3e6260700fba05f7df38037d41213d6f8b6997e08152e20",
+            "page-003.png": "0aec3f1f163a432d118d6f1de71ca3979a46b116722b074dd53c665a8cb7a892",
+            "page-004.png": "81ba7563fd5a4ba5cc9a9210abf1e6d116c7a6b98d71530c0ed09938ae664358",
+            "page-005.png": "0092f69a8e955a9638ddb9e4e88a2e287d38e6b9f6739ec9c6e8a05720aee4bf",
+            "page-006.png": "5688049f9d5dee7384d6d5c9b4678561501ff29ec480af87012035d66c5c5f67",
+            "page-007.png": "debe8e720d3de2cb8af2f720bc697365f15d510e83bddbf23eb4c6a42d1291d6",
+            "page-008.png": "69ed778c4bf739f95495f21c3a981eb33ec7d44d8a73a457dab1b0b2f66ec34a",
+            "page-009.png": "5e3e0441624043c5d57409004268ea5900ee79d43accf4fe50c1c94222ccaaf2",
+            "page-010.png": "5211a57cad3a16a7e2f3f52c07508ecf508df5fd09d21f594ff88ca9bd9fdf5e",
+            "page-011.png": "5746bc9eb086e2440de6acd078a3e5c90d3fb3e02e0a86cb0b8ed5e96f6634a0",
+            "page-012.png": "6c5aff06bba23e0694ca33ee6ab878094d3161c6f1b1bceda2d80cb31a049659",
+            "page-013.png": "3d231b1b2d1edb6c2da9d6c8e1dbaecc3e68d81c98ae1849f9a018772cce47e2",
+            "page-014.png": "68315152480e6ccdb965de11e152028257c41d707a63e74e75a3b52ac4bc349f",
+            "page-015.png": "06e7b04dac07f40dc13bdb57831a48809b400aaa1f9ce3e9960ef0dc2170b5db"
+          }
+        },
+        {
+          "id": "ch014",
+          "kind": "chapter",
+          "version": 0,
+          "title": "Issue 14: Interlude ו + Chapter 13: The Image Of Eternal Death",
+          "fingerprint": "6467b15491e15217dde4be1fa5cdb6159b5f5b20c9f635d685ad3f42dbb97406",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch014-v0.pdf",
+              "size": 10998630,
+              "sha256": "fc369721b557bd2f3ba4a2b06c1e9b4b9ae8edd3b574f07aac7bed46b59eddd2"
+            },
+            {
+              "name": "unsong-ch014-v0.cbz",
+              "size": 17611614,
+              "sha256": "ba34dc4b2adee0fbf9c075501784f39f4e5a243d7e41eb15effdd0ee867e1bb3"
+            },
+            {
+              "name": "unsong-ch014-v0.epub",
+              "size": 16042803,
+              "sha256": "6ba0b156b57983b3b09c60c75aeb64bf595b9ebf97d2c07131b7c91e25ae90dd"
+            }
+          ],
+          "pages": {
+            "page-001.png": "8153f691bfe8686f332443e2744e2233506dfc1208c00def58c679cb85d06178",
+            "page-002.png": "4e522805fb9f568606ed55a5bdeaee3668039e8de4c87edfbce980f6dbdac520",
+            "page-003.png": "0280159c5ad2a07c022017bb4221de02c64487bd6541bcf05c4c234df96e3994",
+            "page-004.png": "976b4efa5f90bee96367860b15460b8e7ce81f4e7105ddbbba40bb09cca5ba9a",
+            "page-005.png": "42a6af0ef0bb41e4edbdfe0d09c92579b19a228b7c564af7f82ddac8593b4c01",
+            "page-006.png": "b3a4984286b5527cbb16b50d6b0ee971a4dbcd0d0f36b827710d2cb641e6b101",
+            "page-007.png": "4ac79fd641df7d66e27c1f2575822690d5e02e22a7d905e1ccc7b5b7f04583f0",
+            "page-008.png": "ee4004b68d2babaa129f0e209a33e4ab1f33a0159b3c7eb482f51e219850882b",
+            "page-009.png": "bc437584e60499c23624e95873a9c770a6149156ef26800a56a9948c7153a2dc",
+            "page-010.png": "7c5d0b5a2b336d0127bd680a730def2f5d9e96b8f400674a13f68bd155fa0693",
+            "page-011.png": "2afc823992f143ce7a5ed960cc7d211f75e9b67cd8f640e3d29412d55cb74bee",
+            "page-012.png": "8c155f6aff7681c2c3588842cca932b0bb1c395cad590584f1959c61a4b04648",
+            "page-013.png": "f3c12b15046f4a14e7a4c63ec62a24e0ad09c27d8537e12321ec80e61c51a306",
+            "page-014.png": "edd5e01fd95f962855100101343abb4056cf472f5cd25e1bfb82650d8097e8b5",
+            "page-015.png": "03c6abd5f3bcf21222675cf7625211dd06ffef0e9770cd51409010899b07efa9",
+            "page-016.png": "93baedbd4ee7a08ebcaa7493bbf012695837e90741a5856e13e93820c3feff5d",
+            "page-017.png": "8f4656884c2a32d0bdb788cf6110cc427a341e4c59b19a4df062667476110694",
+            "page-018.png": "dad3942f5d1ee353294615237aedef2e0554d71f5e5fa9fccd4f086cae8ac1bf",
+            "page-019.png": "a1af752b8a04bd44af66e589d500b26789da455468594b02818033b6917c05ff",
+            "page-020.png": "8ad67d02343fe5b89088a6cae3d77422b1fc99a73087ededc3750f2f5e78d8c5",
+            "page-021.png": "8a63cd1cae281d7efdf647e3a121ae67406817621876d16d6ed49b78ec3e8583"
+          }
+        },
+        {
+          "id": "ch015",
+          "kind": "chapter",
+          "version": 0,
+          "title": "Issue 15: Chapter 14: Cruelty Has A Human Heart",
+          "fingerprint": "3a08c4b0ea16ca961e11d21d2542b2d5e3028665d2a3afad2030ca81357d58cd",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch015-v0.pdf",
+              "size": 10468655,
+              "sha256": "5227c435d67fd1d7f5a3e6b0906d8590032d167ff3a505105b8ee7b912c9b081"
+            },
+            {
+              "name": "unsong-ch015-v0.cbz",
+              "size": 16682677,
+              "sha256": "2700eb74368cb000e97d4cb9e50bacc96837b3cf279aadd0d8c63b6046f30b0e"
+            },
+            {
+              "name": "unsong-ch015-v0.epub",
+              "size": 15208640,
+              "sha256": "20b5832fe538943a5da9c42dc63e79bc3e71d03d437c8164c185b748036b5abb"
+            }
+          ],
+          "pages": {
+            "page-001.png": "11773a977ca0c97f58a1354dd11bcc7c5a8593fa4192adfef342cd200643e854",
+            "page-002.png": "c71acbe6065ed32a359d73dfa61e7f90862f53a99142e2062c217a46f2e6b9e9",
+            "page-003.png": "34ea5a38253e1bf717c63d0e1d15b942e9f6e28f6a17844072318765fed112a4",
+            "page-004.png": "23f657f46f7972058567ea6998742aa4db7ade4450b9a343493bb22109a42a52",
+            "page-005.png": "4ceae0575b6c877e9b1ceb499edc58c57adc7ca689a1f5c83492f89475a13f82",
+            "page-006.png": "8dd83f28e3edb6d35cb7858806384539dc2b98d32c55ecbb509d356e9018ac9d",
+            "page-007.png": "d436c8dfe92b3f722b640a175115857ee0144da4b90ebd2c51ee0dadb8e46e3e",
+            "page-008.png": "61b553a4777befa5e25ea979be5ff6c68903def746a9b6faa3e30217045f768f",
+            "page-009.png": "31010d9ad51ed79788cc882c442af77aed50eb6b4eb09d59713a9ab17e33c158",
+            "page-010.png": "728e268c93ddd6597d21ff03438a800597200de5fa91e1de314e86a5f6478252",
+            "page-011.png": "0d589f1e67151470eac7cbb98b4ba81728257cc1c947e73d795c6a0d8835435c",
+            "page-012.png": "cc825e8be8249cd951e002f696849095d558090b8ba57d9251c85d89f99319c1",
+            "page-013.png": "71d57d1df00cc70385dffeae3ca6f34a08cec31325294ee826eff214acb37450",
+            "page-014.png": "20d43312b82b0da15e32520c50391e369bf7d414a0f26bef8696f22f9872445a",
+            "page-015.png": "b560de8e3c412f1a525f1a9701aa42cd63d65db560965d0d2f23825394c2a588",
+            "page-016.png": "4fd812ed3bdc9f5bd9abcc38aba0d256c8c36dec826c6f1290cce267e3ac2b6a",
+            "page-017.png": "4389a02b16ad9775b71136aeb5f94e4a1d8525f0f770ff07dfe249edddb7b25c",
+            "page-018.png": "5c9b2ea03d5fa9b38d2ed2a6eed4c4b0b2b2d6c083e663bc5bd7e268bfb8eacf",
+            "page-019.png": "f4df3438e8969cb5982677d9b67e5a4e33d33774c165d8f3af7a8a0f3fd77a64",
+            "page-020.png": "24625f3d24b0d4282344531d2a68e1ce5818ccdb445633d16b362dc94481fc69"
+          }
+        },
+        {
+          "id": "book-1",
+          "kind": "book",
+          "version": 11,
+          "title": "Book I: Genesis",
+          "fingerprint": "5c4625c89fbcfed763d96973203bec71cd215e0ca3139d7213edb9c05183bd4b",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-book-1-v11.pdf",
+              "size": 120990951,
+              "sha256": "492263f1acb850b6f54d07cc02368afa7b740765bde1719e7747ecdb9a973330"
+            },
+            {
+              "name": "unsong-book-1-v11.cbz",
+              "size": 191775348,
+              "sha256": "e9fab970d11095d399503cc68355ec052485b273f27dbb4dd6a014d1013a7175"
+            },
+            {
+              "name": "unsong-book-1-v11.epub",
+              "size": 175050172,
+              "sha256": "bd9c9d16d29473a2754c0bd3b54f27e03508fe6fa7ab33da8aec19ca09524139"
+            }
+          ],
+          "contents": {
+            "ch001": 4,
+            "ch002": 0,
+            "ch003": 4,
+            "ch004": 0,
+            "ch005": 1,
+            "ch006": 6,
+            "ch007": 3,
+            "ch008": 2,
+            "ch009": 1,
+            "ch010": 1,
+            "ch011": 0,
+            "ch012": 0,
+            "ch013": 0,
+            "ch014": 0,
+            "ch015": 0
+          }
+        }
+      ]
     }
   ]
 }
