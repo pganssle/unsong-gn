@@ -152,7 +152,7 @@ marks = st.one_of(
     st.fixed_dictionaries({"type": st.sampled_from(("box", "ellipse")), "colour": colours, "box": st.tuples(*[coordinates] * 4)}),
     st.fixed_dictionaries({"type": st.sampled_from(("arrow", "line")), "colour": colours, "from": points, "to": points}),
     st.fixed_dictionaries({"type": st.just("pen"), "colour": colours, "points": st.lists(points, min_size=1, max_size=30)}),
-    st.fixed_dictionaries({"type": st.just("text"), "colour": colours, "at": points, "text": texts}),
+    st.fixed_dictionaries({"type": st.just("text"), "colour": colours, "at": points, "text": texts}, optional={"size": points}),
 )
 values = st.one_of(st.none(), st.booleans(), st.integers(-5000, 5000), texts, st.lists(st.integers(0, 3000), max_size=4), st.lists(texts, max_size=3))
 fields = st.dictionaries(st.sampled_from(("at", "tail", "lines", "angle", "from", "breaks", "quad", "join")), values, max_size=4)

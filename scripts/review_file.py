@@ -83,6 +83,7 @@ class Mark:
     colour: str
     places: tuple[Point, ...]
     text: str = ""
+    size: Point | None = None  # of the box around the text
 
     def as_json(self) -> Mapping[str, Json]:
         head = {"type": self.type, "colour": self.colour}
@@ -90,7 +91,7 @@ class Mark:
             case "pin":
                 return head | {"at": self.places[0]}
             case "text":
-                return head | {"at": self.places[0], "text": self.text}
+                return head | {"at": self.places[0], "text": self.text} | ({"size": self.size} if self.size else {})
             case "box" | "ellipse":
                 return head | {"box": (*self.places[0], *self.places[1])}
             case "arrow" | "line":
@@ -328,7 +329,10 @@ def parse_mark(value: object, where: str) -> Mark:
                 raise fail(f"{where}.points", "is empty")
         case _:
             places = (numbers(raw.get("at"), f"{where}.at", 2),)
-    return Mark(kind, colour, places, plain_text(raw.get("text"), f"{where}.text", LONGEST_MARK_TEXT) if kind == "text" else "")
+    if kind != "text":
+        return Mark(kind, colour, places)
+    size = tuple(max(length, 1) for length in numbers(raw["size"], f"{where}.size", 2)) if "size" in raw else None
+    return Mark(kind, colour, places, plain_text(raw.get("text"), f"{where}.text", LONGEST_MARK_TEXT), size)
 
 
 def parse_comment(value: object, where: str) -> Comment:

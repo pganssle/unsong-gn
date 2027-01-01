@@ -6,7 +6,8 @@
 /** @import {Store} from "./store.js" */
 
 import { h, s } from "./dom.js";
-import { bounds, boxOf, mapPoints, moveMark, onPage, resizeMark, simplify, strokePath } from "./geometry.js";
+import { PAGE_WIDTH, bounds, boxOf, clamp, mapPoints, moveMark, onPage, resizeMark, simplify, strokePath } from "./geometry.js";
+import { LINE, PAD, layoutOf, placeText, reworded, sized } from "./textbox.js";
 
 /** @typedef {"select" | Mark["type"]} Tool */
 /** @typedef {{comment: string, index: number}} Selection */
@@ -49,6 +50,8 @@ export class Markup {
     this.input = null;
     this.frame = 0;
 
+    /** The outlines of a page's panels, as far as they are known. @type {(page: Page, side: Side) => Promise<readonly Box[]>} */
+    this.getPanels = async () => [];
     /** @type {(id: string, isNew: boolean) => void} */
     this.onSelect = () => {};
     /** @type {() => void} */
@@ -157,7 +160,8 @@ export class Markup {
   /** The mark as it is during a drag. @param {Comment} comment @param {Mark} mark */
   current(comment, mark) {
     const { draft } = this;
-    return draft?.comment === comment.id && comment.marks[draft.index ?? -1] === mark ? draft.mark : mark;
+    const now = draft?.comment === comment.id && comment.marks[draft.index ?? -1] === mark ? draft.mark : mark;
+    return now.type === "text" ? sized(now) : now;
   }
 
   /** @param {Comment} comment @param {string} number @param {boolean} guest @returns {SVGElement[]} */
@@ -175,7 +179,7 @@ export class Markup {
       const width = 10 + 7 * number.length;
       const [x, y] = anchor(first);
       place(label, x, y);
-      const [dx, dy] = first.type === "pin" ? [-width / 2, -29] : [-width / 2, -9];
+      const [dx, dy] = first.type === "pin" ? [-width / 2, -29] : first.type === "text" ? [-width / 2, -15] : [-width / 2, -9];
       label.append(s("rect", { x: dx, y: dy, width, height: 18, rx: 9 }), s("text", { x: dx + width / 2, y: dy + 13 }));
       /** @type {Element} */ (label.lastChild).textContent = number;
       elements.push(label);
@@ -195,7 +199,7 @@ export class Markup {
     if (mark.type === "arrow" || mark.type === "line") {
       add(mark.from, "from", "move");
       add(mark.to, "to", "move");
-    } else if (mark.type !== "pin" && mark.type !== "text") {
+    } else if (mark.type !== "pin") {
       const [x0, y0, x1, y1] = bounds(mark);
       group.append(s("rect", { class: "outline", x: x0, y: y0, width: x1 - x0, height: y1 - y0 }));
       HANDLES.forEach(([left, top, right, bottom, cursor], index) => {
@@ -264,7 +268,8 @@ export class Markup {
     const { selection } = this;
     const found = selection && this.find(selection);
     if (!selection || !found) return null;
-    const { mark, comment } = found;
+    const { comment } = found;
+    const mark = this.current(comment, found.mark);
     const change = (/** @type {Point} */ at, /** @type {boolean} */ straight) => {
       if (!handle) return moveMark(mark, at[0] - start[0], at[1] - start[1], height);
       return dragHandle(mark, handle.dataset.handle ?? "", onPage(at, height), straight);
@@ -392,14 +397,41 @@ export class Markup {
   writeText(pane, side, at, existing) {
     this.commitText();
     const old = existing && this.find(existing);
-    const input = h("textarea", { class: `page-text ${old?.mark.colour ?? this.colour}`, rows: 1, "aria-label": "Text on the page", placeholder: "Text" });
-    input.value = old?.mark.type === "text" ? old.mark.text : "";
+    const before = old?.mark.type === "text" ? sized(old.mark) : null;
+    const { colour } = before ?? this;
+    const input = h("textarea", { class: `page-text ${colour}`, rows: 1, "aria-label": "Text on the page", placeholder: "Text" });
+    input.value = before?.text ?? "";
+    // New text is as large as the rest of the tool on the screen, whatever the zoom is.
+    const font = clamp(15 / this.stage.view.scale, 24, 110);
+    /** @type {Box} */
+    let room = [0, 0, PAGE_WIDTH, pane.size.height];
+    const marked = (/** @type {string} */ text) => before ? reworded(before, text, room)
+      : /** @type {import("./textbox.js").SizedText} */ ({ type: "text", text, colour, ...placeText(text, [at[0], at[1] - 0.6 * font], room, font) });
+    const coarse = matchMedia("(pointer: coarse)").matches;
     const follow = () => {
       const { scale, x, y } = this.stage.view;
-      input.style.transform = `translate(${at[0] * scale + x}px, ${at[1] * scale + y - 12}px)`;
+      const mark = marked(input.value.trim() ? input.value.trimEnd() : "Text");
+      input.style.transform = `translate(${mark.at[0] * scale + x}px, ${mark.at[1] * scale + y}px)`;
+      // Phones zoom in on fields with small text, so there it only takes its real size afterwards.
+      if (coarse) return;
+      const size = layoutOf(mark).font * scale;
+      // A new line that is still empty needs room too.
+      const empty = /\n*$/.exec(input.value)?.[0].length ?? 0;
+      Object.assign(input.style, {
+        fontSize: `${size}px`, padding: `${PAD[1] * size}px ${PAD[0] * size}px`,
+        width: `${mark.size[0] * scale + 4}px`, height: `${(mark.size[1] * scale) + 3 + empty * LINE * size}px`,
+      });
     };
     follow();
     const stop = this.stage.onView(follow);
+    input.addEventListener("input", follow);
+    if (this.page) {
+      this.getPanels(this.page, side).then((panels) => {
+        room = panels.filter(([x0, y0, x1, y1]) => x0 <= at[0] && at[0] <= x1 && y0 <= at[1] && at[1] <= y1)
+          .sort((a, b) => (a[2] - a[0]) * (a[3] - a[1]) - (b[2] - b[0]) * (b[3] - b[1]))[0] ?? room;
+        if (this.input === input) follow();
+      }, () => {});
+    }
     this.input = input;
     const commit = (/** @type {boolean} */ keep) => {
       if (this.input !== input) return;
@@ -409,9 +441,9 @@ export class Markup {
       input.remove();
       if (!keep || !this.page) return;
       if (existing) {
-        if (text) this.editMark(existing, (mark) => (mark.type === "text" ? { ...mark, text } : mark));
+        if (text) this.editMark(existing, () => marked(text));
         else this.removeSelected();
-      } else if (text) this.finish(side, { type: "text", at, text, colour: this.colour }, false);
+      } else if (text) this.finish(side, marked(text), false);
     };
     this.finishText = () => commit(true);
     input.addEventListener("keydown", (/** @type {KeyboardEvent} */ event) => {
@@ -470,8 +502,9 @@ export class Markup {
     const { height } = this.stage;
     this.editMark(
       selection,
-      (mark) => {
-        if (!resize || mark.type === "pin" || mark.type === "text") return moveMark(mark, dx, dy, height);
+      (old) => {
+        const mark = old.type === "text" ? sized(old) : old;
+        if (!resize || mark.type === "pin") return moveMark(mark, dx, dy, height);
         if (mark.type === "arrow" || mark.type === "line") return { ...mark, to: onPage([mark.to[0] + dx, mark.to[1] + dy], height) };
         const [x0, y0, x1, y1] = bounds(mark);
         const [x, y] = onPage([Math.max(x1 + dx, x0 + 8), Math.max(y1 + dy, y0 + 8)], height);
@@ -523,17 +556,6 @@ function place(element, x, y, turn = 0) {
   element.style.transform = `translate(${x}px, ${y}px) scale(var(--px)) rotate(${turn}rad)`;
 }
 
-/** @type {CanvasRenderingContext2D | null} */
-let ruler = null;
-
-/** How wide a line of text is. @param {string} text */
-function measure(text) {
-  ruler ??= document.createElement("canvas").getContext("2d");
-  if (!ruler) return text.length * 9;
-  ruler.font = "600 15px system-ui, sans-serif";
-  return ruler.measureText(text).width;
-}
-
 /** @param {Mark} mark @param {string} classes @returns {SVGElement} */
 export function drawMark(mark, classes) {
   const group = s("g", { class: `${classes} ${mark.colour} ${mark.type}` });
@@ -575,17 +597,18 @@ export function drawMark(mark, classes) {
       line("path", { d: strokePath(mark.points) });
       break;
     case "text": {
+      const box = sized(mark);
+      const { font, lines } = layoutOf(box);
+      const [x, y] = box.at;
+      const [width, height] = box.size;
       const text = s("text", { class: "words" });
-      const lines = mark.text.split("\n");
+      text.style.fontSize = `${font}px`;
       lines.forEach((words, index) => {
-        const span = s("tspan", { x: 16, y: 5 + index * 19 });
+        const span = s("tspan", { x: x + PAD[0] * font, y: y + (PAD[1] + index * LINE + 0.95) * font });
         span.textContent = words;
         text.append(span);
       });
-      const width = Math.max(...lines.map(measure));
-      const holder = s("g", {}, s("rect", { class: "plate", x: 0, y: -12, width: width + 23, height: lines.length * 19 + 6, rx: 3 }), text);
-      place(holder, ...mark.at);
-      group.append(holder);
+      group.append(s("rect", { class: "plate", x, y, width, height, rx: 0.2 * font }), text);
       break;
     }
   }

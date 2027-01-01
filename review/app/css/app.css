@@ -101,14 +101,29 @@ input[type="range"] { width: 130px; height: 20px; margin: 0; accent-color: var(-
 
 /* Page list */
 
-.page-list-head { display: grid; gap: 8px; padding: 10px; border-bottom: 1px solid var(--line); }
+.page-list-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; padding: 10px; border-bottom: 1px solid var(--line); }
 .progress { display: grid; gap: 5px; }
 progress { width: 100%; height: 4px; border: 0; border-radius: 2px; background: var(--pressed); overflow: hidden; appearance: none; }
 progress::-webkit-progress-bar { background: var(--pressed); }
 progress::-webkit-progress-value { background: var(--good); }
 progress::-moz-progress-bar { background: var(--good); }
 .page-rows { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding-bottom: 12px; }
-.page-rows h3 { position: sticky; top: 0; z-index: 1; padding: 8px 10px 5px; overflow: hidden; background: var(--panel); text-overflow: ellipsis; white-space: nowrap; }
+.page-list-tools { display: flex; gap: 6px; }
+.page-list-tools select { flex: 1; min-width: 0; }
+.page-list-tools .button { border-color: var(--line); }
+.group-head { position: sticky; top: 0; z-index: 1; padding: 8px 10px 5px; background: var(--panel); }
+.group-head h3 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.group-head .link { font-size: 12px; }
+.row-tick { display: none; place-items: center; width: 16px; height: 16px; border: 1.5px solid var(--quiet); border-radius: 3px; }
+.row-tick .icon { display: none; width: 12px; height: 12px; stroke-width: 2.5; }
+.selecting .row-tick { display: grid; }
+.selecting .page-row { grid-template-columns: 16px 36px 1fr auto 18px; }
+.page-row[aria-pressed="true"] { background: var(--pressed); }
+.page-row[aria-pressed="true"] .row-tick { border-color: var(--main); background: var(--main); color: var(--on-main); }
+.page-row[aria-pressed="true"] .row-tick .icon { display: block; }
+.bulk { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px 10px max(8px, env(safe-area-inset-bottom)); border-top: 1px solid var(--line); }
+.bulk[hidden] { display: none; }
+.bulk > span { flex: 1 0 100%; }
 .page-row {
   display: grid; grid-template-columns: 36px 1fr auto 18px; align-items: center; gap: 8px;
   width: 100%; padding: 3px 8px 3px 10px; border: 0; background: none; text-align: left; cursor: pointer;

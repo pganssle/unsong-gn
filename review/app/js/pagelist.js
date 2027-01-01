@@ -42,13 +42,26 @@ export class PageList {
       { "aria-label": "Filter pages", onchange: () => this.setFilter(this.select.value) },
       ...FILTERS.map(([value, label]) => h("option", { value }, label)),
     );
+    /** Whether pages are being picked to approve together. */
+    this.selecting = false;
+    /** @type {Set<number>} */
+    this.selected = new Set();
+    /** Where a range that is picked with Shift starts. */
+    this.anchor = -1;
+    /** @type {(indexes: readonly number[]) => void} */
+    this.onApprove = () => {};
+    this.selectButton = h("button", { type: "button", class: "button", "aria-pressed": "false", title: "Select pages to approve together", onclick: () => this.setSelecting(!this.selecting) }, "Select");
+    this.selectedText = h("span", { role: "status" });
+    this.approveButton = h("button", { type: "button", class: "button button-main", title: "Approve selected pages (G)", onclick: () => this.approveSelected() }, "Approve");
+    this.bulk = h("div", { class: "bulk", hidden: true }, this.selectedText, this.approveButton, h("button", { type: "button", class: "button", onclick: () => this.setSelecting(false) }, "Cancel"));
     this.none = h("p", { class: "empty", hidden: true }, "No matching pages.");
     this.list = h("div", { class: "page-rows" });
     this.element = h(
       "nav",
       { class: "page-list", "aria-label": "Pages" },
-      h("div", { class: "page-list-head" }, h("div", { class: "progress" }, this.progressText, this.bar), this.select),
+      h("div", { class: "page-list-head" }, h("div", { class: "progress" }, this.progressText, this.bar), h("div", { class: "page-list-tools" }, this.select, this.selectButton)),
       this.list,
+      this.bulk,
     );
 
     const observer = new IntersectionObserver(
@@ -64,22 +77,30 @@ export class PageList {
 
     /** @type {{row: HTMLElement, group: HTMLElement, verdict: HTMLElement, count: HTMLElement, edits: HTMLElement, canvas: HTMLCanvasElement}[]} */
     this.rows = [];
+    /** @type {{button: HTMLButtonElement, pages: number[], title: string}[]} */
+    this.groups = [];
     /** @type {HTMLElement | null} */
     let group = null;
     let issue = "";
     this.pages.forEach((page, index) => {
       if (page.issue !== issue || !group) {
         issue = page.issue;
-        group = h("section", { "aria-label": page.title }, h("h3", { title: page.title }, page.title));
+        /** @type {number[]} */
+        const pages = [];
+        const button = h("button", { type: "button", class: "link", onclick: () => this.pressGroup(pages) });
+        this.groups.push({ button, pages, title: page.title });
+        group = h("section", { "aria-label": page.title }, h("div", { class: "group-head" }, h("h3", { title: page.title }, page.title), button));
         this.list.append(group);
       }
+      this.groups[this.groups.length - 1].pages.push(index);
       const canvas = h("canvas", { width: 1, height: 1, dataset: { index }, "aria-hidden": "true" });
       const verdict = h("span", { class: "row-verdict" });
       const count = h("span", { class: "row-count" });
       const edits = h("span", { class: "row-edits", hidden: true }, icon("lettering"), h("span", { class: "visually-hidden" }, "Lettering edits"));
       const row = h(
         "button",
-        { type: "button", class: "page-row", title: `${page.label}. ${describeStatus(page)}`, onclick: () => go(index) },
+        { type: "button", class: "page-row", title: `${page.label}. ${describeStatus(page)}`, onclick: (/** @type {MouseEvent} */ event) => this.pressRow(index, event, go) },
+        h("span", { class: "row-tick", "aria-hidden": "true" }, icon("check")),
         canvas,
         h("span", { class: "row-name" }, h("span", null, shortLabel(page)), h("span", { class: `status status-${page.status}` }, STATUS[page.status])),
         h("span", { class: "row-marks" }, edits, count),
@@ -94,6 +115,78 @@ export class PageList {
     if ("requestIdleCallback" in window) requestIdleCallback(observe, { timeout: 1500 });
     else setTimeout(observe, 400);
     this.update();
+  }
+
+  // Approving several pages
+
+  /** @param {number} index @param {MouseEvent} event @param {(index: number) => void} go */
+  pressRow(index, event, go) {
+    const more = event.ctrlKey || event.metaKey;
+    if (!this.selecting && !more && !event.shiftKey) {
+      go(index);
+      return;
+    }
+    const start = this.anchor >= 0 ? this.anchor : this.current;
+    if (!this.selecting) this.setSelecting(true);
+    if (event.shiftKey && start >= 0) {
+      for (let i = Math.min(start, index); i <= Math.max(start, index); i += 1) if (!this.rows[i].row.hidden) this.selected.add(i);
+    } else if (!this.selected.delete(index)) this.selected.add(index);
+    this.anchor = index;
+    this.update();
+  }
+
+  /** @param {boolean} selecting */
+  setSelecting(selecting) {
+    this.selecting = selecting;
+    this.selected.clear();
+    this.anchor = -1;
+    this.selectButton.setAttribute("aria-pressed", String(selecting));
+    this.element.classList.toggle("selecting", selecting);
+    this.bulk.hidden = !selecting;
+    this.update();
+  }
+
+  approveSelected() {
+    if (!this.selected.size) return;
+    const chosen = [...this.selected].sort((a, b) => a - b);
+    this.setSelecting(false);
+    this.onApprove(chosen);
+  }
+
+  /** The pages of an issue that its button is about. @param {readonly number[]} pages */
+  listed(pages) {
+    const shown = pages.filter((index) => this.fits(index));
+    // Pages that need changes were judged one by one, so they aren't approved with the rest.
+    return this.selecting ? shown : shown.filter((index) => !this.isReviewed(index));
+  }
+
+  /** @param {readonly number[]} pages */
+  pressGroup(pages) {
+    const listed = this.listed(pages);
+    if (!this.selecting) {
+      this.onApprove(listed);
+      return;
+    }
+    const all = listed.every((index) => this.selected.has(index));
+    for (const index of listed) {
+      if (all) this.selected.delete(index);
+      else this.selected.add(index);
+    }
+    this.update();
+  }
+
+  updateGroups() {
+    for (const { button, pages, title } of this.groups) {
+      const listed = this.listed(pages);
+      const text = !this.selecting ? (this.filter === "all" && listed.length === pages.length ? `Approve all ${listed.length}` : `Approve remaining ${listed.length}`)
+        : listed.every((index) => this.selected.has(index)) ? "Deselect all" : "Select all";
+      button.hidden = !listed.length;
+      if (button.textContent === text) continue;
+      button.textContent = text;
+      button.setAttribute("aria-label", `${text}: ${title}`);
+    }
+    this.selectedText.textContent = `${this.selected.size} selected`;
+    this.approveButton.disabled = !this.selected.size;
   }
 
   /** @param {HTMLCanvasElement} canvas */
@@ -197,12 +290,17 @@ export class PageList {
       edits.title = plural(edited, "lettering edit");
       // The page being read stays in the list, or it would vanish as soon as it is approved.
       row.hidden = !this.fits(index) && index !== this.current;
+      // What can't be seen shouldn't be approved by mistake.
+      if (row.hidden) this.selected.delete(index);
+      if (this.selecting) row.setAttribute("aria-pressed", String(this.selected.has(index)));
+      else row.removeAttribute("aria-pressed");
       if (!row.hidden) {
         listed += 1;
         groups.add(group);
       }
     });
     for (const { group } of this.rows) group.hidden = !groups.has(group);
+    this.updateGroups();
     this.none.hidden = listed > 0;
     this.reviewed = reviewed;
     this.bar.value = reviewed;
