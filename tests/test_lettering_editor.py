@@ -12,6 +12,7 @@ import subprocess
 import sys
 import threading
 from collections.abc import Iterator, Mapping, Sequence
+from typing import Final
 
 import pytest
 
@@ -114,6 +115,46 @@ def test_shapes_match_letter_page() -> None:
     )
     print(f"{len(speech)} balloons and {len(plaques)} plaques, largest difference {difference:.3g} px")
     assert difference < 1e-6
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="needs Node.js")
+def test_dots_of_frames_match_letter_page() -> None:
+    frame = letter_page.Item("telepathy", (600, 400), ("Some words",), tail=(700, 900), frame="cream")
+    items = tuple(variations(frame))
+    for item, js in zip(items, in_javascript(items), strict=True):
+        assert furthest(js["tail"], tuple(centre for centre, _ in letter_page.thought_dots(item))) < 1e-6
+
+
+THOUGHT: Final = letter_page.Item("speech", (600, 400), ("SOME WORDS", "TO SAY"), tail=(700, 900), thought=True)
+
+
+def test_dots_follow_a_bend() -> None:
+    straight, bent = (letter_page.thought_dots(dataclasses.replace(THOUGHT, bend=bend)) for bend in (None, 0.3))
+    moved = tuple(math.dist(a, b) for (a, _), (b, _) in zip(straight, bent, strict=True))
+    assert moved[1] == max(moved)
+    assert min(moved) > 10
+
+
+@pytest.mark.parametrize("width", [14, 22, 60])
+def test_dots_grow_together(width: float) -> None:
+    dots = letter_page.thought_dots(dataclasses.replace(THOUGHT, tail_width=width))
+    assert [2 * radius for _, radius in dots] == pytest.approx([width, width * 8 / 11, width * 5 / 11])
+
+
+@pytest.mark.parametrize("width", [None, 60])
+@pytest.mark.parametrize("item", [THOUGHT, letter_page.Item("telepathy", (600, 400), ("Some words",), tail=(700, 900), frame="cream")], ids=["thought", "frame"])
+def test_a_moved_base_puts_the_first_dot_beside_the_bubble(item: letter_page.Item, width: float | None) -> None:
+    (place, radius), *_ = letter_page.thought_dots(dataclasses.replace(item, tail_from=(1200, 400), tail_width=width))
+    edge = max(x for x, _ in letter_page.thought_outline(item)) if item.thought else letter_page.outer_box(item)[2]
+    assert place[1] == pytest.approx(400)
+    assert 0 < place[0] - radius - edge < 12
+
+
+@pytest.mark.parametrize(("tail", "join"), [(None, None), ((600, 400), None), ((620, 470), None), ((700, 900), "pair")])
+def test_thoughts_without_dots(tail: letter_page.Point | None, join: str | None) -> None:
+    thought = dataclasses.replace(THOUGHT, tail=tail, join=join)
+    assert letter_page.thought_dots(thought) == ()
+    letter_page.draw_item(Image.new("RGB", (1200, 1000)), thought)
 
 
 @pytest.fixture
@@ -236,6 +277,20 @@ def test_words_that_do_not_fit_are_reported(item: letter_page.Item) -> None:
     assert not found(None)
     assert not found((900, 700))
     assert found((60, 40))
+
+
+@pytest.mark.parametrize("item", SAMPLES, ids=lambda item: item.voice)
+def test_margin_changes_the_room_around_the_words(item: letter_page.Item) -> None:
+    def area(margin: float) -> float:
+        x0, y0, x1, y1 = letter_page.outer_box(dataclasses.replace(item, margin=margin))
+        return (x1 - x0) * (y1 - y0)
+
+    assert letter_page.outer_box(dataclasses.replace(item, margin=1)) == letter_page.outer_box(item)
+    small, usual, large = map(area, (0.3, 1, 2))
+    # A frame has a smallest size, and these few words don't need more.
+    assert small <= usual <= large if item.frame else small < usual < large
+    least = letter_page.least_bubble(dataclasses.replace(item, margin=0.3))
+    assert all(a <= b for a, b in zip(least, letter_page.least_bubble(item), strict=True))
 
 
 @pytest.mark.parametrize("item", SAMPLES, ids=lambda item: item.voice)

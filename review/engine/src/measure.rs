@@ -21,6 +21,10 @@ const UNEVEN: f64 = 0.8;
 const LEAST_GAIN: f64 = 0.1;
 /// Between the words and the edge of a "bubble".
 const LEAST_ROOM: f64 = 10.0;
+/// A small margin makes it smaller.
+fn least_room(item: &Item) -> f64 {
+    LEAST_ROOM * item.margin.min(1.0)
+}
 /// Beside and above the words in a balloon.
 const LEAST_PADDING: [f64; 2] = [35.0, 26.0];
 /// 2 is an ellipse; higher numbers are squarer.
@@ -258,7 +262,7 @@ impl Block {
         } else {
             0.0
         };
-        let room = 2.0 * (LEAST_ROOM + border);
+        let room = 2.0 * (least_room(item) + border);
         [self.width + room, self.height + room]
     }
 
@@ -268,8 +272,26 @@ impl Block {
         if bubble[0] < least[0] || bubble[1] < least[1] {
             return false;
         }
-        let [a, b] = bubble.map(|length| length / 2.0 - LEAST_ROOM);
+        let [a, b] = bubble.map(|length| length / 2.0 - least_room(item));
         item.voice != Voice::Speech || self.corners().all(|[x, y]| (x / a).powf(ROUND) + (y / b).powf(ROUND) <= 1.0)
+    }
+
+    /// Whether the words fit in the item's "bubble" with the whole margin around them, give or take a pixel.
+    pub fn roomy(&self, item: &Item) -> bool {
+        let Some([w, h]) = item.bubble.map(|bubble| bubble.map(|length| length + 1.0)) else { return true };
+        let [x, y] = item.padding();
+        if item.frame.is_some() {
+            let [x0, y0, x1, y1] = FRAME_INSIDE;
+            return (self.width + 2.0 * x) / (x1 - x0) <= w / FRAME_SIZE[0] && (self.height + 2.0 * y) / (y1 - y0) <= h / FRAME_SIZE[1];
+        }
+        if item.voice != Voice::Speech {
+            let border = if item.voice == Voice::Uriel { 28.0 } else { 0.0 };
+            return self.width + 2.0 * x + border <= w && self.height + 2.0 * y + border <= h;
+        }
+        let [side, above] = LEAST_PADDING.map(|length| length * item.margin);
+        self.width / 2.0 + side <= w / 2.0
+            && self.height / 2.0 + above <= h / 2.0
+            && self.corners().all(|[across, up]| ((across + x) * 2.0 / w).powf(ROUND) + ((up + y / 2.0) * 2.0 / h).powf(ROUND) <= 1.0)
     }
 
     /// Half width and half height of a balloon: the smallest rounded one that clears every line, unless it has a "bubble".
@@ -277,12 +299,12 @@ impl Block {
         if let Some([w, h]) = item.bubble {
             return [w / 2.0, h / 2.0];
         }
-        let pad = item.voice.info().pad;
+        let pad = item.padding();
         let corners: Vec<Point> = self.corners().map(|[x, y]| [x + pad[0], y + pad[1] / 2.0]).collect();
-        let [side, above] = LEAST_PADDING;
+        let [side, above] = LEAST_PADDING.map(|length| length * item.margin);
         let first = self.height / 2.0 + above;
         // Counted as numpy.arange() does, where rounding can add a step.
-        let steps = (self.height / 2.0 + above * 3.0 - first).ceil() as usize;
+        let steps = (self.height / 2.0 + above.max(LEAST_PADDING[1]) * 3.0 - first).ceil() as usize;
         let mut best = (f64::INFINITY, self.width / 2.0 + side, first);
         for step in 0..steps {
             let b = first + step as f64;

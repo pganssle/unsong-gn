@@ -11,7 +11,7 @@ const COPY_STEP = /** @type {Point} */ ([40, 40]);
 const SPLIT_GAP = 14;  // between the two parts; letter_page.py warns about items that are closer than its GAP
 const TAIL = ["tail", "tails", "tail_from", "tail_width", "tail_behind", "bend"];
 /** What "paste style" takes over. The numbers only suit the same font. */
-const LOOK = ["style", "fill", "frame", "colour", "thought", "burst", "radio", "sms", "centred", "lowercase"], TYPE = ["size", "lead", "tracking", "swell"];
+const LOOK = ["style", "fill", "frame", "colour", "thought", "burst", "radio", "sms", "centred", "lowercase", "margin"], TYPE = ["size", "lead", "tracking", "swell"];
 
 /** What was copied. It outlives the editor, so that it can be pasted on another page. @type {{raws: readonly RawItem[]} | null} */
 let copied = null;

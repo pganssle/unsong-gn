@@ -126,9 +126,11 @@ impl Ops {
         for (centre, r) in dots.into_iter().flatten() {
             let (mut outer, mut inner) = (Path::default(), Path::default());
             outer.ellipse(centre, r);
-            inner.ellipse(centre, r - line);
             self.fill(&outer, INK);
-            self.fill(&inner, fill);
+            if r > line {
+                inner.ellipse(centre, r - line);
+                self.fill(&inner, fill);
+            }
         }
     }
 
@@ -364,7 +366,7 @@ const EFFECT_MARGIN: f64 = 1.0;
 impl Placed {
     pub fn new(fonts: &mut Fonts, item: &Item, block: &Block) -> Self {
         let [x, y] = item.at;
-        let pad = item.voice.info().pad;
+        let pad = item.padding();
         let natural = [block.width + 2.0 * pad[0], block.height + 2.0 * pad[1]];
         let around = |[w, h]: Point| [x - w / 2.0, y - h / 2.0, x + w / 2.0, y + h / 2.0];
         let mut radii = [0.0, 0.0];
@@ -476,10 +478,19 @@ impl Placed {
 
     fn drawn_tails(&self, item: &Item) -> Vec<Tail> {
         let tips = item.all_tails();
-        // The dots of a thought have no shape of their own, but the editor needs their ends.
         let dots = |tip: Point| {
-            let root = [tip[0].max(self.outer[0]).min(self.outer[2]), tip[1].max(self.outer[1]).min(self.outer[3])];
-            Tail { points: Vec::new(), tip, root, control: [(root[0] + tip[0]) / 2.0, (root[1] + tip[1]) / 2.0], width: 0.0 }
+            self.trail(item, tip).unwrap_or_else(|| {
+                // There is no room for dots, but the editor still needs the ends.
+                let root = [tip[0].max(self.outer[0]).min(self.outer[2]), tip[1].max(self.outer[1]).min(self.outer[3])];
+                Tail {
+                    points: Vec::new(),
+                    tip,
+                    root,
+                    control: [(root[0] + tip[0]) / 2.0, (root[1] + tip[1]) / 2.0],
+                    width: item.tail_width.unwrap_or(22.0),
+                    dots: None,
+                }
+            })
         };
         match item.voice {
             Voice::Speech if item.group().is_some() => item.tail.iter().map(|tip| shapes::balloon_tail(item, *tip, item.bend(), self.radii)).collect(),
@@ -495,7 +506,14 @@ impl Placed {
         }
     }
 
+    fn trail(&self, item: &Item, tip: Point) -> Option<Tail> {
+        if item.frame.is_some() { shapes::frame_dots(item, tip, self.outer) } else { shapes::thought_dots(item, tip, self.radii, &self.cloud) }
+    }
+
     fn tail_to_check(&self, item: &Item, tip: Point) -> Vec<Point> {
+        if item.has_dots() {
+            return self.trail(item, tip).map_or_else(Vec::new, |tail| shapes::checked_points(item, &tail));
+        }
         let tail = match item.voice {
             Voice::Speech => shapes::balloon_tail(item, tip, item.bend(), self.radii),
             voice if voice.is_box() && item.radio => shapes::radio_box_tail(item, tip, self.outer),
@@ -529,7 +547,7 @@ impl Placed {
                 ops.merged(std::iter::once(self.body(item)).chain(tails), fill);
                 if item.thought {
                     for tail in &self.tails {
-                        ops.dots(shapes::thought_dots(item.at, self.radii, &self.cloud, tail.tip), fill, 3.0);
+                        ops.dots(tail.dots, fill, 3.0);
                     }
                 }
             }
@@ -551,7 +569,7 @@ impl Placed {
                 if let Some(frame) = item.frame {
                     ops.image(if frame == 0 { "frames/cream.webp" } else { "frames/blue.webp" }, self.outer);
                     for tail in &self.tails {
-                        ops.dots(shapes::frame_dots(item.at, self.outer, tail.tip), FRAMES[frame].1, 2.5);
+                        ops.dots(tail.dots, FRAMES[frame].1, 2.5);
                     }
                 }
             }

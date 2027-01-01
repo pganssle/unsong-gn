@@ -33,6 +33,8 @@ pub struct Item {
     pub lead: Option<f64>,
     pub tracking: Option<f64>,
     pub bubble: Option<Point>,
+    /// Around the words, as a share of the usual one.
+    pub margin: f64,
     pub angle: f64,
     pub colour: usize,
     pub swell: f64,
@@ -177,6 +179,7 @@ impl Item {
             lead: r.size("lead"),
             tracking: r.number("tracking").map(|n| n.clamp(-1.0, 20.0)),
             bubble: r.read("bubble", |v| numbers::<2>(v).filter(|b| b.iter().all(|n| *n >= 1.0))),
+            margin: r.number("margin").unwrap_or(1.0).clamp(0.1, 3.0),
             angle: r.number("angle").unwrap_or(8.0),
             colour: r.choice("colour", EFFECTS.map(|e| e.0)).unwrap_or(0),
             swell: r.number("swell").map_or(0.2, |n| n.clamp(-20.0, 20.0)),
@@ -262,6 +265,11 @@ impl Item {
         format!("{} {}", self.voice.info().name, words::repr(&self.lines[0]))
     }
 
+    /// Beside and above the words.
+    pub fn padding(&self) -> Point {
+        self.voice.info().pad.map(|length| length * self.margin)
+    }
+
     /// The type size and the line spacing.
     pub fn type_size(&self) -> (f64, f64) {
         let voice = self.voice.info();
@@ -274,7 +282,18 @@ impl Item {
     }
 
     pub fn bend(&self) -> f64 {
-        self.bend.or(self.voice.info().bend).unwrap_or(0.0)
+        // The dots of a thought are in a straight line unless they are told otherwise.
+        let usual = if self.has_dots() { None } else { self.voice.info().bend };
+        self.bend.or(usual).unwrap_or(0.0)
+    }
+
+    /// Whether the tail is a trail of dots. Joined balloons are always plain.
+    pub fn has_dots(&self) -> bool {
+        match self.voice {
+            Voice::Speech => self.thought && self.group().is_none(),
+            Voice::Telepathy => self.frame.is_some(),
+            _ => false,
+        }
     }
 
     pub fn is_centred(&self) -> bool {

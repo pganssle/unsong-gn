@@ -176,7 +176,7 @@
 // An item is {at, radii, box, tail, tail_from, tail_width, bend}. radii and box are measured by the server, and
 // resized() changes them for an item with a "bubble".
 const Geometry = (() => {
-  const LEAST_ROOM = 10, TAIL_DEPTH = 14, ROUND = 2.7, SPEECH_BEND = 0.18;
+  const TAIL_DEPTH = 14, ROUND = 2.7, SPEECH_BEND = 0.18;
   const add = (p, q, scale = 1) => [p[0] + q[0] * scale, p[1] + q[1] * scale];
   const minus = (p, q) => add(p, q, -1);
   const dot = (p, q) => p[0] * q[0] + p[1] * q[1];
@@ -300,10 +300,12 @@ const Geometry = (() => {
   };
 
   /** The dots that lead from a telepathy frame, as [centre, radius]. */
-  const thoughtDots = ({at, tail, box: [x0, y0, x1, y1]}) => {
-    const away = minus(tail, at);
+  const thoughtDots = ({at, tail, tail_from, tail_width, bend, box: [x0, y0, x1, y1]}) => {
+    const away = minus(tail_from ?? tail, at), scale = (tail_width ?? 22) / 22;
     const edge = Math.min((x1 - x0) / 2 / Math.abs(away[0]), (y1 - y0) / 2 / Math.abs(away[1]));
-    return [[0.12, 11], [0.5, 8], [0.88, 5]].map(([share, radius]) => [add(at, away, edge + (1 - edge) * share), radius]);
+    const start = add(at, away, edge + (Math.max(scale - 1, 0) * 11 + (tail_from ? 16 : 0)) / length(away)), span = minus(tail, start);
+    return [[tail_from ? 0 : 0.12, 11], [0.5, 8], [0.88, 5]].map(([share, radius]) =>
+      [add(add(start, span, share), [-span[1], span[0]], 2 * share * (1 - share) * (bend ?? 0)), radius * scale]);
   };
 
   /** How long problems() says the tail is. */
@@ -326,7 +328,7 @@ const Geometry = (() => {
 
   const wordsFit = (info, bubble) => {
     if (bubble.some((length, i) => length < info.least[i])) return false;
-    const [a, b] = bubble.map(length => length / 2 - LEAST_ROOM);
+    const [a, b] = bubble.map(length => length / 2 - info.room);
     return info.corners.every(([x, y]) => (x / a) ** ROUND + (y / b) ** ROUND <= 1);
   };
 
@@ -448,7 +450,7 @@ const G = Geometry;
 //
 // To make another field editable, add it to FIELDS here and to EDITABLE in editor.py. Then change it with edit().
 
-const FIELDS = ["voice", "at", "lines", "from", "breaks", "split", "shout", "stress", "stands_for", "size", "lead", "tracking", "bubble",
+const FIELDS = ["voice", "at", "lines", "from", "breaks", "split", "shout", "stress", "stands_for", "size", "lead", "tracking", "bubble", "margin",
   "tail", "tail_from", "tail_width", "bend", "room", "cover", "frame", "angle", "colour", "swell", "join"];
 const SNAP = 0.1;  // bends smaller than this become straight, unless the user holds Alt
 const MERGE_TIME = 800;  // nudges closer together than this, in ms, are undone together

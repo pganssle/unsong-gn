@@ -194,6 +194,8 @@ pub struct Tail {
     pub root: Point,
     pub control: Point,
     pub width: f64,
+    /// What a thought has instead of points.
+    pub dots: Option<Dots>,
 }
 
 /// How far the edge of a balloon is from its centre in one direction.
@@ -273,7 +275,7 @@ pub fn balloon_tail(item: &Item, tip: Point, bend: f64, radii: Point) -> Tail {
         let edge = |out: f64| curve(inside(add(root, side, half * out)), add(control, side, half * 0.45 * out), tip, 40);
         edge(1.0).chain(edge(-1.0).rev()).collect()
     };
-    Tail { points, tip, root, control, width: 2.0 * half }
+    Tail { points, tip, root, control, width: 2.0 * half, dots: None }
 }
 
 /// The middle of the tail's base, the direction of the edge it is on, and half its width.
@@ -321,7 +323,7 @@ pub fn plaque_tail(item: &Item, tip: Point, bounds: Bounds) -> Tail {
     } else {
         curve(left, add(control, way, -half * 0.45), tip, 40).chain(curve(right, add(control, way, half * 0.45), tip, 40).rev()).collect()
     };
-    Tail { points, tip, root, control, width: 2.0 * half }
+    Tail { points, tip, root, control, width: 2.0 * half, dots: None }
 }
 
 pub fn radio_box_tail(item: &Item, tip: Point, outer: Bounds) -> Tail {
@@ -329,11 +331,16 @@ pub fn radio_box_tail(item: &Item, tip: Point, outer: Bounds) -> Tail {
     let toward = unit(sub(tip, root));
     let base = |out: f64| add(add(root, way, half * out), toward, -8.0);
     let points = bolt(root, tip, [base(1.0), base(-1.0)], [-toward[1], toward[0]], (half * 0.55).min(10.0));
-    Tail { points, tip, root, control: mix(root, tip, 0.5), width: 2.0 * half }
+    Tail { points, tip, root, control: mix(root, tip, 0.5), width: 2.0 * half, dots: None }
 }
 
 /// The points along a tail that must stay clear of other items. Straight edges get as many as curved ones.
 pub fn checked_points(item: &Item, tail: &Tail) -> Vec<Point> {
+    if let Some(dots) = tail.dots {
+        let around =
+            |(centre, radius): (Point, f64)| (0..8).map(move |i| f64::from(i) * TAU / 8.0).map(move |turn| add(centre, [turn.cos(), turn.sin()], radius));
+        return dots.into_iter().flat_map(around).collect();
+    }
     let [left, tip, right] = tail.points[..] else { return tail.points.clone() };
     if item.voice == Voice::Speech {
         return tail.points.clone();
@@ -344,35 +351,63 @@ pub fn checked_points(item: &Item, tail: &Tail) -> Vec<Point> {
 /// The dots that lead from a thought or a telepathy frame, as centres and radii.
 pub type Dots = [(Point, f64); 3];
 
-pub fn thought_dots(at: Point, radii: Point, cloud: &[Point], tip: Point) -> Option<Dots> {
-    let away = sub(tip, at);
-    if length(away) <= 1e-6 {
+/// How large the dots are, unless the item says how wide the first one is.
+const DOT_RADII: [f64; 3] = [11.0, 8.0, 5.0];
+/// The space between a frame and a first dot that was put at its edge.
+const DOT_GAP: f64 = 5.0;
+
+/// A trail of dots from the edge of a thought or a frame. `reach` gives the distance to that edge in one direction.
+fn trail(item: &Item, tip: Point, mut shares: [f64; 3], reach: impl Fn(Point) -> Option<f64>) -> Option<Tail> {
+    let way = unit(sub(item.tail_from.unwrap_or(tip), item.at));
+    if length(way) < 0.5 {
         return None;
     }
-    let way = unit(away);
-    if !NEWER_SHAPES {
-        let edge = add(at, way, reach(way, radii) + 26.0);
-        return Some([(0.16, 11.0), (0.54, 8.0), (0.90, 5.0)].map(|(share, r)| (mix(edge, tip, share), r)));
+    let width = item.tail_width.unwrap_or(2.0 * DOT_RADII[0]);
+    let scale = width / (2.0 * DOT_RADII[0]);
+    // Larger dots start further out.
+    let root = add(item.at, way, reach(way)? + (scale - 1.0).max(0.0) * DOT_RADII[0]);
+    if item.tail_from.is_some() {
+        // Partway to the tip, the first dot could be on top of the words.
+        shares[0] = 0.0;
     }
-    // Start beyond the furthest part of the cloud in this direction, so that no dot touches a puff.
-    let far = cloud
-        .iter()
-        .map(|p| sub(*p, at))
-        .map(|p| (p[0] * way[0] + p[1] * way[1], (p[1] * way[0] - p[0] * way[1]).abs()))
-        .filter(|(along, across)| *along > 0.0 && *across < 42.0)
-        .map(|(along, _)| along)
-        .fold(f64::NEG_INFINITY, f64::max);
-    let far = if far.is_finite() { far } else { length(radii) };
-    let edge = add(at, way, far + 16.0);
-    let span = sub(tip, edge);
-    (span[0] * way[0] + span[1] * way[1] > 20.0).then(|| [(0.18, 11.0), (0.55, 8.0), (0.90, 5.0)].map(|(share, r)| (add(edge, span, share), r)))
+    let span = sub(tip, root);
+    let bulge = [-span[1] * item.bend(), span[0] * item.bend()];
+    let mut dots = [([0.0; 2], 0.0); 3];
+    for ((dot, share), radius) in dots.iter_mut().zip(shares).zip(DOT_RADII) {
+        *dot = (add(add(root, span, share), bulge, 2.0 * share * (1.0 - share)), radius * scale);
+    }
+    Some(Tail { points: Vec::new(), tip, root, control: add(mix(root, tip, 0.5), bulge, 1.0), width, dots: Some(dots) })
 }
 
-pub fn frame_dots(at: Point, [x0, y0, x1, y1]: Bounds, tip: Point) -> Option<Dots> {
-    let away = sub(tip, at);
+pub fn thought_dots(item: &Item, tip: Point, radii: Point, cloud: &[Point]) -> Option<Tail> {
+    if !NEWER_SHAPES {
+        return trail(item, tip, [0.16, 0.54, 0.90], |way| Some(reach(way, radii) + 26.0));
+    }
+    // Start beyond the furthest part of the cloud in this direction, so that no dot touches a puff.
+    let tail = trail(item, tip, [0.18, 0.55, 0.90], |way| {
+        let far = cloud
+            .iter()
+            .map(|p| sub(*p, item.at))
+            .map(|p| (p[0] * way[0] + p[1] * way[1], (p[1] * way[0] - p[0] * way[1]).abs()))
+            .filter(|(along, across)| *along > 0.0 && *across < 42.0)
+            .map(|(along, _)| along)
+            .fold(f64::NEG_INFINITY, f64::max);
+        Some(if far.is_finite() { far } else { length(radii) } + 16.0)
+    })?;
+    // There is no room for dots if the tip is too close.
+    let span = sub(tip, tail.root);
+    let way = unit(sub(tip, item.at));
+    let room = if item.tail_from.is_some() { length(span) } else { span[0] * way[0] + span[1] * way[1] };
+    (room > 20.0).then_some(tail)
+}
+
+pub fn frame_dots(item: &Item, tip: Point, [x0, y0, x1, y1]: Bounds) -> Option<Tail> {
     let share_of = |half: f64, way: f64| if way == 0.0 { f64::INFINITY } else { (half / way).abs() };
-    let edge = share_of((x1 - x0) / 2.0, away[0]).min(share_of((y1 - y0) / 2.0, away[1]));
-    edge.is_finite().then(|| [(0.12, 11.0), (0.5, 8.0), (0.88, 5.0)].map(|(share, r)| (add(at, away, edge + (1.0 - edge) * share), r)))
+    let gap = if item.tail_from.is_some() { DOT_GAP + DOT_RADII[0] } else { 0.0 };
+    trail(item, tip, [0.12, 0.5, 0.88], |way| {
+        let edge = share_of((x1 - x0) / 2.0, way[0]).min(share_of((y1 - y0) / 2.0, way[1]));
+        edge.is_finite().then_some(edge + gap)
+    })
 }
 
 /// Turns points of a flat rectangle into points of any four-sided one, as if seen in perspective.
