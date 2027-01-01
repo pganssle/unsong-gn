@@ -25,7 +25,7 @@
  * @typedef {{tip: Point, root: Point, control: Point, width: number, length: number}} Tail
  * @typedef {{name: string, voice: string, shape: string, box: Box, outline: string, centre: Point, radii: Point | null, lines: string[],
  *   scriptWords: string[], breaks: number[] | null, size: number, lead: number, tracking: number, bend: number,
- *   least: Point, extent: Point, tails: Tail[], error: string | null, suggestedBreaks: number[] | null,
+ *   least: Point, roomy: boolean, extent: Point, tails: Tail[], error: string | null, suggestedBreaks: number[] | null,
  *   unsupported: string[]}} ItemInfo
  * @typedef {Record<string, any> & {op: string}} Op
  * @typedef {{text: string, items: number[]}} Note

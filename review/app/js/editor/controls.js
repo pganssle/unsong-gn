@@ -5,10 +5,10 @@
 // all others get a control for their type, so a field that the engine learns later works without a change here.
 /** @import {Field} from "./types.js" */
 /** @import {Session} from "./session.js" */
-import {addRegion, addTail, removeTail, setPlace, setSplit, straighten, toggleQuad, unjoin, valueOf} from "./actions.js";
+import {addRegion, addTail, filled, removeTail, setPlace, setSplit, straighten, toggleQuad, unjoin, valueOf} from "./actions.js";
 import {button, h} from "./dom.js";
 import {rounded, same} from "./geometry.js";
-import {bodyBox, resizable, tailKind, tipsOf, widestTail} from "./handles.js";
+import {bodyBox, resizable, tailKind, tipsOf, widthRange} from "./handles.js";
 import {scriptPlaces} from "./wording.js";
 
 /**
@@ -18,9 +18,9 @@ import {scriptPlaces} from "./wording.js";
  */
 
 /** Numbers that are easier to read in another unit. @type {Record<string, {scale: number, unit: string}>} */
-const UNITS = {tracking: {scale: 100, unit: "%"}, angle: {scale: 1, unit: "°"}, size: {scale: 1, unit: "px"}, lead: {scale: 1, unit: "px"}, tail_width: {scale: 1, unit: "px"}, radius: {scale: 1, unit: "px"}};
+const UNITS = {tracking: {scale: 100, unit: "%"}, margin: {scale: 100, unit: "%"}, angle: {scale: 1, unit: "°"}, size: {scale: 1, unit: "px"}, lead: {scale: 1, unit: "px"}, tail_width: {scale: 1, unit: "px"}, radius: {scale: 1, unit: "px"}};
 /** Numbers that are better found by eye than typed, and the part of their range that is any use. @type {Record<string, [number, number]>} */
-const SLIDERS = {bend: [-1, 1], tail_width: [6, 400], swell: [-1, 2], tracking: [-0.1, 0.5]};
+const SLIDERS = {bend: [-1, 1], tail_width: [6, 400], swell: [-1, 2], tracking: [-0.1, 0.5], margin: [0.1, 2]};
 /** Fields that an item can't be without. */
 const REQUIRED = new Set(["voice", "at", "lines"]);
 /** Shorter or plainer names than the schema's. @type {Record<string, string>} */
@@ -291,7 +291,7 @@ const SPECIAL = {
     const control = TYPES.number(context), {session, id} = context;
     return {node: control.node, refresh() {
       const info = id !== null ? session.info.get(id) : null, slider = control.node.querySelector("input[type=range]");
-      if (info && id !== null) slider?.setAttribute("max", String(widestTail(session.raw(id), info)));
+      if (info && id !== null) widthRange(session.raw(id), info).forEach((limit, i) => slider?.setAttribute(["min", "max"][i], String(limit)));
       control.refresh();
     }};
   },
@@ -319,11 +319,31 @@ const SPECIAL = {
   bubble(context) {
     const {session, id, set, get} = context, control = pointLike(context, ["W", "H"], numbers => numbers, value => value);
     const fit = button({text: "Fit to text", title: "Fit balloon to text", press: () => set(undefined, null)});
-    control.node.querySelector(".ed-inputs")?.append(fit);
+    const keep = button({text: "Lock size", title: "Keep this size when the text or margin changes", press: () => set(inEffect(session, context.field, id), null)});
+    const enlarge = button({text: "Fit text to balloon", title: "Make the text as large as the margin allows", press: () => { if (id !== null) session.edit([id], filled(session, id, {})); }});
+    control.node.querySelector(".ed-inputs")?.append(keep, fit, enlarge);
     return {node: control.node, refresh() {
       const info = id !== null ? session.info.get(id) : null;
       control.node.hidden = Boolean(info && id !== null && !resizable(session, session.raw(id), info));
-      fit.disabled = get() === undefined;
+      keep.hidden = get() !== undefined;
+      fit.hidden = enlarge.hidden = get() === undefined;
+      control.refresh();
+    }};
+  },
+
+  margin(context) {
+    const {session, id} = context;
+    // A balloon with a fixed size can only have another margin if its text changes size.
+    const edits = (/** @type {number | undefined} */ value) => {
+      const margin = value === 1 ? undefined : value;
+      return id !== null && session.raw(id).bubble ? filled(session, id, {margin}) : {margin};
+    };
+    const control = TYPES.number({...context,
+      set: (value, tag = "margin") => { if (id !== null) session.edit([id], edits(value), tag); },
+      attempt: value => { if (id !== null) session.try(new Map([[id, edits(value)]])); }});
+    return {node: control.node, refresh() {
+      const info = id !== null ? session.info.get(id) : null;
+      control.node.hidden = Boolean(info && id !== null && !resizable(session, session.raw(id), info));
       control.refresh();
     }};
   },
@@ -439,9 +459,9 @@ export function tailButtons(session, id) {
   }};
 }
 
-/** Whether a field of a tail means anything for an item now. @param {Session} session @param {string} id @param {string} name */
-export function tailUses(session, id, name) {
-  const info = session.info.get(id), kind = info && tailKind(session.raw(id), info);
-  return name === "tail" || name === "tails" || name === "tail_behind" ? Boolean(kind) : kind === "tail";
+/** Whether the fields of a tail mean anything for an item now. @param {Session} session @param {string} id */
+export function tailUses(session, id) {
+  const info = session.info.get(id);
+  return Boolean(info && tailKind(session.raw(id), info));
 }
 

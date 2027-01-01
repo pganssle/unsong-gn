@@ -56,7 +56,7 @@ const FRAME_NAMES: [&str; FRAMES.len()] = [FRAMES[0].0, FRAMES[1].0];
 
 const BOXES: &[&str] = &["caption", "voiceover", "verse"];
 const WITH_TAIL: &[&str] = &["speech", "uriel", "telepathy", "caption", "voiceover", "verse"];
-const SHAPED_TAIL: &[&str] = &["speech", "uriel", "caption", "voiceover", "verse"];
+const SHAPED_TAIL: &[&str] = WITH_TAIL;
 
 const FIELDS: &[Field] = &[
     Field {
@@ -164,6 +164,16 @@ const FIELDS: &[Field] = &[
         kind: Kind::Size,
         default: "null",
         range: Some((10.0, FURTHEST, 1.0)),
+        voices: &["speech", "caption", "voiceover", "telepathy", "uriel", "verse", "scripture"],
+        ..ITEM
+    },
+    Field {
+        name: "margin",
+        label: "Margin",
+        help: "Space around the words, as a share of the usual margin. In a balloon with a fixed size, the editor changes the text size to match.",
+        kind: Kind::Number,
+        default: "1",
+        range: Some((0.1, 3.0, 0.01)),
         voices: &["speech", "caption", "voiceover", "telepathy", "uriel", "verse", "scripture"],
         ..ITEM
     },
@@ -281,7 +291,7 @@ const FIELDS: &[Field] = &[
     Field {
         name: "tail_width",
         label: "Tail width",
-        help: "How wide the opening in the outline is, in page pixels.",
+        help: "How wide the opening in the outline is, in page pixels. For a thought, how wide its largest dot is.",
         kind: Kind::Number,
         default: "null",
         range: Some((1.0, 400.0, 1.0)),
@@ -295,7 +305,7 @@ const FIELDS: &[Field] = &[
         kind: Kind::Number,
         default: "null",
         range: Some((-2.0, 2.0, 0.01)),
-        voices: &["speech", "uriel"],
+        voices: &["speech", "uriel", "telepathy"],
         ..ITEM
     },
     Field {

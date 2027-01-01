@@ -43,6 +43,8 @@ Telepathy needs either "room", the inside of a frame that is already in the art,
 The tail of a speech balloon or one of Uriel's plaques curves by "bend", a share of its length to either side.
 At exactly 0 it is a plain triangle with straight edges, as a plaque's is unless it has a "bend". "tail_width" is how wide the opening in the outline is, in pixels. "tail_from" is a point that the base faces, if
 that isn't the tip.
+The dots of a thought take the same three: they follow the "bend", which is 0 unless it is given, "tail_width" is how
+wide the largest dot is, and "tail_from" is the side that they start on, with the first dot right at the edge.
 "cover" is an old box that the new one must hide completely.
 "elsewhere", next to "items", lists script lines that are lettered in some other way, such as in an open book.
 "panels", next to "items", lists the panel boxes. A box must then stay clear of the panel lines or clearly
@@ -88,6 +90,10 @@ FRAME_INSIDE: Final = (185, 230, 1350, 790)  # the part of each frame drawing th
 FRAME_FILL: Final[Mapping[str, Colour]] = {"cream": (249, 237, 212), "blue": (214, 238, 251)}
 PAGE_WIDTH: Final = 2048
 SOFTNESS: Final = 0.4  # blur in pixels, so that the lettering doesn't look sharper than the painting
+DOT_RADII: Final = (11, 8, 5)
+"""The dots that lead from a thought, from the largest to the smallest."""
+DOT_GAP: Final = 5
+"""The space between a frame and a first dot that was put at its edge."""
 USUAL_BEND: Final[Mapping[str, float]] = {"speech": 0.18, "uriel": 0}
 SS: Final = 4  # everything is drawn at four times the size, then shrunk
 INK: Final[Colour] = (30, 25, 22)
@@ -289,6 +295,7 @@ class Item:
     lead: float | None = None
     tracking: float | None = None  # None is the usual spacing for the voice
     bubble: tuple[float, float] | None = None  # None fits the words
+    margin: float = 1.0  # around the words, as a share of the usual one
     angle: float = 8
     colour: str = "cream"
     swell: float = 0.2
@@ -439,6 +446,21 @@ def line_corners(item: Item) -> tuple[Point, ...]:
     )
 
 
+def margin_of(item: Item) -> float:
+    return min(max(item.margin, 0.1), 3.0)
+
+
+def padding(item: Item) -> tuple[float, float]:
+    """Beside and above the words."""
+    voice, margin = VOICES[item.voice], margin_of(item)
+    return voice.pad_x * margin, voice.pad_y * margin
+
+
+def least_room(item: Item) -> float:
+    """The smallest space between the words and the edge of a "bubble". A small margin makes it smaller."""
+    return LEAST_ROOM * min(margin_of(item), 1)
+
+
 def least_bubble(item: Item) -> tuple[float, float]:
     """The smallest "bubble" that the block of words fits in. Those in a balloon must also clear its rounded corners."""
     width, height = text_size(item)
@@ -446,7 +468,7 @@ def least_bubble(item: Item) -> tuple[float, float]:
         picture, (x0, y0, x1, y1) = framed(item.frame), FRAME_INSIDE
         scale = max(width / (x1 - x0), height / (y1 - y0))
         return picture.width * scale, picture.height * scale
-    room = 2 * (LEAST_ROOM + (18 if item.voice == "uriel" else 4 if item.voice in BOXES else 0))
+    room = 2 * (least_room(item) + (18 if item.voice == "uriel" else 4 if item.voice in BOXES else 0))
     return width + room, height + room
 
 
@@ -456,7 +478,7 @@ def words_fit(item: Item) -> bool:
         return True
     if any(have < need for have, need in zip(item.bubble, least_bubble(item), strict=True)):
         return False
-    a, b = (length / 2 - LEAST_ROOM for length in item.bubble)
+    a, b = (length / 2 - least_room(item) for length in item.bubble)
     return item.voice != "speech" or all((x / a) ** ROUND + (y / b) ** ROUND <= 1 for x, y in line_corners(item))
 
 
@@ -464,12 +486,12 @@ def balloon_radii(item: Item) -> tuple[float, float]:
     """Half width and half height of a balloon: the smallest rounded one that clears every line, unless it has a "bubble"."""
     if item.bubble:
         return item.bubble[0] / 2, item.bubble[1] / 2
-    voice = VOICES[item.voice]
+    pad_x, pad_y = padding(item)
     width, height = text_size(item)
-    corners = tuple((x + voice.pad_x, y + voice.pad_y / 2) for x, y in line_corners(item))
+    corners = tuple((x + pad_x, y + pad_y / 2) for x, y in line_corners(item))
     options = []
-    side, above = LEAST_PADDING
-    for b in np.arange(height / 2 + above, height / 2 + above * 3, 1):
+    side, above = (length * margin_of(item) for length in LEAST_PADDING)
+    for b in np.arange(height / 2 + above, height / 2 + max(above, LEAST_PADDING[1]) * 3, 1):
         a = max(width / 2 + side, *(x / (1 - (y / b) ** ROUND) ** (1 / ROUND) for x, y in corners))
         options.append((a * b * (1 + 0.15 * abs(math.log(a / b / 1.8))), a, float(b)))
     return min(options)[1:]
@@ -554,7 +576,7 @@ def outer_box(item: Item) -> Box:
     if item.voice == "sfx":
         picture = effect(item)
         return x - picture.width / 4, y - picture.height / 4, x + picture.width / 4, y + picture.height / 4
-    voice = VOICES[item.voice]
+    pad_x, pad_y = padding(item)
     width, height = text_size(item)
     if item.voice == "speech":
         if item.thought:
@@ -565,7 +587,7 @@ def outer_box(item: Item) -> Box:
         extra = RADIO_SPIKE if item.radio else 0
         return x - a - extra, y - b - extra, x + a + extra, y + b + extra
     if item.voice in BOXES:
-        w, h = item.bubble or (width + 2 * voice.pad_x, height + 2 * voice.pad_y)
+        w, h = item.bubble or (width + 2 * pad_x, height + 2 * pad_y)
         extra = RADIO_SPIKE if item.radio else 0
         return x - extra, y - extra, x + w + extra, y + h + extra
     if item.frame:
@@ -574,7 +596,7 @@ def outer_box(item: Item) -> Box:
         mid_x, mid_y = (FRAME_INSIDE[0] + FRAME_INSIDE[2]) / 2, (FRAME_INSIDE[1] + FRAME_INSIDE[3]) / 2
         return x - mid_x * scale, y - mid_y * scale, x + (picture.width - mid_x) * scale, y + (picture.height - mid_y) * scale
     border = 14 if item.voice == "uriel" else 0  # gold line, gap and thin line
-    half_w, half_h = width / 2 + voice.pad_x + border, height / 2 + voice.pad_y + border
+    half_w, half_h = width / 2 + pad_x + border, height / 2 + pad_y + border
     if item.bubble:
         half_w, half_h = item.bubble[0] / 2, item.bubble[1] / 2
     own = x - half_w, y - half_h, x + half_w, y + half_h
@@ -600,9 +622,9 @@ def frame_scale(item: Item) -> float:
     if item.bubble:
         return item.bubble[0] / framed(item.frame).width
     width, height = text_size(item)
-    voice = VOICES[item.voice]
+    pad_x, pad_y = padding(item)
     x0, y0, x1, y1 = FRAME_INSIDE
-    return max((width + 2 * voice.pad_x) / (x1 - x0), (height + 2 * voice.pad_y) / (y1 - y0), 0.24)
+    return max((width + 2 * pad_x) / (x1 - x0), (height + 2 * pad_y) / (y1 - y0), 0.24)
 
 
 def text_centre(item: Item) -> Point:
@@ -775,7 +797,7 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
             found.append(f"{item.name}: the words don't fit in its bubble")
         if item.room:
             r, (w, h) = item.room, text_size(item)
-            if abs(item.at[0] - (r[0] + r[2]) / 2) + w / 2 + voice.pad_x > (r[2] - r[0]) / 2 or abs(item.at[1] - (r[1] + r[3]) / 2) + h / 2 + voice.pad_y > (r[3] - r[1]) / 2:
+            if abs(item.at[0] - (r[0] + r[2]) / 2) + w / 2 + padding(item)[0] > (r[2] - r[0]) / 2 or abs(item.at[1] - (r[1] + r[3]) / 2) + h / 2 + padding(item)[1] > (r[3] - r[1]) / 2:
                 found.append(f"{item.name}: doesn't fit inside its frame")
         if not (0 <= box[0] and 0 <= box[1] and box[2] <= PAGE_WIDTH and box[3] <= height):
             found.append(f"{item.name}: runs off the page")
@@ -1071,8 +1093,50 @@ def plaque_tail(item: Item, box: Box) -> tuple[Point, ...]:
     return (*curve(left, first, item.tail), *reversed(curve(right, second, item.tail)))
 
 
+def has_dots(item: Item) -> bool:
+    """Whether an item's tail is a trail of dots. Joined balloons are always plain."""
+    return bool(item.frame) if item.voice == "telepathy" else item.voice == "speech" and item.thought and not item.join
+
+
+def thought_dots(item: Item) -> tuple[tuple[Point, float], ...]:
+    """The dots that lead from a thought or a telepathy frame, as centres and radii. There are none if the tip is too close."""
+    if not (item.tail and has_dots(item)):
+        return ()
+    centre, tip = np.array(item.at, float), np.array(item.tail, float)
+    away = (np.array(item.tail_from, float) if item.tail_from else tip) - centre
+    distance = float(np.linalg.norm(away))
+    if distance <= 1e-6:
+        return ()
+    way = away / distance
+    scale = 1.0 if item.tail_width is None else item.tail_width / (2 * DOT_RADII[0])
+    spare = max(scale - 1, 0) * DOT_RADII[0]  # larger dots start further out
+    if item.frame:
+        x0, y0, x1, y1 = outer_box(item)
+        edge = min(abs((x1 - x0) / 2 / away[0]) if away[0] else math.inf, abs((y1 - y0) / 2 / away[1]) if away[1] else math.inf)
+        start, shares = centre + away * edge + way * spare, (0.12, 0.5, 0.88)
+    else:
+        # Start beyond the furthest part of the cloud in this direction, so that no dot touches a puff.
+        cloud = np.asarray(thought_outline(item), float) - centre
+        along, across = cloud @ way, np.abs(cloud[:, 1] * way[0] - cloud[:, 0] * way[1])
+        near = along[(along > 0) & (across < 42.0)]
+        reach = float(near.max()) if len(near) else float(np.hypot(*balloon_radii(item)))
+        start, shares = centre + way * (reach + 16.0 + spare), (0.18, 0.55, 0.90)
+        if float(np.linalg.norm(tip - start) if item.tail_from else (tip - start) @ way) <= 20.0:
+            return ()
+    if item.tail_from:
+        # Partway to the tip, the first dot could be on top of the words.
+        start, shares = start + way * ((DOT_GAP + DOT_RADII[0]) if item.frame else 0), (0, *shares[1:])
+    span = tip - start
+    bulge = np.array((-span[1], span[0])) * (item.bend or 0)
+    places = (start + span * share + bulge * (2 * share * (1 - share)) for share in shares)
+    return tuple(((float(x), float(y)), radius * scale) for (x, y), radius in zip(places, DOT_RADII, strict=True))
+
+
 def tail_points(item: Item) -> tuple[Point, ...]:
     """Points along the edges of an item's tail."""
+    if has_dots(item):
+        turns = np.linspace(0, 2 * math.pi, 8, endpoint=False).tolist()
+        return tuple((x + r * math.cos(turn), y + r * math.sin(turn)) for (x, y), r in thought_dots(item) for turn in turns)
     if item.voice == "speech":
         return balloon_tail(item)
     if item.voice in BOXES and item.radio:
@@ -1148,7 +1212,8 @@ def draw_item(art: Image.Image, item: Item) -> None:
         return
     reach = (*box, *(item.tail or ()))
     area = (math.floor(min(reach[0::2])) - 12, math.floor(min(reach[1::2])) - 12, math.ceil(max(reach[0::2])) + 12, math.ceil(max(reach[1::2])) + 12)
-    if (item.voice in USUAL_BEND or item.radio) and item.tail:  # a wide or strongly bent tail can bulge out further than its ends
+    dots = thought_dots(item)
+    if dots or (item.tail and not has_dots(item) and (item.voice in USUAL_BEND or item.radio)):  # a wide or strongly bent tail can bulge out further than its ends
         pts = radio_box_tail(item, box) if (item.voice in BOXES and item.radio) else tail_points(item)
         xs, ys = zip(*pts, strict=True)
         area = (min(area[0], math.floor(min(xs)) - 5), min(area[1], math.floor(min(ys)) - 5), max(area[2], math.ceil(max(xs)) + 5), max(area[3], math.ceil(max(ys)) + 5))
@@ -1166,30 +1231,16 @@ def draw_item(art: Image.Image, item: Item) -> None:
         for shape in shapes:
             draw.polygon(up(shape), fill=fill)
 
+    def draw_dots(fill: Colour, line: float) -> None:
+        for centre, radius in dots:
+            (px, py), r = up((centre,))[0], radius * SS
+            draw.ellipse((px - r, py - r, px + r, py + r), fill=fill, outline=INK, width=round(line * SS))
+
     x0, y0, x1, y1 = box
     if item.voice == "speech":
         if item.thought:
-            cloud = thought_outline(item)
-            joined_shape((cloud,), WHITE, INK, 3.5)
-            if item.tail:
-                start = np.array(item.at, float)
-                tip = np.array(item.tail, float)
-                away = tip - start
-                norm = float(np.linalg.norm(away))
-                if norm > 1e-6:
-                    u = away / norm
-                    # Find farthest cloud boundary point near direction u so dots never touch the puffs.
-                    cpts = np.asarray(cloud, float) - start
-                    proj = cpts @ u
-                    perp = np.abs(cpts[:, 0] * (-u[1]) + cpts[:, 1] * u[0])
-                    near = proj[(proj > 0) & (perp < 42.0)]
-                    edge_reach = float(near.max()) if len(near) else float(np.hypot(*balloon_radii(item)))
-                    edge_pt = start + u * (edge_reach + 16.0)
-                    span = tip - edge_pt
-                    if float(span @ u) > 20.0:
-                        for share, radius in ((0.18, 11), (0.55, 8), (0.90, 5)):
-                            (px, py), r = up((tuple(edge_pt + span * share),))[0], radius * SS
-                            draw.ellipse((px - r, py - r, px + r, py + r), fill=WHITE, outline=INK, width=round(3.0 * SS))
+            joined_shape((thought_outline(item),), WHITE, INK, 3.5)
+            draw_dots(WHITE, 3.0)
         elif item.radio:
             joined_shape((radio_balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
         else:
@@ -1221,13 +1272,7 @@ def draw_item(art: Image.Image, item: Item) -> None:
         picture = framed(item.frame).resize((round((x1 - x0) * SS), round((y1 - y0) * SS)), Image.Resampling.LANCZOS)
         left, top = up(((x0, y0),))[0]
         big.paste(picture, (round(left), round(top)), picture)
-        if item.tail:
-            start = np.array(item.at, float)
-            away = np.array(item.tail, float) - start
-            edge = min(abs((x1 - x0) / 2 / away[0]) if away[0] else math.inf, abs((y1 - y0) / 2 / away[1]) if away[1] else math.inf)
-            for share, radius in ((0.12, 11), (0.5, 8), (0.88, 5)):
-                (px, py), r = up((tuple(start + away * (edge + (1 - edge) * share)),))[0], radius * SS
-                draw.ellipse((px - r, py - r, px + r, py + r), fill=FRAME_FILL[item.frame], outline=INK, width=round(2.5 * SS))
+        draw_dots(FRAME_FILL[item.frame], 2.5)
 
     text_fill = WHITE if item.sms else INK
     cx, cy = text_centre(item)

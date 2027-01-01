@@ -42,8 +42,8 @@ const sideways = ({root, tip}) => { const [x, y] = minus(tip, root), length = Ma
 /** Whether an item draws a tail with a base and a bend, dots, or nothing. @param {RawItem} raw @param {ItemInfo} info */
 export const tailKind = (raw, info) => !info.tails.length ? null : raw.thought || info.shape === "frame" ? "dots" : "tail";
 
-/** The fields that keep a tail as wide as it is now, wherever its base goes. @param {RawItem} raw @param {ItemInfo} info */
-export const keepWidth = (raw, info) => ({tail_width: raw.tail_width ?? Math.round(info.tails[0].width)});
+/** The fields that keep a tail as wide as it is now, wherever its base goes. Dots always do. @param {RawItem} raw @param {ItemInfo} info */
+export const keepWidth = (raw, info) => tailKind(raw, info) === "dots" ? {} : ({tail_width: raw.tail_width ?? Math.round(info.tails[0].width)});
 
 /** The tips of an item's tails. "tails" replaces "tail" when both are there. @param {RawItem} raw @returns {Point[]} */
 export const tipsOf = raw => raw.tails?.length ? raw.tails : raw.tail ? [raw.tail] : [];
@@ -172,7 +172,8 @@ export function handlesOf(session, id) {
   }
 
   const kind = tailKind(raw, info);
-  if (kind === "tail") {
+  if (kind) {
+    const dots = kind === "dots", [least, most] = widthRange(raw, info);
     const {min = -1, max = 1} = session.fields.get("bend") ?? {};
     const {scale} = session.pane;
     // Handles on top of each other can't be used. The panel has the same controls, and zooming in brings them back.
@@ -182,20 +183,21 @@ export function handlesOf(session, id) {
         title: "Drag to bend the tail (Alt: no snapping)",
         drag: (subject, point, start, {free, centred}) => {
           const {[i]: from} = subject.info.tails;
-          const bend = rounded(clamp(subject.info.bend + 2 * dot(minus(point, start), sideways(from)) / Math.max(from.length, 1), min, max));
+          const bend = rounded(clamp(subject.info.bend + 2 * dot(minus(point, start), sideways(from)) / Math.max(size(minus(from.tip, from.root)), 1), min, max));
           return {bend: !free && !centred && Math.abs(bend) < STRAIGHT ? 0 : bend};
         },
         nudge: (subject, [x, y]) => ({bend: rounded(clamp(subject.info.bend + (x - y) / 100, min, max))})});
     });
     const [{root, tip, width}] = info.tails;
-    if (can("tail_width") && width * scale > ROOMY.width) {
+    // The width of a trail is the size of its largest dot, which is small, so that handle is a little further out.
+    if (can("tail_width") && (dots || width * scale > ROOMY.width)) {
       const along = sideways({root, tip, control: root, width, length: 0}), out = width / 2;
-      handles.push({name: "width", look: "width", at: add(root, along, out), cursor: "ew-resize", title: "Drag to change tail width",
+      handles.push({name: "width", look: "width", at: add(root, along, out), ...(dots && {away: add([0, 0], along, 16)}), cursor: "ew-resize", title: dots ? "Drag to change dot size" : "Drag to change tail width",
         drag: (subject, point, start) => {
           const {width: before} = subject.info.tails[0];
-          return {tail_width: Math.round(clamp(before + 2 * dot(minus(point, start), along), 6, widestTail(subject.raw, subject.info)))};
+          return {tail_width: Math.round(clamp(before + 2 * dot(minus(point, start), along), least, most))};
         },
-        nudge: (subject, step) => ({tail_width: Math.round(clamp(subject.info.tails[0].width + 2 * (step[0] - step[1]), 6, widestTail(subject.raw, subject.info)))})});
+        nudge: (subject, step) => ({tail_width: Math.round(clamp(subject.info.tails[0].width + 2 * (step[0] - step[1]), least, most))})});
     }
     if (can("tail_from")) {
       handles.push({name: "base", look: "base", at: root, cursor: "move", title: "Drag to move the tail base",
@@ -224,6 +226,9 @@ export function widestTail(raw, info) {
   const [x0, y0, x1, y1] = bodyBox(raw, info);
   return Math.round(clamp(0.8 * Math.max(x1 - x0, y1 - y0), 60, 400));
 }
+
+/** The narrowest and widest that a tail, or the largest dot of a trail, can be made. @param {RawItem} raw @param {ItemInfo} info @returns {[number, number]} */
+export const widthRange = (raw, info) => tailKind(raw, info) === "dots" ? [14, 80] : [6, widestTail(raw, info)];
 
 // ---- Rectangles ----
 

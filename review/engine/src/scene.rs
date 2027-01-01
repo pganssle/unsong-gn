@@ -136,7 +136,7 @@ impl Built {
         }
         if let Some([x0, y0, x1, y1]) = item.room {
             let away = |at: f64, low: f64, high: f64, size: f64, pad: f64| (at - (low + high) / 2.0).abs() + size / 2.0 + pad > (high - low) / 2.0;
-            if away(item.at[0], x0, x1, self.block.width, info.pad[0]) || away(item.at[1], y0, y1, self.block.height, info.pad[1]) {
+            if away(item.at[0], x0, x1, self.block.width, item.padding()[0]) || away(item.at[1], y0, y1, self.block.height, item.padding()[1]) {
                 self.problems.push(format!("{name}: doesn't fit inside its frame"));
             }
         }
@@ -198,6 +198,8 @@ impl Built {
         }
         out.push_str(",\"least\":");
         path::numbers(&mut out, &block.least_bubble(item));
+        out.push_str(",\"roomy\":");
+        out.push_str(if block.roomy(item) { "true" } else { "false" });
         out.push_str(",\"extent\":");
         path::numbers(&mut out, &[block.width, block.height]);
         out.push_str(",\"tails\":");

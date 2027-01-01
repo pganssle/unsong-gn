@@ -44,6 +44,7 @@ DRAWN: Final = 0.05  # for outlines, which are rounded and have fewer points
 # letter_page.py takes the size of a sound effect from its picture, in steps of half a pixel and with a soft edge. The
 # engine works it out from the outlines of the letters. It would need a copy of Pillow's drawing to be exact.
 EFFECT: Final = 0.8
+INK: Final = "#1e1916"
 
 # The numbers of the requests in review/engine/src/lib.rs.
 FONT_ROLES, SCHEMA, SCENE, EVEN_BREAKS, APPLY_CHANGES = range(5)
@@ -260,6 +261,23 @@ def test_least_bubbles(setting: Setting, pages: Sequence[Page]) -> None:
     assert not [found for found in least if far_apart(*found[1:], CLOSE)], advice(setting.module)
 
 
+@pytest.mark.parametrize("margin", [0.05, 0.1, 0.35, 1, 1.7, 3, 9])
+def test_margins_are_the_same(setting: Setting, margin: float) -> None:
+    module = setting.module
+    kinds = ({"voice": "speech"}, {"voice": "speech", "thought": True}, {"voice": "caption"}, {"voice": "voiceover"}, {"voice": "uriel"}, {"voice": "telepathy", "frame": "blue"})
+    texts = (["No."], ["Some words that", "go on a line", "or three."])
+    bubbles = (None, [500, 300], [190, 90])
+    items = [{**kind, "at": [900, 900], "lines": lines, "margin": margin} | ({"bubble": bubble} if bubble else {}) for kind, lines, bubble in itertools.product(kinds, texts, bubbles)]
+    (answer,) = ask([(SCENE, {"layout": {"items": items}, "script": [], "height": HEIGHT})], setting.fonts)
+    scene = expanded(answer["ok"])
+    unfit = {index for problem in scene["problems"] if "don't fit in its bubble" in problem["text"] for index in problem["items"]}
+    for i, (raw, info) in enumerate(zip(items, scene["items"], strict=True)):
+        item = module.load_item(raw, None)
+        assert not far_apart(info["least"], module.least_bubble(item), CLOSE), raw
+        assert not far_apart(info["box"], module.outer_box(item), CLOSE), raw
+        assert (i in unfit) != module.words_fit(item), raw
+
+
 def shapes_of(module: types.ModuleType, item: object) -> Iterator[Sequence[Point]]:
     """Every outline that letter_page.py draws for a balloon or a radio box, tails included."""
     if item.voice in module.BOXES:
@@ -318,6 +336,29 @@ def test_plaque_tails_are_the_same(setting: Setting, pages: Sequence[Page]) -> N
                 if far_apart((*tail["root"], tail["width"], *tail["tip"]), (*root, 2 * half, *item.tail), CLOSE):
                     wrong.append((name, tail, root, half))
     assert not wrong, advice(setting.module)
+
+
+@pytest.mark.parametrize("kind", [{"voice": "speech", "thought": True}, {"voice": "telepathy", "frame": "cream"}], ids=["thought", "frame"])
+def test_trails_of_dots_are_the_same(setting: Setting, kind: Json) -> None:
+    module = setting.module
+    base = {**kind, "at": [900, 900], "lines": ["Some words"]}
+    options = {"tail": ([1000, 1500], [300, 950], [905, 1010]), "tail_from": (None, [1400, 900], [900, 500]), "tail_width": (None, 14, 80), "bend": (None, 0, -0.4, 1)}
+    variations = tuple(dict(zip(options, values, strict=True)) for values in itertools.product(*options.values()))
+    layout = {"items": [base | {name: value for name, value in fields.items() if value is not None} for fields in variations]}
+    (answer,) = ask([(SCENE, {"layout": layout, "script": [], "height": HEIGHT, "all": True})], setting.fonts)
+    scene = expanded(answer["ok"])
+    drawn = 0
+    for raw, info, group in zip(layout["items"], scene["items"], scene["groups"], strict=True):
+        dots = module.thought_dots(module.load_item(raw, None))
+        # A circle starts at its rightmost point. The outline of a cloud is in ink too and comes first, and the words come last.
+        circles = [op["d"] for op in group["ops"] if op.get("colour") == INK]
+        circles = circles[1:-1] if "thought" in raw else circles[:-1]
+        for ((x, y), radius), circle in zip(dots, circles, strict=True):
+            start = tuple(map(float, re.findall(r"-?[\d.]+", circle)[:2]))
+            assert start == pytest.approx((x + radius, y), abs=DRAWN), raw
+        assert info["bend"] == raw.get("bend", 0)
+        drawn += len(dots)
+    assert drawn > 150
 
 
 def expected_notes(module: types.ModuleType, layout: object) -> tuple[Sequence[str], Sequence[str]]:

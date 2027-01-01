@@ -20,7 +20,7 @@ import {emphasise, markOf, wordFields} from "./wording.js";
 /** Where each field goes. A field that isn't here, such as one that the engine learns later, goes under "Other".
  * @type {{name: string, title: string, fields: string[], open?: boolean}[]} */
 const SECTIONS = [
-  {name: "look", title: "Look", open: true, fields: ["thought", "burst", "radio", "sms", "style", "fill", "frame", "colour", "size", "lead", "tracking", "swell", "radius", "angle", "bubble", "quad", "centred", "lowercase"]},
+  {name: "look", title: "Look", open: true, fields: ["thought", "burst", "radio", "sms", "style", "fill", "frame", "colour", "size", "lead", "tracking", "swell", "radius", "angle", "bubble", "margin", "quad", "centred", "lowercase"]},
   {name: "tail", title: "Tail", open: true, fields: ["bend", "tail_width", "tail_behind", "tail", "tails", "tail_from"]},
   {name: "masks", title: "Masks", fields: ["cover", "room"]},
   {name: "script", title: "Script and emphasis", fields: ["from", "stress", "shout", "split", "breaks", "stands_for"]},
@@ -225,11 +225,11 @@ export class Panel {
       for (const field of here.filter(other => !shapes.some(([shape]) => shape === other.name))) {
         const control = makeControl(contextFor(session, field, id));
         const place = name === "tail" && ["tail", "tails", "tail_from"].includes(field.name) ? numbers : node;
-        place.append(this.use(name !== "tail" ? control : {node: control.node, refresh() { control.refresh(); if (field.name !== "tail" && field.name !== "tails") control.node.hidden = !tailUses(session, id, field.name); }}, node));
+        place.append(this.use(name !== "tail" ? control : {node: control.node, refresh() { control.refresh(); if (field.name !== "tail" && field.name !== "tails") control.node.hidden = !tailUses(session, id); }}, node));
       }
       // A box only has a tail as a radio, and telepathy only with a frame around it.
       if (name === "tail") this.use({node, refresh: () => { const now = session.raw(id), shape = session.info.get(id)?.shape; node.hidden = !now.tail && ((shape === "box" && !now.radio) || shape === "none"); }});
-      if (numbers.children.length > 1) node.append(this.use({node: numbers, refresh: () => { numbers.hidden = !tailUses(session, id, "tail"); }}, node));
+      if (numbers.children.length > 1) node.append(this.use({node: numbers, refresh: () => { numbers.hidden = !tailUses(session, id); }}, node));
       parts.push(node);
     }
     if (session.readOnly) for (const node of parts) for (const input of node.querySelectorAll("input, select, textarea, button")) if (!input.closest(".ed-top")) input.disabled = true;

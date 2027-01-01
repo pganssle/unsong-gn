@@ -397,6 +397,65 @@ def test_tails(open_editor: Open) -> None:
     assert fields["bend"] == 0
 
 
+@pytest.mark.parametrize(
+    "item",
+    [
+        {"voice": "speech", "thought": True, "at": [600, 500], "lines": ["HELLO THERE,", "MY FRIEND."], "tail": [700, 1000]},
+        {"voice": "telepathy", "frame": "cream", "at": [600, 500], "lines": ["Hello there"], "tail": [700, 1000]},
+    ],
+    ids=["thought", "frame"],
+)
+def test_dots_have_the_handles_of_a_tail(open_editor: Open, item: Json) -> None:
+    editor = open_editor([item])
+    editor.click(0)
+    handle = '[data-handle="{}"] .ed-reach'.format
+    x, y = editor.middle(handle("bend-0"))
+    editor.drag((x, y), (x + 60, y))
+    bent = editor.changes[0]["fields"]
+    assert bent.keys() == {"bend"}
+    assert bent["bend"] < -0.1
+    editor.keys.press("s")
+    assert editor.changes[0]["fields"] == {"bend": 0}
+
+    x, y = editor.middle(handle("width"))
+    editor.drag((x, y), (x - 10, y))
+    assert 22 < editor.changes[0]["fields"]["tail_width"] <= 80
+
+    editor.drag(editor.middle(handle("base")), editor.on_page((1000, 500)))
+    base = editor.changes[0]["fields"]["tail_from"]
+    assert base[0] > 700
+    assert base[1] == pytest.approx(500, abs=5)
+
+
+def slide(editor: Any, field: str, value: float) -> None:
+    editor.page.locator(f'[data-field="{field}"] input[type="range"]').evaluate(
+        """(slider, value) => { slider.value = value; for (const kind of ["input", "change"]) slider.dispatchEvent(new Event(kind, {bubbles: true})); }""", value)
+
+
+@pytest.mark.parametrize("item", [SPEECH, CAPTION], ids=["speech", "caption"])
+def test_margin_resizes_the_balloon_or_else_the_text(open_editor: Open, item: Json) -> None:
+    editor = open_editor([item])
+    editor.click(0)
+    slide(editor, "margin", 50)
+    assert editor.changes[0]["fields"] == {"margin": 0.5}
+    slide(editor, "margin", 100)
+    assert not editor.changes
+
+    editor.button("Lock size")
+    locked = editor.changes[0]["fields"]
+    assert locked.keys() == {"bubble"}
+    sizes = []
+    for margin in (100, 40, 150):
+        slide(editor, "margin", margin)
+        fields = editor.changes[0]["fields"]
+        assert fields["bubble"] == locked["bubble"]
+        sizes.append(fields["size"])
+        assert editor.page.locator("input:invalid").count() == 0
+        assert editor.page.locator(".ed-verdict.bad").count() == 0
+    assert sizes[2] < sizes[0] < sizes[1]
+    assert sizes[0] == pytest.approx(item.get("size") or {"speech": 29, "caption": 31}[item["voice"]], abs=1)
+
+
 def test_resizing_stops_where_the_words_would_not_fit(open_editor: Open) -> None:
     editor = open_editor([SPEECH])
     editor.click(0)

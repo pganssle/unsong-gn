@@ -4,7 +4,7 @@
 /** @import {Region, Session} from "./session.js" */
 import {add, around, centre, clamp, minus, shifted, whole} from "./geometry.js";
 import {angleOf, bodyBox, handlesOf, movedBy, reshaped, boxHandles, tailKind, tipFields, tipsOf} from "./handles.js";
-import {changed} from "./model.js";
+import {changed, withItems} from "./model.js";
 import {WORD_FIELDS, markOf, rebroken, remarked} from "./wording.js";
 
 const NEW_REGION = [260, 180];  // the size of a rectangle that was added without drawing it
@@ -259,7 +259,7 @@ export const removeTail = (session, id, which = tipsOf(session.raw(id)).length -
 /** @param {Session} session */
 export function straighten(session) {
   const {only} = session, info = only && session.info.get(only);
-  if (!only || !info || tailKind(session.raw(only), info) !== "tail" || !session.applies("bend", info.voice)) return false;
+  if (!only || !info || !tailKind(session.raw(only), info) || !session.applies("bend", info.voice)) return false;
   session.edit([only], {bend: 0});
   return true;
 }
@@ -305,4 +305,21 @@ export function step(session, way) {
   const now = session.selected.length ? ids.indexOf(session.selected[way > 0 ? session.selected.length - 1 : 0]) : way > 0 ? -1 : ids.length;
   session.select([ids[(now + way + ids.length) % ids.length]]);
   return true;
+}
+
+/** The largest type that leaves the whole margin free in a balloon with a fixed size. Lines keep their relative distance.
+ * @param {Session} session @param {string} id @param {{margin?: number}} fields @returns {Record<string, any>} */
+export function filled(session, id, fields) {
+  // What was there before a drag, because rounding at every step of it would add up.
+  const [before] = session.ask([id], session.history.current).items;
+  if (!before) return fields;
+  const at = (/** @type {number} */ size) => ({...fields, size, lead: Math.round(size * before.lead / before.size)});
+  const fits = (/** @type {number} */ size) => session.ask([id], withItems(session.current, new Map([[id, at(size)]]))).items[0].roomy;
+  let low = 6, high = 400;
+  while (high - low > 1) {
+    const middle = (low + high) >> 1;
+    if (fits(middle)) low = middle;
+    else high = middle;
+  }
+  return at(low);
 }
