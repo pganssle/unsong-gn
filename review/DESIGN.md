@@ -213,7 +213,7 @@ it throws if the data is damaged).
          | {type: "box" | "ellipse", box: [x0, y0, x1, y1]}
          | {type: "arrow" | "line", from: [x, y], to: [x, y]}
          | {type: "pen", points: [[x, y]…]}
-         | {type: "text", at: [x, y], text}
+         | {type: "text", at: [x, y], text, size?: [width, height]}   // the font is the largest that fits
          // all with colour: "red" | "yellow" | "green" | "blue" | "magenta" | "white"
     LayoutEdit = {path, base: string, changes: Change[],  // base is the git blob hash of the layout it edits
                   names?: {[index]: string}}               // what the changed items are, for people

@@ -34,6 +34,18 @@ export function isEmpty(review) {
   return !review.summary.trim() && Object.keys(review.pages).length === 0;
 }
 
+/** @param {PageReview} entry @param {Page} page @param {import("./types.js").Verdict} verdict @returns {PageReview} */
+function judged(entry, page, verdict) {
+  const blobs = blobsOf(page);
+  // A verdict is about what is there now, but the comments stay with the pictures they were made on.
+  const comments = entry.comments.map((comment) => {
+    const blob = blobOf(entry, comment);
+    const { blob: _, ...rest } = comment;
+    return blob === blobs[comment.side] ? rest : { ...rest, blob };
+  });
+  return { ...entry, verdict, blobs, comments };
+}
+
 /** Whether the verdict was about other pictures than the ones here now. @param {PageReview | undefined} entry @param {Page} page */
 export function verdictIsStale(entry, page) {
   return Boolean(entry?.verdict) && (entry?.blobs.before !== blobsOf(page).before || entry?.blobs.after !== blobsOf(page).after);
@@ -194,16 +206,13 @@ export class Store {
 
   /** @param {Page} page @param {import("./types.js").Verdict} verdict */
   setVerdict(page, verdict) {
-    this.editPage(page, (entry) => {
-      const blobs = blobsOf(page);
-      // A verdict is about what is there now, but the comments stay with the pictures they were made on.
-      const comments = entry.comments.map((comment) => {
-        const blob = blobOf(entry, comment);
-        const { blob: _, ...rest } = comment;
-        return blob === blobs[comment.side] ? rest : { ...rest, blob };
-      });
-      return { ...entry, verdict, blobs, comments };
-    });
+    this.editPage(page, (entry) => judged(entry, page, verdict));
+  }
+
+  /** Approves several pages in one step, so that it can be undone as one. @param {readonly Page[]} pages */
+  approve(pages) {
+    const approved = pages.map((page) => [page.id, judged(this.page(page), page, "approved")]);
+    if (approved.length) this.set({ ...this.review, pages: { ...this.review.pages, ...Object.fromEntries(approved) } });
   }
 
   /** @param {Page} page @param {{side: Side, text?: string, marks?: import("./types.js").Mark[]}} content @returns {string} */

@@ -40,7 +40,7 @@ const TOOLS = [
 ];
 
 const SHORTCUTS = [
-  ["Pages", [["J / K", "Next, previous page"], ["U", "Next unreviewed page"], ["G", "Approve and go to next"], ["X", "Request changes and go to next"], ["Shift+G / X", "Approve or request changes only"]]],
+  ["Pages", [["J / K", "Next, previous page"], ["U", "Next unreviewed page"], ["G", "Approve and go to next"], ["X", "Request changes and go to next"], ["Shift+G / X", "Approve or request changes only"], ["Ctrl+click", "Select pages in the list"], ["Shift+click", "Select a range of pages"]]],
   ["Comparing", [["1", "Single page; press again to flip, hold to peek"], ["2 3 4 5", "Side by side, swipe, overlay, differences"], ["N / Shift+N", "Next, previous change"], ["R", "Outline changes"], ["+ / -", "Zoom"], ["0 / 9 / 8", "Fit page, fit width, actual size"], ["Space, or middle button", "Pan"]]],
   ["Marks", [["V C B O", "Select, pin, box, ellipse"], ["A L D T", "Arrow, line, pen, text"], ["Enter", "Edit comment, or place a mark at the center"], ["Arrow keys", "Move mark or pan (Shift: faster, Alt: resize)"], ["Shift while drawing", "Square, circle or 15° steps"], ["Shift+click with Pin", "Add to the selected comment"], ["Delete", "Delete mark"], ["Ctrl+Z / Ctrl+Shift+Z", "Undo, redo"]]],
   ["Comments", [["M", "Comment on the whole page"], ["] / [", "Next, previous comment"], ["Esc or Ctrl+Enter", "Finish editing"], ["H", "Show or hide marks"]]],
@@ -307,6 +307,12 @@ class App {
   connect() {
     const { markup, stage, store, panel } = this;
     markup.colour = settings.get("colour", "red");
+    markup.getPanels = async (page, side) => {
+      const details = await this.source.getDetails(page);
+      const { panels } = JSON.parse((side === "before" ? details?.layoutBefore : details?.layoutAfter) ?? "{}");
+      return Array.isArray(panels) ? panels.filter((panel) => Array.isArray(panel) && panel.length === 4 && panel.every(Number.isFinite)) : [];
+    };
+    this.list.onApprove = (indexes) => this.approve(indexes);
     markup.onTool = () => this.updateTools();
     markup.onSelect = (id, isNew) => {
       panel.setActive(id || null, true);
@@ -454,6 +460,12 @@ class App {
     const next = this.list.nextUnreviewed();
     if (next >= 0) this.go(next);
     else toast("All pages reviewed.", { label: "Share review", action: () => this.share() });
+  }
+
+  /** @param {readonly number[]} indexes */
+  approve(indexes) {
+    this.store.approve(indexes.map((index) => this.pages[index]));
+    toast(`${plural(indexes.length, "page")} approved.`, { label: "Undo", action: () => this.travelled(this.store.undo()) });
   }
 
   // The address
@@ -995,7 +1007,8 @@ class App {
       this.region = -1;
       this.updateRegions();
       this.drawRegions();
-    } else if (markup.active) this.selectComment(null);
+    } else if (this.list.selecting) this.list.setSelecting(false);
+    else if (markup.active) this.selectComment(null);
     else if (this.editing.open) this.toggleEditor();
     else this.closeDrawers();
   }
@@ -1027,7 +1040,7 @@ class App {
         if (next >= 0) this.go(next);
         else announce("All pages reviewed.");
       },
-      g: () => this.setVerdict("approved", !shift),
+      g: () => (this.list.selected.size ? this.list.approveSelected() : this.setVerdict("approved", !shift)),
       x: () => this.setVerdict("changes", !shift),
       n: () => this.goToRegion(shift ? -1 : 1),
       r: () => this.toggleRegions(),

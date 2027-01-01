@@ -37,7 +37,7 @@
  * @typedef {(
  *   {type: "pin", at: Point} | {type: "box" | "ellipse", box: Box} |
  *   {type: "arrow" | "line", from: Point, to: Point} |
- *   {type: "pen", points: Point[]} | {type: "text", at: Point, text: string}
+ *   {type: "pen", points: Point[]} | {type: "text", at: Point, text: string, size?: Point}
  * ) & {colour: Colour}} Mark
  */
 /**

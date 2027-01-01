@@ -4,6 +4,8 @@
 /** @import {Mark, Point, Box} from "./types.js" */
 
 export const PAGE_WIDTH = 2048;
+/** How small the box of some text can be made. */
+const LEAST_TEXT = 30;
 
 /** @param {number} value @param {number} low @param {number} high */
 export const clamp = (value, low, high) => Math.min(Math.max(value, low), high);
@@ -15,8 +17,9 @@ export const boxOf = (a, b) => [Math.min(a[0], b[0]), Math.min(a[1], b[1]), Math
 export function bounds(mark) {
   switch (mark.type) {
     case "pin":
-    case "text":
       return [...mark.at, ...mark.at];
+    case "text":
+      return [...mark.at, mark.at[0] + (mark.size?.[0] ?? 0), mark.at[1] + (mark.size?.[1] ?? 0)];
     case "arrow":
     case "line":
       return boxOf(mark.from, mark.to);
@@ -39,8 +42,12 @@ export function bounds(mark) {
 export function mapPoints(mark, change) {
   switch (mark.type) {
     case "pin":
-    case "text":
       return { ...mark, at: change(mark.at) };
+    case "text": {
+      if (!mark.size) return { ...mark, at: change(mark.at) };
+      const [x0, y0, x1, y1] = boxOf(change(mark.at), change([mark.at[0] + mark.size[0], mark.at[1] + mark.size[1]]));
+      return { ...mark, at: [x0, y0], size: [Math.max(x1 - x0, LEAST_TEXT), Math.max(y1 - y0, LEAST_TEXT)] };
+    }
     case "arrow":
     case "line":
       return { ...mark, from: change(mark.from), to: change(mark.to) };

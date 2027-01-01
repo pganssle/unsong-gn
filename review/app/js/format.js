@@ -14,7 +14,7 @@
  *   | {type: "box" | "ellipse", box: Box}
  *   | {type: "arrow" | "line", from: Point, to: Point}
  *   | {type: "pen", points: Point[]}
- *   | {type: "text", at: Point, text: string})} Mark
+ *   | {type: "text", at: Point, text: string, size?: Point})} Mark
  * @typedef {{id: string, side: "before" | "after", text: string, created: string, resolved?: boolean, marks: Mark[],
  *   blob?: string | null}} Comment  "blob" is the picture on that side when the comment was written, if it isn't the one in PageReview.blobs
  * @typedef {{index: number, fields: Record<string, any>}
@@ -220,8 +220,9 @@ class Checker {
         return {type, colour, points: points.map(entry => point(entry, `${where}.points`))};
       }
       case "text":
-        known("at", "text");
-        return {type, colour, at: point(raw.at, `${where}.at`), text: plainText(raw.text, `${where}.text`, LIMITS.markText)};
+        known("at", "text", "size");
+        return {type, colour, at: point(raw.at, `${where}.at`), text: plainText(raw.text, `${where}.text`, LIMITS.markText),
+          ...(raw.size !== undefined && {size: /** @type {Point} */ (point(raw.size, `${where}.size`).map(length => Math.max(length, 1)))})};
     }
   }
 
@@ -385,7 +386,8 @@ function compactMark(mark) {
   switch (mark.type) {
     case "box": case "ellipse": return {...mark, box: rounded(mark.box)};
     case "arrow": case "line": return {...mark, from: rounded(mark.from), to: rounded(mark.to)};
-    case "pin": case "text": return {...mark, at: rounded(mark.at)};
+    case "pin": return {...mark, at: rounded(mark.at)};
+    case "text": return {...mark, at: rounded(mark.at), ...(mark.size && {size: rounded(mark.size)})};
   }
   const points = mark.points.map(rounded).filter((p, i, all) => !i || p[0] !== all[i - 1][0] || p[1] !== all[i - 1][1]);
   let tolerance = 1, result = simplified(points, tolerance);

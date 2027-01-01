@@ -52,7 +52,7 @@ Boxes are `[left, top, right, bottom]`. If a picture has another width, multiply
     }
     Comment = {id, side: "before" | "after", text, created, resolved?, blob?, marks: Mark[]}
     Mark = {type: "pin", at} | {type: "box" | "ellipse", box} | {type: "arrow" | "line", from, to}
-         | {type: "pen", points} | {type: "text", at, text}
+         | {type: "pen", points} | {type: "text", at, text, size?}
          // and colour: red, yellow, green, blue, magenta or white
     LayoutEdit = {path, base, changes: Change[], names?}
 

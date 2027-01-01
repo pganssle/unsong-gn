@@ -279,6 +279,123 @@ def test_text_on_the_page(page: Any) -> None:
     assert page.locator(".mark .words").inner_html() != ""
 
 
+@pytest.fixture
+def with_panels(page: Any, data: Mapping[str, Any]) -> Any:
+    """The first page, with a layout that has two panels."""
+    layout = json.dumps({"panels": [[100, 100, 900, 1500], [950, 100, 1950, 1500]]})
+    details = {"layoutBefore": None, "layoutAfter": layout, "artBefore": None, "artAfter": None, "script": None}
+    changed = {**data, "pages": [{**data["pages"][0], "details": "details.json"}, *data["pages"][1:]]}
+    page.route("**/review.json", lambda route: route.fulfill(json=changed))
+    page.route("**/details.json", lambda route: route.fulfill(json=details))
+    page.reload()
+    ready(page)
+    return page
+
+
+def write(page: Any, text: str, at: tuple[float, float]) -> Mapping[str, Any]:
+    page.keyboard.press("t")
+    drag(page, at, at)
+    page.locator(".page-text").fill(text)
+    page.wait_for_timeout(150)
+    page.keyboard.press("Enter")
+    return comments(saved(page))[-1]["marks"][0]
+
+
+LONG: Final = "They should be standing at the desk here, and the lamp has to be on the other side of the room. " * 3
+
+
+@pytest.mark.parametrize(("x", "text"), [(0.2, LONG), (0.42, "the wrong hand"), (0.42, LONG)], ids=["long", "near the edge", "long and near the edge"])
+def test_text_fits_into_its_panel(with_panels: Any, x: float, text: str) -> None:
+    mark = write(with_panels, text, (x, 0.35))
+    (left, top), (width, height) = mark["at"], mark["size"]
+    panel = (100, 100, 900, 1500) if left < 925 else (950, 100, 1950, 1500)
+    assert panel[0] <= left < left + width <= panel[2]
+    assert panel[1] <= top < top + height <= panel[3]
+    plate, words = (with_panels.locator(f".mark.text .{name}").bounding_box() for name in ("plate", "words"))
+    assert plate["x"] <= words["x"]
+    assert words["x"] + words["width"] <= plate["x"] + plate["width"] + 1
+    assert words["y"] + words["height"] <= plate["y"] + plate["height"] + 2
+
+
+def test_resized_text_reflows_and_scales(page: Any) -> None:
+    mark = write(page, "one two three four five six", (0.3, 0.3))
+    lines = page.locator(".mark .words tspan")
+    size = lambda: float(page.locator(".mark .words").evaluate("text => parseFloat(text.style.fontSize)"))  # noqa: E731
+    first = size()
+    assert lines.count() == 1
+    drag_handle(page, "3", (-100, 0))
+    assert comments(saved(page))[0]["marks"][0]["size"][0] < mark["size"][0]
+    assert size() < first
+    drag_handle(page, "5", (0, 150))
+    page.wait_for_timeout(100)
+    assert lines.count() > 1
+    assert size() > first / 2
+    wide = comments(saved(page))[0]["marks"][0]["size"][0]
+    page.keyboard.press("Enter")
+    page.locator(".page-text").fill("one two three four five six seven eight nine ten")
+    page.keyboard.press("Enter")
+    assert comments(saved(page))[0]["marks"][0]["size"][0] == wide
+
+
+def test_older_text_without_a_box_can_be_resized(page: Any) -> None:
+    write(page, "crop here", (0.4, 0.4))
+    review = saved(page)
+    del comments(review)[0]["marks"][0]["size"]
+    page.evaluate("([key, value]) => localStorage.setItem(key, value)", [KEY, json.dumps(review)])
+    page.reload()
+    ready(page)
+    page.wait_for_timeout(300)
+    box = page.locator(".mark.text .plate").bounding_box()
+    page.keyboard.press("v")
+    page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+    drag_handle(page, "4", (80, 40))
+    assert min(comments(saved(page))[0]["marks"][0]["size"]) > 30
+
+
+def verdicts(page: Any) -> Mapping[int, str]:
+    return {int(name[-3:]): entry["verdict"] for name, entry in saved(page)["pages"].items()}
+
+
+def test_approves_an_issue_but_not_pages_that_need_changes(page: Any) -> None:
+    group = page.locator(".group-head .link")
+    assert group.inner_text() == "Approve all 4"
+    page.keyboard.press("Shift+X")
+    assert group.inner_text() == "Approve remaining 3"
+    group.click()
+    assert verdicts(page) == {1: "changes", 2: "approved", 3: "approved", 4: "approved"}
+    assert not group.is_visible()
+    page.locator(".toast").get_by_role("button", name="Undo").click()
+    page.wait_for_timeout(500)
+    assert verdicts(page) == {1: "changes"}
+
+
+def test_approves_selected_pages(page: Any) -> None:
+    rows = page.locator(".page-row")
+    page.locator(".page-list-tools").get_by_role("button", name="Select").click()
+    approve = page.locator(".bulk").get_by_role("button", name="Approve")
+    assert approve.is_disabled()
+    rows.nth(1).click()
+    rows.nth(3).click()
+    assert rows.nth(0).get_attribute("aria-current") == "page"
+    assert page.locator(".bulk").get_by_text("2 selected").is_visible()
+    approve.click()
+    assert verdicts(page) == {2: "approved", 4: "approved"}
+    assert not page.locator(".bulk").is_visible()
+
+
+def test_selects_with_modifier_keys(page: Any) -> None:
+    rows = page.locator(".page-row")
+    rows.nth(1).click(modifiers=["Control"])
+    rows.nth(3).click(modifiers=["Shift"])
+    assert page.locator('.page-row[aria-pressed="true"]').count() == 3
+    page.keyboard.press("Escape")
+    assert page.locator('.page-row[aria-pressed="true"]').count() == 0
+    rows.nth(2).click(modifiers=["Shift"])
+    page.locator(".group-head .link").click()
+    page.keyboard.press("g")
+    assert verdicts(page) == dict.fromkeys(range(1, 5), "approved")
+
+
 def drag_handle(page: Any, name: str, by: tuple[float, float]) -> None:
     box = page.locator(f'[data-handle="{name}"] .reach').first.bounding_box()
     x, y = box["x"] + box["width"] / 2, box["y"] + box["height"] / 2
@@ -592,4 +709,22 @@ def test_pinch_and_drawers_on_a_phone(browser: Any, site: str) -> None:
     page.get_by_label("Comments", exact=True).first.click()
     assert page.locator(".panel").first.is_visible()
     assert page.evaluate("document.documentElement.scrollWidth") == 390
+    context.close()
+
+
+def test_approves_selected_pages_on_a_phone(browser: Any, site: str) -> None:
+    context = browser.new_context(viewport={"width": 390, "height": 844}, has_touch=True, is_mobile=True)
+    context.route("https://**", lambda route: route.fulfill(json=[]))
+    page = context.new_page()
+    page.goto(site)
+    ready(page)
+    page.get_by_label("Page list").first.tap()
+    page.locator(".page-list-tools button").tap()
+    for index in (1, 3):
+        page.locator(".page-row").nth(index).tap()
+    page.locator(".bulk").get_by_role("button", name="Approve").tap()
+    page.locator('.saved[data-state="saved"]').wait_for(state="attached")
+    page.wait_for_timeout(800)
+    review = json.loads(page.evaluate("key => localStorage.getItem(key)", KEY))
+    assert [name[-3:] for name, entry in review["pages"].items() if entry["verdict"] == "approved"] == ["002", "004"]
     context.close()
