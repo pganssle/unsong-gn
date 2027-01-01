@@ -1,0 +1,159 @@
+{
+  "art": "chapters/ch003/clean-art/page-002.png",
+  "script": [
+    "ch003",
+    2
+  ],
+  "panels": [
+    [
+      110,
+      114,
+      1937,
+      596
+    ],
+    [
+      110,
+      634,
+      1937,
+      1113
+    ],
+    [
+      110,
+      1151,
+      1937,
+      1631
+    ],
+    [
+      110,
+      1669,
+      1937,
+      2145
+    ],
+    [
+      110,
+      2183,
+      1937,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      795,
+      2345,
+      1245,
+      2775
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1390,
+        234
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Cosmic history begins deep in",
+        "the past, but shortly after the Big",
+        "Bang the universe cooled down",
+        "long enough to allow _mass_ and",
+        "the breaking of symmetry into the",
+        "laws of physics."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        158,
+        706
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Natural history begins deep in the",
+        "past, but goes into high gear billions",
+        "of years ago with the appearance",
+        "of _mitosis_, the replication process",
+        "which allowed the reproduction",
+        "and evolution of all subsequent life.",
+        "Mitosis replicates and preserves",
+        "the “genetic code” of DNA which",
+        "determines animal phenotype."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1357,
+        1236
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Human history begins deep in the",
+        "past, but goes into high gear after",
+        "the rise of the _Mesopotamians_,",
+        "history’s first civilization. Shortly",
+        "afterwards, these develop the Code",
+        "of Hammurabi, ancestor of all the",
+        "law codes and all the states and",
+        "governments that came afterwards."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        162,
+        1762
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "American history begins deep in",
+        "the past, but goes into high gear",
+        "after the American Revolution",
+        "starts in _Massachusetts_. Shortly",
+        "afterwards, the Americans ratify",
+        "the Constitution, the law of the",
+        "land."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1383,
+        2418
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The Bible begins with the creation",
+        "of the world, but experiences a",
+        "phase change marked by a man",
+        "named _Moses_, and then the",
+        "giving of the Law on Mount Sinai."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        354,
+        2796
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Each of these apparently unrelated forms of history starts deep in the past, but experiences a sudden",
+        "phase change marked by the letters M-S-S in that order, followed shortly by the establishment of",
+        "a code of laws. Maybe we should interpret this as being about a little bit more than just one guy."
+      ]
+    }
+  ]
+}

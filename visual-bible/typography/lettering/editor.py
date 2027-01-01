@@ -201,6 +201,7 @@ EDITABLE: Final[Mapping[str, Callable[[object], Value]]] = {
     "bubble": list_of(between(10, FURTHEST), 2),
     "margin": between(0.1, 3),
     "tail": point,
+    "tails": list_of(point),
     "tail_from": point,
     "tail_width": between(1, WIDEST_TAIL),
     "bend": number,
@@ -211,7 +212,16 @@ EDITABLE: Final[Mapping[str, Callable[[object], Value]]] = {
     "colour": one_of(letter_page.EFFECTS),
     "swell": between(-1, 5),
     "join": words_only,
+    "radio": flag,
+    "burst": flag,
+    "thought": flag,
+    "sms": flag,
     "tail_behind": flag,
+    "style": one_of(letter_page.BOX_STYLES),
+    "fill": one_of(letter_page.SPEECH_FILLS),
+    "centred": flag,
+    "lowercase": flag,
+    "quad": list_of(point, 4),
 }
 REQUIRED: Final = frozenset({"voice", "at"})
 
@@ -363,7 +373,7 @@ def apply_changes(text: str, changes: Sequence[Change | Removal | Insertion]) ->
         if change.value is None:
             entry.pop(change.field, None)
         else:
-            entry[change.field] = list(change.value) if isinstance(change.value, tuple) else change.value
+            entry[change.field] = json.loads(json.dumps(change.value))
     if any("lines" not in entry and "from" not in entry for entry in rewritten):
         raise ValueError("An item would have no words.")
     result = functools.reduce(apply_change, changes, text)
@@ -378,7 +388,7 @@ def apply_changes(text: str, changes: Sequence[Change | Removal | Insertion]) ->
 @functools.cache
 def fonts() -> Mapping[str, pathlib.Path]:
     """Every font the lettering uses, under the name that the browser asks for it by."""
-    return {"hebrew": letter_page.HEBREW_FONT} | {
+    return {"hebrew": letter_page.HEBREW_FONT, "music": letter_page.MUSIC_FONT, "sfx-lower": letter_page.LOWERCASE_SFX_FONT} | {
         f"{name}-{kind}": path
         for name, voice in letter_page.VOICES.items()
         for kind, path in (("regular", voice.regular), ("accent", voice.accent))
@@ -407,7 +417,7 @@ def words(item: letter_page.Item) -> Iterator[Mapping[str, object]]:
     width, height = letter_page.text_size(item)
     baseline = centre_y - height / 2 + letter_page.capital_height(item)
     for line in item.lines:
-        x = centre_x - (letter_page.line_width(line, item) if letter_page.VOICES[item.voice].centred else width) / 2
+        x = centre_x - (letter_page.line_width(line, item) if letter_page.is_centred(item) else width) / 2
         for piece in letter_page.pieces(line, item):
             yield {"x": x, "y": baseline, "text": piece.text, "font": font_names()[str(piece.font.path)], "size": piece.font.size / letter_page.SS}
             x += piece.advance / letter_page.SS

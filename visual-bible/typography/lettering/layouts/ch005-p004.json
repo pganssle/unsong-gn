@@ -1,0 +1,253 @@
+{
+  "art": "chapters/ch005/clean-art/page-004.png",
+  "script": [
+    "ch005",
+    4
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1934,
+      1043
+    ],
+    [
+      109,
+      1082,
+      1934,
+      2142
+    ],
+    [
+      109,
+      2182,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      255,
+      540,
+      395,
+      705
+    ],
+    [
+      525,
+      565,
+      650,
+      720
+    ],
+    [
+      870,
+      540,
+      1005,
+      705
+    ],
+    [
+      1010,
+      140,
+      1145,
+      555
+    ],
+    [
+      1135,
+      565,
+      1265,
+      720
+    ],
+    [
+      1460,
+      545,
+      1595,
+      705
+    ],
+    [
+      1735,
+      585,
+      1860,
+      730
+    ],
+    [
+      385,
+      1475,
+      550,
+      1675
+    ],
+    [
+      1205,
+      1260,
+      1390,
+      1450
+    ],
+    [
+      1575,
+      1450,
+      1695,
+      1590
+    ],
+    [
+      740,
+      2350,
+      995,
+      2570
+    ],
+    [
+      1235,
+      2300,
+      1520,
+      2580
+    ],
+    [
+      1210,
+      2805,
+      1470,
+      2925
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        134
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "As embarrassing as it was to ask “Hey, does a pretty girl",
+        "with blonde hair in a sort of bun who is really good at",
+        "certain kinds of weird wordplay go here?,” I sucked it",
+        "up and asked at Stanford, Berkeley, even Santa Clara,",
+        "and I got nothing. I moved on to the yeshivas, even",
+        "though most of them didn’t even admit women. Nothing."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        1104
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "One cold autumn night, after the last yeshiva, we",
+        "had gotten into an argument about the creation of the",
+        "universe, and finally agreed to take it to the bar, where I",
+        "proceeded to repay their friendliness by sitting in a corner",
+        "and not talking to anybody—when a girl walked up to",
+        "cherubic, curly-haired David and asked him to kiss her."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1243,
+        1822
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "It wasn’t my girl. My girl was short and had",
+        "blond hair in a sort of bun and spoke way",
+        "too fast. This was a tall girl with dark hair",
+        "that looked like it had rejected a mohawk",
+        "as too conformist and set forth with only",
+        "an ox and a Conestoga wagon into new",
+        "and exciting realms of weird hairstyles."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        2673
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "David apologized and said he was",
+        "a rabbinical student and not big on",
+        "kissing weird girls at bars whose",
+        "hairstyles seemed to be inspired",
+        "by the crests on species of extinct",
+        "reptiles. Or words to that effect."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        392,
+        2548
+      ],
+      "size": 25,
+      "lead": 29,
+      "lines": [
+        "Wow. A real rabbinical student.",
+        "Tell you what. If I know something",
+        "about the Bible that you don’t",
+        "know, will you kiss me?"
+      ],
+      "tail_from": [
+        595,
+        2505
+      ],
+      "tail": [
+        708,
+        2468
+      ],
+      "tail_width": 26,
+      "bend": -0.12
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1534,
+        2364
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "You don’t understand",
+        "how heavily these",
+        "people train. It’s Torah",
+        "eight hours a day since",
+        "they’re old enough",
+        "to sit up straight.",
+        "They’ve got the thing",
+        "memorized by now",
+        "and then some."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1695,
+        2852
+      ],
+      "size": 25,
+      "lead": 29,
+      "lines": [
+        "If you know something",
+        "about the Bible I don’t",
+        "know, you can do whatever",
+        "you want with me."
+      ],
+      "tail_from": [
+        1508,
+        2805
+      ],
+      "tail": [
+        1475,
+        2615
+      ],
+      "tail_width": 24,
+      "bend": -0.12
+    }
+  ]
+}

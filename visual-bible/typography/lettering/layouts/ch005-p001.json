@@ -1,0 +1,291 @@
+{
+  "art": "chapters/ch005/clean-art/page-001.png",
+  "script": [
+    "ch005",
+    1
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1198
+    ],
+    [
+      109,
+      1238,
+      1934,
+      2076
+    ],
+    [
+      109,
+      2115,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      580,
+      290,
+      1490,
+      495
+    ],
+    [
+      1385,
+      665,
+      1515,
+      815
+    ],
+    [
+      780,
+      1380,
+      900,
+      1515
+    ],
+    [
+      1400,
+      1495,
+      1525,
+      1630
+    ],
+    [
+      1230,
+      1475,
+      1390,
+      1695
+    ],
+    [
+      1495,
+      1580,
+      1640,
+      1805
+    ],
+    [
+      635,
+      2150,
+      770,
+      2300
+    ],
+    [
+      1380,
+      2430,
+      1510,
+      2570
+    ],
+    [
+      1230,
+      2525,
+      1390,
+      2755
+    ],
+    [
+      1435,
+      2660,
+      1630,
+      2870
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        42,
+        38
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "“My beloved is like a bit of information",
+        "that flows in the system.”",
+        "— _kingjamesprogramming.tumblr.com_"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1465,
+        38
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "I remember the first time",
+        "I met Ana Thurmond."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        42,
+        910
+      ],
+      "size": 32,
+      "lead": 35,
+      "lines": [
+        "I’d just been kicked out of Stanford. My mother was a wreck.",
+        "I had to get away from her. I took the first minimum wage job I",
+        "could find, a clerk position at Cash For Gold. There was a sort of",
+        "kabbalah to it, freely interchanging symbols with material reality.",
+        "I could respect that. I sat behind a register studying Talmud",
+        "and Zohar late into the night."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        1262
+      ],
+      "size": 32,
+      "lead": 35,
+      "lines": [
+        "I opened the door and caused a",
+        "stunningly beautiful girl to fall off",
+        "a stepladder. “Euphemism!” she said.",
+        "I swear to God she said “Euphemism.”"
+      ]
+    },
+    {
+      "voice": "sfx",
+      "angle": 7,
+      "size": 73,
+      "at": [
+        1415,
+        1345
+      ],
+      "lines": [
+        "CLATTER!"
+      ],
+      "tracking": 0.075
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1765,
+        1485
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "Euphemism!"
+      ],
+      "tail_from": [
+        1660,
+        1515
+      ],
+      "tail": [
+        1545,
+        1545
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        430,
+        2208
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "Are you okay?"
+      ],
+      "tail_from": [
+        545,
+        2215
+      ],
+      "tail": [
+        622,
+        2225
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        845,
+        2138
+      ],
+      "size": 32,
+      "lead": 35,
+      "lines": [
+        "She was. She was holding two big",
+        "yellow letters. I looked up at our sign.",
+        "It was missing two big yellow letters."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1055,
+        2385
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "What do you think",
+        "you’re doing?"
+      ],
+      "tail_from": [
+        905,
+        2365
+      ],
+      "tail": [
+        770,
+        2268
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1520,
+        2178
+      ],
+      "size": 32,
+      "lead": 33,
+      "lines": [
+        "I am bad at sounding",
+        "threatening, but she was",
+        "like 5’4, maybe 5’5, and",
+        "also lying on the ground",
+        "looking very ashamed,",
+        "and so putting menace",
+        "into my voice was easier",
+        "than usual."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1770,
+        2692
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "Kabbalah."
+      ],
+      "tail_from": [
+        1682,
+        2662
+      ],
+      "tail": [
+        1535,
+        2562
+      ],
+      "tail_width": 24,
+      "bend": 0
+    }
+  ]
+}

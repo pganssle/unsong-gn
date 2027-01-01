@@ -1,0 +1,218 @@
+{
+  "art": "chapters/ch003/clean-art/page-013.png",
+  "script": [
+    "ch003",
+    13
+  ],
+  "panels": [
+    [
+      109,
+      114,
+      1934,
+      1044
+    ],
+    [
+      0,
+      1082,
+      1003,
+      3072
+    ],
+    [
+      1043,
+      1082,
+      1934,
+      2144
+    ],
+    [
+      1043,
+      2182,
+      1934,
+      2960
+    ]
+  ],
+  "keep_clear": [
+    [
+      805,
+      200,
+      1150,
+      795
+    ],
+    [
+      230,
+      1410,
+      995,
+      1690
+    ],
+    [
+      1140,
+      1430,
+      1830,
+      1690
+    ],
+    [
+      1105,
+      2340,
+      1915,
+      2845
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        475,
+        272
+      ],
+      "size": 29,
+      "lead": 34,
+      "tail_from": [
+        690,
+        315
+      ],
+      "tail": [
+        810,
+        338
+      ],
+      "tail_width": 26,
+      "bend": 0,
+      "lines": [
+        "I WANT TO LEARN ABOUT",
+        "JEZUBOAD AND ALL THE OTHERS.",
+        "WILL YOU TEACH ME",
+        "THE KABBALAH?"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1632,
+        308
+      ],
+      "size": 70,
+      "lead": 80,
+      "bubble": [
+        288,
+        164
+      ],
+      "lines": [
+        "NO."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1365,
+        932
+      ],
+      "size": 29,
+      "lead": 34,
+      "tail_from": [
+        1278,
+        882
+      ],
+      "tail": [
+        1232,
+        818
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "lines": [
+        "PLEEEEEEASE?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        52,
+        1114
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "A quick calculation. If he dropped her, it would",
+        "take 4.9 seconds for her to hit the ocean surface",
+        "at a velocity of 48.5 meters per second.",
+        "Her energy at impact would be 29.4 kilojoules,",
+        "which was more than enough to break a human skull."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        42,
+        2318
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The girl’s father wouldn’t even",
+        "be angry. What had he expected,",
+        "sending her to him, flaunting a gift",
+        "no human should be able to have?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1068,
+        1104
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "If he sent her off, sooner or later she would try",
+        "something innocuous-looking and make all the",
+        "rivers in the world run uphill again. Or boil the",
+        "oceans. Or otherwise do something so horrible",
+        "it couldn’t be solved by simple things like",
+        "reloading New Zealand from a backup copy."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1068,
+        1942
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "But if he trained her, then she could boil the oceans",
+        "whenever she wanted. That was hardly an",
+        "improvement. And he hated company. And he was",
+        "very busy. There was never enough time."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1068,
+        2206
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "On the other hand, he absolutely had 4.9 seconds.",
+        "4.9 seconds and his problem could be over."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1068,
+        2862
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The thing was, he had never killed anybody before."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "art": "chapters/ch004/clean-art/page-003.png",
+  "script": [
+    "ch004",
+    3
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1934,
+      918
+    ],
+    [
+      109,
+      957,
+      1934,
+      1882
+    ],
+    [
+      109,
+      1922,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      785,
+      380,
+      1135,
+      615
+    ],
+    [
+      1200,
+      1080,
+      1805,
+      1625
+    ],
+    [
+      965,
+      1380,
+      1170,
+      1575
+    ],
+    [
+      315,
+      1445,
+      675,
+      1675
+    ],
+    [
+      330,
+      2445,
+      845,
+      2800
+    ],
+    [
+      1245,
+      2320,
+      1695,
+      2645
+    ],
+    [
+      805,
+      1955,
+      1245,
+      2945
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        136,
+        136
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "And in the end, useless.",
+        "Computers cannot speak the",
+        "hidden transcendent names of God."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1149,
+        636
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Or, well, they _can_. But nothing happens. No wave",
+        "of light crashes through their silicon brains. No",
+        "revelation fries their integrated circuits. They just",
+        "keep on beeping and clicking, oblivious. And",
+        "theoretical kabbalah has only one good",
+        "explanation: computers must lack the divine spark."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        136,
+        982
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Llull was programmed by hobbyists and academics",
+        "and had no practical utility. It was used in a few",
+        "research applications, then abandoned to any",
+        "amateur who might want to play around with it."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        136,
+        1948
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "But if someone were to come up",
+        "with a way to _give_ a computer",
+        "the divine spark, to ensoul it…"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1260,
+        1948
+      ],
+      "size": 32,
+      "lead": 37,
+      "stands_for": "Well, that person would have something producing Names a thousand times as fast as the average sweatshop. Since there are about a thousand sweatshops seeking Divine Names all over the world, that one person with his single computer would have a magical discovery rate equal to the rest of the world combined. The very least he could expect would be to become stupendously rich.",
+      "lines": [
+        "Well, that person would have something",
+        "producing Names a thousand times as fast",
+        "as the average sweatshop. Since there are",
+        "about a thousand sweatshops seeking",
+        "Divine Names all over the world,"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1260,
+        2668
+      ],
+      "size": 32,
+      "lead": 37,
+      "stands_for": "",
+      "lines": [
+        "that one person with his single computer",
+        "would have a magical discovery rate equal",
+        "to the rest of the world combined. The very",
+        "least he could expect would be to become",
+        "stupendously rich."
+      ]
+    }
+  ]
+}

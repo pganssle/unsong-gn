@@ -1,0 +1,88 @@
+{
+  "art": "chapters/ch004/clean-art/page-004.png",
+  "script": [
+    "ch004",
+    4
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      3072
+    ]
+  ],
+  "keep_clear": [
+    [
+      755,
+      0,
+      1985,
+      1450
+    ],
+    [
+      720,
+      1165,
+      1730,
+      2650
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        34,
+        46
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "And what if, with all that money, he were",
+        "to buy a second computer? What about a",
+        "third computer? What about a giant Cray",
+        "supercomputer that thought so quickly that",
+        "it needed liquid nitrogen pumped through",
+        "it every second of every day to prevent its",
+        "manic cognition from frying its own brains?",
+        "Hooked up to hundreds of speakers in",
+        "parallel, testing millions of Names",
+        "per second?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        44,
+        2722
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "In an hour, you could gain more sorcerous",
+        "power than the entire human race had",
+        "discovered since the sky cracked.",
+        "Hire a clever mathematician to narrow the",
+        "search space, and you’d be within reach of",
+        "the Shem haMephorash itself, with the power",
+        "to remake worlds."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1412,
+        2836
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "I hadn’t just discovered an especially",
+        "long Name. I had discovered the key to",
+        "the royal road. No, don’t mock me.",
+        "This is _worth_ mixing metaphors for."
+      ]
+    }
+  ]
+}

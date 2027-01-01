@@ -1,0 +1,263 @@
+{
+  "art": "chapters/ch004/clean-art/page-001.png",
+  "script": [
+    "ch004",
+    1
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1043
+    ],
+    [
+      109,
+      1081,
+      1007,
+      2143
+    ],
+    [
+      1038,
+      1081,
+      1934,
+      2143
+    ],
+    [
+      109,
+      2182,
+      1934,
+      2960
+    ]
+  ],
+  "keep_clear": [
+    [
+      805,
+      240,
+      1045,
+      475
+    ],
+    [
+      920,
+      770,
+      1140,
+      1020
+    ],
+    [
+      1290,
+      340,
+      1465,
+      535
+    ],
+    [
+      1140,
+      580,
+      1210,
+      685
+    ],
+    [
+      1480,
+      725,
+      1560,
+      825
+    ],
+    [
+      355,
+      1365,
+      500,
+      1520
+    ],
+    [
+      740,
+      1540,
+      885,
+      1710
+    ],
+    [
+      440,
+      1995,
+      720,
+      2105
+    ],
+    [
+      1470,
+      1310,
+      1785,
+      1675
+    ],
+    [
+      1170,
+      1730,
+      1375,
+      1940
+    ],
+    [
+      710,
+      2240,
+      985,
+      2505
+    ],
+    [
+      660,
+      2800,
+      960,
+      2955
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        36,
+        34
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "“And ye shall be sorrowful, but your",
+        "sorrow shall be turned into effective",
+        "devices for computing in any direction.”",
+        "— _kingjamesprogramming.tumblr.com_"
+      ],
+      "stands_for": "CHAPTER 4: TOOLS WERE MADE AND BORN WERE HANDS — “And ye shall be sorrowful, but your sorrow shall be turned into effective devices for computing in any direction.” — kingjamesprogramming.tumblr.com"
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "centred": true,
+      "at": [
+        1744,
+        52
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "May 10, 2017.",
+        "San Jose."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        34,
+        728
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "Even before Erica finished formally",
+        "adjourning the meeting, I wove my way",
+        "through the crowd of garrulous people",
+        "and up the stairs into my bedroom.",
+        "I grabbed my laptop from the desk,",
+        "then knocked on Ana’s door.",
+        "She was there waiting for me."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        340,
+        1212
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "NOW, WHAT IS",
+        "ALL THIS ABOUT",
+        "THE WORLD?"
+      ],
+      "tail_from": [
+        380,
+        1280
+      ],
+      "tail": [
+        402,
+        1352
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1260,
+        1352
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "TODAY AT WORK,",
+        "I ACCIDENTALLY",
+        "DISCOVERED A NAME",
+        "THAT GIVES SOULS TO",
+        "NON-LIVING OBJECTS.",
+        "LIKE, NOT JUST TURNS",
+        "THEM INTO GOLEMS.",
+        "BUT ACTUAL SOULS.",
+        "NOBODY KNOWS.",
+        "WASN’T A",
+        "WORK NAME."
+      ],
+      "tail_from": [
+        1418,
+        1448
+      ],
+      "tail": [
+        1478,
+        1502
+      ],
+      "tail_width": 28,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        562,
+        2310
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "EUPHEMISM."
+      ],
+      "tail_from": [
+        648,
+        2330
+      ],
+      "tail": [
+        702,
+        2352
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1258,
+        2560
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "WAIT, A MONTH?",
+        "YOU SHOULD BE",
+        "WORLD EMPEROR",
+        "WITHIN A *WEEK!*"
+      ],
+      "tail_from": [
+        1095,
+        2515
+      ],
+      "tail": [
+        996,
+        2448
+      ],
+      "tail_width": 28,
+      "bend": -0.14
+    }
+  ]
+}

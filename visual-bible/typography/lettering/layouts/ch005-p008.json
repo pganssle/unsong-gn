@@ -1,0 +1,289 @@
+{
+  "art": "chapters/ch005/clean-art/page-008.png",
+  "script": [
+    "ch005",
+    8
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1516
+    ],
+    [
+      108,
+      1554,
+      1003,
+      2959
+    ],
+    [
+      1041,
+      1554,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      505,
+      565,
+      635,
+      720
+    ],
+    [
+      760,
+      900,
+      920,
+      1040
+    ],
+    [
+      865,
+      435,
+      1165,
+      850
+    ],
+    [
+      965,
+      750,
+      1060,
+      875
+    ],
+    [
+      1400,
+      520,
+      1620,
+      720
+    ],
+    [
+      555,
+      2095,
+      995,
+      2790
+    ],
+    [
+      165,
+      2145,
+      575,
+      2580
+    ],
+    [
+      1220,
+      2075,
+      1410,
+      2310
+    ],
+    [
+      1540,
+      2255,
+      1740,
+      2490
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        48,
+        44
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Weird Hair Girl was named Erica.",
+        "Girl Whom I Will Someday Marry was",
+        "named Ana. Together they led me",
+        "downstairs into an expansive dining room."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1082,
+        44
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "From one wall hung a banner with a big Hebrew",
+        "letter yud—tenth letter, tenth commandment, “Thou",
+        "shalt not covet,” with the obvious implications for",
+        "capitalism and wealth accumulation. The big yud was",
+        "a Stevensite symbol. These were Stevensites. It fit."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        350,
+        392
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "Welcome",
+        "to Ithaca!"
+      ],
+      "tail_from": [
+        435,
+        442
+      ],
+      "tail": [
+        435,
+        580
+      ],
+      "tail_width": 26,
+      "bend": -0.14
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1815,
+        470
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "You need",
+        "food."
+      ],
+      "tail_from": [
+        1725,
+        505
+      ],
+      "tail": [
+        1770,
+        585
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        1574
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Tolkien, Asimov, _Alphanomics_, _Kabbalah: A Modern_",
+        "_Approach_, _Gematria Since Adam_, _Arriving At Aleph_,",
+        "_The Age Of Mechanized Spirituality_—and the",
+        "collected works of Eliezer ben Moshe?!"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        1786
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "I stared at the shelf greedily. I didn’t have _half_ of",
+        "these. I hoped they weren’t too serious about the not",
+        "coveting."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1295,
+        1740
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "Hi.",
+        "I’m Aaron Smith-Teller.",
+        "Nice to meet you."
+      ],
+      "tail_from": [
+        1310,
+        1835
+      ],
+      "tail": [
+        1320,
+        2065
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1710,
+        1860
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "Brian Young.",
+        "Welcome to Ithaca."
+      ],
+      "tail_from": [
+        1695,
+        1945
+      ],
+      "tail": [
+        1665,
+        2245
+      ],
+      "tail_width": 26,
+      "bend": -0.06
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1310,
+        2758
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "So I’ve heard.",
+        "This is some kind",
+        "of group house?"
+      ],
+      "tail_from": [
+        1320,
+        2662
+      ],
+      "tail": [
+        1330,
+        2535
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1740,
+        2848
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "You could",
+        "say that."
+      ],
+      "tail_from": [
+        1732,
+        2778
+      ],
+      "tail": [
+        1725,
+        2630
+      ],
+      "tail_width": 26,
+      "bend": 0
+    }
+  ]
+}

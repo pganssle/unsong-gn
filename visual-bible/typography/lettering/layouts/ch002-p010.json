@@ -1,0 +1,239 @@
+{
+  "art": "chapters/ch002/clean-art/page-010.png",
+  "script": [
+    "ch002",
+    10
+  ],
+  "panels": [
+    [
+      105,
+      104,
+      1943,
+      822
+    ],
+    [
+      105,
+      852,
+      995,
+      1636
+    ],
+    [
+      1015,
+      852,
+      1943,
+      1636
+    ],
+    [
+      105,
+      1665,
+      1943,
+      2242
+    ],
+    [
+      105,
+      2272,
+      1943,
+      2966
+    ]
+  ],
+  "keep_clear": [
+    [
+      415,
+      360,
+      1550,
+      790
+    ],
+    [
+      420,
+      1045,
+      675,
+      1340
+    ],
+    [
+      1040,
+      1095,
+      1210,
+      1310
+    ],
+    [
+      1255,
+      1035,
+      1410,
+      1230
+    ],
+    [
+      1445,
+      905,
+      1900,
+      1405
+    ],
+    [
+      910,
+      2390,
+      1045,
+      2560
+    ],
+    [
+      1710,
+      2455,
+      1845,
+      2600
+    ],
+    [
+      155,
+      2595,
+      845,
+      2760
+    ],
+    [
+      1180,
+      2575,
+      1690,
+      2750
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        128,
+        124
+      ],
+      "lines": [
+        "Just five days ago, a cell of Unitarians much like our own had",
+        "been meeting peacefully in a home in Denver, and someone had",
+        "tipped off UNSONG, and the men in black had come for them."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        128,
+        872
+      ],
+      "lines": [
+        "Someone had spoken the Tempestuous Name."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "colour": "cream",
+      "size": 78,
+      "angle": 12,
+      "swell": 0.22,
+      "at": [
+        818,
+        1138
+      ],
+      "lines": [
+        "KRAKK"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        128,
+        1425
+      ],
+      "lines": [
+        "One of the congregants? Acting out",
+        "of shock and self-defense when he",
+        "saw the door shatter to splinters and a",
+        "dozen men pointing guns at him?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        1372,
+        1498
+      ],
+      "lines": [
+        "He spoke the Tempestuous Name,",
+        "and then the guns started shooting."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        1063,
+        2144
+      ],
+      "lines": [
+        "Two UNSONG agents and eleven Unitarians were dead."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        128,
+        2292
+      ],
+      "lines": [
+        "She even made a token reference on how",
+        "we must not let this turn us to violence,",
+        "even though she kind of liked violence and",
+        "it was hard for her to say it convincingly."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p5_erica",
+      "size": 24,
+      "lead": 29,
+      "at": [
+        1378,
+        2378
+      ],
+      "tail": [
+        1045,
+        2445
+      ],
+      "tail_from": [
+        1110,
+        2425
+      ],
+      "tail_width": 26,
+      "bend": 0,
+      "lines": [
+        "ALL I CAN SAY IS THAT THEY",
+        "KNEW WHAT THEY WERE GETTING INTO.",
+        "AND SO DO WE. WE SWORE TO SPREAD",
+        "THE THOUSAND THOUSAND NAMES OF GOD."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p5_erica",
+      "size": 24,
+      "lead": 29,
+      "at": [
+        1375,
+        2498
+      ],
+      "lines": [
+        "SO A FEW WORDS ABOUT",
+        "SECURITY FROM OUR CHOIR",
+        "DIRECTOR, BROTHER AARON."
+      ]
+    }
+  ]
+}

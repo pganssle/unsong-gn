@@ -1,102 +1,285 @@
 {
   "art": "chapters/ch005/clean-art/page-012.png",
+  "script": [
+    "ch005",
+    12
+  ],
   "panels": [
-    [109, 113, 1007, 1518],
-    [1040, 113, 1935, 1518],
-    [109, 1553, 1935, 2959]
+    [
+      109,
+      113,
+      1004,
+      1516
+    ],
+    [
+      1042,
+      113,
+      1934,
+      1516
+    ],
+    [
+      109,
+      1554,
+      925,
+      2959
+    ],
+    [
+      962,
+      1554,
+      1934,
+      2959
+    ]
   ],
   "keep_clear": [
-    [695, 420, 865, 610],
-    [630, 420, 680, 470],
-    [545, 565, 595, 620],
-    [740, 615, 785, 665],
-    [335, 500, 460, 720],
-    [195, 850, 330, 1015],
-    [395, 845, 520, 1000],
-    [1350, 470, 1620, 790],
-    [1080, 900, 1245, 1070],
-    [1610, 910, 1900, 1170],
-    [1285, 1670, 1465, 1870],
-    [1050, 1695, 1145, 1805],
-    [1595, 1670, 1690, 1785],
-    [245, 2190, 520, 2465],
-    [615, 2170, 815, 2380],
-    [1590, 2765, 1740, 2945]
+    [
+      1345,
+      405,
+      1705,
+      895
+    ],
+    [
+      1075,
+      955,
+      1265,
+      1215
+    ],
+    [
+      1600,
+      1110,
+      1895,
+      1385
+    ],
+    [
+      190,
+      915,
+      320,
+      1085
+    ],
+    [
+      345,
+      880,
+      445,
+      1020
+    ],
+    [
+      475,
+      865,
+      575,
+      1005
+    ],
+    [
+      740,
+      685,
+      895,
+      920
+    ],
+    [
+      290,
+      1945,
+      445,
+      2145
+    ],
+    [
+      680,
+      2165,
+      865,
+      2320
+    ],
+    [
+      1060,
+      2310,
+      1185,
+      2450
+    ],
+    [
+      1240,
+      2295,
+      1365,
+      2435
+    ],
+    [
+      1640,
+      2070,
+      1845,
+      2320
+    ]
   ],
   "items": [
     {
       "voice": "speech",
-      "at": [485, 228],
-      "size": 26,
-      "lead": 31,
-      "join": "p1_erica",
+      "at": [
+        525,
+        345
+      ],
+      "size": 22,
+      "lead": 26,
+      "lines": [
+        "The Purifying Name instantly kills eighteen",
+        "species of harmful bacteria, including two that",
+        "are resistant to all but the most toxic antibiotics.",
+        "But two-thirds of American hospitals have no one",
+        "licensed to use the Purifying Name. Why not?",
+        "Because they can’t afford the licensing",
+        "fees demanded by Gogmagog."
+      ],
+      "tail_from": [
+        675,
+        470
+      ],
+      "tail_width": 24,
+      "bend": -0.22,
+      "tail": [
+        785,
+        675
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1488,
+        258
+      ],
+      "size": 22,
+      "lead": 26,
       "lines": [
         "In the old days, we told ourselves",
         "that poverty was a fact of life.",
         "That there wasn’t enough food or medicine",
-        "or clothing or housing to go around."
-      ]
-    },
-    {
-      "voice": "speech",
-      "at": [785, 348],
-      "size": 26,
-      "lead": 31,
-      "join": "p1_erica",
-      "tail_from": [780, 385],
-      "tail_width": 26,
-      "bend": 0.1,
-      "tail": [775, 428],
-      "lines": [
-        "Then it was true.",
-        "Now it is false."
-      ]
-    },
-    {
-      "voice": "speech",
-      "at": [1488, 246],
-      "size": 25,
-      "lead": 30,
-      "tail_from": [1675, 345],
+        "or clothing or housing to go around.",
+        "Then it was true. Now it is false."
+      ],
+      "tail_from": [
+        1720,
+        338
+      ],
       "tail_width": 24,
-      "bend": 0.12,
-      "tail": [1625, 405],
-      "lines": [
-        "To feed the hungry or heal the sick no longer",
-        "requires scarce resources. It requires only a word.",
-        "A word that the entire international system of",
-        "governance—corporations, politicians, UNSONG—",
-        "has united to prevent the needy from ever obtaining."
+      "bend": -0.18,
+      "tail": [
+        1710,
+        505
       ]
     },
     {
       "voice": "speech",
-      "at": [550, 1715],
-      "size": 27,
-      "lead": 32,
-      "join": "p3_erica",
+      "at": [
+        1322,
+        1368
+      ],
+      "size": 22,
+      "lead": 26,
       "lines": [
-        "When Marx heard of such injustices, he",
-        "demanded we seize the means of production.",
-        "But today the means of production aren’t",
-        "factories to be seized by mobs with pitchforks."
+        "To feed the hungry or heal",
+        "the sick no longer requires scarce",
+        "resources. It requires only a word.",
+        "A word that the entire international",
+        "system of governance – corporations,",
+        "politicians, UNSONG – has united to",
+        "prevent the needy from",
+        "ever obtaining."
+      ],
+      "tail_from": [
+        1445,
+        1246
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        1478,
+        1110
       ]
     },
     {
       "voice": "speech",
-      "at": [665, 1902],
-      "size": 27,
-      "lead": 32,
-      "join": "p3_erica",
-      "tail_from": [975, 1858],
-      "tail_width": 26,
-      "bend": -0.1,
-      "tail": [1070, 1826],
+      "at": [
+        465,
+        1735
+      ],
+      "size": 22,
+      "lead": 26,
       "lines": [
-        "They’re Names, to be taken in spiritual",
-        "struggle and spread around the world until",
-        "the system crumbles of its own accord.",
-        "Thus William Blake:"
+        "86% of known Names",
+        "are held by seven big",
+        "cor – damn!"
+      ],
+      "tail_from": [
+        435,
+        1825
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        395,
+        1945
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        665,
+        1965
+      ],
+      "size": 40,
+      "angle": 9,
+      "colour": "cream",
+      "swell": 0.14,
+      "lines": [
+        "BOK-BOK-BOK"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        130,
+        2816
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Erica had dropped her balls. She",
+        "picked them back up, then continued."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p4_erica",
+      "at": [
+        1306,
+        1978
+      ],
+      "size": 21,
+      "lead": 25,
+      "lines": [
+        "86% of known Names are held by",
+        "seven big theonomic corporations.",
+        "Microprosopus. Gogmagog. Amalek.",
+        "Countenance. Tetragrammaton. ELeshon."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p4_erica",
+      "at": [
+        1318,
+        2146
+      ],
+      "size": 21,
+      "lead": 25,
+      "lines": [
+        "And Serpens, the biggest, with $174 billion",
+        "in assets. Its CEO has a net worth of $9 billion,",
+        "five beach houses scattered across the United",
+        "States, and her own private 12-seater jet."
+      ],
+      "tail_from": [
+        1560,
+        2146
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        1660,
+        2152
       ]
     }
   ]

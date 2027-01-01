@@ -1,0 +1,456 @@
+{
+  "art": "chapters/ch002/clean-art/page-015.png",
+  "script": [
+    "ch002",
+    15
+  ],
+  "panels": [
+    [
+      104,
+      105,
+      1943,
+      1010
+    ],
+    [
+      104,
+      1041,
+      1943,
+      1557
+    ],
+    [
+      104,
+      1590,
+      1943,
+      2271
+    ],
+    [
+      104,
+      2303,
+      1008,
+      2967
+    ],
+    [
+      1037,
+      2303,
+      1943,
+      2967
+    ]
+  ],
+  "keep_clear": [
+    [
+      545,
+      310,
+      715,
+      485
+    ],
+    [
+      715,
+      435,
+      935,
+      560
+    ],
+    [
+      215,
+      495,
+      355,
+      635
+    ],
+    [
+      1385,
+      545,
+      1530,
+      740
+    ],
+    [
+      1635,
+      480,
+      1845,
+      720
+    ],
+    [
+      115,
+      1145,
+      380,
+      1545
+    ],
+    [
+      428,
+      1195,
+      692,
+      1545
+    ],
+    [
+      735,
+      1170,
+      995,
+      1545
+    ],
+    [
+      1045,
+      1145,
+      1310,
+      1545
+    ],
+    [
+      1355,
+      1175,
+      1618,
+      1545
+    ],
+    [
+      1665,
+      1135,
+      1935,
+      1545
+    ],
+    [
+      340,
+      1665,
+      595,
+      1945
+    ],
+    [
+      490,
+      2045,
+      840,
+      2265
+    ],
+    [
+      1455,
+      1745,
+      1610,
+      1925
+    ],
+    [
+      210,
+      2445,
+      475,
+      2765
+    ],
+    [
+      650,
+      2450,
+      935,
+      2770
+    ],
+    [
+      1425,
+      2465,
+      1575,
+      2655
+    ],
+    [
+      1085,
+      2515,
+      1410,
+      2660
+    ],
+    [
+      1590,
+      2515,
+      1915,
+      2660
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "size": 26,
+      "lead": 31,
+      "at": [
+        350,
+        238
+      ],
+      "tail": [
+        560,
+        355
+      ],
+      "tail_from": [
+        470,
+        295
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "lines": [
+        "LET US LEARN",
+        "THE VANISHING NAME."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 35,
+      "at": [
+        1075,
+        130
+      ],
+      "lines": [
+        "There were twenty-eight of us there; twenty-seven humans",
+        "plus Pirindiel. Angels cannot sing the Names, and only",
+        "twenty of the humans were up for participating."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 35,
+      "at": [
+        946,
+        842
+      ],
+      "lines": [
+        "The Names of God are long and apparently meaningless.",
+        "If you’re not a freaky mnemonist like me, they’re hard to remember.",
+        "If you sing them to a melody, they’ll stick with you longer."
+      ]
+    },
+    {
+      "voice": "speech",
+      "size": 29,
+      "lead": 34,
+      "at": [
+        248,
+        1096
+      ],
+      "tail": [
+        248,
+        1175
+      ],
+      "tail_from": [
+        248,
+        1130
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "♪ ASAT!"
+      ]
+    },
+    {
+      "voice": "speech",
+      "size": 31,
+      "lead": 36,
+      "at": [
+        560,
+        1106
+      ],
+      "tail": [
+        535,
+        1210
+      ],
+      "tail_from": [
+        552,
+        1142
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "♪ ASAT!"
+      ]
+    },
+    {
+      "voice": "speech",
+      "size": 29,
+      "lead": 34,
+      "at": [
+        868,
+        1098
+      ],
+      "tail": [
+        868,
+        1185
+      ],
+      "tail_from": [
+        868,
+        1132
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "♪ ZAM!"
+      ]
+    },
+    {
+      "voice": "speech",
+      "size": 29,
+      "lead": 34,
+      "at": [
+        1175,
+        1096
+      ],
+      "tail": [
+        1135,
+        1210
+      ],
+      "tail_from": [
+        1155,
+        1130
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "♪ ZAM!"
+      ]
+    },
+    {
+      "voice": "speech",
+      "size": 29,
+      "lead": 34,
+      "at": [
+        1486,
+        1098
+      ],
+      "tail": [
+        1486,
+        1185
+      ],
+      "tail_from": [
+        1486,
+        1132
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "♪ RUS!"
+      ]
+    },
+    {
+      "voice": "speech",
+      "size": 27,
+      "lead": 32,
+      "at": [
+        1800,
+        1088
+      ],
+      "tail": [
+        1908,
+        1250
+      ],
+      "tail_from": [
+        1845,
+        1122
+      ],
+      "tail_width": 20,
+      "bend": 0.08,
+      "lines": [
+        "♪ RUS!"
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "blue",
+      "size": 28,
+      "lead": 31,
+      "at": [
+        920,
+        1790
+      ],
+      "tail": [
+        585,
+        1785
+      ],
+      "lines": [
+        "You’re going to finish",
+        "this quickly, skip the",
+        "food, and tell me how",
+        "you’ll become World",
+        "Emperor soon, right?"
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "cream",
+      "size": 28,
+      "lead": 29,
+      "at": [
+        1795,
+        1889
+      ],
+      "bubble": [
+        296,
+        195
+      ],
+      "tail": [
+        1595,
+        1850
+      ],
+      "lines": [
+        "Shhhh!",
+        "I’m trying to",
+        "concentrate!"
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "blue",
+      "size": 28,
+      "lead": 31,
+      "at": [
+        300,
+        2866
+      ],
+      "bubble": [
+        272,
+        166
+      ],
+      "tail": [
+        345,
+        2770
+      ],
+      "lines": [
+        "The Gospel",
+        "according",
+        "to Fluke"
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "cream",
+      "size": 28,
+      "lead": 30,
+      "at": [
+        792,
+        2876
+      ],
+      "tail": [
+        795,
+        2774
+      ],
+      "lines": [
+        "…um…Epistle to",
+        "Philemonstro.",
+        "Also, @#$% you."
+      ],
+      "bubble": [
+        292,
+        194
+      ]
+    },
+    {
+      "voice": "speech",
+      "size": 21,
+      "lead": 25,
+      "at": [
+        1490,
+        2394
+      ],
+      "tail": [
+        1495,
+        2472
+      ],
+      "tail_from": [
+        1492,
+        2442
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "lines": [
+        "ASAT-ZAM…SORRY…WHERE WERE WE?…",
+        "ASAT-ZAM-RUS-SHAN-SEVER-LAS-KYON-",
+        "DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN-DAY!"
+      ]
+    }
+  ]
+}

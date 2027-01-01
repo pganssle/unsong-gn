@@ -1,0 +1,248 @@
+{
+  "art": "chapters/ch002/clean-art/page-008.png",
+  "script": [
+    "ch002",
+    8
+  ],
+  "panels": [
+    [
+      105,
+      108,
+      938,
+      1049
+    ],
+    [
+      964,
+      108,
+      1941,
+      1049
+    ],
+    [
+      105,
+      1077,
+      1941,
+      2148
+    ],
+    [
+      105,
+      2177,
+      1942,
+      2966
+    ]
+  ],
+  "keep_clear": [
+    [
+      380,
+      255,
+      570,
+      465
+    ],
+    [
+      625,
+      355,
+      735,
+      475
+    ],
+    [
+      785,
+      675,
+      935,
+      880
+    ],
+    [
+      1105,
+      310,
+      1405,
+      625
+    ],
+    [
+      1545,
+      330,
+      1810,
+      595
+    ],
+    [
+      850,
+      1175,
+      1115,
+      1470
+    ],
+    [
+      740,
+      1470,
+      1310,
+      2145
+    ],
+    [
+      735,
+      2255,
+      1005,
+      2560
+    ],
+    [
+      575,
+      2735,
+      1135,
+      2965
+    ],
+    [
+      1340,
+      2345,
+      1465,
+      2525
+    ],
+    [
+      1545,
+      2410,
+      1690,
+      2575
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        836
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "ERICA LOWRY: our fearless leader,",
+        "and editor of the _Stevensite_",
+        "_Standard_. Also the leaseholder for",
+        "our group home. Also Ana’s cousin."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1220,
+        212
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "AARON! I WAS",
+        "WORRIED YOU WOULDN’T",
+        "MAKE IT!"
+      ],
+      "tail_from": [
+        1400,
+        232
+      ],
+      "tail": [
+        1395,
+        380
+      ],
+      "tail_width": 26,
+      "bend": -0.24
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1638,
+        878
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "STUFF HAPPENED AT WORK TODAY.",
+        "ALSO, THE CALTRAIN WAS DELAYED",
+        "IN PALO ALTO FOR LIKE TEN MINUTES,",
+        "FOR KABBALISTIC REASONS."
+      ],
+      "tail_from": [
+        1579,
+        780
+      ],
+      "tail": [
+        1600,
+        625
+      ],
+      "tail_width": 30,
+      "bend": -0.15
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "centred": true,
+      "at": [
+        132,
+        1102
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "ANA THURMOND"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        185,
+        1205
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Love of my life and partner in",
+        "Biblical whale pun telepathy."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1409,
+        2005
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "She was reading a book and",
+        "pretending to ignore everybody."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        130,
+        2200
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Bill Dodd and Karen Happick",
+        "came through the door arm in arm."
+      ]
+    },
+    {
+      "voice": "telepathy",
+      "frame": "blue",
+      "at": [
+        420,
+        2555
+      ],
+      "size": 32,
+      "lead": 38,
+      "bubble": [
+        442,
+        295
+      ],
+      "lines": [
+        "Oh no, they’ve",
+        "finally started dating.",
+        "God Most High",
+        "help them both."
+      ],
+      "tail": [
+        715,
+        2445
+      ]
+    }
+  ]
+}

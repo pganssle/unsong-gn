@@ -1,0 +1,345 @@
+{
+  "art": "chapters/ch005/clean-art/page-007.png",
+  "script": [
+    "ch005",
+    7
+  ],
+  "panels": [
+    [
+      108,
+      113,
+      1034,
+      1517
+    ],
+    [
+      1071,
+      113,
+      1934,
+      1517
+    ],
+    [
+      108,
+      1554,
+      967,
+      2959
+    ],
+    [
+      1004,
+      1554,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      315,
+      645,
+      485,
+      820
+    ],
+    [
+      690,
+      760,
+      870,
+      960
+    ],
+    [
+      1135,
+      560,
+      1335,
+      770
+    ],
+    [
+      1360,
+      740,
+      1515,
+      920
+    ],
+    [
+      1655,
+      740,
+      1835,
+      930
+    ],
+    [
+      240,
+      1945,
+      560,
+      2320
+    ],
+    [
+      600,
+      2025,
+      880,
+      2380
+    ],
+    [
+      1125,
+      2020,
+      1320,
+      2240
+    ],
+    [
+      1345,
+      2055,
+      1495,
+      2225
+    ],
+    [
+      1655,
+      2190,
+      1835,
+      2415
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        575,
+        375
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "Um. Obviously the Biblical king",
+        "Ahab is a suspect, given his namesake.",
+        "So…aha!…Ahab was visiting Jerusalem,",
+        "trying to shoot Moby Dick from there,",
+        "but it’s so far inland he couldn’t reach the",
+        "sea with his harpoon, so he ordered the",
+        "construction of a great rampart to",
+        "give him a height advantage…"
+      ],
+      "tail_from": [
+        835,
+        481
+      ],
+      "tail": [
+        840,
+        753
+      ],
+      "tail_width": 28,
+      "bend": -0.2
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1670,
+        485
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "…and to this very",
+        "day, it is known as",
+        "the Whaling Wall."
+      ],
+      "tail_from": [
+        1710,
+        565
+      ],
+      "tail": [
+        1740,
+        725
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1435,
+        1338
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "Wait. Why did I think",
+        "introducing the two of you would",
+        "be a good idea? This is the worst",
+        "thing that ever happened."
+      ],
+      "tail_from": [
+        1235,
+        1235
+      ],
+      "tail": [
+        1163,
+        874
+      ],
+      "tail_width": 26,
+      "bend": -0.32
+    },
+    {
+      "voice": "speech",
+      "at": [
+        395,
+        1698
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "And then Ahab died and",
+        "went to Hell, where there",
+        "was much whaling and",
+        "gnashing of teeth."
+      ],
+      "tail_from": [
+        395,
+        1795
+      ],
+      "tail": [
+        395,
+        1935
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        755,
+        1905
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "But it was all in",
+        "accordance with",
+        "the whale of God."
+      ],
+      "tail_from": [
+        858,
+        1969
+      ],
+      "tail": [
+        823,
+        2048
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        475,
+        2815
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "Wait. I’ve got one.",
+        "Why was the sea so noisy",
+        "after the destruction of",
+        "Sennacherib’s army?"
+      ],
+      "tail_from": [
+        375,
+        2725
+      ],
+      "tail": [
+        355,
+        2610
+      ],
+      "tail_width": 26,
+      "bend": -0.14
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1755,
+        1750
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "I got nothing."
+      ],
+      "tail_from": [
+        1820,
+        1783
+      ],
+      "tail": [
+        1789,
+        2196
+      ],
+      "tail_width": 24,
+      "bend": -0.16
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1270,
+        1865
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "Because the widows",
+        "of Ashur were loud",
+        "in their whale."
+      ],
+      "tail_from": [
+        1298,
+        1937
+      ],
+      "tail": [
+        1367,
+        2070
+      ],
+      "tail_width": 26,
+      "bend": 0.12
+    },
+    {
+      "voice": "speech",
+      "burst": true,
+      "at": [
+        1685,
+        2610
+      ],
+      "size": 22,
+      "lead": 27,
+      "lines": [
+        "*WAIT NO THAT WAS IT!*",
+        "*THAT WAS MY WHALE JOKE!*",
+        "*I SWEAR TO GOD, THAT*",
+        "*WAS MY WHALE JOKE!*"
+      ],
+      "tail_from": [
+        1715,
+        2505
+      ],
+      "tail": [
+        1748,
+        2410
+      ],
+      "tail_width": 28,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1255,
+        2825
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "This was the biggest",
+        "mistake of my life",
+        "and I hope I die."
+      ],
+      "tail_from": [
+        1215,
+        2740
+      ],
+      "tail": [
+        1204,
+        2612
+      ],
+      "tail_width": 26,
+      "bend": 0
+    }
+  ]
+}

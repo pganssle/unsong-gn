@@ -1,0 +1,149 @@
+{
+  "art": "chapters/ch002/clean-art/page-005.png",
+  "script": [
+    "ch002",
+    5
+  ],
+  "panels": [
+    [
+      105,
+      109,
+      1938,
+      814
+    ],
+    [
+      105,
+      843,
+      1938,
+      1514
+    ],
+    [
+      0,
+      1543,
+      2048,
+      3072
+    ],
+    [
+      1220,
+      2431,
+      1933,
+      2958
+    ]
+  ],
+  "keep_clear": [
+    [
+      695,
+      255,
+      855,
+      430
+    ],
+    [
+      1165,
+      190,
+      1355,
+      380
+    ],
+    [
+      335,
+      2175,
+      735,
+      2860
+    ],
+    [
+      1485,
+      2455,
+      1665,
+      2690
+    ],
+    [
+      1225,
+      2790,
+      1930,
+      2955
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        1615,
+        226
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "EXCUSE ME JUST",
+        "A MINUTE."
+      ],
+      "tail_from": [
+        1468,
+        242
+      ],
+      "tail": [
+        1368,
+        262
+      ],
+      "tail_width": 28,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        472,
+        426
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "OF COURSE."
+      ],
+      "tail_from": [
+        578,
+        412
+      ],
+      "tail": [
+        682,
+        368
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        62,
+        1582
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "He sat down on the piano bench and performed a flawless",
+        "rendition of Bach’s _Concerto I in D Minor_."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1792,
+        2605
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "[EXPLETIVE",
+        "DELETED]."
+      ],
+      "tail_from": [
+        1686,
+        2622
+      ],
+      "tail": [
+        1654,
+        2634
+      ],
+      "tail_width": 24,
+      "bend": 0
+    }
+  ]
+}

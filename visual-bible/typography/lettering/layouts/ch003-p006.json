@@ -1,0 +1,54 @@
+{
+  "art": "chapters/ch003/clean-art/page-006.png",
+  "script": ["ch003", 6],
+  "panels": [
+    [0, 0, 2048, 3072]
+  ],
+  "keep_clear": [
+    [460, 920, 1580, 2010],
+    [1340, 1455, 1560, 1660],
+    [1295, 2245, 1485, 2385]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "centred": true,
+      "at": [84, 84],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "September 29, 1990. Gulf of Mexico."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [84, 202],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "Ever since the sky cracked there has been a hurricane off the",
+        "coast of Louisiana that never moves or decays. In its eye stands",
+        "the Archangel Uriel. He is five hundred feet tall, and around him",
+        "whirl colorful streams of letters from every alphabet and syllabary",
+        "and abjad of every culture in history, making subtle and complex",
+        "geometric patterns before they disappear in bursts of rainbow light."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [970, 2736],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "Occasionally he reaches out and snatches one with his colossal hand",
+        "and inserts it elsewhere in the stream, and then rain falls, or empires",
+        "crumble, or new islands rise from the deep. Today he is doing none",
+        "of those things. Today he is looking very carefully at something",
+        "no one else can see, and talking to himself."
+      ]
+    }
+  ]
+}

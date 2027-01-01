@@ -49,6 +49,7 @@ BUNDLED: Final = (
     Font("librecaslontext", "LibreCaslonText[wght].ttf", 700, "LibreCaslonText-Bold.ttf"),
     Font("librecaslontext", "LibreCaslonText-Italic[wght].ttf", 400, "LibreCaslonText-Italic.ttf"),
     Font("ebgaramond", "EBGaramond[wght].ttf", 400, "EBGaramond-Regular.ttf"),
+    Font("ebgaramond", "EBGaramond[wght].ttf", 600, "EBGaramond-SemiBold.ttf"),
     Font("ebgaramond", "EBGaramond-Italic[wght].ttf", 400, "EBGaramond-Italic.ttf"),
     Font("notosanshebrew", "NotoSansHebrew[wdth,wght].ttf", 400, "NotoSansHebrew-Regular.ttf", (0x20, 0xA0, *range(0x590, 0x600), 0x25CC, *range(0xFB1D, 0xFB50))),
     Font("notomusic", "NotoMusic-Regular.ttf", None, "NotoMusic-Regular.ttf", (0x20, *range(0x2669, 0x2670))),
@@ -66,10 +67,12 @@ def download(folder: pathlib.Path, family: str, file: str) -> pathlib.Path:
 
 def shrink(source: pathlib.Path, weight: int | None, characters: Iterable[int], result: pathlib.Path) -> None:
     font = ttLib.TTFont(source, recalcTimestamp=False)
+    update_names = weight is not None and weight not in (400, 700)
     if weight is not None:
         axes = {axis.axisTag: axis.defaultValue for axis in font["fvar"].axes} | {"wght": weight}
-        font = instancer.instantiateVariableFont(font, axes, inplace=True)
-    options = subset.Options(layout_features=["ccmp", "locl", "calt", "liga", "clig", "rlig", "kern", "mark", "mkmk", "rvrn"], name_IDs=[0, 1, 2, 3, 4, 5, 6, 13, 14], notdef_outline=True)
+        font = instancer.instantiateVariableFont(font, axes, inplace=True, updateFontNames=update_names)
+    name_ids = [0, 1, 2, 3, 4, 5, 6, 13, 14, *( (16, 17) if update_names else () )]
+    options = subset.Options(layout_features=["ccmp", "locl", "calt", "liga", "clig", "rlig", "kern", "mark", "mkmk", "rvrn"], name_IDs=name_ids, notdef_outline=True)
     subsetter = subset.Subsetter(options)
     subsetter.populate(unicodes=characters)
     subsetter.subset(font)

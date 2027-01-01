@@ -348,7 +348,7 @@ const Wording = (() => {
   const isMark = c => c === "*" || c === "_";
 
   /** Reduce text to what has to match the script, as plain() and joined() do. */
-  const plain = text => text.replace(/([\p{L}\p{N}_]-) (?=[\p{L}\p{N}_])/gu, "$1").replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/…/g, "...").replace(/[–—]/g, "-").replaceAll("--", "-").replace(/[*_]/g, "")
+  const plain = text => text.replace(/([\p{L}\p{N}_]-) (?=[\p{L}\p{N}_])/gu, "$1").replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/…/g, "...").replace(/[–—]/g, "-").replaceAll("--", "-").replace(/[*_{}♪]/g, "")
     .replaceAll(" / ", " ").replace(/\s*\.\.\.\s*/g, "...").replace(/\s+/g, " ").trim().toUpperCase().replace(/\.$/, "");
 
   /** Each character of some text without its marks, and whether it is emphasised. Emphasis ends with its line. */

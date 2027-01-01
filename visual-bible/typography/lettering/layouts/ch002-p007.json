@@ -1,0 +1,176 @@
+{
+  "art": "chapters/ch002/clean-art/page-007.png",
+  "script": [
+    "ch002",
+    7
+  ],
+  "panels": [
+    [
+      100,
+      100,
+      1947,
+      1017
+    ],
+    [
+      100,
+      1041,
+      1011,
+      2030
+    ],
+    [
+      1036,
+      1041,
+      1947,
+      2030
+    ],
+    [
+      100,
+      2055,
+      1947,
+      2971
+    ]
+  ],
+  "keep_clear": [
+    [
+      555,
+      130,
+      730,
+      470
+    ],
+    [
+      210,
+      470,
+      855,
+      895
+    ],
+    [
+      1155,
+      340,
+      1655,
+      810
+    ],
+    [
+      1650,
+      770,
+      1920,
+      990
+    ],
+    [
+      115,
+      1325,
+      995,
+      1740
+    ],
+    [
+      1290,
+      1320,
+      1710,
+      1635
+    ],
+    [
+      1565,
+      1650,
+      1935,
+      1995
+    ],
+    [
+      455,
+      2235,
+      790,
+      2965
+    ],
+    [
+      1245,
+      2430,
+      1355,
+      2575
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        116,
+        122
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "The cracks in the sky,",
+        "the death of Reverend",
+        "Stevens, the Shrouded",
+        "Constitution; all of these",
+        "had rent what was once",
+        "a more innocent faith and",
+        "driven it underground,",
+        "forced it to change tactics."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        122,
+        1064
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "These were the new breed of",
+        "Unitarians. A host of singers, cantors,",
+        "open-sorcerors, Marxist-Lurianists,",
+        "rebels, seekers, counterculture types."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        116,
+        1860
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "All the sundry outcasts Ginsberg had called “angel-headed",
+        "hipsters burning for the ancient heavenly connection to",
+        "the starry dynamo in the machinery of night.”"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1058,
+        1650
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "Never mind that the ancient",
+        "heavenly connection had",
+        "since been definitively located",
+        "in a giant hurricane three",
+        "hundred miles off the coast of",
+        "Louisiana, or that by this point",
+        "the machinery of night was",
+        "pretty much held together with",
+        "duct tape and bubble gum."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1632,
+        2872
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "They burned still."
+      ]
+    }
+  ]
+}

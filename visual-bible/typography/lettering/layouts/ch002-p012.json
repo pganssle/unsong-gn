@@ -1,0 +1,546 @@
+{
+  "art": "chapters/ch002/clean-art/page-012.png",
+  "script": [
+    "ch002",
+    12
+  ],
+  "panels": [
+    [
+      104,
+      106,
+      1008,
+      1029
+    ],
+    [
+      1038,
+      106,
+      1943,
+      1029
+    ],
+    [
+      104,
+      1061,
+      1008,
+      1998
+    ],
+    [
+      1038,
+      1061,
+      1943,
+      1998
+    ],
+    [
+      104,
+      2029,
+      1943,
+      2967
+    ]
+  ],
+  "keep_clear": [
+    [
+      635,
+      360,
+      820,
+      605
+    ],
+    [
+      445,
+      605,
+      580,
+      770
+    ],
+    [
+      1215,
+      370,
+      1410,
+      610
+    ],
+    [
+      1460,
+      315,
+      1740,
+      625
+    ],
+    [
+      1590,
+      465,
+      1925,
+      745
+    ],
+    [
+      1655,
+      755,
+      1900,
+      1015
+    ],
+    [
+      630,
+      1300,
+      825,
+      1545
+    ],
+    [
+      145,
+      1280,
+      420,
+      1565
+    ],
+    [
+      135,
+      1715,
+      455,
+      1965
+    ],
+    [
+      400,
+      1580,
+      535,
+      1730
+    ],
+    [
+      1210,
+      1305,
+      1410,
+      1545
+    ],
+    [
+      1605,
+      1385,
+      1795,
+      1840
+    ],
+    [
+      1640,
+      1765,
+      1910,
+      1970
+    ],
+    [
+      595,
+      2270,
+      775,
+      2520
+    ],
+    [
+      295,
+      2600,
+      445,
+      2740
+    ],
+    [
+      845,
+      2640,
+      995,
+      2770
+    ],
+    [
+      1285,
+      2270,
+      1465,
+      2520
+    ],
+    [
+      1015,
+      2630,
+      1165,
+      2765
+    ],
+    [
+      1605,
+      2590,
+      1755,
+      2730
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "join": "p1_aaron",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        362,
+        206
+      ],
+      "bubble": [
+        454,
+        124
+      ],
+      "stands_for": "So, here are some things you can do if you're an idiot who wants to be caught. You can use Names in your own house. You can use Names here. You can use a Name in the same spot multiple times. And you can use a really new Name that lots of bigwigs care about.",
+      "lines": [
+        "SO, HERE ARE SOME THINGS",
+        "YOU CAN DO IF YOU’RE AN",
+        "IDIOT WHO WANTS TO BE CAUGHT:"
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p1_aaron",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        348,
+        322
+      ],
+      "bubble": [
+        450,
+        124
+      ],
+      "stands_for": "",
+      "lines": [
+        "USE NAMES IN YOUR OWN HOUSE.",
+        "USE NAMES HERE. USE A NAME IN",
+        "THE SAME SPOT MULTIPLE TIMES."
+      ],
+      "tail": [
+        632,
+        428
+      ],
+      "tail_from": [
+        530,
+        344
+      ],
+      "tail_width": 24,
+      "bend": 0.06
+    },
+    {
+      "voice": "speech",
+      "join": "p1_aaron",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        296,
+        438
+      ],
+      "bubble": [
+        332,
+        124
+      ],
+      "stands_for": "",
+      "lines": [
+        "AND USE A REALLY NEW",
+        "NAME THAT LOTS OF",
+        "BIGWIGS CARE ABOUT."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        1293,
+        203
+      ],
+      "bubble": [
+        418,
+        124
+      ],
+      "tail": [
+        1302,
+        368
+      ],
+      "stands_for": "So, here are some things I have done multiple times. Used Names I have no idea what they do. Used Names in ways that caused giant catastrophes.",
+      "lines": [
+        "SO, HERE ARE SOME THINGS I’VE",
+        "DONE MULTIPLE TIMES: USED NAMES",
+        "I HAVE NO IDEA WHAT THEY DO."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        1744,
+        214
+      ],
+      "bubble": [
+        300,
+        120
+      ],
+      "stands_for": "",
+      "lines": [
+        "USED NAMES IN WAYS",
+        "THAT CAUSED GIANT",
+        "CATASTROPHES."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 20,
+      "lead": 23,
+      "at": [
+        1312,
+        882
+      ],
+      "bubble": [
+        478,
+        208
+      ],
+      "tail": [
+        1306,
+        616
+      ],
+      "stands_for": "Used the same Name that caused a catastrophe again, just to see if it would magically work the second time, which it never does. Been something like the third person on Earth to use a Name I didn't even need, just for the adrenaline rush and street cred.",
+      "lines": [
+        "USED A CATASTROPHE NAME AGAIN",
+        "TO SEE IF IT’D MAGICALLY WORK A SECOND",
+        "TIME. IT NEVER DOES. BEEN THE THIRD",
+        "PERSON ON EARTH TO USE A NAME I DIDN’T",
+        "EVEN NEED, JUST FOR THE ADRENALINE",
+        "RUSH AND STREET CRED."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p3_top",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        354,
+        1172
+      ],
+      "bubble": [
+        304,
+        146
+      ],
+      "stands_for": "Last, remember that we can limit any damage that happens. UNSONG's got to operate within the law. No one can torture you or force information out of you. They can't even silence you without a court order.",
+      "lines": [
+        "LAST, WE CAN LIMIT",
+        "ANY DAMAGE.",
+        "UNSONG HAS TO OPERATE",
+        "WITHIN THE LAW."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p3_top",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        658,
+        1176
+      ],
+      "bubble": [
+        356,
+        162
+      ],
+      "tail": [
+        700,
+        1298
+      ],
+      "tail_from": [
+        688,
+        1250
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "stands_for": "",
+      "lines": [
+        "NO ONE CAN TORTURE YOU",
+        "OR FORCE INFO OUT OF YOU—",
+        "NOT EVEN SILENCE YOU",
+        "WITHOUT A COURT ORDER."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p3_bot",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        744,
+        1746
+      ],
+      "bubble": [
+        380,
+        124
+      ],
+      "tail": [
+        736,
+        1574
+      ],
+      "tail_from": [
+        740,
+        1680
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "stands_for": "As soon as you realize you're in trouble, sing yourself the Confounding Name and forget all about us. If that doesn't work, reveal one of our false leads to them. They'll go in, see the evidence we planted, and figure we got spooked and abandoned it just before they arrived.",
+      "lines": [
+        "IF YOU’RE IN TROUBLE, SING",
+        "THE CONFOUNDING NAME AND",
+        "FORGET ALL ABOUT US."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p3_bot",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        742,
+        1874
+      ],
+      "bubble": [
+        454,
+        158
+      ],
+      "stands_for": "",
+      "lines": [
+        "IF THAT FAILS, GIVE THEM A FALSE",
+        "LEAD. THEY’LL SEE OUR PLANTED",
+        "EVIDENCE AND FIGURE WE GOT",
+        "SPOOKED AND ABANDONED IT."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        1318,
+        1177
+      ],
+      "bubble": [
+        468,
+        156
+      ],
+      "tail": [
+        1305,
+        1322
+      ],
+      "stands_for": "Last, Director-General Ngo is by all accounts terrifying, and it's really easy here in our nice safe basement to say that they can't torture you, but someone in Colorado said something and I don't know why.",
+      "lines": [
+        "LAST, DIRECTOR-GENERAL NGO IS",
+        "BY ALL ACCOUNTS TERRIFYING.",
+        "IT’S EASY IN OUR NICE SAFE BASEMENT",
+        "TO SAY THEY CAN’T TORTURE YOU—"
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        1760,
+        1206
+      ],
+      "bubble": [
+        270,
+        148
+      ],
+      "stands_for": "",
+      "lines": [
+        "—BUT SOMEONE",
+        "IN COLORADO SAID",
+        "SOMETHING, AND I",
+        "DON’T KNOW WHY."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        1324,
+        1796
+      ],
+      "bubble": [
+        442,
+        196
+      ],
+      "tail": [
+        1306,
+        1568
+      ],
+      "stands_for": "The fact that we left a couple of old books and CDs in an abandoned factory might or might not fool UNSONG's finest, but I wouldn't want to have to be the shmuck who tests it.",
+      "lines": [
+        "LEAVING OLD BOOKS AND CDS",
+        "IN AN ABANDONED FACTORY",
+        "MIGHT FOOL UNSONG’S FINEST—",
+        "BUT I WOULDN’T WANT TO",
+        "BE THE SHMUCK WHO TESTS IT."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p5_aaron",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        418,
+        2144
+      ],
+      "bubble": [
+        588,
+        164
+      ],
+      "stands_for": "Oh, if worst comes to worst, and secret police burst through those doors right when I finish talking, no Tempestuous Name, please. Better we all get a couple years in jail for criminal copyright infringement than die.",
+      "lines": [
+        "OH, IF WORST COMES TO WORST, AND SECRET",
+        "POLICE BURST THROUGH THOSE DOORS RIGHT",
+        "WHEN I FINISH TALKING, NO TEMPESTUOUS",
+        "NAME, PLEASE."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p5_aaron",
+      "size": 23,
+      "lead": 27,
+      "at": [
+        348,
+        2292
+      ],
+      "bubble": [
+        414,
+        160
+      ],
+      "tail": [
+        596,
+        2394
+      ],
+      "tail_from": [
+        512,
+        2334
+      ],
+      "tail_width": 24,
+      "bend": 0.06,
+      "stands_for": "",
+      "lines": [
+        "BETTER WE ALL GET A COUPLE",
+        "YEARS IN JAIL FOR CRIMINAL",
+        "COPYRIGHT INFRINGEMENT",
+        "THAN DIE."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        1508,
+        2786
+      ],
+      "lines": [
+        "I said the same thing in",
+        "my imagination, only",
+        "more condescendingly."
+      ]
+    }
+  ]
+}

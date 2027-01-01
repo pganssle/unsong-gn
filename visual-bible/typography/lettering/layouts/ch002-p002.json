@@ -1,0 +1,294 @@
+{
+  "art": "chapters/ch002/clean-art/page-002.png",
+  "script": [
+    "ch002",
+    2
+  ],
+  "panels": [
+    [
+      105,
+      109,
+      1011,
+      903
+    ],
+    [
+      1034,
+      109,
+      1939,
+      903
+    ],
+    [
+      105,
+      930,
+      1939,
+      1524
+    ],
+    [
+      105,
+      1550,
+      1939,
+      2227
+    ],
+    [
+      0,
+      2254,
+      2048,
+      3072
+    ]
+  ],
+  "keep_clear": [
+    [
+      355,
+      395,
+      450,
+      500
+    ],
+    [
+      810,
+      365,
+      895,
+      475
+    ],
+    [
+      530,
+      660,
+      710,
+      740
+    ],
+    [
+      1230,
+      315,
+      1465,
+      640
+    ],
+    [
+      1390,
+      585,
+      1620,
+      770
+    ],
+    [
+      1655,
+      225,
+      1935,
+      590
+    ],
+    [
+      565,
+      1050,
+      670,
+      1185
+    ],
+    [
+      1425,
+      1035,
+      1515,
+      1145
+    ],
+    [
+      830,
+      1335,
+      1025,
+      1435
+    ],
+    [
+      190,
+      1785,
+      625,
+      1950
+    ],
+    [
+      940,
+      1640,
+      1125,
+      1875
+    ],
+    [
+      1395,
+      1655,
+      1915,
+      2045
+    ],
+    [
+      940,
+      2480,
+      1110,
+      3015
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        126
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "He’d called the head of the CIA and asked him to get",
+        "whatever department full of eggheads had covered up",
+        "Roswell and tell them to concoct some plausible story for",
+        "whatever chronological tomfoolery was going on now."
+      ],
+      "stands_for": "He’d called the head of the CIA and asked him to get whatever department full of eggheads had covered up Roswell as a weather balloon, tell them to concoct some plausible story for whatever chronological tomfoolery was going on now."
+    },
+    {
+      "voice": "speech",
+      "at": [
+        630,
+        496
+      ],
+      "size": 26,
+      "lead": 30,
+      "bubble": [
+        356,
+        304
+      ],
+      "lines": [
+        "MR. PRESIDENT,",
+        "ROSWELL WAS A",
+        "WEATHER BALLOON.",
+        "THERE WAS NO COVER-UP.",
+        "OUR ORGANIZATION HAS",
+        "NO DEPARTMENT",
+        "DEDICATED TO COVERING",
+        "UP INEXPLICABLE",
+        "EVENTS."
+      ],
+      "tail_from": [
+        780,
+        405
+      ],
+      "tail": [
+        812,
+        398
+      ],
+      "tail_width": 22,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1325,
+        208
+      ],
+      "size": 26,
+      "lead": 29,
+      "bubble": [
+        466,
+        158
+      ],
+      "lines": [
+        "I’M THE [EXPLETIVE DELETED]",
+        "PRESIDENT, HELMS!",
+        "YOU DON’T HAVE TO LIE TO ME!"
+      ],
+      "tail_from": [
+        1162,
+        274
+      ],
+      "tail": [
+        1200,
+        386
+      ],
+      "tail_width": 26,
+      "bend": 0.38,
+      "stands_for": "I’M THE [EXPLETIVE DELETED] PRESIDENT, HELMS! YOU DON’T HAVE TO LIE TO ME! GET ME YOUR COVER-UP EGGHEADS IMMEDIATELY!"
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1202,
+        1012
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "I’M SORRY MR. PRESIDENT,",
+        "THERE’S NO SUCH AGENCY."
+      ],
+      "tail_from": [
+        1380,
+        1030
+      ],
+      "tail": [
+        1418,
+        1062
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        327,
+        1118
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "[EXPLETIVE DELETED]",
+        "[EXPLETIVE DELETED].",
+        "GET THE [EXPLETIVE DELETED]",
+        "OUT OF HERE!"
+      ],
+      "tail_from": [
+        531,
+        1122
+      ],
+      "tail": [
+        558,
+        1126
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        1568
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "Then he’d gone to NASA, the Department",
+        "of Defense, and even the [expletive deleted]",
+        "National Bureau of Standards, which",
+        "was apparently in charge of timekeeping."
+      ],
+      "stands_for": "Then he’d gone to NASA, the Department of Defense, and even the [expletive deleted] National Bureau of Standards, which was apparently in charge of timekeeping and which he hadn’t even known [expletive deleted] existed until today."
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        809,
+        2094
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "The today before today. Yestertoday. [expletive deleted] [expletive deleted].",
+        "None of them had been any more help than the [expletive deleted] CIA."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1295,
+        2875
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "It was those cracks in the sky. He was sure of",
+        "it. Apollo 8 had hit something important."
+      ]
+    }
+  ]
+}

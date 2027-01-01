@@ -1,176 +1,202 @@
 {
- "art": "visual-bible/typography/tests/ch003-p13-book-relettered-base.png",
- "script": [
-  "ch003",
-  13
- ],
- "keep_clear": [
-  [
-   580,
-   420,
-   760,
-   610
+  "art": "chapters/ch003/clean-art/page-015.png",
+  "script": ["ch003", 15],
+  "panels": [
+    [104, 105, 1008, 978],
+    [1038, 105, 1942, 978],
+    [104, 1008, 1942, 1717],
+    [104, 1747, 1942, 2345],
+    [0, 2347, 2048, 3072]
   ],
-  [
-   1000,
-   1800,
-   1180,
-   2020
+  "keep_clear": [
+    [150, 405, 650, 775],
+    [600, 195, 845, 495],
+    [1425, 425, 1825, 825],
+    [290, 1115, 1080, 1650],
+    [1120, 1500, 1380, 1685],
+    [345, 1895, 955, 2265],
+    [820, 1790, 1345, 2325],
+    [1325, 2720, 1555, 2930]
+  ],
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [358, 228],
+      "size": 31,
+      "lead": 37,
+      "tail_from": [565, 265],
+      "tail": [618, 282],
+      "tail_width": 26,
+      "bend": 0,
+      "lines": [
+        "This Will Be Very",
+        "Hard And Neither",
+        "Of Us Will Enjoy It."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [288, 865],
+      "size": 27,
+      "lead": 32,
+      "tail_from": [322, 810],
+      "tail": [342, 745],
+      "tail_width": 22,
+      "bend": 0,
+      "lines": [
+        "I’LL ENJOY IT!"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1558, 240],
+      "size": 31,
+      "lead": 37,
+      "lines": [
+        "You Will Have To Stay",
+        "Here, In The Hurricane,",
+        "Without Any Friends",
+        "To Talk To."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [1238, 622],
+      "size": 27,
+      "lead": 32,
+      "tail_from": [1355, 608],
+      "tail": [1430, 595],
+      "tail_width": 22,
+      "bend": 0,
+      "lines": [
+        "I CAN BE FRIENDS",
+        "WITH YOU!"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1535, 1126],
+      "size": 31,
+      "lead": 37,
+      "bubble": [750, 188],
+      "lines": [
+        "The System Of The World Is",
+        "Gradually Decaying And One Day",
+        "Soon It Will Fall Apart Entirely."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1535, 1348],
+      "size": 31,
+      "lead": 37,
+      "bubble": [750, 224],
+      "lines": [
+        "The Job Of Maintaining It Until That",
+        "Moment Is Thankless And Unpleasant",
+        "And You Can Never Stop Or Else",
+        "Everyone Dies."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [1615, 1585],
+      "size": 27,
+      "lead": 32,
+      "tail_from": [1500, 1575],
+      "tail": [1365, 1555],
+      "tail_width": 22,
+      "bend": -0.1,
+      "lines": [
+        "I CAN HELP!"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1645, 1892],
+      "size": 31,
+      "lead": 37,
+      "lines": [
+        "You Will Start By",
+        "Memorizing The Book",
+        "Of Jezuboad While I Fix",
+        "Continental Drift."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1788, 2112],
+      "size": 36,
+      "lead": 42,
+      "lines": [
+        "Read."
+      ]
+    },
+    {
+      "voice": "scripture",
+      "at": [876, 2462],
+      "size": 30,
+      "lead": 37,
+      "bend": -0.064,
+      "join": "book_left",
+      "quad": [
+        [876, 2462],
+        [1180, 2500],
+        [1148, 2736],
+        [832, 2694]
+      ],
+      "lines": [
+        "{1)} And it came to pass that in the eighth",
+        "year of Ahab, Jezuboad made a burnt",
+        "offering in the Temple of the Lord {2)} and",
+        "he spoke saying “O God, whose wisdom",
+        "spanneth the heavens and the earth, I am",
+        "learned in Scripture, yet much still troubles",
+        "me. {3)} Why the many apparent contradictions?",
+        "Whence the emphasis on ritual purity?",
+        "And which books are literally true and",
+        "which meant only to edify?”"
+      ]
+    },
+    {
+      "voice": "scripture",
+      "at": [826, 2714],
+      "size": 30,
+      "lead": 37,
+      "bend": -0.064,
+      "join": "book_left",
+      "quad": [
+        [826, 2714],
+        [1106, 2750],
+        [1088, 2856],
+        [804, 2820]
+      ],
+      "lines": [
+        "{4)} Then out of a fiery cloud before him",
+        "there appeared the Archangel Uriel, whose",
+        "eyes shone like the sun. {5)} And he said",
+        "with a mighty voice:"
+      ]
+    },
+    {
+      "voice": "scripture",
+      "at": [1234, 2506],
+      "size": 30,
+      "lead": 38,
+      "bend": -0.052,
+      "quad": [
+        [1234, 2506],
+        [1524, 2530],
+        [1502, 2668],
+        [1212, 2644]
+      ],
+      "lines": [
+        "{6)} “OKAY, LET ME CLEAR",
+        "ALL OF THIS CONFUSION UP",
+        "RIGHT NOW, SO NO ONE ELSE",
+        "EVER HAS TO WORRY",
+        "ABOUT IT…”"
+      ]
+    }
   ]
- ],
- "items": [
-  {
-   "voice": "uriel",
-   "at": [
-    721,
-    243
-   ],
-   "cover": [
-    512,
-    133,
-    983,
-    345
-   ],
-   "lines": [
-    "This Will Be Very",
-    "Hard And Neither",
-    "Of Us Will Enjoy It."
-   ],
-   "tail_from": [
-    885,
-    358
-   ],
-   "tail": [
-    832,
-    400
-   ]
-  },
-  {
-   "voice": "uriel",
-   "at": [
-    1604,
-    262
-   ],
-   "cover": [
-    1386,
-    135,
-    1913,
-    389
-   ],
-   "lines": [
-    "You Will Have To Stay",
-    "Here, In The Hurricane,",
-    "Without Any Friends",
-    "To Talk To."
-   ]
-  },
-  {
-   "voice": "uriel",
-   "at": [
-    1580,
-    1173
-   ],
-   "cover": [
-    1240,
-    1044,
-    1920,
-    1302
-   ],
-   "lines": [
-    "The System Of The World",
-    "Is Gradually Decaying",
-    "And One Day Soon It Will",
-    "Fall Apart Entirely."
-   ]
-  },
-  {
-   "voice": "uriel",
-   "at": [
-    1580,
-    1494
-   ],
-   "cover": [
-    1240,
-    1333,
-    1920,
-    1644
-   ],
-   "lines": [
-    "The Job Of Maintaining It",
-    "Until That Moment Is",
-    "Thankless And Unpleasant",
-    "And You Can Never Stop",
-    "Or Else Everyone Dies."
-   ]
-  },
-  {
-   "voice": "uriel",
-   "at": [
-    1610,
-    1909
-   ],
-   "cover": [
-    1415,
-    1780,
-    1915,
-    2039
-   ],
-   "lines": [
-    "You Will Start By",
-    "Memorizing The Book",
-    "Of Jezuboad While I Fix",
-    "Continental Drift."
-   ]
-  },
-  {
-   "voice": "uriel",
-   "at": [
-    1757,
-    2134
-   ],
-   "cover": [
-    1667,
-    2074,
-    1847,
-    2191
-   ],
-   "lines": [
-    "Read."
-   ]
-  }
- ],
- "elsewhere": [
-  "I'll enjoy it!",
-  "I can be friends with you!",
-  "I can help!",
-  "1) And it came to pass that in the eighth year of Ahab, Jezuboad made a burnt offering in the Temple of the Lord.",
-  "4) Then out of a fiery cloud before him there appeared the Archangel Uriel, whose eyes shone like the sun. 5) And he said with a mighty voice:",
-  "6) “OKAY, LET ME CLEAR ALL OF THIS CONFUSION UP RIGHT NOW, SO NO ONE ELSE EVER HAS TO WORRY ABOUT IT…”"
- ],
- "panels": [
-  [
-   104,
-   104,
-   1010,
-   978
-  ],
-  [
-   1038,
-   104,
-   1944,
-   978
-  ],
-  [
-   104,
-   1007,
-   1944,
-   1717
-  ],
-  [
-   104,
-   1746,
-   1944,
-   2345
-  ]
- ]
 }

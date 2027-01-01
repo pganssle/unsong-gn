@@ -1,0 +1,398 @@
+{
+  "art": "chapters/ch005/clean-art/page-005.png",
+  "script": [
+    "ch005",
+    5
+  ],
+  "panels": [
+    [
+      108,
+      114,
+      1005,
+      1043
+    ],
+    [
+      1042,
+      114,
+      1934,
+      1043
+    ],
+    [
+      109,
+      1082,
+      1934,
+      2142
+    ],
+    [
+      109,
+      2182,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      290,
+      365,
+      545,
+      615
+    ],
+    [
+      690,
+      430,
+      870,
+      640
+    ],
+    [
+      1185,
+      365,
+      1450,
+      620
+    ],
+    [
+      1610,
+      415,
+      1805,
+      630
+    ],
+    [
+      385,
+      1475,
+      545,
+      1675
+    ],
+    [
+      1385,
+      1460,
+      1560,
+      1620
+    ],
+    [
+      1570,
+      1460,
+      1695,
+      1600
+    ],
+    [
+      685,
+      2190,
+      1050,
+      2550
+    ],
+    [
+      955,
+      2715,
+      1135,
+      2940
+    ],
+    [
+      1270,
+      2290,
+      1520,
+      2580
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        365,
+        232
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "I’ve got one.",
+        "How long did Joseph spend",
+        "in the belly of the whale?"
+      ],
+      "tail_from": [
+        253,
+        299
+      ],
+      "tail": [
+        308,
+        390
+      ],
+      "tail_width": 38,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        815,
+        295
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "Three days and",
+        "three nights."
+      ],
+      "tail_from": [
+        790,
+        355
+      ],
+      "tail": [
+        780,
+        430
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        275,
+        765
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "Oh, so sorry."
+      ],
+      "tail_from": [
+        387,
+        751
+      ],
+      "tail": [
+        439,
+        662
+      ],
+      "tail_width": 24,
+      "bend": 0.22
+    },
+    {
+      "voice": "speech",
+      "at": [
+        775,
+        955
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "I can quote you chapter",
+        "and verse. Jonah 1:17."
+      ],
+      "tail_from": [
+        810,
+        895
+      ],
+      "tail": [
+        800,
+        805
+      ],
+      "tail_width": 24,
+      "bend": -0.12
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1713,
+        833
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The rabbi",
+        "trap had",
+        "been",
+        "sprung."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1302,
+        282
+      ],
+      "size": 24,
+      "lead": 27,
+      "bubble": [
+        468,
+        152
+      ],
+      "lines": [
+        "…would be a lovely answer,",
+        "if I’d asked that. I asked you how",
+        "long Joseph was in the belly",
+        "of the whale."
+      ],
+      "tail_from": [
+        1152,
+        349
+      ],
+      "tail": [
+        1194,
+        438
+      ],
+      "tail_width": 24,
+      "bend": 0.27
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1744,
+        306
+      ],
+      "size": 24,
+      "lead": 28,
+      "lines": [
+        "Uh, there’s nothing",
+        "in the Bible saying for",
+        "sure that Joseph didn’t",
+        "spend time in a",
+        "whale too."
+      ],
+      "tail_from": [
+        1858,
+        390
+      ],
+      "tail": [
+        1814,
+        478
+      ],
+      "tail_width": 24,
+      "bend": -0.26
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1395,
+        945
+      ],
+      "size": 25,
+      "lead": 29,
+      "lines": [
+        "Nope. I’m no rabbi, but I am",
+        "pretty sure that zero, zilch, nobody in",
+        "the Bible spent time in a whale",
+        "except Jonah."
+      ],
+      "tail_from": [
+        1275,
+        875
+      ],
+      "tail": [
+        1285,
+        765
+      ],
+      "tail_width": 26,
+      "bend": -0.12
+    },
+    {
+      "voice": "speech",
+      "at": [
+        475,
+        1235
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "And the wives of the",
+        "men slain in Sennacherib’s",
+        "invasion of Jerusalem."
+      ],
+      "tail_from": [
+        470,
+        1318
+      ],
+      "tail": [
+        468,
+        1460
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1555,
+        1245
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "The wives of the men",
+        "slain in Sennacherib’s invasion",
+        "of Jerusalem did not spend",
+        "time in a whale."
+      ],
+      "tail_from": [
+        1687,
+        1318
+      ],
+      "tail": [
+        1662,
+        1437
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        925,
+        1985
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "Oh, they absolutely did.",
+        "They were very vocal about it.",
+        "It’s all in Byron: “And the widows of",
+        "Ashur were loud in their whale.”"
+      ],
+      "tail_from": [
+        650,
+        1957
+      ],
+      "tail": [
+        537,
+        1834
+      ],
+      "tail_width": 26,
+      "bend": -0.22
+    },
+    {
+      "voice": "speech",
+      "at": [
+        400,
+        2365
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "I hate you and I hope you die.",
+        "Wait, no, death would be too",
+        "good for you. You need to meet",
+        "my cousin. Drink."
+      ],
+      "tail_from": [
+        647,
+        2365
+      ],
+      "tail": [
+        709,
+        2363
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "sfx",
+      "colour": "cream",
+      "angle": 8,
+      "size": 84,
+      "swell": 0.16,
+      "at": [
+        1308,
+        2762
+      ],
+      "lines": [
+        "THUNK!"
+      ]
+    }
+  ]
+}

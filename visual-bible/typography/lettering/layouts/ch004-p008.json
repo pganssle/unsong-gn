@@ -1,0 +1,196 @@
+{
+  "art": "chapters/ch004/clean-art/page-008.png",
+  "script": [
+    "ch004",
+    8
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1217,
+      1782
+    ],
+    [
+      1253,
+      113,
+      1934,
+      1782
+    ],
+    [
+      0,
+      1824,
+      2048,
+      3072
+    ]
+  ],
+  "keep_clear": [
+    [
+      665,
+      215,
+      865,
+      455
+    ],
+    [
+      495,
+      845,
+      645,
+      995
+    ],
+    [
+      200,
+      735,
+      570,
+      1245
+    ],
+    [
+      205,
+      1320,
+      945,
+      1720
+    ],
+    [
+      1445,
+      1255,
+      1550,
+      1350
+    ],
+    [
+      520,
+      2025,
+      920,
+      2590
+    ],
+    [
+      1385,
+      1885,
+      1515,
+      2095
+    ],
+    [
+      1025,
+      2765,
+      1430,
+      3025
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        134,
+        136
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "I stood up, towering above the",
+        "white frame of the computer.",
+        "I placed my hand above it in a",
+        "posture of benediction, like the",
+        "Pope blessing a small child.",
+        "Features in a beatific smile.",
+        "I cleared my mind.",
+        "In the background, I could _feel_",
+        "Ana’s presence, telepathically",
+        "bound to me, happy, radiant."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1045,
+        295
+      ],
+      "size": 29,
+      "lead": 34,
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "split": true,
+      "breaks": [
+        2,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      "tail_from": [
+        908,
+        345
+      ],
+      "tail": [
+        868,
+        358
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "burst": true,
+      "at": [
+        1602,
+        710
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "ARE YOU DOING DARK",
+        "RITUALS IN THE BEDROOM",
+        "AGAIN?! IF YOU BURN THAT",
+        "CARPET, I SWEAR, YOU CAN",
+        "SUMMON THAMIEL HIMSELF",
+        "AND ALL OF HIS TERRORS",
+        "WILL BE AS NOTHING",
+        "COMPARED TO WHAT",
+        "I WILL PUT YOU",
+        "THROUGH IF…"
+      ],
+      "tail_from": [
+        1512,
+        945
+      ],
+      "tail": [
+        1445,
+        1165
+      ],
+      "tail_width": 36,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1776,
+        1886
+      ],
+      "size": 29,
+      "lead": 34,
+      "from": [
+        3,
+        "dialogue",
+        0
+      ],
+      "shout": true,
+      "breaks": [
+        1
+      ],
+      "tail_from": [
+        1595,
+        1922
+      ],
+      "tail": [
+        1540,
+        1995
+      ],
+      "tail_width": 26,
+      "bend": 0
+    }
+  ]
+}

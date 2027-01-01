@@ -282,7 +282,7 @@ impl Effect {
                 remaining.by_ref().take(count).for_each(|letter| letter.at[1] += row as f64 * lead - top);
             }
         } else {
-            (edge, inside) = ((size * 0.105).round_ties_even(), (size * 0.035).round_ties_even());
+            (edge, inside) = ((size * 0.08).round_ties_even(), 0.0);
             let role = Role::SpeechAccent;
             let lead = (size * 1.18).round_ties_even();
             let lines = if NEWER_SHAPES { lines } else { vec![lines.concat()] };
@@ -649,6 +649,7 @@ fn draw_scripture(ops: &mut Ops, fonts: &mut Fonts, item: &Item, block: &Block) 
     const PAD: f64 = 16.0;
     let (w, h) = (block.width + 2.0 * PAD, block.height + 2.0 * PAD);
     let warp = item.quad.and_then(|quad| shapes::Perspective::new([[0.0, 0.0], [w, 0.0], [w, h], [0.0, h]], quad));
+    let bend = item.bend.unwrap_or(0.0).clamp(-2.0, 2.0);
     // letter_page.py puts flat scripture on whole pixels.
     let origin = if warp.is_some() { [0.0, 0.0] } else { item.at.map(f64::round_ties_even) };
     let mut red = Path::default();
@@ -660,7 +661,13 @@ fn draw_scripture(ops: &mut Ops, fonts: &mut Fonts, item: &Item, block: &Block) 
             Some(_) => &mut gold,
             None => &mut d,
         };
-        draw_piece(d, fonts, piece, at, |p| warp.as_ref().map_or(p, |warp| warp.place(p)));
+        draw_piece(d, fonts, piece, at, |p| {
+            warp.as_ref().map_or(p, |warp| {
+                let u = if w > 0.0 { p[0] / w } else { 0.0 };
+                let dy = bend * w * 4.0 * u * (1.0 - u);
+                warp.place([p[0], p[1] + dy])
+            })
+        });
     });
     ops.ink(&d, SEPIA_INK);
     ops.ink(&red, RUBRIC);

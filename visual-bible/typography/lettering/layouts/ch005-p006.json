@@ -1,0 +1,290 @@
+{
+  "art": "chapters/ch005/clean-art/page-006.png",
+  "script": [
+    "ch005",
+    6
+  ],
+  "panels": [
+    [
+      110,
+      113,
+      1934,
+      1043
+    ],
+    [
+      109,
+      1082,
+      1934,
+      1995
+    ],
+    [
+      109,
+      2034,
+      1073,
+      2959
+    ],
+    [
+      1111,
+      2034,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      1195,
+      230,
+      1470,
+      520
+    ],
+    [
+      960,
+      1110,
+      1210,
+      1425
+    ],
+    [
+      1335,
+      1285,
+      1565,
+      1540
+    ],
+    [
+      300,
+      2235,
+      510,
+      2450
+    ],
+    [
+      705,
+      2345,
+      885,
+      2560
+    ],
+    [
+      1405,
+      2310,
+      1855,
+      2725
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        145,
+        150
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "So, when the thread of my memory",
+        "resumes, late the next morning, I",
+        "found myself lying in a strange",
+        "bed, mostly naked. I silently",
+        "resolved not to go binge drinking",
+        "with rabbinical students again."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        145,
+        1114
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Standing over me, as if scrutinizing",
+        "a horse for purchase, was Weird",
+        "Hair Girl. And next to her, with",
+        "precisely the same expression, was",
+        "my short blonde girl with the pale",
+        "blue eyes, the girl with the ladder."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        525,
+        1600
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "He told a terrible whale",
+        "joke! And first I wanted him",
+        "to die, but then I realized that",
+        "would be too good for him,",
+        "and I told him he had to",
+        "meet you instead."
+      ],
+      "tail_from": [
+        745,
+        1505
+      ],
+      "tail": [
+        908,
+        1352
+      ],
+      "tail_width": 26,
+      "bend": -0.25
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1765,
+        1525
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "What was",
+        "the joke?"
+      ],
+      "tail_from": [
+        1665,
+        1505
+      ],
+      "tail": [
+        1575,
+        1472
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1542,
+        1776
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "She looked straight at",
+        "me, with the pale blue",
+        "eyes. I don’t think she",
+        "recognized me."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        336,
+        2145
+      ],
+      "size": 24,
+      "lead": 28,
+      "lines": [
+        "Do you know how many",
+        "beers I had last night?",
+        "And you want me to remember",
+        "things? *Specific* things?"
+      ],
+      "tail_from": [
+        395,
+        2220
+      ],
+      "tail": [
+        415,
+        2265
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        812,
+        2190
+      ],
+      "size": 24,
+      "lead": 28,
+      "lines": [
+        "I don’t even know where I am!",
+        "I don’t even know your names!",
+        "In my head I’ve been calling",
+        "her ‘Weird Hair Girl’",
+        "and you –"
+      ],
+      "tail_from": [
+        812,
+        2292
+      ],
+      "tail": [
+        805,
+        2345
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        2796
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "I cut myself off before I",
+        "said something like ‘the",
+        "girl I am going to marry.’"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        825,
+        2862
+      ],
+      "size": 25,
+      "lead": 29,
+      "lines": [
+        "How am I supposed to",
+        "remember a whale joke?"
+      ],
+      "tail_from": [
+        815,
+        2802
+      ],
+      "tail": [
+        807,
+        2700
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1522,
+        2178
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "Since you came up with it last night, you",
+        "must be able to come up with it again.",
+        "You were with rabbinical students, therefore",
+        "you were talking about the Bible.",
+        "Biblical whale jokes. What comes to mind?"
+      ],
+      "tail_from": [
+        1817,
+        2257
+      ],
+      "tail": [
+        1776,
+        2365
+      ],
+      "tail_width": 26,
+      "bend": -0.27
+    }
+  ]
+}

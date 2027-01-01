@@ -1,5 +1,9 @@
 {
   "art": "chapters/ch003/clean-art/page-003.png",
+  "script": [
+    "ch003",
+    3
+  ],
   "panels": [
     [
       112,
@@ -79,107 +83,126 @@
   "items": [
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
-        132,
+        128,
         135
       ],
-      "size": 29,
-      "lead": 36,
+      "size": 32,
+      "lead": 38,
       "lines": [
-        "Anyone who dismisses this as coincidence will soon find",
-        "the coincidences adding up to an implausible level.",
-        "The kabbalistic perspective is that nothing is a",
+        "Gebron and Eleazar define kabbalah as “hidden",
+        "unity made manifest through patterns of symbols”.",
+        "Anyone who dismisses this as coincidence will soon",
+        "find the coincidences adding up to an implausible",
+        "level. The kabbalistic perspective is that nothing is a",
         "coincidence. We believe that the universe is fractal."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
-        1347,
-        740
+        1350,
+        650
       ],
-      "size": 28,
-      "lead": 34,
+      "size": 32,
+      "lead": 38,
       "lines": [
         "It has a general shape called Adam",
-        "Kadmon, and each smaller part of it is a",
-        "smaller self-similar copy of that whole.",
-        "Sometimes the copies are distorted, like",
-        "wildly different artists interpreting the",
-        "same theme, but they are copies",
-        "nevertheless."
+        "Kadmon, and each smaller part",
+        "of it, from the Byzantine Empire to",
+        "the female reproductive system, is",
+        "a smaller self-similar copy of that",
+        "whole. Sometimes the copies are",
+        "distorted, like wildly different",
+        "artists interpreting the same theme,",
+        "but they are copies nevertheless."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         132,
         1105
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 32,
+      "lead": 38,
       "lines": [
-        "Chinese history starts with a lawgiver named Confucius—no",
-        "M-S-S sound in his name. Has the structure failed? No.",
-        "Confucius gave the laws, but they did not achieve prominence",
-        "until they were recorded by his successor, Mencius."
+        "Chinese history starts with a lawgiver named Confucius,",
+        "and there is no M-sound-followed-by-two-S-sounds in his",
+        "name. A sign that the structure has failed? No.",
+        "Confucius gave the laws, but they did not achieve",
+        "prominence until they were recorded and interpreted",
+        "by his successor _Mencius_."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         1066,
         1105
       ],
-      "size": 29,
-      "lead": 36,
+      "size": 32,
+      "lead": 38,
       "lines": [
-        "Other times two separate people in the Bible get merged",
-        "into a single character. Consider Moses and Adam—",
-        "merged into the person of George Washington."
+        "Other times two separate people in the",
+        "Bible get merged into a single character.",
+        "Consider Moses and Adam—merged",
+        "into the person of George Washington."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         1066,
-        1825
+        1786
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 32,
+      "lead": 38,
       "lines": [
-        "It is Washington who leads the Americans to freedom, destroys",
-        "the British army by crossing the Delaware, gets the Constitution,",
-        "and serves as the first leader of the American people."
+        "It is Washington who leads the Americans to",
+        "freedom, destroys the British army by crossing",
+        "the Delaware, gets the Constitution, and serves",
+        "as the first leader of the American people."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         132,
         2057
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 32,
+      "lead": 38,
       "lines": [
-        "But it is also Washington who transgresses his father’s",
-        "command not to touch a fruit tree. Adam tries to deflect",
-        "blame, but Washington humbly accepts it: “I cannot tell a",
-        "lie, Father, I cut down the cherry tree.” Thus Israel is born",
-        "fallen, but America is born pure, a “shining city on a hill.”"
+        "But it is also Washington who",
+        "transgresses his father’s command not to",
+        "touch a fruit tree. Adam tries to deflect",
+        "blame (“It was the woman who bade me",
+        "eat”) but Washington humbly accepts it",
+        "(“I cannot tell a lie, Father, I cut down",
+        "the cherry tree”). Thus Israel is born",
+        "fallen, but America is born pure, a",
+        "“shining city on a hill”."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
-        1345,
-        2719
+        1282,
+        2716
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 32,
+      "lead": 38,
       "lines": [
         "Washington’s successor was named",
-        "“Adams” and came from Massachusetts.",
+        "“Adams” and came from _Massachusetts_.",
         "Note that the Biblical Adam was created",
         "beside the Tree of Knowledge, and John",
         "Adams was born in Braintree."

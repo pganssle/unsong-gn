@@ -1,0 +1,86 @@
+{
+  "art": "chapters/ch003/clean-art/page-008.png",
+  "script": ["ch003", 8],
+  "panels": [
+    [0, 0, 2048, 1358],
+    [105, 1358, 1007, 2187],
+    [1038, 1358, 1942, 2187],
+    [105, 2220, 1942, 2967]
+  ],
+  "keep_clear": [
+    [1045, 425, 1215, 535],
+    [1265, 290, 1495, 540],
+    [1230, 1600, 1760, 1875],
+    [800, 2345, 1370, 2890]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [728, 265],
+      "size": 29,
+      "lead": 34,
+      "tail_from": [880, 345],
+      "tail": [1048, 448],
+      "tail_width": 24,
+      "bend": 0.14,
+      "lines": [
+        "OH GOD HELP I DON’T",
+        "KNOW HOW TO STEER HELP",
+        "HELP HELP SOMEBODY",
+        "HELP I CAN’T STEER!"
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [670, 705],
+      "size": 92,
+      "angle": 19,
+      "colour": "cream",
+      "swell": 0.22,
+      "lines": [
+        "FWOOOSH"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1490, 2032],
+      "size": 70,
+      "lead": 78,
+      "lines": [
+        "Hello."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [525, 2385],
+      "size": 29,
+      "lead": 34,
+      "tail_from": [715, 2388],
+      "tail": [928, 2392],
+      "tail_width": 24,
+      "bend": -0.08,
+      "lines": [
+        "OH GOD I’M SO SORRY",
+        "I’M SO SORRY I DIDN’T",
+        "MEAN TO DO THAT",
+        "I COULDN’T STEER."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [1612, 2765],
+      "size": 29,
+      "lead": 34,
+      "tail_from": [1430, 2700],
+      "tail": [1228, 2595],
+      "tail_width": 24,
+      "bend": 0.12,
+      "lines": [
+        "MY NAME IS SOHU.",
+        "MY FATHER SAID I SHOULD",
+        "ASK YOU TO TEACH ME",
+        "THE KABBALAH."
+      ]
+    }
+  ]
+}

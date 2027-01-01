@@ -1,0 +1,77 @@
+{
+  "art": "chapters/ch006/clean-art/page-001.png",
+  "script": ["ch006", 1],
+  "panels": [
+    [0, 0, 2048, 1200],
+    [110, 1236, 1938, 2144],
+    [110, 2180, 1938, 2962]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [132, 86],
+      "lines": [
+        "I remember the day I first",
+        "saw Ana in her element."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [1170, 924],
+      "lines": [
+        "She wasn’t studying kabbalah at Stanford—she",
+        "was a grad student in philosophy, named the",
+        "Augustine Distinguished Scholar in Theodicy.",
+        "It was her passion, her great love, her reason",
+        "for being."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [650, 1435],
+      "lines": [
+        "DON’T YOU GET IT, AARON?",
+        "WE’RE LOOKING AT ALL OF THIS THE WRONG WAY.",
+        "THE DIVINE NAMES. THE LAWS OF PHYSICS.",
+        "WE’RE ASKING ‘WHAT’ WHEN WE SHOULD BE ASKING ‘WHY’.",
+        "IF WE REALLY UNDERSTOOD DIVINE GOODNESS, WE WOULD",
+        "UNDERSTAND EVERYTHING, PAST, PRESENT, AND FUTURE."
+      ],
+      "tail": [1185, 1525],
+      "tail_from": [1095, 1485],
+      "bend": 0.14,
+      "tail_width": 32,
+      "size": 26,
+      "lead": 31
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [150, 2216],
+      "lines": [
+        "I gingerly pointed out that",
+        "the world was terrible."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [1510, 2810],
+      "lines": [
+        "THAT’S EXACTLY THE THING!",
+        "HOW DO WE SQUARE OUR KNOWLEDGE THAT",
+        "GOD WANTS AS GOOD A UNIVERSE AS POSSIBLE",
+        "WITH THE TERRIBLE UNIVERSE WE ENDED UP WITH?",
+        "SQUARE THAT CIRCLE, AND LITERALLY",
+        "EVERYTHING ELSE FALLS INTO PLACE."
+      ],
+      "tail": [1460, 2545],
+      "tail_from": [1495, 2670],
+      "bend": 0.12,
+      "tail_width": 32,
+      "size": 26,
+      "lead": 31
+    }
+  ]
+}

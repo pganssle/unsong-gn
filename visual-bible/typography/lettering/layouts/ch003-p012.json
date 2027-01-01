@@ -1,0 +1,480 @@
+{
+  "art": "chapters/ch003/clean-art/page-012.png",
+  "script": [
+    "ch003",
+    12
+  ],
+  "panels": [
+    [
+      89,
+      90,
+      1009,
+      972
+    ],
+    [
+      1036,
+      90,
+      1957,
+      972
+    ],
+    [
+      89,
+      999,
+      893,
+      1824
+    ],
+    [
+      921,
+      999,
+      1957,
+      1824
+    ],
+    [
+      0,
+      1849,
+      2048,
+      2354
+    ],
+    [
+      89,
+      2380,
+      1957,
+      2984
+    ]
+  ],
+  "keep_clear": [
+    [
+      655,
+      315,
+      825,
+      515
+    ],
+    [
+      575,
+      550,
+      845,
+      705
+    ],
+    [
+      1545,
+      360,
+      1665,
+      495
+    ],
+    [
+      1805,
+      290,
+      1915,
+      415
+    ],
+    [
+      1190,
+      560,
+      1415,
+      685
+    ],
+    [
+      185,
+      1265,
+      430,
+      1515
+    ],
+    [
+      505,
+      1170,
+      800,
+      1495
+    ],
+    [
+      1100,
+      1300,
+      1445,
+      1540
+    ],
+    [
+      1460,
+      1165,
+      1645,
+      1530
+    ],
+    [
+      510,
+      2610,
+      895,
+      2870
+    ],
+    [
+      1025,
+      2410,
+      1275,
+      2685
+    ],
+    [
+      1120,
+      2710,
+      1280,
+      2860
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        308,
+        345
+      ],
+      "size": 20,
+      "lead": 24,
+      "tail_from": [
+        365,
+        415
+      ],
+      "tail": [
+        435,
+        595
+      ],
+      "tail_width": 22,
+      "bend": -0.14,
+      "lines": [
+        "SO WILL YOU",
+        "TEACH ME THE",
+        "KABBALAH?"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        755,
+        200
+      ],
+      "size": 29,
+      "lead": 35,
+      "tail_from": [
+        745,
+        270
+      ],
+      "tail": [
+        745,
+        308
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "lines": [
+        "You Would Probably",
+        "Destroy The World."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        268,
+        862
+      ],
+      "size": 19,
+      "lead": 23,
+      "tail_from": [
+        355,
+        810
+      ],
+      "tail": [
+        410,
+        748
+      ],
+      "tail_width": 20,
+      "bend": 0.14,
+      "lines": [
+        "WOULD NOT.",
+        "I LIKE THE WORLD.",
+        "I WOULD HELP YOU FIX",
+        "CONTINENTAL DRIFT."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1394,
+        224
+      ],
+      "size": 24,
+      "lead": 29,
+      "lines": [
+        "The Level Of Kabbalah You Would Need To Control",
+        "Your Gift Is Very Difficult. It Is Not Just About",
+        "Grabbing Letters From The Sky. You Would Need To",
+        "Understand The Letters And The Sephirot And The",
+        "Angels And Thousands Of Correspondences.",
+        "You Would Have To Memorize The Entire Bible."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1235,
+        815
+      ],
+      "size": 20,
+      "lead": 24,
+      "tail_from": [
+        1255,
+        760
+      ],
+      "tail": [
+        1272,
+        688
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "I KNOW",
+        "THE BIBLE."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        718,
+        1066
+      ],
+      "size": 29,
+      "lead": 35,
+      "lines": [
+        "Joshua 1:8."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p3_sohu",
+      "at": [
+        495,
+        1748
+      ],
+      "size": 20,
+      "lead": 24,
+      "bubble": [
+        552,
+        118
+      ],
+      "tail_from": [
+        362,
+        1692
+      ],
+      "tail": [
+        332,
+        1563
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "I HAVE FILLED YOU BY THE SPIRIT OF GOD",
+        "WITH WISDOM, UNDERSTANDING AND KNOWLEDGE,",
+        "AND THE ABILITY TO DO ALL KINDS OF WORK."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p3_sohu",
+      "at": [
+        372,
+        1594
+      ],
+      "size": 20,
+      "lead": 24,
+      "bubble": [
+        520,
+        156
+      ],
+      "tail_from": [
+        308,
+        1520
+      ],
+      "tail": [
+        308,
+        1496
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "LET THIS BOOK OF THE LAW BE",
+        "EVER ON YOUR LIPS AND IN YOUR THOUGHTS",
+        "DAY AND NIGHT, SO THAT YOU MAY KEEP WITH",
+        "CARE EVERYTHING IN IT; THEN A BLESSING WILL",
+        "BE ON YOUR WAY, AND YOU WILL DO WELL."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        764,
+        1596
+      ],
+      "size": 24,
+      "lead": 30,
+      "lines": [
+        "Exodus 31:3."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1295,
+        1066
+      ],
+      "size": 29,
+      "lead": 35,
+      "lines": [
+        "Jezuboad 4:33."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1142,
+        1212
+      ],
+      "size": 20,
+      "lead": 24,
+      "tail_from": [
+        1215,
+        1265
+      ],
+      "tail": [
+        1248,
+        1308
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "I…THERE’S NO",
+        "BOOK OF JEZUBOAD."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1798,
+        1468
+      ],
+      "size": 29,
+      "lead": 35,
+      "lines": [
+        "Yes There Is."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1468,
+        1612
+      ],
+      "size": 20,
+      "lead": 24,
+      "tail_from": [
+        1400,
+        1565
+      ],
+      "tail": [
+        1345,
+        1475
+      ],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "NO THERE ISN’T."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1748,
+        1752
+      ],
+      "size": 29,
+      "lead": 35,
+      "lines": [
+        "Yes Th…Uh Oh."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1385,
+        2254
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "He said a very un-angelic word."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1675,
+        2505
+      ],
+      "size": 30,
+      "lead": 36,
+      "lines": [
+        "I Think I Forgot",
+        "To Give Mankind The",
+        "Book Of Jezuboad."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1588,
+        2636
+      ],
+      "size": 20,
+      "lead": 24,
+      "tail_from": [
+        1581,
+        2682
+      ],
+      "tail": [
+        857,
+        2808
+      ],
+      "tail_width": 20,
+      "bend": -0.23,
+      "lines": [
+        "WAS IT",
+        "IMPORTANT?"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1755,
+        2715
+      ],
+      "size": 31,
+      "lead": 37,
+      "bubble": [
+        180,
+        92
+      ],
+      "lines": [
+        "Um."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1755,
+        2852
+      ],
+      "size": 31,
+      "lead": 37,
+      "bubble": [
+        180,
+        92
+      ],
+      "lines": [
+        "No?"
+      ]
+    }
+  ]
+}

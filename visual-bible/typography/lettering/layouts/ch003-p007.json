@@ -1,0 +1,103 @@
+{
+  "art": "chapters/ch003/clean-art/page-007.png",
+  "script": ["ch003", 7],
+  "panels": [
+    [104, 104, 1006, 1033],
+    [1041, 104, 1943, 1033],
+    [0, 1069, 2048, 2041],
+    [104, 2078, 1258, 2967],
+    [1290, 2078, 2048, 2967]
+  ],
+  "keep_clear": [
+    [155, 170, 535, 935],
+    [595, 515, 865, 875],
+    [1050, 555, 1425, 1025],
+    [1460, 190, 1800, 805],
+    [1355, 415, 1465, 575],
+    [1790, 415, 1905, 575],
+    [435, 1320, 1615, 1740],
+    [660, 1465, 1380, 1940],
+    [165, 2480, 465, 2810],
+    [515, 2450, 850, 2790],
+    [880, 2110, 1235, 2930],
+    [1340, 2210, 1850, 2830],
+    [1850, 2230, 2048, 2560]
+  ],
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [782, 285],
+      "size": 26,
+      "lead": 32,
+      "tail_from": [745, 422],
+      "tail": [740, 498],
+      "tail_width": 26,
+      "bend": 0,
+      "lines": [
+        "Tiferet.",
+        "The Sun, Beauty, Miracles.",
+        "But Also Reversal.",
+        "A Mirror Set At",
+        "The Center Of The Tree,",
+        "Reflecting Whatever",
+        "It Sees."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1248, 222],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "The Letter Kuf.",
+        "But Doubled.",
+        "Reflected."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1740, 912],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "Two Kufs",
+        "Reflected",
+        "About A Yud."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1024, 1188],
+      "size": 38,
+      "lead": 46,
+      "lines": [
+        "Kuf. Yud. Kuf. A Kayak.",
+        "Something Important Is",
+        "Happening Involving A Kayak."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [126, 2096],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "Is it a prophet being carried down a river in",
+        "Asia? A future king traversing an ocean in",
+        "Europe? Is the kayak metaphorical? On the",
+        "River of Time? On the Ocean of Knowledge?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [1770, 2848],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Might it…"
+      ]
+    }
+  ]
+}
