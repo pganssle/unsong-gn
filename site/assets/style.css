@@ -24,6 +24,9 @@ img { display: block; width: 100%; height: auto; }
 .tabs [aria-current] { background: var(--folder); }
 .tabs a:first-child { font-weight: 900; }
 .tabs .skip { display: none; }
+.tabs .github { align-self: center; margin-left: auto; padding: .25rem; background: none; color: #fff; }
+.tabs .github:hover { color: var(--folder); }
+.github svg { display: block; width: 1.5rem; height: 1.5rem; fill: currentColor; }
 .folder { display: grid; grid-template-columns: minmax(0, 1000px) 18.5rem; justify-content: center; gap: 1.5rem; align-items: start;
   max-width: 84rem; margin: 0 auto; padding: 1.25rem 1.5rem 3rem; background: var(--folder); min-height: 100vh; }
 
@@ -97,6 +100,7 @@ td:first-child { font-family: "Courier Prime", monospace; text-align: right; }
   .tabs { padding: .5rem .5rem 0; }
   .tabs a { padding-inline: .9rem; }
   .reader .skip { display: block; margin-left: auto; }
+  .reader .github { margin-left: 0; }
   .folder { display: block; padding: .75rem 0 2rem; }
   .reader main { max-width: 1000px; margin: 0 auto; }
   .turns { padding-inline: .5rem !important; }
@@ -106,6 +110,8 @@ td:first-child { font-family: "Courier Prime", monospace; text-align: right; }
   .turns ol { display: none; }
   .turns .where { display: block; }
   .tabs a { padding-inline: .7rem; font-size: .9375rem; white-space: nowrap; }
+  /* The Downloads tab takes up the room, and there's another link below the page. */
+  .reader .github { display: none; }
   .home, .archive { padding: 1.5rem 1.25rem; }
   .lead { grid-template-columns: 1fr; gap: 1.5rem; }
   .intake [data-continue] { display: block; margin: 1rem 0 0; }
