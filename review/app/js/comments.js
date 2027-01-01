@@ -6,7 +6,7 @@
 
 import { describeStatus } from "./data.js";
 import { announce, formatDate, h, icon, iconButton, plural, toast } from "./dom.js";
-import { blobOf, commentIsStale, copyComment, verdictIsStale } from "./store.js";
+import { blobOf, commentIsStale, copyComment, placedComments, verdictIsStale } from "./store.js";
 
 /** @typedef {{element: HTMLElement, text: HTMLTextAreaElement, update: (comment: Comment, number: number, entry: PageReview, active: boolean) => void}} Card */
 
@@ -24,10 +24,11 @@ import { blobOf, commentIsStale, copyComment, verdictIsStale } from "./store.js"
  */
 
 export class CommentPanel {
-  /** @param {Store} store @param {readonly Page[]} pages @param {Actions} actions */
-  constructor(store, pages, actions) {
+  /** @param {Store} store @param {readonly Page[]} pages @param {readonly Page[]} all  also the pages that this comparison leaves out @param {Actions} actions */
+  constructor(store, pages, all, actions) {
     this.store = store;
     this.pages = pages;
+    this.names = new Map(all.map((page) => [page.id, page.label]));
     this.actions = actions;
     /** @type {Page} */
     this.page = pages[0];
@@ -240,7 +241,7 @@ export class CommentPanel {
       update: (comment, index, entry, active) => {
         number.textContent = String(index);
         number.className = `card-number ${comment.marks[0]?.colour ?? "none"}`;
-        about.textContent = describePlace(comment, page);
+        about.textContent = describePlace(placedComments({ ...entry, comments: [comment] }, page)[0], page);
         text.setAttribute("aria-label", `Comment ${index}`);
         if (text.value !== comment.text) text.value = comment.text;
         element.classList.toggle("active", active);
@@ -292,7 +293,7 @@ export class CommentPanel {
                 "header",
                 null,
                 h("span", { class: `card-number ${comment.marks[0]?.colour ?? "none"}` }, `${guest.tag}${index + 1}`),
-                h("span", { class: "card-about" }, describePlace(comment, page), commentIsStale(entry, comment, page) ? ", older version" : ""),
+                h("span", { class: "card-about" }, describePlace(placedComments({ ...entry, comments: [comment] }, page)[0], page), commentIsStale(entry, comment, page) ? ", older version" : ""),
                 iconButton("copy", "Copy to my review", () => {
                   store.editPage(page, (own) => ({ ...own, comments: [...own.comments, copyComment(entry, comment, own)] }));
                   announce("Copied to your review.");
@@ -350,7 +351,7 @@ export class CommentPanel {
         h(
           "section",
           null,
-          h("h3", null, id, h("span", { class: "outline-verdict" }, "not in this comparison")),
+          h("h3", null, this.names.get(id) ?? id, h("span", { class: "outline-verdict" }, "not in this comparison")),
           h("ul", null, ...entry.comments.map((comment) => h("li", null, h("p", null, commentText(comment))))),
         ),
       );

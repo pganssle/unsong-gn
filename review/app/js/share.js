@@ -24,7 +24,7 @@ export function describeReview(review) {
  * so a comparison without a pull request has none.
  * @param {ReviewData} data
  */
-const address = ({ local, pull }) => local ? pull?.preview ?? null : location.href.split("#")[0];
+const address = ({ local, pull }) => local ? pull?.preview ?? null : location.href.split(/[?#]/)[0];
 
 /** @param {string} name @param {string} text @param {string} type */
 export function download(name, text, type) {
@@ -149,7 +149,7 @@ export async function openShare(store, source, startNew) {
   const linkButton = h("button", { type: "button", class: "button" }, "Copy link");
   const linkNote = h("p", { class: "hint" }, "The link contains the whole review. It only works for short reviews.");
   linkButton.addEventListener("click", async () => {
-    const link = await format.toLink(signed(store.review), address(data) ?? location.href.split("#")[0]);
+    const link = await format.toLink(signed(store.review), address(data) ?? location.href.split(/[?#]/)[0]);
     if (!link) {
       linkNote.textContent = "This review is too long for a link. Post it on GitHub or download it.";
       announce(linkNote.textContent);

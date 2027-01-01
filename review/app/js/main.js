@@ -16,7 +16,7 @@ import { getImage } from "./images.js";
 import { COLOURS, Markup } from "./markup.js";
 import { PageList } from "./pagelist.js";
 import { Stage } from "./stage.js";
-import { Store, isEmpty, settings } from "./store.js";
+import { Store, isEmpty, placedComments, settings } from "./store.js";
 
 /** @type {[Mode, string, string, any][]} */
 const MODES = [
@@ -110,19 +110,21 @@ class App {
   /** @type {any} */
   zoomButton;
 
-  /** @param {import("./data.js").Source} source */
-  constructor(source) {
+  /** @param {import("./data.js").Source} source @param {Store} store */
+  constructor(source, store) {
     this.source = source;
     this.data = source.data;
     this.pages = source.data.pages;
     this.known = new Map(this.pages.map((page) => [page.id, page]));
-    this.store = new Store(this.data);
+    this.store = store;
+    /** Whether this compares versions of the pull request and not all of it. */
+    this.partial = source.whole !== source;
     this.stage = new Stage();
     this.stage.wheel = settings.get("wheel", "auto");
     this.markup = new Markup(this.stage, this.store);
     this.list = new PageList(source, this.store, (index) => (this.go(index), this.closeDrawers()));
     this.editing = new Editing(source, this.stage, this.store);
-    this.panel = new CommentPanel(this.store, this.pages, {
+    this.panel = new CommentPanel(this.store, this.pages, source.whole.data.pages, {
       go: (page, comment) => {
         this.go(this.pages.indexOf(page));
         if (comment) this.selectComment(comment);
@@ -184,7 +186,7 @@ class App {
       { class: "topbar" },
       this.listButton,
       title,
-      data.local && h("button", { type: "button", class: "button compare", onclick: () => this.pickVersions() }, "Compare…"),
+      (data.local || data.pull) && h("button", { type: "button", class: "button compare", title: "Choose versions to compare", onclick: () => this.pickVersions() }, this.partial ? "Comparing versions…" : "Compare…"),
       h("div", { class: "segments modes", role: "group", "aria-label": "Comparison view" }, ...this.modeButtons.values()),
       h("div", { class: "zoom" }, iconButton("minus", "Zoom out", () => this.zoomBy(1 / 1.25), { key: "-" }), this.zoomButton, iconButton("plus", "Zoom in", () => this.zoomBy(1.25), { key: "+" })),
       h("div", { class: "history", role: "group", "aria-label": "History" }, this.historyButtons[0].undo, this.historyButtons[0].redo),
@@ -252,9 +254,8 @@ class App {
   }
 
   async pickVersions() {
-    const { openPicker } = await import("./local.js");
     this.store.save();
-    openPicker(this.source);
+    openVersionPicker(this.source, this.store);
   }
 
   buildZoomMenu() {
@@ -280,7 +281,7 @@ class App {
     const menu = h(
       "div",
       { popover: "auto", id: "more-menu", class: "menu" },
-      this.data.local && item("Compare…", () => this.pickVersions()),
+      (this.data.local || this.data.pull) && item("Compare versions…", () => this.pickVersions()),
       this.menuEdit,
       item("Add caption", () => this.addLettering()),
       item("Reviews", () => this.openReviews()),
@@ -436,7 +437,7 @@ class App {
     Promise.allSettled(wanted).then(() => {
       if (this.index !== index) return;
       for (const near of [this.pages[index + 1], this.pages[index - 1]]) {
-        for (const each of [near?.after, near?.before]) if (each) getImage(source.preview(each), "low").catch(() => {});
+        for (const each of [near?.after, near?.before]) if (each && !each.remote) getImage(source.preview(each), "low").catch(() => {});
       }
       this.differTimer = window.setTimeout(() => this.findDifferences(), 250);
     });
@@ -570,7 +571,7 @@ class App {
           const { author: _, missing: __, ...review } = /** @type {any} */ (guest.review);
           store.set(review);
           toast("Review copied.", { label: "Undo", action: () => this.undo() });
-        } else toast(`${plural(store.copyFrom(guest.review, this.known), "comment")} copied to your review.`, { label: "Undo", action: () => this.undo() });
+        } else toast(`${plural(store.copyFrom(guest.review, new Map(this.source.whole.data.pages.map((page) => [page.id, page]))), "comment")} copied to your review.`, { label: "Undo", action: () => this.undo() });
       },
       remove: (guest) => {
         this.guests = this.guests.filter((each) => each !== guest);
@@ -585,7 +586,13 @@ class App {
     if (!this.data.pull || this.parameters) return;
     try {
       const { listReviews } = await import("./github.js");
-      for (const found of await listReviews(this.data)) this.addGuest(found, false);
+      for (const found of await listReviews(this.data)) {
+        this.addGuest(found, false);
+      }
+      if (!this.partial) return;
+      // In a comparison with a version that was reviewed, that review is what it's about.
+      const { reviewsOf } = await import("./versions.js");
+      for (const found of (await reviewsOf(this.data, this.data.base.commit)).reviews) this.addGuest(found, found.review.id !== this.store.review.id);
     } catch {
       // Offline or over the limit. Opening the reviews says so.
     }
@@ -595,7 +602,7 @@ class App {
     this.markup.commitText();
     this.store.save();
     const { openShare } = await import("./share.js");
-    openShare(this.store, this.source, () => {
+    openShare(this.store, this.source.whole, () => {
       this.store.reset();
       toast("New review started.", { label: "Undo", action: () => this.store.restore() });
     });
@@ -618,12 +625,13 @@ class App {
 
   /** @param {string | null} id */
   selectComment(id) {
-    const own = this.store.page(this.page).comments.find((each) => each.id === id);
+    const mine = placedComments(this.store.page(this.page), this.page);
+    const own = mine.find((each) => each.id === id);
     // With its first mark selected, the handles show.
     this.markup.select(id, own?.marks.length ? 0 : null);
     this.panel.setActive(id);
     if (!id) return;
-    const comments = [...this.store.page(this.page).comments, ...this.guests.flatMap((guest) => (guest.shown ? (guest.review.pages[this.page.id]?.comments ?? []) : []))];
+    const comments = [...mine, ...this.guests.flatMap((guest) => (guest.shown ? placedComments(guest.review.pages[this.page.id], this.page) : []))];
     const comment = comments.find((each) => each.id === id);
     if (!comment?.marks.length) return;
     // The version with the mark has to be the one on screen.
@@ -1135,17 +1143,34 @@ function showShortcuts() {
   );
 }
 
+/** @param {import("./data.js").Source} source @param {Store} store */
+async function openVersionPicker(source, store) {
+  if (source.data.local) (await import("./local.js")).openPicker(source, store);
+  else (await import("./versions.js")).openVersions(source, store);
+}
+
 async function start() {
   settings.load();
   applyTheme(settings.get("theme", "auto"));
   const address = document.body.dataset.review ?? "review.json";
-  const source = await loadSource(address);
-  if (!source.data.pages.length) {
-    document.getElementById("loading")?.replaceChildren("No pages changed between these versions.");
-    if (source.data.local) (await import("./local.js")).openPicker(source);
+  const whole = await loadSource(address);
+  const store = new Store(whole.data);
+  const versions = whole.data.pull && /[?&](from|to)=/.test(location.search) ? await import("./versions.js") : null;
+  /** @type {import("./data.js").Source} */
+  let source;
+  try {
+    source = versions ? await versions.compareVersions(whole, store, location.search) : whole;
+  } catch (error) {
+    document.getElementById("loading")?.replaceChildren(`Couldn't compare these versions. ${error instanceof Error ? error.message : error}`);
+    openVersionPicker(whole, store);
     return;
   }
-  const app = new App(source);
+  if (!source.data.pages.length) {
+    document.getElementById("loading")?.replaceChildren("No pages changed between these versions.");
+    if (source.data.local || versions) openVersionPicker(source, store);
+    return;
+  }
+  const app = new App(source, store);
   await app.readAddress();
   const after = sessionStorage.getItem("unsong-review:after-reload");
   if (after) {

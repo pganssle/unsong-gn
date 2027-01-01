@@ -50,7 +50,7 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/venv"
           "$RUNNER_TEMP/venv/bin/pip" install --quiet pillow
-          gh pr list --limit 50 --json number,title,headRefOid,baseRefOid,isCrossRepository,headRefName,baseRefName > "$RUNNER_TEMP/pulls.json"
+          gh pr list --limit 50 --json number,title,headRefOid,baseRefOid,isCrossRepository,headRefName,baseRefName,comments > "$RUNNER_TEMP/pulls.json"
           "$RUNNER_TEMP/venv/bin/python" scripts/deploy_site.py --pull-requests "$RUNNER_TEMP/pulls.json" \
             --output-dir _site --comments-dir "$RUNNER_TEMP/comments" --build-cache review-build
           echo "images=$(ls _site/read/images | sha256sum | cut -c1-20)" >> "$GITHUB_OUTPUT"

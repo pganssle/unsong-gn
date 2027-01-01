@@ -41,7 +41,7 @@ def draw_page(root: pathlib.Path, name: str, spots: Sequence[tuple[int, int, int
         draw.rectangle(spot, fill="#a02020")
     # The viewer only looks for a larger picture if this one has the usual width of a preview.
     image.resize((1400, 2100)).save(root / f"{name}.webp", quality=90)
-    return {"blob": (name.encode().hex() + "0" * 40)[:40], "path": f"pages/{name}.png", "image": f"{name}.webp", "width": 1400, "height": 2100}
+    return {"blob": (name.encode().hex() + "0" * 40)[:40], "path": f"chapters/{name}.png", "image": f"{name}.webp", "width": 1400, "height": 2100}
 
 
 def make_page(number: int, status: str, before: Mapping[str, Any] | None, after: Mapping[str, Any] | None) -> dict[str, Any]:
@@ -545,6 +545,98 @@ def test_warns_about_pictures_that_changed_since(context: Any, page: Any, site: 
     assert "1 of 4 reviewed" in other.locator(".progress").inner_text()
     assert other.locator(".card").get_by_text("The page has changed since this comment").is_visible()
     assert comments(saved(other))[0]["blob"] == "c" * 40
+
+
+OLD: Final = "d" * 40
+"""A version that was reviewed before the branch was pushed again."""
+
+
+@pytest.fixture
+def reviewed_before(context: Any, site: str, data: Mapping[str, Any]) -> dict[str, Any]:
+    """A posted review of an older version. Since then page 1 was redrawn and page 2 added; page 4 is the same."""
+    first, fourth = data["pages"][0], data["pages"][3]
+    review = make_review(data) | {"head": OLD}
+    entry = review["pages"][first["id"]]
+    entry["blobs"] = entry["blobs"] | {"after": "e" * 40}
+    review["pages"][fourth["id"]] = entry | {"blobs": {side: fourth[side]["blob"] for side in ("before", "after")}, "comments": [entry["comments"][0] | {"id": "c4", "text": "Ignored?"}]}
+    posted = {
+        "id": 79, "body": f"```json unsong-review\n{json.dumps(review)}\n```", "created_at": "2026-12-30T10:00:00Z", "updated_at": "2026-12-30T10:00:00Z",
+        "html_url": "https://github.com/", "user": {"login": "reader-two"},
+    }  # fmt: skip
+    # The same review was posted again after the next push. That only replaces it, so both versions were reviewed.
+    again = posted | {"id": 80, "body": posted["body"].replace(OLD, "b" * 40), "created_at": "2026-12-31T10:00:00Z", "updated_at": "2026-12-31T10:00:00Z"}
+    files = {first["after"]["path"]: "e" * 40, fourth["after"]["path"]: fourth["after"]["blob"]}
+    tree = [{"path": path, "type": "blob", "sha": blob} for path, blob in files.items()]
+    commits = [{"sha": sha, "commit": {"message": f"{title}\n\nMore"}} for sha, title in ((OLD, "First try"), ("b" * 40, "Second try"))]
+
+    def respond(route: Any) -> None:
+        url = route.request.url
+        route.fulfill(json={"tree": [each | {"path": each["path"].removeprefix("chapters/")} for each in tree], "truncated": False} if "/git/trees/" in url else commits if "/commits" in url else [posted, again])
+
+    context.route("https://api.github.com/**", respond)
+    return review
+
+
+def test_compares_with_the_version_that_was_reviewed(context: Any, site: str, reviewed_before: Mapping[str, Any]) -> None:
+    page = context.new_page()
+    page.goto(f"{site}#ch001/page-004")
+    ready(page)
+    page.get_by_role("button", name="Compare…").click()
+    page.get_by_role("link", name="reader-two").click()
+    page.wait_for_url(lambda url: f"?from={OLD}" in url)
+    ready(page)
+    # Page 3 is the same in both versions. So is page 4, but it has a comment.
+    rows = page.locator(".page-row")
+    assert rows.count() == 3
+    assert page.locator(".page-note").first.inner_text() == "Not changed since that version"
+    assert "Ignored?" in page.locator(".guest-comments").inner_text()
+
+    rows.first.click()
+    assert "ddddddd, reviewed" in page.locator(".strip").inner_text()
+    page.locator(".pane").first.locator(f'.picture img[src*="{OLD}"]').first.wait_for()
+    # The review was about what is now the old version, so its marks are there.
+    page.locator(".pane").nth(0).locator(".mark.guest .ink").wait_for()
+    assert page.locator(".pane").nth(1).locator(".mark.guest").count() == 0
+    assert "older version" not in page.locator(".guest-comments .card").inner_text()
+
+    # A review that is written here belongs to the whole pull request.
+    page.keyboard.press("Shift+G")
+    assert saved(page)["base"] == "a" * 40
+    page.keyboard.press("s")
+    page.get_by_role("button", name="Copy for GitHub").click()
+    text = page.evaluate("navigator.clipboard.readText()")
+    assert "Approved: Page 1" in text and "?from" not in text
+    page.get_by_label("Close").click()
+
+    page.get_by_role("button", name="Comparing versions…").click()
+    page.get_by_role("link", name="Whole pull request").click()
+    page.wait_for_url(lambda url: "from=" not in url)
+    ready(page)
+    assert rows.count() == 4
+    # It is still approved, because the page itself is the same.
+    assert "1 of 4 reviewed" in page.locator(".progress").inner_text()
+
+
+def test_compares_two_chosen_commits(context: Any, site: str, reviewed_before: Mapping[str, Any]) -> None:
+    page = context.new_page()
+    page.goto(site)
+    ready(page)
+    page.get_by_role("button", name="Compare…").click()
+    page.get_by_role("dialog").get_by_label("After").select_option(OLD)
+    page.get_by_role("button", name="Compare", exact=True).click()
+    page.wait_for_url(lambda url: f"?to={OLD}" in url)
+    ready(page)
+    page.locator(".pane").nth(1).locator(f'.picture img[src*="{OLD}"]').first.wait_for()
+
+
+@pytest.mark.parametrize("version, message", [("nonsense", "invalid commit"), (OLD, "doesn't have that version any more")])
+def test_says_when_a_version_cant_be_had(context: Any, site: str, version: str, message: str) -> None:
+    context.route("https://api.github.com/**", lambda route: route.fulfill(status=404, json={}) if "/git/trees/" in route.request.url else route.fulfill(json=[]))
+    page = context.new_page()
+    page.goto(f"{site}?from={version}")
+    page.locator("#loading").get_by_text(message).wait_for()
+    page.get_by_role("link", name="Whole pull request").click()
+    ready(page)
 
 
 @pytest.mark.parametrize("address", ["#?comment=77", "#ch001/page-001?review=11111111-1111-4111-8111-111111111111"])

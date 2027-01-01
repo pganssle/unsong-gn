@@ -7,6 +7,7 @@
 
 import { h, s } from "./dom.js";
 import { PAGE_WIDTH, bounds, boxOf, clamp, mapPoints, moveMark, onPage, resizeMark, simplify, strokePath } from "./geometry.js";
+import { placedComments } from "./store.js";
 import { LINE, PAD, layoutOf, placeText, reworded, sized } from "./textbox.js";
 
 /** @typedef {"select" | Mark["type"]} Tool */
@@ -108,7 +109,7 @@ export class Markup {
   }
 
   get comments() {
-    return this.page ? this.store.page(this.page).comments : [];
+    return this.page ? placedComments(this.store.page(this.page), this.page) : [];
   }
 
   /** @param {Selection} at @returns {{comment: Comment, mark: Mark} | null} */
@@ -141,7 +142,7 @@ export class Markup {
       if (!this.hidden && this.page) {
         for (const guest of this.guests) {
           if (!guest.shown) continue;
-          (guest.review.pages[this.page.id]?.comments ?? []).forEach((comment, index) => {
+          placedComments(guest.review.pages[this.page.id], this.page).forEach((comment, index) => {
             if (pane.sides.includes(comment.side)) marks.push(...this.drawComment(comment, `${guest.tag}${index + 1}`, true));
           });
         }

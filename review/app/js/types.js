@@ -6,14 +6,14 @@
 /** @typedef {[number, number, number, number]} Box x0, y0, x1, y1 */
 /** @typedef {"red" | "yellow" | "green" | "blue" | "magenta" | "white"} Colour */
 
-/** @typedef {{blob: string, path: string, image: string, width: number, height: number, commit?: string, thumb?: string}} Picture */
+/** @typedef {{blob: string, path: string, image: string, width: number, height: number, commit?: string, thumb?: string, remote?: boolean}} Picture  remote: image is a whole PNG on GitHub */
 /**
  * @typedef {{
  *   id: string, issue: string, label: string, title: string,
- *   status: "changed" | "added" | "removed" | "moved" | "lettering",
+ *   status: "changed" | "added" | "removed" | "moved" | "lettering" | "same",
  *   before: Picture | null, after: Picture | null, movedFrom?: string,
  *   layout: {path: string, before: boolean, after: boolean} | null,
- *   details: string | null, reader: string | null
+ *   details: string | null, reader: string | null, outdated?: boolean
  * }} Page
  */
 /**
@@ -23,7 +23,7 @@
  *   base: {commit: string, label: string}, head: {commit: string, label: string},
  *   imageBase: string, site: string | null,
  *   local: null | {refs: string, save: string | null, fonts: string}, engineError?: string,
- *   pages: Page[]
+ *   older?: string[], pages: Page[]
  * }} ReviewData
  */
 /**

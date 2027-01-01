@@ -405,10 +405,12 @@ class Describer:
         titles: Callable[[str], tuple[str, str]],
         size_of: SizeOf,
         public: tuple[Sequence[Snapshot], Sequence[Snapshot]] = ((), ()),
+        older: Collection[str] = (),
     ) -> None:
         """``public`` has the commits on GitHub that each side was merged from, with the main one first.
 
         A draft compares commits that only exist while it's built, so links have to lead to these.
+        ``older`` has the pages in earlier versions of the pull request that were given a web copy.
         """
         self.comparison = comparison
         self.context = context
@@ -416,6 +418,7 @@ class Describer:
         self.size_of = size_of
         self.before = public[0] or (comparison.before,)
         self.after = public[1] or (comparison.after,)
+        self.older = older
 
     def picture(
         self, side: Sequence[Snapshot], path: str, blob: str, kind: web_reader.ImageKind = web_reader.FINISHED
@@ -492,6 +495,8 @@ class Describer:
         }
         if self.context.engine_error:
             described["engineError"] = self.context.engine_error
+        if self.older:
+            described["older"] = sorted(map(web_reader.image_path, self.older))
         return {**described, "pages": [self.page(change) for change in self.comparison.pages]}
 
 
@@ -506,8 +511,13 @@ def write_files(
     titles: Callable[[str], tuple[str, str]],
     output_dir: pathlib.Path,
     public: tuple[Sequence[Snapshot], Sequence[Snapshot]] = ((), ()),
+    reviewed: Sequence[Snapshot] = (),
 ) -> None:
-    """Write everything the viewer loads for a comparison of two commits, except the viewer."""
+    """Write everything the viewer loads for a comparison of two commits, except the viewer.
+
+    ``reviewed`` has earlier versions that the viewer can also compare with. It finds out from
+    GitHub what is in them, but the full-size pages there are large, so they get web copies here.
+    """
     lettering = read_lettering(root, comparison, comparison.pages)
     images = {
         web_reader.FINISHED: {
@@ -515,6 +525,9 @@ def write_files(
         },
         web_reader.ART: {side.art_blob for pair in lettering.values() for side in pair if side.art_blob},
     }
+    paths = {page.path for change in comparison.pages for page in (change.before, change.after) if page}
+    older = {version.files[path] for version in reviewed for path in paths & version.files.keys()}
+    older -= images[web_reader.FINISHED]
     sizes: dict[str, Size] = {}
     image_root = output_dir / context.image_base
     on_disk = comparison.after.on_disk
@@ -525,10 +538,11 @@ def write_files(
             if not target.exists():
                 web_reader.save_image(on_disk[blob].read_bytes(), target, kind)
         sizes |= web_reader.write_images(root, blobs, image_root, kind)
+    web_reader.write_images(root, older, image_root)
     for change in comparison.pages:
         web_reader.write_thumb(image_root, change.page.blob)
     describer = Describer(
-        comparison, context, titles, lambda blob, kind: sizes[web_reader.image_path(blob, kind)], public
+        comparison, context, titles, lambda blob, kind: sizes[web_reader.image_path(blob, kind)], public, older
     )
     (output_dir / "review").mkdir(parents=True, exist_ok=True)
     for change in comparison.pages:

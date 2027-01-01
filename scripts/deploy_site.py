@@ -12,16 +12,17 @@ The Pages workflow runs this. It also writes a comment and a check for each pull
 from __future__ import annotations
 
 import argparse
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 import dataclasses
 import html
 import json
 import pathlib
+import re
 import subprocess
 import sys
 import tempfile
 import time
-from typing import Final
+from typing import Any, Final
 
 import build_site
 import publish_release
@@ -31,6 +32,10 @@ import web_reader
 
 COMMENT_MARKER: Final = "<!-- site-preview -->"
 """The workflow finds the comment to update by this."""
+REVIEW_HEAD_RE: Final = re.compile(r'"head": ?"([0-9a-f]{64}|[0-9a-f]{40})"')
+REVIEWERS: Final = frozenset({"OWNER", "MEMBER", "COLLABORATOR"})
+"""Anyone can comment, but only these can have a version's pictures put on the site."""
+MOST_REVIEWED: Final = 4
 
 
 @dataclasses.dataclass(frozen=True)
@@ -42,6 +47,8 @@ class PullRequest:
     """The tip of the branch it targets. For a stacked pull request, that isn't main."""
     head_label: str = ""
     base_label: str = ""
+    reviewed: tuple[str, ...] = ()
+    """Earlier commits that reviews were posted on, newest first."""
 
     @property
     def folder(self) -> str:
@@ -50,6 +57,18 @@ class PullRequest:
     @property
     def url(self) -> str:
         return f"{release_manifest.SITE_URL}{self.folder}/"
+
+
+def reviewed_commits(raw: Mapping[str, Any]) -> tuple[str, ...]:
+    """Find the commits that the reviews in a pull request's comments are about, newest first."""
+    heads = (
+        head
+        for comment in reversed(raw.get("comments", ()))
+        if comment["authorAssociation"] in REVIEWERS and "```json unsong-review" in comment["body"]
+        for head in REVIEW_HEAD_RE.findall(comment["body"])
+        if head != raw["headRefOid"]
+    )
+    return tuple(dict.fromkeys(heads))[:MOST_REVIEWED]
 
 
 def load_pull_requests(path: pathlib.Path) -> tuple[PullRequest, ...]:
@@ -62,6 +81,7 @@ def load_pull_requests(path: pathlib.Path) -> tuple[PullRequest, ...]:
             raw["baseRefOid"],
             raw.get("headRefName", ""),
             raw.get("baseRefName", ""),
+            reviewed_commits(raw),
         )
         for raw in json.loads(path.read_text(encoding="utf-8"))
         if not raw["isCrossRepository"]
@@ -95,6 +115,18 @@ def fetch(root: pathlib.Path, pulls: Sequence[PullRequest]) -> None:
         publish_release.run(root, "git", "fetch", "--quiet", "origin", *commits)
 
 
+def fetch_reviewed(root: pathlib.Path, pull: PullRequest) -> tuple[str, ...]:
+    """Fetch the earlier versions that were reviewed, and return those that GitHub still has."""
+
+    def available(commits: Sequence[str]) -> bool:
+        command = ("git", "fetch", "--quiet", "origin", *commits)
+        return subprocess.run(command, cwd=root, capture_output=True, check=False).returncode == 0
+
+    if not pull.reviewed or available(pull.reviewed):
+        return pull.reviewed
+    return tuple(commit for commit in pull.reviewed if available((commit,)))
+
+
 def build_preview(
     root: pathlib.Path, pull: PullRequest, published: pathlib.Path, output_dir: pathlib.Path, build_cache: pathlib.Path
 ) -> str:
@@ -123,6 +155,7 @@ def build_preview(
                     f"--head-label={pull.head_label}",
                     f"--base-label={pull.base_label}",
                     f"--build-cache={build_cache}",
+                    *(f"--reviewed={commit}" for commit in fetch_reviewed(root, pull)),
                     f"--output-dir={output_dir / pull.folder}",
                 ),
                 cwd=merged,

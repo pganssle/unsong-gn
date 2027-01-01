@@ -50,6 +50,7 @@ relative URLs: of the app's folder, ending in `/`, and of `review.json`.
       site: "index.html" | null,                        // the draft site
       local: null | {refs: URL, save: URL | null, fonts: URL}, // only from the local server
       engineError?: string,                             // why the caption editor couldn't be built; then there is no engine.wasm
+      older?: string[],                                 // web copies of pages in versions that were reviewed, as paths from imageBase
       pages: Page[]                                     // in reading order
     }
     Page = {
@@ -93,6 +94,13 @@ The local server's URLs in `local` (relative to the data file):
               -> {blob, rendered: boolean, messages: string[]} | {error: string}   // blob: base for the next save
         // Only when head is WORKTREE; otherwise local.save is null. 409 if the file isn't the one in base any more.
         // render also draws the finished page with letter_page.py, and archives the old one.
+
+`changes.html?from=COMMIT&to=COMMIT` compares two versions of a pull request; a missing one is the base or the newest
+version. `js/versions.js` does that in the browser: GitHub's API says which files those commits had, and `review.json` has
+the rest. It lists the pages that differ, and the unchanged ones that have open comments or lettering edits. The pictures
+come from `older`, or else full size from GitHub. The review stays the one of the whole pull request, and a comment shows
+on whichever side has the picture it was made on. `deploy_site.py` makes the web copies for the last few versions that
+people with write access reviewed.
 
 Links: `changes.html#ch014/page-003`, with optional parameters after `?` in the fragment:
 `#ch014/page-003?review=<review id>` finds that review in the pull request's comments, and
