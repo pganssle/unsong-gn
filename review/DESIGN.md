@@ -219,7 +219,7 @@ it throws if the data is damaged).
                   names?: {[index]: string}}               // what the changed items are, for people
 
 A review is posted as an ordinary pull request comment: a list of the comments with
-their pages and a link to the viewer, then the whole review as JSON in a collapsed block fenced as
+their pages and a link to the viewer, without the resolved ones, then the whole review as JSON in a collapsed block fenced as
 `json unsong-review`. Pasting that into GitHub is the whole export, and the viewer finds
 reviews by reading the pull request's comments. GitHub limits a comment to 65,536
 characters, so a long review becomes several comments with the same id.
