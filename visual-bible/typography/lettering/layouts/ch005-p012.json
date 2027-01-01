@@ -74,34 +74,34 @@
       920
     ],
     [
-      290,
-      1945,
-      445,
-      2145
+      255,
+      2040,
+      420,
+      2225
     ],
     [
-      680,
-      2165,
-      865,
+      495,
+      2145,
+      880,
       2320
     ],
     [
-      1060,
+      1055,
       2310,
+      1390,
+      2500
+    ],
+    [
       1185,
-      2450
+      2130,
+      1235,
+      2200
     ],
     [
-      1240,
-      2295,
-      1365,
-      2435
-    ],
-    [
-      1640,
-      2070,
-      1845,
-      2320
+      1620,
+      2010,
+      1860,
+      2310
     ]
   ],
   "items": [
@@ -236,19 +236,19 @@
       "size": 32,
       "lead": 38,
       "lines": [
-        "Erica had dropped her balls. She",
-        "picked them back up, then continued."
+        "Erica had dropped her balls.",
+        "She picked them back up, then continued."
       ]
     },
     {
       "voice": "speech",
       "join": "p4_erica",
       "at": [
-        1306,
-        1978
+        1312,
+        1966
       ],
-      "size": 21,
-      "lead": 25,
+      "size": 20,
+      "lead": 24,
       "lines": [
         "86% of known Names are held by",
         "seven big theonomic corporations.",
@@ -260,26 +260,30 @@
       "voice": "speech",
       "join": "p4_erica",
       "at": [
-        1318,
-        2146
+        1428,
+        2158
       ],
-      "size": 21,
-      "lead": 25,
+      "size": 19,
+      "lead": 22,
       "lines": [
-        "And Serpens, the biggest, with $174 billion",
-        "in assets. Its CEO has a net worth of $9 billion,",
-        "five beach houses scattered across the United",
-        "States, and her own private 12-seater jet."
+        "And Serpens, the biggest,",
+        "with $174 billion in assets.",
+        "Its CEO has a net worth",
+        "of $9 billion, five beach",
+        "houses scattered across",
+        "the United States, and",
+        "her own private",
+        "12-seater jet."
       ],
       "tail_from": [
-        1560,
-        2146
+        1555,
+        2186
       ],
-      "tail_width": 24,
-      "bend": 0,
+      "tail_width": 22,
+      "bend": 0.14,
       "tail": [
-        1660,
-        2152
+        1664,
+        2184
       ]
     }
   ]
