@@ -281,13 +281,14 @@
       "voice": "caption",
       "style": "parchment",
       "at": [
-        1202,
-        2002
+        1204,
+        2100
       ],
-      "size": 32,
-      "lead": 37,
+      "size": 31,
+      "lead": 36,
       "lines": [
-        "Moses _doesn’t_ say:"
+        "Moses",
+        "_doesn’t_ say:"
       ]
     },
     {
@@ -295,26 +296,23 @@
       "thought": true,
       "fill": "cool",
       "at": [
-        1565,
-        2198
+        1692,
+        2212
       ],
-      "size": 25,
-      "lead": 26,
+      "size": 27,
+      "lead": 27,
       "bubble": [
-        656,
-        178
-      ],
-      "tail": [
-        1642,
-        2362
+        396,
+        150
       ],
       "lines": [
-        "UH, GUYS, HAVE YOU EVEN *READ* THE TORAH?",
-        "FOUR OF THE FIVE BOOKS ARE ABOUT ME, PERSONALLY.",
-        "THERE’S EVEN A PART WHERE GOD GIVES ME THE",
-        "TORAH, *IN* THE TORAH. HOW CAN YOU CHALLENGE",
-        "MY RIGHT TO MY OWN BIOGRAPHY?"
+        "UH, GUYS, HAVE YOU",
+        "EVEN READ THE TORAH?",
+        "FOUR OF THE FIVE BOOKS",
+        "ARE ABOUT ME. IT'S LITERALLY",
+        "MY BIOGRAPHY."
       ],
+      "margin": 0.1,
       "stands_for": "Uh, guys, have you even read the Torah? Four of the five books are totally about me, personally. There’s even a section describing how God gives me the Torah, in the Torah. How can you challenge my right to have my own biography?"
     },
     {
@@ -322,20 +320,17 @@
       "style": "parchment",
       "at": [
         1205,
-        2600
+        2700
       ],
-      "size": 32,
+      "size": 31,
       "lead": 33,
       "lines": [
-        "The rabbis divide “Torah” into the historical Torah",
-        "(Moses’ life) and the legal Torah (the ritual code):",
-        "God wrote the legal Torah beforehand, and the",
-        "angels wanted it for themselves. That doesn’t work",
-        "either – it’s all rules about which animals to eat",
-        "and which close relatives are too close to have sex",
-        "with. Hardly something you need finished 974",
-        "generations before creating the world, or that",
-        "angels worry about. So what’s up?"
+        "The rabbis say God wrote the legal Torah first,",
+        "and the angels wanted that. But that is mostly",
+        "about which animals to eat and which close",
+        "relatives are too close to have sex with —",
+        "hardly urgent 974 generations before Creation,",
+        "or a problem for angels. So what’s up?"
       ],
       "stands_for": "The rabbis explain this by dividing “Torah” into the historical Torah, meaning the records of Moses’ life – and the legal Torah, meaning the ritual code. God wrote the legal Torah beforehand. The angels wanted the legal Torah for themselves. But that doesn’t work either. Take a look at the legal Torah and it’s all sorts of rules about which kinds of animals to eat and which close relatives are too close to have sex with. This also seems like the sort of thing you don’t necessarily need to have finished 974 generations before you create the world. And it also seems like the sort of thing that angels don’t have to worry about. So what’s up?"
     }
