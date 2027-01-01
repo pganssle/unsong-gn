@@ -32,28 +32,34 @@
   ],
   "keep_clear": [
     [
-      340,
-      420,
-      545,
-      635
-    ],
-    [
-      665,
-      585,
-      850,
-      795
-    ],
-    [
-      295,
-      830,
+      305,
+      445,
       515,
-      1110
+      660
     ],
     [
+      645,
+      615,
+      855,
+      835
+    ],
+    [
+      330,
+      845,
+      560,
+      1100
+    ],
+    [
+      585,
+      1040,
+      830,
+      1135
+    ],
+    [
+      455,
+      1045,
       590,
-      1000,
-      825,
-      1115
+      1190
     ],
     [
       1270,
@@ -125,13 +131,13 @@
       1395,
       2520,
       1670,
-      2765
+      2745
     ],
     [
       1765,
       2525,
       1875,
-      2770
+      2745
     ]
   ],
   "items": [
@@ -191,31 +197,32 @@
     {
       "voice": "speech",
       "at": [
-        712,
-        1170
+        785,
+        1212
       ],
       "size": 22,
       "lead": 26,
       "lines": [
-        "So are you guys some kind",
-        "of Stevensite group, or…"
+        "So are you guys some",
+        "kind of Stevensite",
+        "group, or…"
       ],
       "tail_from": [
-        825,
-        1126
+        905,
+        1156
       ],
       "tail_width": 24,
-      "bend": -0.1,
+      "bend": 0.14,
       "tail": [
-        815,
-        810
+        922,
+        965
       ]
     },
     {
       "voice": "speech",
       "at": [
-        322,
-        1272
+        288,
+        1276
       ],
       "size": 19,
       "lead": 23,
@@ -224,14 +231,14 @@
         "She’ll hear you."
       ],
       "tail_from": [
-        318,
+        285,
         1228
       ],
       "tail_width": 18,
-      "bend": -0.1,
+      "bend": 0,
       "tail": [
-        295,
-        1075
+        278,
+        1148
       ]
     },
     {
@@ -253,8 +260,8 @@
       "tail_width": 24,
       "bend": 0,
       "tail": [
-        1368,
-        348
+        1355,
+        322
       ]
     },
     {
@@ -301,10 +308,10 @@
       "lead": 38,
       "lines": [
         "That ended with the founding of the great",
-        "theonomic corporations. They gradually took",
-        "over in the 80s; their grip tightened in the early",
-        "90s after the President and the Comet King",
-        "worked together to create UNSONG."
+        "theonomic corporations. They gradually",
+        "took over in the 80s; their grip tightened",
+        "in the early 90s after the President and the",
+        "Comet King worked together to create UNSONG."
       ]
     },
     {
@@ -312,10 +319,10 @@
       "style": "parchment",
       "at": [
         1062,
-        2772
+        2756
       ],
       "size": 32,
-      "lead": 38,
+      "lead": 35,
       "lines": [
         "Suddenly every new Name had a copyright attached",
         "to it, and the prayers controlling them were proprietary",

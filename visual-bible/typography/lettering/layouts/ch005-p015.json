@@ -74,15 +74,33 @@
       715
     ],
     [
-      520,
-      1475,
-      755,
-      1740
+      340,
+      1500,
+      535,
+      1720
     ],
     [
-      1415,
-      1375,
-      1575,
+      715,
+      1515,
+      885,
+      1715
+    ],
+    [
+      870,
+      1265,
+      1185,
+      1635
+    ],
+    [
+      1110,
+      1510,
+      1245,
+      1695
+    ],
+    [
+      1495,
+      1320,
+      1700,
       1560
     ],
     [
@@ -102,6 +120,12 @@
       2580,
       1365,
       2800
+    ],
+    [
+      340,
+      1810,
+      645,
+      2005
     ]
   ],
   "items": [
@@ -190,7 +214,7 @@
       "style": "parchment",
       "at": [
         578,
-        926
+        912
       ],
       "size": 32,
       "lead": 38,
@@ -207,7 +231,7 @@
       "voice": "speech",
       "at": [
         1195,
-        435
+        316
       ],
       "size": 23,
       "lead": 27,
@@ -217,20 +241,20 @@
       ],
       "tail_from": [
         1195,
-        490
+        372
       ],
       "tail_width": 24,
       "bend": 0,
       "tail": [
         1195,
-        635
+        588
       ]
     },
     {
       "voice": "speech",
       "at": [
         1665,
-        365
+        382
       ],
       "size": 23,
       "lead": 27,
@@ -241,7 +265,7 @@
       ],
       "tail_from": [
         1668,
-        440
+        456
       ],
       "tail_width": 24,
       "bend": 0.06,
@@ -278,7 +302,7 @@
       "style": "parchment",
       "at": [
         1482,
-        1036
+        1028
       ],
       "size": 32,
       "lead": 38,
@@ -291,53 +315,52 @@
     {
       "voice": "speech",
       "at": [
-        1748,
-        1390
+        1340,
+        1384
       ],
-      "size": 21,
-      "lead": 25,
+      "size": 20,
+      "lead": 24,
       "lines": [
-        "Ana’s family is very",
-        "wealthy and has kindly",
-        "albeit unknowingly",
-        "offered to subsidize",
-        "the rest of us."
+        "Ana’s family is",
+        "very wealthy and",
+        "has kindly albeit",
+        "unknowingly offered",
+        "to subsidize the",
+        "rest of us."
       ],
       "tail_from": [
-        1640,
-        1452
+        1425,
+        1425
       ],
       "tail_width": 22,
       "bend": 0,
       "tail": [
-        1568,
-        1488
+        1508,
+        1455
       ]
     },
     {
       "voice": "speech",
       "at": [
-        336,
-        1688
+        948,
+        1954
       ],
-      "size": 22,
-      "lead": 26,
+      "size": 21,
+      "lead": 25,
       "lines": [
-        "I’m a grad student",
-        "at Stanford, and I tell",
-        "them I need the money",
-        "for room and board.",
-        "A few thousand."
+        "I’m a grad student at Stanford, and I tell",
+        "them I need the money for room and",
+        "board. A few thousand."
       ],
       "tail_from": [
-        465,
-        1665
+        842,
+        1904
       ],
-      "tail_width": 24,
-      "bend": 0,
+      "tail_width": 22,
+      "bend": 0.08,
       "tail": [
-        535,
-        1635
+        798,
+        1832
       ]
     },
     {
@@ -390,14 +413,14 @@
       "voice": "caption",
       "style": "parchment",
       "at": [
-        1600,
+        1595,
         2850
       ],
       "size": 32,
       "lead": 38,
       "lines": [
-        "She had a point. My",
-        "mind added: beautiful",
+        "She had a point.",
+        "My mind added: beautiful",
         "and witty _and_ rich."
       ]
     }

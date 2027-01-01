@@ -74,9 +74,9 @@
       1675
     ],
     [
-      1205,
-      1260,
-      1390,
+      1095,
+      1270,
+      1245,
       1450
     ],
     [
@@ -145,8 +145,8 @@
       "voice": "caption",
       "style": "parchment",
       "at": [
-        1243,
-        1822
+        1230,
+        1810
       ],
       "size": 32,
       "lead": 38,
@@ -165,7 +165,7 @@
       "style": "parchment",
       "at": [
         132,
-        2673
+        2204
       ],
       "size": 32,
       "lead": 38,
@@ -181,8 +181,8 @@
     {
       "voice": "speech",
       "at": [
-        392,
-        2548
+        385,
+        2675
       ],
       "size": 25,
       "lead": 29,
@@ -193,35 +193,35 @@
         "know, will you kiss me?"
       ],
       "tail_from": [
-        595,
-        2505
+        550,
+        2610
       ],
       "tail": [
-        708,
-        2468
+        655,
+        2515
       ],
       "tail_width": 26,
-      "bend": -0.12
+      "bend": 0.12
     },
     {
       "voice": "caption",
       "style": "parchment",
       "at": [
         1534,
-        2364
+        2324
       ],
-      "size": 32,
-      "lead": 38,
+      "size": 30,
+      "lead": 36,
       "lines": [
         "You don’t understand",
         "how heavily these",
         "people train. It’s Torah",
-        "eight hours a day since",
-        "they’re old enough",
-        "to sit up straight.",
-        "They’ve got the thing",
-        "memorized by now",
-        "and then some."
+        "eight hours a day",
+        "since they’re old",
+        "enough to sit up",
+        "straight. They’ve got",
+        "the thing memorized",
+        "by now and then some."
       ]
     },
     {
@@ -239,15 +239,15 @@
         "you want with me."
       ],
       "tail_from": [
-        1508,
+        1512,
         2805
       ],
       "tail": [
-        1475,
-        2615
+        1502,
+        2665
       ],
       "tail_width": 24,
-      "bend": -0.12
+      "bend": -0.08
     }
   ]
 }
