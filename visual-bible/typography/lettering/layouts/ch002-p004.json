@@ -1,0 +1,176 @@
+{
+  "art": "chapters/ch002/clean-art/page-004.png",
+  "script": [
+    "ch002",
+    4
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      3072
+    ],
+    [
+      1050,
+      1739,
+      1934,
+      2284
+    ],
+    [
+      1050,
+      2311,
+      1934,
+      2958
+    ]
+  ],
+  "keep_clear": [
+    [
+      135,
+      1885,
+      445,
+      2865
+    ],
+    [
+      425,
+      1825,
+      845,
+      2940
+    ],
+    [
+      1455,
+      1775,
+      1705,
+      2155
+    ],
+    [
+      1335,
+      1975,
+      1505,
+      2200
+    ],
+    [
+      1050,
+      2355,
+      1385,
+      2635
+    ],
+    [
+      1475,
+      2375,
+      1910,
+      2720
+    ],
+    [
+      1635,
+      2745,
+      1920,
+      2935
+    ]
+  ],
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [
+        1024,
+        212
+      ],
+      "size": 38,
+      "lead": 45,
+      "lines": [
+        "Hello President Nixon.",
+        "This Is The Archangel Uriel.",
+        "I Apologize For Recent Disruptions.",
+        "The Machinery Of The Universe",
+        "Has Been Severely Damaged."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        528,
+        812
+      ],
+      "size": 38,
+      "lead": 45,
+      "lines": [
+        "I Am Working To Contain",
+        "The Effects, But At This Point",
+        "My Power Is Limited Because",
+        "I Am Still Mostly Metaphorical."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1488,
+        1296
+      ],
+      "size": 38,
+      "lead": 45,
+      "lines": [
+        "Please Inform Everyone That",
+        "I Regret The Inconvenience.",
+        "As Compensation For Your Trouble,",
+        "I Have Given Every Human",
+        "The Ability To Play The Piano."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1240,
+        1864
+      ],
+      "size": 28,
+      "lead": 33,
+      "lines": [
+        "WAIT JUST A",
+        "MOMENT HERE.",
+        "WAIT JUST AN",
+        "[EXPLETIVE DELETED]",
+        "MOMENT!"
+      ],
+      "tail_from": [
+        1395,
+        1898
+      ],
+      "tail": [
+        1448,
+        1924
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1665,
+        2180
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "No response."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1068,
+        2734
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "The head of the Weather Bureau",
+        "stared at the president shouting",
+        "into a toy red telephone used as a",
+        "prop for reporters and visibly",
+        "unconnected to any phone line."
+      ]
+    }
+  ]
+}

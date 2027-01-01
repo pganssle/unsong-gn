@@ -1,0 +1,371 @@
+{
+  "art": "chapters/ch002/clean-art/page-003.png",
+  "script": [
+    "ch002",
+    3
+  ],
+  "panels": [
+    [
+      108,
+      110,
+      1090,
+      824
+    ],
+    [
+      1116,
+      110,
+      1939,
+      824
+    ],
+    [
+      108,
+      851,
+      1009,
+      1721
+    ],
+    [
+      1036,
+      851,
+      1939,
+      1721
+    ],
+    [
+      0,
+      1747,
+      2048,
+      3072
+    ],
+    [
+      1177,
+      2340,
+      1917,
+      2946
+    ]
+  ],
+  "keep_clear": [
+    [
+      785,
+      305,
+      1020,
+      515
+    ],
+    [
+      1540,
+      240,
+      1800,
+      385
+    ],
+    [
+      1360,
+      370,
+      1555,
+      785
+    ],
+    [
+      335,
+      1135,
+      480,
+      1315
+    ],
+    [
+      515,
+      1305,
+      615,
+      1470
+    ],
+    [
+      650,
+      1150,
+      780,
+      1325
+    ],
+    [
+      1195,
+      1150,
+      1345,
+      1330
+    ],
+    [
+      1155,
+      1405,
+      1300,
+      1545
+    ],
+    [
+      1580,
+      1135,
+      1720,
+      1315
+    ],
+    [
+      1200,
+      2565,
+      1385,
+      2720
+    ],
+    [
+      1290,
+      2600,
+      1765,
+      2915
+    ],
+    [
+      1765,
+      2650,
+      1910,
+      2805
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        128
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "For the past three",
+        "todays, at 7:38",
+        "PM sharp, a red",
+        "phone on his desk",
+        "had started ringing."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        546,
+        617
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "This was worrying for two",
+        "reasons. First, the red phone was",
+        "the symbol of the nuclear hotline",
+        "between the US and Russia."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1114,
+        128
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "Second, the red phone",
+        "was the symbol of the",
+        "nuclear hotline. It was a",
+        "prop he kept on his desk",
+        "to show reporters."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1568,
+        510
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "The red phone on",
+        "his desk wasn’t",
+        "connected to a",
+        "phone line and,",
+        "as far as he knew,",
+        "didn’t even have",
+        "a ringer in it."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        130,
+        872
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "The second today, he’d",
+        "called an interpreter to",
+        "the Oval Office."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        755,
+        904
+      ],
+      "size": 27,
+      "lead": 32,
+      "join": "p3_interp",
+      "lines": [
+        "THIS ISN’T RUSSIAN."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        755,
+        982
+      ],
+      "size": 27,
+      "lead": 32,
+      "join": "p3_interp",
+      "lines": [
+        "THIS ISN’T RELATED TO",
+        "ANY LANGUAGE I KNOW."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        762,
+        1072
+      ],
+      "size": 27,
+      "lead": 32,
+      "join": "p3_interp",
+      "lines": [
+        "I DON’T THINK THIS",
+        "IS A REAL LANGUAGE."
+      ],
+      "tail_from": [
+        745,
+        1122
+      ],
+      "tail": [
+        736,
+        1148
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1058,
+        872
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "The clouds",
+        "were forming",
+        "ominous patterns."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1682,
+        992
+      ],
+      "size": 27,
+      "lead": 32,
+      "lines": [
+        "I’M THE [EXPLETIVE DELETED]",
+        "PRESIDENT OF THE UNITED STATES.",
+        "DO YOU WANT ME TO [EXPLETIVE",
+        "DELETED] TELL YOU IF IT’S A COLD",
+        "FRONT OR A WARM FRONT?"
+      ],
+      "tail_from": [
+        1655,
+        1102
+      ],
+      "tail": [
+        1648,
+        1134
+      ],
+      "tail_width": 28,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1058,
+        1558
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "The man had clarified that he meant really ominous",
+        "patterns. Big thunderstorms in the Rockies were starting",
+        "to develop domes and minarets and flying buttresses."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        56,
+        1782
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "Some of the buttresses were",
+        "starting to look like they might",
+        "have gargoyles on them."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        172,
+        2816
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "And before Nixon could say anything, the man had added",
+        "that a Category 5 hurricane was forming in the Gulf of",
+        "Mexico, and it was only March, and this literally never",
+        "happened before July, and something was really wrong here…"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1196,
+        2358
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "It was then, at 7:38 PM, that",
+        "the red phone started ringing."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1690,
+        2534
+      ],
+      "size": 62,
+      "angle": 8,
+      "colour": "cream",
+      "swell": 0.22,
+      "lines": [
+        "RRRRRING"
+      ]
+    }
+  ]
+}

@@ -99,6 +99,12 @@ SS: Final = 4  # everything is drawn at four times the size, then shrunk
 INK: Final[Colour] = (30, 25, 22)
 WHITE: Final[Colour] = (255, 253, 248)
 PARCHMENT: Final[Colour] = (246, 236, 216)
+VERSE_PARCHMENT: Final[Colour] = (244, 230, 196)
+VERSE_EDGE: Final[Colour] = (224, 202, 158)
+VERSE_FOLD: Final[Colour] = (206, 179, 132)
+SEPIA_INK: Final[Colour] = (44, 34, 26)
+RUBRIC: Final[Colour] = (158, 36, 30)
+MUSIC_GOLD: Final[Colour] = (182, 130, 38)
 COOL_WHITE: Final[Colour] = (232, 240, 247)
 IVORY: Final[Colour] = (248, 242, 226)
 GOLD: Final[Colour] = (172, 132, 52)
@@ -132,7 +138,7 @@ class Voice:
     one_line_size: float | None = None
 
 
-def find_font(env_var: str, families: Sequence[str]) -> pathlib.Path:
+def find_font(env_var: str, families: Sequence[str], bundled: pathlib.Path | None = None) -> pathlib.Path:
     """Resolve a font via env override or an ordered list of fontconfig family patterns."""
     override = os.environ.get(env_var)
     if override:
@@ -159,6 +165,8 @@ def find_font(env_var: str, families: Sequence[str]) -> pathlib.Path:
         resolved = {name.strip().casefold() for name in matched_families.split(",") if name.strip()}
         if requested in resolved:
             return candidate
+    if bundled is not None and bundled.is_file():
+        return bundled
     if fallback is not None:
         return fallback
     raise FileNotFoundError(f"No matching font found for {env_var} (tried {', '.join(families)})")
@@ -178,8 +186,8 @@ VOICES: Final[Mapping[str, Voice]] = {
                 "DejaVu Sans:style=Book",
             ),
         ),
-        31,
-        39,
+        32,
+        40,
         36,
         28,
         find_font(
@@ -248,6 +256,56 @@ VOICES: Final[Mapping[str, Voice]] = {
         small_caps=True,
         one_line_size=46,
     ),
+    "verse": Voice(
+        find_font(
+            "UNSONG_FONT_VERSE",
+            (
+                "EB Garamond:style=SemiBold",
+                "EB Garamond:style=Regular",
+                "Adobe Garamond Pro:style=Semibold",
+                "Adobe Garamond Pro:style=Regular",
+            ),
+            bundled=PROJECT / "review/app/fonts/EBGaramond-SemiBold.ttf",
+        ),
+        33,
+        42,
+        56,
+        36,
+        find_font(
+            "UNSONG_FONT_VERSE_ROMAN",
+            (
+                "EB Garamond:style=Italic",
+                "Adobe Garamond Pro:style=Italic",
+            ),
+            bundled=PROJECT / "review/app/fonts/EBGaramond-Italic.ttf",
+        ),
+        centred=False,
+    ),
+    "scripture": Voice(
+        find_font(
+            "UNSONG_FONT_SCRIPTURE",
+            (
+                "EB Garamond:style=SemiBold",
+                "EB Garamond:style=Regular",
+                "Adobe Garamond Pro:style=Semibold",
+                "Adobe Garamond Pro:style=Regular",
+            ),
+            bundled=PROJECT / "review/app/fonts/EBGaramond-SemiBold.ttf",
+        ),
+        30,
+        36,
+        12,
+        10,
+        find_font(
+            "UNSONG_FONT_SCRIPTURE_ROMAN",
+            (
+                "EB Garamond:style=Italic",
+                "Adobe Garamond Pro:style=Italic",
+            ),
+            bundled=PROJECT / "review/app/fonts/EBGaramond-Italic.ttf",
+        ),
+        centred=False,
+    ),
     "sfx": Voice(CUSTOM / "UnsongComic-BoldItalic.ttf", 90, 100, 0, 0),
     "ring": Voice(
         find_font(
@@ -272,11 +330,14 @@ VOICES: Final[Mapping[str, Voice]] = {
 EFFECTS: Final[Mapping[str, tuple[Colour, Colour]]] = {
     "cream": ((255, 252, 243), (247, 233, 204)),  # ordinary sounds
     "gold": ((255, 246, 200), (238, 146, 48)),  # supernatural ones
-    "ink": ((36, 32, 29), (36, 32, 29)),  # diegetic dark ink (T-shirt print, pen)
+    "siren": ((228, 62, 48), (48, 118, 232)),  # police siren red-to-blue
+    "ink": ((36, 32, 29), (36, 32, 29)),  # diegetic dark ink (T-shirt print, pen, delicate SFX)
 }
 
-# Plain boxes with no tail: narration, and the words of a character who isn't in the scene shown.
-BOXES: Final[Mapping[str, Colour]] = {"caption": PARCHMENT, "voiceover": COOL_WHITE}
+# Plain boxes with no tail: narration, voiceover, and verse parchment scrolls/plaques.
+BOXES: Final[Mapping[str, Colour]] = {"caption": PARCHMENT, "voiceover": COOL_WHITE, "verse": VERSE_PARCHMENT}
+SPEECH_FILLS: Final[Mapping[str, Colour]] = {"white": WHITE, "cool": COOL_WHITE, "cream": PARCHMENT}
+BOX_STYLES: Final[frozenset[str]] = frozenset({"parchment", "borderless", "ribbon", "filigree"})
 
 
 @dataclasses.dataclass(frozen=True)
@@ -285,6 +346,7 @@ class Item:
     at: Point
     lines: tuple[str, ...]
     tail: Point | None = None
+    tails: tuple[Point, ...] | None = None
     tail_from: Point | None = None
     bend: float | None = None  # None is the usual bend for the voice
     tail_width: float | None = None
@@ -302,9 +364,15 @@ class Item:
     join: str | None = None
     stands_for: str | None = None
     radio: bool = False
+    burst: bool = False
     thought: bool = False
     sms: bool = False
     tail_behind: bool = False
+    style: str | None = None
+    fill: str | None = None
+    centred: bool | None = None
+    lowercase: bool = False
+    quad: tuple[Point, Point, Point, Point] | None = None
     radius: float | None = None
 
     @property
@@ -330,6 +398,7 @@ class Piece:
     font: ImageFont.FreeTypeFont
     advance: float
     rise: float = 0.0
+    colour: Colour | None = None
 
 
 SUPERSCRIPTS: Final = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
@@ -341,6 +410,11 @@ def font_at(path: pathlib.Path, size: float) -> ImageFont.FreeTypeFont:
 
 
 HEBREW_FONT: Final = find_font("UNSONG_FONT_HEBREW", ("Noto Sans Hebrew:style=Regular", "DejaVu Sans:style=Book"))
+MUSIC_FONT: Final = find_font("UNSONG_FONT_MUSIC", ("DejaVu Sans:style=Book", "Noto Music:style=Regular"))
+LOWERCASE_SFX_FONT: Final = find_font(
+    "UNSONG_FONT_SFX_LOWER",
+    ("Adobe Caslon Pro:style=Italic", "DejaVu Serif:style=Italic", "Liberation Serif:style=Italic"),
+)
 
 
 @functools.cache
@@ -350,6 +424,20 @@ def characters(path: pathlib.Path) -> frozenset[int]:
 
 def is_hebrew(char: str) -> bool:
     return "\u0590" <= char <= "\u05ff"
+
+
+def is_music(char: str) -> bool:
+    return char in ("\u266a", "\u266b", "\u266c", "\u2669")
+
+
+def is_centred(item: Item) -> bool:
+    return VOICES[item.voice].centred if item.centred is None else item.centred
+
+
+def item_tails(item: Item) -> tuple[Point, ...]:
+    if item.tails:
+        return item.tails
+    return (item.tail,) if item.tail else ()
 
 
 def bend_of(item: Item) -> float:
@@ -372,24 +460,42 @@ def pieces(line: str, item: Item) -> tuple[Piece, ...]:
         return small_capitals(line, voice.regular, size * SS, tracking_of(item))
     if voice.regular.parent == CUSTOM:
         line = line.upper()
-    parts = re.split(r"[*_]" if voice.accent else r"(?!)", line)
-    if len(parts) % 2 == 0:
-        raise ValueError(f"{item.name}: a star or underscore has no partner")
-    fonts = itertools.cycle((voice.regular, voice.accent or voice.regular))
+    # Support {rubric} crimson spans in scripture voice (and strip safely otherwise).
+    if item.voice == "scripture" and "{" in line:
+        segments = re.split(r"(\{[^}]*\})", line)
+    else:
+        segments = [line]
     out: list[Piece] = []
-    for text, path in zip(parts, fonts):
-        if not text:
+    for seg in segments:
+        if not seg:
             continue
-        for run in re.findall(r"[\u0590-\u05ff]+|[⁰¹²³⁴⁵⁶⁷⁸⁹]+|[^\u0590-\u05ff⁰¹²³⁴⁵⁶⁷⁸⁹]+", text):
-            if run[0] in "⁰¹²³⁴⁵⁶⁷⁸⁹":
-                digits = run.translate(SUPERSCRIPTS)
-                f = font_at(path, size * 0.62 * SS)
-                rise = size * 0.36 * SS
-                out.append(Piece(digits, f, f.getlength(digits), rise))
+        is_rubric = item.voice == "scripture" and seg.startswith("{") and seg.endswith("}")
+        chunk = seg[1:-1] if is_rubric else seg
+        piece_colour = RUBRIC if is_rubric else None
+        parts = re.split(r"[*_]" if voice.accent else r"(?!)", chunk)
+        if len(parts) % 2 == 0:
+            raise ValueError(f"{item.name}: a star or underscore has no partner")
+        fonts = itertools.cycle((voice.regular, voice.accent or voice.regular))
+        for text, path in zip(parts, fonts):
+            if not text:
                 continue
-            chosen = HEBREW_FONT if is_hebrew(run[0]) and ord(run[0]) not in characters(path) else path
-            f = font_at(chosen, size * SS)
-            out.extend(spaced_letters(run, f, tracking_of(item) * size * SS) if tracking_of(item) else (Piece(run, f, f.getlength(run)),))
+            for run in re.findall(r"[\u0590-\u05ff]+|[\u2669-\u266c]+|[⁰¹²³⁴⁵⁶⁷⁸⁹]+|[^\u0590-\u05ff\u2669-\u266c⁰¹²³⁴⁵⁶⁷⁸⁹]+", text):
+                if run[0] in "⁰¹²³⁴⁵⁶⁷⁸⁹":
+                    digits = run.translate(SUPERSCRIPTS)
+                    f = font_at(path, size * 0.62 * SS)
+                    rise = size * 0.36 * SS
+                    out.append(Piece(digits, f, f.getlength(digits), rise, piece_colour))
+                    continue
+                if is_music(run[0]):
+                    f = font_at(MUSIC_FONT, size * 1.15 * SS)
+                    out.append(Piece(run, f, f.getlength(run), 0.0, MUSIC_GOLD))
+                    continue
+                chosen = HEBREW_FONT if is_hebrew(run[0]) and ord(run[0]) not in characters(path) else path
+                f = font_at(chosen, size * SS)
+                if tracking_of(item):
+                    out.extend(dataclasses.replace(p, colour=piece_colour) for p in spaced_letters(run, f, tracking_of(item) * size * SS))
+                else:
+                    out.append(Piece(run, f, f.getlength(run), 0.0, piece_colour))
     return tuple(out)
 
 
@@ -507,8 +613,12 @@ def effect(item: Item) -> Image.Image:
     """Draw a sound effect at twice its size: heavy, slightly uneven letters that grow as they rise."""
     size = type_size(item)[0] * 2
     if item.colour == "ink":
-        lines = [line.replace("I", "i") for line in item.lines]
-        font = font_at(VOICES["sfx"].regular, size)
+        if item.lowercase:
+            lines = list(item.lines)
+            font = font_at(LOWERCASE_SFX_FONT, size)
+        else:
+            lines = [line.replace("I", "i") for line in item.lines]
+            font = font_at(VOICES["sfx"].regular, size)
         lead = round(size * 1.15)
         widths = [font.getlength(line) for line in lines]
         canvas = Image.new("L", (round(max(widths) + size * 2), round(lead * len(lines) + size * 2)))
@@ -532,8 +642,8 @@ def effect(item: Item) -> Image.Image:
             grown = size * (1 + item.swell * (i / max(len(letters) - 1, 1) - 0.5))
             font = font_at(VOICES["sfx"].regular, grown)
             y = baseline + grown * (0.035 if i % 2 else -0.035)
-            fill.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.035), stroke_fill=255)
-            outline.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.105), stroke_fill=255)
+            fill.text((x, y), letter, font=font, fill=255, anchor="ls")
+            outline.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.08), stroke_fill=255)
             x += font.getlength(letter) + size * tracking_of(item)
     else:
         max_len = max(len(ln) for ln in lines)
@@ -554,8 +664,8 @@ def effect(item: Item) -> Image.Image:
             baseline = size * 1.6 + row * lead
             for j, (letter, grown, font) in enumerate(widths):
                 y = baseline + grown * (0.035 if (seen + j) % 2 else -0.035)
-                fill.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.035), stroke_fill=255)
-                outline.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.105), stroke_fill=255)
+                fill.text((x, y), letter, font=font, fill=255, anchor="ls")
+                outline.text((x, y), letter, font=font, fill=255, anchor="ls", stroke_width=round(size * 0.08), stroke_fill=255)
                 x += font.getlength(letter) + size * tracking_of(item)
             seen += len(letters)
     box = edge.getbbox()
@@ -584,8 +694,14 @@ def outer_box(item: Item) -> Box:
             xs, ys = zip(*pts, strict=True)
             return min(xs) - 8, min(ys) - 8, max(xs) + 8, max(ys) + 8
         a, b = balloon_radii(item)
-        extra = RADIO_SPIKE if item.radio else 0
+        extra = RADIO_SPIKE if (item.radio or item.burst) else 0
         return x - a - extra, y - b - extra, x + a + extra, y + b + extra
+    if item.voice == "scripture":
+        if item.quad:
+            xs, ys = zip(*item.quad, strict=True)
+            return min(xs), min(ys), max(xs), max(ys)
+        w, h = item.bubble or (width + 2 * voice.pad_x, height + 2 * voice.pad_y)
+        return x, y, x + w, y + h
     if item.voice in BOXES:
         w, h = item.bubble or (width + 2 * pad_x, height + 2 * pad_y)
         extra = RADIO_SPIKE if item.radio else 0
@@ -636,7 +752,7 @@ def text_centre(item: Item) -> Point:
 
 def plain(text: str) -> str:
     """Reduce a line to what must match between the page and the script."""
-    swaps = {"’": "'", "‘": "'", "“": '"', "”": '"', "…": "...", "–": "-", "—": "-", "--": "-", "*": "", "_": ""}
+    swaps = {"’": "'", "‘": "'", "“": '"', "”": '"', "…": "...", "–": "-", "—": "-", "--": "-", "*": "", "_": "", "{": "", "}": "", "♪": ""}
     for old, new in swaps.items():
         text = text.replace(old, new)
     text = re.sub(r"\s*\.\.\.\s*", "...", text.replace(" / ", " "))
@@ -787,9 +903,11 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
     found = []
     for item in layout.items:
         voice, box = VOICES[item.voice], outer_box(item)
-        have = (characters(voice.regular) & characters(voice.accent or voice.regular)) | characters(HEBREW_FONT)
-        text = ("".join(item.lines).upper() if voice.small_caps or voice.regular.parent == CUSTOM else "".join(item.lines)).translate(SUPERSCRIPTS)
-        if missing := {c for c in text if ord(c) not in have and c not in "*_"}:
+        have = (characters(voice.regular) & characters(voice.accent or voice.regular)) | characters(HEBREW_FONT) | characters(MUSIC_FONT)
+        if item.voice == "sfx" and item.lowercase:
+            have = have | characters(LOWERCASE_SFX_FONT)
+        text = ("".join(item.lines).upper() if (voice.small_caps or (voice.regular.parent == CUSTOM and not item.lowercase)) else "".join(item.lines)).translate(SUPERSCRIPTS)
+        if missing := {c for c in text if ord(c) not in have and c not in "*_{}"}:
             found.append(f"{item.name}: missing from the font: {sorted(missing)}")
         if item.voice == "telepathy" and not (item.room or item.frame):
             found.append(f"{item.name}: needs a room or a frame")
@@ -881,6 +999,226 @@ def radio_box_tail(item: Item, box: Box) -> tuple[Point, ...]:
         loc(0.44, jog - mid_w),
         (float(right_base[0]), float(right_base[1])),
     )
+
+
+def burst_outline(item: Item) -> tuple[Point, ...]:
+    """A jagged comic shout burst balloon: concave scalloped valleys meeting sharp outward points."""
+    a, b = balloon_radii(item)
+    perimeter = math.pi * (3 * (a + b) - math.sqrt((3 * a + b) * (a + 3 * b)))
+    spikes = max(14, round(perimeter / 78))
+    # Sample evenly by arc-length around the superellipse so spikes stay crisp on all 4 sides
+    t_dense = np.linspace(0.0, 2 * math.pi, 1440, endpoint=False)
+    rx = item.at[0] + a * np.sign(np.cos(t_dense)) * np.abs(np.cos(t_dense)) ** (2 / ROUND)
+    ry = item.at[1] + b * np.sign(np.sin(t_dense)) * np.abs(np.sin(t_dense)) ** (2 / ROUND)
+    arc = np.concatenate([[0.0], np.cumsum(np.hypot(np.diff(rx, append=rx[0]), np.diff(ry, append=ry[0])))])
+    targets = np.linspace(0.0, arc[-1], spikes, endpoint=False)
+    base_x = np.interp(targets, arc[:-1], rx)
+    base_y = np.interp(targets, arc[:-1], ry)
+    mid_targets = (targets + arc[-1] / (2 * spikes)) % arc[-1]
+    mid_x = np.interp(mid_targets, arc[:-1], rx)
+    mid_y = np.interp(mid_targets, arc[:-1], ry)
+    cx, cy = item.at
+    pts: list[Point] = []
+    for i in range(spikes):
+        nxt = (i + 1) % spikes
+        v0 = np.array([base_x[i] - cx, base_y[i] - cy], float)
+        v1 = np.array([base_x[nxt] - cx, base_y[nxt] - cy], float)
+        vm = np.array([mid_x[i] - cx, mid_y[i] - cy], float)
+        u0 = v0 / max(float(np.linalg.norm(v0)), 1e-6)
+        u1 = v1 / max(float(np.linalg.norm(v1)), 1e-6)
+        um = vm / max(float(np.linalg.norm(vm)), 1e-6)
+        push0 = RADIO_SPIKE * (0.72 + 0.28 * (0.5 + 0.5 * math.sin(i * 2.3)))
+        push1 = RADIO_SPIKE * (0.72 + 0.28 * (0.5 + 0.5 * math.sin(nxt * 2.3)))
+        p0 = (float(base_x[i] + u0[0] * push0), float(base_y[i] + u0[1] * push0))
+        p1 = (float(base_x[nxt] + u1[0] * push1), float(base_y[nxt] + u1[1] * push1))
+        valley = (float(mid_x[i] - um[0] * 10.0), float(mid_y[i] - um[1] * 10.0))
+        pts.extend(curve(p0, valley, p1, steps=10)[:-1])
+    return tuple(pts)
+
+
+def solve_perspective(dst: Sequence[Point], src: Sequence[Point]) -> tuple[float, ...]:
+    """8-coefficient matrix mapping output image pixels (dst) back into source coordinates (src)."""
+    matrix = []
+    rhs = []
+    for (x, y), (u, v) in zip(dst, src, strict=True):
+        matrix.append([x, y, 1, 0, 0, 0, -u * x, -u * y])
+        matrix.append([0, 0, 0, x, y, 1, -v * x, -v * y])
+        rhs.extend((u, v))
+    coeffs = np.linalg.solve(np.array(matrix, float), np.array(rhs, float))
+    return tuple(float(c) for c in coeffs)
+
+
+def draw_parchment_rect(big: Image.Image, draw: ImageDraw.ImageDraw, p0: Point, p1: Point, fill: Colour, *, filigree: bool = False) -> None:
+    """Warm hand-painted parchment box with subtle vignette shading, soft drop shadow, and optional corner filigree."""
+    x0, y0 = round(p0[0]), round(p0[1])
+    x1, y1 = round(p1[0]), round(p1[1])
+    w, h = max(x1 - x0, 2), max(y1 - y0, 2)
+    # Soft ambient drop shadow
+    sh = Image.new("RGBA", big.size, (0, 0, 0, 0))
+    sh_draw = ImageDraw.Draw(sh)
+    off = 6 * SS
+    sh_draw.rectangle([x0 + off, y0 + off, x1 + off, y1 + off], fill=(28, 20, 14, 72))
+    sh = sh.filter(ImageFilter.GaussianBlur(5 * SS))
+    big.paste(Image.alpha_composite(big.convert("RGBA"), sh).convert("RGB"))
+    # Watercolor vignette parchment fill
+    yy, xx = np.mgrid[0:h, 0:w]
+    nx = np.abs((xx / max(w - 1, 1)) * 2.0 - 1.0)
+    ny = np.abs((yy / max(h - 1, 1)) * 2.0 - 1.0)
+    edge = np.clip(np.maximum(nx, ny) ** 2.6, 0.0, 1.0)[..., None]
+    base = np.array(fill, float)
+    rim = np.array(VERSE_EDGE, float)
+    # Subtle warm organic watercolor drift
+    drift = (np.sin(xx / (28.0 * SS)) * np.cos(yy / (22.0 * SS)))[..., None] * 3.5
+    patch = np.clip(base * (1 - 0.55 * edge) + rim * (0.55 * edge) + drift, 0, 255).round().astype("uint8")
+    big.paste(Image.fromarray(patch, "RGB"), (x0, y0))
+    if filigree:
+        draw.rectangle([x0, y0, x1, y1], outline=(132, 98, 38), width=5 * SS)
+        ins = 11 * SS
+        draw.rectangle([x0 + ins, y0 + ins, x1 - ins, y1 - ins], outline=GOLD, width=2 * SS)
+        # Ornate gilded corner medallions/scrollwork flourishes
+        arm = min(38 * SS, w // 5, h // 4)
+        for cx, sx in ((x0 + ins, 1), (x1 - ins, -1)):
+            for cy, sy in ((y0 + ins, 1), (y1 - ins, -1)):
+                # Curved corner bracket + gold dot
+                c_pts = curve((cx + sx * arm, cy + sy * 4 * SS), (cx + sx * 10 * SS, cy + sy * 10 * SS), (cx + sx * 4 * SS, cy + sy * arm), steps=18)
+                draw.line(list(c_pts), fill=GOLD, width=3 * SS)
+                r = 5 * SS
+                dx, dy = cx + sx * 14 * SS, cy + sy * 14 * SS
+                draw.ellipse([dx - r, dy - r, dx + r, dy + r], fill=GOLD, outline=SEPIA_INK, width=SS)
+    else:
+        draw.rectangle([x0, y0, x1, y1], outline=INK, width=4 * SS)
+        ins = 8 * SS
+        if w > 30 * SS and h > 30 * SS:
+            draw.rectangle([x0 + ins, y0 + ins, x1 - ins, y1 - ins], outline=(196, 178, 146), width=max(1, round(1.5 * SS)))
+
+
+def draw_parchment_ribbon(big: Image.Image, draw: ImageDraw.ImageDraw, p0: Point, p1: Point) -> None:
+    """Aged curled parchment scroll ribbon for verse (Lowell / Blake), with shaded rolled ends and gentle shadow."""
+    x0, y0 = round(p0[0]), round(p0[1])
+    x1, y1 = round(p1[0]), round(p1[1])
+    w, h = max(x1 - x0, 2), max(y1 - y0, 2)
+    curl_w = min(22 * SS, max(12 * SS, w // 14))
+    curl_drop = min(14 * SS, max(8 * SS, h // 8))
+    # Subtle arched scroll contour (gentle organic bow)
+    bow = min(7 * SS, max(3 * SS, h // 24))
+    top_edge = curve((x0 + curl_w // 2, y0), ((x0 + x1) / 2, y0 - bow), (x1 - curl_w // 2, y0), steps=24)
+    bot_edge = curve((x1 - curl_w // 2, y1), ((x0 + x1) / 2, y1 + bow), (x0 + curl_w // 2, y1), steps=24)
+    body = (*top_edge, (x1, y0 + curl_drop // 2), (x1 - curl_w // 3, (y0 + y1) / 2), (x1, y1 - curl_drop // 2), *bot_edge, (x0, y1 - curl_drop // 2), (x0 + curl_w // 3, (y0 + y1) / 2), (x0, y0 + curl_drop // 2))
+    # Tucked curl tabs behind upper-left & lower-right ends
+    left_curl = [(x0, y0 + curl_drop // 2), (x0 - curl_w // 2, y0 + curl_drop), (x0 - curl_w // 3, y1 - curl_drop // 2), (x0 + curl_w // 2, y1)]
+    right_curl = [(x1, y0 + curl_drop // 2), (x1 + curl_w // 2, y0 + curl_drop), (x1 + curl_w // 3, y1 - curl_drop // 2), (x1 - curl_w // 2, y1)]
+    # Ambient shadow
+    sh = Image.new("RGBA", big.size, (0, 0, 0, 0))
+    sh_draw = ImageDraw.Draw(sh)
+    off = 6 * SS
+    sh_draw.polygon([(px + off, py + off) for px, py in body], fill=(32, 22, 14, 78))
+    sh = sh.filter(ImageFilter.GaussianBlur(5 * SS))
+    big.paste(Image.alpha_composite(big.convert("RGBA"), sh).convert("RGB"))
+    # Draw darker underside curls first
+    for curl in (left_curl, right_curl):
+        draw.polygon(curl, fill=VERSE_FOLD, outline=SEPIA_INK)
+        draw.line([*curl, curl[0]], fill=SEPIA_INK, width=round(2.8 * SS), joint="curve")
+    # Paint shaded aged parchment body through polygon mask
+    mask = Image.new("L", big.size, 0)
+    ImageDraw.Draw(mask).polygon(body, fill=255)
+    bx0, by0, bx1, by1 = mask.getbbox()
+    bw, bh = max(bx1 - bx0, 1), max(by1 - by0, 1)
+    yy, xx = np.mgrid[0:bh, 0:bw]
+    nx = np.abs((xx / max(bw - 1, 1)) * 2.0 - 1.0)
+    ny = np.abs((yy / max(bh - 1, 1)) * 2.0 - 1.0)
+    edge = np.clip(np.maximum(nx, ny) ** 2.3, 0.0, 1.0)[..., None]
+    patch = np.clip(np.array(VERSE_PARCHMENT, float) * (1 - 0.65 * edge) + np.array(VERSE_EDGE, float) * (0.65 * edge), 0, 255).round().astype("uint8")
+    tex = Image.new("RGB", big.size, VERSE_PARCHMENT)
+    tex.paste(Image.fromarray(patch, "RGB"), (bx0, by0))
+    big.paste(tex, (0, 0), mask)
+    draw.line([*body, body[0]], fill=SEPIA_INK, width=round(3.2 * SS), joint="curve")
+
+
+def draw_scripture(art: Image.Image, item: Item) -> None:
+    """Typeset Book of Jezuboad scripture in Garamond with rubricated crimson initials, optionally perspective- and curve-warped onto parchment."""
+    width, height = text_size(item)
+    pad = 16
+    w_px = round((width + 2 * pad) * SS)
+    h_px = round((height + 2 * pad) * SS)
+    layer = Image.new("RGBA", (w_px, h_px), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(layer)
+    baseline = (pad + capital_height(item)) * SS
+    lead_px = type_size(item)[1] * SS
+    for line in item.lines:
+        px = ((width - line_width(line, item)) / 2 + pad) * SS if is_centred(item) else pad * SS
+        for piece in pieces(line, item):
+            draw.text((px, baseline - piece.rise), piece.text, font=piece.font, fill=(*(piece.colour or SEPIA_INK), 255), anchor="ls")
+            px += piece.advance
+        baseline += lead_px
+    if item.quad:
+        bend = max(-2.0, min(2.0, item.bend or 0.0))
+        src_pts = [(0.0, 0.0), (float(w_px), 0.0), (float(w_px), float(h_px)), (0.0, float(h_px))]
+        if bend:
+            fwd = solve_perspective(src_pts, list(item.quad))
+            a, b, c, d, e, f, g, h = fwd
+            sample_xs: list[float] = []
+            sample_ys: list[float] = []
+            for t in np.linspace(0.0, 1.0, 25):
+                sx = float(t) * w_px
+                dy = bend * w_px * 4.0 * float(t) * (1.0 - float(t))
+                for sy in (dy, h_px + dy):
+                    denom = g * sx + h * sy + 1.0
+                    if abs(denom) > 1e-9:
+                        sample_xs.append((a * sx + b * sy + c) / denom)
+                        sample_ys.append((d * sx + e * sy + f) / denom)
+            x0 = max(0, math.floor(min(sample_xs)) - 6)
+            y0 = max(0, math.floor(min(sample_ys)) - 6)
+            x1 = min(art.width, math.ceil(max(sample_xs)) + 6)
+            y1 = min(art.height, math.ceil(max(sample_ys)) + 6)
+            bw, bh = x1 - x0, y1 - y0
+            local_dst = [(qx - x0, qy - y0) for qx, qy in item.quad]
+            ia, ib, ic, id_, ie, if_, ig, ih = solve_perspective(local_dst, src_pts)
+            # 2x supersampled exact inverse perspective + parabolic page-arch lookup
+            sub = 2
+            yy, xx = np.mgrid[0 : bh * sub, 0 : bw * sub]
+            dx = (xx + 0.5) / sub
+            dy_grid = (yy + 0.5) / sub
+            denom = ig * dx + ih * dy_grid + 1.0
+            sx = (ia * dx + ib * dy_grid + ic) / denom
+            sy_c = (id_ * dx + ie * dy_grid + if_) / denom
+            u = sx / max(w_px, 1)
+            sy = sy_c - bend * w_px * 4.0 * u * (1.0 - u)
+            arr = np.asarray(layer, float)
+            valid = (sx >= 0.0) & (sx <= w_px - 1.001) & (sy >= 0.0) & (sy <= h_px - 1.001)
+            sx_c = np.clip(sx, 0.0, max(w_px - 1.001, 0.0))
+            sy_cl = np.clip(sy, 0.0, max(h_px - 1.001, 0.0))
+            ix = sx_c.astype(np.int32)
+            iy = sy_cl.astype(np.int32)
+            fx = (sx_c - ix)[..., None]
+            fy = (sy_cl - iy)[..., None]
+            top = arr[iy, ix] * (1.0 - fx) + arr[iy, ix + 1] * fx
+            bot = arr[iy + 1, ix] * (1.0 - fx) + arr[iy + 1, ix + 1] * fx
+            sampled = (top * (1.0 - fy) + bot * fy) * valid[..., None]
+            fg = sampled.reshape(bh, sub, bw, sub, 4).mean(axis=(1, 3))
+            warped = Image.fromarray(np.clip(fg, 0, 255).round().astype("uint8"), "RGBA").filter(ImageFilter.GaussianBlur(0.35))
+        else:
+            xs, ys = zip(*item.quad, strict=True)
+            x0, y0, x1, y1 = math.floor(min(xs)) - 4, math.floor(min(ys)) - 4, math.ceil(max(xs)) + 4, math.ceil(max(ys)) + 4
+            local_dst = [(qx - x0, qy - y0) for qx, qy in item.quad]
+            coeffs = solve_perspective(local_dst, src_pts)
+            warped = layer.transform((x1 - x0, y1 - y0), Image.Transform.PERSPECTIVE, coeffs, Image.Resampling.BICUBIC)
+            warped = warped.filter(ImageFilter.GaussianBlur(0.35))
+        # Multiply blend so dark ink absorbs naturally into painted parchment grain and spine shading
+        bg = np.asarray(art.crop((x0, y0, x1, y1)), float)
+        fg = np.asarray(warped, float)
+        a = (fg[..., 3:4] / 255.0) * 0.90
+        mult = (bg * fg[..., :3]) / 255.0
+        out = np.clip(bg * (1.0 - a) + mult * a, 0, 255).round().astype("uint8")
+        art.paste(Image.fromarray(out, "RGB"), (x0, y0))
+    else:
+        small = layer.resize((round(w_px / SS), round(h_px / SS)), Image.Resampling.LANCZOS)
+        x0, y0 = round(item.at[0]), round(item.at[1])
+        bg = np.asarray(art.crop((x0, y0, x0 + small.width, y0 + small.height)), float)
+        fg = np.asarray(small, float)
+        a = (fg[..., 3:4] / 255.0) * 0.90
+        mult = (bg * fg[..., :3]) / 255.0
+        out = np.clip(bg * (1.0 - a) + mult * a, 0, 255).round().astype("uint8")
+        art.paste(Image.fromarray(out, "RGB"), (x0, y0))
 
 
 def thought_outline(item: Item) -> tuple[Point, ...]:
@@ -1201,6 +1539,9 @@ def draw_ring(art: Image.Image, item: Item) -> None:
 
 def draw_item(art: Image.Image, item: Item) -> None:
     """Draw one item, with its words, onto the page."""
+    if item.voice == "scripture":
+        draw_scripture(art, item)
+        return
     if item.voice == "ring":
         draw_ring(art, item)
         return
@@ -1210,13 +1551,20 @@ def draw_item(art: Image.Image, item: Item) -> None:
         small = picture.resize((round(picture.width / 2), round(picture.height / 2)), Image.Resampling.LANCZOS)
         art.paste(small, (round(box[0]), round(box[1])), small)
         return
-    reach = (*box, *(item.tail or ()))
-    area = (math.floor(min(reach[0::2])) - 12, math.floor(min(reach[1::2])) - 12, math.ceil(max(reach[0::2])) + 12, math.ceil(max(reach[1::2])) + 12)
-    dots = thought_dots(item)
-    if dots or (item.tail and not has_dots(item) and (item.voice in USUAL_BEND or item.radio)):  # a wide or strongly bent tail can bulge out further than its ends
-        pts = radio_box_tail(item, box) if (item.voice in BOXES and item.radio) else tail_points(item)
-        xs, ys = zip(*pts, strict=True)
-        area = (min(area[0], math.floor(min(xs)) - 5), min(area[1], math.floor(min(ys)) - 5), max(area[2], math.ceil(max(xs)) + 5), max(area[3], math.ceil(max(ys)) + 5))
+    tails = item_tails(item)
+    reach = (*box, *(coord for t in tails for coord in t))
+    margin = 28 if (item.voice == "verse" or item.style in ("parchment", "ribbon", "filigree")) else 12
+    area = (math.floor(min(reach[0::2])) - margin, math.floor(min(reach[1::2])) - margin, math.ceil(max(reach[0::2])) + margin, math.ceil(max(reach[1::2])) + margin)
+    dots = tuple(dot for t in tails for dot in thought_dots(dataclasses.replace(item, tail=t, tails=None))) if has_dots(item) else ()
+    if dots or (tails and not has_dots(item) and (item.voice in USUAL_BEND or item.radio)):  # a wide or strongly bent tail can bulge out further than its ends
+        all_pts: list[Point] = []
+        for t in tails:
+            sub = dataclasses.replace(item, tail=t, tails=None)
+            pts = radio_box_tail(sub, box) if (item.voice in BOXES and item.radio) else tail_points(sub)
+            all_pts.extend(pts)
+        if all_pts:
+            xs, ys = zip(*all_pts, strict=True)
+            area = (min(area[0], math.floor(min(xs)) - 5), min(area[1], math.floor(min(ys)) - 5), max(area[2], math.ceil(max(xs)) + 5), max(area[3], math.ceil(max(ys)) + 5))
     big = art.crop(area).resize(((area[2] - area[0]) * SS, (area[3] - area[1]) * SS), Image.Resampling.LANCZOS)
     draw = ImageDraw.Draw(big)
 
@@ -1238,13 +1586,19 @@ def draw_item(art: Image.Image, item: Item) -> None:
 
     x0, y0, x1, y1 = box
     if item.voice == "speech":
+        speech_fill = SPEECH_FILLS.get(item.fill or "white", WHITE)
         if item.thought:
-            joined_shape((thought_outline(item),), WHITE, INK, 3.5)
-            draw_dots(WHITE, 3.0)
+            joined_shape((thought_outline(item),), speech_fill, INK, 3.5)
+            draw_dots(speech_fill, 3.0)
+        elif item.burst:
+            tail_shapes = tuple(balloon_tail(dataclasses.replace(item, tail=t, tails=None, bend=0 if item.bend is None else item.bend)) for t in tails)
+            joined_shape((burst_outline(item), *tail_shapes), speech_fill, INK, 3.5)
         elif item.radio:
-            joined_shape((radio_balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
+            tail_shapes = tuple(balloon_tail(dataclasses.replace(item, tail=t, tails=None)) for t in tails)
+            joined_shape((radio_balloon_outline(item), *tail_shapes), speech_fill, INK, 3.5)
         else:
-            joined_shape((balloon_outline(item), *((balloon_tail(item),) if item.tail else ())), WHITE, INK, 3.5)
+            tail_shapes = tuple(balloon_tail(dataclasses.replace(item, tail=t, tails=None)) for t in tails)
+            joined_shape((balloon_outline(item), *tail_shapes), speech_fill, INK, 3.5)
     elif item.voice in BOXES:
         if item.sms:
             sms_blue: Colour = (25, 130, 252)
@@ -1256,6 +1610,17 @@ def draw_item(art: Image.Image, item: Item) -> None:
             draw.polygon(tick, fill=sms_blue)
         elif item.radio:
             joined_shape((radio_box_outline(box), *((radio_box_tail(item, box),) if item.tail else ())), BOXES[item.voice], INK, 3.5)
+        elif item.voice == "verse":
+            p0, p1 = up(((x0, y0), (x1, y1)))
+            if item.style == "filigree":
+                draw_parchment_rect(big, draw, p0, p1, VERSE_PARCHMENT, filigree=True)
+            else:
+                draw_parchment_ribbon(big, draw, p0, p1)
+        elif item.style == "parchment":
+            p0, p1 = up(((x0, y0), (x1, y1)))
+            draw_parchment_rect(big, draw, p0, p1, BOXES[item.voice], filigree=False)
+        elif item.style == "borderless":
+            pass
         else:
             draw.rectangle([*up(((x0, y0),))[0], *up(((x1, y1),))[0]], fill=BOXES[item.voice], outline=INK, width=4 * SS)
     elif item.voice == "uriel":
@@ -1274,15 +1639,18 @@ def draw_item(art: Image.Image, item: Item) -> None:
         big.paste(picture, (round(left), round(top)), picture)
         draw_dots(FRAME_FILL[item.frame], 2.5)
 
-    text_fill = WHITE if item.sms else INK
+    text_fill = WHITE if item.sms else (SEPIA_INK if item.voice == "verse" else INK)
     cx, cy = text_centre(item)
     width, height = text_size(item)
     baseline = cy - height / 2 + capital_height(item)
     for line in item.lines:
-        x = cx - (line_width(line, item) if VOICES[item.voice].centred else width) / 2
+        x = cx - (line_width(line, item) if is_centred(item) else width) / 2
         px, py = up(((x, baseline),))[0]
         for piece in pieces(line, item):
-            draw.text((px, py - piece.rise), piece.text, font=piece.font, fill=text_fill, anchor="ls")
+            if item.style == "borderless":
+                draw.text((px, py - piece.rise), piece.text, font=piece.font, fill=piece.colour or text_fill, anchor="ls", stroke_width=round(2.5 * SS), stroke_fill=PARCHMENT)
+            else:
+                draw.text((px, py - piece.rise), piece.text, font=piece.font, fill=piece.colour or text_fill, anchor="ls")
             px += piece.advance
         baseline += type_size(item)[1]
     art.paste(big.resize((area[2] - area[0], area[3] - area[1]), Image.Resampling.LANCZOS), area[:2])

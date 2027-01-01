@@ -1,0 +1,218 @@
+{
+  "art": "chapters/ch005/clean-art/page-013.png",
+  "script": [
+    "ch005",
+    13
+  ],
+  "panels": [
+    [
+      110,
+      113,
+      1934,
+      1076
+    ],
+    [
+      110,
+      1114,
+      1934,
+      2152
+    ],
+    [
+      110,
+      2190,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      875,
+      2220,
+      1155,
+      2585
+    ],
+    [
+      950,
+      2755,
+      1095,
+      2935
+    ],
+    [
+      350,
+      620,
+      560,
+      820
+    ],
+    [
+      590,
+      580,
+      745,
+      750
+    ],
+    [
+      820,
+      535,
+      975,
+      710
+    ],
+    [
+      1355,
+      345,
+      1525,
+      530
+    ],
+    [
+      480,
+      1280,
+      710,
+      1560
+    ],
+    [
+      720,
+      1615,
+      895,
+      1790
+    ],
+    [
+      985,
+      1680,
+      1170,
+      1875
+    ],
+    [
+      1520,
+      1625,
+      1725,
+      1825
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        845,
+        236
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "When Marx heard of such injustices,",
+        "he demanded we seize the means of production.",
+        "But today the means of production aren’t",
+        "factories to be seized by mobs",
+        "with pitchforks."
+      ],
+      "tail_from": [
+        1155,
+        295
+      ],
+      "tail_width": 28,
+      "bend": -0.1,
+      "tail": [
+        1350,
+        355
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1710,
+        725
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "They’re Names, to be",
+        "taken in spiritual",
+        "struggle and spread",
+        "around the world until",
+        "the system is seen for",
+        "the sham it really is",
+        "and crumbles of its",
+        "own accord.",
+        "Thus William Blake:"
+      ],
+      "tail_from": [
+        1645,
+        585
+      ],
+      "tail_width": 26,
+      "bend": 0.14,
+      "tail": [
+        1525,
+        468
+      ]
+    },
+    {
+      "voice": "verse",
+      "style": "filigree",
+      "centred": true,
+      "at": [
+        1165,
+        1148
+      ],
+      "size": 35,
+      "lead": 46,
+      "bubble": [
+        704,
+        292
+      ],
+      "lines": [
+        "I will not cease from mental fight",
+        "Nor let my sword sleep in my hand",
+        "Till we have built Jerusalem",
+        "In England’s green and pleasant land"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        940,
+        1480
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "And the theonomic",
+        "corporations will stop",
+        "at nothing to thwart us.",
+        "The klipot are…"
+      ],
+      "tail_from": [
+        785,
+        1455
+      ],
+      "tail_width": 26,
+      "bend": 0.06,
+      "tail": [
+        685,
+        1425
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        512,
+        2415
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "I know what they are.",
+        "I was expelled from Stanford",
+        "for publishing a method",
+        "for breaking klipot."
+      ],
+      "tail_from": [
+        720,
+        2450
+      ],
+      "tail_width": 28,
+      "bend": 0,
+      "tail": [
+        862,
+        2475
+      ]
+    }
+  ]
+}

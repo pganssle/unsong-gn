@@ -1,0 +1,200 @@
+{
+  "art": "chapters/ch002/clean-art/page-001.png",
+  "script": [
+    "ch002",
+    1
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1258
+    ],
+    [
+      106,
+      1288,
+      1011,
+      2249
+    ],
+    [
+      1036,
+      1288,
+      1941,
+      2249
+    ],
+    [
+      106,
+      2278,
+      1941,
+      2967
+    ]
+  ],
+  "keep_clear": [
+    [
+      640,
+      830,
+      1360,
+      1180
+    ],
+    [
+      500,
+      1705,
+      665,
+      1900
+    ],
+    [
+      1105,
+      1550,
+      1435,
+      1800
+    ],
+    [
+      1520,
+      1880,
+      1940,
+      2120
+    ],
+    [
+      155,
+      2630,
+      620,
+      2900
+    ],
+    [
+      945,
+      2315,
+      1150,
+      2550
+    ],
+    [
+      850,
+      2520,
+      1240,
+      2960
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "centred": true,
+      "at": [
+        68,
+        62
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "March 14, 1969. Washington, DC."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1388,
+        1138
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Richard Nixon was confused and upset."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        126,
+        1308
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "He’d only had the job six weeks, but he knew",
+        "a president had to be ready for anything.",
+        "“Anything” was supposed to mean economic",
+        "downturns, or crime waves, or The Russians."
+      ],
+      "stands_for": "He’d only been on the job six weeks, but he knew a president had to be ready for anything. “Anything” was supposed to mean economic downturns, or crime waves, or The Russians."
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1060,
+        1312
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Instead Apollo 8 had crashed into some kind",
+        "of weird space glass, the sky was cracking",
+        "open, the clouds were forming ominous",
+        "patterns, and Tuesdays had stopped happening."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1056,
+        1952
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The factories had kept",
+        "running. Lawns had been",
+        "mowed. Some basic office",
+        "work had even gotten done."
+      ],
+      "stands_for": "The factories had kept running. Lawns had been mowed. Some basic office work had even gotten done. But of the preceding twenty-four hours, no one had any memories."
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        137,
+        2312
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Today was a Friday, and it",
+        "had happened three times."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1306,
+        2678
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The President had gone to sleep",
+        "Friday night, and woken up Friday",
+        "morning to a call from the Chief of",
+        "Staff telling him that everyone was very",
+        "upset because it was Friday morning",
+        "again and how was this happening?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1056,
+        2159
+      ],
+      "lines": [
+        "But no one had any memories of the previous 24 hours."
+      ],
+      "stands_for": "",
+      "style": "parchment"
+    }
+  ]
+}

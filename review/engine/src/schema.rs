@@ -301,11 +301,11 @@ const FIELDS: &[Field] = &[
     Field {
         name: "bend",
         label: "Tail bend",
-        help: "How far the tail curves to either side, as a share of its length. At 0 it is straight.",
+        help: "How far the tail curves to either side, or how much a scripture page arches, as a share of its length or width. At 0 it is straight.",
         kind: Kind::Number,
         default: "null",
         range: Some((-2.0, 2.0, 0.01)),
-        voices: &["speech", "uriel", "telepathy"],
+        voices: &["speech", "uriel", "telepathy", "scripture"],
         ..ITEM
     },
     Field {

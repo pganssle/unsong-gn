@@ -1,5 +1,9 @@
 {
   "art": "chapters/ch003/clean-art/page-004.png",
+  "script": [
+    "ch003",
+    4
+  ],
   "panels": [
     [
       112,
@@ -40,6 +44,12 @@
       545
     ],
     [
+      1155,
+      505,
+      1315,
+      665
+    ],
+    [
       940,
       2490,
       1100,
@@ -49,26 +59,28 @@
   "items": [
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         132,
         134
       ],
-      "size": 30,
+      "size": 32,
       "lead": 38,
       "lines": [
-        "Moses’ wife was named Zipporah, Hebrew for",
-        "“female bird”, but her American counterpart",
-        "doesn’t show up until LBJ."
+        "Moses’ wife was named Zipporah, Hebrew",
+        "for “female bird”, but her American",
+        "counterpart doesn’t show up until LBJ."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         132,
         1106
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 32,
+      "lead": 38,
       "lines": [
         "It took all the way until the turn of the millennium",
         "before America listened to a bush and then got",
@@ -77,69 +89,83 @@
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         1062,
         134
       ],
-      "size": 30,
+      "size": 32,
       "lead": 38,
       "lines": [
-        "Think of the cells in the human body. Every cell has the",
-        "same genes and DNA, but stick one in the brain and it’ll",
-        "become a brain cell; stick it in the skin and it’ll become",
-        "a skin cell. A single code giving rise to infinite variety."
+        "If you’re a science type, think of the cells in the human",
+        "body. Every cell has the same genes and DNA, but stick",
+        "one in the brain and it’ll become a brain cell; stick it in",
+        "the skin and it’ll become a skin cell. A single code giving",
+        "rise to infinite variety. If you don’t understand the deep",
+        "structure they all share, you’ll never _really_ understand",
+        "brains or skin or anything else."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         132,
         1331
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 32,
+      "lead": 38,
       "lines": [
         "The Torah is the deep structure of the universe, and",
-        "“structure” is exactly the word for it. It’s pure. Utterly formal.",
+        "‘structure’ is exactly the word for it. It’s pure. Utterly formal.",
         "Meaningless on its own. But stick it in a situation, and its",
         "underlying logic starts to clothe itself in worldly things."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         1073,
-        1975
+        1978
       ],
-      "size": 29,
-      "lead": 36,
+      "size": 32,
+      "lead": 38,
       "lines": [
-        "Finally, you get a thing. Box turtles. International communism.",
-        "Africa. Whatever. If you’re not looking for the structure,",
-        "you won’t find it. If you are, it’s obvious."
+        "Finally, you get a thing. Box turtles. International",
+        "communism. Africa. Whatever. If you’re not looking for",
+        "the structure, you won’t find it. If you are, it’s obvious."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
         132,
         2202
       ],
+      "size": 32,
+      "lead": 38,
       "lines": [
-        "If you’re a Biblical Hebrew, then to you that’s the Torah.",
-        "If you’re an angel, the Torah is something different."
+        "At the crucial moment in the Hebrew Bible, a man named",
+        "Moses is born, ordains new laws, and changes the destiny",
+        "of Israel. If you’re a Biblical Hebrew, then to you that’s the",
+        "Torah. If you’re an angel, the Torah is something different."
       ]
     },
     {
       "voice": "caption",
+      "style": "parchment",
       "at": [
-        840,
-        2783
+        845,
+        2796
       ],
+      "size": 32,
+      "lead": 38,
       "lines": [
-        "And if you’re God 974 generations before the creation of the world,",
-        "the Torah is all of these things and none, just a set of paths and",
-        "relationships and dependencies pregnant with infinite possibilities. A seed."
+        "And if you’re God 974 generations before the creation of the world, the",
+        "Torah is all of these things and none, just a set of paths and relationships",
+        "and dependencies pregnant with infinite possibilities. A seed."
       ]
     }
   ]

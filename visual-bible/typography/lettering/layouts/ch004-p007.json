@@ -1,0 +1,245 @@
+{
+  "art": "chapters/ch004/clean-art/page-007.png",
+  "script": [
+    "ch004",
+    7
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1934,
+      1043
+    ],
+    [
+      109,
+      1081,
+      1934,
+      1995
+    ],
+    [
+      109,
+      2035,
+      1934,
+      2960
+    ]
+  ],
+  "keep_clear": [
+    [
+      730,
+      265,
+      945,
+      475
+    ],
+    [
+      1150,
+      280,
+      1335,
+      500
+    ],
+    [
+      1325,
+      780,
+      1785,
+      1025
+    ],
+    [
+      555,
+      1200,
+      925,
+      1555
+    ],
+    [
+      1115,
+      1175,
+      1455,
+      1555
+    ],
+    [
+      545,
+      2325,
+      1030,
+      2660
+    ],
+    [
+      760,
+      2500,
+      1200,
+      2775
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        134,
+        136
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "Ana couldn’t quite follow my",
+        "thoughts, but she got the gist of",
+        "them, put her hand on my shoulder."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        965,
+        198
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "YOU OKAY?"
+      ],
+      "tail_from": [
+        935,
+        240
+      ],
+      "tail": [
+        895,
+        285
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1518,
+        326
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "SORRY."
+      ],
+      "tail_from": [
+        1438,
+        342
+      ],
+      "tail": [
+        1348,
+        368
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        345,
+        1228
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "BIG STEP WE’RE",
+        "ABOUT TO TAKE."
+      ],
+      "tail_from": [
+        468,
+        1265
+      ],
+      "tail": [
+        548,
+        1308
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1675,
+        1388
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "THE BIGGEST."
+      ],
+      "tail_from": [
+        1555,
+        1388
+      ],
+      "tail": [
+        1465,
+        1382
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        328,
+        1600
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "YOU WANT TO",
+        "DO THE HONORS?"
+      ],
+      "tail_from": [
+        448,
+        1555
+      ],
+      "tail": [
+        545,
+        1495
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        318,
+        2076
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "I double-clicked on the little icon for",
+        "Llull, loaded it up, set it on autopilot."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        620,
+        2845
+      ],
+      "size": 48,
+      "angle": 10,
+      "colour": "ink",
+      "lowercase": true,
+      "lines": [
+        "zzzzzeeeeeee—"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1268,
+        2716
+      ],
+      "size": 33,
+      "lead": 36,
+      "lines": [
+        "The computer made strange noises",
+        "at the limit of human hearing.",
+        "Names, spoken faster than the ear could",
+        "follow. Lifelessly now, running through",
+        "by rote. That would change."
+      ]
+    }
+  ]
+}

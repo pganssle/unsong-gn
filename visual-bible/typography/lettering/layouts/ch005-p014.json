@@ -1,0 +1,253 @@
+{
+  "art": "chapters/ch005/clean-art/page-014.png",
+  "script": [
+    "ch005",
+    14
+  ],
+  "panels": [
+    [
+      111,
+      113,
+      1934,
+      801
+    ],
+    [
+      111,
+      834,
+      1934,
+      1535
+    ],
+    [
+      111,
+      1569,
+      1934,
+      2257
+    ],
+    [
+      111,
+      2292,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      435,
+      1145,
+      655,
+      1275
+    ],
+    [
+      915,
+      1185,
+      1115,
+      1380
+    ],
+    [
+      1100,
+      1060,
+      1285,
+      1240
+    ],
+    [
+      1465,
+      895,
+      1730,
+      1230
+    ],
+    [
+      800,
+      1590,
+      1020,
+      1925
+    ],
+    [
+      625,
+      1845,
+      960,
+      2080
+    ],
+    [
+      1055,
+      1620,
+      1315,
+      1915
+    ],
+    [
+      1485,
+      1580,
+      1660,
+      1790
+    ],
+    [
+      1035,
+      2405,
+      1190,
+      2580
+    ],
+    [
+      1520,
+      2475,
+      1895,
+      2735
+    ],
+    [
+      430,
+      355,
+      585,
+      515
+    ],
+    [
+      715,
+      350,
+      845,
+      490
+    ],
+    [
+      940,
+      335,
+      1080,
+      485
+    ],
+    [
+      1580,
+      450,
+      1740,
+      620
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        1575,
+        224
+      ],
+      "size": 27,
+      "lead": 32,
+      "lines": [
+        "Name!",
+        "I knew you seemed familiar!",
+        "I organized a protest",
+        "for you!"
+      ],
+      "tail_from": [
+        1625,
+        315
+      ],
+      "tail_width": 26,
+      "bend": -0.06,
+      "tail": [
+        1645,
+        445
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1420,
+        710
+      ],
+      "size": 68,
+      "angle": 9,
+      "colour": "cream",
+      "swell": 0.18,
+      "lines": [
+        "CRASH!"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        852
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "In theoretical kabbalah, klipot are demonic scleroses",
+        "encrusting divine light. In applied kabbalah, they’re",
+        "cryptographic transformations of Names that let",
+        "you use them without revealing them to listeners."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1118,
+        1244
+      ],
+      "size": 32,
+      "lead": 33,
+      "lines": [
+        "Imagine you’ve discovered a Name that cures cancer,",
+        "and want to heal a customer without them stealing it.",
+        "You apply a cipher—changing As to Es and Bs to Zs,",
+        "so ABBA becomes EZZE—and speak the cipher while",
+        "holding the original fixed in your mind. The Name",
+        "has the desired effect, and your ungrateful customer",
+        "is left with nothing but the meaningless word “EZZE.”"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        1586
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Problem is, all Names follow",
+        "numerological rules like",
+        "the Maharaj Rankings, so",
+        "working backwards from a",
+        "klipah narrows the plaintext",
+        "down to a small set you",
+        "can check by hand—or by",
+        "mouth. It’s an arms race,",
+        "and in college I cracked",
+        "NEHEMOTH, one of",
+        "Gogmagog’s big klipot, with",
+        "one percent of the hassle."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1310,
+        2013
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "My advisor told me not to",
+        "publish and I ignored him.",
+        "Turned out giant evil corporations",
+        "don’t like having their multi-billion",
+        "dollar properties rendered useless."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        2312
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Nothing I’d done was illegal per se, but they",
+        "pressured Stanford to expel me, endowed a",
+        "new Applied Kabbalah professorship with",
+        "Gogmagog money, and I was broke and",
+        "living with my mother. Not that I’m bitter."
+      ]
+    }
+  ]
+}

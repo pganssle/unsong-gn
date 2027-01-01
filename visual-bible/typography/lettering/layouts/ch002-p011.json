@@ -1,0 +1,398 @@
+{
+  "art": "chapters/ch002/clean-art/page-011.png",
+  "script": [
+    "ch002",
+    11
+  ],
+  "panels": [
+    [
+      104,
+      105,
+      1943,
+      1029
+    ],
+    [
+      104,
+      1060,
+      1008,
+      1997
+    ],
+    [
+      1039,
+      1060,
+      1943,
+      1997
+    ],
+    [
+      104,
+      2030,
+      1008,
+      2967
+    ],
+    [
+      1039,
+      2030,
+      1943,
+      2967
+    ]
+  ],
+  "keep_clear": [
+    [
+      820,
+      315,
+      985,
+      980
+    ],
+    [
+      1140,
+      455,
+      1295,
+      705
+    ],
+    [
+      455,
+      1295,
+      655,
+      1530
+    ],
+    [
+      1385,
+      1365,
+      1585,
+      1595
+    ],
+    [
+      275,
+      2275,
+      465,
+      2505
+    ],
+    [
+      575,
+      2555,
+      705,
+      2680
+    ],
+    [
+      665,
+      2255,
+      920,
+      2660
+    ],
+    [
+      1390,
+      2305,
+      1575,
+      2530
+    ],
+    [
+      1120,
+      2555,
+      1270,
+      2680
+    ],
+    [
+      1695,
+      2555,
+      1870,
+      2680
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        128,
+        117
+      ],
+      "lines": [
+        "I was supposed to offer words on security.",
+        "Me, the guy who had gotten a $70 fine earlier",
+        "that day for using a Divine Name to wake",
+        "me up because the coffee pot was empty."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p2_aaron",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        386,
+        1180
+      ],
+      "bubble": [
+        452,
+        200
+      ],
+      "tail": [
+        486,
+        1306
+      ],
+      "tail_from": [
+        465,
+        1265
+      ],
+      "tail_width": 26,
+      "bend": 0,
+      "stands_for": "Hi. I'm Brother Aaron. The short version of our safety plan is that we are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.",
+      "lines": [
+        "HI. I’M BROTHER AARON.",
+        "THE SHORT VERSION OF OUR SAFETY",
+        "PLAN IS THAT WE’RE GOING TO BE",
+        "EXTREMELY BORING AND DO",
+        "EVERYTHING BY THE BOOK—"
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p2_aaron",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        276,
+        1340
+      ],
+      "bubble": [
+        300,
+        162
+      ],
+      "stands_for": "",
+      "lines": [
+        "—NOT STAND OUT",
+        "OR DRAW ATTENTION",
+        "TO OURSELVES",
+        "IN ANY WAY."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        1458,
+        1196
+      ],
+      "bubble": [
+        518,
+        170
+      ],
+      "tail": [
+        1502,
+        1358
+      ],
+      "stands_for": "Hi. I'm Aaron Smith-Teller. I know we're not supposed to give out our full name at church, but since you know where I live and what I look like, it's kind of silly to haggle over full names, isn't it? We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection. If UNSONG ever really wants us, we're all fucked.",
+      "lines": [
+        "HI. I’M AARON SMITH-TELLER.",
+        "YOU KNOW WHERE I LIVE AND WHAT I LOOK",
+        "LIKE, SO HAGGLING OVER FULL NAMES AT",
+        "CHURCH IS KIND OF SILLY, ISN’T IT?"
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        1282,
+        1864
+      ],
+      "bubble": [
+        372,
+        170
+      ],
+      "stands_for": "",
+      "lines": [
+        "LET’S STOP PRETENDING",
+        "OUR CUTE LITTLE ALCOHOLICS",
+        "ANONYMOUS GAME GIVES",
+        "ANY REAL PROTECTION."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        1746,
+        1880
+      ],
+      "bubble": [
+        292,
+        136
+      ],
+      "stands_for": "",
+      "lines": [
+        "IF UNSONG EVER",
+        "REALLY WANTS US,",
+        "WE’RE ALL FUCKED."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p4_top",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        366,
+        2140
+      ],
+      "bubble": [
+        490,
+        178
+      ],
+      "tail": [
+        372,
+        2272
+      ],
+      "tail_from": [
+        370,
+        2224
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "stands_for": "Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear, and the Names involved tattooed on their foreheads, can track your location.",
+      "lines": [
+        "WHENEVER YOU USE A PROTECTED",
+        "NAME OF GOD, UNSONG AGENTS",
+        "WITH THE SENTINEL NAME",
+        "TATTOOED ABOVE THEIR EAR—"
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p4_top",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        780,
+        2138
+      ],
+      "bubble": [
+        414,
+        136
+      ],
+      "stands_for": "",
+      "lines": [
+        "—AND THE NAMES INVOLVED",
+        "ON THEIR FOREHEADS—",
+        "CAN TRACK YOUR LOCATION."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p4_bot",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        330,
+        2810
+      ],
+      "bubble": [
+        408,
+        204
+      ],
+      "tail": [
+        385,
+        2610
+      ],
+      "tail_from": [
+        366,
+        2708
+      ],
+      "tail_width": 24,
+      "bend": 0.08,
+      "stands_for": "In practice they rarely do, because a million people do that every day and they don't have a million agents or a million jail cells to put people in. But if a dozen people use all sorts of Names in the same spot every day, they know it's a place where singers hang out and then if they're bored then they come and raid you. This is probably what happened in Colorado.",
+      "lines": [
+        "IN PRACTICE THEY RARELY",
+        "DO—A MILLION PEOPLE DO",
+        "THAT DAILY, AND THEY DON’T",
+        "HAVE A MILLION AGENTS",
+        "OR JAIL CELLS."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p4_bot",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        750,
+        2824
+      ],
+      "bubble": [
+        466,
+        234
+      ],
+      "stands_for": "",
+      "lines": [
+        "BUT IF A DOZEN PEOPLE USE",
+        "NAMES IN ONE SPOT DAILY, THEY",
+        "KNOW SINGERS HANG OUT THERE—AND",
+        "IF THEY’RE BORED, THEY RAID YOU.",
+        "PROBABLY WHAT HAPPENED",
+        "IN COLORADO."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        1491,
+        2170
+      ],
+      "bubble": [
+        772,
+        180
+      ],
+      "tail": [
+        1515,
+        2315
+      ],
+      "stands_for": "We have no idea who UNSONG can and can't track. The Coloradans weren't stupid enough to consistently use Names in their hideout because no one is that stupid. So something else went wrong. We could do everything by the book and all get arrested tomorrow.",
+      "lines": [
+        "WE HAVE NO IDEA WHO UNSONG CAN AND CAN’T TRACK.",
+        "THE COLORADANS WEREN’T STUPID ENOUGH TO KEEP",
+        "USING NAMES IN THEIR HIDEOUT—",
+        "NO ONE IS THAT STUPID."
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        1491,
+        2844
+      ],
+      "bubble": [
+        528,
+        136
+      ],
+      "tail": [
+        1491,
+        2678
+      ],
+      "stands_for": "",
+      "lines": [
+        "SO SOMETHING ELSE WENT WRONG.",
+        "WE COULD DO EVERYTHING BY THE BOOK",
+        "AND ALL GET ARRESTED TOMORROW."
+      ]
+    }
+  ]
+}

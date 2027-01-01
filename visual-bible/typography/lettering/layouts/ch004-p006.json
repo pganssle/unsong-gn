@@ -1,0 +1,185 @@
+{
+  "art": "chapters/ch004/clean-art/page-006.png",
+  "script": [
+    "ch004",
+    6
+  ],
+  "panels": [
+    [
+      111,
+      114,
+      1934,
+      865
+    ],
+    [
+      111,
+      902,
+      1934,
+      1665
+    ],
+    [
+      111,
+      1702,
+      1934,
+      2343
+    ],
+    [
+      111,
+      2380,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      150,
+      440,
+      560,
+      855
+    ],
+    [
+      800,
+      420,
+      1245,
+      855
+    ],
+    [
+      1390,
+      415,
+      1915,
+      855
+    ],
+    [
+      240,
+      1140,
+      435,
+      1310
+    ],
+    [
+      1190,
+      1235,
+      1360,
+      1375
+    ],
+    [
+      170,
+      1880,
+      775,
+      2330
+    ],
+    [
+      775,
+      1862,
+      965,
+      2170
+    ],
+    [
+      1160,
+      1745,
+      1875,
+      2155
+    ],
+    [
+      540,
+      2450,
+      1335,
+      2905
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        136,
+        136
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Apples and knowledge have always had a special relationship. Adam tasted knowledge and was",
+        "thrust from Eden. Newton had knowledge strike him suddenly out of the blue. Turing’s knowledge was",
+        "bitter and led him to an early grave. Knowledge brings discord, knowledge ripens, knowledge is",
+        "poisoned. Men greedily devour the exterior of knowledge, but the core they do not reach."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        134,
+        922
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Knowledge was first domesticated in southern Turkey or",
+        "northern Mesopotamia, from which it spread to the rest",
+        "of the world, although some scholars claim its modern",
+        "genome owes more to various European ancestors."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        997,
+        1421
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Most historians believe it was first brought to the New World",
+        "by colonists, but this ignores the existence of native American",
+        "varieties which unfortunately have been mostly displaced and",
+        "are now endangered. The first and second leading producers",
+        "of knowledge at the current time are America and East Asia."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        134,
+        1704
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Although knowledge originally reproduced through",
+        "cross-pollination with other knowledge, modern industrial",
+        "growers have taken to a grafting process similar to cloning."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        972,
+        2158
+      ],
+      "size": 32,
+      "lead": 35,
+      "lines": [
+        "As a result, the sorts of knowledge everywhere are pretty much",
+        "the same. This makes producing knowledge for commercial",
+        "sale much easier, but has led some to opine that a once vast",
+        "diversity in varieties of knowledge has been irrecoverably lost."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1457,
+        2822
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The apple symbol on",
+        "Sarah’s lid glowed balefully."
+      ]
+    }
+  ]
+}

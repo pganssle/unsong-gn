@@ -1,0 +1,201 @@
+{
+  "art": "chapters/ch003/clean-art/page-010.png",
+  "script": [
+    "ch003",
+    10
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1260
+    ],
+    [
+      89,
+      2257,
+      1957,
+      2984
+    ]
+  ],
+  "keep_clear": [
+    [
+      795,
+      425,
+      1175,
+      995
+    ],
+    [
+      555,
+      865,
+      1410,
+      1255
+    ],
+    [
+      1055,
+      395,
+      1185,
+      520
+    ],
+    [
+      475,
+      2500,
+      695,
+      2790
+    ],
+    [
+      260,
+      2660,
+      880,
+      2905
+    ],
+    [
+      1020,
+      2285,
+      1345,
+      2635
+    ],
+    [
+      1350,
+      2320,
+      1465,
+      2425
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        58,
+        56
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Sohu reached up and plucked one",
+        "of the letters from the cloud",
+        "whirling around them."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1425,
+        916
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The glyphs turned first blue, then",
+        "purple, then one of the three",
+        "nameless colors you only see",
+        "in dreams. Then they all started",
+        "changing into other glyphs more",
+        "quickly than the eye could follow."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1038,
+        1378
+      ],
+      "size": 68,
+      "angle": 8,
+      "colour": "cream",
+      "swell": 0.14,
+      "lines": [
+        "AAIIIEEEE"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        365,
+        2388
+      ],
+      "size": 28,
+      "lead": 33,
+      "tail_from": [
+        468,
+        2465
+      ],
+      "tail": [
+        525,
+        2515
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "lines": [
+        "SORRY SORRY SORRY",
+        "WHAT DID I DO",
+        "WHAT DID I DO?"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1710,
+        2425
+      ],
+      "size": 32,
+      "lead": 39,
+      "tail_from": [
+        1490,
+        2495
+      ],
+      "tail": [
+        1375,
+        2505
+      ],
+      "tail_width": 26,
+      "bend": 0,
+      "lines": [
+        "You Might Have",
+        "Sort Of Made All",
+        "Of The Rivers In",
+        "The World Run",
+        "In Reverse."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        845,
+        2575
+      ],
+      "size": 28,
+      "lead": 33,
+      "tail_from": [
+        725,
+        2595
+      ],
+      "tail": [
+        690,
+        2608
+      ],
+      "tail_width": 22,
+      "bend": 0,
+      "lines": [
+        "I’M SO SORRY",
+        "REALLY I DIDN’T",
+        "MEAN TO."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1710,
+        2810
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "It Is Okay.",
+        "I Fixed Them."
+      ]
+    }
+  ]
+}

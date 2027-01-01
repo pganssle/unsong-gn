@@ -1,0 +1,341 @@
+{
+  "art": "chapters/ch002/clean-art/page-014.png",
+  "script": [
+    "ch002",
+    14
+  ],
+  "panels": [
+    [
+      111,
+      113,
+      1007,
+      1016
+    ],
+    [
+      1039,
+      113,
+      1935,
+      1016
+    ],
+    [
+      111,
+      1053,
+      1935,
+      1642
+    ],
+    [
+      111,
+      1678,
+      1935,
+      2267
+    ],
+    [
+      111,
+      2304,
+      1935,
+      2968
+    ]
+  ],
+  "keep_clear": [
+    [
+      365,
+      400,
+      460,
+      520
+    ],
+    [
+      545,
+      570,
+      990,
+      770
+    ],
+    [
+      1345,
+      540,
+      1495,
+      665
+    ],
+    [
+      1660,
+      555,
+      1805,
+      675
+    ],
+    [
+      235,
+      1225,
+      380,
+      1385
+    ],
+    [
+      495,
+      1200,
+      895,
+      1375
+    ],
+    [
+      1165,
+      1225,
+      1310,
+      1380
+    ],
+    [
+      1435,
+      1205,
+      1835,
+      1375
+    ],
+    [
+      235,
+      1845,
+      380,
+      2005
+    ],
+    [
+      495,
+      1825,
+      895,
+      2000
+    ],
+    [
+      1140,
+      1845,
+      1280,
+      2005
+    ],
+    [
+      1405,
+      1835,
+      1900,
+      2020
+    ],
+    [
+      395,
+      2395,
+      540,
+      2555
+    ],
+    [
+      540,
+      2515,
+      625,
+      2615
+    ],
+    [
+      795,
+      2580,
+      1925,
+      2750
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        455,
+        238
+      ],
+      "tail": [
+        415,
+        392
+      ],
+      "tail_from": [
+        430,
+        318
+      ],
+      "tail_width": 26,
+      "bend": 0,
+      "lines": [
+        "TONIGHT, WE’RE GOING TO PRACTICE",
+        "SOMETHING VERY SPECIAL.",
+        "THIS IS THE VANISHING NAME.",
+        "IT WAS DISCOVERED THREE WEEKS AGO."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "colour": "cream",
+      "size": 72,
+      "angle": 9,
+      "swell": 0.18,
+      "at": [
+        785,
+        492
+      ],
+      "lines": [
+        "OOOOH"
+      ]
+    },
+    {
+      "voice": "voiceover",
+      "size": 24,
+      "lead": 29,
+      "at": [
+        1062,
+        132
+      ],
+      "lines": [
+        "SPEAK THE NAME, AND YOU DISAPPEAR AND REAPPEAR",
+        "SOMEWHERE ELSE WITHIN A FEW HUNDRED MILES.",
+        "THE VANISHING NAME TELEPORTS YOU TO A SITUATION",
+        "COMPLEMENTARY TO THE ONE YOU WERE TRYING TO GET OUT OF."
+      ]
+    },
+    {
+      "voice": "voiceover",
+      "size": 24,
+      "lead": 29,
+      "at": [
+        1210,
+        834
+      ],
+      "lines": [
+        "SO THERE YOU ARE IN A LABORATORY TESTING A",
+        "KABBALISTIC NAME IN PITTSBURGH, AND YOU SPEAK",
+        "THE NAME, AND YOU END UP IN A LABORATORY TESTING",
+        "A KABBALISTIC NAME IN AKRON."
+      ]
+    },
+    {
+      "voice": "voiceover",
+      "size": 24,
+      "lead": 29,
+      "at": [
+        132,
+        1072
+      ],
+      "lines": [
+        "THE CHOIR DIRECTOR OF A UNITARIAN CONGREGATION IN SAN ANTONIO",
+        "GOT ACCOSTED BY HOOLIGANS. SO SHE SPOKE THE VANISHING NAME."
+      ]
+    },
+    {
+      "voice": "voiceover",
+      "size": 24,
+      "lead": 29,
+      "at": [
+        1162,
+        1072
+      ],
+      "lines": [
+        "IT TELEPORTED HER TO THE BAD PART OF AUSTIN, WHERE ANOTHER",
+        "BAND OF HOOLIGANS WAS LOOKING FOR SOMEONE TO ACCOST."
+      ]
+    },
+    {
+      "voice": "voiceover",
+      "size": 24,
+      "lead": 29,
+      "at": [
+        132,
+        1696
+      ],
+      "lines": [
+        "SHE USED THE NAME A SECOND TIME, AND ENDED UP BACK IN SAN ANTONIO WITH THE FIRST GROUP",
+        "OF HOOLIGANS, BECAUSE THE COMPLEMENT OF THE SITUATION’S COMPLEMENT IS JUST THE ORIGINAL SITUATION."
+      ]
+    },
+    {
+      "voice": "voiceover",
+      "size": 24,
+      "lead": 29,
+      "at": [
+        1550,
+        1696
+      ],
+      "lines": [
+        "SO SHE WENT SECULAR AND",
+        "USED HER PEPPER SPRAY."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "colour": "cream",
+      "size": 54,
+      "angle": 10,
+      "swell": 0.16,
+      "at": [
+        1372,
+        2092
+      ],
+      "lines": [
+        "PSSSSHT"
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p5_aaron",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        995,
+        2436
+      ],
+      "tail": [
+        545,
+        2468
+      ],
+      "tail_from": [
+        665,
+        2456
+      ],
+      "tail_width": 26,
+      "bend": 0,
+      "lines": [
+        "UNLESS YOU’RE IN A SITUATION WHERE IT IS",
+        "ABSOLUTELY VITAL TO YOUR WELL-BEING AND",
+        "CONTINUED SURVIVAL THAT YOU BE ACCOSTED",
+        "BY A DIFFERENT BAND OF HOOLIGANS THAN",
+        "THE ONES WHO ARE CURRENTLY ACCOSTING YOU,"
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p5_aaron",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        1488,
+        2420
+      ],
+      "lines": [
+        "THIS NAME SHOULD BE",
+        "CONSIDERED UNSONG-BAIT",
+        "AND THEREFORE VERBOTEN."
+      ]
+    },
+    {
+      "voice": "speech",
+      "join": "p5_aaron",
+      "size": 25,
+      "lead": 30,
+      "at": [
+        1792,
+        2476
+      ],
+      "lines": [
+        "DO YOU",
+        "UNDERSTAND?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        1435,
+        2872
+      ],
+      "lines": [
+        "The congregation understood."
+      ]
+    }
+  ],
+  "elsewhere": [
+    "Akron",
+    "Pittsburgh"
+  ]
+}

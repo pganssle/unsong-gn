@@ -1,9 +1,9 @@
 # Director Brief — ch002, Page 005
 
 ## Page purpose
-Prove it's all true with one quiet, perfect joke.
+Prove Uriel's message is completely real with one quiet, flawless, profane punchline.
 
-Emotional turn: Politeness, silence, beauty, one swear word.
+Emotional turn: Stiff politeness, hushed silence, transcendent beauty, then one deadpan swear word.
 
 ## Source trace
 - `source/chapters/ch005.txt:L51-L55`
@@ -11,63 +11,56 @@ Emotional turn: Politeness, silence, beauty, one swear word.
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
-- Style benchmark: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png` (painting style only: its wording, Pope and crystal sphere are out of date)
-- Don't use the choir style samples. They show Ana with black hair and Aaron without glasses, and they print a line that must stay hidden until page 14 of ch002.
-- Finished page to match: `chapters/ch002/finished-pages/page-005.png` (the page to edit; see the redraw note)
-- Finished page to match: `chapters/ch002/finished-pages/page-001.png` (the web of cracks in panel 1)
-- Finished page to match: `chapters/ch002/finished-pages/page-007.png` (the lettering style)
-- Character card: `visual-bible/characters/char-006/reference-card.png`
-- Richard Nixon, 1969: navy suit and striped tie, heavy brows and jowls. Striped pajamas on page 1.
-- Head of the Weather Bureau (card not needed): balding, fifties, wire-rimmed glasses, rumpled brown suit, folder of cloud photographs.
-- Setting set-006. Oval Office, March 1969: curved cream walls, tall windows behind a big dark desk, red telephone and small desk clock on the desk.
-- Setting set-007. White House at night: white panelled walls, gilt trim, polished wood floor, chandeliers; in the East Room, a grand piano with gilded legs.
-- Target output: `chapters/ch002/finished-pages/page-005.png`
-
-## Redraw note
-Edit the finished page `chapters/ch002/finished-pages/page-005.png` instead of starting again. Keep the figures, piano, room and lettering as they are. Replace only the lightning in the windows of panels 2 and 3 with the web of cracks. Where the layout described here differs from that page, keep the page.
+- Style comes only from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png`, `chapters/ch006/finished-pages/page-001.png`, and `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png` (painting style only; ignore any baked-in lettering on finished pages).
+- Character references:
+  - `visual-bible/characters/char-006/reference-card.png` (Richard Nixon, 1969: navy suit, striped tie, heavy brows and jowls)
+  - `visual-bible/characters/char-007/reference-card.png` (Head of the Weather Bureau: balding fifties, wire-rimmed glasses, rumpled brown suit)
+- Setting `set-006`: Oval Office at night (blue gold-bordered rug, three tall dark night windows with fine golden sky cracks outside).
+- Setting `set-007`: White House corridor and East Room at night — white paneled walls, gilt trim, polished dark hardwood floor, crystal chandeliers, tall arched night windows, and Franklin Roosevelt's great mahogany-and-gilt eagle-legged Steinway grand piano.
+- Art output, unlettered: `chapters/ch002/clean-art/page-005.png` (`2048 × 3072 px`, 2:3 vertical portrait)
+- Finished page, after lettering: `chapters/ch002/finished-pages/page-005.png`
 
 ## Page layout
-Portrait page at 2:3, like the finished pages, read left to right and top to bottom. Render at the largest size available, with a short edge of at least 2048 px. The user hasn't confirmed the trim yet (A4 or 2:3), so keep faces and lettering at least 5% inside every edge.
+Portrait 2:3 comic page (`2048 × 3072 px`), right-hand side, read left to right and top to bottom. Warm cream paper margins (`#F8F1E2`) and dark ink gutters where bordered.
 
-A slim polite panel, a long silent corridor strip, and a full-bleed ballroom with a small last panel in its lower right corner.
+A slim polite top panel, a long silent borderless corridor strip, and a full-bleed East Room ballroom with a small closing inset cut into its lower-right corner.
 
 - Panel 1: full width, 18% of page height, from the top.
-- Panel 2: full width, 17% of page height, starting 18% down; borderless strip.
+- Panel 2: full width, 17% of page height, starting 18% down; borderless panoramic strip.
 - Panel 3: full width, 65% of page height, starting 35% down; full-bleed at sides and foot.
-- Panel 4: right, 33% of page width, 16% of page height, starting 80% down; inset over panel 3.
+- Panel 4: right, 33% of page width, 16% of page height, starting 80% down; bordered inset over Panel 3.
 
-Page-turn hook: panel 4 must make the reader want to turn the page.
+Page-turn hook: Panel 4 lands Interlude א's closing punchline, turning cleanly into Chapter 2 fifty years later.
 
 ## Panel directives
-Light and colour: Lamplit office, cool blue corridor, then a glowing gold and indigo ballroom.
+Light and colour: Warm lamplit Oval Office in Panel 1; cool moonlit indigo corridor with distant golden sky-crack glow in Panel 2; hushed indigo-and-gold East Room ballroom bathed in soaring musical light in Panel 3; quiet close lamplight in Panel 4.
 
-- Panel 1: medium two-shot, eye-level angle. Nixon straightens his tie. The Weather Bureau man nods too quickly. Acting: Nixon composed, right; Weather Bureau man nervous, left.
-- Panel 2: long shot, high angle. A silent strip: Nixon alone in the long White House corridor at night. The fine gold web of cracks shows in the sky through each window. Acting: Nixon blank, center.
-- Panel 3: wide, high three-quarter angle. The East Room at night: Nixon at Roosevelt's great Steinway, hands flying, eyes wide. Notation streams up through the windows toward the fine gold web of cracks in the sky. Acting: Nixon astonished, center.
-- Panel 4: close-up, eye-level angle. Close on Nixon's face over his own still hands. Acting: Nixon dumbfounded, center.
+- Panel 1 (medium two-shot, eye-level): Night Oval Office (blue gold-bordered rug, **fine golden spiderweb sky cracks visible outside all three dark night windows**). Nixon stiffly straightens his tie as he rises to leave; the Weather Bureau Head nods far too quickly. Acting: Weather Bureau Head nervous, left; Nixon composed, right.
+- Panel 2 (long shot, high angle, borderless silent strip): Nixon walking alone down the long white-paneled White House corridor connecting the West Wing to the White House proper at night. Outside ALL tall corridor windows spans **ONE single vast, distant golden cosmic spiderweb of sky cracks** continuing uninterrupted across the night sky behind the mullions (NEVER a tiny self-contained crack centered inside a single pane!). Acting: Nixon blank, center.
+- Panel 3 (wide, high three-quarter angle, full-bleed): The grand East Room at night — white paneled walls, gilt trim, polished hardwood floor, crystal chandeliers dimmed — with Nixon seated at Franklin Roosevelt's great eagle-legged gilded Steinway grand piano, hands flying effortlessly across the keys and **eyes noticeably widened in quiet astonishment** at his own hands. Decorative wordless golden musical notation (staves, treble clefs, eighth and sixteenth notes — zero words!) streams gracefully upward through the room toward **ONE massive continuous distant golden spiderweb of sky cracks** spanning seamlessly across all three tall East Room night windows. Acting: Nixon astonished, center.
+- Panel 4 (close-up inset, eye-level): Tight close-up on Nixon's stunned, deadpan face above his own still hands resting on the Steinway keys. **CRITICAL ANATOMY**: draw an **accurate piano keyboard layout with alternating groups of 2 and 3 black keys (`2 – 3 – 2 – 3`)** and anatomically accurate five-fingered hands! Acting: Nixon dumbfounded, center.
 
-Continuity:
-- Panel 2 has no lettering at all. The silence is the point.
-- Cracks in the sky are a wide, fine web of thin gold lines spreading from one central hole, like cracked glass. They are never a lightning bolt with branches.
+## Staging
+- Panel 2 is completely silent — zero lettering during post-lettering.
+- Sky cracks in Panels 1, 2, and 3 MUST read as ONE continuous distant cosmic spiderweb behind all windows, never small broken-pane spiderwebs centered inside individual windowpanes and never forked lightning.
+- Panel 4's piano keyboard MUST show true alternating groups of 2 and 3 black keys (`2 – 3 – 2 – 3`).
+- Musical notes in Panel 3 are purely decorative notation with zero written words.
 
 ## Text directives
-Letter only the words listed here, spelled exactly as shown, in this order. Letter everything in one clean, upright comic style. Copy capitals and small letters exactly as typed. Never put a line in all capitals unless it is typed that way here. Uriel is the only character who always speaks in capitals. Captions are clean warm parchment rectangles (`#F6ECD8`) with a thin dark border. Never cover a face, hand or key prop.
+These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They are not painted into the unlettered art layer. Preserve `[expletive deleted].` verbatim.
 
 - Panel 1, 1 (top-right), Nixon, speech balloon: `Excuse me just a minute.`
-- Panel 1, 2 (bottom-left), Weather Bureau man, speech balloon: `Of course.`
-- Panel 2: silent, with no lettering.
+- Panel 1, 2 (bottom-left), Weather Bureau Head, speech balloon: `Of course.`
+- Panel 2: silent (no dialogue, captions, or SFX).
 - Panel 3, 1 (top-left), caption: `He sat down on the piano bench and performed a flawless rendition of Bach's Concerto I in D Minor.`
 - Panel 4, 1 (bottom-right), Nixon, speech balloon: `[expletive deleted].`
 
 ## Image2 prompt
-Edit the finished page `chapters/ch002/finished-pages/page-005.png` instead of starting again. Keep the figures, piano, room and lettering as they are. Replace only the lightning in the windows of panels 2 and 3 with the web of cracks. Where the layout described here differs from that page, keep the page. Monstress-first cinematic graphic novel art with refined fine-ink character drawing, natural over-the-shoulder and environmental camera blocking, and full-bleed anchor panels, painted in Juanjo Guarnido's bright, fresh, colorful European hand-painted watercolor palette on cold-press paper, without a dark yellow-sepia cast. Portrait comic page with warm cream paper margins and gutters. Layout: A slim polite panel, a long silent corridor strip, and a full-bleed ballroom with a small last panel in its lower right corner. Light and colour: Lamplit office, cool blue corridor, then a glowing gold and indigo ballroom. Panel 1 (full width, 18% of page height, from the top): Nixon straightens his tie. The Weather Bureau man nods too quickly. Panel 2 (full width, 17% of page height, starting 18% down; borderless strip): A silent strip: Nixon alone in the long White House corridor at night. The fine gold web of cracks shows in the sky through each window. Panel 3 (full width, 65% of page height, starting 35% down; full-bleed at sides and foot): The East Room at night: Nixon at Roosevelt's great Steinway, hands flying, eyes wide. Notation streams up through the windows toward the fine gold web of cracks in the sky. Panel 4 (right, 33% of page width, 16% of page height, starting 80% down; inset over panel 3): Close on Nixon's face over his own still hands. Match these characters to their reference cards: Richard Nixon, 1969: navy suit and striped tie, heavy brows and jowls. Striped pajamas on page 1. Head of the Weather Bureau: balding, fifties, wire-rimmed glasses, rumpled brown suit, folder of cloud photographs. Panel 2 has no lettering at all. The silence is the point. Cracks in the sky are a wide, fine web of thin gold lines spreading from one central hole, like cracked glass. They are never a lightning bolt with branches. Contemporary, realistic clothing for the period. Filigree only on magic, celestial machinery and telepathy. Letter everything in one clean, upright comic style. Copy capitals and small letters exactly as typed. Never put a line in all capitals unless it is typed that way here. Letter exactly the following, in reading order, and nothing else. Panel 1: top-right Nixon, speech balloon “Excuse me just a minute.”; bottom-left Weather Bureau man, speech balloon “Of course.”. Panel 2: silent, with no lettering. Panel 3: top-left caption “He sat down on the piano bench and performed a flawless rendition of Bach's Concerto I in D Minor.”. Panel 4: bottom-right Nixon, speech balloon “[expletive deleted].”. Output: `chapters/ch002/finished-pages/page-005.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing, mature semi-realistic adult faces (~6.7 heads tall), and luminous European hand-painted watercolor on cold-press paper with organic granulation, anchored to the benchmark style pages. Portrait 2:3 comic page (`2048 × 3072 px`) with warm cream paper margins (`#F8F1E2`) and dark ink gutters where bordered. Layout: slim top panel (18% height), borderless silent corridor strip (17% height), full-bleed East Room ballroom (65% height, full-bleed at sides and foot), and a small rectangular bordered inset at lower right (right 33% width, 16% height starting 80% down). Light and colour: warm lamplit office in Panel 1; cool silent indigo corridor in Panel 2; luminous indigo-and-gold East Room in Panel 3; quiet close lighting in Panel 4. Match characters to their reference cards: Richard Nixon (`visual-bible/characters/char-006/reference-card.png`, 1969 navy suit, striped tie); Head of the Weather Bureau (`visual-bible/characters/char-007/reference-card.png`, balding fifties, wire-rimmed glasses, rumpled brown suit). Panel 1 (full width, 18% height): Night Oval Office with blue gold-bordered rug and fine golden spiderweb sky cracks outside all three tall dark night windows; composed Nixon straightens his tie on the right while nervous Weather Bureau Head nods quickly on the left. Panel 2 (full width, 17% height, starting 18% down, borderless): High long silent shot of Nixon walking alone down the long nightlit White House corridor; ONE vast distant continuous golden spiderweb of sky cracks spans seamlessly across the night sky behind EVERY tall corridor window (never an isolated crack centered inside one windowpane). Panel 3 (full width, 65% height, starting 35% down, full-bleed at sides and foot): High three-quarter view of the grand White House East Room at night (white paneled walls, gilt trim, polished hardwood floor, crystal chandeliers); Nixon sits at Franklin Roosevelt's eagle-legged gilded Steinway grand piano, hands flying smoothly over the keys, eyes noticeably wide in astonishment at his own playing, as decorative golden musical notes and staves curl gracefully upward toward ONE massive continuous distant golden spiderweb of sky cracks spanning behind all three tall night windows. Panel 4 (inset, right 33% width, 16% height starting 80% down): Tight close-up of Nixon's dumbfounded deadpan face over his still five-fingered hands resting on an accurately rendered piano keyboard with alternating groups of 2 and 3 black keys (`2 – 3 – 2 – 3`). This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, caption boxes, empty frames, or sound effects (the rising musical notes in Panel 3 are purely decorative notation). Where a reference page contains lettering, copy only its painting style. Reserve quiet simple background areas clear of faces and hands: Panel 1 upper-right 34% and lower-left 28%; Panel 3 top-left 22% over shadowy chandelier/wall; Panel 4 lower-right 30% over dark suit/piano rim clear of Nixon's face and hands. Output: `chapters/ch002/clean-art/page-005.png`.
 
 ## QC checklist
-- The keyboard and hands look anatomically right.
-- The music rising from the piano is decorative and forms no words.
-- The last panel holds only Nixon's face and his one balloon.
-- Every listed word is present and correctly spelled, in the listed reading order, with nothing added.
-- In each panel, a reply never sits above or to the left of the line it answers.
-- Characters match their cards, and props match from panel to panel.
-- Page margins are cream, and full-bleed panels reach the edge.
-- Saved to `chapters/ch002/finished-pages/page-005.png` with a short edge of at least 2048 px.
+- Art: unlettered clean art (`2048 × 3072 px`) with zero balloons, caption boxes, or words.
+- Art: sky cracks in Panels 1, 2, and 3 read as ONE vast continuous distant web spanning seamlessly across ALL windows, never a broken-glass mini-web inside a single pane.
+- Art: Panel 3 shows Nixon's eyes widened in astonishment at his flying hands on Roosevelt's eagle-legged Steinway.
+- Art: Panel 4 piano keyboard has accurate alternating `2 – 3 – 2 – 3` black-key groupings and natural hands.
+- Lettering: Panel 2 remains completely silent; every listed balloon and caption — including `[expletive deleted].` — renders verbatim to `chapters/ch002/finished-pages/page-005.png`.

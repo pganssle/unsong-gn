@@ -1,0 +1,327 @@
+{
+  "art": "chapters/ch005/clean-art/page-009.png",
+  "script": [
+    "ch005",
+    9
+  ],
+  "panels": [
+    [
+      108,
+      113,
+      1004,
+      1338
+    ],
+    [
+      1042,
+      113,
+      1934,
+      1338
+    ],
+    [
+      108,
+      1377,
+      1004,
+      2959
+    ],
+    [
+      1042,
+      1377,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      340,
+      420,
+      545,
+      635
+    ],
+    [
+      665,
+      585,
+      850,
+      795
+    ],
+    [
+      295,
+      830,
+      515,
+      1110
+    ],
+    [
+      590,
+      1000,
+      825,
+      1115
+    ],
+    [
+      1270,
+      320,
+      1585,
+      615
+    ],
+    [
+      1065,
+      795,
+      1410,
+      1015
+    ],
+    [
+      1700,
+      410,
+      1905,
+      695
+    ],
+    [
+      205,
+      1955,
+      395,
+      2175
+    ],
+    [
+      500,
+      1950,
+      685,
+      2140
+    ],
+    [
+      735,
+      2030,
+      910,
+      2230
+    ],
+    [
+      265,
+      2360,
+      580,
+      2505
+    ],
+    [
+      520,
+      2445,
+      620,
+      2615
+    ],
+    [
+      1120,
+      1645,
+      1245,
+      2040
+    ],
+    [
+      1345,
+      1660,
+      1615,
+      1995
+    ],
+    [
+      1640,
+      1700,
+      1765,
+      1875
+    ],
+    [
+      1395,
+      2520,
+      1670,
+      2765
+    ],
+    [
+      1765,
+      2525,
+      1875,
+      2770
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        380,
+        266
+      ],
+      "size": 22,
+      "lead": 26,
+      "lines": [
+        "Brian’s the strong, silent type.",
+        "It’s why he and Erica get along",
+        "so well. He never says anything,",
+        "she never shuts up. Yes, we’re a group",
+        "house. Erica prefers the phrase",
+        "‘commune’, but Erica prefers",
+        "lots of things."
+      ],
+      "tail_from": [
+        435,
+        378
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        445,
+        428
+      ]
+    },
+    {
+      "voice": "speech",
+      "burst": true,
+      "at": [
+        818,
+        326
+      ],
+      "size": 22,
+      "lead": 26,
+      "lines": [
+        "I’m standing",
+        "right here, making",
+        "your food!"
+      ],
+      "tail_from": [
+        855,
+        396
+      ],
+      "tail_width": 26,
+      "bend": 0,
+      "tail": [
+        878,
+        518
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        712,
+        1170
+      ],
+      "size": 22,
+      "lead": 26,
+      "lines": [
+        "So are you guys some kind",
+        "of Stevensite group, or…"
+      ],
+      "tail_from": [
+        825,
+        1126
+      ],
+      "tail_width": 24,
+      "bend": -0.1,
+      "tail": [
+        815,
+        810
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        322,
+        1272
+      ],
+      "size": 19,
+      "lead": 23,
+      "lines": [
+        "Shhhhhhhhh.",
+        "She’ll hear you."
+      ],
+      "tail_from": [
+        318,
+        1228
+      ],
+      "tail_width": 18,
+      "bend": -0.1,
+      "tail": [
+        295,
+        1075
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1246,
+        224
+      ],
+      "size": 22,
+      "lead": 26,
+      "lines": [
+        "I’m glad you asked!",
+        "Have you read this?"
+      ],
+      "tail_from": [
+        1325,
+        270
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        1368,
+        348
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        1397
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The early years after the discovery of the first Names",
+        "had been a heady time, as would-be-wizards had",
+        "learned the few known incantations and built",
+        "exciting new technologies on top of them."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        2694
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The Luminous Name produced lights of dizzying",
+        "shapes and colors; clever inventors in self-funded",
+        "workshops built Kinetic Name gadgets, and the",
+        "best kabbalists shared vast superstructures of",
+        "prayers for free on the earliest computer networks."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1062,
+        1397
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "That ended with the founding of the great",
+        "theonomic corporations. They gradually took",
+        "over in the 80s; their grip tightened in the early",
+        "90s after the President and the Comet King",
+        "worked together to create UNSONG."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1062,
+        2772
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Suddenly every new Name had a copyright attached",
+        "to it, and the prayers controlling them were proprietary",
+        "material. The old kabbalist geniuses became corporate",
+        "drones—or increasingly irrelevant bitter old men."
+      ]
+    }
+  ]
+}

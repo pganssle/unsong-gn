@@ -1,0 +1,391 @@
+{
+  "art": "chapters/ch004/clean-art/page-005.png",
+  "script": [
+    "ch004",
+    5
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1152,
+      1043
+    ],
+    [
+      1190,
+      113,
+      1934,
+      1043
+    ],
+    [
+      109,
+      1082,
+      1934,
+      1995
+    ],
+    [
+      109,
+      2035,
+      1072,
+      2960
+    ],
+    [
+      1112,
+      2035,
+      1934,
+      2960
+    ]
+  ],
+  "keep_clear": [
+    [
+      300,
+      315,
+      515,
+      530
+    ],
+    [
+      685,
+      470,
+      810,
+      610
+    ],
+    [
+      815,
+      815,
+      1020,
+      915
+    ],
+    [
+      970,
+      500,
+      1015,
+      545
+    ],
+    [
+      1245,
+      320,
+      1495,
+      595
+    ],
+    [
+      1580,
+      290,
+      1875,
+      635
+    ],
+    [
+      1760,
+      695,
+      1920,
+      955
+    ],
+    [
+      700,
+      1170,
+      925,
+      1375
+    ],
+    [
+      895,
+      1215,
+      1240,
+      1355
+    ],
+    [
+      1245,
+      1280,
+      1435,
+      1495
+    ],
+    [
+      450,
+      2145,
+      605,
+      2335
+    ],
+    [
+      525,
+      2525,
+      815,
+      2720
+    ],
+    [
+      805,
+      2060,
+      1020,
+      2240
+    ],
+    [
+      1255,
+      2220,
+      1405,
+      2385
+    ],
+    [
+      1660,
+      2315,
+      1800,
+      2485
+    ],
+    [
+      1450,
+      2765,
+      1765,
+      2935
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        356,
+        210
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "ARE YOU GOING",
+        "TO TELL ERICA?"
+      ],
+      "tail_from": [
+        392,
+        265
+      ],
+      "tail": [
+        410,
+        312
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        856,
+        292
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "IF I TELL ERICA, HALF",
+        "THE UNITARIANS IN CALIFORNIA",
+        "WILL KNOW WITHIN AN HOUR.",
+        "ERICA’S GREAT, BUT SHE’S NOT",
+        "EXACTLY THE BEST PERSON AT",
+        "KEEPING HER MOUTH SHUT.",
+        "I TRUST NOBODY WITH",
+        "THIS. *NOBODY.*"
+      ],
+      "tail_from": [
+        785,
+        430
+      ],
+      "tail": [
+        765,
+        468
+      ],
+      "tail_width": 28,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1365,
+        204
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "YOU TRUSTED",
+        "*ME.*"
+      ],
+      "tail_from": [
+        1375,
+        258
+      ],
+      "tail": [
+        1380,
+        312
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1732,
+        208
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "I DIDN’T HAVE",
+        "A CHOICE!"
+      ],
+      "tail_from": [
+        1725,
+        258
+      ],
+      "tail": [
+        1722,
+        288
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        518,
+        1212
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "OH. RIGHT."
+      ],
+      "tail_from": [
+        605,
+        1228
+      ],
+      "tail": [
+        686,
+        1248
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        932,
+        1102
+      ],
+      "size": 32,
+      "lead": 35,
+      "lines": [
+        "Ana plucked the Vital Name out of my head."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1062,
+        1495
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "GOTCHA.",
+        "SO, YOU WANT",
+        "TO GIVE OUR",
+        "LAPTOPS SOULS?"
+      ],
+      "tail_from": [
+        960,
+        1420
+      ],
+      "tail": [
+        905,
+        1372
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        286,
+        2202
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "I WANT TO",
+        "GIVE *MY*",
+        "LAPTOP A SOUL.",
+        "LLULL ONLY",
+        "WORKS ON MACS,",
+        "REMEMBER?"
+      ],
+      "tail_from": [
+        410,
+        2218
+      ],
+      "tail": [
+        448,
+        2232
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        2726
+      ],
+      "size": 32,
+      "lead": 35,
+      "stands_for": "I had an old NE-1 series Macbook. I’d named it Sarah after my desktop wallpaper of Sarah Michelle-Gellar striking a sexy pose. Ana had an even older PC. She’d named it Captain Smith after the officer who’d slammed the Titanic into an iceberg, because of its tendency to crash and freeze.",
+      "lines": [
+        "I had an old Macbook I’d named Sarah after my desktop",
+        "wallpaper of Sarah Michelle-Gellar striking a sexy pose. Ana",
+        "had an even older PC. She’d named it Captain Smith after the",
+        "officer who’d slammed the Titanic into an iceberg, because",
+        "of its tendency to crash and freeze."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1345,
+        2132
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "THEY STILL HAVEN’T",
+        "EUPHEMISM COME OUT WITH",
+        "THE WINDOWS VERSION?"
+      ],
+      "tail_from": [
+        1345,
+        2202
+      ],
+      "tail": [
+        1340,
+        2222
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1748,
+        2210
+      ],
+      "size": 29,
+      "lead": 34,
+      "lines": [
+        "OF COURSE NOT.",
+        "IT WOULDN’T BE",
+        "KABBALISTICALLY",
+        "APPROPRIATE."
+      ],
+      "tail_from": [
+        1742,
+        2295
+      ],
+      "tail": [
+        1738,
+        2314
+      ],
+      "tail_width": 24,
+      "bend": 0
+    }
+  ]
+}

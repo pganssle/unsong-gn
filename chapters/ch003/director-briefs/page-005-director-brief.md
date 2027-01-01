@@ -1,58 +1,63 @@
-# Director Brief — ch003, Page 003
+# Director Brief — ch003, Page 005
 
 ## Page purpose
-Give the book's central idea one unforgettable image: the world as copies of one shape.
+Deliver the interlude's awe-inspiring Adam Kadmon full-page reprise and its full verbatim closing punchline, setting up the eye-to-hurricane match cut over the page turn.
 
-Emotional turn: From a clever argument to real awe.
+Emotional turn: Pure cosmic awe capped by dry kabbalistic wit.
 
 ## Source trace
-- `source/chapters/ch007.txt:L40-L62`
+- `source/chapters/ch007.txt:L62`
 - Story beats: info-203
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
-- Style benchmark: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png` (painting style only: its wording, Pope and crystal sphere are out of date)
-- Don't use the choir style samples. They show Ana with black hair and Aaron without glasses, and they print a line that must stay hidden until page 14 of ch002.
-- Finished page to match: `chapters/ch002/finished-pages/page-007.png` (the lettering style)
+- Style benchmarks (painting style only; ignore any lettering in these pages):
+  - `chapters/ch002/finished-pages/page-008.png`
+  - `chapters/ch005/finished-pages/page-006.png`
+  - `chapters/ch006/finished-pages/page-001.png`
+  - `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png` (cosmic/epic watercolor benchmark)
 - No character reference required: this page has no carded characters.
-- Setting set-012. Ornate explainer art: flat illuminated-manuscript and stained-glass style with gold leaf.
-- Target output: `chapters/ch003/finished-pages/page-003.png`
+- Adam Kadmon: glowing non-anatomical silhouette of light built recursively out of smaller figures, cities, galaxies, cells, and sacred Hebrew/geometric motifs.
+- Setting set-012. Ornate explainer art: fine-ink European watercolor illuminated-manuscript and stained-glass style with gold leaf.
+- Art output, unlettered (`2048 × 3072 px`): `chapters/ch003/clean-art/page-005.png`
+- Finished page, after programmatic lettering: `chapters/ch003/finished-pages/page-005.png`
 
 ## Page layout
-Portrait page at 2:3, like the finished pages, read left to right and top to bottom. Render at the largest size available, with a short edge of at least 2048 px. The user hasn't confirmed the trim yet (A4 or 2:3), so keep faces and lettering at least 5% inside every edge.
+Portrait 2:3 graphic novel page at native `2048 × 3072 px`, read left to right and top to bottom, with warm cream paper margins (`#F8F1E2`) unless a panel is explicitly full-bleed. Keep faces, key props, and quiet lettering reserves at least 5% inside every edge.
 
-A full-bleed splash with one round inset at lower right.
+A full-bleed cosmic splash of Adam Kadmon with one round eye inset at lower right.
 
-- Panel 1: whole page; full-bleed splash.
-- Panel 2: center, 30% of page width, 21% of page height, starting 73% down; round inset over panel 1.
+- Panel 1: whole page; full-bleed splash reaching all four edges.
+- Panel 2: lower-right, 30% of page width, 21% of page height, centered around 73% down; circular gilded inset over Panel 1.
 
-Page-turn hook: panel 2 must make the reader want to turn the page.
+Page-turn hook: Panel 2 ends on a deliberate right-hand page turn into Page 6.
 
 ## Panel directives
-Light and colour: Deep indigo and gold, with light coming from the figure.
+Light and colour: Deep luminous indigo space lit entirely from within by the golden-white fractal silhouette of Adam Kadmon and radiant cyan-gold micro-glyphs.
 
-- Panel 1: splash, frontal angle. A vast human figure made of light, composed of smaller copies of itself, down to cities, cells and letters.
-- Panel 2: extreme close-up, frontal angle. Round inset: the figure's calm eye, its iris a slow spiral of letters.
+- Panel 1: splash, frontal angle. Full-bleed cosmic splash: a vast, radiant human silhouette of Adam Kadmon made of golden light against deep starry indigo, composed of nested self-similar copies of itself down to cities, galaxies, cells, and crisp authentic Hebrew and geometric micro-glyphs.
+- Panel 2: extreme close-up, frontal angle. Circular gilded inset at lower right: Adam Kadmon's calm eye, its glowing iris a slow spiral of crisp Hebrew and geometric letters preparing the hurricane match cut on Page 6.
 
-Continuity:
-- The figure is a glowing silhouette without anatomical detail.
-- The spiral iris in the inset prepares the hurricane on page 4.
+Continuity and physicality locks:
+- Adam Kadmon is a luminous fractal silhouette without explicit anatomical detail; refine all micro-glyphs inside the nested figures and the circular iris into crisp, authentic Hebrew and sacred-geometric forms at 2048 × 3072 px (zero garbled pseudo-letters).
+- The slow spiral of glowing letters inside the circular eye inset (Panel 2) matches the shape, curl direction, and calm center of the hurricane eye splash on Page 6.
+- Leave dark starry breathing room at top-left, middle-right, and bottom-left for the three climax captions.
 
 ## Text directives
-Letter only the words listed here, spelled exactly as shown, in this order. Letter everything in one clean, upright comic style. Copy capitals and small letters exactly as typed. Never put a line in all capitals unless it is typed that way here. Uriel is the only character who always speaks in capitals. Captions are clean warm parchment rectangles (`#F6ECD8`) with a thin dark border. Never cover a face, hand or key prop.
+These words are added after the art is painted using the programmatic 6-voice lettering pipeline (`visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md` and `visual-bible/typography/lettering/letter_page.py`). They are NOT painted into the clean art — do NOT pass them to the image generator.
 
-- Panel 1, 1 (top-left), caption: `Gebron and Eleazar define kabbalah as “hidden unity made manifest through patterns of symbols”.`
-- Panel 1, 2 (middle-right), caption: `The kabbalistic perspective is that nothing is a coincidence. We believe that the universe is fractal. It has a general shape called Adam Kadmon, and each smaller part of it is a smaller self-similar copy of that whole.`
-- Panel 2, 1 (bottom-left), caption: `Understand the seed, and you understand everything that grows from it. This is the kabbalah. The rest is just commentary.`
+- Panel 1, 1 (top-left), caption: `Understand the seed, and you understand everything that grows from it.`
+- Panel 1, 2 (middle-right), caption: `This is the kabbalah. The rest is just commentary.`
+- Panel 2, 1 (bottom-left), caption: `Super-important commentary. The kind of commentary that’s the difference between a sloughed-off skin cell and a thinking brain.`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing, natural over-the-shoulder and environmental camera blocking, and full-bleed anchor panels, painted in Juanjo Guarnido's bright, fresh, colorful European hand-painted watercolor palette on cold-press paper, without a dark yellow-sepia cast. Portrait comic page with warm cream paper margins and gutters. Layout: A full-bleed splash with one round inset at lower right. Light and colour: Deep indigo and gold, with light coming from the figure. Panel 1 (whole page; full-bleed splash): A vast human figure made of light, composed of smaller copies of itself, down to cities, cells and letters. Panel 2 (center, 30% of page width, 21% of page height, starting 73% down; round inset over panel 1): Round inset: the figure's calm eye, its iris a slow spiral of letters. The figure is a glowing silhouette without anatomical detail. The spiral iris in the inset prepares the hurricane on page 4. Filigree and gold leaf only on illuminated art, magic and celestial machinery. Letter everything in one clean, upright comic style. Copy capitals and small letters exactly as typed. Never put a line in all capitals unless it is typed that way here. Letter exactly the following, in reading order, and nothing else. Panel 1: top-left caption “Gebron and Eleazar define kabbalah as “hidden unity made manifest through patterns of symbols”.”; middle-right caption “The kabbalistic perspective is that nothing is a coincidence. We believe that the universe is fractal. It has a general shape called Adam Kadmon, and each smaller part of it is a smaller self-similar copy of that whole.”. Panel 2: bottom-left caption “Understand the seed, and you understand everything that grows from it. This is the kabbalah. The rest is just commentary.”. Output: `chapters/ch003/finished-pages/page-003.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing, mature semi-realistic European faces, natural over-the-shoulder and environmental camera blocking, and full-bleed anchor panels where noted, painted in Juanjo Guarnido's bright, fresh, colorful hand-painted watercolor palette on cold-press paper with organic granulation and subtle watercolor texture, without a dark yellow-sepia cast. Full-bleed portrait 2:3 comic page (`2048 × 3072 px`). Layout: A full-bleed cosmic splash of Adam Kadmon with one round eye inset at lower right. Light and colour: Deep luminous indigo space lit entirely from within by the golden-white fractal silhouette of Adam Kadmon and radiant cyan-gold micro-glyphs. Panel 1 (whole page; full-bleed splash reaching all four edges): Full-bleed cosmic splash: a vast, radiant human silhouette of Adam Kadmon made of golden light against deep starry indigo, composed of nested self-similar copies of itself down to cities, galaxies, cells, and crisp authentic Hebrew and geometric micro-glyphs. Panel 2 (lower-right, 30% of page width, 21% of page height, centered around 73% down; circular gilded inset over Panel 1): Circular gilded inset at lower right: Adam Kadmon's calm eye, its glowing iris a slow spiral of crisp Hebrew and geometric letters preparing the hurricane match cut on Page 6. Character locks: No recurring main-cast character cards appear on this page; draw mature, finely inked semi-realistic European historical and Biblical figures. Continuity and physicality locks: Adam Kadmon is a luminous fractal silhouette without explicit anatomical detail; refine all micro-glyphs inside the nested figures and the circular iris into crisp, authentic Hebrew and sacred-geometric forms at 2048 × 3072 px (zero garbled pseudo-letters). The slow spiral of glowing letters inside the circular eye inset (Panel 2) matches the shape, curl direction, and calm center of the hurricane eye splash on Page 6. Leave dark starry breathing room at top-left, middle-right, and bottom-left for the three climax captions. Filigree and gold leaf appear strictly on illuminated art, magic, and celestial machinery. Keep ONLY delicate glowing Hebrew and geometric micro-glyphs woven organically into the fractal figure and the spiral iris of the eye inset. Completely wordless painted artwork with zero caption boxes, borders for captions, speech balloons, or titles. This is an unlettered clean-art layer with calm, uncluttered background reserves painted right up to the panel borders for downstream programmatic lettering. Where any style benchmark page contains lettering, copy ONLY its fine-ink and watercolor painting style. Reserve calm quiet space clear of faces, hands, and focal props in these zones: Panel 1 upper-left dark starry space (46% wide, 16% high) and middle-right dark starry space (42% wide, 16% high); Panel 2 lower-left dark starry space beside the round eye inset (54% wide, 18% high). Output: `chapters/ch003/clean-art/page-005.png` (2048 × 3072 px).
 
 ## QC checklist
-- The figure is visibly made of smaller copies of itself.
-- The inset's spiral and page 4's storm have the same shape and direction.
-- Every listed word is present and correctly spelled, in the listed reading order, with nothing added.
-- In each panel, a reply never sits above or to the left of the line it answers.
-- Characters match their cards, and props match from panel to panel.
-- Page margins are cream, and full-bleed panels reach the edge.
-- Saved to `chapters/ch003/finished-pages/page-003.png` with a short edge of at least 2048 px.
+- Adam Kadmon is unmistakably composed of smaller self-similar figures, cities, cells, and crisp authentic Hebrew/geometric micro-glyphs at native 2048 × 3072 resolution.
+- The eye inset's spiral direction matches the hurricane eye on Page 6.
+- Option A1 verified: zero duplicated L40–L41 text; full verbatim L62 climax including `sloughed-off skin cell and a thinking brain`.
+- Art: completely wordless clean-art layer (apart from explicitly listed diegetic scene elements), with all quiet-space reserves clear of faces, hands, and key props.
+- Style: authentic fine-ink and hand-painted European watercolor finish matching the three original benchmark pages, with warm cream `#F8F1E2` margins (or true edge-to-edge bleed where full-bleed).
+- Lettering: every listed line in `Text directives` is present, verbatim, correctly spelled, and in strict left-to-right, top-to-bottom reading order.
+- Saved wordless clean art to `chapters/ch003/clean-art/page-005.png` at `2048 × 3072 px`, and lettered page to `chapters/ch003/finished-pages/page-005.png` after archiving superseded versions.

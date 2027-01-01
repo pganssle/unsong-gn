@@ -3,74 +3,76 @@
   "title": "Chapter 5, part 1: Never Seek To Tell Thy Love (I-II)",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 13,
-  "reader_promise": "In flashback, Aaron meets the girl on a stepladder stealing letters off a Cash For Gold sign, gets trapped by her punk cousin in a bar over a Biblical whale pun, and lands at Ithaca for $500 a month.",
+  "actual_page_count": 15,
+  "reader_promise": "In flashback, Aaron meets the short pale-blonde girl stealing letters off a Cash For Gold sign, gets trapped by her punk cousin in a bar over a Biblical whale pun, learns the history of Stevensism and Erica's chair-top juggling Spiel in exact sequence, explains klipot, and lands a room at Ithaca for $500 a month.",
   "must_include": [
-    "Expelled from Stanford, Aaron works late at Cash For Gold studying Talmud",
-    "Short pale-blonde girl (~5'4\"-5'5\") falls off a stepladder holding yellow L and F: 'Euphemism!'",
-    "Full reveal of the sign reading CASH OR GOD",
-    "Verse-for-verse duel: Matthew 5:18 vs 16:4, Exodus 20:23 vs 25, L+F=26 vs 'aleph' = nothingness",
-    "Six months of searching universities and yeshivas; cold autumn night at a bar with rabbinical students",
-    "Tall dark-haired wild-punk Erica springs the 'Joseph in the whale' trap on curly-haired David",
-    "Aaron interjects Byron's 'widows of Ashur were loud in their whale'; Erica drags him off to meet her cousin",
-    "Morning after (teen-safe with blanket): whale pun escalation ('Whaling Wall' -> 'widows of Ashur')",
-    "Breakfast at Ithaca: big Hebrew yud banner, jaw-dropping kabbalah bookshelf, quiet Brian Young",
-    "The Temple And The Marketplace & Reverend Stevens' Unitarianism",
-    "Erica climbs on a chair juggling three balls and delivers The Spiel (Amalek, Gogmagog, Serpens, William Blake)",
-    "Klipot explained (demonic scleroses, ABBA -> EZZE cipher, Maharaj Rankings, breaking Gogmagog's NEHEMOTH, Stanford expulsion)",
-    "Room opening up for $500/month subsidized unknowingly by Ana's rich family; closing beat 'beautiful and witty and rich'"
+    "Expelled from Stanford and needing to escape his distraught mother, Aaron works late at Cash For Gold appreciating its symbol-for-matter kabbalah while studying Talmud",
+    "Short pale-blonde girl (~5'4\"-5'5\") falls off a stepladder holding two separate giant yellow letters F and L: 'Euphemism!'",
+    "Overhead sign hidden on Page 1 Panel 3 so Page 2 Panel 1 delivers a true page-turn reveal of CASH OR GOD",
+    "Verse-for-verse duel: Matthew 5:18 vs 16:4, Exodus 20:23 vs 25, L+F=26=Tetragrammaton vs 'aleph'=nothingness; siren sends Ana fleeing away from the cruiser",
+    "Six months of searching universities and yeshivas (even though most didn't admit women); bar argument over creation of the universe; 8-hours-a-day Torah training setup for David's reckless bet",
+    "Tall dark-haired wild-punk Erica springs the 'Joseph in the whale' trap ('Oh, so sorry') on curly-haired David (tan sweater over white collar); David's Joseph deflection; Aaron's Byron whale pun ('widows of Ashur were loud in their whale')",
+    "Morning after in spare bedroom (left window, right headboard): Ana doesn't recognize Aaron, Aaron stops himself from saying 'the girl I am going to marry', escalating whale puns ('Whaling Wall' -> 'widows of Ashur')",
+    "Breakfast in canonical cream-plaster Ithaca dining room: crisp upright Hebrew yud banner ('Thou shalt not covet' & capitalism/wealth accumulation), legible canonical kabbalah bookshelf, quiet Brian Young in tan plaid flannel",
+    "Coffee/toast banter ('group house' vs 'commune'), early 1970s Luminous/Kinetic workshops vs 80s-90s theonomic corporations & President/Comet King creating UNSONG (p009)",
+    "Pure historical interlude on Reverend Raymond E. Stevens's The Temple And The Marketplace, crackpot/Newton comparison, and Sixties 'vibrations' vs Nineties Levitical commandments as Generic Badge Of The Counterculture (p010)",
+    "Chronological transition into Unitarianism ('You guys are Unitarians?' -> Cheney crackdown -> The Stevensite Standard) and Erica climbing onto a dining chair juggling 3 balls for The Spiel ('God is born free', Amalek's $800 Fertile Name in Ethiopia) (p011)",
+    "Chronological middle of The Spiel: Purifying Name / Gogmagog -> poverty & 'It requires only a word' -> '86%... damn!' dropped balls -> seven big corporations & Serpens $9B CEO (p012)",
+    "Chronological climax of The Spiel: Marx / factories / pitchforks / 'Thus William Blake:' immediately followed by ornate Blake Jerusalem stanza -> 'The klipot are...' -> Aaron's deadpan interruption (p013)",
+    "Erica drops 3 balls and tumbles off chair; crystal-clear klipot explanation (cancer-cure cipher ABBA->EZZE that still works without revealing plaintext, Maharaj Rankings reverse-engineering arms race, breaking NEHEMOTH, Stanford expulsion & Gogmagog professorship) (p014)",
+    "Recruitment as professional kabbalist ('Ana is leading the choir... You're a professional'), Bay Area hovel context for $500/month rent unknowingly subsidized by Ana's wealthy family, closing beat 'beautiful and witty and rich' (p015)"
   ],
   "asset_gaps_before_director_briefs": [
     {
-      "id": "char-011 (proposed)",
-      "need": "Light reference for David: cherubic-faced young rabbinical student with perfect curly hair and yarmulke",
-      "risk": "Appears on pages 4-5 in the bar scene"
+      "id": "char-011 (David)",
+      "need": "Consistent look for David across pages 4-5: cherubic-faced young rabbinical student with curly brown hair, dark kippah, and tan/beige crewneck sweater over white collar",
+      "risk": "Sweater color previously drifted between pages 4 and 5"
     },
     {
-      "id": "char-012 (proposed)",
-      "need": "Light reference for Brian Young: tall, athletic, quiet Ithaca housemate reading a newspaper",
-      "risk": "Appears on pages 8-9 and 13"
+      "id": "char-012 (Brian Young)",
+      "need": "Consistent look for Brian Young across pages 8 and 11-15: tall, broad-shouldered quiet Ithaca housemate in tan/brown plaid flannel shirt reading one folded newspaper",
+      "risk": "Shirt drifted to solid olive-brown and Brian dropped out of wide dining room shots"
     },
     {
-      "id": "set-014 (proposed)",
-      "need": "Cash For Gold storefront at night on Briar Street with big yellow lit sign (missing F and L -> CASH OR GOD)",
-      "risk": "Iconic page-turn reveal on page 2"
+      "id": "set-014 (Cash For Gold)",
+      "need": "Cash For Gold night storefront on Briar Street with single glass shop door and illuminated yellow fascia sign (missing F and L -> CASH OR GOD on page 2 only)",
+      "risk": "Door architecture drifted and Page 1 Panel 3 previously spoiled the Page 2 sign reveal"
     },
     {
-      "id": "set-015 (proposed)",
-      "need": "Warm neighborhood bar (autumn night) for the rabbi-trap scene",
-      "risk": "Two consecutive dialogue pages"
+      "id": "set-015 (Neighborhood Bar)",
+      "need": "Warm autumn neighborhood tavern linking Aaron's corner booth on the left to Erica and David's wooden tavern table on the right across pages 4-5",
+      "risk": "Table previously swapped to a red leather booth between panels"
     },
     {
-      "id": "set-016 (proposed)",
-      "need": "Ithaca dining room: big old well-maintained house, Hebrew yud banner on wall, crammed kabbalah bookshelf, long dining table",
-      "risk": "Major recurring location across ch005 and ch006"
+      "id": "set-016 (Ithaca House)",
+      "need": "Spare bedroom (left window, right headboard, pages 6-7) and canonical cream-plaster Ithaca dining room per visual-bible/seating/ch006-dinner.md (pages 8-15)",
+      "risk": "Bedroom previously flipped 180 degrees on p007 and dining room drifted into log-cabin/kitchenette variants on p008-p015"
     }
   ],
   "pages": [
     {
       "page": 1,
       "source_span": "source/chapters/ch010.txt:L1-L13",
-      "story_job": "Open the flashback at Cash For Gold and introduce the short pale-blonde girl tumbling off a stepladder.",
+      "story_job": "Open the flashback at Cash For Gold with Aaron's post-Stanford low point and introduce the short pale-blonde girl tumbling off a stepladder.",
       "reader_enters_with": "Aaron and Ana are telepathically linked conspirators at Ithaca.",
-      "reader_leaves_with": "They first met when Aaron, freshly expelled from Stanford, caught Ana stealing letters off a Cash For Gold sign.",
+      "reader_leaves_with": "They first met when Aaron, freshly expelled from Stanford and escaping his distraught mother, caught short pale-blonde Ana stealing two big yellow letters off a Cash For Gold sign.",
       "beats": [
-        "Epigraph and Cash For Gold night exterior",
-        "Commotion outside; door swings open",
-        "Aaron spots the missing letters"
+        "Epigraph and Cash For Gold night exterior with Aaron studying Talmud inside",
+        "Commotion outside; single glass door swings open clipping Ana's stepladder",
+        "Aaron checks if she is hurt, tries to sound stern, and spots the missing letters while keeping the overhead sign out of frame"
       ],
       "tone": "Warm nostalgic comedy",
-      "info_density": "Medium: atmospheric night setup leading to a slapstick meet-cute.",
-      "handoff": "Page turn: reveal what the altered sign now says."
+      "info_density": "Medium: atmospheric night setup leading into a crisp slapstick meet-cute.",
+      "handoff": "Page turn: reveal what the altered overhead sign now says."
     },
     {
       "page": 2,
       "source_span": "source/chapters/ch010.txt:L14-L20",
-      "story_job": "Deliver the full visual punchline of CASH OR GOD and kick off the scripture duel.",
-      "reader_enters_with": "Ana stole an F and an L off the Cash For Gold sign in the name of 'Kabbalah'.",
+      "story_job": "Deliver the full page-turn visual punchline of CASH OR GOD and kick off the scripture duel.",
+      "reader_enters_with": "Ana stole two giant yellow letters off the Cash For Gold sign in the name of 'Kabbalah'.",
       "reader_leaves_with": "The sign now reads CASH OR GOD, and Ana can match Aaron verse-for-verse.",
       "beats": [
-        "Full reveal of CASH OR GOD",
+        "Full-bleed reveal of glowing CASH OR GOD",
         "Aaron cites Matthew 5:18",
         "Ana counters with Matthew 16:4",
         "Aaron blinks in stunned admiration"
@@ -82,77 +84,77 @@
     {
       "page": 3,
       "source_span": "source/chapters/ch010.txt:L21-L30",
-      "story_job": "Finish the Exodus and gematria duel, then have a passing police siren send Ana bolting into the night.",
+      "story_job": "Finish the Exodus and gematria duel, then have a passing police siren send Ana bolting away into the night.",
       "reader_enters_with": "Aaron and Ana are trading scripture quotes under the CASH OR GOD sign.",
-      "reader_leaves_with": "Ana beats Aaron's gematria argument with 'aleph', then flees at a passing siren—leaving him obsessed.",
+      "reader_leaves_with": "Ana beats Aaron's gematria argument with 'aleph', then flees away from a passing police siren—leaving him obsessed for six months.",
       "beats": [
-        "Exodus 20:23 vs Exodus 25",
-        "Aaron deploys gematria (L+F = 26)",
-        "Ana's 'aleph' knockout",
-        "Siren interrupts; Ana bolts leaving the ladder"
+        "Exodus 20:23 vs Exodus 25 under the awning",
+        "Aaron deploys gematria (L + F = 26 = יהוה) and Third Commandment",
+        "Ana's 'aleph' nothingness knockout",
+        "Siren washes from behind/cross-street; Ana flees away down the dark sidewalk leaving her ladder"
       ],
       "tone": "Witty, electric, then wistful",
-      "info_density": "Medium: rapid-fire two-hander ending in sudden motion.",
+      "info_density": "Medium: rapid-fire intellectual duel ending in sudden flight.",
       "handoff": "Six months of searching across every university and yeshiva."
     },
     {
       "page": 4,
-      "source_span": "source/chapters/ch010.txt:L31-L38",
-      "story_job": "Show Aaron's fruitless six-month search, then introduce wild-haired Erica and rabbinical student David in the bar.",
-      "reader_enters_with": "Aaron has been obsessed with finding the blonde kabbalist for six months.",
-      "reader_leaves_with": "At a bar with rabbinical students, a tall girl with outrageous dark punk hair challenges David to a Bible bet.",
+      "source_span": "source/chapters/ch010.txt:L31-L37",
+      "story_job": "Show Aaron's fruitless six-month search across universities and yeshivas, then introduce wild-haired Erica and heavily trained rabbinical student David in the neighborhood bar.",
+      "reader_enters_with": "Aaron has spent six months searching for the blonde kabbalist.",
+      "reader_leaves_with": "At a warm autumn tavern with rabbinical students, tall wild-haired Erica bets curly-haired David (who trains eight hours a day in Torah) that she knows a Bible fact he doesn't.",
       "beats": [
-        "Six-month search montage",
-        "Enter tall wild-haired Erica in the bar",
-        "Erica proposes the Bible bet"
+        "Six-month search montage across Stanford, Berkeley, Santa Clara, and male-only yeshivas",
+        "Warm tavern establishing shot linking Aaron's corner booth to Erica approaching David's wooden table",
+        "David's hair roast, Erica's Bible bet, Torah training context, and David's laughing acceptance"
       ],
       "tone": "Dry self-deprecation shifting into mischievous pub comedy",
-      "info_density": "Medium: brisk montage across top, warm pub atmosphere below.",
+      "info_density": "Medium-high: brisk search montage on top, warm pub spatial lock in middle, sharp wager setup below.",
       "handoff": "Erica springs the rabbi trap."
     },
     {
       "page": 5,
-      "source_span": "source/chapters/ch010.txt:L39-L52",
-      "story_job": "Spring the Joseph/Jonah whale trap, then have Aaron blurt out the Byron whale pun that makes Erica drag him home to meet her cousin.",
-      "reader_enters_with": "David accepted Erica's Bible bet.",
-      "reader_leaves_with": "Erica springs a trick question, Aaron chimes in with an atrocious Byron whale pun, and Erica insists he meet her cousin.",
+      "source_span": "source/chapters/ch010.txt:L38-L52",
+      "story_job": "Spring the Joseph/Jonah whale trap with its full comedic beats, then have Aaron blurt out the Byron whale pun that makes Erica drag him off to meet her cousin.",
+      "reader_enters_with": "David just accepted Erica's Bible bet.",
+      "reader_leaves_with": "Erica springs a trick question, David tries a hilarious Joseph deflection, Aaron interjects Byron's atrocious whale pun, and Erica insists he meet her cousin.",
       "beats": [
-        "Erica springs the Joseph trap",
-        "Trap closes; David blushes",
-        "Aaron can't stop himself from interjecting",
-        "Erica drags Aaron over and shoves a beer at him"
+        "Erica springs the Joseph trap ('Oh, so sorry') and David doubles down on Jonah 1:17",
+        "Trap closes; blushing David tries his Joseph deflection",
+        "Aaron interjects from his corner booth; Byron whale pun lands",
+        "Erica grabs Aaron's hoodie and slams a frothy beer mug in front of him"
       ],
       "tone": "Delighted pub comedy",
-      "info_density": "Medium-high: crisp comedy timing across 5 panels.",
-      "handoff": "Page turn: the morning after in a strange bed."
+      "info_density": "Medium-high: sharp comedic back-and-forth across four generous panels.",
+      "handoff": "Page turn: waking up hungover in a strange bed."
     },
     {
       "page": 6,
       "source_span": "source/chapters/ch010.txt:L53-L63",
-      "story_job": "Reveal Erica's cousin is the short pale-blonde girl from the ladder as they stand over hungover Aaron in a strange bed.",
+      "story_job": "Reveal Erica's cousin is the short pale-blonde girl from Cash For Gold as they scrutinize hungover Aaron in Ithaca's spare bedroom.",
       "reader_enters_with": "Erica got Aaron drunk so he could meet her cousin.",
-      "reader_leaves_with": "Erica's cousin IS the blonde girl from Cash For Gold, and she wants to hear the whale joke.",
+      "reader_leaves_with": "Erica's cousin IS the short pale-blonde girl from the stepladder (who doesn't recognize him), and she insists he reconstruct his Biblical whale joke.",
       "beats": [
-        "Aaron wakes up hungover in a strange bed",
-        "POV reveal: Erica and Ana scrutinizing him",
-        "Erica can't remember; Aaron protests",
-        "Ana deduces the prompt"
+        "Aaron wakes up hungover in a strange sunlit spare bedroom",
+        "Low-angle POV reveal: tall Erica and short Ana scrutinizing him; Ana doesn't recognize him",
+        "Erica can't remember; Aaron protests and catches himself before saying 'the girl I am going to marry'",
+        "Ana deduces it must be a Biblical whale joke"
       ],
       "tone": "Hangover farce + romantic comedy spark",
-      "info_density": "Medium: big comic reveal of Ana's face from Aaron's POV in bed (teen-safe with blanket pulled up).",
+      "info_density": "Medium: iconic reveal of Ana's face from Aaron's POV in bed (teen-safe with patchwork quilt pulled up).",
       "handoff": "Aaron improvises a Biblical whale joke."
     },
     {
       "page": 7,
       "source_span": "source/chapters/ch010.txt:L64-L74",
-      "story_job": "Let Aaron and Ana bond instantly through escalating Biblical whale puns while Erica suffers.",
-      "reader_enters_with": "Ana demanded a Biblical whale joke on the spot.",
-      "reader_leaves_with": "They finish each other's terrible puns—including Ana independently inventing Aaron's exact Byron joke.",
+      "story_job": "Let Aaron and Ana bond instantly through escalating Biblical whale puns while Erica suffers in the exact same spare bedroom orientation as Page 6.",
+      "reader_enters_with": "Ana demanded Aaron recreate a Biblical whale joke on the spot.",
+      "reader_leaves_with": "Aaron and Ana finish each other's terrible puns—culminating in Ana independently inventing Aaron's exact Byron whale joke while Erica despairs.",
       "beats": [
-        "Aaron improvises the Ahab setup",
-        "The Whaling Wall punchline and shared giggles",
-        "Rapid-fire pun ping-pong",
-        "Ana nails Aaron's exact joke; Erica despairs"
+        "Aaron improvises the King Ahab setup",
+        "The Whaling Wall punchline and shared giggles; Erica's dawning horror",
+        "Rapid-fire pun ping-pong (whaling and gnashing of teeth, whale of God, Sennacherib setup)",
+        "Ana nails Aaron's exact Byron joke; Aaron shouts in vindication; Erica facepalms"
       ],
       "tone": "Giddy romantic-comedy chemistry",
       "info_density": "Medium: joyful four-panel comedy crescendo.",
@@ -160,97 +162,128 @@
     },
     {
       "page": 8,
-      "source_span": "source/chapters/ch010.txt:L75-L89",
-      "story_job": "Establish Ithaca's dining room, the Stevensite yud banner, the enviable kabbalah bookshelf, and quiet Brian Young.",
-      "reader_enters_with": "Aaron woke up at Erica and Ana's house after bonding over whale puns.",
-      "reader_leaves_with": "The house is called Ithaca, it's a Stevensite commune with an astonishing kabbalah library, and tall quiet Brian Young lives here too.",
+      "source_span": "source/chapters/ch010.txt:L75-L102",
+      "story_job": "Establish Ithaca's canonical cream-plaster dining room, the Stevensite yud banner, the jaw-dropping kabbalah bookshelf, and tall silent Brian Young.",
+      "reader_enters_with": "Aaron woke up at Erica and Ana's house after bonding with Ana over whale puns.",
+      "reader_leaves_with": "The house is called Ithaca, it's a Stevensite group house (anti-capitalist yud banner) with an astonishing kabbalah library, and tall quiet Brian Young lives there too.",
       "beats": [
-        "Welcome to Ithaca dining room",
-        "Aaron covets the kabbalah bookshelf",
-        "Meet tall, silent Brian Young"
+        "Welcome to Ithaca's canonical cream-plaster dining room; Hebrew yud banner and anti-capitalist tenth commandment",
+        "Aaron covets the canonical kabbalah bookshelf at the East end of the North wall",
+        "Aaron greets tall, silent Brian Young in tan plaid flannel"
       ],
       "tone": "Warm, observant curiosity",
-      "info_density": "Medium: rich environmental storytelling in the dining room.",
-      "handoff": "Ana warns Aaron not to ask Erica about Stevensism—too late."
+      "info_density": "Medium: rich environmental storytelling introducing Ithaca cleanly.",
+      "handoff": "Ana pours coffee and warns Aaron not to ask Erica about Stevensism—too late."
     },
     {
       "page": 9,
-      "source_span": "source/chapters/ch010.txt:L90-L108",
-      "story_job": "Have Erica seize on Aaron's question with The Temple And The Marketplace and explain how Stevensism rose against the theonomic corporations.",
-      "reader_enters_with": "Ithaca is a Stevensite group house.",
-      "reader_leaves_with": "In the 80s and 90s, corporations and UNSONG locked up the free kabbalah scene, inspiring Reverend Stevens' counterculture movement.",
+      "source_span": "source/chapters/ch010.txt:L103-L110",
+      "story_job": "Deliver the coffee/toast banter in the dining room, have Erica pull The Temple And The Marketplace off the shelf, and depict the rise of 1970s Luminous/Kinetic workshops followed by the 1980s-90s corporate and UNSONG takeover.",
+      "reader_enters_with": "Aaron asked Brian if Ithaca is a group house and spotted the Stevensite yud banner.",
+      "reader_leaves_with": "Erica catches Aaron asking about Stevensism and waves The Temple And The Marketplace; in the 70s, free kabbalah workshops flourished until theonomic corporations and UNSONG (created by the President and the Comet King) copyrighted the Names.",
       "beats": [
-        "Ana pours coffee and warns Aaron",
-        "Erica bursts in with toast and Stevens' book",
-        "Free workshops vs. corporate copyright takeover",
-        "Reverend Stevens and counterculture Unitarianism"
+        "Ana pours coffee in the dining room ('group house' vs 'commune'), Erica shouts from the open East kitchen doorway, Ana hushes Aaron",
+        "Erica sweeps out of the East kitchen doorway with four plates of toast and grabs The Temple And The Marketplace off the North-wall bookcase",
+        "1970s Luminous and Kinetic Name workshops and free prayer networks (L109)",
+        "1980s-90s theonomic corporations & President/Comet King creating UNSONG (L110)"
       ],
-      "tone": "Playful domestic comedy into lively socio-historical satire",
-      "info_density": "Medium-high: playful coffee beat followed by crisp illustrated history panels.",
-      "handoff": "Erica climbs onto a chair with three juggling balls for The Spiel."
+      "tone": "Playful domestic comedy pivoting into vivid socio-historical chronicle",
+      "info_density": "Medium-high: crisp domestic comedy on top, clean two-panel historical arc (L109-L110) on bottom with zero overlap into Page 10.",
+      "handoff": "Page 10 introduces Reverend Raymond E. Stevens and The Temple And The Marketplace (L111-L114)."
     },
     {
       "page": 10,
-      "source_span": "source/chapters/ch010.txt:L109-L127",
-      "story_job": "Launch Erica's legendary chair-top juggling performance of The Spiel, opening with the Fertile Name and Ethiopian famine.",
-      "reader_enters_with": "Ithaca is a Stevensite Unitarian house.",
-      "reader_leaves_with": "Erica runs the North San Jose Unitarian hub and delivers a blazing moral indictment of the theonomic corporations while juggling.",
+      "source_span": "source/chapters/ch010.txt:L111-L114",
+      "story_job": "Introduce Reverend Raymond E. Stevens's The Temple And The Marketplace, its 'Temple vs. Marketplace' theology, Aaron's crackpot/Newton satire, and Stevensism's rise as the Generic Badge Of The Counterculture.",
+      "reader_enters_with": "Theonomic corporations and UNSONG locked up the Divine Names under copyright in the 1980s and 1990s.",
+      "reader_leaves_with": "Unitarian minister Raymond E. Stevens argued Biblical commandments mandated sharing kabbalah's wealth (the Temple) over capitalism (the Marketplace)—turning an eccentric treatise into the 1990s Generic Badge Of The Counterculture.",
       "beats": [
-        "We're the Unitarian hub",
-        "Erica mounts a chair juggling three balls",
-        "The Fertile Name and Ethiopian farmers"
+        "Reverend Stevens at the pulpit with The Temple And The Marketplace split vision (L111-L113)",
+        "Stevens as a modern-day Jeremiah and crackpot/Newton Solomon's Temple blueprint gag (L113-L114)",
+        "Stevensism spreading to bitter kabbalists, teenage Marxist punks, hippies, and locked-out workers (L114)",
+        "Sixties 'vibrations' vs Nineties Levitical commandments as Generic Badge Of The Counterculture (L114)"
       ],
-      "tone": "Passionate theatrical rhetoric with playful absurdity",
-      "info_density": "Medium-high: theatrical physical comedy paired with genuine moral fire.",
-      "handoff": "The Spiel continues with the Purifying Name, the seven corporations, and William Blake."
+      "tone": "Lively, witty socio-historical satire",
+      "info_density": "Medium-high: pure 4-panel historical interlude with uniform caption sizing and zero duplication against Pages 9 and 11.",
+      "handoff": "Back in Ithaca's dining room, Aaron asks 'You guys are Unitarians?' leading cleanly into the Cheney crackdown and The Spiel (Page 11)."
     },
     {
       "page": 11,
-      "source_span": "source/chapters/ch010.txt:L128-L137",
-      "story_job": "Finish The Spiel (Purifying Name, the seven corporations, William Blake) and have Aaron interrupt with his Stanford bombshell.",
-      "reader_enters_with": "Erica is delivering The Spiel from a chair while juggling.",
-      "reader_leaves_with": "Seven corporations hold 86% of Names—and Aaron was expelled from Stanford for breaking their klipot.",
+      "source_span": "source/chapters/ch010.txt:L115-L126",
+      "story_job": "Explain how President Cheney's crackdown turned Unitarianism Stevensite right after Aaron asks, then launch Erica's chair-top 3-ball juggling Spiel with 'God is born free' and Amalek's $800 Fertile Name patent in Ethiopia.",
+      "reader_enters_with": "Reverend Stevens was a Unitarian minister whose anti-capitalist kabbalah became a 1990s counterculture movement.",
+      "reader_leaves_with": "Ithaca is the North San Jose Unitarian hub, Erica edits The Stevensite Standard, and she launches her legendary chair-top juggling Spiel exposing Amalek Corp's $800 patent blocking the Fertile Name in Ethiopia.",
       "beats": [
-        "Purifying Name and 'requires only a word'",
-        "Erica drops her juggling balls",
-        "William Blake's Jerusalem",
-        "Aaron interrupts with his Stanford expulsion"
+        "Aaron asks 'You guys are Unitarians?' -> Cheney crackdown explanation -> Erica slaps down The Stevensite Standard",
+        "Erica climbs securely onto a wooden dining chair juggling 3 colored balls beneath the crisp Hebrew yud banner ('God is born free!')",
+        "Ethiopian cornfield blocked by Amalek Corp's $800 license wall (voiceover box)"
       ],
-      "tone": "Stirring moral fire, slapstick fumble, then deadpan mic-drop",
-      "info_density": "Medium-high: soaring rhetoric interrupted by dropped juggling balls and Aaron's deadpan reveal.",
-      "handoff": "Erica falls off the chair and Aaron explains klipot."
+      "tone": "Passionate theatrical rhetoric paired with playful domestic absurdity",
+      "info_density": "Medium-high: exact chronological flow L115 -> L116 -> L117-L121 -> L122-L125 -> L126.",
+      "handoff": "The Spiel continues seamlessly into the Purifying Name, poverty/word, dropped balls, and seven corporations (Page 12)."
     },
     {
       "page": 12,
-      "source_span": "source/chapters/ch010.txt:L138-L146",
-      "story_job": "Have Erica fall off the chair in awe, then cleanly explain klipot and how breaking Gogmagog's NEHEMOTH got Aaron expelled.",
-      "reader_enters_with": "Aaron was expelled from Stanford for breaking klipot.",
-      "reader_leaves_with": "Klipot are cryptographic Name ciphers (ABBA -> EZZE); Aaron cracked Gogmagog's NEHEMOTH and got expelled when he published it.",
+      "source_span": "source/chapters/ch010.txt:L127-L131",
+      "story_job": "Deliver the chronological middle of Erica's Spiel in the canonical Ithaca dining room: Gogmagog's Purifying Name fees, historic scarcity vs. 'It requires only a word', the comedic 3-ball fumble, and the seven theonomic corporations led by Serpens.",
+      "reader_enters_with": "Erica is standing on a dining chair juggling three balls and just condemned Amalek Corp's $800 Fertile Name patent.",
+      "reader_leaves_with": "Two-thirds of US hospitals can't afford Gogmagog's Purifying Name, poverty now requires only a word withheld by the international system, and after dropping and retrieving her three balls Erica names the seven corporations holding 86% of Names—culminating in Serpens and its $9B CEO.",
       "beats": [
-        "Erica drops her balls and falls off the chair",
-        "Visual explainer: what klipot are (ABBA -> EZZE)",
-        "Cracking Gogmagog's NEHEMOTH",
-        "Stanford expulsion and Gogmagog professorship"
+        "Purifying Name / 18 bacteria / Gogmagog hospital fees while Aaron is genuinely moved (L127)",
+        "Tight conviction close-up: historic poverty vs. 'It requires only a word' withheld by the international system (L128)",
+        "Comedic fumble: '86% of known Names are held by seven big cor – damn!' as all 3 balls bounce (L129-L130)",
+        "Back on the dining chair juggling 3 balls: naming the seven big corporations and Serpens's $9B CEO (L131)"
       ],
-      "tone": "Slapstick delight into crisp cryptographic storytelling",
-      "info_density": "Medium-high: one slapstick panel, then crystal-clear visual explainer for klipot (crucial setup for ch015).",
-      "handoff": "Erica declares Aaron a freedom fighter and offers him a room."
+      "tone": "Blazing moral conviction punctuated by slapstick physical comedy",
+      "info_density": "Medium-high: 100% chronological L127 -> L128 -> L129-L130 -> L131 with zero rewind or duplication.",
+      "handoff": "Page 13 delivers Marx / factories / pitchforks / 'Thus William Blake:' immediately into William Blake's Jerusalem and Aaron's deadpan interruption."
     },
     {
       "page": 13,
-      "source_span": "source/chapters/ch010.txt:L147-L161",
-      "story_job": "Close Part 1 on Erica recruiting Aaron, the $500 Bay Area rent miracle, and Aaron's punchline about Ana.",
-      "reader_enters_with": "Erica just realized Aaron is the famous Stanford klipah-breaker.",
-      "reader_leaves_with": "Brian is moving out, rent is only $500 because Ana's rich family unknowingly subsidizes Ithaca, and Aaron is hooked.",
+      "source_span": "source/chapters/ch010.txt:L132-L138",
+      "story_job": "Deliver the soaring climax of The Spiel in exact sequence—Marx and pitchforks ('Thus William Blake:') flowing directly into William Blake's Jerusalem stanza and Erica's klipot warning—then puncture it with Aaron's deadpan Stanford interruption.",
+      "reader_enters_with": "Erica just named the seven theonomic corporations hoarding 86% of the Divine Names.",
+      "reader_leaves_with": "Erica reframes Marx's revolution as spiritual struggle, quotes Blake's Jerusalem bathed in morning sunbeams, begins warning about klipot—and Aaron calmly announces he was expelled from Stanford for breaking them.",
       "beats": [
-        "Erica recruits Aaron; Aaron rolls his eyes until 'room opening up'",
-        "How much is rent? Awkward glances",
-        "Ana's wealthy family unknowingly subsidizes Ithaca",
-        "Closing punchline: beautiful and witty and rich"
+        "Marx, factories, pitchforks, and 'Thus William Blake:' on the dining chair (L132)",
+        "Iconic sunlit Blake Jerusalem stanza in ornate gold-filigree parchment frame + 'The klipot are…' (L133-L137)",
+        "Aaron calmly sets down his coffee mug and drops his deadpan Stanford klipot bombshell (L138)"
+      ],
+      "tone": "Soaring revolutionary fire punctured by a deadpan mic-drop",
+      "info_density": "Medium: three commanding full-width horizontal panels giving Blake's verse and Aaron's interruption maximum impact.",
+      "handoff": "Page turn: Erica drops her three balls and tumbles backward off her chair in awe (Page 14)."
+    },
+    {
+      "page": 14,
+      "source_span": "source/chapters/ch010.txt:L139-L141",
+      "story_job": "Have Erica drop her three balls and tumble off the dining chair in awe, then give cold readers a crystal-clear explanation of how klipot ciphers work, how Maharaj Rankings crack them, and how breaking Gogmagog's NEHEMOTH got Aaron expelled from Stanford.",
+      "reader_enters_with": "Aaron just calmly announced he was expelled from Stanford for publishing a method for breaking klipot.",
+      "reader_leaves_with": "Erica organized a protest for Aaron; klipot are cryptographic ciphers (like ABBA -> EZZE) that let you cure cancer without exposing the plaintext Name, Maharaj Rankings let cryptanalysts narrow down and crack them, and Aaron's break of Gogmagog's NEHEMOTH got him expelled.",
+      "beats": [
+        "Erica drops her 3 balls and falls backward off the dining chair in starstruck awe",
+        "Clean ABBA -> EZZE thorny klipah infographic explaining cancer-cure cipher mechanics (L140)",
+        "Younger Aaron at Stanford desk with crisp Maharaj Rankings chart & PUBLISH button on Breaking NEHEMOTH (L141)",
+        "Aaron walking out of Stanford's sandstone archway past Gogmagog Endowed Chair bronze plaque (L141)"
+      ],
+      "tone": "Slapstick delight into crisp cryptographic storytelling",
+      "info_density": "Medium-high: crucial klipot mechanics explanation (sets up ch015!) paired with iconic Stanford visual payoff.",
+      "handoff": "Erica recruits Aaron as a freedom-fighter kabbalist and offers him Brian's room."
+    },
+    {
+      "page": 15,
+      "source_span": "source/chapters/ch010.txt:L142-L161",
+      "story_job": "Close Chapter 5 Part 1 on Erica recruiting Aaron as Ithaca's professional kabbalist choir leader, the Bay Area $500 rent miracle unknowingly subsidized by Ana's wealthy family, and Aaron's closing punchline about Ana.",
+      "reader_enters_with": "Erica just realized Aaron is the legendary Stanford klipah-breaker.",
+      "reader_leaves_with": "Erica wants Aaron to replace amateur Ana as choir leader, Brian is moving out leaving a $500/month room subsidized unknowingly by Ana's rich family, and Aaron is utterly smitten.",
+      "beats": [
+        "Erica recruits Aaron ('Like the Israelites at Masada!', 'Ana is leading the choir... You're a professional'); Aaron rolls his eyes until 'room opening up'",
+        "How much is rent? Awkward glances around the table; $500/month + Bay Area rat-infested hovel context",
+        "Erica explains Ana's wealthy family unknowingly subsidizes Ithaca; sheepish Ana explains Stanford room-and-board",
+        "Full-bleed warm sunlit closing two-shot: 'Well, it is the Bay Area.' / 'beautiful and witty and rich.'"
       ],
       "tone": "Warm, breezy romantic comedy",
       "info_density": "Medium: brisk ensemble comedy closing on a warm romantic punchline.",
-      "handoff": "Chapter end: ch006 picks up with Aaron living at Ithaca and Ana's Sunday Book of Job dinner."
+      "handoff": "Chapter end: ch006 opens with Aaron living at Ithaca and seeing Ana in her element at Stanford."
     }
   ]
 }

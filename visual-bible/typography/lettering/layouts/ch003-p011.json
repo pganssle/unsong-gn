@@ -1,0 +1,212 @@
+{
+  "art": "chapters/ch003/clean-art/page-011.png",
+  "script": ["ch003", 11],
+  "panels": [
+    [93, 93, 1009, 1022],
+    [1036, 93, 1954, 1022],
+    [93, 1050, 1954, 1712],
+    [93, 1740, 1009, 2348],
+    [1036, 1740, 1954, 2348],
+    [93, 2375, 1009, 2982],
+    [1036, 2375, 1954, 2982]
+  ],
+  "keep_clear": [
+    [505, 310, 775, 650],
+    [580, 705, 910, 960],
+    [1415, 325, 1575, 705],
+    [1530, 365, 1625, 465],
+    [600, 1380, 960, 1605],
+    [1190, 1075, 1445, 1360],
+    [260, 2100, 520, 2265],
+    [675, 1815, 835, 2005],
+    [1290, 1790, 1700, 2340],
+    [1155, 2675, 1475, 2860],
+    [1635, 2435, 1795, 2615]
+  ],
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [750, 188],
+      "size": 30,
+      "lead": 36,
+      "tail_from": [720, 255],
+      "tail": [690, 305],
+      "tail_width": 24,
+      "bend": 0,
+      "lines": [
+        "Wait, How Did",
+        "You Do That?"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [305, 610],
+      "size": 25,
+      "lead": 30,
+      "tail_from": [455, 665],
+      "tail": [650, 750],
+      "tail_width": 22,
+      "bend": 0.14,
+      "lines": [
+        "I JUST REACHED",
+        "OUT AND GRABBED ONE",
+        "OF THOSE LETTERS."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [305, 891],
+      "size": 29,
+      "lead": 30,
+      "lines": [
+        "Those Letters Span Worlds.",
+        "They Are Beyond The Reach",
+        "Of Humans.",
+        "You Should Not Have Been",
+        "Able To Touch Them."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [1495, 862],
+      "size": 25,
+      "lead": 30,
+      "lines": [
+        "I WAS PLAYING OUTSIDE THE OTHER DAY, AND I SAW",
+        "A LETTER LIKE THOSE, AND I GRABBED IT, AND FLOWERS",
+        "STARTED GROWING ALL OVER, AND THEN FATHER GOT A VERY",
+        "STERN LOOK ON HIS FACE AND SAID I WAS TO GET IN THE",
+        "FLYING KAYAK AND FIND THE ARCHANGEL URIEL",
+        "AND MAKE HIM TEACH ME THE KABBALAH."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [925, 1152],
+      "size": 30,
+      "lead": 36,
+      "lines": [
+        "Wait, Are You",
+        "That Sohu?"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [370, 1345],
+      "size": 25,
+      "lead": 30,
+      "tail_from": [520, 1395],
+      "tail": [670, 1435],
+      "tail_width": 22,
+      "bend": 0.12,
+      "lines": [
+        "I THINK I MIGHT",
+        "BE THE ONLY PERSON",
+        "NAMED SOHU."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1825, 1625],
+      "size": 36,
+      "lead": 42,
+      "lines": [
+        "Oh."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [395, 1838],
+      "size": 29,
+      "lead": 35,
+      "lines": [
+        "Do Others In Your",
+        "Family Have This Gift?"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [322, 2005],
+      "size": 25,
+      "lead": 30,
+      "tail_from": [355, 2065],
+      "tail": [368, 2112],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "NO, I ASKED THEM.",
+        "BUT THEY CAN’T WIGGLE",
+        "THEIR EARS EITHER."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [762, 2248],
+      "size": 29,
+      "lead": 35,
+      "lines": [
+        "No One Can",
+        "Wiggle Their Ears."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [1195, 2032],
+      "size": 40,
+      "angle": 14,
+      "colour": "ink",
+      "lowercase": true,
+      "stands_for": "wiggle wiggle",
+      "lines": [
+        "wiggle"
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [1788, 2092],
+      "size": 40,
+      "angle": -11,
+      "colour": "ink",
+      "lowercase": true,
+      "stands_for": "",
+      "lines": [
+        "wiggle"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [1185, 2480],
+      "size": 25,
+      "lead": 30,
+      "tail_from": [1222, 2545],
+      "tail": [1268, 2670],
+      "tail_width": 20,
+      "bend": 0,
+      "lines": [
+        "ARE YOU",
+        "ALL RIGHT?"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1468, 2520],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "I Was Trying",
+        "To Wiggle",
+        "My Ears."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1775, 2878],
+      "size": 29,
+      "lead": 35,
+      "lines": [
+        "You Are Very",
+        "Interesting."
+      ]
+    }
+  ]
+}

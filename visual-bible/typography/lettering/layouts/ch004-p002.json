@@ -1,0 +1,194 @@
+{
+  "art": "chapters/ch004/clean-art/page-002.png",
+  "script": [
+    "ch004",
+    2
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1934,
+      1043
+    ],
+    [
+      109,
+      1082,
+      1934,
+      1995
+    ],
+    [
+      109,
+      2035,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      160,
+      440,
+      820,
+      960
+    ],
+    [
+      1020,
+      360,
+      1455,
+      645
+    ],
+    [
+      1365,
+      355,
+      1715,
+      595
+    ],
+    [
+      1565,
+      175,
+      1920,
+      745
+    ],
+    [
+      745,
+      1215,
+      1315,
+      1880
+    ],
+    [
+      1425,
+      1480,
+      1645,
+      1860
+    ],
+    [
+      485,
+      2265,
+      790,
+      2530
+    ],
+    [
+      965,
+      2345,
+      1175,
+      2655
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        134
+      ],
+      "size": 32,
+      "lead": 34,
+      "lines": [
+        "The basis of the Information Age was brute-force generation of kabbalistic Names.",
+        "That meant me and thousands like me on factory floors, reading potential Names",
+        "and seeing if they worked any miracles. Given the billions of potential combinations,",
+        "you needed a whole lot of employees working a whole lot of hours for a whole lot",
+        "of time in order to get anywhere at all."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1058,
+        812
+      ],
+      "size": 32,
+      "lead": 34,
+      "lines": [
+        "Every other field had been revolutionized by automation.",
+        "Tailors had their sewing machines, builders had their",
+        "bulldozers, manufacturers had their industrial robots.",
+        "And so about thirty years ago, someone had the bright",
+        "idea: why not automate the generation of Divine Names?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        126,
+        1192
+      ],
+      "size": 32,
+      "lead": 34,
+      "stands_for": "A factory with a hundred workers, each testing one Name every twenty seconds, all working eight hour days – discovers a new Name of ten letters or more about once a month. If a computer could test a thousand names a second, twenty-four hours a day, it could discover a new Name almost every hour.",
+      "lines": [
+        "A factory with a hundred workers,",
+        "each testing one Name every twenty",
+        "seconds, all working eight hour days –",
+        "discovers a new Name of ten letters",
+        "or more about once a month."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        126,
+        1704
+      ],
+      "size": 32,
+      "lead": 34,
+      "lines": [
+        "If a computer could test a thousand",
+        "names a second, twenty-four hours",
+        "a day, it could discover a new Name",
+        "almost every hour."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        125,
+        2050
+      ],
+      "size": 32,
+      "lead": 34,
+      "stands_for": "A Name must be spoken. It can’t merely be subvocalized, or sounded out completely in the imagination. So fine. Connect the computer up to a speaker. Have it speak a thousand times faster than any human, until the stream of Names just sounds like a uniform high-pitched hum. Then write a program that calculates potential Names off some open-source namespace software, plays them from the speaker, and records the ones that work.",
+      "lines": [
+        "A Name must be spoken. It can’t merely be subvocalized, or sounded out completely in the imagination. So fine, connect",
+        "the computer up to a speaker. Have it speak a thousand times faster than any human. Then write a program that calculates",
+        "potential Names off some open-source namespace software, plays them from the speaker, and records the ones that work."
+      ]
+    },
+    {
+      "voice": "sfx",
+      "at": [
+        1465,
+        2405
+      ],
+      "size": 76,
+      "angle": 22,
+      "colour": "cream",
+      "swell": 0.22,
+      "lines": [
+        "EEEEEEE—"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1076,
+        2762
+      ],
+      "size": 32,
+      "lead": 34,
+      "lines": [
+        "That program was Llull. A terrible and wonderful thing.",
+        "Capable in theory of putting the entire kabbalah industry",
+        "out of business, of advancing the magical capability of",
+        "humankind a thousandfold in a few days."
+      ]
+    }
+  ]
+}

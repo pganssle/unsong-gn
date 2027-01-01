@@ -18,7 +18,7 @@
           "setting_id": "set-006",
           "setting_time": "March 14, 1969",
           "characters": [],
-          "visual_description": "The White House at night, small beneath a vast sky split by glowing spiderweb cracks. One lit window.",
+          "visual_description": "The White House at night, small beneath a vast indigo sky split by a fine glowing golden spiderweb of sky cracks. One lit window.",
           "dialogue": [],
           "captions": [
             {
@@ -51,7 +51,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Nixon at the Oval Office desk with his head in one hand, briefing folders stacked in front of him.",
+          "visual_description": "Nixon at the Oval Office desk with his head in one hand, briefing folders stacked in front of him, faint golden sky cracks visible outside the dark night windows behind him.",
           "dialogue": [],
           "captions": [
             {
@@ -73,12 +73,16 @@
           "setting_id": "set-006",
           "setting_time": "March 14, 1969",
           "characters": [],
-          "visual_description": "Montage in one frame: a capsule against cracking glass, clouds curling into shapes, and a desk calendar whose Tuesday column is simply missing.",
+          "visual_description": "Montage in one frame: the Apollo 8 capsule striking cracking space glass, clouds curling into ominous shapes, and a March 1969 desk calendar with six columns headed SUN MON WED THU FRI SAT (no Tuesday column) and empty date squares.",
           "dialogue": [],
           "captions": [
             {
               "text": "Instead Apollo 8 had crashed into some kind of weird space glass, the sky was cracking open, the clouds were forming ominous patterns, and Tuesdays had stopped happening.",
               "anchor": "top-left"
+            },
+            {
+              "text": "The factories had kept running. Lawns had been mowed. Some basic office work had even gotten done. But of the preceding twenty-four hours, no one had any memories.",
+              "anchor": "bottom-right"
             }
           ],
           "sfx": [],
@@ -93,16 +97,16 @@
           "angle": "slightly high",
           "transition": "scene-to-scene",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 morning",
           "characters": [
             {
               "id": "char-006",
-              "outfit": "pajamas",
+              "outfit": "blue_striped_pajamas",
               "expression": "appalled",
               "position": "center"
             }
           ],
-          "visual_description": "Nixon in pajamas sits on the edge of his bed, phone to his ear. On the nightstand, a wind-up clock and a newspaper headed FRIDAY.",
+          "visual_description": "Nixon in blue-striped pajamas sits on the edge of his bed in pale morning dawn light, phone to his ear. On the nightstand, a wind-up alarm clock (~7:05) and a single newspaper headed FRIDAY.",
           "dialogue": [],
           "captions": [
             {
@@ -110,12 +114,12 @@
               "anchor": "top-left"
             },
             {
-              "text": "Everyone was very upset because it was Friday morning again and how was this happening?",
+              "text": "The President had gone to sleep Friday night, and woken up Friday morning to a call from the Chief of Staff telling him that everyone was very upset because it was Friday morning again and how was this happening?",
               "anchor": "bottom-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch005.txt:L10-L11",
+          "source_span": "source/chapters/ch005.txt:L10-L12",
           "critical_info_ids": [
             "info-101"
           ]
@@ -124,7 +128,7 @@
     },
     {
       "page": 2,
-      "layout_intent": "Two tight confrontation panels, one wide shouting panel, a thin strip of officials, then a tall quiet window panel.",
+      "layout_intent": "Two tight confrontation panels across the top (55/45 split), one wide shouting panel, a thin official montage strip, then a tall quiet window panel at the foot.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -148,16 +152,21 @@
               "position": "right"
             }
           ],
-          "visual_description": "CIA director Helms stands before the desk, hands clasped, perfectly calm. Nixon leans across it at him.",
+          "visual_description": "Daytime Oval Office with blue gold-bordered rug, brass mantel clock and glossy red phone on Nixon's desk. CIA Director Helms stands before the desk, hands clasped, completely unflappable. Nixon leans across at him.",
           "dialogue": [
             {
               "speaker": "helms",
               "type": "speech",
               "text": "Mr. President, Roswell was a weather balloon. There was no cover-up. Our organization has no department dedicated to covering up inexplicable events.",
-              "anchor": "top-right"
+              "anchor": "bottom-right"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "He'd called the head of the CIA and asked him to get whatever department full of eggheads had covered up Roswell as a weather balloon, tell them to concoct some plausible story for whatever chronological tomfoolery was going on now.",
+              "anchor": "top-left"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch005.txt:L13-L16",
           "critical_info_ids": [
@@ -179,7 +188,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Nixon red-faced, finger jabbing. Helms hasn't moved.",
+          "visual_description": "Nixon red-faced, finger jabbing across the desk. Helms hasn't moved a muscle.",
           "dialogue": [
             {
               "speaker": "char-006",
@@ -216,7 +225,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Helms at the door, still composed, as a folder flies past his ear.",
+          "visual_description": "Wide Oval Office with blue gold-bordered rug and brass mantel clock still on Nixon's desk: Helms exits calmly at the door as a briefing folder flies past his ear.",
           "dialogue": [
             {
               "speaker": "helms",
@@ -246,15 +255,15 @@
           "setting_id": "set-006",
           "setting_time": "March 14, 1969",
           "characters": [],
-          "visual_description": "A strip of baffled officials: NASA engineers, a general, and a Bureau of Standards man holding a very accurate clock.",
+          "visual_description": "Borderless montage strip of baffled 1969 officials: NASA engineers with lunar models, a uniformed Pentagon General, and a National Bureau of Standards official holding a very accurate clock that shows the exact same time as the wall clock behind him.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Then he'd gone to NASA, the Department of Defense, and even the [expletive deleted] National Bureau of Standards, which was apparently in charge of timekeeping.",
+              "text": "Then he'd gone to NASA, the Department of Defense, and even the [expletive deleted] National Bureau of Standards, which was apparently in charge of timekeeping and which he hadn't even known [expletive deleted] existed until today.",
               "anchor": "top-left"
             },
             {
-              "text": "None of them had been any more help than the [expletive deleted] CIA.",
+              "text": "The today before today. Yestertoday. [expletive deleted] [expletive deleted]. None of them had been any more help than the [expletive deleted] CIA.",
               "anchor": "bottom-right"
             }
           ],
@@ -270,7 +279,7 @@
           "angle": "low",
           "transition": "moment-to-moment",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 night",
           "characters": [
             {
               "id": "char-006",
@@ -279,7 +288,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Nixon alone at the tall window, small, hands behind his back, lit by the glow of the cracks.",
+          "visual_description": "Nixon alone from behind on the blue gold-bordered Oval Office rug before the three tall night windows, hands clasped behind his back, lit by one continuous glowing golden spiderweb of sky cracks stretching behind all three windows.",
           "dialogue": [],
           "captions": [
             {
@@ -288,7 +297,7 @@
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch005.txt:L21-L22",
+          "source_span": "source/chapters/ch005.txt:L21-L24",
           "critical_info_ids": [
             "info-101"
           ]
@@ -297,7 +306,7 @@
     },
     {
       "page": 3,
-      "layout_intent": "Two phone details on top, two conversations below, then a full-bleed cloudscape with the ringing phone cut into its lower right corner.",
+      "layout_intent": "Two phone details across the top, two evening conversations below, then a full-bleed Rocky Mountain cloudscape across the bottom with the ringing red phone cut into its lower-right corner.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -306,18 +315,22 @@
           "angle": "eye-level",
           "transition": "aspect-to-aspect",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 evening",
           "characters": [],
-          "visual_description": "The red telephone on the desk, glossy and important. Behind it, a clock reads 7:38.",
+          "visual_description": "Close insert of the glossy red rotary telephone on Nixon's dark desk. Behind it, the brass desk clock clearly reads 7:38.",
           "dialogue": [],
           "captions": [
             {
               "text": "For the past three todays, at 7:38 PM sharp, a red phone on his desk had started ringing.",
               "anchor": "top-left"
+            },
+            {
+              "text": "This was worrying for two reasons. First, the red phone was the symbol of the nuclear hotline between the US and Russia.",
+              "anchor": "bottom-left"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch005.txt:L25",
+          "source_span": "source/chapters/ch005.txt:L25-L26",
           "critical_info_ids": [
             "info-102"
           ]
@@ -328,17 +341,17 @@
           "angle": "low",
           "transition": "aspect-to-aspect",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 evening",
           "characters": [],
-          "visual_description": "Behind the desk: the red phone's cord ends in mid-air, plugged into nothing.",
+          "visual_description": "Low behind the desk in evening light (dark evening windows behind, edge of blue gold-bordered rug below): the red phone's cord ends in mid-air with an unplugged 4-prong plug dangling above the floor.",
           "dialogue": [],
           "captions": [
             {
-              "text": "It was a prop he kept on his desk to show reporters.",
+              "text": "Second, the red phone was the symbol of the nuclear hotline. It was a prop he kept on his desk to show reporters.",
               "anchor": "top-left"
             },
             {
-              "text": "The red phone on his desk wasn't connected to a phone line.",
+              "text": "The red phone on his desk wasn't connected to a phone line and, as far as he knew, didn't even have a ringer in it.",
               "anchor": "bottom-right"
             }
           ],
@@ -354,7 +367,7 @@
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 evening",
           "characters": [
             {
               "id": "char-006",
@@ -364,12 +377,12 @@
             },
             {
               "id": "interpreter",
-              "outfit": "brown_suit",
+              "outfit": "charcoal_suit",
               "expression": "bewildered",
               "position": "right"
             }
           ],
-          "visual_description": "A Russian interpreter with the receiver at arm's length, brow furrowed. Nixon hovers.",
+          "visual_description": "Evening Oval Office with dark night windows and faint golden sky cracks outside: a Russian interpreter holds the red receiver at arm's length, brow furrowed, while Nixon hovers impatiently.",
           "dialogue": [
             {
               "speaker": "interpreter",
@@ -408,22 +421,22 @@
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 evening",
           "characters": [
+            {
+              "id": "char-007",
+              "outfit": "rumpled_brown_suit",
+              "expression": "anxious",
+              "position": "left"
+            },
             {
               "id": "char-006",
               "outfit": "dark_suit",
               "expression": "scornful",
               "position": "right"
-            },
-            {
-              "id": "char-007",
-              "outfit": "rumpled_government_suit",
-              "expression": "anxious",
-              "position": "left"
             }
           ],
-          "visual_description": "The Weather Bureau man, clutching a folder of photographs, faces a scornful Nixon.",
+          "visual_description": "Evening Oval Office with faint golden sky cracks outside the dark French doors: the anxious Weather Bureau Head clutches a folder of cloud photographs facing a scornful Nixon.",
           "dialogue": [
             {
               "speaker": "char-006",
@@ -438,7 +451,7 @@
               "anchor": "top-left"
             },
             {
-              "text": "The man had clarified that he meant really ominous patterns.",
+              "text": "The man had clarified that he meant really ominous patterns. Big thunderstorms in the Rockies were starting to develop domes and minarets and flying buttresses.",
               "anchor": "bottom-left"
             }
           ],
@@ -456,16 +469,20 @@
           "setting_id": "set-009",
           "setting_time": "March 14, 1969",
           "characters": [],
-          "visual_description": "Full-width: a thunderhead over the Rockies grown into a gothic cathedral, with domes, minarets, flying buttresses, and faint gargoyles.",
+          "visual_description": "Full-bleed panoramic cloudscape over the Rocky Mountains: a towering thunderhead sculpted unmistakably into a gothic cathedral with domes, minarets, flying buttresses, and subtle dark gargoyle silhouettes perched along the buttresses.",
           "dialogue": [],
           "captions": [
             {
               "text": "Some of the buttresses were starting to look like they might have gargoyles on them.",
-              "anchor": "bottom-right"
+              "anchor": "top-left"
+            },
+            {
+              "text": "And before Nixon could say anything, the man had added that a Category 5 hurricane was forming in the Gulf of Mexico, and it was only March, and this literally never happened before July, and something was really wrong here…",
+              "anchor": "bottom-left"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch005.txt:L37",
+          "source_span": "source/chapters/ch005.txt:L37-L42",
           "critical_info_ids": [
             "info-101"
           ]
@@ -476,9 +493,22 @@
           "angle": "low",
           "transition": "moment-to-moment",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
-          "characters": [],
-          "visual_description": "Tight on the red phone, shaking in its cradle. Both men stare at it.",
+          "setting_time": "March 14, 1969 7:38 PM",
+          "characters": [
+            {
+              "id": "char-006",
+              "outfit": "dark_suit",
+              "expression": "alarmed",
+              "position": "back-right"
+            },
+            {
+              "id": "char-007",
+              "outfit": "rumpled_brown_suit",
+              "expression": "startled",
+              "position": "back-left"
+            }
+          ],
+          "visual_description": "Crimson-backed lower-right inset: tight on the glossy red rotary phone shaking violently in its cradle, desk clock clearly reading 7:38, as Nixon and the Weather Bureau Head stare in disbelief behind it.",
           "dialogue": [],
           "captions": [
             {
@@ -501,7 +531,7 @@
     },
     {
       "page": 4,
-      "layout_intent": "A full-bleed splash with two small insets stacked at lower right.",
+      "layout_intent": "A full-bleed Oval Office splash with two small insets stacked at lower right.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -510,7 +540,7 @@
           "angle": "low wide",
           "transition": "page-turn reveal",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 night",
           "characters": [
             {
               "id": "char-006",
@@ -520,12 +550,12 @@
             },
             {
               "id": "char-007",
-              "outfit": "rumpled_government_suit",
+              "outfit": "rumpled_brown_suit",
               "expression": "bewildered",
               "position": "bottom-left"
             }
           ],
-          "visual_description": "Nixon holds the red receiver away from his ear. Gold inscribed light pours from it and fills the Oval Office with turning letters from many alphabets. Uriel himself isn't shown.",
+          "visual_description": "Full-bleed Oval Office splash (blue gold-bordered rug, dark night windows on left with delicate golden sky cracks outside, arched bookcase, unplugged 4-prong red phone cord visibly resting on the desk): Nixon holds the red receiver away from his ear as golden inscribed light and a celestial ceiling mandala of authentic, cleanly formed Hebrew, Greek, and Latin letterforms pour out. Uriel himself is not shown.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -560,7 +590,7 @@
           "angle": "eye-level",
           "transition": "moment-to-moment",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 night",
           "characters": [
             {
               "id": "char-006",
@@ -569,7 +599,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "The light is gone. Nixon bellows into a dead toy.",
+          "visual_description": "Lower-right inset in flat warm lamplight: the divine light is gone, and red-faced Nixon bellows furiously into the dead red handset.",
           "dialogue": [
             {
               "speaker": "char-006",
@@ -596,11 +626,11 @@
           "angle": "eye-level",
           "transition": "subject-to-subject",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 night",
           "characters": [
             {
               "id": "char-007",
-              "outfit": "rumpled_government_suit",
+              "outfit": "rumpled_brown_suit",
               "expression": "politely_horrified",
               "position": "left"
             },
@@ -611,11 +641,11 @@
               "position": "right"
             }
           ],
-          "visual_description": "From behind the Weather Bureau man: the President, red in the face, and a phone whose cord goes nowhere.",
+          "visual_description": "Lower-right inset over the Weather Bureau Head's shoulder matching Panel 1's Oval Office architecture (curved night windows with gold drapes / arched bookcase): Nixon shouts into the toy red phone while its unplugged cord dangles visibly off the desk.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The head of the Weather Bureau stared at the president shouting into a toy red telephone.",
+              "text": "The head of the Weather Bureau stared at the president shouting into a toy red telephone used as a prop for reporters and visibly unconnected to any phone line.",
               "anchor": "bottom-left"
             }
           ],
@@ -629,7 +659,7 @@
     },
     {
       "page": 5,
-      "layout_intent": "A slim polite panel, a long silent corridor strip, and a full-bleed ballroom with a small last panel in its lower right corner.",
+      "layout_intent": "A slim polite top panel, a silent borderless corridor strip, and a full-bleed East Room ballroom with a small closing inset at lower right.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -638,22 +668,22 @@
           "angle": "eye-level",
           "transition": "action-to-action",
           "setting_id": "set-006",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 night",
           "characters": [
+            {
+              "id": "char-007",
+              "outfit": "rumpled_brown_suit",
+              "expression": "nervous",
+              "position": "left"
+            },
             {
               "id": "char-006",
               "outfit": "dark_suit",
               "expression": "composed",
               "position": "right"
-            },
-            {
-              "id": "char-007",
-              "outfit": "rumpled_government_suit",
-              "expression": "nervous",
-              "position": "left"
             }
           ],
-          "visual_description": "Nixon straightens his tie. The Weather Bureau man nods too quickly.",
+          "visual_description": "Oval Office (blue gold-bordered rug, fine golden sky cracks outside all three dark night windows): Nixon straightens his tie stiffly while the Weather Bureau Head nods far too quickly.",
           "dialogue": [
             {
               "speaker": "char-006",
@@ -681,7 +711,7 @@
           "angle": "high",
           "transition": "moment-to-moment",
           "setting_id": "set-007",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 night",
           "characters": [
             {
               "id": "char-006",
@@ -690,7 +720,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "A silent strip: Nixon alone in the long White House corridor, cracked-sky light through each window.",
+          "visual_description": "Silent borderless strip: Nixon walks alone down the long nightlit White House corridor while one vast distant golden spiderweb of sky cracks stretches continuously behind every tall corridor window.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -705,7 +735,7 @@
           "angle": "high three-quarter",
           "transition": "action-to-action",
           "setting_id": "set-007",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 night",
           "characters": [
             {
               "id": "char-006",
@@ -714,7 +744,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "The East Room at night: Nixon at Roosevelt's great Steinway, hands flying, eyes wide. Notation streams up through the windows toward the glowing cracks.",
+          "visual_description": "Full-bleed East Room at night: Nixon sits at Franklin Roosevelt's eagle-legged gilded Steinway on the polished hardwood floor, hands flying, eyes widened in quiet astonishment as decorative golden musical notation curls upward toward one vast continuous spiderweb of sky cracks spanning all three tall night windows.",
           "dialogue": [],
           "captions": [
             {
@@ -734,7 +764,7 @@
           "angle": "eye-level",
           "transition": "moment-to-moment",
           "setting_id": "set-007",
-          "setting_time": "March 14, 1969",
+          "setting_time": "March 14, 1969 night",
           "characters": [
             {
               "id": "char-006",
@@ -743,7 +773,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Close on Nixon's face over his own still hands.",
+          "visual_description": "Small lower-right inset: close on Nixon's stunned, deadpan face above his own still hands resting on an accurately spaced piano keyboard (alternating groups of 2 and 3 black keys).",
           "dialogue": [
             {
               "speaker": "char-006",
@@ -763,7 +793,7 @@
     },
     {
       "page": 6,
-      "layout_intent": "A wide street view, a tall narrow staircase beside a low dramatic group shot, then a flat, wide punchline panel.",
+      "layout_intent": "A wide full-bleed street view across the top, a tall narrow descending staircase beside a low dramatic group shot in the middle, then a flat evenly lit wide punchline panel at the foot.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -772,26 +802,26 @@
           "angle": "eye-level",
           "transition": "scene-to-scene",
           "setting_id": "set-010",
-          "setting_time": "May 10, 2017 night",
+          "setting_time": "May 10, 2017 nightfall",
           "characters": [],
-          "visual_description": "A big, slightly shabby San Jose house at nightfall, warm windows, bikes on the porch, faint cracks in the sky above the streetlights.",
+          "visual_description": "Full-bleed twilight exterior of the canonical Ithaca house (matching ch011/p3: big two-story San Jose house with tan horizontal clapboard siding, steep dark-grey roof, prominent front attic gable with paired double window, brick chimney on right slope, wide covered front porch with square wooden posts and bicycles, warm glowing windows, streetlights, and fine golden spiderweb sky cracks high above).",
           "dialogue": [],
           "captions": [
             {
-              "text": "May 10, 2017. San Jose.",
+              "text": "“Jerusalem is builded as a city that is in the public domain.” — kingjamesprogramming.tumblr.com",
               "anchor": "top-left"
             },
             {
-              "text": "There's a big house with a hidden basement.",
-              "anchor": "middle-left"
+              "text": "May 10, 2017. San Jose.",
+              "anchor": "top-right"
             },
             {
-              "text": "We call it Ithaca.",
-              "anchor": "bottom-right"
+              "text": "Right down the road from Berryessa Station there's a big house with a hidden basement. We call it Ithaca.",
+              "anchor": "bottom-left"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch006.txt:L6-L8",
+          "source_span": "source/chapters/ch006.txt:L1-L8",
           "critical_info_ids": [
             "info-104"
           ]
@@ -806,12 +836,12 @@
           "characters": [
             {
               "id": "char-001",
-              "outfit": "casual_no_lanyard_glasses",
+              "outfit": "casual_no_lanyard_glasses_backpack",
               "expression": "keyed_up",
               "position": "center"
             }
           ],
-          "visual_description": "Aaron, glasses and backpack, joins a line of men in hoodies filing down a narrow basement stair.",
+          "visual_description": "High angle looking down the narrow enclosed wooden basement stairs into canonical set-005: Aaron (glasses on, slate-grey zip hoodie, dark backpack, no lanyard) and hooded Silicon Valley men unmistakably walking downward toward the warm amber light below.",
           "dialogue": [],
           "captions": [
             {
@@ -833,7 +863,7 @@
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
           "characters": [],
-          "visual_description": "Low angle, hard shadow: a row of hooded figures like a terrorist cell. One is holding a juice box.",
+          "visual_description": "Low angle, moody European watercolor chiaroscuro inside canonical set-005 beneath dark timber beams, copper pipes, and hanging dark-metal dome pendant lamps: four or five men in hoodies, ratty T-shirts, and faded jeans striking deadpan intimidating poses, while one calmly sips from a tiny juice box with a straw.",
           "dialogue": [],
           "captions": [
             {
@@ -859,7 +889,7 @@
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
           "characters": [],
-          "visual_description": "Same people, plain light: unfolding metal chairs, a snack table, someone looking for an outlet.",
+          "visual_description": "Same four or five men in identical clothes in plain even warm light inside canonical set-005 (hardwood plank floor, hanging metal-shade pendant lamps, East tall wooden bookcases, SE snack table with red-and-white checkered cloth and coffee urn, one man crouching by the East-South timber post wall outlet, others unfolding grey metal folding chairs).",
           "dialogue": [],
           "captions": [
             {
@@ -877,29 +907,135 @@
     },
     {
       "page": 7,
-      "layout_intent": "Two busy panels on top, a dominant wide panel of Ana, then a doorway strip.",
+      "layout_intent": "Four stacked full-width painterly montage tiers flowing from historical exile through Beat counterculture and the duct-tape Gulf hurricane down into Ithaca's warm basement.",
       "page_turn_beat": true,
       "panels": [
         {
           "panel": 1,
+          "shot": "wide painterly montage",
+          "angle": "elevated",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "1969-2017",
+          "characters": [],
+          "visual_description": "Full-bleed nocturnal watercolor diptych: beneath golden spiderweb cracks splitting an indigo sky, a veiled parchment seal (the Shrouded Constitution) casts a long shadow over a quiet white church steeple as small figures carry lanterns down rain-slick cellar steps into the dark.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The cracks in the sky, the death of Reverend Stevens, the Shrouded Constitution; all of these had rent what was once a more innocent faith and driven it underground, forced it to change tactics.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L11",
+          "critical_info_ids": [
+            "info-104"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "ensemble medium montage",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "2017 night",
+          "characters": [],
+          "visual_description": "Warm amber and cerulean ensemble montage of modern Bay Area counterculture seekers: singers holding sheet music, a bearded kabbalist scribbling Hebrew diagrams in a notebook, a punk woman in studded leather, a student with vinyl and pamphlets, luminous starlight and golden notes drifting gently above their heads.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "These were the new breed of Unitarians. A host of singers, cantors, open-sorcerors, Marxist-Lurianists, rebels, seekers, counterculture types.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "All the sundry outcasts Ginsberg had called “angel-headed hipsters burning for the ancient heavenly connection to the starry dynamo in the machinery of night.”",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L11",
+          "critical_info_ids": [
+            "info-104"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "extreme wide cosmic-weather montage",
+          "angle": "high aerial blending into cosmic",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "2017",
+          "characters": [],
+          "visual_description": "Full-bleed mock-epic spread: on the left, seen from high above the Gulf of Mexico, a colossal spiraling white-and-violet hurricane churns three hundred miles off Louisiana's coast with a faint golden shaft glowing in its eye; seamlessly blending into the right, vast ornate brass celestial astrolabe gears and glowing constellations patched together with ragged silver duct tape and wads of pink bubble gum.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Never mind that the ancient heavenly connection had since been definitively located in a giant hurricane three hundred miles off the coast of Louisiana, or that by this point the machinery of night was pretty much held together with duct tape and bubble gum.",
+              "anchor": "top-left"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L11",
+          "critical_info_ids": [
+            "info-104"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide establishing",
+          "angle": "slightly high north-east",
+          "transition": "scene-to-scene",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "drawn_in",
+              "position": "bottom-left"
+            }
+          ],
+          "visual_description": "Full-bleed warm interior view of canonical set-005 looking north-east from the foot of the SW wooden stairs: Aaron (glasses on, slate-grey zip hoodie, no lanyard) steps into the humming amber basement glow under hanging dark-metal dome pendant lamps, timber beams, copper pipes, East bookcases, and attendees gathering among grey metal folding chairs.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They burned still.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L11",
+          "critical_info_ids": [
+            "info-104"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "layout_intent": "Two busy panels on top, a dominant wide panel of Ana across the middle, then a doorway strip at the foot.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
           "shot": "medium",
-          "angle": "slightly low",
+          "angle": "slightly low looking north",
           "transition": "scene-to-scene",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
           "characters": [
             {
               "id": "char-004",
-              "outfit": "sleeved_punk_jacket",
+              "outfit": "sleeved_punk_jacket_plain_charcoal_tee",
               "expression": "delighted",
               "position": "center"
             }
           ],
-          "visual_description": "Erica at a makeshift podium: tall, dark-haired, with a crested hairstyle well past a mohawk. She breaks off from a man in a leather jacket and lights up.",
+          "visual_description": "Camera looking north in canonical set-005: tall Erica Lowry (huge spiked dark hair crest with shaved sides, studded black leather jacket over dark hoodie and plain dark charcoal T-shirt with zero print or skull, shoulder tattoo covered) stands beside the canonical solid wooden podium against the plain North cracked-plaster wall (no seating behind her). She breaks off chatting with an unnamed man in a leather jacket and lights up.",
           "dialogue": [],
           "captions": [
             {
-              "text": "ERICA LOWRY: our fearless leader, and editor of the Stevensite Standard",
+              "text": "ERICA LOWRY: our fearless leader, and editor of the Stevensite Standard. Also the leaseholder for our group home. Also Ana’s cousin.",
               "anchor": "bottom-left"
             }
           ],
@@ -919,7 +1055,7 @@
           "characters": [
             {
               "id": "char-004",
-              "outfit": "sleeved_punk_jacket",
+              "outfit": "sleeved_punk_jacket_plain_charcoal_tee",
               "expression": "amused",
               "position": "left"
             },
@@ -930,7 +1066,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Erica and Aaron at the foot of the stairs. He's grinning about something he isn't saying.",
+          "visual_description": "Erica and Aaron (glasses on, slate-grey zip hoodie, no lanyard) greeting each other at the foot of the SW wooden basement stairs and paneled doorway of set-005. Aaron wears a suppressed grin.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -947,7 +1083,7 @@
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch006.txt:L15-L16",
+          "source_span": "source/chapters/ch006.txt:L15-L17",
           "critical_info_ids": [
             "info-105"
           ]
@@ -967,7 +1103,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana across the room: short, pale blonde bun, pale blue eyes just lifting from a thick book, half a smile. The crowd blurs around her.",
+          "visual_description": "Dominant wide panel from Aaron's POV across canonical set-005 (beams, copper pipes, hanging metal-shade pendant lamps, East bookcases): short (5'4\") Ana Thurmond with pale blonde hair in a loose bun, pale blue eyes lifting over a thick brown book with a sly half-smile, cream cable-knit cardigan over plum top; blurred crowd around her with no Aaron lookalike in the background.",
           "dialogue": [],
           "captions": [
             {
@@ -992,36 +1128,36 @@
         {
           "panel": 4,
           "shot": "wide",
-          "angle": "eye-level",
+          "angle": "eye-level looking south-west",
           "transition": "action-to-action",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
           "characters": [
             {
-              "id": "char-010",
-              "outfit": "jeans_and_jacket",
-              "expression": "smug",
-              "position": "right"
-            },
-            {
-              "id": "char-011",
-              "outfit": "casual",
-              "expression": "happy",
-              "position": "right"
-            },
-            {
               "id": "char-002",
               "outfit": "grad_student_casual_with_book",
               "expression": "deadpan",
               "position": "left"
+            },
+            {
+              "id": "char-010",
+              "outfit": "red_plaid_over_green_tee",
+              "expression": "smug",
+              "position": "right"
+            },
+            {
+              "id": "karen-happick",
+              "outfit": "olive_corduroy_jacket_brown_shirt",
+              "expression": "happy",
+              "position": "right"
             }
           ],
-          "visual_description": "Bill Dodd and Karen Happick come through the door arm in arm. Ana hasn't looked up from her page.",
+          "visual_description": "Looking south-west in set-005: Ana in foreground left beside the East wooden bookcases keeps her eyes down on her book while Bill Dodd (tousled sandy hair, short beard, open red plaid over muted green tee) and Karen Happick (auburn bob, olive-green corduroy jacket over brown shirt) enter arm in arm through the lit SW basement doorway on the right.",
           "dialogue": [
             {
               "speaker": "char-002",
               "type": "telepathy",
-              "text": "[Oh no, they've finally started dating. God Most High help them both.]",
+              "text": "Oh no, they've finally started dating. God Most High help them both.",
               "anchor": "middle-left"
             }
           ],
@@ -1040,26 +1176,26 @@
       ]
     },
     {
-      "page": 8,
-      "layout_intent": "Erica fills the left side at full height, three reactions stack at right, and her close-up crosses the foot.",
-      "page_turn_beat": false,
+      "page": 9,
+      "layout_intent": "Erica fills the left side at full height, three reactions stack at right, and her fierce close-up crosses the foot.",
+      "page_turn_beat": true,
       "panels": [
         {
           "panel": 1,
           "shot": "medium-wide",
-          "angle": "low",
+          "angle": "low looking north",
           "transition": "scene-to-scene",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
           "characters": [
             {
               "id": "char-004",
-              "outfit": "sleeved_punk_jacket",
+              "outfit": "sleeved_punk_jacket_plain_charcoal_tee",
               "expression": "commanding",
               "position": "left"
             }
           ],
-          "visual_description": "Erica grips the podium, basement bulbs behind her like a halo, the room gone quiet.",
+          "visual_description": "Tall vertical low-angle shot looking north in canonical set-005: Erica (plain dark charcoal T-shirt with zero print or skull under studded black leather jacket) grips the canonical solid wooden podium on the flat hardwood floor. Directly behind her is ONLY the cracked cream North plaster wall and hanging dark-metal dome pendant lamps (one glowing warmly behind her head like a halo; no bare bulbs, no audience seated behind her; only blurred foreground front-row backs at bottom corners facing toward her).",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -1070,7 +1206,7 @@
           ],
           "captions": [
             {
-              "text": "It was “The Present Crisis”, by James Russell Lowell, Unitarian poet of the 1850s.",
+              "text": "It was “The Present Crisis”, by James Russell Lowell, Unitarian poet of the 1850s. Some say that the Unitarians of old were not as badass as they were today, but anyone who has read the poetry of James Russell Lowell knows this is not true. The Unitarians were always badass.",
               "anchor": "bottom-left"
             }
           ],
@@ -1083,12 +1219,31 @@
         {
           "panel": 2,
           "shot": "wide",
-          "angle": "over Erica's shoulder",
+          "angle": "over Erica's shoulder looking south",
           "transition": "subject-to-subject",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
-          "characters": [],
-          "visual_description": "The congregation listening. In the back row someone sits a head taller than everyone else.",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "attentive",
+              "position": "front-left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "reading",
+              "position": "mid-right"
+            },
+            {
+              "id": "char-005",
+              "outfit": "denim_jacket_folded_wings",
+              "expression": "stiff",
+              "position": "back-right"
+            }
+          ],
+          "visual_description": "Looking south over Erica's shoulder across the seated congregation facing north in canonical set-005 (hanging metal-shade pendant lamps, East bookcases on left, West high night window and SW doorway back-right, Aaron/Ana/Karen/Bill in locked seats): in the back row on the right, one figure sits a head taller than everyone else.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -1114,12 +1269,12 @@
           "characters": [
             {
               "id": "char-005",
-              "outfit": "plain_oversized_clothes_folded_wings",
+              "outfit": "denim_jacket_folded_wings",
               "expression": "deer_in_headlights",
               "position": "center"
             }
           ],
-          "visual_description": "Pirindiel: beautiful, enormous, wings folded awkwardly under the pipes, frozen like a deer in headlights on a tiny folding chair.",
+          "visual_description": "Medium shot of Pirindiel on a tiny grey metal folding chair in Row 4 of set-005: towering, luminous beauty, long golden hair, blue denim jacket over plain cream tee, enormous pale feathered wings folded tightly beneath low timber joists and oxidized copper pipes, frozen with a deer-in-the-headlights expression.",
           "dialogue": [],
           "captions": [
             {
@@ -1152,7 +1307,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Ana's eyes over the top of her book. Behind Erica, a painted vision of a scaffold and a throne.",
+          "visual_description": "Close-up of Ana's pained pale blue eyes peeking over the top of her thick brown book, against a softly painted allegorical watercolor vision of a wooden scaffold and shadowed throne with calm wash space reserved for the restored caption and verse scroll.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -1163,7 +1318,7 @@
           ],
           "captions": [
             {
-              "text": "Ana was the Augustine Distinguished Scholar in Theodicy at Stanford and she hated this stuff.",
+              "text": "The system was evil. If it were not evil, it would not be the system. The persecuted are righteous; if they were not righteous, they would not be persecuted. Ana was the Augustine Distinguished Scholar in Theodicy at Stanford and she hated this stuff.",
               "anchor": "bottom-right"
             }
           ],
@@ -1183,12 +1338,12 @@
           "characters": [
             {
               "id": "char-004",
-              "outfit": "sleeved_punk_jacket",
+              "outfit": "sleeved_punk_jacket_plain_charcoal_tee",
               "expression": "fierce",
               "position": "center"
             }
           ],
-          "visual_description": "Tight on Erica, eyes burning.",
+          "visual_description": "Full-bleed bottom close-up on Erica looking fiercely forward, eyes burning, studded black leather collar over plain dark charcoal T-shirt neckline, warm amber shadow and clean lower space for the verse ribbon.",
           "dialogue": [
             {
               "speaker": "char-004",
@@ -1207,9 +1362,9 @@
       ]
     },
     {
-      "page": 9,
-      "layout_intent": "A wide room, two violent panels, the same wide room again, then Erica across the foot. The gutters are wider than usual.",
-      "page_turn_beat": true,
+      "page": 10,
+      "layout_intent": "A wide evening room, two violent imagined panels, the same wide evening room shattered and empty, then Erica and the hushed basement across the foot. Wider gutters than usual.",
+      "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
@@ -1217,9 +1372,9 @@
           "angle": "high",
           "transition": "scene-to-scene",
           "setting_id": "set-011",
-          "setting_time": "Early May 2017",
+          "setting_time": "Early May 2017 evening",
           "characters": [],
-          "visual_description": "A Denver living room much like Ithaca's: a circle of chairs, people mid-song, porch light on.",
+          "visual_description": "High wide evening shot of a Denver living room: dark evening night sky with warm porch light glowing outside the front door's upper glass panes; 12 to 14 Unitarians sit peacefully in a circle of metal folding chairs singing from hymn sheets.",
           "dialogue": [],
           "captions": [
             {
@@ -1228,7 +1383,7 @@
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch006.txt:L47",
+          "source_span": "source/chapters/ch006.txt:L46-L47",
           "critical_info_ids": [
             "info-107"
           ]
@@ -1239,16 +1394,16 @@
           "angle": "low from inside",
           "transition": "action-to-action",
           "setting_id": "set-011",
-          "setting_time": "Early May 2017",
+          "setting_time": "Early May 2017 evening",
           "characters": [
             {
               "id": "unsong-agents",
-              "outfit": "black_uniform",
+              "outfit": "plain_black_tactical_uniform_no_badges",
               "expression": "faceless",
               "position": "center"
             }
           ],
-          "visual_description": "The front door bursts inward in splinters. Black uniforms and flashlight beams behind it.",
+          "visual_description": "Low angle from inside, jagged border: the wooden front door bursts violently inward in flying splinters as faceless UNSONG agents in plain black tactical uniforms and dark helmets (no silver badges) flood in behind blinding white flashlights.",
           "dialogue": [],
           "captions": [
             {
@@ -1277,9 +1432,16 @@
           "angle": "tilted",
           "transition": "action-to-action",
           "setting_id": "set-011",
-          "setting_time": "Early May 2017",
-          "characters": [],
-          "visual_description": "As Aaron imagines it, in looser line and muted colour: one man on his feet, mouth open. A storm of inscribed wind tears through the room, sheets of music flying, muzzle flashes in the dark.",
+          "setting_time": "Early May 2017 evening",
+          "characters": [
+            {
+              "id": "unsong-agents",
+              "outfit": "plain_black_tactical_uniform_no_badges",
+              "expression": "faceless",
+              "position": "doorway-side"
+            }
+          ],
+          "visual_description": "Tilted wide shot in Aaron's loose, muted painterly imagination: one congregant on his feet, mouth open, as a storm ribbon of authentic, cleanly formed Hebrew letterforms tears across the room scattering hymn sheets; all UNSONG agents cluster on the doorway side firing inward into the room (no friendly crossfire), muzzle flashes flaring in the dark, no blood.",
           "dialogue": [],
           "captions": [
             {
@@ -1299,9 +1461,9 @@
           "angle": "high",
           "transition": "moment-to-moment",
           "setting_id": "set-011",
-          "setting_time": "Early May 2017",
+          "setting_time": "Early May 2017 evening",
           "characters": [],
-          "visual_description": "The same circle of chairs, overturned and empty. Hymn sheets settle on the carpet.",
+          "visual_description": "Exact same high wide evening camera angle of the Denver living room: 12 to 14 overturned empty metal folding chairs matching Panel 1's circle, scattered hymn sheets settling on the carpet, and the front doorway gaping splintered and broken with the shattered door knocked inward onto the floor under cool night and porch light. No bodies or blood.",
           "dialogue": [],
           "captions": [
             {
@@ -1318,16 +1480,22 @@
         {
           "panel": 5,
           "shot": "medium-wide",
-          "angle": "eye-level",
+          "angle": "eye-level looking north-east",
           "transition": "scene-to-scene",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
           "characters": [
             {
               "id": "char-004",
-              "outfit": "sleeved_punk_jacket",
+              "outfit": "sleeved_punk_jacket_plain_charcoal_tee",
               "expression": "grave",
               "position": "center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "serious",
+              "position": "left"
             },
             {
               "id": "char-001",
@@ -1336,13 +1504,13 @@
               "position": "right"
             }
           ],
-          "visual_description": "Erica at the podium, no performance left in her face. The congregation is still.",
+          "visual_description": "Canonical set-005 looking north-east from behind the hushed congregation toward the North podium: Erica (plain dark charcoal tee under studded black leather jacket) stands solemn beneath hanging metal-shade pendant lamps (no bare bulbs); only ONE woman has a pale blonde bun — Ana in her locked Row 2 West seat on the left wearing her cream cable-knit cardigan — while Aaron (glasses on, slate-grey hoodie) reacts in sudden alarm in Row 1 East aisle on the right.",
           "dialogue": [
             {
               "speaker": "char-004",
               "type": "speech",
               "text": "All I can say is that they knew what they were getting into. And so do we. We swore to spread the thousand thousand Names of God.",
-              "anchor": "top-left"
+              "anchor": "middle-left"
             },
             {
               "speaker": "char-004",
@@ -1351,9 +1519,14 @@
               "anchor": "bottom-right"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "She even made a token reference on how we must not let this turn us to violence, even though she kind of liked violence and it was hard for her to say it convincingly.",
+              "anchor": "top-left"
+            }
+          ],
           "sfx": [],
-          "source_span": "source/chapters/ch006.txt:L49",
+          "source_span": "source/chapters/ch006.txt:L48-L49",
           "critical_info_ids": [
             "info-107"
           ]
@@ -1361,14 +1534,14 @@
       ]
     },
     {
-      "page": 10,
-      "layout_intent": "A shallow header, then two mirrored columns of two panels each, then one shared panel at the foot.",
-      "page_turn_beat": false,
+      "page": 11,
+      "layout_intent": "A shallow header panel across the top, then two mirrored rows pairing warm-amber spoken panels (left) against cool-blue imagined panels (right).",
+      "page_turn_beat": true,
       "panels": [
         {
           "panel": 1,
           "shot": "medium-wide",
-          "angle": "low",
+          "angle": "low looking north-east",
           "transition": "action-to-action",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1380,7 +1553,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Aaron strides to the front with enormous confidence. Only we can see his hands.",
+          "visual_description": "Canonical set-005 looking north-east: Aaron (glasses on, slate-grey hoodie, jeans, no lanyard) strides confidently up the center aisle across the flat wooden plank floor (no dirt) toward the canonical solid wooden podium facing south at the North wall, beneath hanging metal-shade pendant lamps (no glass bowls), rows of chairs facing north. Behind his back, where only the reader sees, his hands are tightly clasped.",
           "dialogue": [],
           "captions": [
             {
@@ -1397,7 +1570,7 @@
         {
           "panel": 2,
           "shot": "medium",
-          "angle": "eye-level",
+          "angle": "eye-level looking north",
           "transition": "action-to-action",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1409,12 +1582,12 @@
               "position": "left"
             }
           ],
-          "visual_description": "LEFT. Aaron at the podium, calm and responsible.",
+          "visual_description": "LEFT (warm amber), camera looking north: Aaron at the canonical set-005 solid wooden podium, calm, open-handed, reassuring, with ONLY the warm cracked cream North plaster wall, timber beams, and metal-shade lamp behind him (zero congregation seated behind his back).",
           "dialogue": [
             {
               "speaker": "char-001",
               "type": "speech",
-              "text": "We are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.",
+              "text": "Hi. I'm Brother Aaron. The short version of our safety plan is that we are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.",
               "anchor": "top-left"
             }
           ],
@@ -1428,7 +1601,7 @@
         {
           "panel": 3,
           "shot": "medium",
-          "angle": "eye-level",
+          "angle": "eye-level looking north",
           "transition": "aspect-to-aspect",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1440,12 +1613,12 @@
               "position": "right"
             }
           ],
-          "visual_description": "RIGHT, mirrored. The same Aaron, slumped on the podium, talking honestly.",
+          "visual_description": "RIGHT (cool slate-blue monochrome, mirrored), camera looking north: honest Aaron slumped candidly over the canonical set-005 wooden podium against the cool-toned North plaster wall (zero audience behind him), gesturing wryly.",
           "dialogue": [
             {
               "speaker": "char-001",
               "type": "imagined",
-              "text": "We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection.",
+              "text": "Hi. I'm Aaron Smith-Teller. I know we're not supposed to give out our full name at church, but since you know where I live and what I look like, it's kind of silly to haggle over full names, isn't it? We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection. If UNSONG ever really wants us, we're all fucked.",
               "anchor": "top-right"
             }
           ],
@@ -1459,7 +1632,7 @@
         {
           "panel": 4,
           "shot": "medium with diagram inset",
-          "angle": "eye-level",
+          "angle": "eye-level looking north",
           "transition": "action-to-action",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1471,26 +1644,103 @@
               "position": "left"
             }
           ],
-          "visual_description": "LEFT. A diagram unrolls beside Aaron: an agent's head in profile, Hebrew letters inked above the ear and more across the forehead.",
+          "visual_description": "LEFT (warm amber), camera looking north: Aaron lecturing earnestly at the canonical wooden podium against the North plaster wall while a parchment diagram unrolls beside him showing an UNSONG agent's head in clean profile with distinct, authentic Hebrew characters inked both above the ear (Sentinel Name) and across the forehead (Names involved).",
           "dialogue": [
             {
               "speaker": "char-001",
               "type": "speech",
-              "text": "Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear can track your location.",
-              "anchor": "middle-left"
+              "text": "Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear, and the Names involved tattooed on their foreheads, can track your location.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "In practice they rarely do, because a million people do that every day and they don't have a million agents or a million jail cells to put people in. But if a dozen people use all sorts of Names in the same spot every day, they know it's a place where singers hang out and then if they're bored then they come and raid you. This is probably what happened in Colorado.",
+              "anchor": "bottom-left"
             }
           ],
           "captions": [],
           "sfx": [],
           "source_span": "source/chapters/ch006.txt:L54",
           "critical_info_ids": [
+            "info-107",
             "info-108"
           ]
         },
         {
           "panel": 5,
           "shot": "medium",
-          "angle": "eye-level",
+          "angle": "eye-level looking north",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "grim",
+              "position": "right"
+            }
+          ],
+          "visual_description": "RIGHT (cool slate-blue monochrome, mirrored), camera looking north: honest Aaron at the canonical podium spreading his hands grimly against the cool North plaster wall, a heavy raid-like shadow looming softly across the plaster behind him.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "imagined",
+              "text": "We have no idea who UNSONG can and can't track. The Coloradans weren't stupid enough to consistently use Names in their hideout because no one is that stupid. So something else went wrong. We could do everything by the book and all get arrested tomorrow.",
+              "anchor": "top-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L55",
+          "critical_info_ids": [
+            "info-107",
+            "info-108"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "layout_intent": "Two mirrored rows continuing the warm-amber left / cool-blue right speech columns, capped by one shared split warm/cool panel at the foot.",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "medium",
+          "angle": "eye-level looking north",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "stern_lecturing",
+              "position": "left"
+            }
+          ],
+          "visual_description": "LEFT (warm amber), camera looking north: Aaron at the canonical set-005 wooden podium against the warm North plaster wall (no audience behind him), counting off four grave rules on his fingers.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "So, here are some things you can do if you're an idiot who wants to be caught. You can use Names in your own house. You can use Names here. You can use a Name in the same spot multiple times. And you can use a really new Name that lots of bigwigs care about.",
+              "anchor": "top-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L56",
+          "critical_info_ids": [
+            "info-108"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium with vignette row",
+          "angle": "eye-level looking north",
           "transition": "aspect-to-aspect",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1502,13 +1752,19 @@
               "position": "right"
             }
           ],
-          "visual_description": "RIGHT, mirrored. Behind honest Aaron, a row of small disasters: smoke, a flooded kitchen, a singed eyebrow.",
+          "visual_description": "RIGHT (cool slate-blue monochrome, mirrored), camera looking north: sheepish honest Aaron at the canonical podium against the cool North plaster wall while three painted disaster vignettes float behind him — rising dark smoke and fire, a flooded kitchen, and Aaron himself with one singed smoking eyebrow.",
           "dialogue": [
             {
               "speaker": "char-001",
               "type": "imagined",
-              "text": "Here are some things I have done multiple times. Used Names I have no idea what they do. Used Names in ways that caused giant catastrophes.",
-              "anchor": "middle-right"
+              "text": "So, here are some things I have done multiple times. Used Names I have no idea what they do. Used Names in ways that caused giant catastrophes.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "imagined",
+              "text": "Used the same Name that caused a catastrophe again, just to see if it would magically work the second time, which it never does. Been something like the third person on Earth to use a Name I didn't even need, just for the adrenaline rush and street cred.",
+              "anchor": "bottom-right"
             }
           ],
           "captions": [],
@@ -1519,9 +1775,84 @@
           ]
         },
         {
-          "panel": 6,
+          "panel": 3,
+          "shot": "medium with vignettes",
+          "angle": "eye-level looking north",
+          "transition": "action-to-action",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "reassuring",
+              "position": "left"
+            }
+          ],
+          "visual_description": "LEFT (warm amber), camera looking north: reassuring Aaron at the canonical podium against the warm North plaster wall, small golden-wash vignettes beside him showing a blurred figure humming a swirling Confounding Name cloud and a dusty box of books and CDs sitting in an empty abandoned factory.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "Last, remember that we can limit any damage that happens. UNSONG's got to operate within the law. No one can torture you or force information out of you. They can't even silence you without a court order.",
+              "anchor": "top-left"
+            },
+            {
+              "speaker": "char-001",
+              "type": "speech",
+              "text": "As soon as you realize you're in trouble, sing yourself the Confounding Name and forget all about us. If that doesn't work, reveal one of our false leads to them. They'll go in, see the evidence we planted, and figure we got spooked and abandoned it just before they arrived.",
+              "anchor": "bottom-left"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L58",
+          "critical_info_ids": [
+            "info-108"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "medium with ominous silhouette",
+          "angle": "eye-level looking north",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-005",
+          "setting_time": "May 10, 2017 night",
+          "characters": [
+            {
+              "id": "char-001",
+              "outfit": "casual_no_lanyard_glasses",
+              "expression": "uneasy",
+              "position": "right"
+            }
+          ],
+          "visual_description": "RIGHT (cool slate-blue monochrome, mirrored), camera looking north: unsmiling, sober Aaron at the canonical podium against the cool North plaster wall as a chilling, small shadowy silhouette of a five-foot-tall woman wearing a faint pale pearl necklace (face hidden in shadow) looms in the dark mist beside a meager crate of old books and CDs.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "type": "imagined",
+              "text": "Last, Director-General Ngo is by all accounts terrifying, and it's really easy here in our nice safe basement to say that they can't torture you, but someone in Colorado said something and I don't know why.",
+              "anchor": "top-right"
+            },
+            {
+              "speaker": "char-001",
+              "type": "imagined",
+              "text": "The fact that we left a couple of old books and CDs in an abandoned factory might or might not fool UNSONG's finest, but I wouldn't want to have to be the shmuck who tests it.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "captions": [],
+          "sfx": [],
+          "source_span": "source/chapters/ch006.txt:L59",
+          "critical_info_ids": [
+            "info-107",
+            "info-108"
+          ]
+        },
+        {
+          "panel": 5,
           "shot": "medium two-shot of the doubled Aaron",
-          "angle": "eye-level",
+          "angle": "eye-level looking north",
           "transition": "aspect-to-aspect",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1535,16 +1866,16 @@
             {
               "id": "char-001",
               "outfit": "casual_no_lanyard_glasses",
-              "expression": "withering",
+              "expression": "condescending_withering",
               "position": "right"
             }
           ],
-          "visual_description": "The two Aarons side by side, same pose, one gentle and one withering.",
+          "visual_description": "Full-width split panel (warm amber left half, cool slate-blue right half), camera looking north against the North plaster wall: the two Aarons side by side sharing the exact same canonical set-005 solid wooden podium in identical open-handed poses — warm left Aaron earnest and gentle, cool right Aaron visibly condescending and withering with a cocked brow and wry sneer.",
           "dialogue": [
             {
               "speaker": "char-001",
               "type": "speech",
-              "text": "No Tempestuous Name, please. Better we all get a couple years in jail for criminal copyright infringement than die.",
+              "text": "Oh, if worst comes to worst, and secret police burst through those doors right when I finish talking, no Tempestuous Name, please. Better we all get a couple years in jail for criminal copyright infringement than die.",
               "anchor": "top-left"
             }
           ],
@@ -1564,8 +1895,8 @@
       ]
     },
     {
-      "page": 11,
-      "layout_intent": "One continuous stained-glass column divided by lead lines into four tiers, with a plain panel of Aaron beneath it.",
+      "page": 13,
+      "layout_intent": "One continuous jewel-toned stained-glass column divided by lead lines into four tiers, with a plain set-005 panel of Aaron and the facing congregation beneath it.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -1576,11 +1907,11 @@
           "setting_id": "set-012",
           "setting_time": "1968",
           "characters": [],
-          "visual_description": "Top tier: the cracked sky pours light, and ordinary people reach up as letters fall into their hands.",
+          "visual_description": "Top stained-glass tier: the cracked golden sky pours light, and ordinary people reach up as authentic Hebrew letters (א ש ה מ ע) fall freely into their hands.",
           "dialogue": [
             {
               "speaker": "char-001",
-              "type": "speech",
+              "type": "voiceover",
               "text": "We will now begin choir.",
               "anchor": "top-left"
             }
@@ -1605,7 +1936,7 @@
           "setting_id": "set-012",
           "setting_time": "Late 1970s",
           "characters": [],
-          "visual_description": "Second tier: the same letters behind glass and velvet rope, tagged with prices. Tiny executives hold the keys.",
+          "visual_description": "Second stained-glass tier: the same authentic Hebrew letters locked behind glass display cases and velvet ropes, tagged with simple $ symbols (no words), while tiny suited executives hold the keys.",
           "dialogue": [],
           "captions": [
             {
@@ -1626,8 +1957,15 @@
           "transition": "moment-to-moment",
           "setting_id": "set-012",
           "setting_time": "Late 1980s",
-          "characters": [],
-          "visual_description": "Third tier: a black seal, an aleph laid over the United Nations globe, with ranks of black uniforms beneath it.",
+          "characters": [
+            {
+              "id": "unsong-agents",
+              "outfit": "plain_black_uniform_no_badges",
+              "expression": "rank_and_file",
+              "position": "bottom"
+            }
+          ],
+          "visual_description": "Third stained-glass tier: a bold white Hebrew aleph (א) overlaid on a golden United Nations globe inside a black medallion, flanked by plain light-blue United Nations-style flags (never US flags), with ranks of officers in plain black UNSONG uniforms (no silver police badges) beneath.",
           "dialogue": [],
           "captions": [
             {
@@ -1649,15 +1987,19 @@
           "setting_id": "set-012",
           "setting_time": "After Reverend Stevens",
           "characters": [],
-          "visual_description": "Bottom tier: small groups singing by lantern light, in a forest and in a cellar.",
+          "visual_description": "Bottom stained-glass tier: split nocturnal forest and stone-cellar scenes where small Unitarians sing by warm lantern light around authentic glowing Hebrew letters (ה צ ל ת).",
           "dialogue": [],
           "captions": [
             {
               "text": "People started asking: why are we allowing this?",
+              "anchor": "top-left"
+            },
+            {
+              "text": "First came Reverend Stevens and his book. Then came the political movement, growing out of local Unitarian churches that insisted that God loved everyone alike and therefore everyone alike must know His Names.",
               "anchor": "middle-left"
             },
             {
-              "text": "There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements.",
+              "text": "There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements. Reverend Stevens had said that once enough people knew the Names, it would spark a revolution in consciousness, an immanentization of the eschaton. Sure. Let's go with that.",
               "anchor": "bottom-right"
             }
           ],
@@ -1669,8 +2011,8 @@
         },
         {
           "panel": 5,
-          "shot": "medium",
-          "angle": "eye-level",
+          "shot": "medium three-quarter",
+          "angle": "beside podium looking south-east",
           "transition": "scene-to-scene",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1679,15 +2021,27 @@
               "id": "char-001",
               "outfit": "casual_no_lanyard_glasses",
               "expression": "quietly_proud",
-              "position": "center"
+              "position": "left"
+            },
+            {
+              "id": "char-004",
+              "outfit": "sleeved_punk_jacket_plain_charcoal_tee",
+              "expression": "attentive",
+              "position": "mid-center"
+            },
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "amused",
+              "position": "right"
             }
           ],
-          "visual_description": "Small, plain panel: Aaron at a music stand, quietly pleased, a room of expectant faces.",
+          "visual_description": "Plain amber panel inside canonical set-005, three-quarter camera positioned beside/slightly behind Aaron at the canonical solid wooden podium on the left looking south-east: Aaron (glasses on, slate-grey hoodie) wears a quietly proud smile while the expectant seated congregation (including Erica in Row 1, Ana with her book in Row 2, Bill and Karen beside her) faces toward him beneath hanging metal-shade pendant lamps.",
           "dialogue": [],
           "captions": [
             {
-              "text": "I was Choir Director and a leading scientific authority. That felt good.",
-              "anchor": "bottom-center"
+              "text": "After getting expelled from Stanford, and taking minimum wage jobs to make ends meet, here I was Choir Director and a leading scientific authority. That felt good.",
+              "anchor": "bottom-right"
             }
           ],
           "sfx": [],
@@ -1699,14 +2053,14 @@
       ]
     },
     {
-      "page": 12,
-      "layout_intent": "Aaron beside a larger map across the top, two matching before-and-after strips, then a big stern close-up across the foot.",
+      "page": 14,
+      "layout_intent": "Aaron beside a larger Rust Belt map across the top, two matching San Antonio/Austin alley strips across the middle, then a stern three-quarter podium warning across the foot.",
       "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
           "shot": "medium-wide",
-          "angle": "eye-level",
+          "angle": "eye-level looking north",
           "transition": "action-to-action",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1718,7 +2072,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Aaron, conspiratorial. The front row leans in.",
+          "visual_description": "Canonical set-005 looking north past the leaning front row: Aaron (glasses on, slate-grey hoodie) leans conspiratorially over the canonical solid wooden podium on the flat hardwood plank floor (no raised stage, no tripod stand) beneath hanging dark-metal dome pendant lamps (no glass bowls).",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1747,22 +2101,31 @@
           "setting_id": "set-012",
           "setting_time": "April 2017",
           "characters": [],
-          "visual_description": "A map of the Rust Belt. A tiny lab-coated figure pops out of Pittsburgh and into Akron, into an identical laboratory.",
+          "visual_description": "Wordless painted parchment-and-watercolor map of Pennsylvania, Ohio, and Lake Erie: a glowing golden dotted arc with a tiny lab-coated figure pops out of an isometric kabbalistic laboratory on Pittsburgh (SW Pennsylvania) and lands accurately on an identical laboratory directly on the Akron dot in NE Ohio south of Lake Erie (not Columbus).",
           "dialogue": [
             {
               "speaker": "char-001",
-              "type": "speech",
-              "text": "Speak the Name, and you disappear and reappear somewhere else within a few hundred miles.",
+              "type": "voiceover",
+              "text": "Speak the Name, and you disappear and reappear somewhere else within a few hundred miles. The Vanishing Name teleports you to a situation complementary to the one you were trying to get out of.",
               "anchor": "top-left"
             },
             {
               "speaker": "char-001",
-              "type": "speech",
-              "text": "The Vanishing Name teleports you to a situation complementary to the one you were trying to get out of.",
+              "type": "voiceover",
+              "text": "So there you are in a laboratory testing a kabbalistic Name in Pittsburgh, and you speak the Name, and you end up in a laboratory testing a kabbalistic Name in Akron.",
               "anchor": "bottom-right"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "Pittsburgh",
+              "anchor": "middle-right"
+            },
+            {
+              "text": "Akron",
+              "anchor": "middle-left"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch006.txt:L76-L77",
           "critical_info_ids": [
@@ -1777,17 +2140,17 @@
           "setting_id": "set-012",
           "setting_time": "April 2017",
           "characters": [],
-          "visual_description": "Mini-comic 1: a choir director in a San Antonio alley, three hooligans. Mini-comic 2: a flash, an Austin alley, three different hooligans in the same poses.",
+          "visual_description": "Twin wide comic strip split by a white teleportation flash: left beat shows the San Antonio choir director (30s woman, short curly hair, yellow raincoat) cornered in an alley by three hooligans in striped shirts; right beat shows an Austin alley with three different hooligans in checked/plaid shirts in the exact same three poses.",
           "dialogue": [
             {
               "speaker": "char-001",
-              "type": "speech",
+              "type": "voiceover",
               "text": "The choir director of a Unitarian congregation in San Antonio got accosted by hooligans. So she spoke the Vanishing Name.",
               "anchor": "top-left"
             },
             {
               "speaker": "char-001",
-              "type": "speech",
+              "type": "voiceover",
               "text": "It teleported her to the bad part of Austin, where another band of hooligans was looking for someone to accost.",
               "anchor": "bottom-center"
             }
@@ -1807,17 +2170,17 @@
           "setting_id": "set-012",
           "setting_time": "April 2017",
           "characters": [],
-          "visual_description": "Mini-comic 3: back in the first alley, the first three hooligans, faintly surprised. Mini-comic 4: pepper spray.",
+          "visual_description": "Twin wide comic strip split by a white flash: left beat pops her right back into the San Antonio alley with the faintly surprised striped-shirt hooligans; right beat shows her spraying a pale translucent mist cone of pepper spray (never orange flames) as the hooligans recoil covering their eyes.",
           "dialogue": [
             {
               "speaker": "char-001",
-              "type": "speech",
-              "text": "She used the Name a second time, and ended up back in San Antonio with the first group of hooligans.",
+              "type": "voiceover",
+              "text": "She used the Name a second time, and ended up back in San Antonio with the first group of hooligans, because the complement of the situation’s complement is just the original situation.",
               "anchor": "top-center"
             },
             {
               "speaker": "char-001",
-              "type": "speech",
+              "type": "voiceover",
               "text": "So she went secular and used her pepper spray.",
               "anchor": "bottom-right"
             }
@@ -1836,8 +2199,8 @@
         },
         {
           "panel": 5,
-          "shot": "close-up",
-          "angle": "slightly low",
+          "shot": "medium-wide three-quarter",
+          "angle": "beside podium looking south-east",
           "transition": "scene-to-scene",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1846,10 +2209,10 @@
               "id": "char-001",
               "outfit": "casual_no_lanyard_glasses",
               "expression": "stern",
-              "position": "center"
+              "position": "left"
             }
           ],
-          "visual_description": "Aaron leans over the music stand, suddenly strict. The congregation nods as one.",
+          "visual_description": "Full-bleed bottom panel inside canonical set-005 (hanging dark-metal dome pendant lamps, canonical solid wooden podium, no stray dresser, no crowd standing behind Aaron's back): three-quarter camera beside the podium shows stern Aaron (glasses on, slate-grey hoodie) leaning over the lectern on the left while the seated congregation across the right half faces him and nods solemnly as one.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1885,14 +2248,14 @@
       ]
     },
     {
-      "page": 13,
-      "layout_intent": "A wide choir view, a strip of six alternating beats, a wide telepathy panel, then two closing panels side by side.",
+      "page": 15,
+      "layout_intent": "A wide choir view across the top, a strip of six alternating call-and-response slivers, a split-depth telepathy panel, then two closing panels side by side at the foot.",
       "page_turn_beat": true,
       "panels": [
         {
           "panel": 1,
           "shot": "wide",
-          "angle": "from behind the choir",
+          "angle": "from behind Aaron looking south",
           "transition": "action-to-action",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -1901,10 +2264,40 @@
               "id": "char-001",
               "outfit": "casual_no_lanyard_glasses",
               "expression": "focused",
-              "position": "center"
+              "position": "foreground-center"
+            },
+            {
+              "id": "char-004",
+              "outfit": "sleeved_punk_jacket_plain_charcoal_tee",
+              "expression": "ready_to_sing",
+              "position": "front-left"
+            },
+            {
+              "id": "char-002",
+              "outfit": "grad_student_casual_with_book",
+              "expression": "reading_quietly",
+              "position": "mid-right"
+            },
+            {
+              "id": "char-010",
+              "outfit": "red_plaid_over_green_tee",
+              "expression": "ready_to_sing",
+              "position": "mid-right-center"
+            },
+            {
+              "id": "karen-happick",
+              "outfit": "olive_corduroy_jacket_brown_shirt",
+              "expression": "ready_to_sing",
+              "position": "mid-right-center"
+            },
+            {
+              "id": "char-005",
+              "outfit": "denim_jacket_folded_wings",
+              "expression": "silent_earnest",
+              "position": "back-right"
             }
           ],
-          "visual_description": "Aaron raises both hands. Twenty people draw breath.",
+          "visual_description": "Wide shot inside canonical set-005 looking south from behind Aaron at the canonical solid wooden podium raising both hands: hanging metal-shade pendant lamps, East bookcases on left, West high night window on right; twenty human choir members draw breath (including Erica in Row 1 left), while Ana (Row 2 right, holding her book) and towering Pirindiel (Row 4 back-right) keep their mouths closed, and Karen & Bill sit beside Ana.",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -1915,17 +2308,18 @@
           ],
           "captions": [
             {
-              "text": "The Names of God are long and apparently meaningless.",
+              "text": "There were twenty-eight of us there; twenty-seven humans plus Pirindiel. Angels cannot sing the Names, and only twenty of the humans were up for participating.",
               "anchor": "top-right"
             },
             {
-              "text": "If you sing them to a melody, they'll stick with you longer.",
+              "text": "The Names of God are long and apparently meaningless. If you're not a freaky mnemonist like me, they're hard to remember. If you sing them to a melody, they'll stick with you longer.",
               "anchor": "bottom-right"
             }
           ],
           "sfx": [],
           "source_span": "source/chapters/ch006.txt:L86-L88",
           "critical_info_ids": [
+            "info-106",
             "info-111"
           ]
         },
@@ -1945,47 +2339,47 @@
             },
             {
               "id": "char-005",
-              "outfit": "plain_oversized_clothes_folded_wings",
-              "expression": "earnest",
+              "outfit": "denim_jacket_folded_wings",
+              "expression": "earnest_puzzled",
               "position": "right"
             }
           ],
-          "visual_description": "Quick cuts between Aaron's cueing hand and the choir's open mouths. Pirindiel, silent, holds a hymn sheet upside down.",
+          "visual_description": "Six rapid vertical slivers alternating Aaron's cueing conductor hand (slivers 1, 3, 5) with open singing choir mouths (slivers 2, 4, 6), with the rightmost sliver showing silent Pirindiel (mouth closed, earnest slightly puzzled brow) holding an unmistakably upside-down hymn sheet with inverted musical staves and clefs.",
           "dialogue": [
             {
               "speaker": "char-001",
               "type": "song",
-              "text": "Asat!",
+              "text": "♪ Asat!",
               "anchor": "top-left"
             },
             {
               "speaker": "choir",
               "type": "song",
-              "text": "ASAT!",
+              "text": "♪ ASAT!",
               "anchor": "top-right"
             },
             {
               "speaker": "char-001",
               "type": "song",
-              "text": "Zam!",
+              "text": "♪ Zam!",
               "anchor": "middle-left"
             },
             {
               "speaker": "choir",
               "type": "song",
-              "text": "ZAM!",
+              "text": "♪ ZAM!",
               "anchor": "middle-right"
             },
             {
               "speaker": "char-001",
               "type": "song",
-              "text": "Rus!",
+              "text": "♪ Rus!",
               "anchor": "bottom-left"
             },
             {
               "speaker": "choir",
               "type": "song",
-              "text": "RUS!",
+              "text": "♪ RUS!",
               "anchor": "bottom-right"
             }
           ],
@@ -1993,13 +2387,14 @@
           "sfx": [],
           "source_span": "source/chapters/ch006.txt:L89-L96",
           "critical_info_ids": [
+            "info-106",
             "info-111"
           ]
         },
         {
           "panel": 3,
-          "shot": "medium",
-          "angle": "eye-level",
+          "shot": "medium split-depth",
+          "angle": "eye-level (right half looking north)",
           "transition": "subject-to-subject",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -2007,7 +2402,7 @@
             {
               "id": "char-002",
               "outfit": "grad_student_casual_with_book",
-              "expression": "innocent",
+              "expression": "innocent_smirk",
               "position": "left"
             },
             {
@@ -2017,18 +2412,18 @@
               "position": "right"
             }
           ],
-          "visual_description": "Ana, not singing, turns a page. Her thought-frame floats across the choir to Aaron, whose hand has stopped mid-beat.",
+          "visual_description": "Split-depth watercolor-bridge panel inside canonical set-005 (no choir behind Aaron's back!): on the left, non-singing Ana sits calmly turning a page of her thick brown book with an innocent smirk; across a luminous amber-and-blue wash to the right, rattled Aaron (glasses on) freezes mid-beat at the canonical wooden podium with ONLY the North cracked-plaster wall, timber beams, copper pipes, and hanging metal-shade lamps behind him (plus optional blurred foreground choir shoulders along bottom edge facing him).",
           "dialogue": [
             {
               "speaker": "char-002",
               "type": "telepathy",
-              "text": "[You're going to finish this quickly, skip the food, and tell me how you'll become World Emperor soon, right?]",
+              "text": "You're going to finish this quickly, skip the food, and tell me how you'll become World Emperor soon, right?",
               "anchor": "top-left"
             },
             {
               "speaker": "char-001",
               "type": "telepathy",
-              "text": "[Shhhh! I'm trying to concentrate!]",
+              "text": "Shhhh! I'm trying to concentrate!",
               "anchor": "bottom-right"
             }
           ],
@@ -2056,22 +2451,22 @@
             {
               "id": "char-001",
               "outfit": "casual_no_lanyard_glasses",
-              "expression": "cornered",
+              "expression": "cornered_blushing",
               "position": "right"
             }
           ],
-          "visual_description": "Close on both faces, side by side in one ornate thought-frame.",
+          "visual_description": "Twin close-up in authentic textured European watercolor (no glossy shading, no painted gold borders or dots in clean art): triumphant smirking Ana on the left, blushing cornered Aaron (glasses on) on the right, with generous quiet warm wash above each head for separate programmatic blue and cream filigree telepathy frames.",
           "dialogue": [
             {
               "speaker": "char-002",
               "type": "telepathy",
-              "text": "[The Gospel according to Fluke]",
+              "text": "The Gospel according to Fluke",
               "anchor": "top-left"
             },
             {
               "speaker": "char-001",
               "type": "telepathy",
-              "text": "[…um…Epistle to Philemonstro. Also, @#$% you.]",
+              "text": "…um…Epistle to Philemonstro. Also, @#$% you.",
               "anchor": "bottom-right"
             }
           ],
@@ -2085,7 +2480,7 @@
         {
           "panel": 5,
           "shot": "medium",
-          "angle": "eye-level",
+          "angle": "eye-level looking north",
           "transition": "action-to-action",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -2093,11 +2488,11 @@
             {
               "id": "char-001",
               "outfit": "casual_no_lanyard_glasses",
-              "expression": "flustered",
+              "expression": "flustered_crimson",
               "position": "center"
             }
           ],
-          "visual_description": "Aaron, crimson, twenty singers waiting, then diving back in at full speed.",
+          "visual_description": "Tight medium shot looking north inside canonical set-005 (zero singing choir behind Aaron's back!): crimson-faced Aaron (glasses on, slate-grey hoodie) at the canonical wooden podium with ONLY the North cracked-plaster wall, timber beams, copper pipes, and hanging metal-shade pendant lamps behind him, arms flung wide conducting frantically as tiny golden musical notes swirl around him (optional blurred foreground choir backs at bottom edge).",
           "dialogue": [
             {
               "speaker": "char-001",
@@ -2116,14 +2511,14 @@
       ]
     },
     {
-      "page": 14,
-      "layout_intent": "A full-bleed splash with one small plain inset at lower right.",
+      "page": 16,
+      "layout_intent": "A full-bleed cathedral choir splash with one small plain deadpan inset at lower right.",
       "page_turn_beat": false,
       "panels": [
         {
           "panel": 1,
           "shot": "splash",
-          "angle": "high wide",
+          "angle": "high wide looking south from behind Aaron",
           "transition": "page-turn reveal",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -2132,53 +2527,70 @@
               "id": "char-001",
               "outfit": "casual_no_lanyard_glasses",
               "expression": "rapt",
-              "position": "center"
+              "position": "foreground-center"
             },
             {
               "id": "char-004",
-              "outfit": "sleeved_punk_jacket",
-              "expression": "joyful",
-              "position": "left"
+              "outfit": "sleeved_punk_jacket_plain_charcoal_tee",
+              "expression": "joyful_singing",
+              "position": "front-left"
+            },
+            {
+              "id": "karen-happick",
+              "outfit": "olive_corduroy_jacket_brown_shirt",
+              "expression": "joyful_singing",
+              "position": "mid-right-center"
+            },
+            {
+              "id": "char-010",
+              "outfit": "red_plaid_over_green_tee",
+              "expression": "joyful_singing",
+              "position": "mid-right-center"
             },
             {
               "id": "char-002",
               "outfit": "grad_student_casual_with_book",
-              "expression": "watching_fondly",
-              "position": "right"
+              "expression": "watching_fondly_mouth_closed",
+              "position": "mid-right"
             },
             {
               "id": "char-005",
-              "outfit": "plain_oversized_clothes_folded_wings",
-              "expression": "moved",
-              "position": "back"
+              "outfit": "denim_jacket_folded_wings",
+              "expression": "moved_mouth_closed",
+              "position": "back-right"
             }
           ],
-          "visual_description": "Full-bleed: the whole basement in song. Golden ornate lettering winds between the pipes and around Pirindiel's wings. For a moment the room is a cathedral.",
+          "visual_description": "Full-bleed high wide cathedral-light splash inside canonical set-005 looking south from behind Aaron (glasses on, slate-grey hoodie) conducting alone at the canonical solid wooden podium (no stray folding chair behind him). East tall wooden bookcases on left, West high night window on right, hanging dark-metal dome pendant lamps, timber beams, copper pipes. Twenty human choir members stand singing joyfully — including tall Erica in Row 1 left (plain dark charcoal T-shirt with zero print or skull under studded leather jacket), Karen Happick (auburn bob, olive-green corduroy jacket over brown shirt) and Bill Dodd (sandy beard, red plaid over muted green tee) restored side by side in Row 2 right-of-center. Beside them in Row 2 right, noticeably short (5'4\") Ana holds her thick brown book watching Aaron fondly with her MOUTH CLOSED (not singing). In Row 4 back-right, towering Pirindiel stands visibly moved with his MOUTH CLOSED (angels cannot sing!) as golden ribbons of decorative musical notation and cathedral light wind between the pipes and around his folded pale wings.",
           "dialogue": [
             {
               "speaker": "choir",
               "type": "song",
-              "text": "ASAT-ZAM-RUS-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN-DAY!",
+              "text": "♪ ASAT-ZAM-RUS-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN-DAY!",
               "anchor": "top-center"
             }
           ],
           "captions": [
             {
-              "text": "This was not the Vanishing Name.",
-              "anchor": "middle-left"
+              "text": "This was not the Vanishing Name. It didn't really end with “day”, and it didn't quite start with “asat”.",
+              "anchor": "upper-left"
             },
             {
               "text": "In order to communicate a name without activating it, you needed to sing something that was almost, but not quite, the real Name.",
-              "anchor": "lower-middle-left"
+              "anchor": "middle-left"
             },
             {
               "text": "There was already one such transformation well-known to every red-blooded American.",
+              "anchor": "lower-left"
+            },
+            {
+              "text": "A revolution was coming, and we were going to be ready for it. Nobody was going to get a monopoly on the Divine without fighting for it.",
               "anchor": "bottom-left"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch006.txt:L102-L105",
+          "source_span": "source/chapters/ch006.txt:L102-L106",
           "critical_info_ids": [
+            "info-106",
             "info-111",
             "info-112"
           ]
@@ -2186,7 +2598,7 @@
         {
           "panel": 2,
           "shot": "medium close-up",
-          "angle": "eye-level",
+          "angle": "eye-level looking north",
           "transition": "moment-to-moment",
           "setting_id": "set-005",
           "setting_time": "May 10, 2017 night",
@@ -2198,7 +2610,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Small plain panel: Aaron, utterly solemn, turning a page of sheet music.",
+          "visual_description": "Small plain flat-lit lower-right inset inside canonical set-005 (North cracked cream plaster wall, dark timber beams, canonical solid wooden podium): Aaron (glasses on, slate-grey hoodie), utterly solemn and deadpan, quietly turning a page of sheet music.",
           "dialogue": [],
           "captions": [
             {
@@ -2207,7 +2619,7 @@
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch006.txt:L106-L107",
+          "source_span": "source/chapters/ch006.txt:L107",
           "critical_info_ids": [
             "info-112"
           ]

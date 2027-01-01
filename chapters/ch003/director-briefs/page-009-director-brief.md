@@ -1,9 +1,9 @@
-# Director Brief — ch003, Page 007
+# Director Brief — ch003, Page 009
 
 ## Page purpose
-Establish the double act: a harried engineer and a polite, immovable child.
+Establish the double act: a harried cosmic engineer and a polite, immovable child, ending with her offer to help and his certainty that humans cannot touch the letters.
 
-Emotional turn: Two immovable people meet.
+Emotional turn: Two immovable people meet, and cosmic sysadmin stress spills over.
 
 ## Source trace
 - `source/chapters/ch008.txt:L16-L26`
@@ -11,72 +11,72 @@ Emotional turn: Two immovable people meet.
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
-- Style benchmark: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png` (painting style only: its wording, Pope and crystal sphere are out of date)
-- Don't use the choir style samples. They show Ana with black hair and Aaron without glasses, and they print a line that must stay hidden until page 14 of ch002.
+- Style benchmarks (painting style only; ignore any lettering in these pages):
+  - `chapters/ch002/finished-pages/page-008.png`
+  - `chapters/ch005/finished-pages/page-006.png`
+  - `chapters/ch006/finished-pages/page-001.png`
+  - `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png` (cosmic/epic watercolor benchmark)
 - Character card: `visual-bible/characters/char-008/reference-card.png`
 - Character card: `visual-bible/characters/char-009/reference-card.png`
-- The Archangel Uriel: five hundred feet tall, marble-pale skin, long white hair, gold laurel, luminous white robes, great golden wings, eyes glowing gold like the sun.
-- Sohu, seven or eight years old: light brown skin, dark brown eyes, black hair in two braids, orange life jacket over a teal T-shirt, soaking wet. Teal and yellow kayak and yellow paddle, as on her own card (ignore the red kayak on Uriel's card).
-- Setting set-008. Eye of a giant hurricane in the Gulf of Mexico: a ring of towering cloud walls, calm teal sea, open sky above. Ribbons of glowing letters from many alphabets wheel in geometric patterns.
-- Art output, unlettered: `chapters/ch003/clean-art/page-007.png`
-- Finished page, after lettering: `chapters/ch003/finished-pages/page-007.png`
-
-## Redraw note
-Edit the finished page `chapters/ch003/finished-pages/page-007.png` instead of starting again. Remove every speech balloon, plaque, tail and word, and paint in the scene behind them: storm cloud and sky in panels 1, 3 and 5, his robe and wing where they were covered, and the golden diagrams in panel 4. Keep the composition, characters, borders and colours of panels 1 to 4. In panel 5, put the kayak on Uriel's raised palm, high above the sea, instead of on the water. Sohu has laid her paddle across her lap and is looking at the ribbon of letters. Where the layout described here differs from that page, keep the page.
+- The Archangel Uriel (`char-008`): five hundred feet tall, strictly alabaster / marble-white skin everywhere (face, neck, forearms, and hands — zero pink or flesh-toned skin anywhere), luminous glowing golden sun-eyes (level, matching, never dark pupils), long wavy white hair with gold laurel wreath, cream-and-gold robes with circular sun chest and belt emblems, and great detailed golden wings. Always stands waist-deep in the Gulf of Mexico with waves breaking around the robes at his waist (never hovering mid-air, never showing bare feet).
+- Sohu (`char-009`), seven or eight years old: light brown skin, dark brown eyes, black hair in two distinct dark braids (keep both braids clearly visible), teal short-sleeve T-shirt under an orange-and-yellow buckled life jacket (three black buckle straps), dark blue shorts, sneakers, soaking wet. Teal-and-yellow kayak with yellow double-bladed paddle (kayak roughly 2.2x Sohu's seated height, matching `char-009` reference card and page 10 panel 3 proportions — never a cramped toy boat; ignore the red kayak on Uriel's card).
+- Setting set-008. Eye of a permanent hurricane in the Gulf of Mexico: a towering ring of slate-gray storm-cloud walls, calm teal sea below, open sky above, with colorful ribbons of authentic multilingual letters (Hebrew, Arabic, Greek, Devanagari, CJK, syllabaries, and abjads — zero garbled pseudo-English) wheeling in geometric patterns and bursting into rainbow light.
+- Art output, unlettered (`2048 × 3072 px`): `chapters/ch003/clean-art/page-009.png`
+- Finished page, after programmatic lettering: `chapters/ch003/finished-pages/page-009.png`
 
 ## Page layout
-Portrait page at 2:3, like the finished pages, read left to right and top to bottom. Render at the largest size available, with a short edge of at least 2048 px. The user hasn't confirmed the trim yet (A4 or 2:3), so keep faces and lettering at least 5% inside every edge.
+Portrait 2:3 graphic novel page at native `2048 × 3072 px`, read left to right and top to bottom, with warm cream paper margins (`#F8F1E2`) unless a panel is explicitly full-bleed. Keep faces, key props, and quiet lettering reserves at least 5% inside every edge.
 
-A wide two-shot, a thin silent strip, a small panel beside a larger rant, then a wide quiet panel.
+A wide two-shot across the top, a thin borderless silent stare strip, a smaller panel beside a larger rant panel, then a wide quiet panel at the foot.
 
-- Panel 1: full width, 26% of page height, from the top.
-- Panel 2: full width, 14% of page height, starting 26% down; borderless strip.
-- Panel 3: left, 40% of page width, 30% of page height, starting 40% down.
-- Panel 4: right, 60% of page width, 30% of page height, starting 40% down; diagrams spill over the border.
-- Panel 5: full width, 30% of page height, starting 70% down.
+- Panel 1: full width, 25% of page height, from the top.
+- Panel 2: full width, 12% of page height, starting 25% down; borderless silent strip.
+- Panel 3: left, 38% of page width, 31% of page height, starting 37% down.
+- Panel 4: right, 62% of page width, 31% of page height, starting 37% down; golden tectonic diagrams spill lightly across the border.
+- Panel 5: full width, 32% of page height, starting 68% down.
 
-Page-turn hook: panel 5 must make the reader want to turn the page.
+Page-turn hook: Panel 5 ends on a deliberate right-hand page turn into Page 10.
 
 ## Panel directives
-Light and colour: Even silver storm light. The rant panel gets warmer and busier.
+Light and colour: Even silver storm light across Panels 1–3, warming with busy golden tectonic diagrams in Panel 4, then calm luminous twilight-silver in Panel 5.
 
-- Panel 1: wide two-shot, eye-level angle. Uriel, awkward, tries to look official. Sohu sits very straight in the kayak on his palm. Acting: Uriel awkward, right; Sohu hopeful, left.
-- Panel 2: extreme wide, side-on angle. Silent wide panel: a dripping child and a colossus of light, eye to eye. Acting: Uriel stern, right; Sohu shivering, left.
-- Panel 3: medium, eye-level angle. High above the sea, Sohu sits in the kayak on Uriel's raised palm and tilts her head. Uriel's mouth has already opened to explain. Acting: Sohu puzzled, left; Uriel weary, right.
-- Panel 4: medium-wide, low angle. Uriel in full flow, hands sketching tectonic plates in letters. An island shaped like New Zealand flickers beside him. A small goat glares from a corner of the diagram. Acting: Uriel animated, center.
-- Panel 5: medium, over Sohu's shoulder angle. High above the sea, Uriel passes one hand in front of a ribbon of light. In the kayak on his other palm, unnoticed, Sohu has laid her paddle across her lap and is looking at the letters. Acting: Uriel certain, right; Sohu curious, left.
+- Panel 1: wide two-shot, eye-level angle. Uriel, standing waist-deep in the sea, looks awkward trying to sound official. High above the sea, Sohu sits very straight in her teal-and-yellow kayak on his raised marble-white palm, clutching her paddle. Acting: Uriel awkward, right; Sohu hopeful, left.
+- Panel 2: extreme wide, side-on angle. Silent wide borderless strip: a dripping child in her kayak on Uriel's raised marble-white palm and a 500-foot colossus of light standing waist-deep in the sea, staring eye to eye. Acting: Uriel stern, right; Sohu shivering, left.
+- Panel 3: medium, eye-level angle. RECOMPOSED: High above the sea, Sohu sits in her teal-and-yellow kayak on Uriel's raised marble-white palm (NOT floating on the water) and tilts her head politely. Uriel, waist-deep in the sea, already opens his mouth to explain. Acting: Sohu puzzled, left; Uriel weary, right.
+- Panel 4: medium-wide, low angle. Uriel in full animated sysadmin flow, marble-white hands sketching glowing tectonic plates and Sephirot links in letters. A flickering glowing silhouette of New Zealand hovers beside him, and a small disapproving goat glares from a corner of the diagram. Acting: Uriel animated, right.
+- Panel 5: medium, over Sohu's shoulder angle. RECOMPOSED: High above the sea, Sohu sits in her teal-and-yellow kayak on Uriel's raised marble-white palm (NOT on the water), her yellow paddle laid gently flat across her lap, looking curiously upward at a glowing ribbon of celestial letters while Uriel passes his other marble-white hand dismissively across the light. Acting: Sohu curious, left; Uriel certain, right.
 
-Continuity:
-- Uriel stands waist-deep in the sea, as on page 4, with waves breaking around the robes at his waist. He never floats.
-- Sohu and her kayak keep the proportions of page 8 panel 3 in every panel. The kayak is never smaller than that beside her.
-- Uriel's eyes are level, matching and glowing gold, as on his reference card.
-- Panel 2 has no lettering at all, before or after.
-- The goat is small and disapproving. It returns on page 12.
+Continuity and physicality locks:
+- FULL NATIVE `2048 × 3072` REDRAW (retire the superseded `832 × 1248` clean-art files).
+- PHYSICALITY FIX — RECOMPOSE PANEL 3 (MUST FIX): Sohu's teal-and-yellow kayak MUST sit **high above the sea on Uriel's raised marble-white palm** — NEVER floating down on the ocean water!
+- PHYSICALITY FIX — RECOMPOSE PANEL 5 (MUST FIX): Sohu's kayak MUST sit **high above the sea on Uriel's raised marble-white palm** (NOT floating on the water, NOT oversized in the foreground!), with her **yellow double-bladed paddle gently laid flat across her lap**, and Sohu looking curiously **UPWARD at the glowing ribbon of celestial letters** as Uriel gestures dismissively with his other marble-white hand.
+- KEEP Panel 4's strong framing: Uriel in animated flow sketching glowing tectonic plates, a flickering glowing silhouette of New Zealand beside him, and a small disapproving goat glaring from a corner of the diagram (the same goat that returns on Page 14).
+- Uriel stands waist-deep in the sea with strictly marble-white skin/hands and level glowing golden eyes in every panel; Panel 2 is completely silent.
 
 ## Text directives
-These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.
+These words are added after the art is painted using the programmatic 6-voice lettering pipeline (`visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md` and `visual-bible/typography/lettering/letter_page.py`). They are NOT painted into the clean art — do NOT pass them to the image generator.
 
-- Panel 1, 1 (top-right), Uriel, gold angelic lettering: `UM. THAT IS NOT REALLY THE KIND OF THING THAT I DO. THERE ARE HUMANS WHO DO THAT, I THINK.`
+- Panel 1, 1 (top-right), Uriel, U6 double-gilt angelic plaque: `UM. THAT IS NOT REALLY THE KIND OF THING THAT I DO. THERE ARE HUMANS WHO DO THAT, I THINK.`
 - Panel 1, 2 (middle-left), Sohu, speech balloon: `Father said it had to be you.`
-- Panel 1, 3 (bottom-right), Uriel, gold angelic lettering: `I AM BUSY.`
-- Panel 2: silent, with no lettering.
+- Panel 1, 3 (bottom-right), Uriel, U6 double-gilt angelic plaque: `I AM BUSY.`
+- Panel 2: silent, without any lettering.
 - Panel 3, 1 (top-left), Sohu, speech balloon: `Please?`
-- Panel 3, 2 (top-right), Uriel, gold angelic lettering: `I AM BUSY. I AM TRYING TO FIX CONTINENTAL DRIFT.`
-- Panel 3, 3 (bottom-left), Sohu, speech balloon: `I…didn't know it was broken.`
-- Panel 4, 1 (top-left), Uriel, gold angelic lettering: `IT HAS BEEN BROKEN FOR FIVE WEEKS AND FIVE DAYS. I THINK IT BROKE WHEN I RELOADED NEW ZEALAND FROM A BACKUP COPY.`
-- Panel 4, 2 (bottom-right), Uriel, gold angelic lettering: `I THINK SOMEBODY BOILED A GOAT IN ITS MOTHER'S MILK. IT IS ALWAYS THAT.`
-- Panel 5, 1 (top-right), Uriel, gold angelic lettering: `IF YOU TRIED TO TOUCH THE EMANATIONS OF THE HIGHER WORLDS, THEY WOULD PASS THROUGH YOUR HANDS LIKE SHADOWS.`
+- Panel 3, 2 (top-right), Uriel, U6 double-gilt angelic plaque: `I AM BUSY. I AM TRYING TO FIX CONTINENTAL DRIFT.`
+- Panel 3, 3 (bottom-left), Sohu, speech balloon: `I…didn’t know it was broken.`
+- Panel 4, 1 (top-left), Uriel, U6 double-gilt angelic plaque: `IT HAS BEEN BROKEN FOR FIVE WEEKS AND FIVE DAYS. I THINK IT BROKE WHEN I RELOADED NEW ZEALAND FROM A BACKUP COPY, BUT I DO NOT KNOW WHY. MY SYNCHRONIZATION WAS IMPECCABLE AND THE CHANGE PROPAGATED SIMULTANEOUSLY ACROSS ALL SEPHIROT.`
+- Panel 4, 2 (bottom-right), Uriel, U6 double-gilt angelic plaque: `I THINK SOMEBODY BOILED A GOAT IN ITS MOTHER’S MILK. IT IS ALWAYS THAT. I KEEP TELLING PEOPLE NOT TO DO IT, BUT NOBODY LISTENS.`
+- Panel 5, 1 (top-left), Sohu, speech balloon: `If you teach me the kabbalah, I could try to help you fix continental drift.`
+- Panel 5, 2 (top-right), Uriel, U6 double-gilt angelic plaque: `NO. I WORK CELESTIAL KABBALAH. IT IS BEYOND THE REACH OF HUMANS. IF YOU TRIED TO TOUCH THE EMANATIONS OF THE HIGHER WORLDS, THEY WOULD PASS THROUGH YOUR HANDS LIKE SHADOWS.`
 
 ## Image2 prompt
-Edit the finished page `chapters/ch003/finished-pages/page-007.png` instead of starting again. Remove every speech balloon, plaque, tail and word, and paint in the scene behind them: storm cloud and sky in panels 1, 3 and 5, his robe and wing where they were covered, and the golden diagrams in panel 4. Keep the composition, characters, borders and colours of panels 1 to 4. In panel 5, put the kayak on Uriel's raised palm, high above the sea, instead of on the water. Sohu has laid her paddle across her lap and is looking at the ribbon of letters. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, plaques, caption boxes, empty frames or sound effects. The glowing letters in the ribbons of light belong to the scene, so keep those. Where a reference image contains lettering, copy only its painting style. Leave these areas as simple cloud, sky or soft golden light, painted right up to the panel borders, with no face, hand or important object in them. Sizes are rough shares of each panel. Panel 1: upper centre, left of Uriel's head, about 35% wide and 35% high; middle left, above the kayak, about 20% wide and 20% high; lower right, over his robe, about 20% wide and 20% high. Panel 3: the whole upper left, about 65% wide and 45% high, with Uriel's face kept to the right of it; lower left, about 40% wide and 20% high. Panel 4: left side, from the top, about 45% wide and 60% high, with Uriel kept to the right of it and the New Zealand shape and goat below it; lower right, about 40% wide and 30% high. Panel 5: upper right, about 30% wide and 60% high, with Uriel's face kept to the left of it. Monstress-first cinematic graphic novel art with refined fine-ink character drawing, natural over-the-shoulder and environmental camera blocking, and full-bleed anchor panels, painted in Juanjo Guarnido's bright, fresh, colorful European hand-painted watercolor palette on cold-press paper, without a dark yellow-sepia cast. Panel 1 (full width, 26% of page height, from the top): Uriel, awkward, tries to look official. Sohu sits very straight in the kayak on his palm. Panel 2 (full width, 14% of page height, starting 26% down; borderless strip): Silent wide panel: a dripping child and a colossus of light, eye to eye. Panel 3 (left, 40% of page width, 30% of page height, starting 40% down): High above the sea, Sohu sits in the kayak on Uriel's raised palm and tilts her head. Uriel's mouth has already opened to explain. Panel 4 (right, 60% of page width, 30% of page height, starting 40% down; diagrams spill over the border): Uriel in full flow, hands sketching tectonic plates in letters. An island shaped like New Zealand flickers beside him. A small goat glares from a corner of the diagram. Panel 5 (full width, 30% of page height, starting 70% down): High above the sea, Uriel passes one hand in front of a ribbon of light. In the kayak on his other palm, unnoticed, Sohu has laid her paddle across her lap and is looking at the letters. Match these characters to their reference cards: The Archangel Uriel: five hundred feet tall, marble-pale skin, long white hair, gold laurel, luminous white robes, great golden wings, eyes glowing gold like the sun. Sohu, seven or eight years old: light brown skin, dark brown eyes, black hair in two braids, orange life jacket over a teal T-shirt, soaking wet. Teal and yellow kayak and yellow paddle, as on her own card (ignore the red kayak on Uriel's card). The goat is small and disapproving. It returns on page 12. Uriel stands waist-deep in the sea, as on page 4, with waves breaking around the robes at his waist. He never floats. Sohu and her kayak keep the proportions of page 8 panel 3 in every panel. The kayak is never smaller than that beside her. Uriel's eyes are level, matching and glowing gold, as on his reference card. Output: `chapters/ch003/clean-art/page-007.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing, mature semi-realistic European faces, natural over-the-shoulder and environmental camera blocking, and full-bleed anchor panels where noted, painted in Juanjo Guarnido's bright, fresh, colorful hand-painted watercolor palette on cold-press paper with organic granulation and subtle watercolor texture, without a dark yellow-sepia cast. Portrait 2:3 comic page (`2048 × 3072 px`) with warm cream paper margins (`#F8F1E2`) and clean gutters. Layout: A wide two-shot across the top, a thin borderless silent stare strip, a smaller panel beside a larger rant panel, then a wide quiet panel at the foot. Light and colour: Even silver storm light across Panels 1–3, warming with busy golden tectonic diagrams in Panel 4, then calm luminous twilight-silver in Panel 5. Panel 1 (full width, 25% of page height, from the top): Uriel, standing waist-deep in the sea, looks awkward trying to sound official. High above the sea, Sohu sits very straight in her teal-and-yellow kayak on his raised marble-white palm, clutching her paddle. Panel 2 (full width, 12% of page height, starting 25% down; borderless silent strip): Silent wide borderless strip: a dripping child in her kayak on Uriel's raised marble-white palm and a 500-foot colossus of light standing waist-deep in the sea, staring eye to eye. Panel 3 (left, 38% of page width, 31% of page height, starting 37% down): RECOMPOSED: High above the sea, Sohu sits in her teal-and-yellow kayak on Uriel's raised marble-white palm (NOT floating on the water) and tilts her head politely. Uriel, waist-deep in the sea, already opens his mouth to explain. Panel 4 (right, 62% of page width, 31% of page height, starting 37% down; golden tectonic diagrams spill lightly across the border): Uriel in full animated sysadmin flow, marble-white hands sketching glowing tectonic plates and Sephirot links in letters. A flickering glowing silhouette of New Zealand hovers beside him, and a small disapproving goat glares from a corner of the diagram. Panel 5 (full width, 32% of page height, starting 68% down): RECOMPOSED: High above the sea, Sohu sits in her teal-and-yellow kayak on Uriel's raised marble-white palm (NOT on the water), her yellow paddle laid gently flat across her lap, looking curiously upward at a glowing ribbon of celestial letters while Uriel passes his other marble-white hand dismissively across the light. Character locks: The Archangel Uriel (`char-008`): five hundred feet tall, strictly alabaster / marble-white skin everywhere (face, neck, forearms, and hands — zero pink or flesh-toned skin anywhere), luminous glowing golden sun-eyes (level, matching, never dark pupils), long wavy white hair with gold laurel wreath, cream-and-gold robes with circular sun chest and belt emblems, and great detailed golden wings. Always stands waist-deep in the Gulf of Mexico with waves breaking around the robes at his waist (never hovering mid-air, never showing bare feet). Sohu (`char-009`), seven or eight years old: light brown skin, dark brown eyes, black hair in two distinct dark braids (keep both braids clearly visible), teal short-sleeve T-shirt under an orange-and-yellow buckled life jacket (three black buckle straps), dark blue shorts, sneakers, soaking wet. Teal-and-yellow kayak with yellow double-bladed paddle (kayak roughly 2.2x Sohu's seated height, matching `char-009` reference card and page 10 panel 3 proportions — never a cramped toy boat; ignore the red kayak on Uriel's card). Continuity and physicality locks: FULL NATIVE `2048 × 3072` REDRAW (retire the superseded `832 × 1248` clean-art files). PHYSICALITY FIX — RECOMPOSE PANEL 3 (MUST FIX): Sohu's teal-and-yellow kayak MUST sit high above the sea on Uriel's raised marble-white palm — NEVER floating down on the ocean water! PHYSICALITY FIX — RECOMPOSE PANEL 5 (MUST FIX): Sohu's kayak MUST sit high above the sea on Uriel's raised marble-white palm (NOT floating on the water, NOT oversized in the foreground!), with her yellow double-bladed paddle gently laid flat across her lap, and Sohu looking curiously UPWARD at the glowing ribbon of celestial letters as Uriel gestures dismissively with his other marble-white hand. KEEP Panel 4's strong framing: Uriel in animated flow sketching glowing tectonic plates, a flickering glowing silhouette of New Zealand beside him, and a small disapproving goat glaring from a corner of the diagram (the same goat that returns on Page 14). Uriel stands waist-deep in the sea with strictly marble-white skin/hands and level glowing golden eyes in every panel; Panel 2 is completely silent. Filigree and gold leaf appear strictly on illuminated art, magic, and celestial machinery. Keep ONLY the glowing celestial letter ribbons, the golden tectonic-plate diagram, the flickering New Zealand outline, and the glaring goat in Panel 4. Completely wordless painted artwork with zero speech balloons, Uriel plaques, tails, empty frames, or captions. This is an unlettered clean-art layer with calm, uncluttered background reserves painted right up to the panel borders for downstream programmatic lettering. Where any style benchmark page contains lettering, copy ONLY its fine-ink and watercolor painting style. Reserve calm quiet space clear of faces, hands, and focal props in these zones: Panel 1 upper-center/right sky left of Uriel's head (38% wide, 35% high), middle-left sky above the kayak (24% wide, 22% high), and lower-right over his robe (22% wide, 20% high); Panel 2 silent (zero reserves needed); Panel 3 upper-left and upper-center storm sky (70% wide, 46% high) with Uriel's face kept to the right, plus lower-left sky/cloud (44% wide, 22% high); Panel 4 generous left-side sky/cloud from the top (48% wide, 62% high, keeping Uriel to the right and New Zealand + goat below/right) and lower-right sky/robe zone (48% wide, 34% high) for the restored full L24 rant; Panel 5 generous upper-left storm sky above Sohu (42% wide, 36% high) for her restored L25 offer AND generous upper-right storm sky (48% wide, 54% high) for Uriel's restored full L26 refusal. Output: `chapters/ch003/clean-art/page-009.png` (2048 × 3072 px).
 
 ## QC checklist
-- Sohu stays tiny beside Uriel in every shared panel.
-- In panel 5 the reader notices her looking at the letters before Uriel does.
-- Art: no writing, balloons, plaques or frames, apart from the glowing letters in the ribbons.
-- Art: the quiet areas are clear of faces, hands and important objects.
-- Lettering: every listed word is present and correctly spelled, in the listed reading order, with nothing added.
-- In each panel, a reply never sits above or to the left of the line it answers.
-- Characters match their cards, and props match from panel to panel.
-- Page margins are cream, and full-bleed panels reach the edge.
-- Art saved to `chapters/ch003/clean-art/page-007.png`, and the lettered page to `chapters/ch003/finished-pages/page-007.png` after the old one is archived.
+- Native `2048 × 3072` wordless art (retiring low-res `832 × 1248` clean-art).
+- Panels 1, 2, 3, and 5 ALL keep Sohu's kayak continuously perched high above the sea on Uriel's raised marble-white palm (ZERO water-floating kayaks!).
+- Panel 5 shows Sohu's paddle laid flat across her lap while she peers curiously up at the glowing letters, leaving clean sky left and right for restored `L25–L26`.
+- Panel 4 keeps flickering New Zealand and glaring goat with room for full `L24` (`MY SYNCHRONIZATION WAS IMPECCABLE...`, `NOBODY LISTENS`).
+- Art: completely wordless clean-art layer (apart from explicitly listed diegetic scene elements), with all quiet-space reserves clear of faces, hands, and key props.
+- Style: authentic fine-ink and hand-painted European watercolor finish matching the three original benchmark pages, with warm cream `#F8F1E2` margins (or true edge-to-edge bleed where full-bleed).
+- Lettering: every listed line in `Text directives` is present, verbatim, correctly spelled, and in strict left-to-right, top-to-bottom reading order.
+- Saved wordless clean art to `chapters/ch003/clean-art/page-009.png` at `2048 × 3072 px`, and lettered page to `chapters/ch003/finished-pages/page-009.png` after archiving superseded versions.

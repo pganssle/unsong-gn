@@ -1,0 +1,285 @@
+{
+  "art": "chapters/ch002/clean-art/page-013.png",
+  "script": [
+    "ch002",
+    13
+  ],
+  "panels": [
+    [
+      152,
+      150,
+      1896,
+      819
+    ],
+    [
+      152,
+      837,
+      1896,
+      1292
+    ],
+    [
+      152,
+      1310,
+      1896,
+      1767
+    ],
+    [
+      152,
+      1785,
+      1896,
+      2250
+    ],
+    [
+      109,
+      2333,
+      1937,
+      2964
+    ]
+  ],
+  "keep_clear": [
+    [
+      840,
+      180,
+      1210,
+      415
+    ],
+    [
+      810,
+      420,
+      1360,
+      695
+    ],
+    [
+      320,
+      565,
+      785,
+      810
+    ],
+    [
+      1350,
+      600,
+      1745,
+      810
+    ],
+    [
+      335,
+      955,
+      455,
+      1135
+    ],
+    [
+      940,
+      935,
+      1100,
+      1145
+    ],
+    [
+      1595,
+      955,
+      1720,
+      1135
+    ],
+    [
+      1440,
+      995,
+      1575,
+      1265
+    ],
+    [
+      775,
+      1315,
+      1270,
+      1760
+    ],
+    [
+      1290,
+      1515,
+      1890,
+      1625
+    ],
+    [
+      170,
+      1515,
+      765,
+      1625
+    ],
+    [
+      640,
+      1845,
+      710,
+      1950
+    ],
+    [
+      390,
+      1955,
+      855,
+      2085
+    ],
+    [
+      1140,
+      1820,
+      1615,
+      2005
+    ],
+    [
+      1190,
+      1920,
+      1690,
+      2080
+    ],
+    [
+      300,
+      2385,
+      490,
+      2575
+    ],
+    [
+      865,
+      2505,
+      1025,
+      2720
+    ],
+    [
+      1160,
+      2565,
+      1320,
+      2765
+    ],
+    [
+      1505,
+      2575,
+      1645,
+      2770
+    ],
+    [
+      1715,
+      2605,
+      1855,
+      2785
+    ]
+  ],
+  "items": [
+    {
+      "voice": "voiceover",
+      "size": 29,
+      "lead": 34,
+      "at": [
+        178,
+        176
+      ],
+      "lines": [
+        "WE WILL NOW BEGIN CHOIR."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        1346,
+        184
+      ],
+      "lines": [
+        "Fifty years ago, Apollo 8 cracked",
+        "the sky open and people started",
+        "discovering the Names of God."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        174,
+        1158
+      ],
+      "lines": [
+        "A decade later, corporations started patenting them, demanding",
+        "license fees for anyone who wanted to work miracles with them."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 34,
+      "at": [
+        1292,
+        1296
+      ],
+      "lines": [
+        "A decade after that they codified",
+        "the whole system into international",
+        "law and created UNSONG – the",
+        "United Nations Subcommittee On",
+        "Names of God – to enforce it."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        174,
+        1804
+      ],
+      "lines": [
+        "People started asking:",
+        "why are we allowing this?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 35,
+      "at": [
+        166,
+        2088
+      ],
+      "lines": [
+        "First came Reverend Stevens and his book.",
+        "Then came the political movement, growing",
+        "out of local Unitarian churches that insisted",
+        "that God loved everyone alike and therefore",
+        "everyone alike must know His Names."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 33,
+      "at": [
+        1006,
+        2082
+      ],
+      "lines": [
+        "There came groups like ours, stealing what Names",
+        "we could find and teaching them to one another in",
+        "hidden forests or dark basements. Reverend Stevens",
+        "had said that once enough people knew the Names,",
+        "it would spark a revolution in consciousness, an",
+        "immanentization of the eschaton. Sure. Let’s go with that."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        1065,
+        2354
+      ],
+      "lines": [
+        "After getting expelled from Stanford, and taking minimum",
+        "wage jobs to make ends meet, here I was Choir Director",
+        "and a leading scientific authority. That felt good."
+      ]
+    }
+  ]
+}

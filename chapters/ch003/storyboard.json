@@ -18,7 +18,7 @@
           "setting_id": "set-012",
           "setting_time": "Outside time (essay illustration)",
           "characters": [],
-          "visual_description": "A cheaply printed alternative newspaper lies open on a cluttered desk. Its article illustration has begun to spill off the page in gold and ink.",
+          "visual_description": "A cheaply printed alternative newspaper lies open on a cluttered desk with diegetic headline `THE CODE OF THE WORLD`. Its illuminated article illustration spills off the page in gold filigree and ink into Panel 2.",
           "dialogue": [],
           "captions": [
             {
@@ -44,15 +44,15 @@
           "setting_id": "set-012",
           "setting_time": "Outside time (essay illustration)",
           "characters": [],
-          "visual_description": "Blackness before creation. A single shining scroll unrolls through it, crowded with tiny scenes from one man's life.",
+          "visual_description": "Blackness before Creation. A single shining Torah scroll unrolls diagonally through the void, illuminated with tiny painted scenes from one man's life.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The Talmud says that God created the Torah nine hundred seventy-four generations before He created the world. Generations of who, I don't know. The Talmud is kind of crazy.",
+              "text": "The Talmud says that God created the Torah nine hundred seventy-four generations before He created the world. Generations of who, I don’t know. The Talmud is kind of crazy.",
               "anchor": "top-left"
             },
             {
-              "text": "Why would God care so much about one Israelite guy that He would lovingly sketch out his story long before the first day rose upon the universe in which that guy was to live?",
+              "text": "But the Torah is basically a few short stories about Creation and the distant past followed by a long and intricate biography of Moses. Why would God care so much about one Israelite guy that He would lovingly sketch out his story long before the first day rose upon the universe in which that guy was to live?",
               "anchor": "bottom-right"
             }
           ],
@@ -77,16 +77,25 @@
               "position": "bottom-center"
             }
           ],
-          "visual_description": "Mount Sinai: a crowd of splendid, indignant angels looms over one small, dusty Moses.",
+          "visual_description": "Mount Sinai: a crowd of splendid, winged, indignant angels looms over one small, dusty, grey-bearded Moses ascending the rocky slope.",
           "dialogue": [
             {
               "speaker": "angels",
               "type": "speech",
-              "text": "Who's he? Some random mortal nobody! We're angels! Give it to us!",
+              "text": "Who’s he? Some random mortal nobody! We’re angels! Give it to us!",
               "anchor": "top-center"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "There’s another episode in the Talmud, one where Moses is ascending Mt. Sinai to receive the Torah.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Moses argues that the people of Israel are sinful and so need it more. The angels accept his reasoning.",
+              "anchor": "bottom-left"
+            }
+          ],
           "sfx": [],
           "source_span": "source/chapters/ch007.txt:L12",
           "critical_info_ids": [
@@ -105,26 +114,30 @@
               "id": "moses",
               "outfit": "dusty_robes",
               "expression": "wry",
-              "position": "center"
+              "position": "center-left"
             }
           ],
-          "visual_description": "Close on Moses, one eyebrow raised, politely holding something back.",
+          "visual_description": "Close on Moses positioned center-left with one eyebrow wryly raised, politely holding something back; open sky/wash at upper-right and a clean muted lower band across the bottom of the panel.",
           "dialogue": [
             {
               "speaker": "moses",
               "type": "imagined",
-              "text": "Uh, guys, have you even read the Torah? Four of the five books are totally about me, personally.",
+              "text": "Uh, guys, have you even read the Torah? Four of the five books are totally about me, personally. There’s even a section describing how God gives me the Torah, in the Torah. How can you challenge my right to have my own biography?",
               "anchor": "top-right"
             }
           ],
           "captions": [
             {
-              "text": "Moses doesn't say:",
+              "text": "Moses doesn’t say:",
               "anchor": "top-left"
+            },
+            {
+              "text": "The rabbis explain this by dividing “Torah” into the historical Torah, meaning the records of Moses’ life – and the legal Torah, meaning the ritual code. God wrote the legal Torah beforehand. The angels wanted the legal Torah for themselves. But that doesn’t work either. Take a look at the legal Torah and it’s all sorts of rules about which kinds of animals to eat and which close relatives are too close to have sex with. This also seems like the sort of thing you don’t necessarily need to have finished 974 generations before you create the world. And it also seems like the sort of thing that angels don’t have to worry about. So what’s up?",
+              "anchor": "bottom"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch007.txt:L13-L17",
+          "source_span": "source/chapters/ch007.txt:L13-L20",
           "critical_info_ids": [
             "info-201"
           ]
@@ -133,7 +146,7 @@
     },
     {
       "page": 2,
-      "layout_intent": "Five stacked arched windows, the last one the largest, with a caption band at the very foot.",
+      "layout_intent": "Five stacked arched illuminated windows alternating with blank watercolor side panels for captions, the fifth arch largest with a wide caption band at the foot.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -144,11 +157,11 @@
           "setting_id": "set-012",
           "setting_time": "Outside time (essay illustration)",
           "characters": [],
-          "visual_description": "First arch: a young, blazing universe condenses into the first solid particles. Keyword MASS.",
+          "visual_description": "First illuminated arch (sapphire): a young, blazing universe cools and condenses into the first solid particles of matter. Diegetic curled banner `MASS` (gold M-S-S). Blank blue watercolor side panel at right.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Shortly after the Big Bang the universe cooled down long enough to allow mass.",
+              "text": "Cosmic history begins deep in the past, but shortly after the Big Bang the universe cooled down long enough to allow mass and the breaking of symmetry into the laws of physics.",
               "anchor": "right"
             }
           ],
@@ -166,11 +179,11 @@
           "setting_id": "set-012",
           "setting_time": "Outside time (essay illustration)",
           "characters": [],
-          "visual_description": "Second arch: a cell divides, its chromosomes drawn like Hebrew letters. Keyword MITOSIS.",
+          "visual_description": "Second illuminated arch (emerald): a living cell divides in luminous mitosis, its chromosomes curled like Hebrew letters and DNA helices. Diegetic curled banner `MITOSIS` (gold M-S-S). Blank green watercolor side panel at left.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Natural history begins deep in the past, but goes into high gear billions of years ago with the appearance of mitosis.",
+              "text": "Natural history begins deep in the past, but goes into high gear billions of years ago with the appearance of mitosis, the replication process which allowed the reproduction and evolution of all subsequent life. Mitosis replicates and preserves the “genetic code” of DNA which determines animal phenotype.",
               "anchor": "left"
             }
           ],
@@ -188,11 +201,11 @@
           "setting_id": "set-012",
           "setting_time": "Outside time (essay illustration)",
           "characters": [],
-          "visual_description": "Third arch: a ziggurat, and a black pillar of cuneiform law. Keyword MESOPOTAMIANS.",
+          "visual_description": "Third illuminated arch (warm ochre): a stepped Babylonian ziggurat rises beside a tall black basalt stele carved with cuneiform law. Diegetic curled banner `MESOPOTAMIANS` (gold M-S-S). Blank ochre watercolor side panel at right.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Human history begins deep in the past, but goes into high gear after the rise of the Mesopotamians.",
+              "text": "Human history begins deep in the past, but goes into high gear after the rise of the Mesopotamians, history’s first civilization. Shortly afterwards, these develop the Code of Hammurabi, ancestor of all the law codes and all the states and governments that came afterwards.",
               "anchor": "right"
             }
           ],
@@ -210,11 +223,11 @@
           "setting_id": "set-012",
           "setting_time": "Outside time (essay illustration)",
           "characters": [],
-          "visual_description": "Fourth arch: minutemen on a village green beneath an unrolling constitution. Keyword MASSACHUSETTS.",
+          "visual_description": "Fourth illuminated arch (crimson and gold): blue-coated Colonial minutemen on the left face scarlet-coated British redcoats on the right across a New England village green beneath an unrolling parchment scroll titled `Constitution`. Diegetic curled banner `MASSACHUSETTS` (gold M-S-S). Blank crimson watercolor side panel at left.",
           "dialogue": [],
           "captions": [
             {
-              "text": "American history begins deep in the past, but goes into high gear after the American Revolution starts in Massachusetts.",
+              "text": "American history begins deep in the past, but goes into high gear after the American Revolution starts in Massachusetts. Shortly afterwards, the Americans ratify the Constitution, the law of the land.",
               "anchor": "left"
             }
           ],
@@ -239,20 +252,20 @@
               "position": "center"
             }
           ],
-          "visual_description": "Fifth and largest arch: the same small Moses, stone tablets in his arms. Keyword MOSES.",
+          "visual_description": "Fifth and largest Gothic arch (royal purple and gold): the same small grey-bearded Moses holding stone tablets inscribed with clean authentic Hebrew lettering. Diegetic curled banner `MOSES` (gold M-S-S). Open space on right and wide lower margin band.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The Bible begins with the creation of the world, but experiences a phase change marked by a man named Moses.",
+              "text": "The Bible begins with the creation of the world, but experiences a phase change marked by a man named Moses, and then the giving of the Law on Mount Sinai.",
               "anchor": "right"
             },
             {
-              "text": "Each of these apparently unrelated forms of history starts deep in the past, but experiences a sudden phase change marked by the letters M-S-S in that order, followed shortly by the establishment of a code of laws.",
+              "text": "Each of these apparently unrelated forms of history starts deep in the past, but experiences a sudden phase change marked by the letters M-S-S in that order, followed shortly by the establishment of a code of laws. Maybe we should interpret this as being about a little bit more than just one guy.",
               "anchor": "bottom-center"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch007.txt:L34-L36",
+          "source_span": "source/chapters/ch007.txt:L34-L39",
           "critical_info_ids": [
             "info-202"
           ]
@@ -261,7 +274,221 @@
     },
     {
       "page": 3,
-      "layout_intent": "A full-bleed splash with one round inset at lower right.",
+      "layout_intent": "Wide top Adam Kadmon banner, two equal middle panels side by side (China and Red Sea/Delaware), and a wide bottom panel (cherry tree and Eden echo).",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "wide",
+          "angle": "frontal",
+          "transition": "scene-to-scene",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "A fractal golden silhouette of Adam Kadmon against deep starry space whose luminous body resolves into nested vignettes—a domed temple, a glowing spiral galaxy, and a winding river of history.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Gebron and Eleazar define kabbalah as “hidden unity made manifest through patterns of symbols”. Anyone who dismisses this as coincidence will soon find the coincidences adding up to an implausible level. The kabbalistic perspective is that nothing is a coincidence. We believe that the universe is fractal.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "It has a general shape called Adam Kadmon, and each smaller part of it, from the Byzantine Empire to the female reproductive system, is a smaller self-similar copy of that whole. Sometimes the copies are distorted, like wildly different artists interpreting the same theme, but they are copies nevertheless.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L40-L41",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "medium two-shot",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Ancient China (essay illustration)",
+          "characters": [],
+          "visual_description": "Ancient China in misty ink-and-gold wash: dignified bearded Confucius speaking beside his younger successor Mencius unrolling a scroll with brush in hand.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Chinese history starts with a lawgiver named Confucius, and there is no M-sound-followed-by-two-S-sounds in his name. A sign that the structure has failed? No. Confucius gave the laws, but they did not achieve prominence until they were recorded and interpreted by his successor Mencius.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L42-L44",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "split medium-wide",
+          "angle": "low three-quarter",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Biblical Egypt / 1776 Delaware (essay illustration)",
+          "characters": [],
+          "visual_description": "Split painterly echo—Moses parting the Red Sea on the left, George Washington standing in the prow of a boat crossing the icy Delaware with soldiers on the right.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Other times two separate people in the Bible get merged into a single character. Consider Moses and Adam—merged into the person of George Washington.",
+              "anchor": "top"
+            },
+            {
+              "text": "It is Washington who leads the Americans to freedom, destroys the British army by crossing the Delaware, gets the Constitution, and serves as the first leader of the American people.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L47-L48",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Colonial Virginia / Eden (essay illustration)",
+          "characters": [],
+          "visual_description": "Young George Washington standing beside a felled cherry tree holding a hatchet, looking earnestly up at his father, while a faint golden echo of Adam pointing toward Eve beneath the Tree of Knowledge shimmers behind them.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "But it is also Washington who transgresses his father’s command not to touch a fruit tree. Adam tries to deflect blame (“It was the woman who bade me eat”) but Washington humbly accepts it (“I cannot tell a lie, Father, I cut down the cherry tree”). Thus Israel is born fallen, but America is born pure, a “shining city on a hill”.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Washington’s successor was named “Adams” and came from Massachusetts. Note that the Biblical Adam was created beside the Tree of Knowledge, and John Adams was born in Braintree.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L48-L55",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "layout_intent": "Two equal top panels side by side (Zipporah/LBJ/bush and DNA/cells), a wide middle panel (geometric lattice becoming turtles/communism/Africa), and a wide bottom panel (cosmic seed).",
+      "page_turn_beat": false,
+      "panels": [
+        {
+          "panel": 1,
+          "shot": "vignette montage",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "1960s / 2000s (essay illustration)",
+          "characters": [],
+          "visual_description": "Warm 1960s watercolor vignette of a smiling Lady Bird Johnson beside a faint luminous Biblical silhouette of Zipporah holding a small bird; beside them, a burning desert bush casts long shadows over American soldiers wandering a barren desert.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Moses’ wife was named Zipporah, Hebrew for “female bird”, but her American counterpart doesn’t show up until LBJ.",
+              "anchor": "top"
+            },
+            {
+              "text": "It took all the way until the turn of the millennium before America listened to a bush and then got stuck wandering in a desert without an exit strategy.",
+              "anchor": "bottom"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L56",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        },
+        {
+          "panel": 2,
+          "shot": "microscope insert",
+          "angle": "frontal",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "Painterly microscope view against deep teal watercolor of a single glowing DNA strand branching into a luminous golden neuron on one side and a mosaic of skin cells on the other.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "If you’re a science type, think of the cells in the human body. Every cell has the same genes and DNA, but stick one in the brain and it’ll become a brain cell; stick it in the skin and it’ll become a skin cell. A single code giving rise to infinite variety. If you don’t understand the deep structure they all share, you’ll never really understand brains or skin or anything else.",
+              "anchor": "top"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L57-L59",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        },
+        {
+          "panel": 3,
+          "shot": "wide triptych",
+          "angle": "eye-level",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Outside time (essay illustration)",
+          "characters": [],
+          "visual_description": "Abstract luminous white-gold geometric lattice clothing itself in three wildly different painted things side by side: a box turtle on mossy ground, a red banner of marching workers, and the sun-drenched silhouette of Africa.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The Torah is the deep structure of the universe, and ‘structure’ is exactly the word for it. It’s pure. Utterly formal. Meaningless on its own. But stick it in a situation, and its underlying logic starts to clothe itself in worldly things.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "Finally, you get a thing. Box turtles. International communism. Africa. Whatever. If you’re not looking for the structure, you won’t find it. If you are, it’s obvious.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L60",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        },
+        {
+          "panel": 4,
+          "shot": "wide",
+          "angle": "floating",
+          "transition": "aspect-to-aspect",
+          "setting_id": "set-012",
+          "setting_time": "Before Creation (essay illustration)",
+          "characters": [],
+          "visual_description": "Deep cosmic indigo before Creation—suspended in darkness, a single radiant golden seed radiating delicate paths, geometric filaments, and branching light outward into infinity.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "At the crucial moment in the Hebrew Bible, a man named Moses is born, ordains new laws, and changes the destiny of Israel. If you’re a Biblical Hebrew, then to you that’s the Torah. If you’re an angel, the Torah is something different.",
+              "anchor": "top-left"
+            },
+            {
+              "text": "And if you’re God 974 generations before the creation of the world, the Torah is all of these things and none, just a set of paths and relationships and dependencies pregnant with infinite possibilities. A seed.",
+              "anchor": "bottom-right"
+            }
+          ],
+          "sfx": [],
+          "source_span": "source/chapters/ch007.txt:L61",
+          "critical_info_ids": [
+            "info-203"
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "layout_intent": "A full-bleed cosmic splash of Adam Kadmon with one round eye inset at lower right.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -272,20 +499,20 @@
           "setting_id": "set-012",
           "setting_time": "Outside time (essay illustration)",
           "characters": [],
-          "visual_description": "A vast human figure made of light, composed of smaller copies of itself, down to cities, cells and letters.",
+          "visual_description": "Full-bleed cosmic splash: a vast, radiant human silhouette of Adam Kadmon made of golden light against deep starry indigo, composed of nested self-similar copies of itself down to cities, galaxies, cells, and crisp authentic Hebrew and geometric micro-glyphs.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Gebron and Eleazar define kabbalah as “hidden unity made manifest through patterns of symbols”.",
+              "text": "Understand the seed, and you understand everything that grows from it.",
               "anchor": "top-left"
             },
             {
-              "text": "The kabbalistic perspective is that nothing is a coincidence. We believe that the universe is fractal. It has a general shape called Adam Kadmon, and each smaller part of it is a smaller self-similar copy of that whole.",
+              "text": "This is the kabbalah. The rest is just commentary.",
               "anchor": "middle-right"
             }
           ],
           "sfx": [],
-          "source_span": "source/chapters/ch007.txt:L40-L41",
+          "source_span": "source/chapters/ch007.txt:L62",
           "critical_info_ids": [
             "info-203"
           ]
@@ -298,11 +525,11 @@
           "setting_id": "set-012",
           "setting_time": "Outside time (essay illustration)",
           "characters": [],
-          "visual_description": "Round inset: the figure's calm eye, its iris a slow spiral of letters.",
+          "visual_description": "Circular gilded inset at lower right: Adam Kadmon's calm eye, its glowing iris a slow spiral of crisp Hebrew and geometric letters preparing the hurricane match cut on Page 6.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Understand the seed, and you understand everything that grows from it. This is the kabbalah. The rest is just commentary.",
+              "text": "Super-important commentary. The kind of commentary that’s the difference between a sloughed-off skin cell and a thinking brain.",
               "anchor": "bottom-left"
             }
           ],
@@ -315,8 +542,8 @@
       ]
     },
     {
-      "page": 4,
-      "layout_intent": "One full-bleed splash.",
+      "page": 6,
+      "layout_intent": "One full-bleed splash filling the entire 2:3 page.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -334,7 +561,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Looking down into the calm eye of an enormous hurricane, walls of cloud on every side. Uriel stands waist-deep in the sea in luminous white, golden wings half open, eyes glowing gold. Ribbons of coloured letters from every alphabet wheel around him in geometric patterns and burst into rainbow light.",
+          "visual_description": "Full-bleed splash looking into the calm eye of an enormous hurricane ringed by towering slate storm walls. Five-hundred-foot Uriel stands waist-deep in the teal sea (tiny freighter in lower-right water for scale), strictly marble-white skin and hands, glowing golden sun-eyes, white robes, golden wings half open, surrounded by colorful ribbons of authentic scripts from every culture (with a glowing Hebrew `ק` near his hand) bursting into rainbow light.",
           "dialogue": [],
           "captions": [
             {
@@ -342,11 +569,11 @@
               "anchor": "top-left"
             },
             {
-              "text": "Ever since the sky cracked there has been a hurricane off the coast of Louisiana that never moves or decays. In its eye stands the Archangel Uriel.",
+              "text": "Ever since the sky cracked there has been a hurricane off the coast of Louisiana that never moves or decays. In its eye stands the Archangel Uriel. He is five hundred feet tall, and around him whirl colorful streams of letters from every alphabet and syllabary and abjad of every culture in history, making subtle and complex geometric patterns before they disappear in bursts of rainbow light.",
               "anchor": "middle-left"
             },
             {
-              "text": "Occasionally he reaches out and snatches one with his colossal hand and inserts it elsewhere in the stream, and then rain falls, or empires crumble, or new islands rise from the deep.",
+              "text": "Occasionally he reaches out and snatches one with his colossal hand and inserts it elsewhere in the stream, and then rain falls, or empires crumble, or new islands rise from the deep. Today he is doing none of those things. Today he is looking very carefully at something no one else can see, and talking to himself.",
               "anchor": "bottom-right"
             }
           ],
@@ -359,8 +586,8 @@
       ]
     },
     {
-      "page": 5,
-      "layout_intent": "Two panels side by side, a full-bleed wide panel, then a triptych beside a narrow panel that is cut off.",
+      "page": 7,
+      "layout_intent": "Two panels side by side, a full-bleed wide panel across the center, then a three-part triptych beside a narrow cropped right-hand panel.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -375,10 +602,10 @@
               "id": "char-008",
               "outfit": "luminous_white_robes_golden_wings",
               "expression": "intent",
-              "position": "center"
+              "position": "center-left"
             }
           ],
-          "visual_description": "Close on Uriel's huge, intent face. Points of light join into the Tree of Life before him, its centre shining like a mirror.",
+          "visual_description": "Close on Uriel's huge, intent marble-white face and glowing golden sun-eyes. Points of golden light join into the ten-circle Tree of Life before him, its center sphere (Tiferet) shining like a mirror.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -402,7 +629,7 @@
           "setting_id": "set-008",
           "setting_time": "September 29, 1990",
           "characters": [],
-          "visual_description": "The letter ק blazes on one side of the mirror and again on the other. A small י drops in between them.",
+          "visual_description": "Over Uriel's white-robed shoulder: the glowing Hebrew letter `ק` blazes symmetrically on both sides of the central mirror axis, with a small glowing `י` centered directly on the mirror axis between the two `ק`s.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -439,7 +666,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Three letters, ק י ק, tower over the sea. The ribbons whirl in agitation. Uriel's wings snap open.",
+          "visual_description": "RECOMPOSED: Three towering glowing Hebrew letters `ק י ק` blaze over the ocean while colorful ribbons whirl wildly. Uriel stands strictly WAIST-DEEP in the teal sea (waves breaking around his robes at his waist — never floating or showing bare feet), great golden wings snapped wide open in alarm.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -463,11 +690,11 @@
           "setting_id": "set-008",
           "setting_time": "September 29, 1990",
           "characters": [],
-          "visual_description": "Three jewel-like vignettes: a prophet on a jungle river, a crowned youth on a cold sea, a ghostly boat on a river of clocks.",
+          "visual_description": "Three jewel-like painted vignettes side by side: a robed prophet paddling down a misty Asian jungle river, a crowned young king crossing a cold northern European sea, and a ghostly kayak gliding along a luminous river of golden clocks.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Is it a prophet being carried down a river in Asia? A future king traversing an ocean in Europe? Is the kayak metaphorical?",
+              "text": "Is it a prophet being carried down a river in Asia? A future king traversing an ocean in Europe? Is the kayak metaphorical? On the River of Time? On the Ocean of Knowledge?",
               "anchor": "top-left"
             }
           ],
@@ -492,7 +719,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Uriel's face in calm profile, finger to his chin. Far behind his head, a small bulge in the wall of cloud.",
+          "visual_description": "Uriel's marble-white face in calm profile, strictly marble-white finger resting thoughtfully against his chin. Far behind his head, a subtle but clearly readable outward bulge swells in the towering gray wall of hurricane cloud.",
           "dialogue": [],
           "captions": [
             {
@@ -509,8 +736,8 @@
       ]
     },
     {
-      "page": 6,
-      "layout_intent": "A full-bleed diagonal action panel, two short panels, then a wide portrait of Sohu.",
+      "page": 8,
+      "layout_intent": "A full-bleed diagonal action panel across the top, two short panels side by side in the middle, and a wide high-angle portrait of Sohu in Uriel's palm at the foot.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -534,12 +761,12 @@
               "position": "right"
             }
           ],
-          "visual_description": "Uriel stands waist-deep in the sea in front of the hurricane's towering cloud wall. A crisp vapour trail bursts out of the wall behind him, and at its tip a tiny kayak shoots past his temple, missing it by an inch. In it, a small girl in a life jacket, braids flying, clutching a paddle.",
+          "visual_description": "Full-bleed diagonal action shot: Uriel stands waist-deep in the sea in front of the hurricane's towering cloud wall, marble-white face startled. A crisp white vapour trail bursts out of the cloud wall behind him; at its tip a tiny teal-and-yellow kayak (about half Uriel's head width) shoots past his temple, missing by half an inch. Inside sits soaked 8-year-old Sohu in her buckled orange-and-yellow life jacket, both black braids flying, clutching her yellow double-bladed paddle and screaming.",
           "dialogue": [
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "Oh God help I don't know how to steer help help help somebody help I can't steer!",
+              "text": "Oh God help I don’t know how to steer help help help somebody help I can’t steer!",
               "anchor": "top-left"
             }
           ],
@@ -576,7 +803,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "One enormous, careful hand closes around the kayak in mid-air.",
+          "visual_description": "One enormous, careful, strictly marble-white hand closes gently around the teal-and-yellow kayak in mid-air while Sohu braces inside clutching her yellow paddle.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -600,7 +827,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Sohu's view: a golden eye bigger than her boat fills the panel.",
+          "visual_description": "Sohu's POV: one colossal glowing golden sun-eye, larger than her entire kayak, fills the panel against marble-white skin and white brow.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -631,12 +858,12 @@
               "position": "center"
             }
           ],
-          "visual_description": "Uriel's view: a tiny, soaked girl of seven or eight in his palm, light brown skin, dark brown eyes, braided black hair. She is terrified, but her chin is up.",
+          "visual_description": "RECOMPOSED — Uriel's high-angle POV looking down at his huge, strictly MARBLE-WHITE open palm (zero pink skin): soaked 8-year-old Sohu remains SEATED INSIDE her teal-and-yellow kayak at Panel 2 scale, clutching her yellow double-bladed paddle, light brown skin, dark brown eyes, both black braids visible, terrified yet chin bravely up.",
           "dialogue": [
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "Oh god I'm so sorry I'm so sorry I didn't mean to do that I couldn't steer.",
+              "text": "Oh god I’m so sorry I’m so sorry I didn’t mean to do that I couldn’t steer.",
               "anchor": "top-left"
             },
             {
@@ -656,8 +883,8 @@
       ]
     },
     {
-      "page": 7,
-      "layout_intent": "A wide two-shot, a thin silent strip, a small panel beside a larger rant, then a wide quiet panel.",
+      "page": 9,
+      "layout_intent": "A wide two-shot across the top, a thin borderless silent stare strip, a smaller panel beside a larger rant panel, then a wide quiet panel at the foot.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -681,7 +908,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Uriel, awkward, tries to look official. Sohu sits very straight in the kayak on his palm.",
+          "visual_description": "Uriel, standing waist-deep in the sea, looks awkward trying to sound official. High above the sea, Sohu sits very straight in her teal-and-yellow kayak on his raised marble-white palm, clutching her paddle.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -730,7 +957,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Silent wide panel: a dripping child and a colossus of light, eye to eye.",
+          "visual_description": "Silent wide borderless strip: a dripping child in her kayak on Uriel's raised marble-white palm and a 500-foot colossus of light standing waist-deep in the sea, staring eye to eye.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -760,7 +987,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "High above the sea, Sohu sits in the kayak on Uriel's raised palm and tilts her head. Uriel's mouth has already opened to explain.",
+          "visual_description": "RECOMPOSED: High above the sea, Sohu sits in her teal-and-yellow kayak on Uriel's raised marble-white palm (NOT floating on the water) and tilts her head politely. Uriel, waist-deep in the sea, already opens his mouth to explain.",
           "dialogue": [
             {
               "speaker": "char-009",
@@ -777,7 +1004,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "I…didn't know it was broken.",
+              "text": "I…didn’t know it was broken.",
               "anchor": "bottom-left"
             }
           ],
@@ -800,21 +1027,21 @@
               "id": "char-008",
               "outfit": "luminous_white_robes_golden_wings",
               "expression": "animated",
-              "position": "center"
+              "position": "right"
             }
           ],
-          "visual_description": "Uriel in full flow, hands sketching tectonic plates in letters. An island shaped like New Zealand flickers beside him. A small goat glares from a corner of the diagram.",
+          "visual_description": "Uriel in full animated sysadmin flow, marble-white hands sketching glowing tectonic plates and Sephirot links in letters. A flickering glowing silhouette of New Zealand hovers beside him, and a small disapproving goat glares from a corner of the diagram.",
           "dialogue": [
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "IT HAS BEEN BROKEN FOR FIVE WEEKS AND FIVE DAYS. I THINK IT BROKE WHEN I RELOADED NEW ZEALAND FROM A BACKUP COPY.",
+              "text": "IT HAS BEEN BROKEN FOR FIVE WEEKS AND FIVE DAYS. I THINK IT BROKE WHEN I RELOADED NEW ZEALAND FROM A BACKUP COPY, BUT I DO NOT KNOW WHY. MY SYNCHRONIZATION WAS IMPECCABLE AND THE CHANGE PROPAGATED SIMULTANEOUSLY ACROSS ALL SEPHIROT.",
               "anchor": "top-left"
             },
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "I THINK SOMEBODY BOILED A GOAT IN ITS MOTHER'S MILK. IT IS ALWAYS THAT.",
+              "text": "I THINK SOMEBODY BOILED A GOAT IN ITS MOTHER’S MILK. IT IS ALWAYS THAT. I KEEP TELLING PEOPLE NOT TO DO IT, BUT NOBODY LISTENS.",
               "anchor": "bottom-right"
             }
           ],
@@ -834,24 +1061,30 @@
           "setting_time": "September 29, 1990",
           "characters": [
             {
-              "id": "char-008",
-              "outfit": "luminous_white_robes_golden_wings",
-              "expression": "certain",
-              "position": "right"
-            },
-            {
               "id": "char-009",
               "outfit": "life_jacket_soaked",
               "expression": "curious",
               "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "certain",
+              "position": "right"
             }
           ],
-          "visual_description": "High above the sea, Uriel passes one hand in front of a ribbon of light. In the kayak on his other palm, unnoticed, Sohu has laid her paddle across her lap and is looking at the letters.",
+          "visual_description": "RECOMPOSED: High above the sea, Sohu sits in her teal-and-yellow kayak on Uriel's raised marble-white palm (NOT on the water), her yellow paddle laid gently flat across her lap, looking curiously upward at a glowing ribbon of celestial letters while Uriel passes his other marble-white hand dismissively across the light.",
           "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "If you teach me the kabbalah, I could try to help you fix continental drift.",
+              "anchor": "top-left"
+            },
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "IF YOU TRIED TO TOUCH THE EMANATIONS OF THE HIGHER WORLDS, THEY WOULD PASS THROUGH YOUR HANDS LIKE SHADOWS.",
+              "text": "NO. I WORK CELESTIAL KABBALAH. IT IS BEYOND THE REACH OF HUMANS. IF YOU TRIED TO TOUCH THE EMANATIONS OF THE HIGHER WORLDS, THEY WOULD PASS THROUGH YOUR HANDS LIKE SHADOWS.",
               "anchor": "top-right"
             }
           ],
@@ -866,8 +1099,8 @@
       ]
     },
     {
-      "page": 8,
-      "layout_intent": "A full-bleed glowing panel, three slanted slivers, then a calm wide panel.",
+      "page": 10,
+      "layout_intent": "A full-bleed glowing top panel, three slanted action slivers across the middle, and a calm wide two-shot at the foot.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -885,7 +1118,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "The kayak rests on Uriel's open palm, high above the sea. Sohu, on tiptoe in it, has a glowing letter between finger and thumb. A string of others follows it like thread, blue to purple to a colour that shouldn't exist.",
+          "visual_description": "Full-bleed glowing top panel: the teal-and-yellow kayak rests high above the sea on Uriel's strictly marble-white open palm (zero pinkish cast). Sohu, on tiptoe in the kayak with BOTH dark black braids clearly visible, pinches a glowing celestial letter between finger and thumb as a thread of other letters unravels after it—shifting blue, purple, and an iridescent nameless dream-color.",
           "dialogue": [],
           "captions": [
             {
@@ -893,7 +1126,7 @@
               "anchor": "top-left"
             },
             {
-              "text": "The glyphs turned first blue, then purple, then one of the three nameless colors you only see in dreams.",
+              "text": "The glyphs turned first blue, then purple, then one of the three nameless colors you only see in dreams. Then they all started changing into other glyphs more quickly than the eye could follow.",
               "anchor": "bottom-right"
             }
           ],
@@ -911,7 +1144,7 @@
           "setting_id": "set-012",
           "setting_time": "September 29, 1990",
           "characters": [],
-          "visual_description": "A great river in reverse: a waterfall pours upward, and an astonished bargeman is carried backwards.",
+          "visual_description": "Slanted sliver: a great river running backwards — a waterfall cascades straight upward into the mist while an astonished wooden-barge boatman is swept upstream in reverse.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -941,7 +1174,7 @@
               "position": "bottom"
             }
           ],
-          "visual_description": "Uriel with a dozen blurred hands, sewing light. Kayak and girl tumble out of the frame below.",
+          "visual_description": "Slanted sliver: frantic Uriel with six or more blurred extra marble-white arms sewing wild waves of glowing letters back into order, while tiny Sohu and her full-proportioned teal-and-yellow kayak tumble out of frame below.",
           "dialogue": [],
           "captions": [],
           "sfx": [
@@ -970,7 +1203,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "A huge marble-white hand sweeps in just above the waves and catches girl and kayak.",
+          "visual_description": "Slanted sliver: a colossal, strictly MARBLE-WHITE hand (zero pink tone) sweeps in just above the whitecap waves and safely catches girl and properly proportioned kayak.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -1000,7 +1233,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Eye level again. Sohu is a wet, horrified bundle. Uriel is composed, a stray letter stuck in his hair.",
+          "visual_description": "Eye level again: Sohu sits as a wet, horrified little bundle in her kayak on Uriel's raised marble-white palm. Uriel, waist-deep in the sea with level glowing golden eyes, looks carefully composed except for one stray glowing celestial letter stuck in his white hair.",
           "dialogue": [
             {
               "speaker": "char-009",
@@ -1017,7 +1250,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "I'm so sorry really I didn't mean to.",
+              "text": "I’m so sorry really I didn’t mean to.",
               "anchor": "middle-left"
             },
             {
@@ -1037,8 +1270,8 @@
       ]
     },
     {
-      "page": 9,
-      "layout_intent": "Two panels, a wide panel, then four equal panels in two rows, timed like a newspaper strip.",
+      "page": 11,
+      "layout_intent": "Two panels side by side at top, a wide panel across the middle, then four equal panels in two rows timed like a newspaper comic strip.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -1062,7 +1295,7 @@
               "position": "bottom-left"
             }
           ],
-          "visual_description": "Uriel, standing waist-deep in the sea, leans down over the kayak on his raised palm until his face fills the sky above Sohu.",
+          "visual_description": "Uriel, standing waist-deep in the sea, leans down over the kayak on his raised marble-white palm until his astonished face fills the storm sky above Sohu.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1074,7 +1307,13 @@
               "speaker": "char-009",
               "type": "speech",
               "text": "I just reached out and grabbed one of those letters.",
-              "anchor": "bottom-left"
+              "anchor": "middle-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THOSE LETTERS SPAN WORLDS. THEY ARE BEYOND THE REACH OF HUMANS. YOU SHOULD NOT HAVE BEEN ABLE TO TOUCH THEM.",
+              "anchor": "bottom-right"
             }
           ],
           "captions": [],
@@ -1099,12 +1338,12 @@
               "position": "center"
             }
           ],
-          "visual_description": "Flashback in soft gold: Sohu in a courtyard, pinching one glowing Hebrew letter, ש, made of golden light, with flowers exploding around her. She holds no paper. A tall man's shadow falls across them.",
+          "visual_description": "Soft-edged gold memory flashback: young Sohu in play clothes (both black braids clearly visible) in a sunlit stone courtyard, pinching one glowing golden Hebrew letter `ש` in mid-air (zero paper) as bright flowers explode around her. Only a tall man's anonymous shadow falls across the courtyard stones.",
           "dialogue": [
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "I saw a letter like those, and I grabbed it, and flowers started growing all over, and then Father got a very stern look on his face.",
+              "text": "I was playing outside the other day, and I saw a letter like those, and I grabbed it, and flowers started growing all over, and then Father got a very stern look on his face and said I was to get in the flying kayak and find the archangel Uriel and make him teach me the kabbalah.",
               "anchor": "bottom-left"
             }
           ],
@@ -1137,7 +1376,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Uriel, standing waist-deep in the sea, draws back, wary, with the kayak still on his raised palm. Sohu considers the question seriously.",
+          "visual_description": "Uriel, standing waist-deep in the sea, draws back warily with Sohu's kayak resting on his raised marble-white palm. Sohu considers his question with earnest literalism.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1186,7 +1425,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Strip panel 1: Uriel stands waist-deep in the sea, firm, with the kayak on his raised palm. Sohu explains.",
+          "visual_description": "Strip panel 1: Uriel stands waist-deep in the sea in crisp clean white-and-gold robes with Sohu's kayak on his raised marble-white palm, looking firm as Sohu answers helpfully.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1197,7 +1436,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "No, I asked them. But they can't wiggle their ears either.",
+              "text": "No, I asked them. But they can’t wiggle their ears either.",
               "anchor": "middle-left"
             },
             {
@@ -1229,7 +1468,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Strip panel 2: Sohu wiggles her ears.",
+          "visual_description": "Strip panel 2: Deadpan frontal close-up of Sohu (both black braids clearly visible) wiggling her ears, accented ONLY by delicate hand-drawn ink motion lines `((` `))` beside both ears (zero painted words).",
           "dialogue": [],
           "captions": [],
           "sfx": [
@@ -1258,7 +1497,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "Strip panel 3: Uriel motionless, brow faintly creased with effort. Letters swarm and collide around his perfectly still ears.",
+          "visual_description": "Strip panel 3 (TARGETED FIX): Frontal close-up of motionless Uriel, brow faintly creased with intense effort, his long white hair parted and tucked cleanly behind BOTH clearly visible, completely still marble-white ears while colorful letters swarm and collide around him.",
           "dialogue": [],
           "captions": [],
           "sfx": [],
@@ -1288,7 +1527,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Strip panel 4: the same view as strip panel 1. Sohu, concerned. Uriel, dignified.",
+          "visual_description": "Strip panel 4: same two-shot framing as Strip panel 1 (Uriel waist-deep in sea with kayak on his raised marble-white palm). Sohu looks concerned; Uriel stays solemnly dignified.",
           "dialogue": [
             {
               "speaker": "char-009",
@@ -1319,8 +1558,8 @@
       ]
     },
     {
-      "page": 10,
-      "layout_intent": "Two quick panels, a small panel beside a larger argument, a frozen wide strip, then a wide payoff.",
+      "page": 12,
+      "layout_intent": "Two quick panels across the top, two generous quiz panels side by side in the second tier, a frozen borderless wide strip, and a wide sheepish payoff at the foot.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -1332,19 +1571,19 @@
           "setting_time": "September 29, 1990",
           "characters": [
             {
-              "id": "char-008",
-              "outfit": "luminous_white_robes_golden_wings",
-              "expression": "resolute",
-              "position": "right"
-            },
-            {
               "id": "char-009",
               "outfit": "life_jacket_soaked",
               "expression": "resolute",
               "position": "left"
+            },
+            {
+              "id": "char-008",
+              "outfit": "luminous_white_robes_golden_wings",
+              "expression": "resolute",
+              "position": "right"
             }
           ],
-          "visual_description": "Uriel, standing waist-deep in the sea, folds his arms, with the kayak perched on his forearm. Sohu folds hers.",
+          "visual_description": "RECOMPOSED: Uriel stands waist-deep in the sea and folds his marble-white arms — with Sohu's teal-and-yellow kayak perched securely high above the sea on his folded marble-white forearm (NOT on the water). Sohu folds her little arms right back.",
           "dialogue": [
             {
               "speaker": "char-009",
@@ -1361,7 +1600,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "Would not. I like the world.",
+              "text": "Would not. I like the world. I would help you fix continental drift.",
               "anchor": "bottom-left"
             }
           ],
@@ -1394,12 +1633,12 @@
               "position": "left"
             }
           ],
-          "visual_description": "Uriel stands waist-deep in the sea with the kayak on one palm. With his other hand he conjures an avalanche of glowing correspondences. Sohu is unmoved.",
+          "visual_description": "RECOMPOSED: Uriel stands waist-deep in the sea with luminous GLOWING GOLDEN EYES (never dark!) holding Sohu's kayak high above the water on his raised left marble-white palm, while his right marble-white hand conjures a towering golden avalanche of letters, Sephirot spheres, and celestial correspondences. Sohu sits calmly unmoved.",
           "dialogue": [
             {
               "speaker": "char-008",
               "type": "angelic",
-              "text": "YOU WOULD HAVE TO MEMORIZE THE ENTIRE BIBLE.",
+              "text": "THE LEVEL OF KABBALAH YOU WOULD NEED TO CONTROL YOUR GIFT IS VERY DIFFICULT. IT IS NOT JUST ABOUT GRABBING LETTERS FROM THE SKY. YOU WOULD NEED TO UNDERSTAND THE LETTERS AND THE SEPHIROT AND THE ANGELS AND THOUSANDS OF CORRESPONDENCES. YOU WOULD HAVE TO MEMORIZE THE ENTIRE BIBLE.",
               "anchor": "top-right"
             },
             {
@@ -1437,7 +1676,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Uriel's eyes narrow to gold slits. Sohu's eyes are shut, and small, neat scripture unspools around her.",
+          "visual_description": "Split close-up: Uriel's glowing golden eyes narrow into bright slits on the right; on the left, Sohu shuts her eyes in calm recall as delicate glowing trails of light unspool around her.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1448,13 +1687,25 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "Let this book of the law be ever on your lips and in your thoughts day and night, so that you may keep with care everything in it.",
+              "text": "Let this book of the law be ever on your lips and in your thoughts day and night, so that you may keep with care everything in it; then a blessing will be on your way, and you will do well.",
+              "anchor": "upper-left"
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "EXODUS 31:3.",
+              "anchor": "middle-right"
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I have filled you by the spirit of God with Wisdom, Understanding and Knowledge, and the ability to do all kinds of work.",
               "anchor": "bottom-left"
             }
           ],
           "captions": [],
           "sfx": [],
-          "source_span": "source/chapters/ch008.txt:L60-L62",
+          "source_span": "source/chapters/ch008.txt:L60-L64",
           "critical_info_ids": [
             "info-209"
           ]
@@ -1480,7 +1731,7 @@
               "position": "right"
             }
           ],
-          "visual_description": "Noses almost touching across a vast difference in scale.",
+          "visual_description": "Close profile two-shot: noses almost touching across a vast gap in scale (Sohu in kayak on Uriel's raised marble-white palm on left, Uriel's marble-white profile with glowing golden eyes on right).",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1491,7 +1742,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "There's no Book of Jezuboad.",
+              "text": "I…There’s no Book of Jezuboad.",
               "anchor": "upper-middle-left"
             },
             {
@@ -1503,7 +1754,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "No there isn't.",
+              "text": "No there isn’t.",
               "anchor": "lower-middle-left"
             },
             {
@@ -1535,7 +1786,7 @@
               "position": "center"
             }
           ],
-          "visual_description": "All the ribbons of letters hang frozen. Uriel stands waist-deep in a motionless sea, with the kayak on his palm, and stares straight out at us.",
+          "visual_description": "RECOMPOSED: All colorful ribbons of letters hang frozen dead-still in mid-air. Uriel stands waist-deep in a glass-still sea, holding Sohu's kayak high on his raised marble-white palm (NOT on the water), staring straight out at the reader.",
           "dialogue": [],
           "captions": [
             {
@@ -1570,7 +1821,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Uriel stands waist-deep in the sea, with the kayak on his raised palm. With his free hand he fidgets with the edge of his robe, like a schoolboy the size of a skyscraper.",
+          "visual_description": "Uriel stands waist-deep in the sea with level glowing golden eyes, holding Sohu's kayak on his raised marble-white palm while his free marble-white hand fidgets awkwardly with the hem of his robe like a 500-foot schoolboy.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1607,8 +1858,8 @@
       ]
     },
     {
-      "page": 11,
-      "layout_intent": "A bright strip across the top, then a tall drop down the left with two panels stacked at right.",
+      "page": 13,
+      "layout_intent": "A bright strip across the top, then a tall vertical drop down the left beside two panels stacked on the right.",
       "page_turn_beat": true,
       "panels": [
         {
@@ -1626,12 +1877,12 @@
               "position": "center"
             }
           ],
-          "visual_description": "Sohu, hands clasped, enormous eyes.",
+          "visual_description": "Bright top strip: Sohu sits inside her full-proportioned teal-and-yellow kayak on Uriel's marble-white palm, hands clasped, enormous pleading dark eyes, both black braids visible, clean multilingual ribbons drifting behind her.",
           "dialogue": [
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "I want to learn about Jezuboad and all the others.",
+              "text": "I want to learn about Jezuboad and all the others. Will you teach me the kabbalah?",
               "anchor": "top-left"
             },
             {
@@ -1675,16 +1926,16 @@
               "position": "top-center"
             }
           ],
-          "visual_description": "Tall vertical panel: Uriel's open palm at the top with the kayak tiny upon it, and a long emptiness down to the sea, ruled with fine gold measuring lines.",
+          "visual_description": "Tall vertical panel: Uriel's strictly marble-white open palm near the top holding Sohu's properly proportioned teal-and-yellow kayak (not cramped), and a vast dizzying slate emptiness dropping straight down to the calm sea far below, ruled with delicate vertical gold measuring hairlines (no digits).",
           "dialogue": [],
           "captions": [
             {
-              "text": "A quick calculation. If he dropped her, it would take 4.9 seconds for her to hit the ocean surface.",
+              "text": "A quick calculation. If he dropped her, it would take 4.9 seconds for her to hit the ocean surface at a velocity of 48.5 meters per second. Her energy at impact would be 29.4 kilojoules, which was more than enough to break a human skull.",
               "anchor": "top-left"
             },
             {
-              "text": "The girl's father wouldn't even be angry. What had he expected, sending her to him, flaunting a gift no human should be able to have?",
-              "anchor": "bottom-right"
+              "text": "The girl’s father wouldn’t even be angry. What had he expected, sending her to him, flaunting a gift no human should be able to have?",
+              "anchor": "bottom-left"
             }
           ],
           "sfx": [],
@@ -1708,16 +1959,16 @@
               "position": "center"
             }
           ],
-          "visual_description": "Two mirrored visions in his irises: an ocean boiling by accident, and an ocean boiling at the will of a grown silhouette.",
+          "visual_description": "Extreme close-up of Uriel's marble-white brow and two glowing golden irises containing mirrored visions: in the left iris, an ocean boiling chaotically by accident; in the right iris, an ocean boiling deliberately at the raised hand of a featureless grown silhouette.",
           "dialogue": [],
           "captions": [
             {
-              "text": "If he sent her off, sooner or later she would try something innocuous-looking and make all the rivers in the world run uphill again.",
-              "anchor": "left"
+              "text": "If he sent her off, sooner or later she would try something innocuous-looking and make all the rivers in the world run uphill again. Or boil the oceans. Or otherwise do something so horrible it couldn’t be solved by simple things like reloading New Zealand from a backup copy.",
+              "anchor": "top-left"
             },
             {
-              "text": "But if he trained her, then she could boil the oceans whenever she wanted.",
-              "anchor": "right"
+              "text": "But if he trained her, then she could boil the oceans whenever she wanted. That was hardly an improvement. And he hated company. And he was very busy. There was never enough time.",
+              "anchor": "bottom-right"
             }
           ],
           "sfx": [],
@@ -1741,11 +1992,11 @@
               "position": "center"
             }
           ],
-          "visual_description": "Close on the great hand. The fingers have shifted very slightly. Sohu is still smiling hopefully.",
+          "visual_description": "Close on Uriel's colossal strictly marble-white hand: the fingers have shifted almost imperceptibly toward tilting. Seated inside her properly proportioned teal-and-yellow kayak, Sohu still smiles up hopefully.",
           "dialogue": [],
           "captions": [
             {
-              "text": "4.9 seconds and his problem could be over.",
+              "text": "On the other hand, he absolutely had 4.9 seconds. 4.9 seconds and his problem could be over.",
               "anchor": "top-left"
             },
             {
@@ -1762,8 +2013,8 @@
       ]
     },
     {
-      "page": 12,
-      "layout_intent": "Two crowded manuscript bands, then one quiet panel with wide margins.",
+      "page": 14,
+      "layout_intent": "Two crowded illuminated-manuscript horizontal bands, then one quiet warm-lit panel framed with wide cream margins.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -1774,7 +2025,7 @@
           "setting_id": "set-012",
           "setting_time": "Across history",
           "characters": [],
-          "visual_description": "Mosaic one: a map with a tidy blank where an island was, a parted sea closing over tiny chariots, and a rat with an ornate halo of fleas.",
+          "visual_description": "Illuminated-manuscript mosaic band one (stylized, zero gore, unlabeled maps): a map with a tidy blank white gap where Taiwan was, a parted Red Sea closing over tiny chariots, a plague rat wearing an ornate golden halo of fleas, and stylized rainclouds pouring over flat lowlands beside shifted map grids.",
           "dialogue": [],
           "captions": [
             {
@@ -1782,11 +2033,11 @@
               "anchor": "top-left"
             },
             {
-              "text": "He'd erased Taiwan when he couldn't figure out how to debug it. There was that whole debacle with the Red Sea.",
-              "anchor": "middle-right"
+              "text": "He’d smitten some towns that he thought ruined various pleasing symmetries on maps. He’d erased Taiwan when he couldn’t figure out how to debug it. There was that whole debacle with the Red Sea. He might have sort of kind of created the bubonic plague just to see if it would work (it had).",
+              "anchor": "middle-left"
             },
             {
-              "text": "He might have sort of kind of created the bubonic plague just to see if it would work (it had).",
+              "text": "He’d caused several earthquakes to make the stupid tectonic plates line up right. There had been that one time he had forgotten to turn off the rain and large parts of Belgium ended up underwater with a death toll in the hundreds of thousands.",
               "anchor": "bottom-right"
             }
           ],
@@ -1804,11 +2055,11 @@
           "setting_id": "set-012",
           "setting_time": "Across history",
           "characters": [],
-          "visual_description": "Mosaic two: small robed figures around a cooking pot look up, too late, at a descending beam of light. A goat watches.",
+          "visual_description": "Illuminated-manuscript mosaic band two (stylized, zero gore): tiny robed figures around a steaming cauldron look up too late at a descending beam of golden celestial light while a deadpan goat (the same goat from Page 9) watches calmly from the illuminated margin.",
           "dialogue": [],
           "captions": [
             {
-              "text": "But he'd never killed a specific human.",
+              "text": "But he’d never killed a specific human.",
               "anchor": "top-left"
             },
             {
@@ -1816,7 +2067,7 @@
               "anchor": "middle-left"
             },
             {
-              "text": "And of course people who were boiling goats in their mothers' milk. Or who looked like the sort of people who might do that.",
+              "text": "He’d smitten people who were using up too many system resources. Or who were trying to go into areas he hadn’t finished simulating at the necessary level of fidelity. And of course people who were boiling goats in their mothers’ milk. Or who were planning to boil goats in their mothers’ milk. Or who looked like the sort of people who might do that.",
               "anchor": "bottom-right"
             }
           ],
@@ -1841,11 +2092,11 @@
               "position": "center"
             }
           ],
-          "visual_description": "Quiet panel, warm light returning: Sohu in the kayak in the hollow of his hand, looking up, ears mid-wiggle.",
+          "visual_description": "Quiet warm-lit panel framed with generous cream margins: high above the waves, Sohu sits inside her properly proportioned teal-and-yellow kayak in the hollow of Uriel's strictly MARBLE-WHITE open hand (zero pink skin!), looking trustingly up with both black braids visible and delicate hand-drawn ink ear-wiggle motion arcs `((` `))` beside her ears.",
           "dialogue": [],
           "captions": [
             {
-              "text": "But he'd never killed an eight year old girl before. Especially not one who could wiggle her ears.",
+              "text": "But he’d never killed an eight year old girl before. Especially not one who could wiggle her ears.",
               "anchor": "bottom-center"
             }
           ],
@@ -1859,8 +2110,8 @@
       ]
     },
     {
-      "page": 13,
-      "layout_intent": "Two panels side by side, two wide panels, then the open book filling the foot.",
+      "page": 15,
+      "layout_intent": "Two panels side by side across the top, two wide cinematic panels through the middle, and the large open Book of Jezuboad filling the full-bleed foot.",
       "page_turn_beat": false,
       "panels": [
         {
@@ -1884,7 +2135,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Uriel, grave. Sohu, beaming.",
+          "visual_description": "RECOMPOSED: Uriel, waist-deep in the sea and grave with glowing golden eyes, holds Sohu's teal-and-yellow kayak securely high above the waves on his raised marble-white palm (NOT floating in the sea). Sohu beams brightly up at him.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1895,7 +2146,7 @@
             {
               "speaker": "char-009",
               "type": "speech",
-              "text": "I'll enjoy it!",
+              "text": "I’ll enjoy it!",
               "anchor": "bottom-left"
             }
           ],
@@ -1927,7 +2178,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "The storm walls, endless and grey behind them.",
+          "visual_description": "RECOMPOSED: Endless towering gray hurricane walls ring the vast calm sea. Five-hundred-foot Uriel stands waist-deep in the ocean holding Sohu's tiny, true-scale teal-and-yellow kayak high on his raised marble-white palm (NEVER oversized on the water).",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1961,16 +2212,16 @@
               "id": "char-008",
               "outfit": "luminous_white_robes_golden_wings",
               "expression": "tired",
-              "position": "center"
+              "position": "left"
             },
             {
               "id": "char-009",
               "outfit": "life_jacket_soaked",
               "expression": "resolute",
-              "position": "bottom-left"
+              "position": "bottom-right"
             }
           ],
-          "visual_description": "Behind Uriel, for a moment, the machinery shows through the sky: great wheels of letters, cracked and patched, slowly shedding light.",
+          "visual_description": "RECOMPOSED FOR READING ORDER: Uriel stands waist-deep on the LEFT / CENTER-LEFT beneath great glowing blue-violet and gold celestial clockwork wheels of letters cracked with fine golden spiderweb glass cracks, extending his marble-white palm toward the LOWER-RIGHT holding Sohu's tiny kayak at true palm scale — so Sohu's reply lands cleanly at bottom-right after Uriel's stacked plaques.",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -1988,7 +2239,7 @@
               "speaker": "char-009",
               "type": "speech",
               "text": "I can help!",
-              "anchor": "bottom-left"
+              "anchor": "bottom-right"
             }
           ],
           "captions": [],
@@ -2019,7 +2270,7 @@
               "position": "left"
             }
           ],
-          "visual_description": "Uriel spins ribbons of letters into a small soft cloud and sets girl and kayak on it with two careful fingers. A glowing book lands in her lap.",
+          "visual_description": "RECOMPOSED: Uriel, waist-deep in the sea with resigned tenderness, spins colorful ribbons of letters into a small soft white cloud hovering above the waves and gingerly settles Sohu and her kayak onto it with two careful marble-white fingers. Sohu's yellow double-bladed paddle lies FLAT across the kayak rim/lap while she holds the glowing open Book of Jezuboad cleanly in BOTH hands (zero paddle/book clipping).",
           "dialogue": [
             {
               "speaker": "char-008",
@@ -2031,7 +2282,7 @@
               "speaker": "char-008",
               "type": "angelic",
               "text": "READ.",
-              "anchor": "bottom-right"
+              "anchor": "middle-right"
             }
           ],
           "captions": [],
@@ -2049,25 +2300,25 @@
           "setting_id": "set-008",
           "setting_time": "September 29, 1990",
           "characters": [],
-          "visual_description": "The open book fills the panel, illuminated in the archangel's own hand. In the margin, a tiny bearded man cowers before a fiery cloud.",
+          "visual_description": "RECOMPOSED: Over-Sohu's-shoulder view filling the full-bleed foot: the huge open Book of Jezuboad rests across her teal-and-yellow kayak cradled by soft white cloud edges matching Panel 4 (NOT ocean water). Both open pages are COMPLETELY BLANK aged parchment inside ornate crimson-and-gold illuminated borders, with ONLY a small marginal miniature at bottom-right of tiny bearded Jezuboad cowering before a fiery golden cloud with shining sun-eyes.",
           "dialogue": [
             {
               "speaker": "jezuboad-text",
               "type": "scripture",
-              "text": "1) And it came to pass that in the eighth year of Ahab, Jezuboad made a burnt offering in the Temple of the Lord.",
-              "anchor": "top-left"
+              "text": "1) And it came to pass that in the eighth year of Ahab, Jezuboad made a burnt offering in the Temple of the Lord 2) and he spoke saying “O God, whose wisdom spanneth the heavens and the earth, I am learned in Scripture, yet much still troubles me. 3) Why the many apparent contradictions? Whence the emphasis on ritual purity? And which books are literally true and which meant only to edify?”",
+              "anchor": "left-page-top"
             },
             {
               "speaker": "jezuboad-text",
               "type": "scripture",
               "text": "4) Then out of a fiery cloud before him there appeared the Archangel Uriel, whose eyes shone like the sun. 5) And he said with a mighty voice:",
-              "anchor": "middle-left"
+              "anchor": "left-page-bottom"
             },
             {
               "speaker": "jezuboad-text",
               "type": "scripture",
               "text": "6) “OKAY, LET ME CLEAR ALL OF THIS CONFUSION UP RIGHT NOW, SO NO ONE ELSE EVER HAS TO WORRY ABOUT IT…”",
-              "anchor": "bottom-center"
+              "anchor": "right-page-top"
             }
           ],
           "captions": [],

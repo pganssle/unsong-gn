@@ -3,293 +3,317 @@
   "title": "Interlude א: The Cracks In The Sky + Chapter 2: Arise To Spiritual Strife",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 14,
+  "actual_page_count": 16,
   "reader_promise": "First, the day an archangel phoned Richard Nixon to apologize for breaking the universe. Then, fifty years on, the least threatening outlaws in America meet in a basement to sing the stolen Names of God.",
   "must_include": [
-    "Missing Tuesdays and the third repeated Friday",
-    "The red phone is a prop with no line",
+    "Missing Tuesdays (factories, lawns, basic office work) and the third repeated Friday (Chief of Staff morning call)",
+    "CIA Director Helms Roswell cover-up setup and Nixon's '[expletive deleted]' blasts verbatim",
+    "Yestertoday, NASA/DoD/Bureau of Standards, and the sky cracks",
+    "The red phone nuclear-hotline double joke and disconnected prop cord",
+    "Cathedral thunderheads over the Rockies AND the March Category 5 hurricane forming in the Gulf of Mexico",
     "Uriel's full apology, including 'STILL MOSTLY METAPHORICAL' and the piano",
-    "Nixon plays Bach perfectly",
-    "Ana in person: short, pale blonde bun, pale blue eyes",
-    "Pirindiel, the lone angel",
-    "The Denver raid: thirteen dead",
-    "Sentinel tattoos track protected Names",
-    "The Vanishing Name leads to a complementary situation",
-    "The Pig Latin punchline as the last words of the chapter"
+    "Nixon plays Bach's Concerto I in D Minor perfectly",
+    "Chapter 2 epigraph, canonical Ithaca exterior, mock-thriller reveal of the Unitarian Universalist Church",
+    "Ginsberg 'angel-headed hipsters' montage: open-sorcerors, Marxist-Lurianists, Gulf hurricane, duct-tape and bubble-gum machinery of night",
+    "Erica (leaseholder, Ana's cousin) and Ana in person: short, pale blonde bun, pale blue eyes, telepathy with no brackets",
+    "Lowell's 'The Present Crisis' verse scrolls, Pirindiel the lone angel, and Ana's theodicy critique ('The system was evil...')",
+    "The Denver raid: 12-14 Unitarians, eleven Unitarians and two UNSONG agents dead, Erica's token anti-violence line",
+    "Full two-page warm/cool mirrored Security Speech: 'Hi, I'm Brother Aaron' / AA game setup, Sentinel ear and forehead tattoos, Colorado tracking, 'things you can do if you're an idiot', disaster trio, Confounding Name, false leads, Director-General Ngo foreshadowing, and condescending finale",
+    "Stained-glass UNSONG history with UN flags, plain black uniforms, Reverend Stevens, and immanentization of the eschaton",
+    "The Vanishing Name rule with Pittsburgh/Akron testing laboratories, San Antonio/Austin twin hooligans, 'complement of the situation's complement', and pepper spray",
+    "Choir practice: 'Angels cannot sing the Names', 'freaky mnemonist', call-and-response slivers with Pirindiel silent, Ana's whale-pun telepathy",
+    "Cathedral choir splash (Pirindiel and Ana mouths closed, Karen & Bill restored), 'A revolution was coming...', and the Pig Latin punchline as the last words of the chapter"
   ],
   "asset_gaps_before_director_briefs": [
     {
-      "id": "char-006 (proposed)",
-      "need": "Reference card for Richard Nixon, 1969: dark suit, pajamas for page 1",
-      "risk": "Five consecutive pages depend on a stable likeness"
+      "id": "set-005 3D room (visual-bible/seating/ch002-basement.md)",
+      "need": "One locked Ithaca basement room and seating layout shared across pages 6-16",
+      "risk": "Without a locked compass room, podiums, lamps, and audience orientation flip between panels"
     },
     {
-      "id": "char-007 (proposed)",
-      "need": "Light reference for the head of the Weather Bureau: rumpled government suit, folder of cloud photographs",
-      "risk": "He appears on three pages and could drift or be confused with Helms"
+      "id": "set-006 / set-007 (Oval Office & East Room)",
+      "need": "Consistent blue Oval Office rug with gold border, desk clock placement, loose 4-prong phone cord, and continuous sky-crack web across corridor and East Room windows",
+      "risk": "Props and window cracks drifted between pages 1-5 in older drafts"
     },
     {
-      "id": "char-010 (proposed)",
-      "need": "Reference card for Bill Dodd, who returns in ch006 and ch008. The source gives no physical description, so the design is free",
-      "risk": "A throwaway face here would be locked in by accident"
+      "id": "set-010 (Ithaca exterior)",
+      "need": "Match the canonical tan clapboard house with front attic gable, porch, and brick chimney from ch011/finished-pages/page-003.png",
+      "risk": "Ithaca's exterior is destroyed in ch011 and must be the exact same house"
     },
     {
-      "id": "char-011 (proposed)",
-      "need": "Light reference for Karen Happick. The source gives no physical description",
-      "risk": "Low: one panel"
+      "id": "Karen Happick (no card needed)",
+      "need": "Consistent chin-length auburn bob, olive-green corduroy jacket over brown shirt, jeans on pages 8, 9, 13, 15, 16",
+      "risk": "Legacy page 14 accidentally replaced Karen with a short-haired man"
     },
     {
-      "id": "char-004 height and hair",
-      "need": "Erica's card should be tall and dark-haired (ch010.txt:L33)",
-      "risk": "Contrast with short, blonde Ana would be lost"
-    },
-    {
-      "id": "set-006 / set-007 (proposed)",
-      "need": "Oval Office with the red phone, and the East Room with the Steinway",
-      "risk": "The phone's loose cord must match on pages 3 and 4"
-    },
-    {
-      "id": "set-009 to set-012 (proposed)",
-      "need": "Cloud cathedral over the Rockies; Ithaca exterior; Denver living room; ornate explainer style",
-      "risk": "Ithaca's exterior is destroyed in ch011, so it needs one fixed design"
-    },
-    {
-      "id": "lettering styles",
-      "need": "angelic (Uriel), verse, song, imagined, as well as the approved telepathy frame",
-      "risk": "Five voices share this chapter and must be told apart"
+      "id": "lettering voices",
+      "need": "Programmatic lettering with verse ribbon scrolls, Uriel plaques, bracketless telepathy frames, cool-tinted imagined thought clouds, voiceover boxes, singing music notes, and borderless map labels",
+      "risk": "Seven distinct voices share this chapter and must read cleanly at a glance"
     }
   ],
   "pages": [
     {
       "page": 1,
       "source_span": "source/chapters/ch005.txt:L3-L12",
-      "story_job": "Drop the reader into 1969: the sky is broken, time is misbehaving, and the President is baffled.",
+      "story_job": "Drop the reader into March 1969: the sky is broken, Tuesdays have vanished while factories kept running, and the President wakes to his third consecutive Friday.",
       "reader_enters_with": "Apollo 8 cracked the sky in 1968.",
-      "reader_leaves_with": "The damage reached time itself: no Tuesdays, and this is the third Friday running.",
+      "reader_leaves_with": "The damage reached time itself: missing Tuesdays with no memories, and a Chief of Staff call on Friday morning number three.",
       "beats": [
         "Establish the broken sky over Washington",
-        "Nixon's expectations",
-        "What he got instead",
-        "Friday, again"
+        "Nixon's presidential expectations",
+        "Space glass, ominous clouds, and missing Tuesdays",
+        "Friday morning #3 and the Chief of Staff's call"
       ],
       "tone": "Deadpan political farce under an eerie sky",
-      "info_density": "Medium: one situation, stated plainly, with pictures carrying the strangeness.",
-      "handoff": "Nixon goes looking for someone to blame."
+      "info_density": "Medium: one escalating situation stated plainly, with imagery carrying the strangeness.",
+      "handoff": "Nixon goes looking for government cover-up specialists to blame."
     },
     {
       "page": 2,
       "source_span": "source/chapters/ch005.txt:L13-L24",
-      "story_job": "Exhaust every human authority, so that only something inhuman is left to answer.",
-      "reader_enters_with": "Time is broken and the President wants it fixed.",
-      "reader_leaves_with": "No agency has an answer. Nixon is sure the cracks in the sky are the cause.",
+      "story_job": "Exhaust every human agency — from the CIA's Roswell denial to NASA, Defense, and the Bureau of Standards — so only something inhuman is left.",
+      "reader_enters_with": "Time is broken and the President wants an official cover story.",
+      "reader_leaves_with": "Roswell really was a weather balloon, Yestertoday broke timekeeping, and Nixon knows Apollo 8 hit something important.",
       "beats": [
-        "Helms denies everything",
-        "Nixon isn't having it",
-        "Helms is thrown out",
-        "Nobody knows",
-        "He looks up"
+        "Nixon calls CIA Director Helms for the Roswell cover-up eggheads; Helms denies any cover-up",
+        "Nixon erupts at Helms",
+        "Helms is thrown out unruffled",
+        "NASA, DoD, Bureau of Standards, and Yestertoday",
+        "Nixon brooding alone at the glowing cracked windows"
       ],
-      "tone": "Rapid-fire bluster",
-      "info_density": "Medium: quick two-man dialogue, then one montage.",
-      "handoff": "Something has been trying to reach him."
+      "tone": "Rapid-fire bluster cooling into dread",
+      "info_density": "Medium-high: crisp two-man farce, then an official montage and quiet turn.",
+      "handoff": "Something impossible has been trying to reach him on his desk."
     },
     {
       "page": 3,
       "source_span": "source/chapters/ch005.txt:L25-L45",
-      "story_job": "Build the impossible phone, then ring it.",
-      "reader_enters_with": "Human institutions are useless.",
-      "reader_leaves_with": "A phone that connects to nothing has rung three days running at the same minute.",
+      "story_job": "Establish the disconnected nuclear-hotline prop phone, escalate the weather omens to Rocky Mountain cathedral clouds and a March Category 5 Gulf hurricane, then ring the phone.",
+      "reader_enters_with": "Human institutions have no answers.",
+      "reader_leaves_with": "An unplugged toy red phone rings at 7:38 PM sharp while gothic thunderheads and an impossible March Gulf hurricane build.",
       "beats": [
-        "The red phone",
-        "It isn't connected",
-        "The interpreter gives up",
-        "The Weather Bureau reports",
-        "Cathedral clouds",
-        "It rings"
+        "The red phone and the nuclear hotline setup",
+        "It is only a disconnected prop for reporters",
+        "The Russian interpreter gives up",
+        "The Weather Bureau Head briefs a scornful Nixon",
+        "Cathedral thunderheads over the Rockies and the Category 5 hurricane forming in the Gulf of Mexico",
+        "At 7:38 PM, the red phone rings"
       ],
-      "tone": "Absurd suspense",
-      "info_density": "Medium-high: the phone's impossibility must be clear before it rings.",
-      "handoff": "Page turn: he picks up."
+      "tone": "Absurd bureaucratic suspense building to dread",
+      "info_density": "Medium-high: both the phone's impossibility and the Gulf hurricane canon setup must land cleanly.",
+      "handoff": "Page turn: Nixon picks up the ringing prop phone."
     },
     {
       "page": 4,
       "source_span": "source/chapters/ch005.txt:L46-L50",
-      "story_job": "Uriel introduces himself: awesome, apologetic and administrative.",
-      "reader_enters_with": "Something is calling on a phone that can't ring.",
-      "reader_leaves_with": "An archangel runs the universe's machinery. It is badly damaged, and he is sorry.",
+      "story_job": "Uriel introduces himself: awesome, apologetic, bureaucratic, and mostly metaphorical.",
+      "reader_enters_with": "Something is calling on a phone that cannot ring.",
+      "reader_leaves_with": "The Archangel Uriel runs the universe's damaged machinery and compensated humanity with piano mastery.",
       "beats": [
-        "The Archangel Uriel speaks",
-        "Nixon objects",
-        "How it looks from outside"
+        "Golden inscribed light fills the Oval Office as Uriel delivers his apology",
+        "The line dies and Nixon yells into the toy receiver",
+        "The Weather Bureau Head stares at the President shouting into an unconnected prop"
       ],
-      "tone": "Cosmic majesty in the voice of a service notice",
-      "info_density": "One long speech given a whole page to breathe.",
-      "handoff": "Nixon has to test it."
+      "tone": "Cosmic majesty delivered as a customer-service notice, punctured by bathos",
+      "info_density": "One monumental speech given a full splash to breathe, then two tight punchline insets.",
+      "handoff": "Nixon has to test the piano claim immediately."
     },
     {
       "page": 5,
       "source_span": "source/chapters/ch005.txt:L51-L55",
-      "story_job": "Prove it's all true with one quiet, perfect joke.",
+      "story_job": "Prove Uriel's message is completely real with one quiet, flawless, profane punchline.",
       "reader_enters_with": "Uriel claims every human can now play the piano.",
-      "reader_leaves_with": "It's true, so everything else he said must be too.",
+      "reader_leaves_with": "Nixon plays Bach flawlessly, proving everything Uriel said is true.",
       "beats": [
-        "A polite exit",
-        "The walk",
-        "The concerto",
-        "The President comments"
+        "A stiffly polite exit from the Oval Office",
+        "Silent walk down the White House corridor beneath the cracked sky",
+        "Flawless Bach Concerto I in D Minor on Roosevelt's Steinway in the East Room",
+        "Nixon's stunned one-word verdict"
       ],
-      "tone": "Hushed, elegant, then a punchline",
-      "info_density": "Sparse. Let the walk and the music take the room.",
-      "handoff": "Cut to 2017 and Aaron's side of the world."
+      "tone": "Hushed elegance snapping into deadpan profanity",
+      "info_density": "Sparse. Let silence and music carry the room.",
+      "handoff": "Page turn: cut forward nearly fifty years to May 10, 2017 in San Jose."
     },
     {
       "page": 6,
-      "source_span": "source/chapters/ch006.txt:L6-L11",
-      "story_job": "Introduce Ithaca and sell its members as dangerous fanatics, then reveal who they are.",
-      "reader_enters_with": "The world has been strange since 1969. Aaron is on his way home from his discovery.",
-      "reader_leaves_with": "Unitarians are an outlawed resistance, and they look like programmers.",
+      "source_span": "source/chapters/ch006.txt:L1-L10",
+      "story_job": "Open Chapter 2 with the epigraph and canonical Ithaca house, build up its basement dwellers as terrifying fanatics, and deflate the joke into the Unitarian Universalist Church.",
+      "reader_enters_with": "The world has lived under the cracked sky since 1969; Aaron just came home from his workday discovery.",
+      "reader_leaves_with": "Outlawed Unitarians meet in secret beneath Ithaca — and look like awkward Silicon Valley nerds.",
       "beats": [
-        "Ithaca from the street",
-        "Down the stairs",
-        "Dangerous men",
-        "The reveal"
+        "Chapter 2 epigraph and canonical Ithaca exterior at twilight",
+        "Aaron and hooded attendees descending the narrow basement stairs",
+        "Mock-thriller shadows of 'dangerous men' (plus a juice box)",
+        "Plain-light basement reveal: the Unitarian Universalist Church"
       ],
-      "tone": "Mock-thriller",
-      "info_density": "Medium: narration plays straight against ordinary pictures.",
-      "handoff": "We go down the stairs with Aaron."
+      "tone": "Mock-thriller deadpan comedy",
+      "info_density": "Medium: straight narration played against mundane visual comedy.",
+      "handoff": "Zoom out to explain who this new underground breed of Unitarians really is."
     },
     {
       "page": 7,
-      "source_span": "source/chapters/ch006.txt:L12-L18",
-      "story_job": "Put faces to Erica and, above all, Ana.",
-      "reader_enters_with": "Ana has been only a voice in Aaron's head.",
-      "reader_leaves_with": "Erica leads the group. Ana is here in person, funny and unimpressed.",
+      "source_span": "source/chapters/ch006.txt:L11",
+      "story_job": "Deliver the Ginsberg 'angel-headed hipsters' montage connecting sky cracks, Reverend Stevens, the Shrouded Constitution, the Gulf hurricane, and the duct-tape-and-bubble-gum machinery of night before returning to Ithaca's warm basement.",
+      "reader_enters_with": "Unitarians are an outlawed underground faith that looks harmless on the surface.",
+      "reader_leaves_with": "These counterculture singers, cantors, open-sorcerors, and Marxist-Lurianists still burn for heaven even though heaven's machinery is patched with duct tape and bubble gum inside a Gulf hurricane.",
       "beats": [
-        "Meet Erica",
-        "Aaron's excuse",
-        "Ana, at last",
-        "Commentary"
+        "Sky cracks, Reverend Stevens's death, and the Shrouded Constitution driving an innocent faith underground",
+        "The new breed of Unitarians: singers, cantors, open-sorcerors, Marxist-Lurianists, Ginsberg's angel-headed hipsters",
+        "The colossal hurricane 300 miles off Louisiana and celestial clockwork patched with duct tape and bubble gum",
+        "Warm descent into Ithaca's glowing basement: 'They burned still.'"
       ],
-      "tone": "Warm and quick",
-      "info_density": "Light: greetings and one important first look.",
-      "handoff": "Erica calls the meeting to order."
+      "tone": "Lyrical Beat-poet reverence undercut by cosmic slapstick, then genuine warmth",
+      "info_density": "Medium: lush full-width painterly panels letting each verbatim clause land.",
+      "handoff": "Page turn: step into the basement to meet Erica and Ana."
     },
     {
       "page": 8,
-      "source_span": "source/chapters/ch006.txt:L19-L45",
-      "story_job": "Show the faith's fire, and the one real angel who can't live up to it.",
-      "reader_enters_with": "The meeting is starting.",
-      "reader_leaves_with": "These people mean it. Their angel is lost, and Ana distrusts easy righteousness.",
+      "source_span": "source/chapters/ch006.txt:L12-L18",
+      "story_job": "Introduce Erica Lowry in her full role and give Ana Thurmond her unforgettable first in-person entrance alongside Bill Dodd and Karen Happick.",
+      "reader_enters_with": "Ana has previously been only a telepathic voice in Aaron's head.",
+      "reader_leaves_with": "Erica runs the church and group home (and is Ana's cousin); Ana is here in person, sharp, funny, and sending private telepathy.",
       "beats": [
-        "Erica recites",
-        "Tall angels",
-        "Meet Pirindiel",
-        "Ana disapproves",
-        "The last line"
+        "Meet Erica Lowry at the podium (leaseholder and Ana's cousin)",
+        "Erica and Aaron trade banter at the foot of the stairs",
+        "Dominant first look at short, blonde Ana reading across the room",
+        "Bill Dodd and Karen Happick enter arm in arm as Ana sends bracketless telepathy"
       ],
-      "tone": "Rousing, undercut by embarrassment",
-      "info_density": "Medium: verse in short pieces, each with a reaction.",
-      "handoff": "Erica turns from poetry to news."
+      "tone": "Warm, bustling, then hushed affection and dry wit",
+      "info_density": "Light-medium: introductions, banter, and one iconic first look.",
+      "handoff": "Erica takes the podium and calls the meeting to order."
     },
     {
       "page": 9,
-      "source_span": "source/chapters/ch006.txt:L46-L49",
-      "story_job": "Make the danger real: eleven people like these died five days ago.",
-      "reader_enters_with": "The group seems harmless, even silly.",
-      "reader_leaves_with": "UNSONG raids can kill. The group has chosen to go on.",
+      "source_span": "source/chapters/ch006.txt:L19-L45",
+      "story_job": "Show the fierce moral conviction of the basement church through Lowell's 'The Present Crisis', undercut by awkward Pirindiel and Ana's philosophical irritation.",
+      "reader_enters_with": "The Wednesday meeting is starting.",
+      "reader_leaves_with": "Erica's Unitarians are dead serious, their real angel Pirindiel is hilariously out of his depth, and Ana hates facile persecution-equals-righteousness logic.",
       "beats": [
-        "A house like this one",
-        "The door",
-        "The Tempestuous Name",
-        "After",
-        "Erica's vow"
+        "Erica recites Lowell's 'The Present Crisis' and establishes Unitarian badassery",
+        "Over Erica's shoulder at the congregation, with one towering figure in back",
+        "Meet Pirindiel: deer-in-the-headlights angel cramped under the pipes",
+        "Ana's pained reaction over her book ('The system was evil...') with scaffold and throne",
+        "Erica's fierce closing line on compromising with sin"
       ],
-      "tone": "Grave; the comedy stops",
-      "info_density": "Low text, strong images.",
-      "handoff": "The safety talk falls to Aaron, of all people."
+      "tone": "Rousing rhetoric punctuated by deadpan awkwardness and sharp intellect",
+      "info_density": "Medium: four verse ribbon scrolls paired with character reactions.",
+      "handoff": "Page turn: Erica's fire turns dead serious as she delivers news from Denver."
     },
     {
       "page": 10,
-      "source_span": "source/chapters/ch006.txt:L50-L62",
-      "story_job": "Two speeches at once: what Aaron says, and what he knows.",
-      "reader_enters_with": "Everyone needs to believe they are safe.",
-      "reader_leaves_with": "How UNSONG tracks people, and that Aaron breaks every rule he teaches.",
+      "source_span": "source/chapters/ch006.txt:L46-L49",
+      "story_job": "Strip away the comedy and show the lethal stakes: five days ago an UNSONG raid in Denver left thirteen people dead.",
+      "reader_enters_with": "The basement group has seemed quirky and playful.",
+      "reader_leaves_with": "UNSONG raids kill real people; Erica vows to go on anyway (barely hiding her fondness for violence) and hands security to an alarmed Aaron.",
       "beats": [
-        "The wrong man for the job",
-        "Spoken: the plan",
-        "Imagined: the truth",
-        "Spoken: Sentinels",
-        "Imagined: confession",
-        "Both agree on one thing"
+        "A peaceful evening meeting of 12-14 Unitarians in a Denver living room",
+        "The front door shatters inward under UNSONG flashlights",
+        "Aaron imagines someone speaking the Tempestuous Name as gunfire erupts",
+        "The same room empty: splintered broken doorway, 12-14 overturned chairs, thirteen dead",
+        "Erica's solemn sermon (plus her unconvincing anti-violence disclaimer) and hand-off to Brother Aaron"
       ],
-      "tone": "Split-screen comedy with a cold floor under it",
-      "info_density": "High but orderly: the left side is spoken, the right side is imagined.",
-      "handoff": "Choir begins."
+      "tone": "Grave and stark, breaking into sudden dread for Aaron at the foot",
+      "info_density": "Low-medium text carried by stark visual contrast.",
+      "handoff": "Aaron — fined by UNSONG that very morning — has to deliver the safety lecture."
     },
     {
       "page": 11,
-      "source_span": "source/chapters/ch006.txt:L62-L71",
-      "story_job": "Explain UNSONG and the resistance in one image.",
-      "reader_enters_with": "UNSONG is dangerous, but why does it exist?",
-      "reader_leaves_with": "Names were discovered, then owned, then policed. These people steal them back.",
+      "source_span": "source/chapters/ch006.txt:L50-L55",
+      "story_job": "Launch the two-track Security Speech (Part 1): contrast Aaron's polite 'Brother Aaron' cover rules with his brutal honest monologue on the AA name game, Sentinel ear/forehead tattoos, and why Colorado probably wasn't carelessness.",
+      "reader_enters_with": "The congregation needs reassurance after Denver, and Aaron is the worst possible safety officer.",
+      "reader_leaves_with": "Readers learn the Alcoholics Anonymous fake-anonymity gag, how Sentinel ear and forehead tattoos track repeated Name use, and that UNSONG's real tracking limits are terrifyingly unknown.",
       "beats": [
-        "1968: the Names appear",
-        "The patents",
-        "UNSONG",
-        "The resistance",
-        "Choir Director"
+        "Aaron strides confidently up the aisle while clasping tense hands behind his back",
+        "Spoken Beat 1: 'Hi. I'm Brother Aaron' and being extremely boring",
+        "Imagined Beat 1: 'Hi. I'm Aaron Smith-Teller' and the useless Alcoholics Anonymous game",
+        "Spoken Beat 2: Sentinel ear tattoos, forehead Name tattoos, and why UNSONG raided Colorado",
+        "Imagined Beat 2: nobody knows who UNSONG can really track — they could all be arrested tomorrow"
       ],
-      "tone": "Mythic history, then a shrug",
-      "info_density": "High information carried by one descending picture.",
-      "handoff": "Aaron begins the lesson."
+      "tone": "Split-screen warm/cool comedy over genuine dread",
+      "info_density": "High but cleanly structured into mirrored left (spoken) and right (imagined) columns.",
+      "handoff": "Page turn: the two-track speech escalates into Aaron's personal disasters and UNSONG's terrifying boss."
     },
     {
       "page": 12,
-      "source_span": "source/chapters/ch006.txt:L72-L85",
-      "story_job": "Teach the Vanishing Name's rule so clearly that readers remember it in ch015.",
-      "reader_enters_with": "The choir learns stolen Names.",
-      "reader_leaves_with": "The Vanishing Name teleports you, but only into the same kind of trouble.",
+      "source_span": "source/chapters/ch006.txt:L56-L61",
+      "story_job": "Complete the Security Speech (Part 2): pair Aaron's rules for idiots against his own catastrophic confessions, introduce the Confounding Name, false leads, and Director-General Ngo, and unite both Aarons on one condescending plea.",
+      "reader_enters_with": "Aaron is giving reassuring rules aloud while admitting privately they are all exposed.",
+      "reader_leaves_with": "Aaron breaks every rule he preaches (planting foreshadowing for later chapters), singers carry the Confounding Name and false leads, Director-General Ngo is terrifying, and nobody should use the Tempestuous Name.",
       "beats": [
-        "Fresh meat",
-        "What it does",
-        "First hooligans",
-        "Second try",
-        "The warning"
+        "Spoken Beat 3: four things you can do if you're an idiot who wants to be caught",
+        "Imagined Beat 3: Aaron's own disaster trio and chasing adrenaline rush and street cred",
+        "Spoken Beat 4: UNSONG's legal limits, the Confounding Name, and planted false leads",
+        "Imagined Beat 4: Director-General Ngo is terrifying, someone in Colorado talked, and abandoned-factory decoys are untested",
+        "Split warm/cool finale: both Aarons ban the Tempestuous Name, one gently and one witheringly"
       ],
-      "tone": "Showman's patter",
-      "info_density": "Medium-high: one rule, one funny example, one warning.",
-      "handoff": "The choir sings."
+      "tone": "Escalating confessional comedy with a chill at Ngo's name, landing on a deadpan visual punchline",
+      "info_density": "High but orderly across mirrored columns before a shared split finale.",
+      "handoff": "Security talk ends; choir begins — pausing to explain why UNSONG exists at all."
     },
     {
       "page": 13,
-      "source_span": "source/chapters/ch006.txt:L86-L102",
-      "story_job": "Let us enjoy the choir while Ana wrecks Aaron's concentration.",
-      "reader_enters_with": "The Name is dangerous to speak, and they are about to sing it.",
-      "reader_leaves_with": "Song is how people memorize Names. Ana wants Aaron's news.",
+      "source_span": "source/chapters/ch006.txt:L62-L71",
+      "story_job": "Tell the fifty-year history of Names, corporate patents, UNSONG, and Reverend Stevens's underground resistance in one stained-glass column, then land on Aaron's honest, petty pride.",
+      "reader_enters_with": "UNSONG is dangerous and the choir is illegal, but the full origin of the copyright war hasn't been laid out yet.",
+      "reader_leaves_with": "Apollo 8 unlocked Names, corporations patented them, the UN created UNSONG, Reverend Stevens sparked Unitarian resistance, and Aaron loves finally feeling important.",
       "beats": [
-        "Why they sing",
-        "Call and response",
-        "Heckling",
-        "Whale pun",
-        "He loses his place"
+        "Tier 1 (1968): Apollo 8 cracks the sky and Names fall freely",
+        "Tier 2 (patents): corporations lock Names behind glass and license fees",
+        "Tier 3 (UNSONG): international law, UN flags, aleph-over-globe seal, plain black uniforms",
+        "Tier 4 (resistance): Reverend Stevens, Unitarian churches, forest/cellar choirs, and immanentizing the eschaton",
+        "Plain basement panel: Aaron quietly proud before an expectant room"
       ],
-      "tone": "Joyful, with heckling",
-      "info_density": "Light: call and response, short beats.",
-      "handoff": "Page turn into the full chorus."
+      "tone": "Mythic illuminated history punctured by self-aware slacker pride",
+      "info_density": "High worldbuilding carried cleanly by four jewel-toned tiers.",
+      "handoff": "Page turn: Aaron unveils tonight's newly leaked Name."
     },
     {
       "page": 14,
-      "source_span": "source/chapters/ch006.txt:L102-L107",
-      "story_job": "Give the choir its glory, then the punchline.",
-      "reader_enters_with": "Singing a real Name should have triggered it.",
-      "reader_leaves_with": "They sing the sacred Names of God in Pig Latin.",
+      "source_span": "source/chapters/ch006.txt:L72-L85",
+      "story_job": "Teach the Vanishing Name's exact complementary-situation rule so clearly — via Pittsburgh/Akron labs and San Antonio/Austin hooligans — that readers remember it cold in ch015.",
+      "reader_enters_with": "Aaron is about to teach a stolen Name.",
+      "reader_leaves_with": "The Vanishing Name teleports you into a complementary situation (lab to lab, hooligans to hooligans, and back again) and is strict UNSONG-bait.",
       "beats": [
-        "The chorus",
-        "Every Wednesday night"
+        "Aaron announces the three-week-old Vanishing Name to crowd awe",
+        "Rust Belt map: teleporting from a kabbalistic lab in Pittsburgh to an identical lab in Akron",
+        "San Antonio choir director teleports away from striped-shirt hooligans into plaid-shirt Austin hooligans",
+        "Second invocation returns her to San Antonio ('complement of the situation's complement'), so she uses pepper spray",
+        "Aaron leans sternly over the podium warning that the Name is verboten"
       ],
-      "tone": "Sublime, then ridiculous",
-      "info_density": "One splash, three captions, one last line.",
-      "handoff": "Ends the chapter. The next opens on Aaron's magazine essay."
+      "tone": "Showman's lecture, visual slapstick, then strict warning",
+      "info_density": "Medium-high: one rule proven twice so it is impossible to forget.",
+      "handoff": "Now the choir actually sings the Name."
+    },
+    {
+      "page": 15,
+      "source_span": "source/chapters/ch006.txt:L86-L101",
+      "story_job": "Explain why choirs sing Names (and why angels cannot), stage the joyful call-and-response, and let Ana wreck Aaron's focus with a Biblical whale pun.",
+      "reader_enters_with": "The Vanishing Name is dangerous to invoke, yet they are about to sing it.",
+      "reader_leaves_with": "Angels cannot sing Names, melodies help non-mnemonists memorize them, and Ana's telepathic heckling nearly derails Aaron right before the full chorus.",
+      "beats": [
+        "Aaron raises his hands: 27 humans + Pirindiel, angels cannot sing, freaky mnemonist setup",
+        "Six rapid call-and-response slivers (Asat! Zam! Rus!) ending on silent Pirindiel holding upside-down sheet music",
+        "Ana's bracketless telepathy crosses the room and stops Aaron mid-beat",
+        "Twin close-up whale-pun duel: Gospel according to Fluke vs. Epistle to Philemonstro",
+        "Flustered crimson Aaron dives frantically into the full chorus"
+      ],
+      "tone": "Rhythmic musical comedy disrupted by loving telepathic sabotage",
+      "info_density": "Light-medium: brisk call-and-response beats and punchy telepathy.",
+      "handoff": "Page turn: the whole room explodes into the full sung Name."
+    },
+    {
+      "page": 16,
+      "source_span": "source/chapters/ch006.txt:L102-L107",
+      "story_job": "Give the underground basement choir a moment of transcendent cathedral glory, then deflate it with the chapter's iconic Pig Latin punchline.",
+      "reader_enters_with": "If singing a real Name activates it, why didn't twenty people just vanish?",
+      "reader_leaves_with": "They disguise the Names with an easily reversible transformation — singing the transcendent Names of God in Pig Latin.",
+      "beats": [
+        "Full-bleed cathedral choir splash: golden music winds around Pirindiel's wings while Ana and Pirindiel watch with mouths closed, building through the 'day'/'asat' clue to 'A revolution was coming...'",
+        "Deadpan flat-lit inset of solemn Aaron turning sheet music: Pig Latin reveal"
+      ],
+      "tone": "Sublime cathedral awe snapping into absurd deadpan comedy",
+      "info_density": "One soaring splash with four paced captions, then one crisp closing punchline.",
+      "handoff": "Ends Chapter 2. The next chapter opens on Aaron's magazine essay."
     }
   ]
 }

@@ -1,0 +1,104 @@
+{
+  "art": "chapters/ch002/clean-art/page-016.png",
+  "script": ["ch002", 16],
+  "panels": [
+    [0, 0, 2048, 3072],
+    [1070, 2084, 1890, 2853]
+  ],
+  "keep_clear": [
+    [100, 910, 745, 1300],
+    [175, 1245, 500, 2175],
+    [565, 1145, 1350, 1650],
+    [625, 1650, 1005, 2810],
+    [1005, 1085, 1130, 1260],
+    [1165, 790, 1665, 1450],
+    [1380, 1090, 1510, 1265],
+    [1635, 1175, 1795, 1500],
+    [1710, 925, 1975, 1260],
+    [1385, 2165, 1580, 2395],
+    [1225, 2395, 1740, 2665]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "size": 38,
+      "lead": 44,
+      "at": [495, 756],
+      "tails": [
+        [225, 932],
+        [415, 908],
+        [585, 918]
+      ],
+      "tail_width": 28,
+      "bend": 0,
+      "lines": [
+        "♪ ASAT-ZAM-RUS-SHAN-SEVER-",
+        "LAS-KYON-DAL-ATHEN-TRY-",
+        "KOPHU-LI-MAR-TAN-DAY!"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [37, 2212],
+      "lines": [
+        "This was not the Vanishing Name.",
+        "It didn’t really end with “day”, and",
+        "it didn’t quite start with “asat”."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [37, 2386],
+      "lines": [
+        "In order to communicate a name",
+        "without activating it, you needed to",
+        "sing something that was almost,",
+        "but not quite, the real Name."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [37, 2598],
+      "lines": [
+        "There was already one such",
+        "transformation well-known to",
+        "every red-blooded American."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [37, 2766],
+      "lines": [
+        "A revolution was coming, and we",
+        "were going to be ready for it.",
+        "Nobody was going to get a",
+        "monopoly on the Divine",
+        "without fighting for it."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [1078, 2790],
+      "lines": [
+        "And that was why every Wednesday night the choir",
+        "of the Unitarian Church would meet in secret and sing",
+        "the hidden transcendent Names of God in Pig Latin."
+      ]
+    }
+  ]
+}

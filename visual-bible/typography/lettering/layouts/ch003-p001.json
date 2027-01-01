@@ -1,0 +1,343 @@
+{
+  "art": "chapters/ch003/clean-art/page-001.png",
+  "script": [
+    "ch003",
+    1
+  ],
+  "panels": [
+    [
+      109,
+      113,
+      1936,
+      2048
+    ],
+    [
+      109,
+      2085,
+      1152,
+      2959
+    ],
+    [
+      1189,
+      2085,
+      1936,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      400,
+      410,
+      675,
+      570
+    ],
+    [
+      705,
+      315,
+      1360,
+      740
+    ],
+    [
+      1155,
+      740,
+      1440,
+      1080
+    ],
+    [
+      295,
+      2245,
+      415,
+      2480
+    ],
+    [
+      460,
+      2350,
+      560,
+      2465
+    ],
+    [
+      605,
+      2380,
+      690,
+      2480
+    ],
+    [
+      740,
+      2350,
+      840,
+      2465
+    ],
+    [
+      880,
+      2245,
+      995,
+      2480
+    ],
+    [
+      570,
+      2610,
+      710,
+      2910
+    ],
+    [
+      1435,
+      2335,
+      1650,
+      2565
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "centred": true,
+      "at": [
+        753,
+        134
+      ],
+      "size": 40,
+      "lead": 48,
+      "lines": [
+        "“The Code Of The World”,",
+        "by Aaron Smith-Teller"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "centred": true,
+      "at": [
+        545,
+        876
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Published in the March 2017 issue",
+        "of the _Stevensite Standard_."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        136,
+        1110
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "The Talmud says that God created the Torah",
+        "nine hundred seventy-four generations before He",
+        "created the world. Generations of who, I don’t",
+        "know. The Talmud is kind of crazy."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1107,
+        1718
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "But the Torah is basically a few short stories about",
+        "Creation and the distant past followed by a long and",
+        "intricate biography of Moses. Why would God care",
+        "so much about one Israelite guy that He would",
+        "lovingly sketch out his story long before the first day",
+        "rose upon the universe in which that guy was to live?"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        118,
+        2060
+      ],
+      "size": 32,
+      "lead": 34,
+      "lines": [
+        "There’s another episode in",
+        "the Talmud, one where Moses",
+        "is ascending Mt. Sinai to",
+        "receive the Torah."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        202,
+        2306
+      ],
+      "size": 22,
+      "lead": 26,
+      "tail_from": [
+        250,
+        2320
+      ],
+      "tail": [
+        306,
+        2355
+      ],
+      "tail_width": 16,
+      "bend": 0,
+      "stands_for": "Who's he? Some random mortal nobody! We're angels! Give it to us!",
+      "lines": [
+        "WHO’S HE?"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        796,
+        2158
+      ],
+      "size": 23,
+      "lead": 27,
+      "tail_from": [
+        798,
+        2208
+      ],
+      "tail": [
+        786,
+        2342
+      ],
+      "tail_width": 18,
+      "bend": 0.0,
+      "stands_for": "",
+      "lines": [
+        "SOME RANDOM",
+        "MORTAL NOBODY!"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        628,
+        2292
+      ],
+      "size": 23,
+      "lead": 27,
+      "tail_from": [
+        628,
+        2322
+      ],
+      "tail": [
+        640,
+        2374
+      ],
+      "tail_width": 18,
+      "bend": 0.0,
+      "stands_for": "",
+      "lines": [
+        "WE’RE ANGELS!"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1036,
+        2160
+      ],
+      "size": 23,
+      "lead": 27,
+      "tail_from": [
+        996,
+        2198
+      ],
+      "tail": [
+        952,
+        2254
+      ],
+      "tail_width": 18,
+      "bend": 0.0,
+      "stands_for": "",
+      "lines": [
+        "GIVE IT TO US!"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        124,
+        2712
+      ],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "Moses argues that the",
+        "people of Israel are",
+        "sinful and so need it",
+        "more. The angels",
+        "accept his reasoning."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1202,
+        2002
+      ],
+      "size": 32,
+      "lead": 37,
+      "lines": [
+        "Moses _doesn’t_ say:"
+      ]
+    },
+    {
+      "voice": "speech",
+      "thought": true,
+      "fill": "cool",
+      "at": [
+        1565,
+        2198
+      ],
+      "size": 25,
+      "lead": 26,
+      "bubble": [
+        656,
+        178
+      ],
+      "tail": [
+        1642,
+        2362
+      ],
+      "lines": [
+        "UH, GUYS, HAVE YOU EVEN *READ* THE TORAH?",
+        "FOUR OF THE FIVE BOOKS ARE ABOUT ME, PERSONALLY.",
+        "THERE’S EVEN A PART WHERE GOD GIVES ME THE",
+        "TORAH, *IN* THE TORAH. HOW CAN YOU CHALLENGE",
+        "MY RIGHT TO MY OWN BIOGRAPHY?"
+      ],
+      "stands_for": "Uh, guys, have you even read the Torah? Four of the five books are totally about me, personally. There’s even a section describing how God gives me the Torah, in the Torah. How can you challenge my right to have my own biography?"
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1205,
+        2600
+      ],
+      "size": 32,
+      "lead": 33,
+      "lines": [
+        "The rabbis divide “Torah” into the historical Torah",
+        "(Moses’ life) and the legal Torah (the ritual code):",
+        "God wrote the legal Torah beforehand, and the",
+        "angels wanted it for themselves. That doesn’t work",
+        "either – it’s all rules about which animals to eat",
+        "and which close relatives are too close to have sex",
+        "with. Hardly something you need finished 974",
+        "generations before creating the world, or that",
+        "angels worry about. So what’s up?"
+      ],
+      "stands_for": "The rabbis explain this by dividing “Torah” into the historical Torah, meaning the records of Moses’ life – and the legal Torah, meaning the ritual code. God wrote the legal Torah beforehand. The angels wanted the legal Torah for themselves. But that doesn’t work either. Take a look at the legal Torah and it’s all sorts of rules about which kinds of animals to eat and which close relatives are too close to have sex with. This also seems like the sort of thing you don’t necessarily need to have finished 974 generations before you create the world. And it also seems like the sort of thing that angels don’t have to worry about. So what’s up?"
+    }
+  ]
+}

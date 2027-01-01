@@ -1,0 +1,51 @@
+{
+  "art": "chapters/ch003/clean-art/page-005.png",
+  "script": ["ch003", 5],
+  "panels": [
+    [0, 0, 2048, 3072]
+  ],
+  "keep_clear": [
+    [840, 350, 1200, 770],
+    [1510, 155, 1885, 525],
+    [150, 2190, 610, 2665],
+    [1045, 2055, 1955, 2965]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [84, 108],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "Understand the seed, and you",
+        "understand everything that",
+        "grows from it."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [1460, 700],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "This is the kabbalah.",
+        "The rest is just commentary."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [84, 2728],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "Super-important commentary.",
+        "The kind of commentary that’s the",
+        "difference between a sloughed-off",
+        "skin cell and a thinking brain."
+      ]
+    }
+  ]
+}

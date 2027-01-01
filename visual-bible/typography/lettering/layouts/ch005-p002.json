@@ -1,0 +1,222 @@
+{
+  "art": "chapters/ch005/clean-art/page-002.png",
+  "script": [
+    "ch005",
+    2
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1280
+    ],
+    [
+      109,
+      1316,
+      1004,
+      2265
+    ],
+    [
+      1042,
+      1316,
+      1934,
+      2265
+    ],
+    [
+      109,
+      2302,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      375,
+      440,
+      820,
+      645
+    ],
+    [
+      820,
+      320,
+      1280,
+      560
+    ],
+    [
+      1280,
+      175,
+      1810,
+      460
+    ],
+    [
+      515,
+      645,
+      810,
+      960
+    ],
+    [
+      1270,
+      695,
+      1580,
+      960
+    ],
+    [
+      200,
+      1710,
+      445,
+      1985
+    ],
+    [
+      690,
+      1625,
+      855,
+      1835
+    ],
+    [
+      1515,
+      1440,
+      1765,
+      1690
+    ],
+    [
+      1365,
+      1780,
+      1515,
+      2040
+    ],
+    [
+      1560,
+      1860,
+      1720,
+      2090
+    ],
+    [
+      800,
+      2305,
+      1215,
+      2770
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        58,
+        52
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "I looked up at the sign again.",
+        "It read CASH OR GOD"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1802,
+        1005
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "It’s a kabbalistic",
+        "protest.",
+        "Against a society",
+        "that thinks…"
+      ],
+      "tail_from": [
+        1655,
+        938
+      ],
+      "tail": [
+        1582,
+        902
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        556,
+        1478
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "You’re not a kabbalist.",
+        "If you were a kabbalist, you’d have more",
+        "respect! You can’t just go removing letters",
+        "from signs like that! Matthew 5:18: ‘Verily I",
+        "say unto you, not a single letter, nor even",
+        "a stroke of a letter, shall be removed",
+        "until all is fulfilled.’"
+      ],
+      "tail_from": [
+        665,
+        1612
+      ],
+      "tail": [
+        718,
+        1648
+      ],
+      "tail_width": 28,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1284,
+        1495
+      ],
+      "size": 26,
+      "lead": 31,
+      "lines": [
+        "Oh, you want to go there?",
+        "Matthew 16:4: ‘This evil",
+        "and adulterous generation",
+        "wants a sign, but no sign",
+        "shall be given to it.’"
+      ],
+      "tail_from": [
+        1455,
+        1555
+      ],
+      "tail": [
+        1525,
+        1572
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        360,
+        2366
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "I blinked."
+      ],
+      "stands_for": "I blinked. Maybe she was a kabbalist."
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1431,
+        2766
+      ],
+      "lines": [
+        "Maybe she _was_ a kabbalist."
+      ],
+      "stands_for": "",
+      "style": "parchment"
+    }
+  ]
+}

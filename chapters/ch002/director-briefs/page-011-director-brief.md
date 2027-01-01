@@ -1,73 +1,68 @@
 # Director Brief — ch002, Page 011
 
 ## Page purpose
-Explain UNSONG and the resistance in one image.
+Launch the two-track Security Speech (Part 1): contrast Aaron's polite 'Brother Aaron' cover rules with his brutal honest monologue on the Alcoholics Anonymous name game, Sentinel ear and forehead tattoos, and why Colorado probably wasn't carelessness.
 
-Emotional turn: Wonder, greed, control, defiance, then one small proud man.
+Emotional turn: Public calm and reassuring bureaucracy split-screened against bleak self-aware candor.
 
 ## Source trace
-- `source/chapters/ch006.txt:L62-L71`
-- Story beats: info-109
+- `source/chapters/ch006.txt:L50-L55`
+- Story beats: info-107, info-108
 
 ## Reference lock
 - Style guide: `visual-bible/style.md`
-- Style benchmark: `visual-bible/style-bakeoff/hybrid-blacksad-monstress-v2/scene-3-apollo8-omens.png` (painting style only: its wording, Pope and crystal sphere are out of date)
-- Don't use the choir style samples. They show Ana with black hair and Aaron without glasses, and they print a line that must stay hidden until page 14 of ch002.
-- Finished page to match: `chapters/ch002/finished-pages/page-001.png` (the web of cracks in panel 1)
-- Finished page to match: `chapters/ch002/finished-pages/page-007.png` (the lettering style, the basement, Erica and Ana)
-- Finished page to match: `chapters/ch002/finished-pages/page-008.png` (Pirindiel and the podium)
-- Character card: `visual-bible/characters/char-001/reference-card.png`
-- Aaron Smith-Teller: rumpled dark hair, black-framed glasses, slate-grey hoodie over a grey T-shirt, jeans. No lanyard in this chapter.
-- Setting set-012. Ornate explainer art: flat illuminated-manuscript and stained-glass style with gold leaf.
-- Setting set-005. Ithaca basement: low timber beams, copper pipes, amber hanging lamps, patched plaster, metal folding chairs, plain wooden podium. Match the room on ch002 page 7.
-- Target output: `chapters/ch002/finished-pages/page-011.png`
+- Style comes ONLY from `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png`, and `chapters/ch006/finished-pages/page-001.png` (ignore any baked-in lettering on finished pages).
+- Character references:
+  - `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller: rumpled dark brown hair, clean-shaven, **black-framed glasses ON in every panel**, open slate-grey zip hoodie over plain grey T-shirt, blue jeans, NO lanyard)
+  - `visual-bible/characters/char-003/reference-card.png` (UNSONG officer uniform/silhouette reference for the unrolled profile diagram in Panel 4)
+- Setting `set-005`: Canonical Ithaca basement per `visual-bible/seating/ch002-basement.md` — **flat worn hardwood plank floor** (NO dirt!), **hanging dark-metal dome pendant lamps** (NO glass bowl ceiling lamps!), **one canonical solid honey-oak wooden podium** centered at the North wall facing south (NO wide open-shelf cabinet!), rows of grey metal folding chairs facing north, **ZERO seated congregation behind Aaron's back** when looking north!
+- Art output, unlettered: `chapters/ch002/clean-art/page-011.png` (`2048 × 3072 px`, 2:3 vertical portrait)
+- Finished page, after lettering: `chapters/ch002/finished-pages/page-011.png`
 
 ## Page layout
-Portrait page at 2:3, like the finished pages, read left to right and top to bottom. Render at the largest size available, with a short edge of at least 2048 px. The user hasn't confirmed the trim yet (A4 or 2:3), so keep faces and lettering at least 5% inside every edge.
+Portrait 2:3 comic page (`2048 × 3072 px`), right-hand side, read left to right and top to bottom. Warm cream paper margins (`#F8F1E2`) and crisp dark ink gutters.
 
-One continuous stained-glass column divided by lead lines into four tiers, with a plain panel of Aaron beneath it.
+A shallow full-width header panel across the top, followed by two mirrored split-column rows pairing warm-amber spoken panels (LEFT) against cool slate-blue imagined panels (RIGHT).
 
-- Panel 1: full width, 22% of page height, from the top; tier of the column.
-- Panel 2: full width, 20% of page height, starting 22% down; tier of the column.
-- Panel 3: full width, 20% of page height, starting 42% down; tier of the column.
-- Panel 4: full width, 22% of page height, starting 62% down; tier of the column.
-- Panel 5: full width, 16% of page height, starting 84% down; plain, no ornament.
+- Panel 1: full width, 17% of page height, from the top.
+- Panel 2: left, 50% of page width, 38% of page height, starting 17% down; warm amber.
+- Panel 3: right, 50% of page width, 38% of page height, starting 17% down; cool slate-blue monochrome, visually mirroring Panel 2.
+- Panel 4: left, 50% of page width, 45% of page height, starting 55% down; warm amber, with unrolled parchment diagram inset.
+- Panel 5: right, 50% of page width, 45% of page height, starting 55% down; cool slate-blue monochrome, visually mirroring Panel 4.
 
-Page-turn hook: panel 5 must make the reader want to turn the page.
+Page-turn hook: Panel 5 ends on *"We could do everything by the book and all get arrested tomorrow"*, pulling the reader straight into Part 2 of the mirrored columns on Page 12.
 
 ## Panel directives
-Light and colour: Jewel-toned stained glass with gold leading; plain amber lamplight in the last panel.
+Light and colour: Warm basement amber across Panel 1 and the entire LEFT column (Panels 2 and 4); desaturated cool slate-blue monochrome across the entire RIGHT column (Panels 3 and 5) so spoken vs. imagined is unmistakable at a glance.
 
-- Panel 1: decorative tier, flat, stained-glass angle. Top tier: the cracked sky pours light, and ordinary people reach up as letters fall into their hands.
-- Panel 2: decorative tier, flat, stained-glass angle. Second tier: the same letters behind glass and velvet rope, tagged with prices. Tiny executives hold the keys.
-- Panel 3: decorative tier, flat, stained-glass angle. Third tier: a black seal, an aleph laid over the United Nations globe, with ranks of black uniforms beneath it.
-- Panel 4: decorative tier, flat, stained-glass angle. Bottom tier: small groups singing by lantern light, in a forest and in a cellar.
-- Panel 5: medium, eye-level angle. Small, plain panel: Aaron at a music stand, quietly pleased, a room of expectant faces. Acting: Aaron quietly proud, center.
+- Panel 1 (medium-wide, low angle looking NORTH-EAST): Canonical `set-005` — **flat worn hardwood plank floor** (NO dirt!), **hanging dark-metal dome pendant lamps** (NO glass bowls!), rows of grey metal chairs facing NORTH toward the **canonical solid wooden podium** at the North wall (not split facing each other!). Aaron (`char-001`, glasses ON, slate-grey hoodie) strides briskly up the center aisle with enormous outward confidence; behind his back, where only the reader sees, his hands are tightly clasped in nervous tension. Acting: Aaron false confidence, center.
+- Panel 2 (`RECOMPOSED` — LEFT, warm amber, medium, eye-level looking NORTH): Aaron standing politely at the **canonical `set-005` solid wooden podium**, calm, open-handed, reassuring. **CRITICAL FIX**: Directly behind him is **ONLY the warm-lit cracked cream North plaster wall**, dark timber beams, oxidized copper pipe, and hanging metal-shade lamp (**ZERO seated congregants behind his back!** No stray corner side tables; optional subtle blurred tops of front-row heads along the very bottom edge facing *toward* him). Acting: Aaron reassuring, center-left.
+- Panel 3 (`RECOMPOSED` — RIGHT, cool slate-blue monochrome, mirrored medium looking NORTH): Exact visual mirror of Panel 2 in cool slate-blue tones — honest Aaron slumped candidly over the **canonical `set-005` wooden podium** against ONLY the cool-toned **North cracked-plaster wall** (**ZERO audience behind him!**), waving a wry hand as he debunks their fake-anonymity game. Acting: Aaron bleakly honest, center-right.
+- Panel 4 (LEFT, warm amber, medium with unrolled diagram looking NORTH): Aaron lecturing earnestly at the canonical `set-005` wooden podium against the warm North plaster wall while an illustrated aged-parchment diagram unrolls beside him: a crisp anatomical profile of an UNSONG agent's head showing **distinct, cleanly formed, authentic Hebrew characters** inked BOTH **above the ear** (Sentinel Name) AND **across the forehead** (Names involved) — strictly authentic varied Hebrew letters (e.g., `ש ו מ ר` above the ear and `א מ ת ח י` across the forehead — ZERO repeated garbled pseudo-Hebrew!). Acting: Aaron lecturing, left.
+- Panel 5 (RIGHT, cool slate-blue monochrome, mirrored medium looking NORTH): Exact cool-blue mirror against the North plaster wall: honest Aaron at the canonical `set-005` wooden podium spreading his palms grimly while subtle dark silhouettes of an UNSONG raid shadow fall softly across the cool plaster behind him. Acting: Aaron grim, right.
 
-Continuity:
-- The falling letters of tier 1 are the same letters locked up in tier 2 and shared in tier 4.
-- The seal in tier 3 is an aleph (א) laid over the United Nations globe (source/chapters/ch023.txt:L31).
-- Cracks in the sky are a wide, fine web of thin gold lines spreading from one central hole, like cracked glass. They are never a lightning bolt with branches.
+## Staging
+- Strictly obey `visual-bible/seating/ch002-basement.md` (`set-005`) across all five panels: flat wooden plank floor, hanging dark-metal dome pendant lamps, canonical solid wooden podium facing south at the North wall, **ZERO seated congregation behind Aaron's back** in Panels 2–5.
+- Left column (Panels 2 & 4) = warm amber spoken reality; right column (Panels 3 & 5) = cool slate-blue imagined honesty.
+- In Panel 4's parchment diagram, Hebrew letters MUST appear cleanly both **above the ear** and **across the forehead** using authentic, well-formed Hebrew characters.
+- Programmatic lettering renders LEFT spoken lines in standard white speech balloons and RIGHT imagined lines in pale cool-blue (`fill="cool"`, `#E8F0F7`) scalloped thought clouds with circular thought dots.
 
 ## Text directives
-Letter only the words listed here, spelled exactly as shown, in this order. Letter everything in one clean, upright comic style. Copy capitals and small letters exactly as typed. Never put a line in all capitals unless it is typed that way here. Uriel is the only character who always speaks in capitals. Captions are clean warm parchment rectangles (`#F6ECD8`) with a thin dark border. Never cover a face, hand or key prop.
+These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They are not painted into the unlettered art layer.
 
-- Panel 1, 1 (top-left), Aaron, speech balloon: `We will now begin choir.`
-- Panel 1, 2 (middle-right), caption: `Fifty years ago, Apollo 8 cracked the sky open and people started discovering the Names of God.`
-- Panel 2, 1 (middle-left), caption: `A decade later, corporations started patenting them, demanding license fees for anyone who wanted to work miracles with them.`
-- Panel 3, 1 (middle-right), caption: `A decade after that they codified the whole system into international law and created UNSONG – the United Nations Subcommittee On Names of God – to enforce it.`
-- Panel 4, 1 (middle-left), caption: `People started asking: why are we allowing this?`
-- Panel 4, 2 (bottom-right), caption: `There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements.`
-- Panel 5, 1 (bottom-center), caption: `I was Choir Director and a leading scientific authority. That felt good.`
+- Panel 1, 1 (top-left), caption: `I was supposed to offer words on security. Me, the guy who had gotten a $70 fine earlier that day for using a Divine Name to wake me up because the coffee pot was empty.`
+- Panel 2, 1 (top-left), Aaron, speech balloon: `Hi. I'm Brother Aaron. The short version of our safety plan is that we are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.`
+- Panel 3, 1 (top-right), Aaron, imagined thought cloud (cool tint): `Hi. I'm Aaron Smith-Teller. I know we're not supposed to give out our full name at church, but since you know where I live and what I look like, it's kind of silly to haggle over full names, isn't it? We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection. If UNSONG ever really wants us, we're all fucked.`
+- Panel 4, 1 (top-left), Aaron, speech balloon: `Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear, and the Names involved tattooed on their foreheads, can track your location.`
+- Panel 4, 2 (bottom-left), Aaron, speech balloon: `In practice they rarely do, because a million people do that every day and they don't have a million agents or a million jail cells to put people in. But if a dozen people use all sorts of Names in the same spot every day, they know it's a place where singers hang out and then if they're bored then they come and raid you. This is probably what happened in Colorado.`
+- Panel 5, 1 (top-right), Aaron, imagined thought cloud (cool tint): `We have no idea who UNSONG can and can't track. The Coloradans weren't stupid enough to consistently use Names in their hideout because no one is that stupid. So something else went wrong. We could do everything by the book and all get arrested tomorrow.`
 
 ## Image2 prompt
-Monstress-first cinematic graphic novel art with refined fine-ink character drawing, natural over-the-shoulder and environmental camera blocking, and full-bleed anchor panels, painted in Juanjo Guarnido's bright, fresh, colorful European hand-painted watercolor palette on cold-press paper, without a dark yellow-sepia cast. Portrait comic page with warm cream paper margins and gutters. Layout: One continuous stained-glass column divided by lead lines into four tiers, with a plain panel of Aaron beneath it. Light and colour: Jewel-toned stained glass with gold leading; plain amber lamplight in the last panel. Panel 1 (full width, 22% of page height, from the top; tier of the column): Top tier: the cracked sky pours light, and ordinary people reach up as letters fall into their hands. Panel 2 (full width, 20% of page height, starting 22% down; tier of the column): Second tier: the same letters behind glass and velvet rope, tagged with prices. Tiny executives hold the keys. Panel 3 (full width, 20% of page height, starting 42% down; tier of the column): Third tier: a black seal, an aleph laid over the United Nations globe, with ranks of black uniforms beneath it. Panel 4 (full width, 22% of page height, starting 62% down; tier of the column): Bottom tier: small groups singing by lantern light, in a forest and in a cellar. Panel 5 (full width, 16% of page height, starting 84% down; plain, no ornament): Small, plain panel: Aaron at a music stand, quietly pleased, a room of expectant faces. Match these characters to their reference cards: Aaron Smith-Teller: rumpled dark hair, black-framed glasses, slate-grey hoodie over a grey T-shirt, jeans. No lanyard in this chapter. The falling letters of tier 1 are the same letters locked up in tier 2 and shared in tier 4. The seal in tier 3 is an aleph (א) laid over the United Nations globe. Cracks in the sky are a wide, fine web of thin gold lines spreading from one central hole, like cracked glass. They are never a lightning bolt with branches. Contemporary, realistic clothing for the period. Filigree only on magic, celestial machinery and telepathy. Letter everything in one clean, upright comic style. Copy capitals and small letters exactly as typed. Never put a line in all capitals unless it is typed that way here. Letter exactly the following, in reading order, and nothing else. Panel 1: top-left Aaron, speech balloon “We will now begin choir.”; middle-right caption “Fifty years ago, Apollo 8 cracked the sky open and people started discovering the Names of God.”. Panel 2: middle-left caption “A decade later, corporations started patenting them, demanding license fees for anyone who wanted to work miracles with them.”. Panel 3: middle-right caption “A decade after that they codified the whole system into international law and created UNSONG – the United Nations Subcommittee On Names of God – to enforce it.”. Panel 4: middle-left caption “People started asking: why are we allowing this?”; bottom-right caption “There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements.”. Panel 5: bottom-center caption “I was Choir Director and a leading scientific authority. That felt good.”. Output: `chapters/ch002/finished-pages/page-011.png`.
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing, mature semi-realistic adult faces (~6.7 heads tall), weathered cracked plaster and wood grain, and European hand-painted watercolor on cold-press paper with organic granulation, anchored to `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png`, and `chapters/ch006/finished-pages/page-001.png`. Portrait 2:3 comic page (`2048 × 3072 px`) with warm cream paper margins (`#F8F1E2`) and dark ink gutters. Layout: shallow full-width header panel across the top (17% height), then two mirrored split-column rows (Row 1: Panel 2 left 50% and Panel 3 right 50%, 38% height starting 17% down; Row 2: Panel 4 left 50% and Panel 5 right 50%, 45% height starting 55% down). Light and colour: warm amber basement light across Panel 1 and the entire LEFT column (Panels 2 and 4); desaturated cool slate-blue monochrome across the entire RIGHT column (Panels 3 and 5). Match Aaron Smith-Teller in every panel to `visual-bible/characters/char-001/reference-card.png` (rumpled dark brown hair, black-framed glasses ON, open slate-grey zip hoodie over plain grey tee, jeans, no lanyard). Canonical Ithaca basement (`set-005`): flat worn hardwood plank floor (never dirt), hanging dark-metal dome pendant lamps (never glass bowls or bare bulbs), one canonical solid honey-oak wooden podium centered at the North cracked-plaster wall. Panel 1 (full width, 17% height): Looking north-east; Aaron strides confidently up the center aisle across flat hardwood planks between rows of chairs facing north toward the solid wooden podium, hands clasped tightly behind his back where only the viewer sees. Panel 2 (left 50%, 38% height, warm amber): Looking NORTH; calm reassuring Aaron at the solid wooden podium with ONLY the warm cracked cream North plaster wall, beams, and hanging metal-shade lamp behind him (strictly ZERO congregation seated behind his back). Panel 3 (right 50%, 38% height, cool slate-blue mirror of Panel 2): Looking NORTH; honest Aaron slumped wryly over the identical solid wooden podium against ONLY the cool-blue North plaster wall (zero audience behind him). Panel 4 (left 50%, 45% height, warm amber): Looking NORTH; lecturing Aaron at the wooden podium against the North plaster wall beside an unrolled parchment diagram showing an UNSONG agent's head in clean profile (matching `visual-bible/characters/char-003/reference-card.png` black collar) with crisp, authentic, distinct Hebrew characters tattooed BOTH above the ear and across the forehead (zero garbled repeated glyphs). Panel 5 (right 50%, 45% height, cool slate-blue mirror of Panel 4): Looking NORTH; grim honest Aaron spreading his hands at the wooden podium against the cool North plaster wall with a moody shadowy raid silhouette suggested softly behind him. This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any speech balloons, thought clouds, caption boxes, empty frames, or sound effects (only the authentic Hebrew tattoo characters on the Panel 4 profile diagram appear inside the art). Where a reference page contains lettering, copy only its painting style. Reserve generous quiet wall space above and around Aaron's head in every mirrored column panel so the substantial verbatim dialogue fits comfortably without covering faces, hands, or the Panel 4 diagram: Panel 1 top-left 45% over ceiling/wall; Panel 2 top 40% over plain warm plaster; Panel 3 top 46% over plain cool plaster; Panel 4 top 30% and lower-left 34% over plaster keeping Aaron and the profile diagram crisp on the middle-right; Panel 5 top 44% over cool plaster. Output: `chapters/ch002/clean-art/page-011.png`.
 
 ## QC checklist
-- The four tiers can be understood from the pictures alone.
-- Price tags show symbols, not words.
-- Every listed word is present and correctly spelled, in the listed reading order, with nothing added.
-- In each panel, a reply never sits above or to the left of the line it answers.
-- Characters match their cards, and props match from panel to panel.
-- Page margins are cream, and full-bleed panels reach the edge.
-- Saved to `chapters/ch002/finished-pages/page-011.png` with a short edge of at least 2048 px.
+- Art: unlettered clean art (`2048 × 3072 px`) with zero painted balloons, thought clouds, or captions.
+- Art: Panel 1 has flat hardwood planks (no dirt), hanging dark-metal dome pendant lamps (no glass bowls), rows facing north, and the canonical solid wooden podium.
+- Art: Panels 2–5 show ONLY the North cracked-plaster wall behind Aaron (zero congregation behind his back!) and clear warm-left vs. cool-right color coding.
+- Art: Panel 4 parchment diagram clearly shows distinct authentic Hebrew letters BOTH above the ear AND across the forehead.
+- Lettering: full verbatim L50–L55 text — including `"Hi. I'm Brother Aaron"`, the Alcoholics Anonymous setup, ear & forehead tattoos, and Colorado tracking — renders cleanly to `chapters/ch002/finished-pages/page-011.png`.

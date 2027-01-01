@@ -1,0 +1,238 @@
+{
+  "art": "chapters/ch002/clean-art/page-009.png",
+  "script": [
+    "ch002",
+    9
+  ],
+  "panels": [
+    [
+      105,
+      0,
+      978,
+      2324
+    ],
+    [
+      1008,
+      105,
+      1943,
+      822
+    ],
+    [
+      1008,
+      852,
+      1943,
+      1635
+    ],
+    [
+      1008,
+      1665,
+      1943,
+      2324
+    ],
+    [
+      105,
+      2354,
+      1943,
+      2968
+    ]
+  ],
+  "keep_clear": [
+    [
+      290,
+      615,
+      540,
+      905
+    ],
+    [
+      275,
+      1200,
+      415,
+      1300
+    ],
+    [
+      175,
+      1850,
+      290,
+      2110
+    ],
+    [
+      1050,
+      325,
+      1295,
+      575
+    ],
+    [
+      1680,
+      400,
+      1815,
+      555
+    ],
+    [
+      1365,
+      965,
+      1560,
+      1185
+    ],
+    [
+      1395,
+      1465,
+      1545,
+      1562
+    ],
+    [
+      1325,
+      1775,
+      1595,
+      2005
+    ],
+    [
+      1225,
+      2055,
+      1700,
+      2215
+    ],
+    [
+      1625,
+      1720,
+      1915,
+      2140
+    ],
+    [
+      350,
+      2370,
+      970,
+      2955
+    ]
+  ],
+  "items": [
+    {
+      "voice": "verse",
+      "style": "ribbon",
+      "centred": true,
+      "size": 31,
+      "lead": 38,
+      "at": [
+        144,
+        36
+      ],
+      "lines": [
+        "Once to every man and nation comes the moment to decide,",
+        "In the strife of Truth with Falsehood, for the good or evil side;"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 37,
+      "at": [
+        124,
+        194
+      ],
+      "lines": [
+        "It was “The Present Crisis”, by James Russell",
+        "Lowell, Unitarian poet of the 1850s. Some say",
+        "that the Unitarians of old were not as badass as",
+        "they were today, but anyone who has read the",
+        "poetry of James Russell Lowell knows this is not",
+        "true. The Unitarians were always badass."
+      ]
+    },
+    {
+      "voice": "verse",
+      "style": "ribbon",
+      "centred": true,
+      "size": 31,
+      "lead": 38,
+      "at": [
+        1295,
+        134
+      ],
+      "lines": [
+        "I see around her throng Troops of beautiful,",
+        "tall angels, to enshield her from all wrong."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 38,
+      "at": [
+        1030,
+        870
+      ],
+      "lines": [
+        "PIRINDIEL: the lone angel in the room"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 35,
+      "at": [
+        1012,
+        1564
+      ],
+      "lines": [
+        "He had a kind of awkward deer-in-the-headlights look, as if",
+        "he was worried somebody was going to ask him to enshield",
+        "them from all wrong and he wasn’t going to know what to do."
+      ]
+    },
+    {
+      "voice": "verse",
+      "style": "ribbon",
+      "centred": true,
+      "size": 31,
+      "lead": 38,
+      "at": [
+        1018,
+        1786
+      ],
+      "bubble": [
+        300,
+        212
+      ],
+      "lines": [
+        "Truth forever",
+        "on the scaffold,",
+        "Wrong forever",
+        "on the throne."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "size": 32,
+      "lead": 37,
+      "at": [
+        1024,
+        2224
+      ],
+      "lines": [
+        "The system was evil. If it were not evil, it would not be the",
+        "system. The persecuted are righteous; if they were not",
+        "righteous, they would not be persecuted. Ana was the",
+        "Augustine Distinguished Scholar in Theodicy at Stanford",
+        "and she hated this stuff."
+      ]
+    },
+    {
+      "voice": "verse",
+      "style": "ribbon",
+      "centred": true,
+      "size": 31,
+      "lead": 38,
+      "at": [
+        1265,
+        2742
+      ],
+      "lines": [
+        "They enslave their children’s children",
+        "who make compromise with sin."
+      ]
+    }
+  ]
+}

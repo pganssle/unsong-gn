@@ -1,0 +1,405 @@
+{
+  "art": "chapters/ch005/clean-art/page-015.png",
+  "script": [
+    "ch005",
+    15
+  ],
+  "panels": [
+    [
+      112,
+      113,
+      1006,
+      1208
+    ],
+    [
+      1039,
+      113,
+      1934,
+      1208
+    ],
+    [
+      112,
+      1245,
+      1934,
+      2047
+    ],
+    [
+      0,
+      2088,
+      2048,
+      3072
+    ]
+  ],
+  "keep_clear": [
+    [
+      335,
+      345,
+      620,
+      665
+    ],
+    [
+      660,
+      475,
+      865,
+      710
+    ],
+    [
+      610,
+      715,
+      880,
+      845
+    ],
+    [
+      1130,
+      640,
+      1255,
+      765
+    ],
+    [
+      1290,
+      615,
+      1395,
+      725
+    ],
+    [
+      1460,
+      585,
+      1595,
+      710
+    ],
+    [
+      1605,
+      585,
+      1730,
+      715
+    ],
+    [
+      525,
+      1385,
+      815,
+      1705
+    ],
+    [
+      1135,
+      1300,
+      1495,
+      1680
+    ],
+    [
+      520,
+      2145,
+      850,
+      2545
+    ],
+    [
+      1225,
+      2190,
+      1560,
+      2575
+    ],
+    [
+      1110,
+      2580,
+      1365,
+      2800
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        348,
+        229
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "You! You need to join us!",
+        "You’re like, a real-life",
+        "freedom fighter! A martyr!",
+        "Like the Israelites at Masada!",
+        "You fought the law!"
+      ],
+      "tail_from": [
+        435,
+        318
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        455,
+        368
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        806,
+        288
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "And the law won.",
+        "Did Ana tell you where",
+        "she found me?",
+        "An old Cash for Gold shop",
+        "on Briar Street."
+      ],
+      "tail_from": [
+        785,
+        382
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        768,
+        474
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        346,
+        988
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "We need kabbalists.",
+        "Right now Ana is leading",
+        "the choir, but she’s an",
+        "amateur. You’re a professional.",
+        "Brian is moving out in a",
+        "few weeks. There will be a",
+        "room opening up."
+      ],
+      "tail_from": [
+        385,
+        862
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        405,
+        752
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        578,
+        926
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "I rolled my eyes until",
+        "it looked like I had",
+        "some kind of weird eye",
+        "movement disorder.",
+        "I stopped when I heard",
+        "“room opening up.”"
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1195,
+        435
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "How much",
+        "is rent?"
+      ],
+      "tail_from": [
+        1195,
+        490
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        1195,
+        635
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1665,
+        365
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "Oho, suddenly, interest.",
+        "Five hundred dollars",
+        "a month."
+      ],
+      "tail_from": [
+        1668,
+        440
+      ],
+      "tail_width": 24,
+      "bend": 0.06,
+      "tail": [
+        1665,
+        580
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1202,
+        1092
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "What’s the",
+        "catch?"
+      ],
+      "tail_from": [
+        1192,
+        1038
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        1182,
+        930
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1482,
+        1036
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "This was the Bay Area.",
+        "A rat-infested hovel",
+        "went into the four digits."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1718,
+        1428
+      ],
+      "size": 21,
+      "lead": 25,
+      "lines": [
+        "Ana’s family is very",
+        "wealthy and has kindly",
+        "albeit unknowingly",
+        "offered to subsidize",
+        "the rest of us."
+      ],
+      "tail_from": [
+        1580,
+        1476
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        1472,
+        1512
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        336,
+        1688
+      ],
+      "size": 22,
+      "lead": 26,
+      "lines": [
+        "I’m a grad student",
+        "at Stanford, and I tell",
+        "them I need the money",
+        "for room and board.",
+        "A few thousand."
+      ],
+      "tail_from": [
+        465,
+        1665
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        535,
+        1635
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        288,
+        2328
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "And they",
+        "believe you?"
+      ],
+      "tail_from": [
+        405,
+        2348
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        525,
+        2368
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1788,
+        2395
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "Well, it is the",
+        "Bay Area."
+      ],
+      "tail_from": [
+        1665,
+        2410
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        1555,
+        2425
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1600,
+        2850
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "She had a point. My",
+        "mind added: beautiful",
+        "and witty _and_ rich."
+      ]
+    }
+  ]
+}

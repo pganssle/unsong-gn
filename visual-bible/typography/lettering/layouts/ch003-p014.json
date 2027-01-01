@@ -1,0 +1,123 @@
+{
+  "art": "chapters/ch003/clean-art/page-014.png",
+  "script": ["ch003", 14],
+  "elsewhere": [
+    "He’d caused several earthquakes to make the stupid tectonic plates line up right. There had been that one time he had forgotten to turn off the rain and large parts of Belgium ended up underwater with a death toll in the hundreds of thousands."
+  ],
+  "panels": [
+    [113, 114, 1934, 1135],
+    [113, 1173, 1934, 1945],
+    [113, 1984, 1934, 2958]
+  ],
+  "keep_clear": [
+    [255, 255, 515, 455],
+    [625, 640, 760, 895],
+    [1115, 770, 1400, 1020],
+    [890, 1272, 1186, 1825],
+    [645, 1501, 1500, 1830],
+    [1575, 1465, 1815, 1840],
+    [815, 2045, 1145, 2555],
+    [480, 2555, 1620, 2905]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [134, 134],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "Okay, that was completely false."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [133, 984],
+      "size": 32,
+      "lead": 35,
+      "stands_for": "He’d smitten some towns that he thought ruined various pleasing symmetries on maps. He’d erased Taiwan when he couldn’t figure out how to debug it. There was that whole debacle with the Red Sea. He might have sort of kind of created the bubonic plague just to see if it would work (it had).",
+      "lines": [
+        "He’d smitten some towns that he thought ruined",
+        "various pleasing symmetries on maps. He’d erased",
+        "Taiwan when he couldn’t figure out how to debug it."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [1063, 648],
+      "size": 32,
+      "lead": 36,
+      "lines": ["Plus the debacle with the Red Sea..."],
+      "stands_for": ""
+    },
+    {
+      "voice": "caption",
+      "at": [1110, 1044],
+      "size": 32,
+      "lead": 35,
+      "lines": ["And he might have sort of kind of created the", "bubonic plague just to see if it would work (it had)."],
+      "stands_for": "",
+      "style": "parchment"
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [147, 1200],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "But he’d never killed a specific human."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [147, 1296],
+      "size": 32,
+      "lead": 35,
+      "lines": [
+        "Wait, no, that was also",
+        "completely false."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [147, 1430],
+      "size": 32,
+      "lead": 35,
+      "stands_for": "He’d smitten people who were using up too many system resources. Or who were trying to go into areas he hadn’t finished simulating at the necessary level of fidelity. And of course people who were boiling goats in their mothers’ milk. Or who were planning to boil goats in their mothers’ milk. Or who looked like the sort of people who might do that.",
+      "lines": [
+        "He’d smitten people who were",
+        "using up too many system",
+        "resources. Or who were trying",
+        "to go into areas he hadn’t",
+        "finished simulating at the",
+        "necessary level of fidelity."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [1192, 1204],
+      "size": 32,
+      "lead": 35,
+      "lines": ["And of course people who were boiling goats in", "their mothers’ milk. Or who were planning to boil", "goats in their mothers’ milk. Or who looked like", "the sort of people who might do that."],
+      "stands_for": ""
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "centred": true,
+      "at": [1083, 2906],
+      "size": 32,
+      "lead": 36,
+      "lines": [
+        "But he’d never killed an eight year old girl before.",
+        "Especially not one who could wiggle her ears."
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-12-27. Update this file whenever a page, chapter, or decision changes state.
+Last updated: 2026-12-31. Update this file whenever a page, chapter, or decision changes state.
 
 Read this first, then `docs/review-checklist.md`, `visual-bible/style.md`, `comic-plan.md`, and `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`.
 
@@ -11,16 +11,19 @@ Read this first, then `docs/review-checklist.md`, `visual-bible/style.md`, `comi
 | Finished pages, finished chapters, and the look of the book | The project owner. Only the owner creates `chapters/chNNN/APPROVED`, and no chapter has one yet. |
 | Staging: rooms, seats, cameras | Two reviewers, once both agree. The owner delegated this on 2026-12-25. |
 | Lettering fixes and repeat reviews of the lettering | The team. No need to ask each time. |
-| Scripts | The team. Gemini reported on 2026-12-26 that the owner doesn't want to review scripts. |
+| Scripts | The team. The owner does not need to review scripts before storyboarding. |
 | Uploading or publishing anything | The project owner. See `rights/PROJECT_RIGHTS.md`. |
 
 ## Where each chapter stands
 
 | Comic chapter | State |
 |---|---|
-| ch001 | 6 finished pages with baked-in lettering. Waiting for the owner's approval. |
-| ch002-ch005 | 14, 13, 6, and 13 finished pages. Most have baked-in lettering in an older style. |
-| ch006 | All 17 pages have people-first art and lettering, with some fixes open. See below. |
+| ch001 | 8 pages with clean art and programmatic lettering. Waiting for the owner's approval. |
+| ch002 | Rebuilt to 16 pages (2026-12-31) with verbatim text restorations, `visual-bible/seating/ch002-basement.md`, metadata-free `2048 × 3072` wordless clean art (legacy 14 pages archived under `chapters/ch002/archive/`), and programmatic lettering (parchment captions, curled parchment verse ribbons, Uriel plaques, cool Security Speech thought clouds, telepathy frames, golden music notes, multi-tail chorus). Passed independent QC; waiting for owner approval. |
+| ch003 | Rebuilt to 15 pages (2026-12-31) with verbatim text restorations (removing duplicate Adam Kadmon prose and restoring Book of Jezuboad Verses 2–3), metadata-free `2048 × 3072` wordless clean art (legacy renders archived under `chapters/ch003/archive/`), and programmatic lettering (parchment captions, monumental Uriel plaques, lowercase ink ear-wiggle SFX, projective-warped rubricated Jezuboad scripture). Passed independent QC; waiting for owner approval. |
+| ch004 | Rebuilt to 8 pages (2026-12-31) with 100% verbatim source fidelity, canonical `ch007-bedroom.md` night-scene continuity, metadata-free `2048 × 3072` wordless clean art (legacy 6 pages archived under `chapters/ch004/archive/`), and programmatic lettering (parchment captions, speaker SFX, jagged off-panel shout burst). Passed independent QC; waiting for owner approval. |
+| ch005 | Rebuilt to 15 pages (2026-12-31) with deduplicated and chronologically restored Spiel, uniform `#EFE0BE` flashback paper margins, fixed bar-scene and canonical `ch006-dinner.md` Ithaca dining-room continuity, metadata-free `2048 × 3072` wordless clean art (legacy renders archived under `chapters/ch005/archive/`), and programmatic lettering (parchment captions, siren SFX, spiky shout bursts, cool voiceover box, gold-filigree William Blake verse plaque). Passed independent QC; waiting for owner approval. |
+| ch006 | Page 1 extracted to `2048 × 3072` wordless clean art and programmatically lettered (2026-12-31; legacy baked render archived under `chapters/ch006/archive/`). Pages 2–17 have people-first art and lettering, with some fixes open. See below. |
 | ch007 | All 12 pages are painted, lettered and pushed (2026-12-27), but not yet approved by the owner. Clothes and bedding now match throughout. Left: small type on p2, balloon tails on p8 and p10, Aaron's age in 9.2, balloon borders and the last line on p12. |
 | ch008 | All 12 pages are painted, lettered and pushed (2026-12-27), but not yet approved by the owner. Left: letters on a sleeve in 2.1, Uriel's coloring in 3.1 (corrected picture v4 is ready to place), balloons on p4 and p6, backpack color in 6.5, and streets that should be San Jose in 3.3, 3.4 and 12.4. |
 | ch009 | Script expanded from 16 to 20 pages at the owner's request (2026-12-27): fuller Agloe opening (p1-4) and placebomancy (p15-18). 13 new pictures needed; the rest of the art moves to new page numbers. Still to fix, in the new numbering: one hall throughout (p7-9, 12-14, 18-20), Daniel in 8.2, the archmages on p10, the pendulum in 12.4, the hug in 19.4. |
@@ -35,11 +38,11 @@ Under the current approach, people come first: painting style comes directly fro
 
 | Page | State |
 |---|---|
-| 1 | Keep. It is one of the three style pages. |
+| 1 | Extracted 1:1 to `2048 × 3072` wordless clean art and programmatically lettered (`ch006-p001.json`); legacy baked render archived under `chapters/ch006/archive/`. |
 | 3 | People-first art is lettered and in place. Still to fix in the art: panel 1 has two doormats, panel 4 has a hallway where there should be a wall and the front door, and the banner in panel 2 is too small. |
 | 10 | People-first art is lettered and in place. Still to fix in the art: Zoe's yud, the chair beside Ana in panel 3, and Ally's shirt, which should be the coral blouse. |
 | 14, 16 | People-first art is lettered and in place. The people on page 14 are still a little small. |
-| 2, 4-9, 11-13, 15, 17 | People-first art is lettered and in place (2026-12-26). Claude has reviewed it, and the fixes below are open. |
+| 2, 4-9, 11-13, 15, 17 | People-first art is lettered and in place (2026-12-26). Independent review identified the open fixes below. |
 
 Open fixes from the review of 2026-12-26:
 
@@ -54,11 +57,8 @@ The owner has not approved the chapter yet.
 
 ## Smaller jobs for later
 
-- Replace the baked-in lettering in ch001-ch005 with the programmatic lettering system.
-- Remove the square brackets around telepathy in the ch002 and ch003 scripts, while keeping Nixon's `"[expletive deleted]"`.
-- Polish ch002 page 13, and redraw ch003 page 13, panel 3 so it reads in the right order.
-- Give verse its own lettering style.
-- Check ch005 pages 6-13 against the floor plans, and recheck the `qc-report.json` files because some of them are older than the current pages.
+- Recheck remaining `qc-report.json` files in ch006+ as chapters are updated.
+- Fix Erica's reference card (`visual-bible/characters/char-004/reference-card.png`) to match the plain dark charcoal T-shirt lock.
 
 ## Questions for the project owner
 

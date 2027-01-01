@@ -1,0 +1,212 @@
+{
+  "art": "chapters/ch005/clean-art/page-011.png",
+  "script": [
+    "ch005",
+    11
+  ],
+  "panels": [
+    [
+      108,
+      113,
+      932,
+      2025
+    ],
+    [
+      968,
+      113,
+      1934,
+      2025
+    ],
+    [
+      109,
+      2060,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      1470,
+      2335,
+      1800,
+      2620
+    ],
+    [
+      220,
+      880,
+      415,
+      1125
+    ],
+    [
+      475,
+      725,
+      675,
+      965
+    ],
+    [
+      760,
+      880,
+      920,
+      1110
+    ],
+    [
+      400,
+      1185,
+      635,
+      1345
+    ],
+    [
+      985,
+      980,
+      1145,
+      1165
+    ],
+    [
+      1220,
+      950,
+      1380,
+      1135
+    ],
+    [
+      1660,
+      650,
+      1855,
+      865
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        1625
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Stevens had been a Unitarian minister.",
+        "After President Cheney cracked down on the",
+        "church itself in the early part of the new millennium,",
+        "what was left of Unitarianism was almost",
+        "entirely Stevensite—little communities singing",
+        "the forbidden Names of God during services.",
+        "It was part prayer, part act of civil disobedience,",
+        "and part military training: people who really knew",
+        "the Names tended to be bad people to mess with."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        258,
+        545
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "You guys are",
+        "Unitarians?"
+      ],
+      "tail_from": [
+        285,
+        602
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        312,
+        868
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        648,
+        612
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "We’re the Unitarian *hub*.",
+        "For all of North San Jose.",
+        "And I run the Bay Area",
+        "Unitarian magazine.",
+        "*The Stevensite Standard*.",
+        "Listen!"
+      ],
+      "tail_from": [
+        615,
+        705
+      ],
+      "tail_width": 26,
+      "bend": 0.08,
+      "tail": [
+        605,
+        750
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        992,
+        134
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Then Erica launched into what I would always recognize",
+        "as The Spiel—her two-minute, seven-second pitch for",
+        "radical theological anarchism, perfected blind drunk,",
+        "on one foot, on a motorcycle, and this month, juggling:"
+      ],
+      "stands_for": "She stood on a chair, picked up three balls, and started giving what from then on I would always recognize as The Spiel. Roommates and intellectual fads would come and go in a puff of general embarrassment, but Erica had perfected her two-minute, seven-second pitch for radical theological anarchism—blind drunk, on one foot, driving a motorcycle, and this month, juggling:"
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1390,
+        515
+      ],
+      "size": 23,
+      "lead": 27,
+      "lines": [
+        "God is born free, but everywhere is in chains!",
+        "The Names, our birthright as children of Adam,",
+        "the patrimony which should have ensured us an age",
+        "of plenty like none other in human history,",
+        "have been stolen from us by corporations and",
+        "whored out to buy yachts for billionaires."
+      ],
+      "tail_from": [
+        1575,
+        605
+      ],
+      "tail_width": 26,
+      "bend": 0.08,
+      "tail": [
+        1662,
+        682
+      ]
+    },
+    {
+      "voice": "voiceover",
+      "at": [
+        132,
+        2082
+      ],
+      "size": 25,
+      "lead": 31,
+      "lines": [
+        "The Fertile Name brings forth grain from the earth,",
+        "speeding the growth of crops by nearly half.",
+        "Children in Ethiopia starve to death, and Ethiopian",
+        "farmers cannot use the Fertile Name to grow the corn",
+        "that would save them. Why not? Because Amalek holds the",
+        "patent and demands $800 up front from any farmer",
+        "who wants to take advantage of it."
+      ]
+    }
+  ]
+}

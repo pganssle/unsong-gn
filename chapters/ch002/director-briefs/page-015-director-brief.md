@@ -1,0 +1,78 @@
+# Director Brief — ch002, Page 015
+
+## Page purpose
+Explain why choirs sing Names (and why angels cannot), stage the joyful call-and-response, and let Ana wreck Aaron's focus with a Biblical whale pun.
+
+Emotional turn: Rhythmic concentration hilariously derailed by loving telepathic sabotage, launching headlong into the full chorus.
+
+## Source trace
+- `source/chapters/ch006.txt:L86-L101`
+- Story beats: info-106, info-111
+
+## Reference lock
+- Style guide: `visual-bible/style.md`
+- **Fresh authentic watercolor pass:** Anchor painting style strictly to `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png`, and `chapters/ch006/finished-pages/page-001.png` — genuine cold-press watercolor granulation, fine organic ink lines, and mature semi-realistic adult faces (avoiding any thick uniform outlines or glossy airbrushed shading!).
+- Character references:
+  - `visual-bible/characters/char-001/reference-card.png` (Aaron Smith-Teller: rumpled dark brown hair, **black-framed glasses ON**, open slate-grey zip hoodie over plain grey tee, jeans, NO lanyard)
+  - `visual-bible/characters/char-005/reference-card.png` (Pirindiel: towering, long golden hair, blue denim jacket over plain cream tee, folded pale wings, **MOUTH CLOSED — angels cannot sing the Names!**)
+  - `visual-bible/characters/char-002/reference-card.png` (Ana Thurmond: short 5'4", pale blonde hair in loose bun, pale blue eyes, cream cable-knit cardigan over plum top, thick brown book, **MOUTH CLOSED — does not sing!**)
+  - `visual-bible/characters/char-004/reference-card.png` (Erica Lowry, Panel 1 Row 1 left: tall, spiked dark crest, studded black leather jacket over **plain dark charcoal tee** with zero print/skull)
+  - `visual-bible/characters/char-010/reference-card.png` (Bill Dodd, Panel 1 Row 2 right-center: red plaid flannel over muted green tee, beside Karen Happick in auburn bob & olive-green jacket)
+- Setting `set-005`: Canonical Ithaca basement per `visual-bible/seating/ch002-basement.md` (flat hardwood planks, cracked cream plaster walls, dark timber joists, oxidized copper pipes, hanging dark-metal dome pendant lamps, canonical solid wooden podium at North wall, East tall bookcases, West high night window; **ZERO choir behind Aaron's back in Panels 3 and 5!**).
+- Art output, unlettered: `chapters/ch002/clean-art/page-015.png` (`2048 × 3072 px`, 2:3 vertical portrait)
+- Finished page, after lettering: `chapters/ch002/finished-pages/page-015.png`
+
+## Page layout
+Portrait 2:3 comic page (`2048 × 3072 px`), right-hand side, read left to right and top to bottom. Warm cream paper margins (`#F8F1E2`) and fine dark ink gutters.
+
+A wide choir view across the top, a horizontal strip of six rapid vertical call-and-response slivers, a split-depth telepathy panel across the middle, then two closing panels side by side at the foot.
+
+- Panel 1: full width, 23% of page height, from the top.
+- Panel 2: full width, 19% of page height, starting 23% down; six rapid narrow vertical slivers alternating left to right (conductor hand / singing mouths / conductor hand / singing mouths / conductor hand / singing mouths + silent Pirindiel).
+- Panel 3: full width, 25% of page height, starting 42% down.
+- Panel 4: left, 47% of page width, 33% of page height, starting 67% down.
+- Panel 5: right, 53% of page width, 33% of page height, starting 67% down.
+
+Page-turn hook: Crimson Aaron launches wildly into the full 15-syllable Vanishing Name at the bottom right, turning straight into the full-bleed cathedral choir splash on Page 16!
+
+## Panel directives
+Light and colour: Warm textured amber basement lamplight with faint delicate golden musical notes drifting in the air; soft pale-blue and warm-amber watercolor bridge lighting in Panel 3; crisp authentic European watercolor portraits in Panel 4.
+
+- Panel 1 (wide, from behind Aaron looking SOUTH): Canonical `set-005` — foreground shows Aaron (`char-001`, glasses visible in three-quarter back/profile, slate-grey hoodie) standing at the **canonical solid wooden podium** raising both conducting hands. Across the room facing him under **hanging dark-metal dome pendant lamps** sit the ~28 attendees: East tall wooden bookcases on the left, West high night window on the right; ~20 human singers draw breath (including tall Erica in Row 1 left in her plain dark charcoal tee, plus Karen & Bill in Row 2 right-of-center), while short blonde **Ana** (Row 2 right, holding her thick book) and towering winged **Pirindiel** (Row 4 back-right) sit quietly with **mouths CLOSED**. Acting: Aaron focused, foreground center.
+- Panel 2 (six rapid vertical slivers left to right): Slivers 1, 3, 5 show close dynamic beats of Aaron's conducting hand cueing the melody; slivers 2 and 4 show expressive close-ups of enthusiastic human choir singers' open mouths singing in harmony; sliver 6 shows choir mouths alongside **Pirindiel (`char-005`) sitting completely silent with his mouth CLOSED, earnest slightly puzzled brow, holding a hymn sheet unmistakably UPSIDE DOWN** (draw crisp inverted blank musical staves and upside-down treble clefs so the visual gag reads instantly without words!).
+- Panel 3 (`RECOMPOSED` — medium split-depth watercolor bridge, **NO choir behind Aaron's back!**): On the left half, non-singing **Ana (`char-002`)** sits peacefully in Row 2 turning a page of her thick brown book (**mouth CLOSED**, sly innocent glance); a luminous soft watercolor wash bridges smoothly across the center to the right half where rattled **Aaron (`char-001`, glasses ON)** freezes mid-beat at the canonical `set-005` wooden podium looking startled, with **ONLY the cracked cream North plaster wall, dark timber beams, oxidized copper pipes, and hanging metal-shade pendant lamps behind him** (**ZERO singing choir seated behind Aaron's back!** Optional blurred foreground backs of choir shoulders along the bottom edge facing *toward* him). Acting: Ana innocent smirk, left; Aaron rattled, right.
+- Panel 4 (twin close-up — **benchmark watercolor & clean art!**): Side-by-side mature semi-realistic European watercolor close-up portraits (`page-008` fine ink and textured cold-press washes — ZERO glossy/anime-leaning airbrushing!): triumphant smirking **Ana** on the left and blushing, cornered **Aaron** (glasses ON) on the right. **CRITICAL**: Paint **ZERO gold borders, filigree frames, or thought dots** into the clean art — leave generous clean warm watercolor wash above and around both heads so `letter_page.py` places Ana's pale-blue filigree frame (dots clearly pointing to **Ana**!) and Aaron's warm-cream filigree frame (dots clearly pointing to **Aaron**!) with zero ambiguity! Acting: Ana triumphant, left; Aaron cornered and blushing, right.
+- Panel 5 (`RECOMPOSED` — tight medium looking NORTH, **NO choir behind Aaron's back!**): Crimson-faced, flustered **Aaron (`char-001`, glasses ON, slate-grey hoodie)** at the canonical `set-005` wooden podium, arms flung wide conducting at breakneck speed as tiny wordless golden musical notes swirl around his hands — with **ONLY the cracked cream North plaster wall, dark timber joists, oxidized copper pipes, and hanging metal-shade pendant lamps behind him** (**ZERO singing choir behind his back!** Optional blurred foreground tops of waiting choir heads along the very bottom edge facing *toward* him). Acting: Aaron flustered and crimson, center.
+
+## Staging
+- Strictly follow `visual-bible/seating/ch002-basement.md` (`set-005`) across all panels: canonical wooden podium, hanging metal-shade dome pendants, East bookcases left / West night window right when looking south, **ONLY North plaster wall behind Aaron** in Panels 3 (right) and 5!
+- Pirindiel (Panels 1 & 2) and Ana (Panels 1, 3, 4) ALWAYS keep their mouths CLOSED (never singing).
+- Telepathy frames in Panels 3 and 4 are added programmatically with **ZERO square brackets `[ ]`** and clear thought dots pointing accurately to Ana (blue frame) and Aaron (cream frame).
+
+## Text directives
+These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They are not painted into the unlettered art layer. All telepathy lines have **ZERO square brackets `[ ]`**. Panel 2's six singing balloons carry golden `♪` music notes.
+
+- Panel 1, 1 (top-left), Aaron, speech balloon: `Let us learn the Vanishing Name.`
+- Panel 1, 2 (top-right), caption: `There were twenty-eight of us there; twenty-seven humans plus Pirindiel. Angels cannot sing the Names, and only twenty of the humans were up for participating.`
+- Panel 1, 3 (bottom-right), caption: `The Names of God are long and apparently meaningless. If you're not a freaky mnemonist like me, they're hard to remember. If you sing them to a melody, they'll stick with you longer.`
+- Panel 2, 1 (sliver 1), Aaron, song balloon: `♪ Asat!`
+- Panel 2, 2 (sliver 2), Choir, song balloon: `♪ ASAT!`
+- Panel 2, 3 (sliver 3), Aaron, song balloon: `♪ Zam!`
+- Panel 2, 4 (sliver 4), Choir, song balloon: `♪ ZAM!`
+- Panel 2, 5 (sliver 5), Aaron, song balloon: `♪ Rus!`
+- Panel 2, 6 (sliver 6), Choir, song balloon: `♪ RUS!`
+- Panel 3, 1 (top-left), Ana, telepathy frame (pale blue, no brackets): `You're going to finish this quickly, skip the food, and tell me how you'll become World Emperor soon, right?`
+- Panel 3, 2 (bottom-right), Aaron, telepathy frame (warm cream, no brackets): `Shhhh! I'm trying to concentrate!`
+- Panel 4, 1 (top-left), Ana, telepathy frame (pale blue, no brackets): `The Gospel according to Fluke`
+- Panel 4, 2 (bottom-right), Aaron, telepathy frame (warm cream, no brackets): `…um…Epistle to Philemonstro. Also, @#$% you.`
+- Panel 5, 1 (center-top), Aaron, song balloon: `Asat-zam…sorry…where were we?…Asat-zam-rus-shan-sever-las-kyon-dal-athen-try-kophu-li-mar-tan-day!`
+
+## Image2 prompt
+Monstress-first cinematic graphic novel art with refined fine-ink character drawing, mature semi-realistic adult faces (~6.7 heads tall), weathered cracked plaster and wood grain, and authentic hand-painted European watercolor on cold-press paper with organic granulation, anchored strictly to `chapters/ch002/finished-pages/page-008.png`, `chapters/ch005/finished-pages/page-006.png`, and `chapters/ch006/finished-pages/page-001.png` (fine ink lines and matte textured watercolor — never glossy or airbrushed shading!). Portrait 2:3 comic page (`2048 × 3072 px`) with warm cream paper margins (`#F8F1E2`) and dark ink gutters. Layout: wide choir panel across top (23% height), horizontal strip of six narrow vertical call-and-response slivers (19% height starting 23% down), full-width split-depth telepathy panel (25% height starting 42% down), and two closing panels side by side at the foot (Panel 4 left 47% width, Panel 5 right 53% width, 33% height starting 67% down). Match characters to their reference cards: Aaron Smith-Teller (`visual-bible/characters/char-001/reference-card.png`: black-framed glasses ON, slate-grey zip hoodie over plain grey tee, jeans, no lanyard); Pirindiel (`visual-bible/characters/char-005/reference-card.png`: towering, long golden hair, blue denim jacket, folded pale wings, MOUTH CLOSED); Ana Thurmond (`visual-bible/characters/char-002/reference-card.png`: short, pale blonde loose bun, pale blue eyes, cream cable-knit cardigan, thick brown book, MOUTH CLOSED); Erica Lowry (`visual-bible/characters/char-004/reference-card.png`: plain dark charcoal tee under studded black leather jacket); Bill Dodd (`visual-bible/characters/char-010/reference-card.png`: red plaid) and Karen Happick (auburn bob, olive-green jacket). Canonical Ithaca basement (`set-005`): flat hardwood planks, cracked cream plaster walls, dark timber joists, oxidized copper pipes, hanging dark-metal dome pendant lamps, canonical solid wooden podium at North wall, East tall bookcases, West high night window. Panel 1 (full width, 23% height): Wide shot looking SOUTH from behind Aaron raising both conducting hands at the solid wooden podium; East bookcases on left, West high night window on right, hanging metal-shade pendants, ~20 human singers drawing breath (including Erica front-left, Karen & Bill mid-right-center) while short Ana (Row 2 right, holding book) and towering Pirindiel (Row 4 back-right) keep mouths closed. Panel 2 (full width, 19% height): Six rapid vertical slivers alternating Aaron's cueing conductor hand (slivers 1, 3, 5) with open singing human choir mouths (slivers 2, 4, 6), with sliver 6 featuring silent Pirindiel (mouth closed, earnest slightly puzzled brow) holding an unmistakably upside-down hymn sheet showing clear inverted musical staves and upside-down treble clefs (zero lyrics or words). Panel 3 (full width, 25% height): Split-depth watercolor-bridge panel — on the left, non-singing Ana calmly turns a page of her book with a sly innocent smirk; across a soft amber-and-blue wash to the right, rattled Aaron freezes mid-beat at the solid wooden podium with ONLY the North cracked-plaster wall, timber beams, copper pipes, and hanging metal-shade lamps behind him (strictly ZERO singing choir behind Aaron's back; optional blurred foreground choir shoulders at bottom edge facing him). Panel 4 (left 47%, 33% height): Twin close-up in authentic textured European watercolor — triumphant smirking Ana on the left, blushing cornered Aaron (glasses ON) on the right, over clean calm watercolor wash (paint ZERO gold filigree borders or thought dots into the art!). Panel 5 (right 53%, 33% height): Tight medium shot looking NORTH at crimson-faced flustered Aaron at the solid wooden podium flinging both arms wide to conduct as tiny decorative golden musical notes swirl around him, with ONLY the North cracked-plaster wall, timber beams, copper pipes, and hanging metal-shade lamps behind him (strictly ZERO choir behind Aaron's back; optional blurred foreground choir heads at very bottom edge facing him). This is an unlettered art layer with clean quiet space reserved for programmatic post-lettering: wordless painted artwork, without any writing, speech balloons, song balloons, telepathy frames, gold borders, thought dots, caption boxes, or sound effects (keep Pirindiel's inverted sheet music strictly wordless staves/clefs). Where a reference page contains lettering, copy only its painting style. Reserve clean simple background areas clear of faces and hands: Panel 1 top-left 24%, top-right 34%, and bottom-right 28%; Panel 2 upper/lower alternating pockets across the six slivers; Panel 3 top-left 38% and lower-right 30% over soft wash/plaster; Panel 4 top-left 32% above Ana and lower-right 32% below/beside Aaron; Panel 5 top 38% full width over North plaster/beams above Aaron's head. Output: `chapters/ch002/clean-art/page-015.png`.
+
+## QC checklist
+- Art: unlettered clean art (`2048 × 3072 px`) in authentic cold-press watercolor texture matching `page-008.png` (zero painted gold frames, thought dots, balloons, or captions).
+- Art: Panels 3 and 5 place ONLY the North plaster wall/beams/pipes behind Aaron (zero singing choir behind his back!).
+- Art: Panel 2 sliver 6 clearly shows silent Pirindiel (mouth CLOSED) holding an unmistakably upside-down hymn sheet with inverted staves/clefs.
+- Art: Panel 4 faces are mature semi-realistic watercolor portraits (not glossy/airbrushed) with clean space for programmatic blue (Ana) and cream (Aaron) telepathy frames.
+- Lettering: restored `"Angels cannot sing the Names"` and `"freaky mnemonist"`, six `♪` song balloons, and four bracketless telepathy frames (dots accurately pointing to Ana vs. Aaron!) render cleanly to `chapters/ch002/finished-pages/page-015.png`.

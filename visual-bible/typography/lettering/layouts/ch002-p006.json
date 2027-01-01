@@ -1,0 +1,187 @@
+{
+  "art": "chapters/ch002/clean-art/page-006.png",
+  "script": [
+    "ch002",
+    6
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1061
+    ],
+    [
+      103,
+      1091,
+      822,
+      2007
+    ],
+    [
+      851,
+      1091,
+      1944,
+      2007
+    ],
+    [
+      103,
+      2038,
+      1944,
+      2971
+    ]
+  ],
+  "keep_clear": [
+    [
+      740,
+      190,
+      1765,
+      940
+    ],
+    [
+      500,
+      485,
+      565,
+      960
+    ],
+    [
+      650,
+      830,
+      900,
+      945
+    ],
+    [
+      260,
+      1360,
+      465,
+      1925
+    ],
+    [
+      870,
+      1350,
+      1940,
+      1580
+    ],
+    [
+      1510,
+      1545,
+      1585,
+      1670
+    ],
+    [
+      380,
+      2370,
+      1530,
+      2855
+    ],
+    [
+      1425,
+      2500,
+      1890,
+      2940
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        58,
+        56
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "“Jerusalem is builded as a city that",
+        "is in the public domain.” —",
+        "_kingjamesprogramming.tumblr.com_"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "centred": true,
+      "at": [
+        1580,
+        56
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "May 10, 2017. San Jose."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        36,
+        845
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Right down the road from",
+        "Berryessa Station there’s a",
+        "big house with a hidden",
+        "basement. We call it Ithaca."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        128,
+        1114
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "On Wednesday nights people from all",
+        "over the Bay Area gather in the basement",
+        "to hold the secret rites of a faith banned",
+        "throughout the civilized world."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        875,
+        1114
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "These were dangerous men. The enforcers of the Shrouded",
+        "Constitution have cracked the mobs, cracked the cartels, but these",
+        "men of the ratty t-shirts and faded jeans they have not cracked."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1439,
+        1906
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "Fanatical, implacable, deadly."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        698,
+        2872
+      ],
+      "size": 32,
+      "lead": 38,
+      "lines": [
+        "They were the Unitarian Universalist Church."
+      ]
+    }
+  ]
+}

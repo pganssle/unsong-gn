@@ -1,0 +1,276 @@
+{
+  "art": "chapters/ch005/clean-art/page-003.png",
+  "script": [
+    "ch005",
+    3
+  ],
+  "panels": [
+    [
+      109,
+      114,
+      1935,
+      1043
+    ],
+    [
+      109,
+      1082,
+      1005,
+      2143
+    ],
+    [
+      1040,
+      1082,
+      1935,
+      2143
+    ],
+    [
+      109,
+      2182,
+      1935,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      755,
+      280,
+      960,
+      515
+    ],
+    [
+      1095,
+      345,
+      1320,
+      555
+    ],
+    [
+      1060,
+      600,
+      1405,
+      900
+    ],
+    [
+      220,
+      1400,
+      600,
+      1875
+    ],
+    [
+      605,
+      1610,
+      990,
+      1695
+    ],
+    [
+      705,
+      1715,
+      880,
+      2025
+    ],
+    [
+      1440,
+      1310,
+      1830,
+      1700
+    ],
+    [
+      1315,
+      1580,
+      1440,
+      1740
+    ],
+    [
+      460,
+      2210,
+      810,
+      2585
+    ],
+    [
+      895,
+      2480,
+      1090,
+      2775
+    ],
+    [
+      1090,
+      2440,
+      1356,
+      2855
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        425,
+        275
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "But by removing the letter L,",
+        "you make “God” out of “gold”.",
+        "But the warning against idolatry in",
+        "Exodus 20:23 says ‘You shall not",
+        "make a god out of gold.’"
+      ],
+      "tail_from": [
+        645,
+        330
+      ],
+      "tail": [
+        742,
+        378
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1695,
+        535
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "But Exodus 25 says",
+        "that you shall take gold",
+        "and turn it unto",
+        "the Lord."
+      ],
+      "tail_from": [
+        1529,
+        481
+      ],
+      "tail": [
+        1343,
+        455
+      ],
+      "tail_width": 26,
+      "bend": 0.16
+    },
+    {
+      "voice": "speech",
+      "at": [
+        556,
+        1255
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "You have taken an L and an F. But if you map",
+        "the Latin alphabet to Hebrew gematria, L and F sum",
+        "to twenty-six. The Tetragrammaton also has a gematria",
+        "value of twenty six. So taking an L and an F is",
+        "mystically equivalent to taking the Name of God.",
+        "But the Third Commandment is ‘You shall not",
+        "take the Name of God in vain.’"
+      ],
+      "tail_from": [
+        520,
+        1388
+      ],
+      "tail": [
+        505,
+        1412
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1395,
+        1192
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "But the sound of L and F together",
+        "is ‘aleph’, and aleph is silent and represents",
+        "nothingness. So I have taken nothing."
+      ],
+      "tail_from": [
+        1500,
+        1265
+      ],
+      "tail": [
+        1525,
+        1300
+      ],
+      "tail_width": 26,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        295,
+        2325
+      ],
+      "size": 26,
+      "lead": 30,
+      "lines": [
+        "Tell it to",
+        "the cops."
+      ],
+      "tail_from": [
+        400,
+        2345
+      ],
+      "tail": [
+        468,
+        2368
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "sfx",
+      "colour": "siren",
+      "angle": 9,
+      "size": 90,
+      "swell": 0.16,
+      "at": [
+        1645,
+        2325
+      ],
+      "lines": [
+        "WEE-OOO—"
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        132,
+        2678
+      ],
+      "size": 32,
+      "lead": 34,
+      "lines": [
+        "She ran. She didn’t even take the ladder.",
+        "It wasn’t like I had even called the police.",
+        "Just a coincidence, if you believe in such things.",
+        "For some reason a cop with a siren was out there",
+        "at eleven PM, doing cop things, and she heard it",
+        "and ran away."
+      ]
+    },
+    {
+      "voice": "caption",
+      "style": "parchment",
+      "at": [
+        1366,
+        2790
+      ],
+      "size": 32,
+      "lead": 34,
+      "lines": [
+        "And I got to spend pretty much",
+        "every waking moment over the next",
+        "six months wondering who she was."
+      ]
+    }
+  ]
+}

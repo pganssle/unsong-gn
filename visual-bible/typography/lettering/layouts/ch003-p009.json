@@ -1,254 +1,162 @@
 {
- "art": "chapters/ch003/clean-art/page-009.png",
- "script": [
-  "ch003",
-  7
- ],
- "keep_clear": [
-  [
-   1260,
-   205,
-   1391,
-   384
+  "art": "chapters/ch003/clean-art/page-009.png",
+  "script": ["ch003", 9],
+  "panels": [
+    [110, 112, 1938, 821],
+    [110, 1234, 797, 2153],
+    [835, 1234, 1938, 2153],
+    [110, 2190, 1938, 2959]
   ],
-  [
-   891,
-   389,
-   949,
-   447
+  "keep_clear": [
+    [795, 385, 1085, 575],
+    [1225, 190, 1415, 395],
+    [255, 1795, 515, 1970],
+    [615, 1425, 795, 1705],
+    [1470, 1300, 1630, 1500],
+    [1160, 1680, 1320, 1830],
+    [1015, 1825, 1165, 2005],
+    [855, 2000, 1055, 2145],
+    [645, 2400, 960, 2595],
+    [1175, 2245, 1350, 2465],
+    [1485, 2480, 1615, 2610]
   ],
-  [
-   662,
-   1485,
-   795,
-   1681
-  ],
-  [
-   341,
-   1801,
-   410,
-   1860
-  ],
-  [
-   1510,
-   1331,
-   1613,
-   1493
-  ],
-  [
-   922,
-   2278,
-   1041,
-   2423
-  ],
-  [
-   469,
-   2594,
-   517,
-   2697
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [650, 232],
+      "size": 30,
+      "lead": 37,
+      "tail_from": [1100, 275],
+      "tail": [1215, 292],
+      "tail_width": 28,
+      "bend": 0,
+      "lines": [
+        "Um. That Is Not Really The Kind",
+        "Of Thing That I Do.",
+        "There Are Humans Who Do That, I Think."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [595, 550],
+      "size": 28,
+      "lead": 33,
+      "tail_from": [715, 515],
+      "tail": [835, 442],
+      "tail_width": 24,
+      "bend": -0.14,
+      "lines": [
+        "FATHER SAID IT",
+        "HAD TO BE YOU."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1768, 745],
+      "size": 36,
+      "lead": 42,
+      "lines": [
+        "I Am Busy."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [218, 1312],
+      "size": 28,
+      "lead": 33,
+      "tail_from": [228, 1364],
+      "tail": [248, 1598],
+      "tail_width": 22,
+      "bend": 0,
+      "lines": [
+        "PLEASE?"
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [434, 1545],
+      "size": 29,
+      "lead": 35,
+      "lines": [
+        "I Am Busy.",
+        "I Am Trying To",
+        "Fix Continental",
+        "Drift."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [288, 2052],
+      "size": 28,
+      "lead": 33,
+      "tail_from": [332, 1988],
+      "tail": [365, 1930],
+      "tail_width": 22,
+      "bend": 0,
+      "lines": [
+        "I…DIDN’T KNOW",
+        "IT WAS BROKEN."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1132, 1445],
+      "size": 26,
+      "lead": 32,
+      "lines": [
+        "It Has Been Broken For Five",
+        "Weeks And Five Days.",
+        "I Think It Broke When I Reloaded",
+        "New Zealand From A Backup Copy,",
+        "But I Do Not Know Why.",
+        "My Synchronization Was",
+        "Impeccable And The Change",
+        "Propagated Simultaneously",
+        "Across All Sephirot."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1632, 1995],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "I Think Somebody Boiled A Goat",
+        "In Its Mother’s Milk.",
+        "It Is Always That.",
+        "I Keep Telling People Not To",
+        "Do It, But Nobody Listens."
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [365, 2505],
+      "size": 28,
+      "lead": 33,
+      "tail_from": [545, 2480],
+      "tail": [685, 2450],
+      "tail_width": 24,
+      "bend": 0,
+      "lines": [
+        "IF YOU TEACH ME",
+        "THE KABBALAH, I COULD",
+        "TRY TO HELP YOU FIX",
+        "CONTINENTAL DRIFT."
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [1615, 2782],
+      "size": 28,
+      "lead": 34,
+      "lines": [
+        "No. I Work Celestial Kabbalah.",
+        "It Is Beyond The Reach Of Humans.",
+        "If You Tried To Touch The",
+        "Emanations Of The Higher Worlds,",
+        "They Would Pass Through Your",
+        "Hands Like Shadows."
+      ]
+    }
   ]
- ],
- "items": [
-  {
-   "voice": "uriel",
-   "from": [
-    1,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    7,
-    5,
-    8
-   ],
-   "at": [
-    639,
-    246
-   ],
-   "tail": [
-    1240,
-    338
-   ]
-  },
-  {
-   "voice": "speech",
-   "from": [
-    1,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    3,
-    4
-   ],
-   "at": [
-    560,
-    560
-   ],
-   "bend": -0.16,
-   "tail": [
-    872,
-    428
-   ]
-  },
-  {
-   "voice": "uriel",
-   "from": [
-    1,
-    "dialogue",
-    2
-   ],
-   "breaks": [
-    3
-   ],
-   "at": [
-    1752,
-    738
-   ]
-  },
-  {
-   "voice": "speech",
-   "from": [
-    3,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    1
-   ],
-   "at": [
-    212,
-    1290
-   ],
-   "tail": [
-    222,
-    1578
-   ],
-   "bend": 0.1
-  },
-  {
-   "voice": "uriel",
-   "from": [
-    3,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    3,
-    3,
-    2,
-    1,
-    1
-   ],
-   "at": [
-    444,
-    1520
-   ]
-  },
-  {
-   "voice": "speech",
-   "from": [
-    3,
-    "dialogue",
-    2
-   ],
-   "breaks": [
-    2,
-    3
-   ],
-   "at": [
-    300,
-    2078
-   ],
-   "tail": [
-    352,
-    1962
-   ]
-  },
-  {
-   "voice": "uriel",
-   "from": [
-    4,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    4,
-    3,
-    3,
-    4,
-    3,
-    3,
-    3
-   ],
-   "at": [
-    1120,
-    1470
-   ]
-  },
-  {
-   "voice": "uriel",
-   "from": [
-    4,
-    "dialogue",
-    1
-   ],
-   "breaks": [
-    3,
-    4,
-    3,
-    4
-   ],
-   "at": [
-    1662,
-    1994
-   ]
-  },
-  {
-   "voice": "uriel",
-   "from": [
-    5,
-    "dialogue",
-    0
-   ],
-   "breaks": [
-    5,
-    3,
-    3,
-    3,
-    3,
-    2
-   ],
-   "at": [
-    1614,
-    2410
-   ]
-  }
- ],
- "panels": [
-  [
-   106,
-   111,
-   1941,
-   822
-  ],
-  [
-   106,
-   1234,
-   800,
-   2154
-  ],
-  [
-   833,
-   1234,
-   1941,
-   2154
-  ],
-  [
-   106,
-   2189,
-   1941,
-   2960
-  ]
- ]
 }

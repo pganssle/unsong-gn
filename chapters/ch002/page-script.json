@@ -4,17 +4,17 @@
   "status": "draft_for_review",
   "source_page_story_plan": "chapters/ch002/page-story-plan.json",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 14,
-  "script_strategy": "Clarity before word count. Use the novel's own lines wherever they fit in a balloon, cut rather than rewrite, and let pictures carry what is cut. Each page lands one idea and one joke or turn.",
+  "actual_page_count": 16,
+  "script_strategy": "Clarity and prose fidelity before arbitrary word count. Preserve Scott Alexander's verbatim arguments, jokes, setups, and refrains across 16 pages so every cold-reader setup and comedic turn lands cleanly, while letting visual acting carry physical descriptions.",
   "critical_information": [
     {
       "id": "info-101",
-      "description": "By March 1969 the damage Apollo 8 did has spread to time and weather, and no one in government can explain it.",
+      "description": "By March 1969 the damage Apollo 8 did has spread to time (missing Tuesdays, third Friday) and weather (cathedral thunderheads and an impossible March Category 5 Gulf hurricane), and no human agency can explain it.",
       "source_span": "source/chapters/ch005.txt:L8-L42"
     },
     {
       "id": "info-102",
-      "description": "A disconnected prop phone rings at 7:38 PM, and the Archangel Uriel is on the line.",
+      "description": "A disconnected nuclear-hotline prop red phone rings at 7:38 PM, and the Archangel Uriel is on the line.",
       "source_span": "source/chapters/ch005.txt:L25-L50"
     },
     {
@@ -24,85 +24,86 @@
     },
     {
       "id": "info-104",
-      "description": "Unitarianism is banned, and its members meet in secret under the Ithaca house.",
-      "source_span": "source/chapters/ch006.txt:L8-L11"
+      "description": "Unitarianism is banned under the Shrouded Constitution, and a new counterculture breed of singers, cantors, open-sorcerors, and Marxist-Lurianists meets in secret under the Ithaca house, still burning despite the Gulf hurricane and duct-tape machinery of night.",
+      "source_span": "source/chapters/ch006.txt:L1-L11"
     },
     {
       "id": "info-105",
-      "description": "Erica leads the group. Ana, Aaron's telepathic partner, is a sceptical theodicy scholar.",
+      "description": "Erica Lowry leads the group (and is Ithaca's leaseholder and Ana's cousin). Ana Thurmond, Aaron's telepathic partner, is a sceptical Stanford theodicy scholar.",
       "source_span": "source/chapters/ch006.txt:L12-L45"
     },
     {
       "id": "info-106",
-      "description": "A real but ineffectual angel, Pirindiel, attends the meetings.",
-      "source_span": "source/chapters/ch006.txt:L27-L33"
+      "description": "A real but awkward angel, Pirindiel, attends the meetings; angels cannot sing the Names.",
+      "source_span": "source/chapters/ch006.txt:L27-L33, L87"
     },
     {
       "id": "info-107",
-      "description": "Five days earlier, a raid on a similar group in Denver left thirteen dead.",
-      "source_span": "source/chapters/ch006.txt:L47-L49"
+      "description": "Five days earlier, an UNSONG raid on a peaceful Unitarian cell in Denver left two UNSONG agents and eleven Unitarians dead after someone spoke the Tempestuous Name.",
+      "source_span": "source/chapters/ch006.txt:L46-L49"
     },
     {
       "id": "info-108",
-      "description": "UNSONG tracks protected Names through Sentinel tattoos, and Aaron breaks his own safety rules.",
+      "description": "UNSONG tracks protected Names through Sentinel ear tattoos and forehead Name tattoos; Aaron breaks his own safety rules; singers carry the Confounding Name and false leads; and Director-General Ngo is terrifying.",
       "source_span": "source/chapters/ch006.txt:L50-L61"
     },
     {
       "id": "info-109",
-      "description": "Names were discovered, then patented, then policed by UNSONG. Groups like this one steal and share them.",
-      "source_span": "source/chapters/ch006.txt:L63-L71"
+      "description": "Names were discovered after Apollo 8, patented by corporations, and policed by UNSONG; Reverend Stevens sparked Unitarian resistance groups that steal and teach Names in secret.",
+      "source_span": "source/chapters/ch006.txt:L62-L71"
     },
     {
       "id": "info-110",
-      "description": "The Vanishing Name teleports its speaker into a complementary situation.",
+      "description": "The Vanishing Name teleports its speaker into a complementary situation (Pittsburgh lab to Akron lab; San Antonio hooligans to Austin hooligans and back) and is strict UNSONG-bait.",
       "source_span": "source/chapters/ch006.txt:L72-L85"
     },
     {
       "id": "info-111",
-      "description": "Names are memorized by singing. Ana is waiting for Aaron's news.",
-      "source_span": "source/chapters/ch006.txt:L86-L102"
+      "description": "Names are memorized by singing melodies because most people are not freaky mnemonists like Aaron; angels cannot sing; Ana heckles Aaron telepathically during choir.",
+      "source_span": "source/chapters/ch006.txt:L86-L101"
     },
     {
       "id": "info-112",
-      "description": "The choir disguises Names in Pig Latin so that singing doesn't trigger them.",
-      "source_span": "source/chapters/ch006.txt:L103-L107"
+      "description": "The choir disguises Names in Pig Latin so singing them teaches the Name without activating it, preparing for a coming revolution against corporate monopolies on the Divine.",
+      "source_span": "source/chapters/ch006.txt:L102-L107"
     }
   ],
   "pages": [
     {
       "page": 1,
       "source_span": "source/chapters/ch005.txt:L3-L12",
-      "story_job": "Drop the reader into 1969: the sky is broken, time is misbehaving, and the President is baffled.",
+      "story_job": "Drop the reader into March 1969: the sky is broken, Tuesdays have vanished while factories kept running, and the President wakes to his third consecutive Friday.",
       "required_information": [
         "info-101"
       ],
       "reader_state": {
         "known_before": "Apollo 8 cracked the sky in 1968.",
-        "new_information": "The damage reached time itself: no Tuesdays, and this is the third Friday running.",
-        "open_question": "Can anyone in charge fix this?"
+        "new_information": "The damage reached time itself: missing Tuesdays with no memories, and a Chief of Staff call on Friday morning number three.",
+        "open_question": "Can anyone in charge fix or cover this up?"
       },
-      "information_density_goal": "Medium: one situation, stated plainly, with pictures carrying the strangeness.",
+      "information_density_goal": "Medium: one escalating situation stated plainly, with imagery carrying the strangeness.",
       "non_omittable_causality": [
-        "Apollo 8's collision broke the sky, and time started failing."
+        "Apollo 8's collision broke the sky, and time itself began failing."
       ],
       "source_lines": {
         "kept": [
           "Richard Nixon was confused and upset.",
           "Instead Apollo 8 had crashed into some kind of weird space glass, the sky was cracking open, the clouds were forming ominous patterns, and Tuesdays had stopped happening.",
-          "Today was a Friday, and it had happened three times."
+          "The factories had kept running. Lawns had been mowed. Some basic office work had even gotten done. But of the preceding twenty-four hours, no one had any memories.",
+          "Today was a Friday, and it had happened three times.",
+          "The President had gone to sleep Friday night, and woken up Friday morning to a call from the Chief of Staff telling him that everyone was very upset because it was Friday morning again and how was this happening?"
         ],
         "adapted": [
           "Trimmed: March 14, 1969. Washington, DC.",
           "Trimmed: He'd only been on the job six weeks, but he knew a president had to be ready for anything. “Anything” was supposed to mean economic downturns, or crime waves, or The Russians.",
-          "Trimmed: Everyone was very upset because it was Friday morning again and how was this happening?",
-          "The calendar with no Tuesday column is a visual for the three lost Tuesdays."
+          "The 6-column desk calendar (SUN MON WED THU FRI SAT, no Tuesday) visualizes the missing Tuesdays."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Establish the broken sky over Washington",
-          "visual_brief": "The White House at night, small beneath a vast sky split by glowing spiderweb cracks. One lit window.",
+          "visual_brief": "The White House at night, small beneath a vast indigo sky split by a fine glowing golden spiderweb of sky cracks. One lit window.",
           "dialogue": [],
           "captions": [
             {
@@ -121,7 +122,7 @@
         {
           "panel": 2,
           "story_function": "Nixon's expectations",
-          "visual_brief": "Nixon at the Oval Office desk with his head in one hand, briefing folders stacked in front of him.",
+          "visual_brief": "Nixon at the Oval Office desk with his head in one hand, briefing folders stacked in front of him, faint golden sky cracks visible outside the dark night windows behind him.",
           "dialogue": [],
           "captions": [
             {
@@ -135,12 +136,17 @@
         {
           "panel": 3,
           "story_function": "What he got instead",
-          "visual_brief": "Montage in one frame: a capsule against cracking glass, clouds curling into shapes, and a desk calendar whose Tuesday column is simply missing.",
+          "visual_brief": "Montage in one frame: the Apollo 8 capsule striking cracking space glass, clouds curling into ominous shapes, and a March 1969 desk calendar with six columns headed SUN MON WED THU FRI SAT (no Tuesday column) and empty date squares.",
           "dialogue": [],
           "captions": [
             {
               "text": "Instead Apollo 8 had crashed into some kind of weird space glass, the sky was cracking open, the clouds were forming ominous patterns, and Tuesdays had stopped happening.",
-              "purpose": "The list that ends on the joke",
+              "purpose": "Escalating list ending on the joke",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "The factories had kept running. Lawns had been mowed. Some basic office work had even gotten done. But of the preceding twenty-four hours, no one had any memories.",
+              "purpose": "Missing-Tuesdays payoff",
               "fidelity": "verbatim"
             }
           ],
@@ -149,7 +155,7 @@
         {
           "panel": 4,
           "story_function": "Friday, again",
-          "visual_brief": "Nixon in pajamas sits on the edge of his bed, phone to his ear. On the nightstand, a wind-up clock and a newspaper headed FRIDAY.",
+          "visual_brief": "Nixon in blue-striped pajamas sits on the edge of his bed in pale morning dawn light, phone to his ear. On the nightstand, a wind-up alarm clock (~7:05) and a single newspaper headed FRIDAY.",
           "dialogue": [],
           "captions": [
             {
@@ -158,9 +164,9 @@
               "fidelity": "verbatim"
             },
             {
-              "text": "Everyone was very upset because it was Friday morning again and how was this happening?",
-              "purpose": "Rising panic",
-              "fidelity": "trimmed"
+              "text": "The President had gone to sleep Friday night, and woken up Friday morning to a call from the Chief of Staff telling him that everyone was very upset because it was Friday morning again and how was this happening?",
+              "purpose": "Identifies the caller and rising panic",
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
@@ -170,56 +176,65 @@
     {
       "page": 2,
       "source_span": "source/chapters/ch005.txt:L13-L24",
-      "story_job": "Exhaust every human authority, so that only something inhuman is left to answer.",
+      "story_job": "Exhaust every human agency — from the CIA's Roswell denial to NASA, Defense, and the Bureau of Standards — so only something inhuman is left.",
       "required_information": [
         "info-101"
       ],
       "reader_state": {
-        "known_before": "Time is broken and the President wants it fixed.",
-        "new_information": "No agency has an answer. Nixon is sure the cracks in the sky are the cause.",
-        "open_question": "If the government can't explain it, who can?"
+        "known_before": "Time is broken and the President wants an official cover story.",
+        "new_information": "Roswell really was a weather balloon, Yestertoday broke timekeeping, and Nixon knows Apollo 8 hit something important.",
+        "open_question": "If no human agency can explain it, who can?"
       },
-      "information_density_goal": "Medium: quick two-man dialogue, then one montage.",
+      "information_density_goal": "Medium-high: crisp two-man farce, then an official montage and quiet turn.",
       "non_omittable_causality": [
-        "Nixon has run out of people to ask, so he is alone when the phone rings."
+        "Nixon asked the CIA for Roswell's cover-up department, discovered none exists, and ran out of human agencies to ask."
       ],
       "source_lines": {
         "kept": [
+          "He'd called the head of the CIA and asked him to get whatever department full of eggheads had covered up Roswell as a weather balloon, tell them to concoct some plausible story for whatever chronological tomfoolery was going on now.",
           "Mr. President, Roswell was a weather balloon. There was no cover-up. Our organization has no department dedicated to covering up inexplicable events.",
-          "Then he'd gone to NASA, the Department of Defense, and even the [expletive deleted] National Bureau of Standards, which was apparently in charge of timekeeping.",
-          "None of them had been any more help than the [expletive deleted] CIA.",
+          "Then he'd gone to NASA, the Department of Defense, and even the [expletive deleted] National Bureau of Standards, which was apparently in charge of timekeeping and which he hadn't even known [expletive deleted] existed until today.",
+          "The today before today. Yestertoday. [expletive deleted] [expletive deleted]. None of them had been any more help than the [expletive deleted] CIA.",
           "It was those cracks in the sky. He was sure of it. Apollo 8 had hit something important."
         ],
         "adapted": [
           "Trimmed: I'm the [expletive deleted] President, Helms! You don't have to lie to me! Get me your cover-up eggheads immediately!",
           "Trimmed: I'm sorry Mr. President, there's no such agency.",
           "Trimmed: [expletive deleted] [expletive deleted]. Get the [expletive deleted] out of here!",
-          "'[expletive deleted]' is lettered literally, as in the source."
+          "Every literal '[expletive deleted]' from the source is preserved verbatim."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Helms denies everything",
-          "visual_brief": "CIA director Helms stands before the desk, hands clasped, perfectly calm. Nixon leans across it at him.",
+          "visual_brief": "Daytime Oval Office with blue gold-bordered rug, brass mantel clock and glossy red phone on Nixon's desk. CIA Director Helms stands before the desk, hands clasped, completely unflappable. Nixon leans across at him.",
           "dialogue": [
             {
               "speaker": "helms",
+              "style": "speech",
               "text": "Mr. President, Roswell was a weather balloon. There was no cover-up. Our organization has no department dedicated to covering up inexplicable events.",
-              "purpose": "The calm denial",
+              "purpose": "The deadpan denial",
               "fidelity": "verbatim"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "He'd called the head of the CIA and asked him to get whatever department full of eggheads had covered up Roswell as a weather balloon, tell them to concoct some plausible story for whatever chronological tomfoolery was going on now.",
+              "purpose": "Cold-reader setup identifying Helms and the Roswell request",
+              "fidelity": "verbatim"
+            }
+          ],
           "sfx": []
         },
         {
           "panel": 2,
           "story_function": "Nixon isn't having it",
-          "visual_brief": "Nixon red-faced, finger jabbing. Helms hasn't moved.",
+          "visual_brief": "Nixon red-faced, finger jabbing across the desk. Helms hasn't moved a muscle.",
           "dialogue": [
             {
               "speaker": "char-006",
+              "style": "speech",
               "text": "I'm the [expletive deleted] President, Helms! You don't have to lie to me! Get me your cover-up eggheads immediately!",
               "purpose": "Running gag established",
               "fidelity": "trimmed"
@@ -231,18 +246,20 @@
         {
           "panel": 3,
           "story_function": "Helms is thrown out",
-          "visual_brief": "Helms at the door, still composed, as a folder flies past his ear.",
+          "visual_brief": "Wide Oval Office with blue gold-bordered rug and brass mantel clock still on Nixon's desk: Helms exits calmly at the door as a briefing folder flies past his ear.",
           "dialogue": [
             {
               "speaker": "helms",
+              "style": "speech",
               "text": "I'm sorry Mr. President, there's no such agency.",
-              "purpose": "Second denial",
+              "purpose": "Second calm denial",
               "fidelity": "trimmed"
             },
             {
               "speaker": "char-006",
+              "style": "speech",
               "text": "[expletive deleted] [expletive deleted]. Get the [expletive deleted] out of here!",
-              "purpose": "Payoff",
+              "purpose": "Comic blowup payoff",
               "fidelity": "trimmed"
             }
           ],
@@ -252,17 +269,17 @@
         {
           "panel": 4,
           "story_function": "Nobody knows",
-          "visual_brief": "A strip of baffled officials: NASA engineers, a general, and a Bureau of Standards man holding a very accurate clock.",
+          "visual_brief": "Borderless montage strip of baffled 1969 officials: NASA engineers with lunar models, a uniformed Pentagon General, and a National Bureau of Standards official holding a very accurate clock that shows the exact same time as the wall clock behind him.",
           "dialogue": [],
           "captions": [
             {
-              "text": "Then he'd gone to NASA, the Department of Defense, and even the [expletive deleted] National Bureau of Standards, which was apparently in charge of timekeeping.",
-              "purpose": "Every agency",
+              "text": "Then he'd gone to NASA, the Department of Defense, and even the [expletive deleted] National Bureau of Standards, which was apparently in charge of timekeeping and which he hadn't even known [expletive deleted] existed until today.",
+              "purpose": "Exhausting every agency",
               "fidelity": "verbatim"
             },
             {
-              "text": "None of them had been any more help than the [expletive deleted] CIA.",
-              "purpose": "No help",
+              "text": "The today before today. Yestertoday. [expletive deleted] [expletive deleted]. None of them had been any more help than the [expletive deleted] CIA.",
+              "purpose": "Yestertoday joke and dead end",
               "fidelity": "verbatim"
             }
           ],
@@ -271,12 +288,12 @@
         {
           "panel": 5,
           "story_function": "He looks up",
-          "visual_brief": "Nixon alone at the tall window, small, hands behind his back, lit by the glow of the cracks.",
+          "visual_brief": "Nixon alone from behind on the blue gold-bordered Oval Office rug before the three tall night windows, hands clasped behind his back, lit by one continuous glowing golden spiderweb of sky cracks stretching behind all three windows.",
           "dialogue": [],
           "captions": [
             {
               "text": "It was those cracks in the sky. He was sure of it. Apollo 8 had hit something important.",
-              "purpose": "The right answer",
+              "purpose": "The right intuition",
               "fidelity": "verbatim"
             }
           ],
@@ -287,49 +304,56 @@
     {
       "page": 3,
       "source_span": "source/chapters/ch005.txt:L25-L45",
-      "story_job": "Build the impossible phone, then ring it.",
+      "story_job": "Establish the disconnected nuclear-hotline prop phone, escalate the weather omens to Rocky Mountain cathedral clouds and a March Category 5 Gulf hurricane, then ring the phone.",
       "required_information": [
         "info-101",
         "info-102"
       ],
       "reader_state": {
-        "known_before": "Human institutions are useless.",
-        "new_information": "A phone that connects to nothing has rung three days running at the same minute.",
+        "known_before": "Human institutions have no answers.",
+        "new_information": "An unplugged toy red phone rings at 7:38 PM sharp while gothic thunderheads and an impossible March Gulf hurricane build.",
         "open_question": "Who is on the line?"
       },
-      "information_density_goal": "Medium-high: the phone's impossibility must be clear before it rings.",
+      "information_density_goal": "Medium-high: both the phone's impossibility and the Gulf hurricane canon setup must land cleanly.",
       "non_omittable_causality": [
-        "The phone is a prop with no line, so whatever is calling isn't using the phone system."
+        "The red phone is only a disconnected symbol of the US-Russia hotline, explaining both why Nixon called a Russian interpreter and why it cannot ring.",
+        "A March Category 5 hurricane forming in the Gulf of Mexico plants Uriel's permanent storm for later chapters."
       ],
       "source_lines": {
         "kept": [
           "For the past three todays, at 7:38 PM sharp, a red phone on his desk had started ringing.",
-          "It was a prop he kept on his desk to show reporters.",
-          "The red phone on his desk wasn't connected to a phone line.",
+          "This was worrying for two reasons. First, the red phone was the symbol of the nuclear hotline between the US and Russia.",
+          "Second, the red phone was the symbol of the nuclear hotline. It was a prop he kept on his desk to show reporters.",
+          "The red phone on his desk wasn't connected to a phone line and, as far as he knew, didn't even have a ringer in it.",
           "This isn't Russian.",
           "This isn't related to any language I know.",
           "I don't think this is a real language.",
           "The clouds were forming ominous patterns.",
-          "The man had clarified that he meant really ominous patterns.",
           "Some of the buttresses were starting to look like they might have gargoyles on them.",
+          "And before Nixon could say anything, the man had added that a Category 5 hurricane was forming in the Gulf of Mexico, and it was only March, and this literally never happened before July, and something was really wrong here…",
           "It was then, at 7:38 PM, that the red phone started ringing."
         ],
         "adapted": [
           "Trimmed: The second today, he'd called an interpreter to the Oval Office.",
           "Trimmed: I'm the [expletive deleted] President of the United States. Do you want me to [expletive deleted] tell you if it's a cold front or a warm front?",
-          "The first pick-up and the State Department analysis (L30, L33) are cut for pace."
+          "Trimmed: The man had clarified that he meant really ominous patterns. Big thunderstorms in the Rockies were starting to develop domes and minarets and flying buttresses."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "The red phone",
-          "visual_brief": "The red telephone on the desk, glossy and important. Behind it, a clock reads 7:38.",
+          "story_function": "The red phone and hotline setup",
+          "visual_brief": "Close insert of the glossy red rotary telephone on Nixon's dark desk. Behind it, the brass desk clock clearly reads 7:38.",
           "dialogue": [],
           "captions": [
             {
               "text": "For the past three todays, at 7:38 PM sharp, a red phone on his desk had started ringing.",
               "purpose": "The mystery",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "This was worrying for two reasons. First, the red phone was the symbol of the nuclear hotline between the US and Russia.",
+              "purpose": "First half of the double joke and setup for the Russian interpreter",
               "fidelity": "verbatim"
             }
           ],
@@ -338,16 +362,16 @@
         {
           "panel": 2,
           "story_function": "It isn't connected",
-          "visual_brief": "Behind the desk: the red phone's cord ends in mid-air, plugged into nothing.",
+          "visual_brief": "Low behind the desk in evening light (dark evening windows behind, edge of blue gold-bordered rug below): the red phone's cord ends in mid-air with an unplugged 4-prong plug dangling above the floor.",
           "dialogue": [],
           "captions": [
             {
-              "text": "It was a prop he kept on his desk to show reporters.",
-              "purpose": "Why it can't ring",
+              "text": "Second, the red phone was the symbol of the nuclear hotline. It was a prop he kept on his desk to show reporters.",
+              "purpose": "Double-meaning punchline",
               "fidelity": "verbatim"
             },
             {
-              "text": "The red phone on his desk wasn't connected to a phone line.",
+              "text": "The red phone on his desk wasn't connected to a phone line and, as far as he knew, didn't even have a ringer in it.",
               "purpose": "The impossible detail",
               "fidelity": "verbatim"
             }
@@ -357,22 +381,25 @@
         {
           "panel": 3,
           "story_function": "The interpreter gives up",
-          "visual_brief": "A Russian interpreter with the receiver at arm's length, brow furrowed. Nixon hovers.",
+          "visual_brief": "Evening Oval Office with dark night windows and faint golden sky cracks outside: a Russian interpreter holds the red receiver at arm's length, brow furrowed, while Nixon hovers impatiently.",
           "dialogue": [
             {
               "speaker": "interpreter",
+              "style": "speech",
               "text": "This isn't Russian.",
               "purpose": "Beat one",
               "fidelity": "verbatim"
             },
             {
               "speaker": "interpreter",
+              "style": "speech",
               "text": "This isn't related to any language I know.",
               "purpose": "Beat two",
               "fidelity": "verbatim"
             },
             {
               "speaker": "interpreter",
+              "style": "speech",
               "text": "I don't think this is a real language.",
               "purpose": "Beat three",
               "fidelity": "verbatim"
@@ -390,10 +417,11 @@
         {
           "panel": 4,
           "story_function": "The Weather Bureau reports",
-          "visual_brief": "The Weather Bureau man, clutching a folder of photographs, faces a scornful Nixon.",
+          "visual_brief": "Evening Oval Office with faint golden sky cracks outside the dark French doors: the anxious Weather Bureau Head clutches a folder of cloud photographs facing a scornful Nixon.",
           "dialogue": [
             {
               "speaker": "char-006",
+              "style": "speech",
               "text": "I'm the [expletive deleted] President of the United States. Do you want me to [expletive deleted] tell you if it's a cold front or a warm front?",
               "purpose": "Dismissal",
               "fidelity": "trimmed"
@@ -406,22 +434,27 @@
               "fidelity": "verbatim"
             },
             {
-              "text": "The man had clarified that he meant really ominous patterns.",
-              "purpose": "The correction",
-              "fidelity": "verbatim"
+              "text": "The man had clarified that he meant really ominous patterns. Big thunderstorms in the Rockies were starting to develop domes and minarets and flying buttresses.",
+              "purpose": "Escalation into the cloudscape",
+              "fidelity": "trimmed"
             }
           ],
           "sfx": []
         },
         {
           "panel": 5,
-          "story_function": "Cathedral clouds",
-          "visual_brief": "Full-width: a thunderhead over the Rockies grown into a gothic cathedral, with domes, minarets, flying buttresses, and faint gargoyles.",
+          "story_function": "Cathedral clouds and Gulf hurricane",
+          "visual_brief": "Full-bleed panoramic cloudscape over the Rocky Mountains: a towering thunderhead sculpted unmistakably into a gothic cathedral with domes, minarets, flying buttresses, and subtle dark gargoyle silhouettes perched along the buttresses.",
           "dialogue": [],
           "captions": [
             {
               "text": "Some of the buttresses were starting to look like they might have gargoyles on them.",
-              "purpose": "Deadpan escalation",
+              "purpose": "Deadpan visual payoff",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "And before Nixon could say anything, the man had added that a Category 5 hurricane was forming in the Gulf of Mexico, and it was only March, and this literally never happened before July, and something was really wrong here…",
+              "purpose": "Essential canon setup for Uriel's permanent Gulf hurricane",
               "fidelity": "verbatim"
             }
           ],
@@ -430,12 +463,12 @@
         {
           "panel": 6,
           "story_function": "It rings",
-          "visual_brief": "Tight on the red phone, shaking in its cradle. Both men stare at it.",
+          "visual_brief": "Crimson-backed lower-right inset: tight on the glossy red rotary phone shaking violently in its cradle, desk clock clearly reading 7:38, as Nixon and the Weather Bureau Head stare in disbelief behind it.",
           "dialogue": [],
           "captions": [
             {
               "text": "It was then, at 7:38 PM, that the red phone started ringing.",
-              "purpose": "Cliffhanger",
+              "purpose": "Page-turn cliffhanger",
               "fidelity": "verbatim"
             }
           ],
@@ -452,19 +485,19 @@
     {
       "page": 4,
       "source_span": "source/chapters/ch005.txt:L46-L50",
-      "story_job": "Uriel introduces himself: awesome, apologetic and administrative.",
+      "story_job": "Uriel introduces himself: awesome, apologetic, bureaucratic, and mostly metaphorical.",
       "required_information": [
         "info-102",
         "info-103"
       ],
       "reader_state": {
-        "known_before": "Something is calling on a phone that can't ring.",
-        "new_information": "An archangel runs the universe's machinery. It is badly damaged, and he is sorry.",
-        "open_question": "Did he say piano?"
+        "known_before": "Something is calling on a phone that cannot ring.",
+        "new_information": "The Archangel Uriel runs the universe's damaged machinery and compensated humanity with piano mastery.",
+        "open_question": "Did he really say every human can play the piano?"
       },
-      "information_density_goal": "One long speech given a whole page to breathe.",
+      "information_density_goal": "One monumental speech given a full splash to breathe, then two tight punchline insets.",
       "non_omittable_causality": [
-        "The machinery that ran the universe is broken, and Uriel can only contain the effects."
+        "The machinery of the universe is broken, Uriel is still mostly metaphorical, and he gave humanity piano mastery as compensation."
       ],
       "source_lines": {
         "kept": [
@@ -472,33 +505,36 @@
           "I AM WORKING TO CONTAIN THE EFFECTS, BUT AT THIS POINT MY POWER IS LIMITED BECAUSE I AM STILL MOSTLY METAPHORICAL.",
           "PLEASE INFORM EVERYONE THAT I REGRET THE INCONVENIENCE. AS COMPENSATION FOR YOUR TROUBLE, I HAVE GIVEN EVERY HUMAN THE ABILITY TO PLAY THE PIANO.",
           "No response.",
-          "The head of the Weather Bureau stared at the president shouting into a toy red telephone."
+          "The head of the Weather Bureau stared at the president shouting into a toy red telephone used as a prop for reporters and visibly unconnected to any phone line."
         ],
         "adapted": [
           "Trimmed: Wait just a moment here. Wait just an [expletive deleted] moment!",
-          "Golden letters pouring from the receiver give a visible form to a voice the source only describes as heard."
+          "Radiant golden celestial geometry and authentic Hebrew, Greek, and Latin letterforms visualize Uriel's voice without showing his body."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "The Archangel Uriel speaks",
-          "visual_brief": "Nixon holds the red receiver away from his ear. Gold inscribed light pours from it and fills the Oval Office with turning letters from many alphabets. Uriel himself isn't shown.",
+          "visual_brief": "Full-bleed Oval Office splash (blue gold-bordered rug, dark night windows on left with delicate golden sky cracks outside, arched bookcase, unplugged 4-prong red phone cord visibly resting on the desk): Nixon holds the red receiver away from his ear as golden inscribed light and a celestial ceiling mandala of authentic, cleanly formed Hebrew, Greek, and Latin letterforms pour out. Uriel himself is not shown.",
           "dialogue": [
             {
               "speaker": "char-008",
+              "style": "angelic",
               "text": "HELLO PRESIDENT NIXON. THIS IS THE ARCHANGEL URIEL. I APOLOGIZE FOR RECENT DISRUPTIONS. THE MACHINERY OF THE UNIVERSE HAS BEEN SEVERELY DAMAGED.",
               "purpose": "The reveal",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-008",
+              "style": "angelic",
               "text": "I AM WORKING TO CONTAIN THE EFFECTS, BUT AT THIS POINT MY POWER IS LIMITED BECAUSE I AM STILL MOSTLY METAPHORICAL.",
-              "purpose": "Limits and tone",
+              "purpose": "Limits and bureaucratic comedy",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-008",
+              "style": "angelic",
               "text": "PLEASE INFORM EVERYONE THAT I REGRET THE INCONVENIENCE. AS COMPENSATION FOR YOUR TROUBLE, I HAVE GIVEN EVERY HUMAN THE ABILITY TO PLAY THE PIANO.",
               "purpose": "The absurd gift",
               "fidelity": "verbatim"
@@ -510,10 +546,11 @@
         {
           "panel": 2,
           "story_function": "Nixon objects",
-          "visual_brief": "The light is gone. Nixon bellows into a dead toy.",
+          "visual_brief": "Lower-right inset in flat warm lamplight: the divine light is gone, and red-faced Nixon bellows furiously into the dead red handset.",
           "dialogue": [
             {
               "speaker": "char-006",
+              "style": "speech",
               "text": "Wait just a moment here. Wait just an [expletive deleted] moment!",
               "purpose": "Too late",
               "fidelity": "trimmed"
@@ -531,12 +568,12 @@
         {
           "panel": 3,
           "story_function": "How it looks from outside",
-          "visual_brief": "From behind the Weather Bureau man: the President, red in the face, and a phone whose cord goes nowhere.",
+          "visual_brief": "Lower-right inset over the Weather Bureau Head's shoulder matching Panel 1's Oval Office architecture (curved night windows with gold drapes / arched bookcase): Nixon shouts into the toy red phone while its unplugged cord dangles visibly off the desk.",
           "dialogue": [],
           "captions": [
             {
-              "text": "The head of the Weather Bureau stared at the president shouting into a toy red telephone.",
-              "purpose": "Perspective flip",
+              "text": "The head of the Weather Bureau stared at the president shouting into a toy red telephone used as a prop for reporters and visibly unconnected to any phone line.",
+              "purpose": "Deadpan perspective flip",
               "fidelity": "verbatim"
             }
           ],
@@ -547,18 +584,18 @@
     {
       "page": 5,
       "source_span": "source/chapters/ch005.txt:L51-L55",
-      "story_job": "Prove it's all true with one quiet, perfect joke.",
+      "story_job": "Prove Uriel's message is completely real with one quiet, flawless, profane punchline.",
       "required_information": [
         "info-103"
       ],
       "reader_state": {
         "known_before": "Uriel claims every human can now play the piano.",
-        "new_information": "It's true, so everything else he said must be too.",
+        "new_information": "Nixon plays Bach flawlessly, proving everything Uriel said is true.",
         "open_question": "What does the world look like after fifty years of this?"
       },
-      "information_density_goal": "Sparse. Let the walk and the music take the room.",
+      "information_density_goal": "Sparse. Let silence and music carry the room.",
       "non_omittable_causality": [
-        "Nixon plays perfectly, which proves the voice was real."
+        "Nixon plays Bach Concerto I in D Minor flawlessly, proving the voice on the toy phone was real."
       ],
       "source_lines": {
         "kept": [
@@ -568,25 +605,27 @@
           "[expletive deleted]."
         ],
         "adapted": [
-          "Musical notation curling into the cracks of the sky is an added image."
+          "Decorative golden musical notation streaming up through the East Room windows toward the cracked sky visualizes the concerto."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "A polite exit",
-          "visual_brief": "Nixon straightens his tie. The Weather Bureau man nods too quickly.",
+          "visual_brief": "Oval Office (blue gold-bordered rug, fine golden sky cracks outside all three dark night windows): Nixon straightens his tie stiffly while the Weather Bureau Head nods far too quickly.",
           "dialogue": [
             {
               "speaker": "char-006",
+              "style": "speech",
               "text": "Excuse me just a minute.",
               "purpose": "Restraint",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-007",
+              "style": "speech",
               "text": "Of course.",
-              "purpose": "Restraint returned",
+              "purpose": "Polite alarm",
               "fidelity": "verbatim"
             }
           ],
@@ -596,7 +635,7 @@
         {
           "panel": 2,
           "story_function": "The walk",
-          "visual_brief": "A silent strip: Nixon alone in the long White House corridor, cracked-sky light through each window.",
+          "visual_brief": "Silent borderless strip: Nixon walks alone down the long nightlit White House corridor while one vast distant golden spiderweb of sky cracks stretches continuously behind every tall corridor window.",
           "dialogue": [],
           "captions": [],
           "sfx": []
@@ -604,7 +643,7 @@
         {
           "panel": 3,
           "story_function": "The concerto",
-          "visual_brief": "The East Room at night: Nixon at Roosevelt's great Steinway, hands flying, eyes wide. Notation streams up through the windows toward the glowing cracks.",
+          "visual_brief": "Full-bleed East Room at night: Nixon sits at Franklin Roosevelt's eagle-legged gilded Steinway on the polished hardwood floor, hands flying, eyes widened in quiet astonishment as decorative golden musical notation curls upward toward one vast continuous spiderweb of sky cracks spanning all three tall night windows.",
           "dialogue": [],
           "captions": [
             {
@@ -618,12 +657,13 @@
         {
           "panel": 4,
           "story_function": "The President comments",
-          "visual_brief": "Close on Nixon's face over his own still hands.",
+          "visual_brief": "Small lower-right inset: close on Nixon's stunned, deadpan face above his own still hands resting on an accurately spaced piano keyboard (alternating groups of 2 and 3 black keys).",
           "dialogue": [
             {
               "speaker": "char-006",
+              "style": "speech",
               "text": "[expletive deleted].",
-              "purpose": "Punchline",
+              "purpose": "Interlude punchline",
               "fidelity": "verbatim"
             }
           ],
@@ -634,55 +674,55 @@
     },
     {
       "page": 6,
-      "source_span": "source/chapters/ch006.txt:L6-L11",
-      "story_job": "Introduce Ithaca and sell its members as dangerous fanatics, then reveal who they are.",
+      "source_span": "source/chapters/ch006.txt:L1-L10",
+      "story_job": "Open Chapter 2 with the epigraph and canonical Ithaca house, build up its basement dwellers as terrifying fanatics, and deflate the joke into the Unitarian Universalist Church.",
       "required_information": [
         "info-104"
       ],
       "reader_state": {
-        "known_before": "The world has been strange since 1969. Aaron is on his way home from his discovery.",
-        "new_information": "Unitarians are an outlawed resistance, and they look like programmers.",
-        "open_question": "What do they do down there?"
+        "known_before": "The world has lived under the cracked sky since 1969; Aaron just came home from his workday discovery.",
+        "new_information": "Outlawed Unitarians meet in secret beneath Ithaca — and look like awkward Silicon Valley nerds.",
+        "open_question": "What kind of movement is this underground church?"
       },
-      "information_density_goal": "Medium: narration plays straight against ordinary pictures.",
+      "information_density_goal": "Medium: straight narration played against mundane visual comedy.",
       "non_omittable_causality": [
-        "The faith is banned, so everyone in this basement is risking arrest."
+        "The Unitarian Universalist Church is banned under the Shrouded Constitution, so everyone gathering under Ithaca is risking arrest."
       ],
       "source_lines": {
         "kept": [
-          "There's a big house with a hidden basement.",
-          "We call it Ithaca.",
           "On Wednesday nights people from all over the Bay Area gather in the basement to hold the secret rites of a faith banned throughout the civilized world.",
           "These were dangerous men. The enforcers of the Shrouded Constitution have cracked the mobs, cracked the cartels, but these men of the ratty t-shirts and faded jeans they have not cracked.",
           "Fanatical, implacable, deadly.",
           "They were the Unitarian Universalist Church."
         ],
         "adapted": [
+          "Formatted: “Jerusalem is builded as a city that is in the public domain.” — kingjamesprogramming.tumblr.com",
           "Trimmed: May 10, 2017. San Jose.",
-          "The thriller lighting that drops away on the last panel is an added visual joke."
+          "Trimmed: Right down the road from Berryessa Station there's a big house with a hidden basement. We call it Ithaca.",
+          "The thriller chiaroscuro dropping into plain warm light (and the deadpan juice box) is a visual joke honoring the prose's deadpan reveal."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Ithaca from the street",
-          "visual_brief": "A big, slightly shabby San Jose house at nightfall, warm windows, bikes on the porch, faint cracks in the sky above the streetlights.",
+          "visual_brief": "Full-bleed twilight exterior of the canonical Ithaca house (matching ch011/p3: big two-story San Jose house with tan horizontal clapboard siding, steep dark-grey roof, prominent front attic gable with paired double window, brick chimney on right slope, wide covered front porch with square wooden posts and bicycles, warm glowing windows, streetlights, and fine golden spiderweb sky cracks high above).",
           "dialogue": [],
           "captions": [
+            {
+              "text": "“Jerusalem is builded as a city that is in the public domain.” — kingjamesprogramming.tumblr.com",
+              "purpose": "Chapter 2 epigraph",
+              "fidelity": "verbatim"
+            },
             {
               "text": "May 10, 2017. San Jose.",
               "purpose": "Place and date",
               "fidelity": "trimmed"
             },
             {
-              "text": "There's a big house with a hidden basement.",
-              "purpose": "Hook",
-              "fidelity": "verbatim"
-            },
-            {
-              "text": "We call it Ithaca.",
-              "purpose": "The name",
-              "fidelity": "verbatim"
+              "text": "Right down the road from Berryessa Station there's a big house with a hidden basement. We call it Ithaca.",
+              "purpose": "Location hook and house name",
+              "fidelity": "trimmed"
             }
           ],
           "sfx": []
@@ -690,12 +730,12 @@
         {
           "panel": 2,
           "story_function": "Down the stairs",
-          "visual_brief": "Aaron, glasses and backpack, joins a line of men in hoodies filing down a narrow basement stair.",
+          "visual_brief": "High angle looking down the narrow enclosed wooden basement stairs into canonical set-005: Aaron (glasses on, slate-grey zip hoodie, dark backpack, no lanyard) and hooded Silicon Valley men unmistakably walking downward toward the warm amber light below.",
           "dialogue": [],
           "captions": [
             {
               "text": "On Wednesday nights people from all over the Bay Area gather in the basement to hold the secret rites of a faith banned throughout the civilized world.",
-              "purpose": "The stakes",
+              "purpose": "Stakes",
               "fidelity": "verbatim"
             }
           ],
@@ -704,7 +744,7 @@
         {
           "panel": 3,
           "story_function": "Dangerous men",
-          "visual_brief": "Low angle, hard shadow: a row of hooded figures like a terrorist cell. One is holding a juice box.",
+          "visual_brief": "Low angle, moody European watercolor chiaroscuro inside canonical set-005 beneath dark timber beams, copper pipes, and hanging dark-metal dome pendant lamps: four or five men in hoodies, ratty T-shirts, and faded jeans striking deadpan intimidating poses, while one calmly sips from a tiny juice box with a straw.",
           "dialogue": [],
           "captions": [
             {
@@ -714,7 +754,7 @@
             },
             {
               "text": "Fanatical, implacable, deadly.",
-              "purpose": "The wind-up",
+              "purpose": "Comic wind-up",
               "fidelity": "verbatim"
             }
           ],
@@ -723,7 +763,7 @@
         {
           "panel": 4,
           "story_function": "The reveal",
-          "visual_brief": "Same people, plain light: unfolding metal chairs, a snack table, someone looking for an outlet.",
+          "visual_brief": "Same four or five men in identical clothes in plain even warm light inside canonical set-005 (hardwood plank floor, hanging metal-shade pendant lamps, East tall wooden bookcases, SE snack table with red-and-white checkered cloth and coffee urn, one man crouching by the East-South timber post wall outlet, others unfolding grey metal folding chairs).",
           "dialogue": [],
           "captions": [
             {
@@ -738,44 +778,139 @@
     },
     {
       "page": 7,
+      "source_span": "source/chapters/ch006.txt:L11",
+      "story_job": "Deliver the Ginsberg 'angel-headed hipsters' montage connecting sky cracks, Reverend Stevens, the Shrouded Constitution, the Gulf hurricane, and the duct-tape-and-bubble-gum machinery of night before returning to Ithaca's warm basement.",
+      "required_information": [
+        "info-104"
+      ],
+      "reader_state": {
+        "known_before": "Unitarians are an outlawed underground faith that looks harmless on the surface.",
+        "new_information": "These counterculture singers, cantors, open-sorcerors, and Marxist-Lurianists still burn for heaven even though heaven's machinery is patched with duct tape and bubble gum inside a Gulf hurricane.",
+        "open_question": "Who runs this Ithaca chapter, and is Ana down here?"
+      },
+      "information_density_goal": "Medium: lush full-width painterly panels letting each verbatim clause land.",
+      "non_omittable_causality": [
+        "The sky cracks, Reverend Stevens's death, and the Shrouded Constitution drove Unitarianism underground.",
+        "The ancient heavenly connection is located in the giant hurricane 300 miles off Louisiana, tying back to Interlude א's March Gulf hurricane and foreshadowing Uriel."
+      ],
+      "source_lines": {
+        "kept": [
+          "The cracks in the sky, the death of Reverend Stevens, the Shrouded Constitution; all of these had rent what was once a more innocent faith and driven it underground, forced it to change tactics.",
+          "These were the new breed of Unitarians. A host of singers, cantors, open-sorcerors, Marxist-Lurianists, rebels, seekers, counterculture types.",
+          "All the sundry outcasts Ginsberg had called “angel-headed hipsters burning for the ancient heavenly connection to the starry dynamo in the machinery of night.”",
+          "Never mind that the ancient heavenly connection had since been definitively located in a giant hurricane three hundred miles off the coast of Louisiana, or that by this point the machinery of night was pretty much held together with duct tape and bubble gum.",
+          "They burned still."
+        ],
+        "adapted": [
+          "Visualized the entire verbatim L11 paragraph across four painterly montage panels bridging the reveal on page 6 to Erica and Ana on page 8."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "An innocent faith driven underground",
+          "visual_brief": "Full-bleed nocturnal watercolor diptych: beneath golden spiderweb cracks splitting an indigo sky, a veiled parchment seal (the Shrouded Constitution) casts a long shadow over a quiet white church steeple as small figures carry lanterns down rain-slick cellar steps into the dark.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "The cracks in the sky, the death of Reverend Stevens, the Shrouded Constitution; all of these had rent what was once a more innocent faith and driven it underground, forced it to change tactics.",
+              "purpose": "Historical rupture",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "The new breed of Unitarians",
+          "visual_brief": "Warm amber and cerulean ensemble montage of modern Bay Area counterculture seekers: singers holding sheet music, a bearded kabbalist scribbling Hebrew diagrams in a notebook, a punk woman in studded leather, a student with vinyl and pamphlets, luminous starlight and golden notes drifting gently above their heads.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "These were the new breed of Unitarians. A host of singers, cantors, open-sorcerors, Marxist-Lurianists, rebels, seekers, counterculture types.",
+              "purpose": "Signature taxonomy of the movement",
+              "fidelity": "verbatim"
+            },
+            {
+              "text": "All the sundry outcasts Ginsberg had called “angel-headed hipsters burning for the ancient heavenly connection to the starry dynamo in the machinery of night.”",
+              "purpose": "Ginsberg allusion",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Hurricane off Louisiana and duct-tape machinery",
+          "visual_brief": "Full-bleed mock-epic spread: on the left, seen from high above the Gulf of Mexico, a colossal spiraling white-and-violet hurricane churns three hundred miles off Louisiana's coast with a faint golden shaft glowing in its eye; seamlessly blending into the right, vast ornate brass celestial astrolabe gears and glowing constellations patched together with ragged silver duct tape and wads of pink bubble gum.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "Never mind that the ancient heavenly connection had since been definitively located in a giant hurricane three hundred miles off the coast of Louisiana, or that by this point the machinery of night was pretty much held together with duct tape and bubble gum.",
+              "purpose": "Gulf hurricane callback and cosmic slapstick",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Warm return to Ithaca's basement",
+          "visual_brief": "Full-bleed warm interior view of canonical set-005 looking north-east from the foot of the SW wooden stairs: Aaron (glasses on, slate-grey zip hoodie, no lanyard) steps into the humming amber basement glow under hanging dark-metal dome pendant lamps, timber beams, copper pipes, East bookcases, and attendees gathering among grey metal folding chairs.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "They burned still.",
+              "purpose": "Resonant page-turn closing beat",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 8,
       "source_span": "source/chapters/ch006.txt:L12-L18",
-      "story_job": "Put faces to Erica and, above all, Ana.",
+      "story_job": "Introduce Erica Lowry in her full role and give Ana Thurmond her unforgettable first in-person entrance alongside Bill Dodd and Karen Happick.",
       "required_information": [
         "info-105"
       ],
       "reader_state": {
-        "known_before": "Ana has been only a voice in Aaron's head.",
-        "new_information": "Erica leads the group. Ana is here in person, funny and unimpressed.",
-        "open_question": "Will Aaron get to tell Ana his news?"
+        "known_before": "Ana has previously been only a telepathic voice in Aaron's head.",
+        "new_information": "Erica runs the church and group home (and is Ana's cousin); Ana is here in person, sharp, funny, and sending private telepathy.",
+        "open_question": "Will Aaron get a chance to tell Ana his workday news?"
       },
-      "information_density_goal": "Light: greetings and one important first look.",
+      "information_density_goal": "Light-medium: introductions, banter, and one iconic first look.",
       "non_omittable_causality": [
-        "Aaron can't tell Ana about the Name until the meeting ends."
+        "Erica is leaseholder of Ithaca and Ana's cousin, tying the group home together.",
+        "Aaron cannot tell Ana about the Name until after Erica's meeting."
       ],
       "source_lines": {
         "kept": [
+          "Also the leaseholder for our group home. Also Ana’s cousin.",
           "Love of my life and partner in Biblical whale pun telepathy.",
           "She was reading a book and pretending to ignore everybody.",
           "Bill Dodd and Karen Happick came through the door arm in arm."
         ],
         "adapted": [
+          "Intro box joins verbatim phrases: ERICA LOWRY: our fearless leader, and editor of the Stevensite Standard. Also the leaseholder for our group home. Also Ana’s cousin.",
           "Trimmed: Aaron! I was worried you wouldn't make it!",
           "Trimmed: Stuff happened at work today. Also, the CalTrain was delayed in Palo Alto for like ten minutes, for kabbalistic reasons.",
-          "Trimmed: [Oh no, they've finally started dating. God Most High help them both.]",
-          "Intro boxes for Erica and Ana follow the script guide's first-appearance rule."
+          "Trimmed (telepathy without brackets): Oh no, they've finally started dating. God Most High help them both."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Meet Erica",
-          "visual_brief": "Erica at a makeshift podium: tall, dark-haired, with a crested hairstyle well past a mohawk. She breaks off from a man in a leather jacket and lights up.",
+          "visual_brief": "Camera looking north in canonical set-005: tall Erica Lowry (huge spiked dark hair crest with shaved sides, studded black leather jacket over dark hoodie and plain dark charcoal T-shirt with zero print or skull, shoulder tattoo covered) stands beside the canonical solid wooden podium against the plain North cracked-plaster wall (no seating behind her). She breaks off chatting with an unnamed man in a leather jacket and lights up.",
           "dialogue": [],
           "captions": [
             {
-              "text": "ERICA LOWRY: our fearless leader, and editor of the Stevensite Standard",
-              "purpose": "Intro box",
-              "fidelity": "adaptation_added"
+              "text": "ERICA LOWRY: our fearless leader, and editor of the Stevensite Standard. Also the leaseholder for our group home. Also Ana’s cousin.",
+              "purpose": "First-appearance nameplate with full canon roles",
+              "fidelity": "trimmed"
             }
           ],
           "sfx": []
@@ -783,18 +918,20 @@
         {
           "panel": 2,
           "story_function": "Aaron's excuse",
-          "visual_brief": "Erica and Aaron at the foot of the stairs. He's grinning about something he isn't saying.",
+          "visual_brief": "Erica and Aaron (glasses on, slate-grey zip hoodie, no lanyard) greeting each other at the foot of the SW wooden basement stairs and paneled doorway of set-005. Aaron wears a suppressed grin.",
           "dialogue": [
             {
               "speaker": "char-004",
+              "style": "speech",
               "text": "Aaron! I was worried you wouldn't make it!",
               "purpose": "Warmth",
               "fidelity": "trimmed"
             },
             {
               "speaker": "char-001",
+              "style": "speech",
               "text": "Stuff happened at work today. Also, the CalTrain was delayed in Palo Alto for like ten minutes, for kabbalistic reasons.",
-              "purpose": "Understatement",
+              "purpose": "Deadpan understatement",
               "fidelity": "trimmed"
             }
           ],
@@ -804,12 +941,12 @@
         {
           "panel": 3,
           "story_function": "Ana, at last",
-          "visual_brief": "Ana across the room: short, pale blonde bun, pale blue eyes just lifting from a thick book, half a smile. The crowd blurs around her.",
+          "visual_brief": "Dominant wide panel from Aaron's POV across canonical set-005 (beams, copper pipes, hanging metal-shade pendant lamps, East bookcases): short (5'4\") Ana Thurmond with pale blonde hair in a loose bun, pale blue eyes lifting over a thick brown book with a sly half-smile, cream cable-knit cardigan over plum top; blurred crowd around her with no Aaron lookalike in the background.",
           "dialogue": [],
           "captions": [
             {
               "text": "ANA THURMOND",
-              "purpose": "Intro box",
+              "purpose": "First-appearance nameplate",
               "fidelity": "adaptation_added"
             },
             {
@@ -819,7 +956,7 @@
             },
             {
               "text": "She was reading a book and pretending to ignore everybody.",
-              "purpose": "Character",
+              "purpose": "Characterization",
               "fidelity": "verbatim"
             }
           ],
@@ -828,12 +965,13 @@
         {
           "panel": 4,
           "story_function": "Commentary",
-          "visual_brief": "Bill Dodd and Karen Happick come through the door arm in arm. Ana hasn't looked up from her page.",
+          "visual_brief": "Looking south-west in set-005: Ana in foreground left beside the East wooden bookcases keeps her eyes down on her book while Bill Dodd (tousled sandy hair, short beard, open red plaid over muted green tee) and Karen Happick (auburn bob, olive-green corduroy jacket over brown shirt) enter arm in arm through the lit SW basement doorway on the right.",
           "dialogue": [
             {
               "speaker": "char-002",
-              "text": "[Oh no, they've finally started dating. God Most High help them both.]",
-              "purpose": "Private joke",
+              "style": "telepathy",
+              "text": "Oh no, they've finally started dating. God Most High help them both.",
+              "purpose": "Private telepathic joke (no brackets)",
               "fidelity": "trimmed"
             }
           ],
@@ -849,54 +987,56 @@
       ]
     },
     {
-      "page": 8,
+      "page": 9,
       "source_span": "source/chapters/ch006.txt:L19-L45",
-      "story_job": "Show the faith's fire, and the one real angel who can't live up to it.",
+      "story_job": "Show the fierce moral conviction of the basement church through Lowell's 'The Present Crisis', undercut by awkward Pirindiel and Ana's philosophical irritation.",
       "required_information": [
         "info-105",
         "info-106"
       ],
       "reader_state": {
-        "known_before": "The meeting is starting.",
-        "new_information": "These people mean it. Their angel is lost, and Ana distrusts easy righteousness.",
-        "open_question": "Why does it feel so urgent tonight?"
+        "known_before": "The Wednesday meeting is starting.",
+        "new_information": "Erica's Unitarians are dead serious, their real angel Pirindiel is hilariously out of his depth, and Ana hates facile persecution-equals-righteousness logic.",
+        "open_question": "Why does the meeting feel so urgent tonight?"
       },
-      "information_density_goal": "Medium: verse in short pieces, each with a reaction.",
+      "information_density_goal": "Medium: four verse ribbon scrolls paired with character reactions.",
       "non_omittable_causality": [
-        "The poem's 'compromise with sin' is why Erica won't back down after Denver."
+        "The poem's 'compromise with sin' sets up Erica's refusal to back down after Denver.",
+        "Pirindiel is introduced as tall, beautiful, winged, and hilariously awkward."
       ],
       "source_lines": {
         "kept": [
           "Once to every man and nation comes the moment to decide, In the strife of Truth with Falsehood, for the good or evil side;",
-          "It was “The Present Crisis”, by James Russell Lowell, Unitarian poet of the 1850s.",
+          "It was “The Present Crisis”, by James Russell Lowell, Unitarian poet of the 1850s. Some say that the Unitarians of old were not as badass as they were today, but anyone who has read the poetry of James Russell Lowell knows this is not true. The Unitarians were always badass.",
           "I see around her throng Troops of beautiful, tall angels, to enshield her from all wrong.",
           "He had a kind of awkward deer-in-the-headlights look, as if he was worried somebody was going to ask him to enshield them from all wrong and he wasn't going to know what to do.",
           "Truth forever on the scaffold, Wrong forever on the throne.",
-          "Ana was the Augustine Distinguished Scholar in Theodicy at Stanford and she hated this stuff.",
+          "The system was evil. If it were not evil, it would not be the system. The persecuted are righteous; if they were not righteous, they would not be persecuted. Ana was the Augustine Distinguished Scholar in Theodicy at Stanford and she hated this stuff.",
           "They enslave their children's children who make compromise with sin."
         ],
         "adapted": [
-          "The poem is cut to four passages.",
-          "The scaffold and throne appear as painted backdrop behind Erica."
+          "Lowell's poem is staged as four parchment verse ribbon scrolls.",
+          "The scaffold and throne appear as a softly painted allegorical wash behind Ana."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Erica recites",
-          "visual_brief": "Erica grips the podium, basement bulbs behind her like a halo, the room gone quiet.",
+          "visual_brief": "Tall vertical low-angle shot looking north in canonical set-005: Erica (plain dark charcoal T-shirt with zero print or skull under studded black leather jacket) grips the canonical solid wooden podium on the flat hardwood floor. Directly behind her is ONLY the cracked cream North plaster wall and hanging dark-metal dome pendant lamps (one glowing warmly behind her head like a halo; no bare bulbs, no audience seated behind her; only blurred foreground front-row backs at bottom corners facing toward her).",
           "dialogue": [
             {
               "speaker": "char-004",
+              "style": "verse",
               "text": "Once to every man and nation comes the moment to decide, In the strife of Truth with Falsehood, for the good or evil side;",
-              "purpose": "The call",
+              "purpose": "Opening verse scroll",
               "fidelity": "verbatim"
             }
           ],
           "captions": [
             {
-              "text": "It was “The Present Crisis”, by James Russell Lowell, Unitarian poet of the 1850s.",
-              "purpose": "Attribution",
+              "text": "It was “The Present Crisis”, by James Russell Lowell, Unitarian poet of the 1850s. Some say that the Unitarians of old were not as badass as they were today, but anyone who has read the poetry of James Russell Lowell knows this is not true. The Unitarians were always badass.",
+              "purpose": "Attribution and signature Unitarian joke",
               "fidelity": "verbatim"
             }
           ],
@@ -905,12 +1045,13 @@
         {
           "panel": 2,
           "story_function": "Tall angels",
-          "visual_brief": "The congregation listening. In the back row someone sits a head taller than everyone else.",
+          "visual_brief": "Looking south over Erica's shoulder across the seated congregation facing north in canonical set-005 (hanging metal-shade pendant lamps, East bookcases on left, West high night window and SW doorway back-right, Aaron/Ana/Karen/Bill in locked seats): in the back row on the right, one figure sits a head taller than everyone else.",
           "dialogue": [
             {
               "speaker": "char-004",
+              "style": "verse",
               "text": "I see around her throng Troops of beautiful, tall angels, to enshield her from all wrong.",
-              "purpose": "Set up the joke",
+              "purpose": "Setup for Pirindiel gag",
               "fidelity": "verbatim"
             }
           ],
@@ -920,17 +1061,17 @@
         {
           "panel": 3,
           "story_function": "Meet Pirindiel",
-          "visual_brief": "Pirindiel: beautiful, enormous, wings folded awkwardly under the pipes, frozen like a deer in headlights on a tiny folding chair.",
+          "visual_brief": "Medium shot of Pirindiel on a tiny grey metal folding chair in Row 4 of set-005: towering, luminous beauty, long golden hair, blue denim jacket over plain cream tee, enormous pale feathered wings folded tightly beneath low timber joists and oxidized copper pipes, frozen with a deer-in-the-headlights expression.",
           "dialogue": [],
           "captions": [
             {
               "text": "PIRINDIEL: the lone angel in the room",
-              "purpose": "Intro box",
+              "purpose": "First-appearance nameplate",
               "fidelity": "adaptation_added"
             },
             {
               "text": "He had a kind of awkward deer-in-the-headlights look, as if he was worried somebody was going to ask him to enshield them from all wrong and he wasn't going to know what to do.",
-              "purpose": "The joke, and his sadness",
+              "purpose": "The joke and his quiet pathos",
               "fidelity": "verbatim"
             }
           ],
@@ -939,10 +1080,11 @@
         {
           "panel": 4,
           "story_function": "Ana disapproves",
-          "visual_brief": "Ana's eyes over the top of her book. Behind Erica, a painted vision of a scaffold and a throne.",
+          "visual_brief": "Close-up of Ana's pained pale blue eyes peeking over the top of her thick brown book, against a softly painted allegorical watercolor vision of a wooden scaffold and shadowed throne with calm wash space reserved for the restored caption and verse scroll.",
           "dialogue": [
             {
               "speaker": "char-004",
+              "style": "verse",
               "text": "Truth forever on the scaffold, Wrong forever on the throne.",
               "purpose": "Counterculture creed",
               "fidelity": "verbatim"
@@ -951,7 +1093,7 @@
           "captions": [
             {
               "text": "The system was evil. If it were not evil, it would not be the system. The persecuted are righteous; if they were not righteous, they would not be persecuted. Ana was the Augustine Distinguished Scholar in Theodicy at Stanford and she hated this stuff.",
-              "purpose": "Ana's position",
+              "purpose": "Restored verbatim counterculture critique and Ana's position",
               "fidelity": "verbatim"
             }
           ],
@@ -960,12 +1102,13 @@
         {
           "panel": 5,
           "story_function": "The last line",
-          "visual_brief": "Tight on Erica, eyes burning.",
+          "visual_brief": "Full-bleed bottom close-up on Erica looking fiercely forward, eyes burning, studded black leather collar over plain dark charcoal T-shirt neckline, warm amber shadow and clean lower space for the verse ribbon.",
           "dialogue": [
             {
               "speaker": "char-004",
+              "style": "verse",
               "text": "They enslave their children's children who make compromise with sin.",
-              "purpose": "The creed",
+              "purpose": "Climax of the creed",
               "fidelity": "verbatim"
             }
           ],
@@ -975,20 +1118,20 @@
       ]
     },
     {
-      "page": 9,
+      "page": 10,
       "source_span": "source/chapters/ch006.txt:L46-L49",
-      "story_job": "Make the danger real: eleven people like these died five days ago.",
+      "story_job": "Strip away the comedy and show the lethal stakes: five days ago an UNSONG raid in Denver left thirteen people dead.",
       "required_information": [
         "info-107"
       ],
       "reader_state": {
-        "known_before": "The group seems harmless, even silly.",
-        "new_information": "UNSONG raids can kill. The group has chosen to go on.",
-        "open_question": "Could it happen here?"
+        "known_before": "The basement group has seemed quirky and playful.",
+        "new_information": "UNSONG raids kill real people; Erica vows to go on anyway (barely hiding her fondness for violence) and hands security to an alarmed Aaron.",
+        "open_question": "Could a raid happen here in Ithaca?"
       },
-      "information_density_goal": "Low text, strong images.",
+      "information_density_goal": "Low-medium text carried by stark visual contrast.",
       "non_omittable_causality": [
-        "Someone tipped off UNSONG, someone inside spoke the Tempestuous Name, and thirteen people died."
+        "Someone tipped off UNSONG, someone inside spoke the Tempestuous Name, and two agents and eleven Unitarians died."
       ],
       "source_lines": {
         "kept": [
@@ -997,24 +1140,24 @@
           "One of the congregants? Acting out of shock and self-defense when he saw the door shatter to splinters and a dozen men pointing guns at him?",
           "He spoke the Tempestuous Name, and then the guns started shooting.",
           "Two UNSONG agents and eleven Unitarians were dead.",
+          "She even made a token reference on how we must not let this turn us to violence, even though she kind of liked violence and it was hard for her to say it convincingly.",
           "All I can say is that they knew what they were getting into. And so do we. We swore to spread the thousand thousand Names of God.",
           "So a few words about security from our choir director, Brother Aaron."
         ],
         "adapted": [
-          "Aaron only guesses that a congregant spoke the Name (L47). The art shows his guess, so panels 2 and 3 should look imagined, not documentary.",
-          "Deaths are shown by empty chairs and scattered hymn sheets, with no bodies, for the teen rating."
+          "Panels 2 and 3 are painted looser as Aaron's guess; Panel 4 uses 12-14 overturned empty chairs and a shattered doorway with no bodies or blood."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "A house like this one",
-          "visual_brief": "A Denver living room much like Ithaca's: a circle of chairs, people mid-song, porch light on.",
+          "visual_brief": "High wide evening shot of a Denver living room: dark evening night sky with warm porch light glowing outside the front door's upper glass panes; 12 to 14 Unitarians sit peacefully in a circle of metal folding chairs singing from hymn sheets.",
           "dialogue": [],
           "captions": [
             {
               "text": "Just five days ago, a cell of Unitarians much like our own had been meeting peacefully in a home in Denver, and someone had tipped off UNSONG, and the men in black had come for them.",
-              "purpose": "Establish the parallel",
+              "purpose": "Establish the chilling parallel",
               "fidelity": "verbatim"
             }
           ],
@@ -1023,7 +1166,7 @@
         {
           "panel": 2,
           "story_function": "The door",
-          "visual_brief": "The front door bursts inward in splinters. Black uniforms and flashlight beams behind it.",
+          "visual_brief": "Low angle from inside, jagged border: the wooden front door bursts violently inward in flying splinters as faceless UNSONG agents in plain black tactical uniforms and dark helmets (no silver badges) flood in behind blinding white flashlights.",
           "dialogue": [],
           "captions": [
             {
@@ -1033,14 +1176,14 @@
             },
             {
               "text": "One of the congregants? Acting out of shock and self-defense when he saw the door shatter to splinters and a dozen men pointing guns at him?",
-              "purpose": "Aaron's guess, in the source's own words",
+              "purpose": "Aaron's guess verbatim",
               "fidelity": "verbatim"
             }
           ],
           "sfx": [
             {
               "text": "KRAKK",
-              "purpose": "Door",
+              "purpose": "Door breaching",
               "fidelity": "adaptation_added"
             }
           ]
@@ -1048,7 +1191,7 @@
         {
           "panel": 3,
           "story_function": "The Tempestuous Name",
-          "visual_brief": "As Aaron imagines it, in looser line and muted colour: one man on his feet, mouth open. A storm of inscribed wind tears through the room, sheets of music flying, muzzle flashes in the dark.",
+          "visual_brief": "Tilted wide shot in Aaron's loose, muted painterly imagination: one congregant on his feet, mouth open, as a storm ribbon of authentic, cleanly formed Hebrew letterforms tears across the room scattering hymn sheets; all UNSONG agents cluster on the doorway side firing inward into the room (no friendly crossfire), muzzle flashes flaring in the dark, no blood.",
           "dialogue": [],
           "captions": [
             {
@@ -1062,7 +1205,7 @@
         {
           "panel": 4,
           "story_function": "After",
-          "visual_brief": "The same circle of chairs, overturned and empty. Hymn sheets settle on the carpet.",
+          "visual_brief": "Exact same high wide evening camera angle of the Denver living room: 12 to 14 overturned empty metal folding chairs matching Panel 1's circle, scattered hymn sheets settling on the carpet, and the front doorway gaping splintered and broken with the shattered door knocked inward onto the floor under cool night and porch light. No bodies or blood.",
           "dialogue": [],
           "captions": [
             {
@@ -1076,150 +1219,27 @@
         {
           "panel": 5,
           "story_function": "Erica's vow",
-          "visual_brief": "Erica at the podium, no performance left in her face. The congregation is still.",
+          "visual_brief": "Canonical set-005 looking north-east from behind the hushed congregation toward the North podium: Erica (plain dark charcoal tee under studded black leather jacket) stands solemn beneath hanging metal-shade pendant lamps (no bare bulbs); only ONE woman has a pale blonde bun — Ana in her locked Row 2 West seat on the left wearing her cream cable-knit cardigan — while Aaron (glasses on, slate-grey hoodie) reacts in sudden alarm in Row 1 East aisle on the right.",
           "dialogue": [
             {
               "speaker": "char-004",
+              "style": "speech",
               "text": "All I can say is that they knew what they were getting into. And so do we. We swore to spread the thousand thousand Names of God.",
               "purpose": "Resolve",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-004",
+              "style": "speech",
               "text": "So a few words about security from our choir director, Brother Aaron.",
-              "purpose": "Hand-off",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        }
-      ]
-    },
-    {
-      "page": 10,
-      "source_span": "source/chapters/ch006.txt:L50-L62",
-      "story_job": "Two speeches at once: what Aaron says, and what he knows.",
-      "required_information": [
-        "info-107",
-        "info-108"
-      ],
-      "reader_state": {
-        "known_before": "Everyone needs to believe they are safe.",
-        "new_information": "How UNSONG tracks people, and that Aaron breaks every rule he teaches.",
-        "open_question": "How long before his luck runs out?"
-      },
-      "information_density_goal": "High but orderly: the left side is spoken, the right side is imagined.",
-      "non_omittable_causality": [
-        "Sentinel tattoos let UNSONG find anyone who speaks a protected Name.",
-        "Aaron's recklessness will bring them here."
-      ],
-      "source_lines": {
-        "kept": [
-          "I was supposed to offer words on security. Me, the guy who had gotten a $70 fine earlier that day for using a Divine Name to wake me up because the coffee pot was empty.",
-          "We are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.",
-          "We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection.",
-          "Here are some things I have done multiple times. Used Names I have no idea what they do. Used Names in ways that caused giant catastrophes.",
-          "No Tempestuous Name, please. Better we all get a couple years in jail for criminal copyright infringement than die.",
-          "I said the same thing in my imagination, only more condescendingly."
-        ],
-        "adapted": [
-          "Trimmed: Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear can track your location.",
-          "The source's parenthetical 'in my imagination' lines become a second, differently coloured Aaron.",
-          "The swearing in L53 and the threat in L59 are cut."
-        ]
-      },
-      "panels": [
-        {
-          "panel": 1,
-          "story_function": "The wrong man for the job",
-          "visual_brief": "Aaron strides to the front with enormous confidence. Only we can see his hands.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "I was supposed to offer words on security. Me, the guy who had gotten a $70 fine earlier that day for using a Divine Name to wake me up because the coffee pot was empty.",
-              "purpose": "Irony",
-              "fidelity": "verbatim"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 2,
-          "story_function": "Spoken: the plan",
-          "visual_brief": "LEFT. Aaron at the podium, calm and responsible.",
-          "dialogue": [
-            {
-              "speaker": "char-001",
-              "text": "We are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.",
-              "purpose": "Official line",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 3,
-          "story_function": "Imagined: the truth",
-          "visual_brief": "RIGHT, mirrored. The same Aaron, slumped on the podium, talking honestly.",
-          "dialogue": [
-            {
-              "speaker": "char-001",
-              "text": "We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection.",
-              "purpose": "The truth",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 4,
-          "story_function": "Spoken: Sentinels",
-          "visual_brief": "LEFT. A diagram unrolls beside Aaron: an agent's head in profile, Hebrew letters inked above the ear and more across the forehead.",
-          "dialogue": [
-            {
-              "speaker": "char-001",
-              "text": "Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear can track your location.",
-              "purpose": "Key rule",
-              "fidelity": "trimmed"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 5,
-          "story_function": "Imagined: confession",
-          "visual_brief": "RIGHT, mirrored. Behind honest Aaron, a row of small disasters: smoke, a flooded kitchen, a singed eyebrow.",
-          "dialogue": [
-            {
-              "speaker": "char-001",
-              "text": "Here are some things I have done multiple times. Used Names I have no idea what they do. Used Names in ways that caused giant catastrophes.",
-              "purpose": "Confession",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 6,
-          "story_function": "Both agree on one thing",
-          "visual_brief": "The two Aarons side by side, same pose, one gentle and one withering.",
-          "dialogue": [
-            {
-              "speaker": "char-001",
-              "text": "No Tempestuous Name, please. Better we all get a couple years in jail for criminal copyright infringement than die.",
-              "purpose": "Sincere point",
+              "purpose": "Hand-off to Aaron",
               "fidelity": "verbatim"
             }
           ],
           "captions": [
             {
-              "text": "I said the same thing in my imagination, only more condescendingly.",
-              "purpose": "Punchline",
+              "text": "She even made a token reference on how we must not let this turn us to violence, even though she kind of liked violence and it was hard for her to say it convincingly.",
+              "purpose": "Restored Erica characterization",
               "fidelity": "verbatim"
             }
           ],
@@ -1229,19 +1249,283 @@
     },
     {
       "page": 11,
+      "source_span": "source/chapters/ch006.txt:L50-L55",
+      "story_job": "Launch the two-track Security Speech (Part 1): contrast Aaron's polite 'Brother Aaron' cover rules with his brutal honest monologue on the AA name game, Sentinel ear/forehead tattoos, and why Colorado probably wasn't carelessness.",
+      "required_information": [
+        "info-107",
+        "info-108"
+      ],
+      "reader_state": {
+        "known_before": "The congregation needs reassurance after Denver, and Aaron is the worst possible safety officer.",
+        "new_information": "Readers learn the Alcoholics Anonymous fake-anonymity gag, how Sentinel ear and forehead tattoos track repeated Name use, and that UNSONG's real tracking limits are terrifyingly unknown.",
+        "open_question": "Does Aaron actually follow any of his own safety advice?"
+      },
+      "information_density_goal": "High but cleanly structured into mirrored left (spoken) and right (imagined) columns.",
+      "non_omittable_causality": [
+        "The 'Brother Aaron' greeting sets up the Alcoholics Anonymous joke.",
+        "Sentinel ear tattoos plus forehead Name tattoos explain how UNSONG tracks protected Names — and why repeated use in one spot triggers a raid."
+      ],
+      "source_lines": {
+        "kept": [
+          "I was supposed to offer words on security. Me, the guy who had gotten a $70 fine earlier that day for using a Divine Name to wake me up because the coffee pot was empty.",
+          "Hi. I'm Brother Aaron. The short version of our safety plan is that we are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.",
+          "Hi. I'm Aaron Smith-Teller. I know we're not supposed to give out our full name at church, but since you know where I live and what I look like, it's kind of silly to haggle over full names, isn't it? We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection. If UNSONG ever really wants us, we're all fucked.",
+          "Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear, and the Names involved tattooed on their foreheads, can track your location.",
+          "In practice they rarely do, because a million people do that every day and they don't have a million agents or a million jail cells to put people in. But if a dozen people use all sorts of Names in the same spot every day, they know it's a place where singers hang out and then if they're bored then they come and raid you. This is probably what happened in Colorado.",
+          "We have no idea who UNSONG can and can't track. The Coloradans weren't stupid enough to consistently use Names in their hideout because no one is that stupid. So something else went wrong. We could do everything by the book and all get arrested tomorrow."
+        ],
+        "adapted": [
+          "Normalized source typo 'Names involve tattooed' to 'Names involved tattooed'.",
+          "The novel's parenthetical 'in my imagination' beats become a mirrored cool-blue right column."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "The wrong man for the job",
+          "visual_brief": "Canonical set-005 looking north-east: Aaron (glasses on, slate-grey hoodie, jeans, no lanyard) strides confidently up the center aisle across the flat wooden plank floor (no dirt) toward the canonical solid wooden podium facing south at the North wall, beneath hanging metal-shade pendant lamps (no glass bowls), rows of chairs facing north. Behind his back, where only the reader sees, his hands are tightly clasped.",
+          "dialogue": [],
+          "captions": [
+            {
+              "text": "I was supposed to offer words on security. Me, the guy who had gotten a $70 fine earlier that day for using a Divine Name to wake me up because the coffee pot was empty.",
+              "purpose": "Comic irony",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Spoken Beat 1: Brother Aaron",
+          "visual_brief": "LEFT (warm amber), camera looking north: Aaron at the canonical set-005 solid wooden podium, calm, open-handed, reassuring, with ONLY the warm cracked cream North plaster wall, timber beams, and metal-shade lamp behind him (zero congregation seated behind his back).",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "speech",
+              "text": "Hi. I'm Brother Aaron. The short version of our safety plan is that we are going to be extremely boring and do everything by the book and not stand out or draw attention to ourselves in any way.",
+              "purpose": "Official reassuring opener and AA-game setup",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Imagined Beat 1: Aaron Smith-Teller",
+          "visual_brief": "RIGHT (cool slate-blue monochrome, mirrored), camera looking north: honest Aaron slumped candidly over the canonical set-005 wooden podium against the cool-toned North plaster wall (zero audience behind him), gesturing wryly.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "imagined",
+              "text": "Hi. I'm Aaron Smith-Teller. I know we're not supposed to give out our full name at church, but since you know where I live and what I look like, it's kind of silly to haggle over full names, isn't it? We should probably stop pretending that our cute little Alcoholics Anonymous game gives any real protection. If UNSONG ever really wants us, we're all fucked.",
+              "purpose": "Restored full Alcoholics Anonymous joke and bleak truth",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Spoken Beat 2: Sentinel tattoos & Colorado",
+          "visual_brief": "LEFT (warm amber), camera looking north: Aaron lecturing earnestly at the canonical wooden podium against the North plaster wall while a parchment diagram unrolls beside him showing an UNSONG agent's head in clean profile with distinct, authentic Hebrew characters inked both above the ear (Sentinel Name) and across the forehead (Names involved).",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "speech",
+              "text": "Whenever you use a protected Name of God, UNSONG agents with the Sentinel Name tattooed above their ear, and the Names involved tattooed on their foreheads, can track your location.",
+              "purpose": "Sentinel ear and forehead tattoo rule",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "style": "speech",
+              "text": "In practice they rarely do, because a million people do that every day and they don't have a million agents or a million jail cells to put people in. But if a dozen people use all sorts of Names in the same spot every day, they know it's a place where singers hang out and then if they're bored then they come and raid you. This is probably what happened in Colorado.",
+              "purpose": "Practical tracking limits and official Colorado explanation",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Imagined Beat 2: Nobody is that stupid",
+          "visual_brief": "RIGHT (cool slate-blue monochrome, mirrored), camera looking north: honest Aaron at the canonical podium spreading his hands grimly against the cool North plaster wall, a heavy raid-like shadow looming softly across the plaster behind him.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "imagined",
+              "text": "We have no idea who UNSONG can and can't track. The Coloradans weren't stupid enough to consistently use Names in their hideout because no one is that stupid. So something else went wrong. We could do everything by the book and all get arrested tomorrow.",
+              "purpose": "Honest undercut of the Colorado explanation",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 12,
+      "source_span": "source/chapters/ch006.txt:L56-L61",
+      "story_job": "Complete the Security Speech (Part 2): pair Aaron's rules for idiots against his own catastrophic confessions, introduce the Confounding Name, false leads, and Director-General Ngo, and unite both Aarons on one condescending plea.",
+      "required_information": [
+        "info-107",
+        "info-108"
+      ],
+      "reader_state": {
+        "known_before": "Aaron is giving reassuring rules aloud while admitting privately they are all exposed.",
+        "new_information": "Aaron breaks every rule he preaches (planting foreshadowing for later chapters), singers carry the Confounding Name and false leads, Director-General Ngo is terrifying, and nobody should use the Tempestuous Name.",
+        "open_question": "Why does UNSONG police the Names of God in the first place?"
+      },
+      "information_density_goal": "High but orderly across mirrored columns before a shared split finale.",
+      "non_omittable_causality": [
+        "Aaron's spoken 'things you can do if you're an idiot' foreshadows his later disasters in Ithaca.",
+        "Introducing Director-General Ngo by name here plants her terrifying reputation long before ch015."
+      ],
+      "source_lines": {
+        "kept": [
+          "So, here are some things you can do if you're an idiot who wants to be caught. You can use Names in your own house. You can use Names here. You can use a Name in the same spot multiple times. And you can use a really new Name that lots of bigwigs care about.",
+          "So, here are some things I have done multiple times. Used Names I have no idea what they do. Used Names in ways that caused giant catastrophes.",
+          "Used the same Name that caused a catastrophe again, just to see if it would magically work the second time, which it never does. Been something like the third person on Earth to use a Name I didn't even need, just for the adrenaline rush and street cred.",
+          "Last, remember that we can limit any damage that happens. UNSONG's got to operate within the law. No one can torture you or force information out of you. They can't even silence you without a court order.",
+          "As soon as you realize you're in trouble, sing yourself the Confounding Name and forget all about us. If that doesn't work, reveal one of our false leads to them. They'll go in, see the evidence we planted, and figure we got spooked and abandoned it just before they arrived.",
+          "Last, Director-General Ngo is by all accounts terrifying, and it's really easy here in our nice safe basement to say that they can't torture you, but someone in Colorado said something and I don't know why.",
+          "The fact that we left a couple of old books and CDs in an abandoned factory might or might not fool UNSONG's finest, but I wouldn't want to have to be the shmuck who tests it.",
+          "Oh, if worst comes to worst, and secret police burst through those doors right when I finish talking, no Tempestuous Name, please. Better we all get a couple years in jail for criminal copyright infringement than die.",
+          "I said the same thing in my imagination, only more condescendingly."
+        ],
+        "adapted": [
+          "Illustrated Aaron's disasters, the Confounding Name / false-lead warehouse, and a shadowed silhouette hint of five-foot-tall Director-General Ngo in pearls behind honest Aaron."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "Spoken Beat 3: Things you can do if you're an idiot",
+          "visual_brief": "LEFT (warm amber), camera looking north: Aaron at the canonical set-005 wooden podium against the warm North plaster wall (no audience behind him), counting off four grave rules on his fingers.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "speech",
+              "text": "So, here are some things you can do if you're an idiot who wants to be caught. You can use Names in your own house. You can use Names here. You can use a Name in the same spot multiple times. And you can use a really new Name that lots of bigwigs care about.",
+              "purpose": "Spoken rules that directly foreshadow Aaron's future blunders",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "Imagined Beat 3: Personal disaster confession",
+          "visual_brief": "RIGHT (cool slate-blue monochrome, mirrored), camera looking north: sheepish honest Aaron at the canonical podium against the cool North plaster wall while three painted disaster vignettes float behind him — rising dark smoke and fire, a flooded kitchen, and Aaron himself with one singed smoking eyebrow.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "imagined",
+              "text": "So, here are some things I have done multiple times. Used Names I have no idea what they do. Used Names in ways that caused giant catastrophes.",
+              "purpose": "Confession part one",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "style": "imagined",
+              "text": "Used the same Name that caused a catastrophe again, just to see if it would magically work the second time, which it never does. Been something like the third person on Earth to use a Name I didn't even need, just for the adrenaline rush and street cred.",
+              "purpose": "Confession payoff",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "Spoken Beat 4: Legal limits, Confounding Name, false leads",
+          "visual_brief": "LEFT (warm amber), camera looking north: reassuring Aaron at the canonical podium against the warm North plaster wall, small golden-wash vignettes beside him showing a blurred figure humming a swirling Confounding Name cloud and a dusty box of books and CDs sitting in an empty abandoned factory.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "speech",
+              "text": "Last, remember that we can limit any damage that happens. UNSONG's got to operate within the law. No one can torture you or force information out of you. They can't even silence you without a court order.",
+              "purpose": "UNSONG legal limits",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "style": "speech",
+              "text": "As soon as you realize you're in trouble, sing yourself the Confounding Name and forget all about us. If that doesn't work, reveal one of our false leads to them. They'll go in, see the evidence we planted, and figure we got spooked and abandoned it just before they arrived.",
+              "purpose": "Confounding Name and false-lead protocol",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "Imagined Beat 4: Director-General Ngo",
+          "visual_brief": "RIGHT (cool slate-blue monochrome, mirrored), camera looking north: unsmiling, sober Aaron at the canonical podium against the cool North plaster wall as a chilling, small shadowy silhouette of a five-foot-tall woman wearing a faint pale pearl necklace (face hidden in shadow) looms in the dark mist beside a meager crate of old books and CDs.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "imagined",
+              "text": "Last, Director-General Ngo is by all accounts terrifying, and it's really easy here in our nice safe basement to say that they can't torture you, but someone in Colorado said something and I don't know why.",
+              "purpose": "First mention of Director-General Ngo and chilling Colorado doubt",
+              "fidelity": "verbatim"
+            },
+            {
+              "speaker": "char-001",
+              "style": "imagined",
+              "text": "The fact that we left a couple of old books and CDs in an abandoned factory might or might not fool UNSONG's finest, but I wouldn't want to have to be the shmuck who tests it.",
+              "purpose": "Skepticism of the decoy plan",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 5,
+          "story_function": "Both agree on one thing",
+          "visual_brief": "Full-width split panel (warm amber left half, cool slate-blue right half), camera looking north against the North plaster wall: the two Aarons side by side sharing the exact same canonical set-005 solid wooden podium in identical open-handed poses — warm left Aaron earnest and gentle, cool right Aaron visibly condescending and withering with a cocked brow and wry sneer.",
+          "dialogue": [
+            {
+              "speaker": "char-001",
+              "style": "speech",
+              "text": "Oh, if worst comes to worst, and secret police burst through those doors right when I finish talking, no Tempestuous Name, please. Better we all get a couple years in jail for criminal copyright infringement than die.",
+              "purpose": "Sincere warning shared by both Aarons",
+              "fidelity": "verbatim"
+            }
+          ],
+          "captions": [
+            {
+              "text": "I said the same thing in my imagination, only more condescendingly.",
+              "purpose": "Comic button closing the two-page speech",
+              "fidelity": "verbatim"
+            }
+          ],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 13,
       "source_span": "source/chapters/ch006.txt:L62-L71",
-      "story_job": "Explain UNSONG and the resistance in one image.",
+      "story_job": "Tell the fifty-year history of Names, corporate patents, UNSONG, and Reverend Stevens's underground resistance in one stained-glass column, then land on Aaron's honest, petty pride.",
       "required_information": [
         "info-109"
       ],
       "reader_state": {
-        "known_before": "UNSONG is dangerous, but why does it exist?",
-        "new_information": "Names were discovered, then owned, then policed. These people steal them back.",
-        "open_question": "What will they teach tonight?"
+        "known_before": "UNSONG is dangerous and the choir is illegal, but the full origin of the copyright war hasn't been laid out yet.",
+        "new_information": "Apollo 8 unlocked Names, corporations patented them, the UN created UNSONG, Reverend Stevens sparked Unitarian resistance, and Aaron loves finally feeling important.",
+        "open_question": "What Name will Aaron teach tonight?"
       },
-      "information_density_goal": "High information carried by one descending picture.",
+      "information_density_goal": "High worldbuilding carried cleanly by four jewel-toned tiers.",
       "non_omittable_causality": [
-        "Corporations patented the Names, governments built UNSONG to enforce the patents, and the choir exists to break them."
+        "Corporations patented the Names, international law created UNSONG to enforce the patents, and Reverend Stevens's Unitarian movement went underground to steal and share them."
       ],
       "source_lines": {
         "kept": [
@@ -1249,24 +1533,27 @@
           "Fifty years ago, Apollo 8 cracked the sky open and people started discovering the Names of God.",
           "A decade later, corporations started patenting them, demanding license fees for anyone who wanted to work miracles with them.",
           "People started asking: why are we allowing this?",
-          "There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements.",
-          "I was Choir Director and a leading scientific authority. That felt good."
+          "First came Reverend Stevens and his book. Then came the political movement, growing out of local Unitarian churches that insisted that God loved everyone alike and therefore everyone alike must know His Names.",
+          "There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements."
         ],
         "adapted": [
           "Trimmed: A decade after that they codified the whole system into international law and created UNSONG – the United Nations Subcommittee On Names of God – to enforce it.",
-          "Four decades are shown as four tiers of one ornate stained-glass column."
+          "Trimmed verbatim: Reverend Stevens had said that once enough people knew the Names, it would spark a revolution in consciousness, an immanentization of the eschaton. Sure. Let's go with that.",
+          "Trimmed verbatim: After getting expelled from Stanford, and taking minimum wage jobs to make ends meet, here I was Choir Director and a leading scientific authority. That felt good.",
+          "Four decades are staged as four jewel-toned tiers of one Art-Nouveau stained-glass column."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "1968: the Names appear",
-          "visual_brief": "Top tier: the cracked sky pours light, and ordinary people reach up as letters fall into their hands.",
+          "visual_brief": "Top stained-glass tier: the cracked golden sky pours light, and ordinary people reach up as authentic Hebrew letters (א ש ה מ ע) fall freely into their hands.",
           "dialogue": [
             {
               "speaker": "char-001",
+              "style": "voiceover",
               "text": "We will now begin choir.",
-              "purpose": "Bridge from the last page",
+              "purpose": "Off-scene voiceover bridge from Aaron's security speech",
               "fidelity": "verbatim"
             }
           ],
@@ -1282,7 +1569,7 @@
         {
           "panel": 2,
           "story_function": "The patents",
-          "visual_brief": "Second tier: the same letters behind glass and velvet rope, tagged with prices. Tiny executives hold the keys.",
+          "visual_brief": "Second stained-glass tier: the same authentic Hebrew letters locked behind glass display cases and velvet ropes, tagged with simple $ symbols (no words), while tiny suited executives hold the keys.",
           "dialogue": [],
           "captions": [
             {
@@ -1296,7 +1583,7 @@
         {
           "panel": 3,
           "story_function": "UNSONG",
-          "visual_brief": "Third tier: a black seal, an aleph laid over the United Nations globe, with ranks of black uniforms beneath it.",
+          "visual_brief": "Third stained-glass tier: a bold white Hebrew aleph (א) overlaid on a golden United Nations globe inside a black medallion, flanked by plain light-blue United Nations-style flags (never US flags), with ranks of officers in plain black UNSONG uniforms (no silver police badges) beneath.",
           "dialogue": [],
           "captions": [
             {
@@ -1310,23 +1597,23 @@
         {
           "panel": 4,
           "story_function": "The resistance",
-          "visual_brief": "Bottom tier: small groups singing by lantern light, in a forest and in a cellar.",
+          "visual_brief": "Bottom stained-glass tier: split nocturnal forest and stone-cellar scenes where small Unitarians sing by warm lantern light around authentic glowing Hebrew letters (ה צ ל ת).",
           "dialogue": [],
           "captions": [
             {
               "text": "People started asking: why are we allowing this?",
-              "purpose": "The turn",
+              "purpose": "The moral turn",
               "fidelity": "verbatim"
             },
             {
               "text": "First came Reverend Stevens and his book. Then came the political movement, growing out of local Unitarian churches that insisted that God loved everyone alike and therefore everyone alike must know His Names.",
-              "purpose": "Unitarian movement core belief",
+              "purpose": "Restored Reverend Stevens and Unitarian core belief",
               "fidelity": "verbatim"
             },
             {
-              "text": "There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements.",
-              "purpose": "Tier four",
-              "fidelity": "verbatim"
+              "text": "There came groups like ours, stealing what Names we could find and teaching them to one another in hidden forests or dark basements. Reverend Stevens had said that once enough people knew the Names, it would spark a revolution in consciousness, an immanentization of the eschaton. Sure. Let's go with that.",
+              "purpose": "Tier four and eschaton punchline",
+              "fidelity": "trimmed"
             }
           ],
           "sfx": []
@@ -1334,13 +1621,13 @@
         {
           "panel": 5,
           "story_function": "Choir Director",
-          "visual_brief": "Small, plain panel: Aaron at a music stand, quietly pleased, a room of expectant faces.",
+          "visual_brief": "Plain amber panel inside canonical set-005, three-quarter camera positioned beside/slightly behind Aaron at the canonical solid wooden podium on the left looking south-east: Aaron (glasses on, slate-grey hoodie) wears a quietly proud smile while the expectant seated congregation (including Erica in Row 1, Ana with her book in Row 2, Bill and Karen beside her) faces toward him beneath hanging metal-shade pendant lamps.",
           "dialogue": [],
           "captions": [
             {
-              "text": "I was Choir Director and a leading scientific authority. That felt good.",
-              "purpose": "His real motive",
-              "fidelity": "verbatim"
+              "text": "After getting expelled from Stanford, and taking minimum wage jobs to make ends meet, here I was Choir Director and a leading scientific authority. That felt good.",
+              "purpose": "Aaron's real personal motive",
+              "fidelity": "trimmed"
             }
           ],
           "sfx": []
@@ -1348,26 +1635,26 @@
       ]
     },
     {
-      "page": 12,
+      "page": 14,
       "source_span": "source/chapters/ch006.txt:L72-L85",
-      "story_job": "Teach the Vanishing Name's rule so clearly that readers remember it in ch015.",
+      "story_job": "Teach the Vanishing Name's exact complementary-situation rule so clearly — via Pittsburgh/Akron labs and San Antonio/Austin hooligans — that readers remember it cold in ch015.",
       "required_information": [
         "info-110"
       ],
       "reader_state": {
-        "known_before": "The choir learns stolen Names.",
-        "new_information": "The Vanishing Name teleports you, but only into the same kind of trouble.",
-        "open_question": "Who will be desperate enough to use it?"
+        "known_before": "Aaron is about to teach a stolen Name.",
+        "new_information": "The Vanishing Name teleports you into a complementary situation (lab to lab, hooligans to hooligans, and back again) and is strict UNSONG-bait.",
+        "open_question": "Who could ever be desperate enough to use it?"
       },
-      "information_density_goal": "Medium-high: one rule, one funny example, one warning.",
+      "information_density_goal": "Medium-high: one rule proven twice so it is impossible to forget.",
       "non_omittable_causality": [
-        "The Name always leads to a complementary situation, so it can't simply save you."
+        "The Vanishing Name always teleports you into a complementary situation — planted here for its crucial payoff in ch015."
       ],
       "source_lines": {
         "kept": [
-          "Speak the Name, and you disappear and reappear somewhere else within a few hundred miles.",
-          "The Vanishing Name teleports you to a situation complementary to the one you were trying to get out of.",
-          "She used the Name a second time, and ended up back in San Antonio with the first group of hooligans.",
+          "Speak the Name, and you disappear and reappear somewhere else within a few hundred miles. The Vanishing Name teleports you to a situation complementary to the one you were trying to get out of.",
+          "So there you are in a laboratory testing a kabbalistic Name in Pittsburgh, and you speak the Name, and you end up in a laboratory testing a kabbalistic Name in Akron.",
+          "She used the Name a second time, and ended up back in San Antonio with the first group of hooligans, because the complement of the situation’s complement is just the original situation.",
           "So she went secular and used her pepper spray.",
           "Unless you're in a situation where it is absolutely vital to your well-being and continued survival that you be accosted by a different band of hooligans than the ones who are currently accosting you,",
           "this name should be considered UNSONG-bait and therefore verboten.",
@@ -1378,19 +1665,20 @@
           "Trimmed: Tonight, we're going to practice something very special. This is the Vanishing Name. It was discovered three weeks ago.",
           "Trimmed: The choir director of a Unitarian congregation in San Antonio got accosted by hooligans. So she spoke the Vanishing Name.",
           "Trimmed: It teleported her to the bad part of Austin, where another band of hooligans was looking for someone to accost.",
-          "The hooligans' story becomes a four-beat mini-comic with matching compositions."
+          "Map labels 'Pittsburgh' and 'Akron' are lettered programmatically as borderless labels over the wordless Rust Belt map."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "Fresh meat",
-          "visual_brief": "Aaron, conspiratorial. The front row leans in.",
+          "visual_brief": "Canonical set-005 looking north past the leaning front row: Aaron (glasses on, slate-grey hoodie) leans conspiratorially over the canonical solid wooden podium on the flat hardwood plank floor (no raised stage, no tripod stand) beneath hanging dark-metal dome pendant lamps (no glass bowls).",
           "dialogue": [
             {
               "speaker": "char-001",
+              "style": "speech",
               "text": "Tonight, we're going to practice something very special. This is the Vanishing Name. It was discovered three weeks ago.",
-              "purpose": "Announcement",
+              "purpose": "Showman's announcement",
               "fidelity": "trimmed"
             }
           ],
@@ -1398,7 +1686,7 @@
           "sfx": [
             {
               "text": "OOOOH",
-              "purpose": "Crowd",
+              "purpose": "Crowd awe",
               "fidelity": "adaptation_added"
             }
           ]
@@ -1406,39 +1694,54 @@
         {
           "panel": 2,
           "story_function": "What it does",
-          "visual_brief": "A map of the Rust Belt. A tiny lab-coated figure pops out of Pittsburgh and into Akron, into an identical laboratory.",
+          "visual_brief": "Wordless painted parchment-and-watercolor map of Pennsylvania, Ohio, and Lake Erie: a glowing golden dotted arc with a tiny lab-coated figure pops out of an isometric kabbalistic laboratory on Pittsburgh (SW Pennsylvania) and lands accurately on an identical laboratory directly on the Akron dot in NE Ohio south of Lake Erie (not Columbus).",
           "dialogue": [
             {
               "speaker": "char-001",
-              "text": "Speak the Name, and you disappear and reappear somewhere else within a few hundred miles.",
-              "purpose": "Effect",
+              "style": "voiceover",
+              "text": "Speak the Name, and you disappear and reappear somewhere else within a few hundred miles. The Vanishing Name teleports you to a situation complementary to the one you were trying to get out of.",
+              "purpose": "Effect and complementary rule",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
-              "text": "The Vanishing Name teleports you to a situation complementary to the one you were trying to get out of.",
-              "purpose": "The rule",
+              "style": "voiceover",
+              "text": "So there you are in a laboratory testing a kabbalistic Name in Pittsburgh, and you speak the Name, and you end up in a laboratory testing a kabbalistic Name in Akron.",
+              "purpose": "Restored Pittsburgh/Akron laboratory explanation matching the map",
               "fidelity": "verbatim"
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "Pittsburgh",
+              "purpose": "Borderless map label",
+              "fidelity": "adaptation_added"
+            },
+            {
+              "text": "Akron",
+              "purpose": "Borderless map label",
+              "fidelity": "adaptation_added"
+            }
+          ],
           "sfx": []
         },
         {
           "panel": 3,
           "story_function": "First hooligans",
-          "visual_brief": "Mini-comic 1: a choir director in a San Antonio alley, three hooligans. Mini-comic 2: a flash, an Austin alley, three different hooligans in the same poses.",
+          "visual_brief": "Twin wide comic strip split by a white teleportation flash: left beat shows the San Antonio choir director (30s woman, short curly hair, yellow raincoat) cornered in an alley by three hooligans in striped shirts; right beat shows an Austin alley with three different hooligans in checked/plaid shirts in the exact same three poses.",
           "dialogue": [
             {
               "speaker": "char-001",
+              "style": "voiceover",
               "text": "The choir director of a Unitarian congregation in San Antonio got accosted by hooligans. So she spoke the Vanishing Name.",
-              "purpose": "Who this is about",
+              "purpose": "Setup of the Texas anecdote",
               "fidelity": "trimmed"
             },
             {
               "speaker": "char-001",
+              "style": "voiceover",
               "text": "It teleported her to the bad part of Austin, where another band of hooligans was looking for someone to accost.",
-              "purpose": "The rule at work",
+              "purpose": "Rule in action",
               "fidelity": "trimmed"
             }
           ],
@@ -1448,16 +1751,18 @@
         {
           "panel": 4,
           "story_function": "Second try",
-          "visual_brief": "Mini-comic 3: back in the first alley, the first three hooligans, faintly surprised. Mini-comic 4: pepper spray.",
+          "visual_brief": "Twin wide comic strip split by a white flash: left beat pops her right back into the San Antonio alley with the faintly surprised striped-shirt hooligans; right beat shows her spraying a pale translucent mist cone of pepper spray (never orange flames) as the hooligans recoil covering their eyes.",
           "dialogue": [
             {
               "speaker": "char-001",
+              "style": "voiceover",
               "text": "She used the Name a second time, and ended up back in San Antonio with the first group of hooligans, because the complement of the situation’s complement is just the original situation.",
-              "purpose": "Rule, twice",
+              "purpose": "Restored complement-of-complement punchline",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
+              "style": "voiceover",
               "text": "So she went secular and used her pepper spray.",
               "purpose": "Punchline",
               "fidelity": "verbatim"
@@ -1467,7 +1772,7 @@
           "sfx": [
             {
               "text": "PSSSSHT",
-              "purpose": "Pepper spray",
+              "purpose": "Pepper spray mist",
               "fidelity": "adaptation_added"
             }
           ]
@@ -1475,22 +1780,25 @@
         {
           "panel": 5,
           "story_function": "The warning",
-          "visual_brief": "Aaron leans over the music stand, suddenly strict. The congregation nods as one.",
+          "visual_brief": "Full-bleed bottom panel inside canonical set-005 (hanging dark-metal dome pendant lamps, canonical solid wooden podium, no stray dresser, no crowd standing behind Aaron's back): three-quarter camera beside the podium shows stern Aaron (glasses on, slate-grey hoodie) leaning over the lectern on the left while the seated congregation across the right half faces him and nods solemnly as one.",
           "dialogue": [
             {
               "speaker": "char-001",
+              "style": "speech",
               "text": "Unless you're in a situation where it is absolutely vital to your well-being and continued survival that you be accosted by a different band of hooligans than the ones who are currently accosting you,",
-              "purpose": "The exception, planted for ch015",
+              "purpose": "Deadpan exception planted for ch015",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
+              "style": "speech",
               "text": "this name should be considered UNSONG-bait and therefore verboten.",
-              "purpose": "The rule",
+              "purpose": "The warning",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
+              "style": "speech",
               "text": "Do you understand?",
               "purpose": "Beat",
               "fidelity": "verbatim"
@@ -1499,7 +1807,7 @@
           "captions": [
             {
               "text": "The congregation understood.",
-              "purpose": "Deadpan",
+              "purpose": "Deadpan confirmation",
               "fidelity": "verbatim"
             }
           ],
@@ -1508,65 +1816,68 @@
       ]
     },
     {
-      "page": 13,
-      "source_span": "source/chapters/ch006.txt:L86-L102",
-      "story_job": "Let us enjoy the choir while Ana wrecks Aaron's concentration.",
+      "page": 15,
+      "source_span": "source/chapters/ch006.txt:L86-L101",
+      "story_job": "Explain why choirs sing Names (and why angels cannot), stage the joyful call-and-response, and let Ana wreck Aaron's focus with a Biblical whale pun.",
       "required_information": [
+        "info-106",
         "info-111"
       ],
       "reader_state": {
-        "known_before": "The Name is dangerous to speak, and they are about to sing it.",
-        "new_information": "Song is how people memorize Names. Ana wants Aaron's news.",
-        "open_question": "If singing a Name triggers it, why has nothing happened?"
+        "known_before": "The Vanishing Name is dangerous to invoke, yet they are about to sing it.",
+        "new_information": "Angels cannot sing Names, melodies help non-mnemonists memorize them, and Ana's telepathic heckling nearly derails Aaron right before the full chorus.",
+        "open_question": "If singing a real Name triggers it, why has nothing happened?"
       },
-      "information_density_goal": "Light: call and response, short beats.",
+      "information_density_goal": "Light-medium: brisk call-and-response beats and punchy telepathy.",
       "non_omittable_causality": [
-        "Names are long and meaningless, so singing is how people remember them."
+        "Angels cannot sing the Names (explaining why Pirindiel stays silent here and on page 16).",
+        "Aaron is a freaky mnemonist (planted for ch008/ch015); everyone else needs melodies to remember long Names."
       ],
       "source_lines": {
         "kept": [
           "Let us learn the Vanishing Name.",
-          "The Names of God are long and apparently meaningless.",
-          "If you sing them to a melody, they'll stick with you longer.",
+          "There were twenty-eight of us there; twenty-seven humans plus Pirindiel. Angels cannot sing the Names, and only twenty of the humans were up for participating.",
+          "The Names of God are long and apparently meaningless. If you're not a freaky mnemonist like me, they're hard to remember. If you sing them to a melody, they'll stick with you longer.",
           "Asat!",
           "ASAT!",
           "Zam!",
           "ZAM!",
           "Rus!",
           "RUS!",
-          "[You're going to finish this quickly, skip the food, and tell me how you'll become World Emperor soon, right?]",
-          "[Shhhh! I'm trying to concentrate!]",
-          "[The Gospel according to Fluke]",
-          "[…um…Epistle to Philemonstro. Also, @#$% you.]",
+          "You're going to finish this quickly, skip the food, and tell me how you'll become World Emperor soon, right?",
+          "Shhhh! I'm trying to concentrate!",
+          "The Gospel according to Fluke",
+          "…um…Epistle to Philemonstro. Also, @#$% you.",
           "Asat-zam…sorry…where were we?…Asat-zam-rus-shan-sever-las-kyon-dal-athen-try-kophu-li-mar-tan-day!"
         ],
         "adapted": [
-          "Call and response is staged as alternating small and large balloons."
+          "Call-and-response slivers add golden music notes (♪) to the sung syllables; square brackets are stripped from telepathy entries because ornate filigree frames carry the telepathy voice."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Why they sing",
-          "visual_brief": "Aaron raises both hands. Twenty people draw breath.",
+          "story_function": "Why they sing (and why Pirindiel doesn't)",
+          "visual_brief": "Wide shot inside canonical set-005 looking south from behind Aaron at the canonical solid wooden podium raising both hands: hanging metal-shade pendant lamps, East bookcases on left, West high night window on right; twenty human choir members draw breath (including Erica in Row 1 left), while Ana (Row 2 right, holding her book) and towering Pirindiel (Row 4 back-right) keep their mouths closed, and Karen & Bill sit beside Ana.",
           "dialogue": [
             {
               "speaker": "char-001",
+              "style": "speech",
               "text": "Let us learn the Vanishing Name.",
-              "purpose": "Begin",
+              "purpose": "Cue to begin",
               "fidelity": "verbatim"
             }
           ],
           "captions": [
             {
-              "text": "The Names of God are long and apparently meaningless.",
-              "purpose": "Problem",
+              "text": "There were twenty-eight of us there; twenty-seven humans plus Pirindiel. Angels cannot sing the Names, and only twenty of the humans were up for participating.",
+              "purpose": "Restored canon rule explaining silent Pirindiel and Ana",
               "fidelity": "verbatim"
             },
             {
-              "text": "If you sing them to a melody, they'll stick with you longer.",
-              "purpose": "Solution",
-              "fidelity": "verbatim"
+              "text": "The Names of God are long and apparently meaningless. If you're not a freaky mnemonist like me, they're hard to remember. If you sing them to a melody, they'll stick with you longer.",
+              "purpose": "Restored mnemonist setup and choir rationale",
+              "fidelity": "trimmed"
             }
           ],
           "sfx": []
@@ -1574,42 +1885,48 @@
         {
           "panel": 2,
           "story_function": "Call and response",
-          "visual_brief": "Quick cuts between Aaron's cueing hand and the choir's open mouths. Pirindiel, silent, holds a hymn sheet upside down.",
+          "visual_brief": "Six rapid vertical slivers alternating Aaron's cueing conductor hand (slivers 1, 3, 5) with open singing choir mouths (slivers 2, 4, 6), with the rightmost sliver showing silent Pirindiel (mouth closed, earnest slightly puzzled brow) holding an unmistakably upside-down hymn sheet with inverted musical staves and clefs.",
           "dialogue": [
             {
               "speaker": "char-001",
-              "text": "Asat!",
-              "purpose": "Call",
+              "style": "song",
+              "text": "♪ Asat!",
+              "purpose": "Call 1",
               "fidelity": "verbatim"
             },
             {
               "speaker": "choir",
-              "text": "ASAT!",
-              "purpose": "Response",
+              "style": "song",
+              "text": "♪ ASAT!",
+              "purpose": "Response 1",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
-              "text": "Zam!",
-              "purpose": "Call",
+              "style": "song",
+              "text": "♪ Zam!",
+              "purpose": "Call 2",
               "fidelity": "verbatim"
             },
             {
               "speaker": "choir",
-              "text": "ZAM!",
-              "purpose": "Response",
+              "style": "song",
+              "text": "♪ ZAM!",
+              "purpose": "Response 2",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
-              "text": "Rus!",
-              "purpose": "Call",
+              "style": "song",
+              "text": "♪ Rus!",
+              "purpose": "Call 3",
               "fidelity": "verbatim"
             },
             {
               "speaker": "choir",
-              "text": "RUS!",
-              "purpose": "Response",
+              "style": "song",
+              "text": "♪ RUS!",
+              "purpose": "Response 3",
               "fidelity": "verbatim"
             }
           ],
@@ -1619,18 +1936,20 @@
         {
           "panel": 3,
           "story_function": "Heckling",
-          "visual_brief": "Ana, not singing, turns a page. Her thought-frame floats across the choir to Aaron, whose hand has stopped mid-beat.",
+          "visual_brief": "Split-depth watercolor-bridge panel inside canonical set-005 (no choir behind Aaron's back!): on the left, non-singing Ana sits calmly turning a page of her thick brown book with an innocent smirk; across a luminous amber-and-blue wash to the right, rattled Aaron (glasses on) freezes mid-beat at the canonical wooden podium with ONLY the North cracked-plaster wall, timber beams, copper pipes, and hanging metal-shade lamps behind him (plus optional blurred foreground choir shoulders along bottom edge facing him).",
           "dialogue": [
             {
               "speaker": "char-002",
-              "text": "[You're going to finish this quickly, skip the food, and tell me how you'll become World Emperor soon, right?]",
-              "purpose": "She remembers the bet",
+              "style": "telepathy",
+              "text": "You're going to finish this quickly, skip the food, and tell me how you'll become World Emperor soon, right?",
+              "purpose": "Ana remembers the bet (no brackets)",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
-              "text": "[Shhhh! I'm trying to concentrate!]",
-              "purpose": "Fluster",
+              "style": "telepathy",
+              "text": "Shhhh! I'm trying to concentrate!",
+              "purpose": "Aaron's flustered reply (no brackets)",
               "fidelity": "verbatim"
             }
           ],
@@ -1640,18 +1959,20 @@
         {
           "panel": 4,
           "story_function": "Whale pun",
-          "visual_brief": "Close on both faces, side by side in one ornate thought-frame.",
+          "visual_brief": "Twin close-up in authentic textured European watercolor (no glossy shading, no painted gold borders or dots in clean art): triumphant smirking Ana on the left, blushing cornered Aaron (glasses on) on the right, with generous quiet warm wash above each head for separate programmatic blue and cream filigree telepathy frames.",
           "dialogue": [
             {
               "speaker": "char-002",
-              "text": "[The Gospel according to Fluke]",
-              "purpose": "Attack",
+              "style": "telepathy",
+              "text": "The Gospel according to Fluke",
+              "purpose": "Biblical whale pun attack (no brackets)",
               "fidelity": "verbatim"
             },
             {
               "speaker": "char-001",
-              "text": "[…um…Epistle to Philemonstro. Also, @#$% you.]",
-              "purpose": "Defence",
+              "style": "telepathy",
+              "text": "…um…Epistle to Philemonstro. Also, @#$% you.",
+              "purpose": "Flustered defense (no brackets)",
               "fidelity": "verbatim"
             }
           ],
@@ -1661,12 +1982,13 @@
         {
           "panel": 5,
           "story_function": "He loses his place",
-          "visual_brief": "Aaron, crimson, twenty singers waiting, then diving back in at full speed.",
+          "visual_brief": "Tight medium shot looking north inside canonical set-005 (zero singing choir behind Aaron's back!): crimson-faced Aaron (glasses on, slate-grey hoodie) at the canonical wooden podium with ONLY the North cracked-plaster wall, timber beams, copper pipes, and hanging metal-shade pendant lamps behind him, arms flung wide conducting frantically as tiny golden musical notes swirl around him (optional blurred foreground choir backs at bottom edge).",
           "dialogue": [
             {
               "speaker": "char-001",
+              "style": "song",
               "text": "Asat-zam…sorry…where were we?…Asat-zam-rus-shan-sever-las-kyon-dal-athen-try-kophu-li-mar-tan-day!",
-              "purpose": "Recovery, leading into the turn",
+              "purpose": "Recovery launching into the page-turn chorus",
               "fidelity": "verbatim"
             }
           ],
@@ -1676,51 +1998,55 @@
       ]
     },
     {
-      "page": 14,
+      "page": 16,
       "source_span": "source/chapters/ch006.txt:L102-L107",
-      "story_job": "Give the choir its glory, then the punchline.",
+      "story_job": "Give the underground basement choir a moment of transcendent cathedral glory, then deflate it with the chapter's iconic Pig Latin punchline.",
       "required_information": [
+        "info-106",
         "info-111",
         "info-112"
       ],
       "reader_state": {
-        "known_before": "Singing a real Name should have triggered it.",
-        "new_information": "They sing the sacred Names of God in Pig Latin.",
-        "open_question": "What will Aaron show Ana after choir?"
+        "known_before": "If singing a real Name activates it, why didn't twenty people just vanish?",
+        "new_information": "They disguise the Names with an easily reversible transformation — singing the transcendent Names of God in Pig Latin.",
+        "open_question": "What will Aaron show Ana once choir ends?"
       },
-      "information_density_goal": "One splash, three captions, one last line.",
+      "information_density_goal": "One soaring splash with four paced captions, then one crisp closing punchline.",
       "non_omittable_causality": [
-        "The choir sings a reversible disguise, so the Name is taught without being spoken."
+        "The choir sings a reversible transformation ('day'/'asat' → Pig Latin) so the Name is taught without invoking it.",
+        "Pirindiel and Ana do not sing; twenty humans do."
       ],
       "source_lines": {
         "kept": [
           "ASAT-ZAM-RUS-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN-DAY!",
-          "This was not the Vanishing Name.",
+          "This was not the Vanishing Name. It didn't really end with “day”, and it didn't quite start with “asat”.",
           "In order to communicate a name without activating it, you needed to sing something that was almost, but not quite, the real Name.",
           "There was already one such transformation well-known to every red-blooded American.",
+          "A revolution was coming, and we were going to be ready for it. Nobody was going to get a monopoly on the Divine without fighting for it.",
           "And that was why every Wednesday night the choir of the Unitarian Church would meet in secret and sing the hidden transcendent Names of God in Pig Latin."
         ],
         "adapted": [
-          "Pig Latin is withheld from art and captions until the final line."
+          "Pig Latin is withheld from art and earlier captions until the final line of Panel 2, while restoring the 'day'/'asat' clue so the punchline clicks instantaneously."
         ]
       },
       "panels": [
         {
           "panel": 1,
           "story_function": "The chorus",
-          "visual_brief": "Full-bleed: the whole basement in song. Golden ornate lettering winds between the pipes and around Pirindiel's wings. For a moment the room is a cathedral.",
+          "visual_brief": "Full-bleed high wide cathedral-light splash inside canonical set-005 looking south from behind Aaron (glasses on, slate-grey hoodie) conducting alone at the canonical solid wooden podium (no stray folding chair behind him). East tall wooden bookcases on left, West high night window on right, hanging dark-metal dome pendant lamps, timber beams, copper pipes. Twenty human choir members stand singing joyfully — including tall Erica in Row 1 left (plain dark charcoal T-shirt with zero print or skull under studded leather jacket), Karen Happick (auburn bob, olive-green corduroy jacket over brown shirt) and Bill Dodd (sandy beard, red plaid over muted green tee) restored side by side in Row 2 right-of-center. Beside them in Row 2 right, noticeably short (5'4\") Ana holds her thick brown book watching Aaron fondly with her MOUTH CLOSED (not singing). In Row 4 back-right, towering Pirindiel stands visibly moved with his MOUTH CLOSED (angels cannot sing!) as golden ribbons of decorative musical notation and cathedral light wind between the pipes and around his folded pale wings.",
           "dialogue": [
             {
               "speaker": "choir",
-              "text": "ASAT-ZAM-RUS-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN-DAY!",
-              "purpose": "Full chorus",
+              "style": "song",
+              "text": "♪ ASAT-ZAM-RUS-SHAN-SEVER-LAS-KYON-DAL-ATHEN-TRY-KOPHU-LI-MAR-TAN-DAY!",
+              "purpose": "Climactic full chorus",
               "fidelity": "verbatim"
             }
           ],
           "captions": [
             {
-              "text": "This was not the Vanishing Name.",
-              "purpose": "The catch",
+              "text": "This was not the Vanishing Name. It didn't really end with “day”, and it didn't quite start with “asat”.",
+              "purpose": "The catch and Pig Latin clue",
               "fidelity": "verbatim"
             },
             {
@@ -1732,6 +2058,11 @@
               "text": "There was already one such transformation well-known to every red-blooded American.",
               "purpose": "Wind-up",
               "fidelity": "verbatim"
+            },
+            {
+              "text": "A revolution was coming, and we were going to be ready for it. Nobody was going to get a monopoly on the Divine without fighting for it.",
+              "purpose": "Restored choir mission statement at peak emotional height",
+              "fidelity": "verbatim"
             }
           ],
           "sfx": []
@@ -1739,17 +2070,12 @@
         {
           "panel": 2,
           "story_function": "Every Wednesday night",
-          "visual_brief": "Small plain panel: Aaron, utterly solemn, turning a page of sheet music.",
+          "visual_brief": "Small plain flat-lit lower-right inset inside canonical set-005 (North cracked cream plaster wall, dark timber beams, canonical solid wooden podium): Aaron (glasses on, slate-grey hoodie), utterly solemn and deadpan, quietly turning a page of sheet music.",
           "dialogue": [],
           "captions": [
             {
-              "text": "A revolution was coming, and we were going to be ready for it. Nobody was going to get a monopoly on the Divine without fighting for it.",
-              "purpose": "Choir mission statement",
-              "fidelity": "verbatim"
-            },
-            {
               "text": "And that was why every Wednesday night the choir of the Unitarian Church would meet in secret and sing the hidden transcendent Names of God in Pig Latin.",
-              "purpose": "Punchline",
+              "purpose": "Chapter closing punchline",
               "fidelity": "verbatim"
             }
           ],
