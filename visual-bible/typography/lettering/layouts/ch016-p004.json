@@ -67,25 +67,25 @@
       "lead": 35,
       "lines": [
         "She walked vaguely",
-        "southward. When she",
-        "felt like it was vaguely",
-        "southward enough,"
+        "southward."
       ],
       "stands_for": "She walked vaguely southward. When she felt like it was vaguely southward enough, she spoke the Ascending Name, then the Spectral Name again."
     },
     {
       "voice": "caption",
       "at": [
-        612,
-        1764
+        672,
+        1692
       ],
       "size": 30,
       "lead": 35,
       "lines": [
+        "When she thought",
+        "it was enough,",
         "she spoke the",
-        "Ascending Name, then",
-        "the Spectral Name",
-        "again."
+        "Ascending Name,",
+        "then the Spectral",
+        "Name again."
       ],
       "stands_for": ""
     },
