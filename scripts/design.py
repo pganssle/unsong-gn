@@ -78,7 +78,8 @@ def render_form(site: site_model.Site, root: str, page: web_reader.ComicPage | N
     parts.append(
         f"<section><h2>Be notified</h2><p>RSS for {site_model.render_feeds(site, root)}</p></section>"
         f'<p class="credit">An unofficial, non-commercial adaptation of '
-        f'<a href="{site_model.BOOK_URL}">Scott Alexander’s novel</a>.</p>'
+        f'<a href="{site_model.BOOK_URL}">Scott Alexander’s novel</a>. '
+        f'The source is on <a href="{release_manifest.REPOSITORY_URL}">GitHub</a>.</p>'
     )
     return f'<aside class="form" id="downloads">{"".join(parts)}</aside>'
 

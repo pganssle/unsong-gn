@@ -308,6 +308,10 @@ def test_site_lists_only_current_versions(repo: pathlib.Path, prepare: Prepare, 
     site = tmp_path / "site"
     assert build_site.main(("--manifest", str(repo / "releases.json"), "--covers", str(repo / "site/covers"), "--repository", str(repo), "--output-dir", str(site))) == 0
 
+    github = f'<a href="{release_manifest.REPOSITORY_URL}">GitHub</a>'
+    for page in ("index.html", "read/ch001/1.html"):
+        assert github in (site / page).read_text()
+
     index = (site / "archive.html").read_text()
     assert "2026.12.26.2/unsong-ch001-v2.epub" in index
     assert "2026.12.26/unsong-ch002-v1.epub" in index
