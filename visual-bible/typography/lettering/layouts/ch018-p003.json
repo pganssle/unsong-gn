@@ -1,0 +1,142 @@
+{
+  "art": "chapters/ch018/clean-art/page-003.png",
+  "script": [
+    "ch018",
+    3
+  ],
+  "panels": [
+    [
+      104,
+      104,
+      1943,
+      1516
+    ],
+    [
+      104,
+      1555,
+      1943,
+      2967
+    ]
+  ],
+  "keep_clear": [
+    [
+      1030,
+      785,
+      1375,
+      1185
+    ],
+    [
+      1390,
+      745,
+      1935,
+      1510
+    ],
+    [
+      1205,
+      1705,
+      1510,
+      1965
+    ],
+    [
+      450,
+      2030,
+      800,
+      2420
+    ],
+    [
+      835,
+      1985,
+      1175,
+      2370
+    ],
+    [
+      125,
+      2260,
+      1495,
+      2800
+    ],
+    [
+      1180,
+      2000,
+      1880,
+      2700
+    ]
+  ],
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [
+        739,
+        184
+      ],
+      "size": 33,
+      "lines": [
+        "Humans Now Have Only One Hundred Eighty Bones."
+      ],
+      "stands_for": "Humans Now Have Only One Hundred Eighty Bones. We Expect The New Bones To Be Up To 50% More Efficient And To Perform At The Same High Standards As The Old Two Hundred Six Bone System. The Prevalence Of Skeletal Diseases Will Not Change. However, Different People Will Have Them. If You Think You Have A New Skeletal Disease, Please Consult Your Doctor.",
+      "lead": 41
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        855,
+        342
+      ],
+      "size": 33,
+      "lead": 41,
+      "lines": [
+        "We Expect The New Bones To Be Up To 50% More",
+        "Efficient And To Perform At The Same High",
+        "Standards As The Old Two Hundred Six Bone System."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        582,
+        1373
+      ],
+      "size": 35,
+      "lead": 41,
+      "lines": [
+        "The Prevalence Of Skeletal Diseases",
+        "Will Not Change.",
+        "However, Different People Will Have Them.",
+        "If You Think You Have A New Skeletal",
+        "Disease, Please Consult Your Doctor."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        635,
+        1622
+      ],
+      "size": 33,
+      "lines": [
+        "Please Avoid The Area Where Taiwan Used To Be."
+      ],
+      "stands_for": "Please Avoid The Area Where Taiwan Used To Be. In Addition, Please Avoid Areas Close To Where Taiwan Used To Be, In Particular, The East China Sea, The South China Sea, The Philippine Sea, Japan, Korea, And All Parts Of China Within One Thousand Miles Of A Coast. Thank You For Your Cooperation.",
+      "lead": 41
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        635,
+        1815
+      ],
+      "size": 33,
+      "lead": 41,
+      "lines": [
+        "In Addition, Please Avoid Areas Close To Where",
+        "Taiwan Used To Be, In Particular, The East China",
+        "Sea, The South China Sea, The Philippine Sea, Japan,",
+        "Korea, And All Parts Of China Within One Thousand",
+        "Miles Of A Coast. Thank You For Your Cooperation."
+      ],
+      "stands_for": ""
+    }
+  ]
+}

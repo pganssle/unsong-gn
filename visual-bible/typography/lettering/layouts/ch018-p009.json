@@ -1,0 +1,128 @@
+{
+  "art": "chapters/ch018/clean-art/page-009.png",
+  "script": [
+    "ch018",
+    9
+  ],
+  "panels": [
+    [
+      110,
+      114,
+      1934,
+      1043
+    ],
+    [
+      110,
+      1082,
+      1934,
+      1995
+    ],
+    [
+      110,
+      2034,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      470,
+      445,
+      675,
+      680
+    ],
+    [
+      810,
+      450,
+      995,
+      670
+    ],
+    [
+      1135,
+      455,
+      1620,
+      740
+    ],
+    [
+      1140,
+      680,
+      1250,
+      900
+    ],
+    [
+      865,
+      1180,
+      1165,
+      1600
+    ],
+    [
+      170,
+      1565,
+      490,
+      1800
+    ],
+    [
+      1560,
+      1565,
+      1880,
+      1800
+    ],
+    [
+      205,
+      2050,
+      880,
+      2860
+    ],
+    [
+      755,
+      2365,
+      1045,
+      2865
+    ],
+    [
+      1330,
+      2600,
+      1750,
+      2920
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        136
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "size": 33,
+      "lead": 39,
+      "breaks": [
+        17,
+        14
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        1104
+      ],
+      "lines": [
+        "The argument against was that the sphere",
+        "appeared to be some sort of celestial",
+        "mechanism created directly by God that",
+        "either separated Earth from Heaven or in",
+        "some complicated sense was _itself_ Heaven,",
+        "and that for a human nation to claim",
+        "Heaven might be literally the most hubris it",
+        "was even conceptually possible to display."
+      ],
+      "size": 33,
+      "lead": 39
+    }
+  ]
+}

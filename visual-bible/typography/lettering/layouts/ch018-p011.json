@@ -1,0 +1,222 @@
+{
+  "art": "chapters/ch018/clean-art/page-011.png",
+  "script": [
+    "ch018",
+    11
+  ],
+  "panels": [
+    [
+      110,
+      114,
+      1934,
+      1043
+    ],
+    [
+      110,
+      1082,
+      1003,
+      1995
+    ],
+    [
+      1043,
+      1082,
+      1934,
+      1995
+    ],
+    [
+      110,
+      2034,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      255,
+      605,
+      675,
+      975
+    ],
+    [
+      745,
+      368,
+      1065,
+      620
+    ],
+    [
+      680,
+      620,
+      1095,
+      845
+    ],
+    [
+      1110,
+      368,
+      1375,
+      610
+    ],
+    [
+      1085,
+      610,
+      1415,
+      800
+    ],
+    [
+      220,
+      1560,
+      820,
+      1985
+    ],
+    [
+      1080,
+      1795,
+      1240,
+      1985
+    ],
+    [
+      1220,
+      1485,
+      1435,
+      1990
+    ],
+    [
+      1455,
+      1490,
+      1785,
+      1990
+    ],
+    [
+      340,
+      2080,
+      920,
+      2820
+    ],
+    [
+      1070,
+      2320,
+      1600,
+      2955
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        130,
+        132
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "breaks": [
+        12
+      ],
+      "size": 33,
+      "lead": 39
+    },
+    {
+      "voice": "speech",
+      "radio": true,
+      "at": [
+        452,
+        404
+      ],
+      "lines": [
+        "HOUSTON, I’M LOOKING",
+        "INTO THE CRACK.",
+        "IT’S VERY BRIGHT,",
+        "MAYBE NOT AS BRIGHT",
+        "AS THE SUN BUT CLOSE.",
+        "I CAN’T SEE ANYTHING",
+        "DOWN THERE."
+      ],
+      "stands_for": "Houston, I’m looking into the crack. It’s very bright, maybe not as bright as the sun but close. I can’t see anything down there. The edge of the cliff is almost perfectly vertical. It seems a couple hundred meters wide – I can just barely see the other side, looks about the same.",
+      "size": 27,
+      "lead": 32,
+      "tail": [
+        846,
+        322
+      ],
+      "tail_from": [
+        670,
+        322
+      ],
+      "bend": -0.08,
+      "tail_width": 22
+    },
+    {
+      "voice": "speech",
+      "radio": true,
+      "at": [
+        1518,
+        244
+      ],
+      "lines": [
+        "THE EDGE OF THE CLIFF IS ALMOST",
+        "PERFECTLY VERTICAL. IT SEEMS A COUPLE HUNDRED",
+        "METERS WIDE – I CAN JUST BARELY SEE THE OTHER",
+        "SIDE, LOOKS ABOUT THE SAME."
+      ],
+      "stands_for": "",
+      "size": 27,
+      "lead": 32,
+      "tail": [
+        1062,
+        344
+      ],
+      "tail_from": [
+        1170,
+        305
+      ],
+      "bend": 0.1,
+      "tail_width": 22
+    },
+    {
+      "voice": "speech",
+      "radio": true,
+      "at": [
+        556,
+        1255
+      ],
+      "from": [
+        2,
+        "dialogue",
+        0
+      ],
+      "size": 27,
+      "lead": 32,
+      "breaks": [
+        6,
+        6,
+        7,
+        9,
+        7
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1068,
+        1102
+      ],
+      "from": [
+        3,
+        "captions",
+        0
+      ],
+      "size": 33,
+      "lead": 39,
+      "breaks": [
+        8,
+        10,
+        8,
+        8,
+        9,
+        8,
+        9
+      ]
+    }
+  ]
+}

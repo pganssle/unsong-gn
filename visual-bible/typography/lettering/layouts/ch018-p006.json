@@ -1,0 +1,215 @@
+{
+  "art": "chapters/ch018/clean-art/page-006.png",
+  "script": [
+    "ch018",
+    6
+  ],
+  "panels": [
+    [
+      110,
+      114,
+      1934,
+      1042
+    ],
+    [
+      110,
+      1082,
+      1003,
+      1995
+    ],
+    [
+      1043,
+      1082,
+      1934,
+      1995
+    ],
+    [
+      110,
+      2034,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      555,
+      485,
+      775,
+      760
+    ],
+    [
+      1485,
+      340,
+      1730,
+      625
+    ],
+    [
+      410,
+      1315,
+      645,
+      1605
+    ],
+    [
+      785,
+      1515,
+      910,
+      1730
+    ],
+    [
+      1200,
+      1405,
+      1795,
+      1750
+    ],
+    [
+      1020,
+      2165,
+      1345,
+      2955
+    ],
+    [
+      1345,
+      2040,
+      1810,
+      2955
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        450,
+        282
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        4,
+        4
+      ],
+      "stress": [
+        2
+      ],
+      "size": 29,
+      "lead": 34,
+      "tail": [
+        572,
+        452
+      ],
+      "tail_from": [
+        512,
+        332
+      ],
+      "bend": 0.14,
+      "tail_width": 24
+    },
+    {
+      "voice": "caption",
+      "at": [
+        788,
+        181
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "breaks": [
+        6,
+        7,
+        7,
+        6,
+        8,
+        7
+      ],
+      "size": 33,
+      "lead": 36
+    },
+    {
+      "voice": "caption",
+      "at": [
+        122,
+        1089
+      ],
+      "size": 34,
+      "lines": [
+        "So he appeared on national television – which",
+        "was working during even-numbered hours only",
+        "for a reason the eggheads hadn’t quite figured",
+        "out yet – and declared that the country would:"
+      ],
+      "stands_for": "So he appeared on national television – which was working during even-numbered hours only, the eggheads hadn’t quite figured out why that was, but they assured him it would be fixable – and declared that the country would:",
+      "lead": 36
+    },
+    {
+      "voice": "speech",
+      "at": [
+        562,
+        1854
+      ],
+      "from": [
+        2,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        4,
+        7,
+        8,
+        4,
+        6
+      ],
+      "size": 29,
+      "lead": 33,
+      "tail": [
+        665,
+        1612
+      ],
+      "tail_from": [
+        695,
+        1742
+      ],
+      "bend": 0.16,
+      "tail_width": 24
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1101,
+        1100
+      ],
+      "lines": [
+        "It was a politically savvy move. NASA had a lunar",
+        "module ready to go and sitting in a warehouse.",
+        "After what happened _last_ time they’d tried to",
+        "get to the moon, the newly discovered crystal",
+        "sphere presented an attractive alternative target."
+      ],
+      "size": 34,
+      "stands_for": "It had been a politically savvy move. NASA had a lunar module all ready to go and sitting in a warehouse. After what had happened last time they’d tried to get to the moon, the newly discovered crystal sphere presented an attractive alternative target.",
+      "lead": 36
+    },
+    {
+      "voice": "caption",
+      "at": [
+        138,
+        2060
+      ],
+      "lines": [
+        "But it wasn’t just political grandstanding.",
+        "Breaking the crystal sphere had caused all these",
+        "problems in the first place. If they could figure",
+        "out what it was and why it was there, maybe they",
+        "could fix it. And if there was an entity beyond the",
+        "crystal sphere – his advisors had warned him",
+        "against using the G word, sounded too unscientific",
+        "– then maybe _it_ would help, if asked nicely."
+      ],
+      "size": 34,
+      "lead": 36
+    }
+  ]
+}

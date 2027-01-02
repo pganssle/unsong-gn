@@ -1,0 +1,159 @@
+{
+  "art": "chapters/ch018/clean-art/page-002.png",
+  "script": [
+    "ch018",
+    2
+  ],
+  "panels": [
+    [
+      110,
+      114,
+      1934,
+      1238
+    ],
+    [
+      110,
+      1278,
+      1934,
+      2046
+    ],
+    [
+      110,
+      2086,
+      1934,
+      2959
+    ]
+  ],
+  "keep_clear": [
+    [
+      510,
+      595,
+      725,
+      785
+    ],
+    [
+      1300,
+      720,
+      1660,
+      1020
+    ],
+    [
+      420,
+      1285,
+      1625,
+      2040
+    ],
+    [
+      680,
+      2335,
+      805,
+      2565
+    ],
+    [
+      965,
+      2295,
+      1135,
+      2510
+    ],
+    [
+      1325,
+      2375,
+      1515,
+      2575
+    ],
+    [
+      1711,
+      2619,
+      1886,
+      2809
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        136
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "size": 34,
+      "lead": 40,
+      "breaks": [
+        12,
+        18,
+        14,
+        15
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        374,
+        2292
+      ],
+      "lines": [
+        "The Number Eight",
+        "Will Be Down",
+        "From One Am To Six Am",
+        "Tomorrow Morning",
+        "For Emergency Repairs.",
+        "Please Do Not Perform",
+        "Any Calculations",
+        "That Require The Number",
+        "Eight During That Time."
+      ],
+      "stands_for": "THE NUMBER EIGHT WILL BE DOWN FROM ONE AM TO SIX AM TOMORROW MORNING FOR EMERGENCY REPAIRS. PLEASE DO NOT PERFORM ANY CALCULATIONS THAT REQUIRE THE NUMBER EIGHT DURING THAT TIME. ALSO, PLEASE TURN ALL CLOCK FACES AWAY FROM YOU, ESPECIALLY IF THEY INCLUDE THE NUMBER EIGHT. THANK YOU FOR YOUR COOPERATION. AS COMPENSATION FOR YOUR TROUBLES, WE HAVE CURED ALL VALVULAR HEART DISEASE.",
+      "size": 31,
+      "lead": 36,
+      "tracking": 0.015,
+      "tail_from": [
+        615,
+        2390
+      ],
+      "tail_width": 24,
+      "bend": 0,
+      "tail": [
+        658,
+        2390
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1558,
+        2239
+      ],
+      "lines": [
+        "Also, Please Turn All Clock Faces",
+        "Away From You, Especially If They",
+        "Include The Number Eight."
+      ],
+      "stands_for": "",
+      "size": 31,
+      "lead": 36,
+      "tracking": 0.005
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1363,
+        2924
+      ],
+      "lines": [
+        "Thank You For Your Cooperation. As Compensation For Your",
+        "Troubles, We Have Cured All Valvular Heart Disease."
+      ],
+      "stands_for": "",
+      "size": 31,
+      "lead": 36,
+      "tracking": 0.005
+    }
+  ],
+  "elsewhere": [
+    "DUE TO SYSTEM RESOURCES SHORTAGES, THE ISLAND OF TAIWAN HAS BEEN CANCELLED. WE APOLOGIZE FOR THE INCONVENIENCE."
+  ]
+}

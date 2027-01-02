@@ -1,0 +1,276 @@
+{
+  "art": "chapters/ch018/clean-art/page-004.png",
+  "script": [
+    "ch018",
+    4
+  ],
+  "panels": [
+    [
+      104,
+      104,
+      1943,
+      1202
+    ],
+    [
+      104,
+      1238,
+      1943,
+      2967
+    ]
+  ],
+  "keep_clear": [
+    [
+      1110,
+      480,
+      1700,
+      620
+    ],
+    [
+      1290,
+      795,
+      1420,
+      945
+    ],
+    [
+      1465,
+      955,
+      1580,
+      1085
+    ],
+    [
+      200,
+      860,
+      960,
+      1180
+    ],
+    [
+      1440,
+      2390,
+      1590,
+      2550
+    ],
+    [
+      920,
+      2460,
+      1915,
+      2950
+    ],
+    [
+      185,
+      2245,
+      814,
+      2700
+    ]
+  ],
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [
+        1024,
+        260
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "size": 34,
+      "lead": 42,
+      "breaks": [
+        8,
+        6,
+        5,
+        5
+      ]
+    },
+    {
+      "voice": "caption",
+      "at": [
+        132,
+        1262
+      ],
+      "from": [
+        2,
+        "captions",
+        0
+      ],
+      "size": 34,
+      "lead": 39,
+      "breaks": [
+        11,
+        15
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        810,
+        1453
+      ],
+      "size": 32,
+      "lines": [
+        "The Following Have Been Cancelled As Part Of The Recent Cutbacks:"
+      ],
+      "stands_for": "The Following Have Been Cancelled As Part Of The Recent Cutbacks: The Last Week In September. The Emotion Ennui. The Gall Bladder. All Numbers Between 405,668,922 And 407,215,810. Jazz. The Matterhorn. All Dravidian Languages Except Telugu. The Crescent Moon. White Wine. Amethyst. All Varieties Of Cousin Beyond The First. The System Will Regain Temporary Stability After The Current Round Of Changes. Thank You For Bearing With Us During This Difficult Time.",
+      "lead": 39
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        967,
+        1572
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "The Gall Bladder."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1551,
+        1567
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "The Last Week In September."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1456,
+        1709
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "The Emotion Ennui."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        675,
+        1700
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "All Numbers Between 405,668,922 And 407,215,810."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1815,
+        1697
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "Jazz."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1650,
+        1829
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "The Matterhorn."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        562,
+        1843
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "All Dravidian Languages Except Telugu."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        454,
+        1569
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "The Crescent Moon."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        469,
+        1974
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "White Wine."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1202,
+        1836
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "Amethyst."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1188,
+        1976
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "All Varieties Of Cousin Beyond The First."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1362,
+        2239
+      ],
+      "size": 32,
+      "lead": 39,
+      "lines": [
+        "The System Will Regain Temporary Stability After The",
+        "Current Round Of Changes. Thank You For Bearing",
+        "With Us During This Difficult Time."
+      ],
+      "stands_for": ""
+    }
+  ]
+}

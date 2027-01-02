@@ -256,7 +256,24 @@ const Geometry = (() => {
   };
 
   const balloonTail = item => {
-    const {root, exact, side, half, control, left, right} = tailFrame(item);
+    const {root, exact, size, side, half, control, left, right} = tailFrame(item);
+    if (item.radio) {
+      const baseHalf = item.tail_width != null ? item.tail_width / 2 : Math.min(19, 0.45 * Math.min(...item.radii));
+      const s = bendOf(item) < 0 ? [-side[0], -side[1]] : side;
+      const jog = Math.min(22, Math.max(12, size * 0.12));
+      const midW = Math.min(10, baseHalf * 0.55);
+      const direction = minus(item.tail, root).map(v => v / size);
+      const loc = (alongF, perpPx) => add(add(root, direction, alongF * size), s, perpPx);
+      return [
+        insideBalloon(add(root, s, baseHalf), item),
+        loc(0.54, jog + midW),
+        loc(0.46, -jog + midW),
+        item.tail,
+        loc(0.36, -jog - midW),
+        loc(0.44, jog - midW),
+        insideBalloon(add(root, s, -baseHalf), item),
+      ];
+    }
     if (exact) {
       const [first, second] = [left, right].map(end => curve(end, add(control, minus(end, root), 0.5), item.tail));
       return [insideBalloon(left, item), ...first, ...second.reverse(), insideBalloon(right, item)];
