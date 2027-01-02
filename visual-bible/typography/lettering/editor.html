@@ -87,7 +87,7 @@
     <span id="zoom" class="dim"></span>
   </div>
 </header>
-<div id="banner" role="alert" hidden><span></span><button id="reload">Load the file from disk</button><button id="dismiss">Close</button></div>
+<div id="banner" role="alert" hidden><span></span><button id="reload">Reload from disk</button><button id="dismiss">Close</button></div>
 <svg id="stage"></svg>
 <aside>
   <section>
@@ -95,7 +95,7 @@
     <p id="hint" class="dim"></p>
     <div id="wording">
       <p id="problem" class="warning"></p>
-      <button id="rebreak">Fix the line breaks</button>
+      <button id="rebreak">Fix line breaks</button>
       <textarea id="words" rows="4" spellcheck="true" aria-label="Words, one row for each line in the bubble"></textarea>
       <p id="mistake" class="warning" role="status"></p>
       <p id="departure" class="dim"></p>
@@ -107,7 +107,7 @@
       </div>
       <div id="sizing">
         <p><span class="key" style="border-color: #fff"></span>Bubble: <span id="extent"></span>. Drag a corner to resize it.</p>
-        <button id="autobubble">Fit bubble to words</button>
+        <button id="autobubble">Fit balloon to text</button>
       </div>
     </div>
   </section>
@@ -140,7 +140,7 @@
     <div id="result" hidden>
       <div class="row"><label for="blend">Editor</label><input id="blend" type="range" min="0" max="1" step="0.01" aria-label="Blend from editor to preview"><span>Preview</span></div>
       <p class="dim">Press X to flip between them.</p>
-      <p id="stale" hidden>⚠ You have changed the page since this preview.</p>
+      <p id="stale" hidden>⚠ Page modified since this preview was rendered.</p>
       <ul id="messages"></ul>
     </div>
   </section>
@@ -407,11 +407,11 @@ const Wording = (() => {
    */
   const fields = (raw, info, text, script) => {
     const lines = text.split("\n").map(line => line.trim().replace(/\s+/g, " ")).filter(Boolean);
-    if (!lines.length) return {mistake: "A bubble needs at least one word."};
+    if (!lines.length) return {mistake: "Enter some text."};
     const marked = raw.voice in EMPHATIC;
     const odd = marked && lines.find(line => [...line].filter(isMark).length % 2);
-    if (odd) return {mistake: `A star or underscore has no partner in “${odd}”.`};
-    if (lines.some(line => !line.replace(/[*_\s]/g, ""))) return {mistake: "A line has no words."};
+    if (odd) return {mistake: `Unmatched * or _ in “${odd}”.`};
+    if (lines.some(line => !line.replace(/[*_\s]/g, ""))) return {mistake: "Empty line."};
     const none = Object.fromEntries(["lines", "from", "breaks", "split", "shout", "stress", "stands_for"].map(field => [field, undefined]));
 
     if (raw.from && info.scriptWords.length && !raw.split) {
@@ -1091,7 +1091,7 @@ async function ask(path, body) {
   try {
     response = await fetch(path, body && {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
   } catch {
-    throw Object.assign(new Error("The editor's server isn't answering. Is it still running?"), {status: 0});
+    throw Object.assign(new Error("Cannot reach the editor server. Check that it is still running."), {status: 0});
   }
   const answer = await response.json();
   if (!response.ok) throw Object.assign(new Error(answer.error), {status: response.status});
@@ -1156,7 +1156,7 @@ async function load(name) {
   draw();
   showPages();
   if (failure) await explain(failure);
-  else if (doc.outdated) complain("The editor's own files have changed since it started. Save your work, then restart it to use the new version.");
+  else if (doc.outdated) complain("The editor files changed on disk. Save your work and restart the editor to load the update.");
   else if (doc.items.some(item => item.problem)) complain("The script changed after this page was lettered. The bubbles that need fixing are outlined in orange.");
 }
 
@@ -1182,7 +1182,7 @@ function askToLeave() {
 async function save() {
   if (!state.doc || state.saving) return false;
   endDrag(true);
-  if (!flushTyping()) return complain("The words you are typing have a mistake. Fix it before saving."), false;
+  if (!flushTyping()) return complain("Fix the text error before saving."), false;
   const {name} = state, snapshot = current(), changes = changesIn(snapshot);
   if (!changes.length) return true;
   state.saving = true;
@@ -1216,7 +1216,7 @@ async function preview() {
     state.preview = {snapshot, ...answer};
     layers.preview.replaceChildren(svg("image", {href: answer.picture, width: state.doc.width, height: state.doc.height}));
     const refused = answer.messages.some(m => m.kind === "error");
-    const summary = refused ? {kind: "error", text: "letter_page.py would refuse this page. Fix these first:"} : {kind: "good", text: "letter_page.py accepts this page."};
+    const summary = refused ? {kind: "error", text: "letter_page.py rejected this page:"} : {kind: "good", text: "letter_page.py accepted this page."};
     $("messages").replaceChildren(...[summary, ...answer.messages].map(({kind, text}) => {
       const node = document.createElement("li");
       node.className = kind;
@@ -1240,7 +1240,7 @@ async function lookAgain() {
     await listPages();
     const now = await ask(address("version", name));
     if (loading !== state.loading || version !== state.version || state.saving || now === version) return;
-    if (state.doc && unsaved()) complain(`Another program changed ${name}.json after you opened it. You can't save over it.`, true);
+    if (state.doc && unsaved()) complain(`${name}.json was modified on disk after you opened it. Reload before saving.`, true);
     else await load(name);
   } catch (error) {
     if (loading === state.loading) complain(error.message);
@@ -1405,7 +1405,7 @@ new ResizeObserver(drawView).observe($("stage"));
     await listPages();
     const wanted = decodeURIComponent(location.hash.slice(1));
     if (wanted || pages.length) await load(wanted || pages[0]);
-    else complain("There are no layouts in this folder.");
+    else complain("No layout files found in this directory.");
   } catch (error) {
     complain(error.message);
   }

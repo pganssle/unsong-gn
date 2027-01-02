@@ -27,7 +27,7 @@ const REQUIRED = new Set(["voice", "at", "lines"]);
 export const LABELS = {
   size: "Size", lead: "Line height", tracking: "Spacing", tail_width: "Width", bend: "Bend", tail_from: "Base direction", tail: "Tip", tails: "Tips",
   tail_behind: "Allow overlap with other balloons", at: "Position", bubble: "Balloon size", stands_for: "Replaces", from: "Script line", breaks: "Words per line",
-  split: "Break long Names", shout: "Shout (all bold italic)", stress: "Emphasized words", join: "Joined group", centred: "Center lines", lowercase: "Lowercase", quad: "Four corners", fill: "Fill", behind: "Put behind something in the art",
+  split: "Break long Names", shout: "Shout (all bold italic)", stress: "Emphasized words", join: "Joined group", centred: "Center lines", lowercase: "Lowercase", quad: "Four corners", fill: "Fill", behind: "Mask behind art",
 };
 
 /** @param {Session} session @param {Field} field @param {string | null} id  the item, or null for the page @returns {Context} */
@@ -454,7 +454,7 @@ const SPECIAL = {
     return {node: control.node, refresh() {
       const others = id !== null ? session.joinedWith(id).length - 1 : 0, set = context.get() !== undefined;
       part.hidden = !set;
-      state.textContent = !set ? "Select two balloons and click Join." : others ? `Joined with ${others} other${others > 1 ? "s" : ""}.` : "Nothing else has this name, so it isn't joined to anything.";
+      state.textContent = !set ? "Select two balloons and click Join." : others ? `Joined with ${others} other${others > 1 ? "s" : ""}.` : "No other balloon shares this group name.";
       control.refresh();
     }};
   },

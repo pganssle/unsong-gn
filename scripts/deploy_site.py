@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Build everything GitHub Pages serves: the site, and a draft for each open pull request.
+"""Build the GitHub Pages deployment: the public site plus a preview for each open PR.
 
-A repository has only one Pages site and every deployment replaces all of it, so
-the drafts are rebuilt each time and go in ``preview/pr-N/``. Each one shows the
-result of merging the pull request into the current commit. A pull request that
-can't be built gets a page saying so, and doesn't stop the rest.
+Because a repository has only one Pages site and each deployment replaces it
+entirely, PR previews are rebuilt on every run under ``preview/pr-N/``, showing
+the result of merging each PR into ``main``. A PR that fails to build gets an
+error page without blocking the remaining previews.
 
-The Pages workflow runs this. It also writes a comment and a check for each pull request.
+Invoked by the Pages workflow, which also posts a comment and commit status for
+each pull request.
 """
 
 from __future__ import annotations
@@ -104,7 +105,7 @@ def merge(worktree: pathlib.Path, commit: str) -> str:
     result = subprocess.run(("git", *identity, *command), cwd=worktree, capture_output=True, text=True, check=False)
     if result.returncode:
         print(result.stdout, result.stderr, file=sys.stderr)
-        raise publish_release.ReleaseError("It couldn't be merged into main. It probably has conflicts.")
+        raise publish_release.ReleaseError("Could not merge into main (likely merge conflicts).")
     return publish_release.run(worktree, "git", "rev-parse", "HEAD").decode().strip()
 
 
@@ -188,8 +189,8 @@ def write_failure(pull: PullRequest, reason: str, output_dir: pathlib.Path) -> N
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "index.html").write_text(
         '<!DOCTYPE html>\n<html lang="en">\n<meta charset="utf-8">\n<meta name="robots" content="noindex">\n'
-        f"<title>No preview of #{pull.number}</title>\n"
-        f"<h1>#{pull.number} can't be previewed</h1>\n<p>{html.escape(reason)}</p>\n</html>\n",
+        f"<title>Preview unavailable for #{pull.number}</title>\n"
+        f"<h1>Preview unavailable for #{pull.number}</h1>\n<p>{html.escape(reason)}</p>\n</html>\n",
         encoding="utf-8",
     )
 
@@ -226,7 +227,7 @@ def deploy(
                 print(f"#{pull.number}: {error}", file=sys.stderr)
                 write_failure(pull, str(error), output_dir)
                 write_check(pull, False, str(error), comments_dir)
-                message = f"This can't be previewed: {error}"
+                message = f"Preview failed: {error}"
             comment = f"{COMMENT_MARKER}\n{message}\n\nBuilt from {pull.head} merged into `main`.\n"
             (comments_dir / f"{pull.number}.md").write_text(comment, encoding="utf-8")
     web_reader.remove_unused_images(output_dir)

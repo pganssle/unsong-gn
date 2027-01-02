@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Compare the comic in two commits, page by page, for the review tool.
+"""Compare two versions of the comic page by page and write data for the review tool.
 
-Writes ``review.json``, a file with the lettering of each changed page, and the
-images they need. ``review/DESIGN.md`` describes the format. Either side can be a
-commit, and the newer one can also be ``WORKTREE``, the files in the working folder.
+Writes ``review.json``, per-page lettering detail files, and the required web
+images. See ``review/DESIGN.md`` for the schema. Either side can be a git
+revision, and the newer side can also be ``WORKTREE`` to compare uncommitted
+local files.
 
-Everything is read from git by blob, so a page that is the same in two commits is
-only read once, and a partial clone only downloads the pages it needs.
+Files are read directly from git blobs so unchanged pages are only read once
+and partial clones only fetch the blobs they need.
 """
 
 from __future__ import annotations
@@ -170,7 +171,7 @@ class Comparison:
             Status.ADDED: "new",
             Status.REMOVED: "removed",
             Status.MOVED: "moved",
-            Status.LETTERING: "with changes only to the layout or art",
+            Status.LETTERING: "with layout or art changes only",
         }
         counts = ((sum(page.status is status for page in self.pages), name) for status, name in names.items())
         parts = [f"{count} page{'s' if count != 1 else ''} {name}" for count, name in counts if count]
@@ -555,7 +556,7 @@ def write_files(
 def resolve(root: pathlib.Path, revision: str) -> str:
     """Return the commit that a branch, tag or commit names. Refuse anything that git would take for an option."""
     if not revision or revision.startswith("-") or not revision.isprintable():
-        raise publish_release.ReleaseError(f"{revision!r} isn't the name of a commit.")
+        raise publish_release.ReleaseError(f"Invalid git revision: {revision!r}.")
     result = subprocess.run(
         ("git", "rev-parse", "--verify", "--quiet", "--end-of-options", f"{revision}^{{commit}}"),
         cwd=root,
@@ -564,7 +565,7 @@ def resolve(root: pathlib.Path, revision: str) -> str:
         check=False,
     )
     if result.returncode:
-        raise publish_release.ReleaseError(f"There is no branch, tag or commit called {revision}.")
+        raise publish_release.ReleaseError(f"Unknown git revision: {revision}.")
     return result.stdout.strip()
 
 
@@ -574,7 +575,7 @@ def merge_base(root: pathlib.Path, base: str, head: str) -> str:
         ("git", "merge-base", base, head), cwd=root, capture_output=True, text=True, check=False
     )
     if result.returncode:
-        raise publish_release.ReleaseError("These two have no commit in common. Compare them directly instead.")
+        raise publish_release.ReleaseError("No common ancestor between these revisions. Use --direct to compare them directly.")
     return result.stdout.strip()
 
 

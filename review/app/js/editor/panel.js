@@ -93,7 +93,7 @@ export class Panel {
     const {session} = this;
     const regions = button({icon: "regions", text: "Areas", title: "Show panels, keep-clear areas and masks", keys: "R", press: () => { session.showRegions = !session.showRegions; if (!session.showRegions) session.region = null; session.show(false); }});
     const snap = button({text: "Snap", title: "Snap to panels and other items. Hold Ctrl to turn it off while dragging.", press: () => { session.snapping = !session.snapping; settings.set("editor snapping", session.snapping); session.show(false); }});
-    const several = button({text: "Select several", title: "Click or tap items to select more than one, for example to join them", press: () => session.selectSeveral(!session.several)});
+    const several = button({text: "Select several", title: "Select multiple items (for example, to join or align them)", press: () => session.selectSeveral(!session.several)});
     const adding = kinds(session).map(kind => ({kind, node: h("button", {
       type: "button", class: "ed-kind", "data-voice": kind.voice, title: `Add ${kind.label.toLowerCase()}`,
       onclick: () => session.draw(chosen(kind) ? null : {kind}),
@@ -274,7 +274,7 @@ export class Panel {
     const {session} = this;
     const pasting = button({text: "Paste", title: "Paste the copied lettering", keys: "Ctrl+V", press: () => paste(session)});
     const styling = button({text: "Paste style", title: "Match the size, border, type and width of the copied item", keys: "Ctrl+Shift+V", press: () => pasteStyle(session)});
-    const copying = button({text: "Copy", title: "Copy, to paste here or on another page", keys: "Ctrl+C", press: () => copy(session)});
+    const copying = button({text: "Copy", title: "Copy (can be pasted on this or another page)", keys: "Ctrl+C", press: () => copy(session)});
     const node = h("div", {class: "ed-buttons ed-copying"}, copying, pasting, styling);
     return {node, refresh() {
       copying.hidden = styling.hidden = !session.selected.length;

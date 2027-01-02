@@ -3,22 +3,25 @@
 # requires-python = ">=3.12"
 # dependencies = []
 # ///
-"""Read a review from the comic review tool, and make its lettering edits.
+"""Read reviews exported from the comic review tool and apply their lettering edits.
 
     python3 scripts/review_file.py show SOURCE [--json]
     python3 scripts/review_file.py apply SOURCE [--dry-run] [--only PAGE] [--rebase]
     python3 scripts/review_file.py list --pr NUMBER
 
-SOURCE is the address of a pull request comment (https://github.com/…/pull/7#issuecomment-123), a file with
-the text of the comments or the review's JSON, a link from the viewer that contains a review, or - for standard
-input. If a review was too long for one comment, the address of any of its comments is enough.
+SOURCE can be a pull request comment URL (https://github.com/…/pull/7#issuecomment-123),
+a file containing comment Markdown or review JSON, a shareable viewer link, or
+``-`` for stdin. For multi-comment reviews, any comment URL in the sequence is
+sufficient.
 
-"apply" changes the layout files in the working tree. It either makes every edit that was asked for or changes
-nothing. It refuses a layout that isn't the version that the reviewer edited; --rebase allows that if the items
-they changed are still the same. Afterwards, make the finished pages again with letter_page.py.
+``apply`` edits layout files in the working tree atomically (all edits succeed
+or nothing is written). By default it rejects layouts that have changed since
+the review; ``--rebase`` reapplies edits when the targeted items are unchanged.
+Re-render finished pages with ``letter_page.py`` afterwards.
 
-review/format/README.md describes the format. Reviews are written by anyone who can comment on a pull request, so
-this checks everything it reads, and only ever writes to layout files that already exist.
+See ``review/format/README.md`` for the schema. Because anyone can comment on a
+pull request, all inputs are strictly validated and writes are restricted to
+existing layout files.
 """
 
 import argparse
@@ -206,7 +209,7 @@ class Review:
 
 
 def fail(where: str, problem: str) -> ReviewError:
-    return ReviewError(f"This review can't be used: {where} {problem}.")
+    return ReviewError(f"Invalid review: {where} {problem}.")
 
 
 def as_object(value: object, where: str) -> Mapping[str, object]:
@@ -413,7 +416,7 @@ def parse_review(value: object) -> Review:
     if not isinstance(given := raw.get("format"), str) or not (version := re.fullmatch(r"unsong-review/([0-9]{1,6})", given)):
         raise fail("its format", f"is not {FORMAT}")
     if int(version[1]) > 1:
-        raise ReviewError(f"This review was made with a newer version of the review tool (format {version[1]}; this version reads format 1). Update this repository to read it.")
+        raise ReviewError(f"This review uses a newer format version (format {version[1]}; this version supports format 1). Update this repository to read it.")
     if given != FORMAT:
         raise fail("its format", f"is not {FORMAT}")
     pages = as_object(raw.get("pages"), "pages")
@@ -455,7 +458,7 @@ def load_json(text: str) -> object:
     try:
         return json.loads(text, parse_constant=refuse)
     except (ValueError, RecursionError):
-        raise ReviewError("This review can't be used: its data is damaged or incomplete.") from None
+        raise ReviewError("Invalid review: data is damaged or incomplete.") from None
 
 
 def read_part(text: str) -> Part:
@@ -491,7 +494,7 @@ def joined_pages(first: PageReview, second: PageReview) -> PageReview:
     layout = first.layout or second.layout
     if first.layout and second.layout:
         if (first.layout.path, first.layout.base) != (second.layout.path, second.layout.base):
-            raise ReviewError("This review can't be used: its parts edit different layouts for the same page.")
+            raise ReviewError("Invalid review: its parts edit different layouts for the same page.")
         layout = dataclasses.replace(first.layout, changes=first.layout.changes + second.layout.changes)
     return dataclasses.replace(first, comments=tuple(comments.values()), layout=layout)
 
@@ -546,7 +549,7 @@ def unpacked(data: str) -> str:
             raise ValueError
         return text.decode("utf-8")
     except (ValueError, binascii.Error, zlib.error):
-        raise ReviewError("The review in this link is damaged. Perhaps the link was cut off when it was copied.") from None
+        raise ReviewError("The review link is corrupted or truncated.") from None
 
 
 # --- GitHub ---
@@ -578,9 +581,9 @@ def fetch(path: str) -> object:
         with urllib.request.urlopen(request, timeout=30) as response:
             return json.loads(response.read())
     except urllib.error.HTTPError as error:
-        raise ReviewError(f"GitHub answered with error {error.code}. A private repository needs gh, after gh auth login.") from None
+        raise ReviewError(f"GitHub returned HTTP {error.code}. For a private repository, install gh and run `gh auth login`.") from None
     except (OSError, ValueError) as error:
-        raise ReviewError(f"GitHub can't be reached: {error}") from None
+        raise ReviewError(f"Could not reach GitHub: {error}") from None
 
 
 type Fetch = Callable[[str], object]
@@ -592,14 +595,14 @@ def as_post(raw: object) -> Post:
             return Post(user, address, body or "")
         case {"html_url": str(address), "body": str() | None as body, "user": None}:  # the account is gone
             return Post("ghost", address, body or "")
-    raise ReviewError("GitHub sent a comment that can't be read.")
+    raise ReviewError("Unexpected comment payload from GitHub.")
 
 
 def posts_on(repository: str, pull: int, api: Fetch) -> Iterator[Post]:
     for page in range(1, 101):
         batch = api(f"repos/{repository}/issues/{pull}/comments?per_page=100&page={page}")
         if not isinstance(batch, list):
-            raise ReviewError("GitHub sent something other than comments.")
+            raise ReviewError("Unexpected response from GitHub comments API.")
         yield from map(as_post, batch)
         if len(batch) < 100:
             return
@@ -635,7 +638,7 @@ def read_source(source: str, api: Fetch, on_problem: Callable[[str], None]) -> t
         found = tuple(from_comment(comment[1], comment[2], api, on_problem))
     elif source.startswith(("https://", "http://")):
         if not (data := re.search(r"#.*[?&]load=([^&#]*)", source)):
-            raise ReviewError("This address has no review in it. Use the address of a pull request comment, which ends in #issuecomment- and a number.")
+            raise ReviewError("No review found in URL. Pass a pull request comment URL ending in #issuecomment-<id>.")
         found = tuple(map(Found, reviews_in((unpacked(data[1]),), on_problem)))
     else:
         try:
@@ -645,7 +648,7 @@ def read_source(source: str, api: Fetch, on_problem: Callable[[str], None]) -> t
             raise ReviewError(f"{source} can't be read: {error}") from None
         found = tuple(map(Found, reviews_in((text,), on_problem)))
     if not found:
-        raise ReviewError("There is no review here that can be read.")
+        raise ReviewError("No readable review found.")
     return found
 
 
@@ -948,14 +951,14 @@ def edited(root: pathlib.Path, folder: pathlib.PurePosixPath, edit: LayoutEdit, 
     if (now := blob_hash(data, edit.base)) != edit.base:
         kind = (git(root, "rev-parse", "--show-object-format") or b"").decode().strip()
         if kind and (kind == "sha256") != (len(edit.base) == 64):
-            raise ReviewError(f"The review of {edit.path} has the other kind of git hash than this repository, so it belongs to another one.")
+            raise ReviewError(f"The review for {edit.path} uses a different git hash algorithm than this repository.")
         base = old_version(root, edit.base)
         if base is not None and same(json.loads(apply_changes(base, changes)), load_json(text)):
             return Edited(edit.path, file, text, text)
         if not rebase:
             raise ReviewError(f"{edit.path} has changed since the review (it was {edit.base[:10]} and is {now[:10]}). --rebase makes the edits anyway if the items they change are the same.")
         if base is None:
-            raise ReviewError(f"The version of {edit.path} that was reviewed, {edit.base[:10]}, isn't in this repository. Fetch the commit that was reviewed, and try again.")
+            raise ReviewError(f"The reviewed version of {edit.path} ({edit.base[:10]}) is not in this repository. Fetch the reviewed commit and try again.")
         try:
             changes = rebased(base, text, changes)
         except ReviewError as error:
@@ -977,7 +980,7 @@ def save(change: Edited) -> None:
             file.write(change.new.encode("utf-8"))
         temporary.chmod(change.file.stat().st_mode & 0o777)
         if change.file.read_bytes() != change.old.encode("utf-8"):
-            raise ReviewError(f"{change.path} was changed by something else just now. Try again.")
+            raise ReviewError(f"{change.path} was modified concurrently. Try again.")
         temporary.replace(change.file)
     except BaseException:
         temporary.unlink(missing_ok=True)
@@ -1071,7 +1074,7 @@ def apply(arguments: argparse.Namespace, api: Fetch) -> None:
         raise ReviewError(f"The review has nothing on {', '.join(sorted(unknown))}.")
     edits = tuple(page.layout for name, page in review.pages.items() if page.layout and (not arguments.only or name in arguments.only))
     if not edits:
-        say("There are no lettering edits to make.")
+        say("No lettering edits to apply.")
         return
     if len({edit.path for edit in edits}) < len(edits):
         raise ReviewError("Two pages of this review edit the same layout. Choose one with --only.")
@@ -1099,7 +1102,7 @@ def list_reviews(arguments: argparse.Namespace, api: Fetch) -> None:
     repository = arguments.repository or origin(arguments.root)
     found = tuple(reviews_on(repository, arguments.pr, api, warn))
     if not found:
-        say(f"Pull request {arguments.pr} has no reviews from the review tool.")
+        say(f"No review tool comments found on pull request #{arguments.pr}.")
     for entry in found:
         review, pages = entry.review, entry.review.pages.values()
         facts = (
@@ -1116,7 +1119,7 @@ def origin(root: pathlib.Path) -> str:
     address = (git(root, "remote", "get-url", "origin") or b"").decode(errors="replace").strip()
     if found := re.search(r"github\.com[:/]([\w.-]+/[\w.-]+?)(?:\.git)?/?$", address, re.ASCII):
         return found[1]
-    raise ReviewError("This repository has no origin on GitHub. Say which one with --repository OWNER/NAME.")
+    raise ReviewError("Origin remote is not a GitHub repository. Pass --repository OWNER/NAME.")
 
 
 def warn(problem: str) -> None:

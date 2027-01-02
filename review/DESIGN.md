@@ -1,9 +1,10 @@
-# How the review tool is put together
+# Review tool architecture
 
-The review tool compares two versions of the comic page by page. It lets a reviewer
-draw and comment on the pages, edit the lettering, and share all of that as text.
-It is a static page: every pull request's preview has one at `changes.html`, and the
-same page runs locally against any two commits.
+The review tool compares two versions of the comic page by page. Reviewers can
+annotate pages, comment on specific areas, edit lettering directly, and export
+their review as Markdown + JSON. It is a static site: every pull request
+preview includes one at `changes.html`, and the same app runs locally against
+any two git revisions.
 
     review/engine/   Rust: measures and lays out the lettering. Compiled to WebAssembly.
     review/app/      The page: plain ES modules and CSS, with no bundler and no npm packages.
@@ -29,12 +30,12 @@ Rules for all of it:
   `api.github.com` and `raw.githubusercontent.com`.
 - `letter_page.py` still makes the finished pages. The engine has to match it.
 
-## The app and its data
+## App bundle and data format
 
-`review-app/<key>/` holds one build of the app, where `<key>` is a hash of what it's made from:
-`review/app/`, `review/engine/`, the custom fonts, the telepathy frames and `review_app.py`.
-Previews with the same sources share a build. It contains the files of `review/app/` (except
-`index.html`), `engine.wasm`, `fonts/` and `frames/{cream,blue}.webp` (with the green already transparent).
+`review-app/<key>/` holds one build of the app, where `<key>` is a content hash of its inputs:
+`review/app/`, `review/engine/`, the custom fonts, the telepathy frames, and `review_app.py`.
+Previews with identical sources share a build. Each bundle contains the files from `review/app/`
+(except `index.html`), `engine.wasm`, `fonts/`, and `frames/{cream,blue}.webp` (chroma-keyed).
 
 `changes.html` is `index.html` with the placeholders filled in. `{{app}}` and `{{data}}` are
 relative URLs: of the app's folder, ending in `/`, and of `review.json`.

@@ -66,7 +66,7 @@ const JOINER = "\u2060";      // invisible, and has no width
 
 /** @param {string} where @param {string} problem @returns {never} */
 function fail(where, problem) {
-  throw new Error(`This review can't be used: ${where} ${problem}.`);
+  throw new Error(`Invalid review: ${where} ${problem}.`);
 }
 
 /** @param {any} value @param {string} where @returns {Record<string, any>} */
@@ -308,7 +308,7 @@ class Checker {
     const raw = object(value, "it");
     const version = typeof raw.format === "string" ? /^unsong-review\/(\d{1,6})$/.exec(raw.format) : null;
     if (!version) fail("its format", `is not ${FORMAT}`);
-    if (Number(version[1]) > 1) throw new Error(`This review was made with a newer version of the review tool (format ${version[1]}; this version reads format 1). Update the tool or reload the page to read it.`);
+    if (Number(version[1]) > 1) throw new Error(`This review uses a newer format version (format ${version[1]}; this version supports format 1). Update the tool or reload the page to read it.`);
     if (raw.format !== FORMAT) fail("its format", `is not ${FORMAT}`);
     this.onlyKnown(raw, "the review", ["format", "id", "author", "created", "updated", "repository", "pull", "base", "head", "summary", "part", "missing", "pages"]);
     const pages = Object.entries(object(raw.pages, "pages"));
@@ -755,7 +755,7 @@ function readPart(text) {
   try {
     raw = JSON.parse(text);
   } catch {
-    throw new Error("This review can't be used: its data is damaged or incomplete.");
+    throw new Error("Invalid review: data is damaged or incomplete.");
   }
   const {review} = validate(raw);
   if (raw.part === undefined) return {review, number: 1, of: 1};
@@ -781,7 +781,7 @@ function joined(parts) {
         else comments[place] = {...comments[place], text: comments[place].text || comment.text, marks: [...comments[place].marks, ...comment.marks]};
       }
       const {layout} = known;
-      if (layout && page.layout && (layout.path !== page.layout.path || layout.base !== page.layout.base)) throw new Error("This review can't be used: its parts edit different layouts for the same page.");
+      if (layout && page.layout && (layout.path !== page.layout.path || layout.base !== page.layout.base)) throw new Error("Invalid review: its parts edit different layouts for the same page.");
       pages.set(id, {...known, comments, layout: layout && page.layout ? {...layout, changes: [...layout.changes, ...page.layout.changes]} : layout ?? page.layout});
     }
   }
@@ -892,7 +892,7 @@ export async function fromLink(link) {
     // A few bytes can unpack to gigabytes, so the unpacking stops at a limit.
     raw = JSON.parse(new TextDecoder("utf-8", {fatal: true}).decode(await collect(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw")), LIMITS.input)));
   } catch {
-    throw new Error("The review in this link is damaged. Perhaps the link was cut off when it was copied.");
+    throw new Error("The review link is corrupted or truncated.");
   }
   return validate(raw).review;
 }

@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Build the GitHub Pages site from ``releases.json``.
 
-Writes the pages that ``design.py`` renders, their images, and the RSS feeds
-``chapters.xml``, ``books.xml`` and ``pages.xml``. Everything shows only the current version of each
-chapter or volume. The files to download stay on GitHub Releases.
+Writes the HTML pages rendered by ``design.py``, their web-sized images, and
+the RSS feeds ``chapters.xml``, ``books.xml``, and ``pages.xml``. Only the
+current version of each chapter or volume is shown; downloadable release files
+are hosted on GitHub Releases.
 
-With ``--preview`` it builds a draft instead: the site as it would be if the
-current commit were released, and the review tool for the pages that changed since ``--base``.
+With ``--preview``, builds a preview of the site as it would look if the
+current commit were released, along with the review tool for pages changed
+since ``--base``.
 """
 
 from __future__ import annotations
@@ -67,7 +69,7 @@ FEEDS: Final = (
 PAGES_FEED: Final = Feed(
     "pages.xml",
     "Unsong graphic novel: pages",
-    "Every page, with new and redrawn ones first.",
+    "Every page, newest and redrawn pages first.",
     frozenset({release_manifest.Kind.CHAPTER}),
 )
 
@@ -89,7 +91,7 @@ def file_links(entry: site_model.Entry) -> str:
 
 
 def start_feed(feed: Feed, updated: datetime.datetime | None) -> tuple[ET.Element, ET.Element]:
-    """Return a new RSS 2.0 document and the channel to put its items in."""
+    """Create a new RSS 2.0 document and return ``(rss, channel)``."""
     ET.register_namespace("atom", ATOM)
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")

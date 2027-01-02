@@ -25,7 +25,7 @@ def render(site: site_model.Site) -> Mapping[str, str]:
 
 
 def render_old_addresses(site: site_model.Site) -> Mapping[str, str]:
-    """Issues used to open with a title page, which feeds and links may still point to. Send those to page 1."""
+    """Redirect legacy issue cover URLs to page 1 so older links and feeds keep working."""
     return {
         f"read/{issue.artifact.id}/cover.html": (
             f'<!DOCTYPE html>\n<html lang="en">\n<meta charset="utf-8">\n<title>{html.escape(issue.artifact.title)}</title>\n'
@@ -45,7 +45,7 @@ GITHUB_LOGO: Final = (
 
 
 def render_tabs(site: site_model.Site, root: str, current: str) -> str:
-    """Render the folder's tabs. ``current`` is the path of the one that is open."""
+    """Render the navigation tabs. ``current`` is the path of the active tab."""
     tabs = [("index.html", "Unsong")]
     if site.pages:
         tabs.append((site.pages[0].path, "Read"))
@@ -88,7 +88,7 @@ def render_form(site: site_model.Site, root: str, page: web_reader.ComicPage | N
             f"{site_model.render_downloads(book.entry)}</section>"
         )
     parts.append(
-        f"<section><h2>Be notified</h2><p>RSS for {site_model.render_feeds(site, root)}</p></section>"
+        f"<section><h2>Updates</h2><p>RSS feeds: {site_model.render_feeds(site, root)}</p></section>"
         f'<p class="credit">An unofficial, non-commercial adaptation of '
         f'<a href="{site_model.BOOK_URL}">Scott Alexander’s novel</a>. '
         f'<a href="{release_manifest.REPOSITORY_URL}">Help out with the project on GitHub</a>.</p>'
@@ -166,7 +166,7 @@ def render_archive(site: site_model.Site) -> str:
 
 
 def turn_label(page: web_reader.ComicPage, target: web_reader.ComicPage) -> str:
-    """Name the page a link goes to, when it isn't simply the next one."""
+    """Return the target issue label when a turn link crosses an issue boundary."""
     if target.is_cover or target.source.id != page.source.id:
         return html.escape(target.source.title.partition(": ")[0])
     return ""
@@ -199,7 +199,7 @@ def render_page(site: site_model.Site, page: web_reader.ComicPage) -> str:
     if following is None:
         end = (
             '<section class="end"><h2>End of file</h2>'
-            f"<p>This is the last page so far. RSS will tell you about new ones: {site_model.render_feeds(site, root)}.</p>"
+            f"<p>This is the latest page so far. Subscribe via RSS for updates: {site_model.render_feeds(site, root)}.</p>"
             f'<p><a href="{root}{site.pages[0].path}">Start again from the beginning</a></p></section>'
         )
     body = (

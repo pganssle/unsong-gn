@@ -84,7 +84,7 @@ export async function openShare(store, source, startNew) {
     const next = h(
       "div",
       { class: "share-next", hidden: true },
-      h("p", null, "Once you've posted it, you can start a new review, so that your next export leaves these comments out. To get this one back, choose “Restore discarded review” from the ⋯ menu."),
+      h("p", null, "Once posted, you can start a new review so your next export won't include these comments again. You can recover this one from “Restore discarded review” in the ⋯ menu."),
       h("button", { type: "button", class: "button", onclick: () => (dialog.close(), startNew()) }, "Start new review"),
     );
     const took = (/** @type {number} */ index) => {
@@ -147,7 +147,7 @@ export async function openShare(store, source, startNew) {
 
   const name = h("input", { type: "text", autocomplete: "name", maxlength: 80, value: settings.get("author", ""), onchange: () => (settings.set("author", name.value), write()) });
   const linkButton = h("button", { type: "button", class: "button" }, "Copy link");
-  const linkNote = h("p", { class: "hint" }, "The link contains the whole review. It only works for short reviews.");
+  const linkNote = h("p", { class: "hint" }, "Encodes the entire review in the URL (short reviews only).");
   linkButton.addEventListener("click", async () => {
     const link = await format.toLink(signed(store.review), address(data) ?? location.href.split(/[?#]/)[0]);
     if (!link) {
@@ -240,7 +240,7 @@ export function openReviews({ data, own, guests, refresh, toggle, copy, remove, 
     },
   });
   openDialog("Reviews", [
-    h("p", { class: "hint" }, "Marks from other reviews are dashed and numbered A1, A2 and so on."),
+    h("p", { class: "hint" }, "Marks from other reviews are dashed and labeled A1, A2, etc."),
     state,
     list,
     h("hr"),

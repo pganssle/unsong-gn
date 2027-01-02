@@ -332,7 +332,7 @@ export class Stage {
           },
           () => {
             // Leaving the page also ends up here. A real failure isn't tried again until the next page.
-            if (this.fulls.get(key) === entry) this.onError("Couldn't load the full-size image. Showing the smaller one.");
+            if (this.fulls.get(key) === entry) this.onError("Couldn't load the full-resolution image; showing the preview instead.");
           },
         );
       }

@@ -348,7 +348,7 @@ def colour_at(editor: Editor, point: Point) -> tuple[int, ...]:
 
 
 def tracing(editor: Editor) -> None:
-    editor.button("Put behind something in the art")
+    editor.button("Mask behind art")
 
 
 def test_tracing_what_is_in_front_by_dragging(open_editor: Open) -> None:
@@ -412,7 +412,7 @@ def test_escape_stops_tracing(open_editor: Open) -> None:
     editor.keys.press("Escape")
     assert editor.edit is None
     assert editor.page.locator(".ed-trace-start").count() == 0
-    assert editor.page.get_by_role("button", name="Put behind something in the art").is_visible()
+    assert editor.page.get_by_role("button", name="Mask behind art").is_visible()
 
 
 def test_changing_a_traced_shape(open_editor: Open) -> None:

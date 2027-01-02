@@ -403,7 +403,7 @@ def test_bad_reviews_are_refused(js: Format, value: object) -> None:
     with pytest.raises(review_file.ReviewError, match="review"):
         review_file.parse_review(value)
     if isinstance(value, dict) and value.get("format") == "unsong-review/2":
-        assert "newer version" in str(in_js.value)
+        assert "newer format version" in str(in_js.value)
 
 
 @pytest.mark.parametrize("text", ['{"format": NaN}', "[" * 100_000, "{" * 10, '{"a": 1e999}', ""], ids=["NaN", "deep", "cut off", "infinite", "empty"])
@@ -432,9 +432,9 @@ def test_new_review(js: Format) -> None:
 
 @pytest.mark.parametrize("data", ["", "AAAA", "!!", "7cEJ"])
 def test_damaged_links(js: Format, data: str) -> None:
-    with pytest.raises(JavaScriptError, match="cut off"):
+    with pytest.raises(JavaScriptError, match="corrupted or truncated"):
         js("fromLink", f"{LINK}#?load={data}")
-    with pytest.raises(review_file.ReviewError, match="cut off"):
+    with pytest.raises(review_file.ReviewError, match="corrupted or truncated"):
         review_file.unpacked(data)
 
 
@@ -444,9 +444,9 @@ def test_links_that_unpack_to_too_much(js: Format) -> None:
 
     packer = zlib.compressobj(9, wbits=-15)
     data = base64.urlsafe_b64encode(packer.compress(b" " * 5_000_000) + packer.flush()).decode().rstrip("=")
-    with pytest.raises(JavaScriptError, match="damaged"):
+    with pytest.raises(JavaScriptError, match="corrupted or truncated"):
         js("fromLink", f"#?load={data}")
-    with pytest.raises(review_file.ReviewError, match="damaged"):
+    with pytest.raises(review_file.ReviewError, match="corrupted or truncated"):
         review_file.unpacked(data)
 
 

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Put the review tool's page together, with its engine compiled to WebAssembly.
+"""Build the review tool bundle, compiling its Rust lettering engine to WebAssembly.
 
-``review/DESIGN.md`` says what a build contains. It goes in a folder named after
-the content of its sources, so previews with the same sources share one build, and
-nothing is built twice. The compiled engine is kept apart in the cache folder,
-because the page changes more often and compiling takes the longest.
+See ``review/DESIGN.md`` for the bundle layout. Output is keyed by a content
+hash of its sources so previews with identical inputs share a build. The
+compiled WebAssembly module is cached separately because the UI changes more
+often than the Rust crate and compilation is the slowest step.
 
-Without cargo, or if the engine doesn't compile, the page works without the caption editor.
+If Cargo is unavailable or compilation fails, the review page still builds
+without the lettering editor.
 """
 
 from __future__ import annotations
@@ -157,7 +158,7 @@ class CompileError(Exception):
 def compile_engine(sources: Sources, cache: pathlib.Path) -> bytes:
     """Compile the engine and return the WebAssembly module."""
     if not sources.engine:
-        raise CompileError("The engine's source code is missing.")
+        raise CompileError("Review engine source files are missing.")
     if shutil.which("cargo") is None:
         raise CompileError("Cargo isn't installed. Install Rust from https://rustup.rs/ and build again.")
     # Always in the same folder, because cargo starts over when a crate's folder has another name.
@@ -177,12 +178,12 @@ def compile_engine(sources: Sources, cache: pathlib.Path) -> bytes:
     if result.returncode:
         print(result.stderr, file=sys.stderr)
         errors = (line for line in result.stderr.splitlines() if line.startswith("error"))
-        raise CompileError(f"The engine didn't compile. {next(errors, 'Cargo failed.')}")
+        raise CompileError(f"Failed to compile the review engine: {next(errors, 'cargo build failed.')}")
     manifest = tomllib.loads((folder / "Cargo.toml").read_text(encoding="utf-8"))
     name = manifest.get("lib", {}).get("name") or manifest["package"]["name"].replace("-", "_")
     module = cache / "target" / TARGET / "release" / f"{name}.wasm"
     if not module.is_file():
-        raise CompileError("The engine isn't set up to compile to WebAssembly.")
+        raise CompileError("Review engine did not produce a WebAssembly module.")
     return optimized(module)
 
 
@@ -279,7 +280,7 @@ def build(sources: Sources, cache: pathlib.Path, output_dir: pathlib.Path, *, re
 def render_page(sources: Sources, title: str, app_url: str, data_url: str) -> str:
     """Fill in ``index.html``. It isn't part of the app, because each comparison has its own copy."""
     if TEMPLATE not in sources.snapshot.files:
-        raise publish_release.ReleaseError("The review tool's page is missing.")
+        raise publish_release.ReleaseError("Review tool template (review/app/index.html) is missing.")
     template = sources.read(TEMPLATE)[TEMPLATE].decode("utf-8")
     values = {"title": title, "app": app_url, "data": data_url}
     return PLACEHOLDER_RE.sub(lambda match: html.escape(values[match[1]]), template)
@@ -296,7 +297,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     app = build(Sources.at(REPO_ROOT, commit), args.cache, args.output_dir, retry=True)
     print(args.output_dir / app.key)
     if app.engine_error:
-        print(f"Without the caption editor: {app.engine_error}", file=sys.stderr)
+        print(f"Built without the lettering editor: {app.engine_error}", file=sys.stderr)
     return 1 if args.strict and app.engine_error else 0
 
 

@@ -63,7 +63,7 @@ const FIELDS: &[Field] = &[
     Field {
         name: "voice",
         label: "Voice",
-        help: "Who is heard, which decides the typeface and the kind of balloon or box.",
+        help: "Speaker voice, which selects the typeface and balloon or box style.",
         kind: Kind::Choice(&VOICE_NAMES),
         default: "null",
         ..ITEM
@@ -262,7 +262,7 @@ const FIELDS: &[Field] = &[
     Field {
         name: "radius",
         label: "Radius",
-        help: "Of the circle that the words run around. The first line is along the top, and the second along the bottom.",
+        help: "Radius of the text ring. The first line runs along the top and the second along the bottom.",
         kind: Kind::Number,
         default: "240",
         range: Some((20.0, 2000.0, 1.0)),
@@ -355,7 +355,7 @@ const FIELDS: &[Field] = &[
         ..ITEM
     },
     // The page
-    Field { name: "art", label: "Art", help: "The clean art that the words go on.", kind: Kind::Text, default: "null", ..LAYOUT },
+    Field { name: "art", label: "Art", help: "Path to the clean-art image.", kind: Kind::Text, default: "null", ..LAYOUT },
     Field { name: "script", label: "Script page", help: "The chapter and the page of the script.", kind: Kind::ScriptPage, default: "null", ..LAYOUT },
     Field {
         name: "panels",
