@@ -60,22 +60,22 @@
     {
       "voice": "caption",
       "at": [
-        1455,
+        1420,
         95
       ],
       "lines": [
         "The argument in favor of",
         "planting the flag was, _America_."
       ],
-      "size": 31,
-      "lead": 39
+      "size": 34,
+      "lead": 40
     },
     {
       "voice": "speech",
       "radio": true,
       "at": [
-        231,
-        1805
+        212,
+        1815
       ],
       "from": [
         1,
@@ -92,12 +92,12 @@
       "size": 28,
       "lead": 33,
       "tail": [
-        432,
-        1602
+        428,
+        1598
       ],
       "tail_from": [
-        345,
-        1705
+        338,
+        1710
       ],
       "bend": -0.14,
       "tail_width": 22

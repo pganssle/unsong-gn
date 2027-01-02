@@ -109,8 +109,8 @@
     {
       "voice": "caption",
       "at": [
-        805,
-        265
+        788,
+        181
       ],
       "from": [
         1,
@@ -125,27 +125,23 @@
         8,
         7
       ],
-      "size": 29,
+      "size": 33,
       "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        134,
-        1102
+        122,
+        1089
       ],
-      "from": [
-        2,
-        "captions",
-        0
+      "size": 34,
+      "lines": [
+        "So he appeared on national television – which",
+        "was working during even-numbered hours only",
+        "for a reason the eggheads hadn’t quite figured",
+        "out yet – and declared that the country would:"
       ],
-      "breaks": [
-        10,
-        7,
-        11,
-        10
-      ],
-      "size": 29,
+      "stands_for": "So he appeared on national television – which was working during even-numbered hours only, the eggheads hadn’t quite figured out why that was, but they assured him it would be fixable – and declared that the country would:",
       "lead": 36
     },
     {
@@ -182,17 +178,18 @@
     {
       "voice": "caption",
       "at": [
-        1068,
-        1104
+        1101,
+        1100
       ],
       "lines": [
-        "It had been a politically savvy move. NASA had a lunar",
-        "module all ready to go and sitting in a warehouse.",
-        "After what had happened _last_ time they’d tried",
-        "to get to the moon, the newly discovered crystal",
+        "It was a politically savvy move. NASA had a lunar",
+        "module ready to go and sitting in a warehouse.",
+        "After what happened _last_ time they’d tried to",
+        "get to the moon, the newly discovered crystal",
         "sphere presented an attractive alternative target."
       ],
-      "size": 29,
+      "size": 34,
+      "stands_for": "It had been a politically savvy move. NASA had a lunar module all ready to go and sitting in a warehouse. After what had happened last time they’d tried to get to the moon, the newly discovered crystal sphere presented an attractive alternative target.",
       "lead": 36
     },
     {
@@ -204,14 +201,14 @@
       "lines": [
         "But it wasn’t just political grandstanding.",
         "Breaking the crystal sphere had caused all these",
-        "problems in the first place. If they could figure out",
-        "what it was and why it was there, maybe they",
-        "could fix it. And if there was an entity beyond",
-        "the crystal sphere – his advisors had warned him",
-        "against using the G word, sounded too unscientific –",
-        "then maybe _it_ would help, if asked nicely."
+        "problems in the first place. If they could figure",
+        "out what it was and why it was there, maybe they",
+        "could fix it. And if there was an entity beyond the",
+        "crystal sphere – his advisors had warned him",
+        "against using the G word, sounded too unscientific",
+        "– then maybe _it_ would help, if asked nicely."
       ],
-      "size": 29,
+      "size": 34,
       "lead": 36
     }
   ]

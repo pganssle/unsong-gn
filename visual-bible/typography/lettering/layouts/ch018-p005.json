@@ -57,7 +57,7 @@
     ],
     [
       855,
-      2360,
+      2340,
       1045,
       2600
     ],
@@ -86,7 +86,7 @@
         "captions",
         0
       ],
-      "size": 30,
+      "size": 33,
       "lead": 38,
       "breaks": [
         6,
@@ -99,23 +99,32 @@
         1064,
         126
       ],
-      "from": [
-        2,
-        "captions",
-        0
+      "size": 34,
+      "lines": [
+        "Things weren’t back to normal. Not by a long",
+        "shot. Large areas had apparently been",
+        "depopulated, whether by direct action of the",
+        "Archangel or by failure of their communities",
+        "to survive the tribulations, no one knew."
       ],
-      "size": 30,
+      "stands_for": "Things weren’t back to normal. Not by a long shot. Large areas had apparently been depopulated, whether by direct action of the Archangel or by failure of their communities to survive the tribulations, no one knew. A good amount of technological infrastructure had just plain stopped working, apparently no longer supported by the leaner, less flashy laws of physics Uriel had been forced to scale down to.",
+      "lead": 38
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1068,
+        372
+      ],
+      "size": 34,
       "lead": 38,
-      "breaks": [
-        10,
-        6,
-        10,
-        10,
-        6,
-        6,
-        9,
-        10
-      ]
+      "lines": [
+        "A good amount of technological infrastructure",
+        "had just plain stopped working, apparently no",
+        "longer supported by the leaner, less flashy laws of",
+        "physics Uriel had been forced to scale down to."
+      ],
+      "stands_for": ""
     },
     {
       "voice": "caption",
@@ -128,7 +137,7 @@
         "captions",
         0
       ],
-      "size": 30,
+      "size": 34,
       "lead": 38,
       "breaks": [
         12,
@@ -139,21 +148,204 @@
     {
       "voice": "caption",
       "at": [
-        126,
-        2204
+        116,
+        2191
       ],
       "lines": [
-        "But for the first time, people were starting",
-        "to feel some optimism, like when you\u2019re starting",
-        "to come back from a really bad drug trip",
-        "and the walls are still covered in snakes,",
-        "but they\u2019re _smaller_ snakes now, and your skin",
-        "is still bubbling but it\u2019s bubbling _less_",
-        "and your grip on the real world is a little better",
-        "and you start to wonder what\u2019s for breakfast."
+        "But for the first time, people were starting to feel some optimism,",
+        "like when you’re coming down from a bad drug trip and the walls",
+        "are covered in snakes, but they’re _smaller_ snakes now, and your",
+        "skin is bubbling but it’s bubbling _less_ and your",
+        "grip on the real world is a little better and you",
+        "start to wonder what’s for breakfast."
       ],
-      "size": 30,
-      "lead": 38
+      "size": 34,
+      "stands_for": "But for the first time, people were starting to feel some optimism, like when you’re starting to come back from a really bad drug trip and the walls are still covered in snakes, but they’re smaller snakes now, and your skin is still bubbling but it’s bubbling less and your grip on the real world is a little better and you start to wonder what’s for breakfast.",
+      "lead": 38,
+      "behind": [
+        [
+          [
+            871,
+            2421
+          ],
+          [
+            875,
+            2410
+          ],
+          [
+            879,
+            2406
+          ],
+          [
+            883,
+            2399
+          ],
+          [
+            887,
+            2390
+          ],
+          [
+            891,
+            2376
+          ],
+          [
+            895,
+            2376
+          ],
+          [
+            899,
+            2376
+          ],
+          [
+            903,
+            2376
+          ],
+          [
+            907,
+            2361
+          ],
+          [
+            911,
+            2364
+          ],
+          [
+            915,
+            2367
+          ],
+          [
+            919,
+            2364
+          ],
+          [
+            923,
+            2360
+          ],
+          [
+            927,
+            2356
+          ],
+          [
+            931,
+            2354
+          ],
+          [
+            935,
+            2352
+          ],
+          [
+            939,
+            2350
+          ],
+          [
+            943,
+            2345
+          ],
+          [
+            947,
+            2349
+          ],
+          [
+            951,
+            2353
+          ],
+          [
+            955,
+            2356
+          ],
+          [
+            959,
+            2356
+          ],
+          [
+            963,
+            2356
+          ],
+          [
+            967,
+            2356
+          ],
+          [
+            971,
+            2357
+          ],
+          [
+            975,
+            2358
+          ],
+          [
+            979,
+            2358
+          ],
+          [
+            983,
+            2359
+          ],
+          [
+            987,
+            2361
+          ],
+          [
+            991,
+            2363
+          ],
+          [
+            995,
+            2365
+          ],
+          [
+            999,
+            2367
+          ],
+          [
+            1003,
+            2371
+          ],
+          [
+            1007,
+            2376
+          ],
+          [
+            1011,
+            2385
+          ],
+          [
+            1015,
+            2386
+          ],
+          [
+            1019,
+            2386
+          ],
+          [
+            1023,
+            2386
+          ],
+          [
+            1027,
+            2390
+          ],
+          [
+            1031,
+            2408
+          ],
+          [
+            1035,
+            2413
+          ],
+          [
+            1036,
+            2415
+          ],
+          [
+            1036,
+            2480
+          ],
+          [
+            871,
+            2480
+          ]
+        ]
+      ]
     }
   ]
 }

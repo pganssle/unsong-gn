@@ -32,20 +32,20 @@
   ],
   "keep_clear": [
     [
-      860,
-      305,
+      855,
+      325,
       1195,
       705
     ],
     [
-      725,
-      680,
-      1320,
+      720,
+      675,
+      1330,
       1080
     ],
     [
-      195,
-      1575,
+      190,
+      1565,
       765,
       1985
     ],
@@ -59,44 +59,50 @@
       1215,
       1392,
       1775,
-      2080
+      2079
     ],
     [
-      575,
-      2375,
-      865,
-      2875
+      680,
+      2265,
+      920,
+      2500
     ],
     [
-      1005,
-      2235,
-      1395,
-      2555
+      532,
+      2495,
+      965,
+      2795
     ],
     [
-      1005,
-      2385,
-      1185,
-      2665
-    ],
-    [
+      705,
+      2690,
       1030,
-      2510,
-      1650,
-      2910
+      2935
     ],
     [
-      845,
-      2745,
-      1110,
-      2930
+      1215,
+      2168,
+      1565,
+      2480
+    ],
+    [
+      1100,
+      2410,
+      1810,
+      2965
+    ],
+    [
+      1610,
+      2282,
+      1835,
+      2555
     ]
   ],
   "items": [
     {
       "voice": "caption",
       "at": [
-        412,
+        372,
         122
       ],
       "from": [
@@ -105,18 +111,18 @@
         0
       ],
       "breaks": [
+        20,
         18,
-        18,
-        15
+        13
       ],
-      "size": 25,
-      "lead": 31
+      "size": 32,
+      "lead": 38
     },
     {
       "voice": "caption",
       "at": [
-        122,
-        1140
+        124,
+        1138
       ],
       "from": [
         2,
@@ -124,12 +130,12 @@
         0
       ],
       "breaks": [
-        8,
         9,
+        8,
         8
       ],
-      "size": 25,
-      "lead": 31
+      "size": 32,
+      "lead": 38
     },
     {
       "voice": "sfx",
@@ -153,8 +159,8 @@
     {
       "voice": "caption",
       "at": [
-        1065,
-        1140
+        1064,
+        1138
       ],
       "from": [
         3,
@@ -164,8 +170,8 @@
       "breaks": [
         3
       ],
-      "size": 25,
-      "lead": 31
+      "size": 32,
+      "lead": 38
     },
     {
       "voice": "sfx",
@@ -189,30 +195,48 @@
     {
       "voice": "caption",
       "at": [
-        125,
+        122,
         2136
       ],
-      "from": [
-        4,
-        "captions",
-        0
+      "lines": [
+        "I brought the radio to my uncle,",
+        "and I asked him what station",
+        "that was, and he told me",
+        "it was the frequency NASA",
+        "used for its communications,",
+        "once upon a time."
       ],
-      "breaks": [
-        13,
-        12,
-        12,
-        15,
-        10,
-        12
-      ],
-      "size": 25,
-      "lead": 31
+      "stands_for": "I brought the radio to my uncle, and I asked him what station that was, and he told me it was the frequency NASA used for its communications, once upon a time. Then a man had taken a radio tuned to that band into a crack in the sky, and it had started broadcasting with such power that it drowned out all the other radio noise and the whole frequency had to be abandoned.",
+      "size": 32,
+      "lead": 38
     },
     {
       "voice": "caption",
       "at": [
-        125,
-        2850
+        122,
+        2424
+      ],
+      "lines": [
+        "Then a man had taken",
+        "a radio tuned to that",
+        "band into a crack in",
+        "the sky, and it had",
+        "started broadcasting",
+        "with such power that",
+        "it drowned out all the",
+        "other radio noise and",
+        "the whole frequency",
+        "had to be abandoned."
+      ],
+      "stands_for": "",
+      "size": 32,
+      "lead": 38
+    },
+    {
+      "voice": "caption",
+      "at": [
+        122,
+        2868
       ],
       "from": [
         4,
@@ -222,8 +246,8 @@
       "breaks": [
         6
       ],
-      "size": 25,
-      "lead": 31
+      "size": 32,
+      "lead": 38
     }
   ]
 }

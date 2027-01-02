@@ -26,22 +26,28 @@
   ],
   "keep_clear": [
     [
-      300,
-      415,
-      455,
-      565
+      270,
+      480,
+      420,
+      635
     ],
     [
-      570,
-      510,
-      925,
-      710
+      550,
+      505,
+      910,
+      705
     ],
     [
-      1400,
-      240,
+      1090,
+      380,
+      1340,
+      890
+    ],
+    [
+      1395,
+      235,
       1890,
-      960
+      955
     ],
     [
       375,
@@ -68,39 +74,53 @@
       1625
     ],
     [
-      755,
-      2270,
-      995,
-      2500
+      735,
+      2265,
+      1005,
+      2505
     ],
     [
-      1520,
+      120,
+      2460,
+      740,
+      2950
+    ],
+    [
+      720,
+      2505,
+      1090,
+      2950
+    ],
+    [
+      1090,
+      2495,
+      1920,
+      2950
+    ],
+    [
+      1510,
       2034,
       1765,
-      2440
+      2445
     ]
   ],
   "items": [
     {
       "voice": "caption",
       "at": [
-        138,
+        134,
         138
       ],
-      "from": [
-        1,
-        "captions",
-        0
+      "size": 34,
+      "lines": [
+        "NASA didn’t want to go in blind. First in May, then June, they launched manned",
+        "missions to investigate the sphere. It seemed to be about 250,000 miles in",
+        "radius, centered on the Earth, and made of perfect flawless crystal except in the",
+        "vicinity of the cracks. The eidolons of stars and planets seemed to be projected",
+        "on it in some kind of holographic manner that gave them the illusion of depth."
       ],
-      "size": 29,
-      "lead": 36,
-      "breaks": [
-        16,
-        17,
-        14,
-        17,
-        16
-      ]
+      "stands_for": "NASA didn’t want to go in blind. First in May, then June, they launched manned missions to investigate the extent and composition of the sphere. As far as they could tell, it was about 250,000 miles in radius, centered on the Earth, and made of perfect flawless crystal except in the vicinity of the cracks. The eidolons of stars and planets seemed to be projected on it in some kind of holographic manner that gave them the illusion of depth.",
+      "lead": 36
     },
     {
       "voice": "caption",
@@ -113,7 +133,7 @@
         "captions",
         1
       ],
-      "size": 29,
+      "size": 34,
       "lead": 36,
       "breaks": [
         13,
@@ -123,22 +143,18 @@
     {
       "voice": "caption",
       "at": [
-        138,
-        1102
+        126,
+        1098
       ],
-      "from": [
-        2,
-        "captions",
-        0
-      ],
-      "size": 29,
+      "size": 34,
       "lead": 36,
-      "margin": 0.78,
-      "breaks": [
-        16,
-        17,
-        19
-      ]
+      "lines": [
+        "On July 16, 1969, President Nixon travelled to Cape Canaveral, where he met with three astronauts",
+        "whom he had been assured were the best of the best. He wished them godspeed, and told them",
+        "that the hopes of the people of America and indeed of the whole world were fixed on them."
+      ],
+      "stands_for": "On July 16, 1969, President Nixon travelled to Cape Canaveral, where he met personally with three astronauts whom NASA had assured him were the best of the best. He wished them godspeed, and told them that the hopes of American people and the people of the whole world were fixed on them.",
+      "margin": 0.78
     },
     {
       "voice": "caption",
@@ -154,14 +170,14 @@
       "breaks": [
         7
       ],
-      "size": 29,
+      "size": 34,
       "lead": 36
     },
     {
       "voice": "sfx",
       "at": [
-        1190,
-        2175
+        1175,
+        2158
       ],
       "from": [
         3,

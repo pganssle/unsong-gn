@@ -84,8 +84,8 @@
     {
       "voice": "caption",
       "at": [
-        136,
-        136
+        132,
+        134
       ],
       "lines": [
         "Four days and 250,000 miles later, the lunar module _Eagle_ detached",
@@ -93,13 +93,13 @@
         "who had accepted the task of landing on the crystal sphere and taking",
         "mankind’s first steps upon another heavenly body. Such as it was."
       ],
-      "size": 29,
-      "lead": 36
+      "size": 32,
+      "lead": 38
     },
     {
       "voice": "caption",
       "at": [
-        1050,
+        1048,
         1104
       ],
       "from": [
@@ -107,8 +107,8 @@
         "captions",
         0
       ],
-      "size": 29,
-      "lead": 36,
+      "size": 32,
+      "lead": 38,
       "breaks": [
         6,
         7,
@@ -139,7 +139,7 @@
     {
       "voice": "caption",
       "at": [
-        136,
+        134,
         2056
       ],
       "from": [
@@ -147,8 +147,8 @@
         "captions",
         0
       ],
-      "size": 29,
-      "lead": 36,
+      "size": 32,
+      "lead": 38,
       "breaks": [
         7,
         8,

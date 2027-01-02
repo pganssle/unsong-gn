@@ -49,6 +49,7 @@
 - **Mixed-Case Modernist Sans (`Futura`) on Warm Parchment (`#F6ECD8`):** Pairs the modern Silicon Valley first-person narrator with the painted kabbalistic world while keeping crisp separation from Caslon Telepathy, U6 Caslon Uriel, and B1 Garamond Scripture.
 - **Alignment:** Left-aligned ragged-right for multi-line prose narration (never forced block justification in narrow boxes); centered (or tight-cropped box) for 1-line nameplates (`ANA THURMOND`).
 - **Padding & Leading:** `pad_x = 1.0–1.25×` cap height (`~10–13 px` at `832 × 1248 px`), `pad_y = 0.9–1.15×` cap height, leading **125–132%**.
+- **Target Point Size & Long Narration:** On `2048 × 3072` pages, set standard narration captions at **`32–34 pt`** (`lead ~38–42`, typically `33/39` or `34/40`; set `"size"` and `"lead"` explicitly in new/revised layouts since `letter_page.py` retains `31/39` as a backward-compatible default for already-approved chapters). Use **`38–42 pt`** for chapter-ending or major dramatic beat captions. Never shrink captions down to `24–30 pt` to force a dense paragraph into one box; instead split multi-sentence narration across two balanced caption boxes (with `"stands_for"` on the first and `""` on the continuation) and/or lightly tighten redundant filler words (preserving every joke, argument, and punchline, recorded via `"stands_for"`) so the text sits comfortably at `32–34 pt`. Keep caption size uniform across a page.
 
 ### 2.1 Voiceover Box
 Use this when a character's spoken words play over a scene that they aren't in, such as a memory, a video or an illustration.
@@ -74,7 +75,7 @@ Added on 2026-12-25 to match the effects already drawn on the older pages. The i
 | Voice | Font | Size / line spacing | Container |
 |---|---|---|---|
 | Speech | `UnsongComic` Regular; Bold Italic for stress | 29 / 34 (singing 33 / 39) | White balloon with a curved tail |
-| Narration | Futura Std Book; Oblique for titles | 31 / 39 | Parchment box `#F6ECD8` |
+| Narration | Futura Std Book; Oblique for titles | 32–34 / 38–42 (legacy default 31 / 39; closing beats 38–42) | Parchment box `#F6ECD8` |
 | Voiceover | `UnsongComic` Regular | 29 / 34 | Cool white box `#E8F0F7`, no tail |
 | Telepathy | Adobe Caslon Pro Regular | 34 / 40 | Gold frame: cream inside for Aaron, pale blue for Ana |
 | Uriel | Adobe Caslon Pro Bold, small capitals | 42 / 50 (one line: 46) | Ivory plaque with a gold border; only his first plaque on a page has a tail, unless a later one could be mistaken for someone else's |

@@ -38,16 +38,10 @@
       1020
     ],
     [
-      1080,
-      1305,
-      1320,
-      1560
-    ],
-    [
-      1280,
-      1410,
-      1860,
-      1995
+      420,
+      1285,
+      1625,
+      2040
     ],
     [
       680,
@@ -68,10 +62,10 @@
       2575
     ],
     [
-      1700,
-      2670,
-      1875,
-      2860
+      1711,
+      2619,
+      1886,
+      2809
     ]
   ],
   "items": [
@@ -86,34 +80,14 @@
         "captions",
         0
       ],
-      "size": 31,
-      "lead": 39,
+      "size": 34,
+      "lead": 40,
       "breaks": [
         12,
-        17,
-        15,
+        18,
+        14,
         15
       ]
-    },
-    {
-      "voice": "uriel",
-      "at": [
-        555,
-        1550
-      ],
-      "from": [
-        2,
-        "dialogue",
-        0
-      ],
-      "breaks": [
-        5,
-        4,
-        3,
-        5
-      ],
-      "size": 34,
-      "lead": 42
     },
     {
       "voice": "uriel",
@@ -150,21 +124,36 @@
     {
       "voice": "uriel",
       "at": [
-        1531,
-        2238
+        1558,
+        2239
       ],
       "lines": [
         "Also, Please Turn All Clock Faces",
         "Away From You, Especially If They",
-        "Include The Number Eight.",
-        "Thank You For Your Cooperation.",
-        "As Compensation For Your Troubles,",
-        "We Have Cured All Valvular Heart Disease."
+        "Include The Number Eight."
+      ],
+      "stands_for": "",
+      "size": 31,
+      "lead": 36,
+      "tracking": 0.005
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1363,
+        2924
+      ],
+      "lines": [
+        "Thank You For Your Cooperation. As Compensation For Your",
+        "Troubles, We Have Cured All Valvular Heart Disease."
       ],
       "stands_for": "",
       "size": 31,
       "lead": 36,
       "tracking": 0.005
     }
+  ],
+  "elsewhere": [
+    "DUE TO SYSTEM RESOURCES SHORTAGES, THE ISLAND OF TAIWAN HAS BEEN CANCELLED. WE APOLOGIZE FOR THE INCONVENIENCE."
   ]
 }

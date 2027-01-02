@@ -44,6 +44,12 @@
       740
     ],
     [
+      1140,
+      680,
+      1250,
+      900
+    ],
+    [
       865,
       1180,
       1165,
@@ -60,6 +66,24 @@
       1565,
       1880,
       1800
+    ],
+    [
+      205,
+      2050,
+      880,
+      2860
+    ],
+    [
+      755,
+      2365,
+      1045,
+      2865
+    ],
+    [
+      1330,
+      2600,
+      1750,
+      2920
     ]
   ],
   "items": [
@@ -67,15 +91,15 @@
       "voice": "caption",
       "at": [
         134,
-        138
+        136
       ],
       "from": [
         1,
         "captions",
         0
       ],
-      "size": 30,
-      "lead": 38,
+      "size": 33,
+      "lead": 39,
       "breaks": [
         17,
         14
@@ -85,7 +109,7 @@
       "voice": "caption",
       "at": [
         134,
-        1106
+        1104
       ],
       "lines": [
         "The argument against was that the sphere",
@@ -93,12 +117,12 @@
         "mechanism created directly by God that",
         "either separated Earth from Heaven or in",
         "some complicated sense was _itself_ Heaven,",
-        "and that for a human nation to claim Heaven",
-        "might be literally the most hubris it was",
-        "even conceptually possible to display."
+        "and that for a human nation to claim",
+        "Heaven might be literally the most hubris it",
+        "was even conceptually possible to display."
       ],
-      "size": 30,
-      "lead": 38
+      "size": 33,
+      "lead": 39
     }
   ]
 }
