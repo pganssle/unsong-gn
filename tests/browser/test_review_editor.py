@@ -453,6 +453,21 @@ def test_ink_still_mixes_with_the_art_behind_something(open_editor: Open) -> Non
     assert masked and not any(masked)
 
 
+def test_controls_keep_their_place_when_something_changes(open_editor: Open) -> None:
+    # A larger size makes the box reach the area that has to stay clear, which is an error.
+    editor = open_editor([{**BACK, "at": [120, 600], "size": None}], page_fields={"keep_clear": [[600, 600, 1900, 800]]})
+    editor.click(0)
+    size = editor.page.locator('[data-field="size"] input')
+    before, notes = size.bounding_box(), set()
+    size.focus()
+    for _ in range(30):
+        editor.keys.press("ArrowUp")
+        notes.add(editor.page.locator(".ed-notes").inner_text())
+        assert size.bounding_box() == before
+    assert len(notes) > 1
+    assert editor.changes[0]["fields"]["size"] > 50
+
+
 def test_areas_of_the_page(open_editor: Open) -> None:
     editor = open_editor([SPEECH], page_fields={"keep_clear": [[1000, 1000, 1300, 1300]], "panels": [[100, 100, 1900, 2900]]})
     assert editor.page.locator(".ed-region").count() == 0
@@ -662,7 +677,7 @@ def test_discarding_changes(open_editor: Open) -> None:
     editor = open_editor([SPEECH, CAPTION, OTHER])
     discard = editor.page.get_by_role("button", name="Discard changes to this")
     editor.click(0)
-    assert not discard.is_visible()
+    assert discard.is_disabled()
     editor.keys.press("ArrowRight")
     editor.click(1)
     editor.keys.press("ArrowRight")
