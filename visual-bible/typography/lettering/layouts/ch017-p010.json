@@ -1,0 +1,191 @@
+{
+  "art": "chapters/ch017/clean-art/page-010.png",
+  "script": [
+    "ch017",
+    10
+  ],
+  "panels": [
+    [
+      0,
+      0,
+      2048,
+      1045
+    ],
+    [
+      107,
+      1080,
+      1936,
+      1997
+    ],
+    [
+      107,
+      2032,
+      1937,
+      2961
+    ]
+  ],
+  "keep_clear": [
+    [
+      355,
+      480,
+      735,
+      915
+    ],
+    [
+      1385,
+      255,
+      1660,
+      525
+    ],
+    [
+      522,
+      1232,
+      705,
+      1410
+    ],
+    [
+      380,
+      1410,
+      705,
+      1997
+    ],
+    [
+      710,
+      1242,
+      890,
+      1448
+    ],
+    [
+      885,
+      1228,
+      1105,
+      1997
+    ],
+    [
+      1160,
+      1425,
+      1350,
+      1590
+    ],
+    [
+      1465,
+      1365,
+      1725,
+      1560
+    ],
+    [
+      1370,
+      1555,
+      1835,
+      1997
+    ],
+    [
+      155,
+      2270,
+      430,
+      2961
+    ],
+    [
+      490,
+      2272,
+      690,
+      2490
+    ],
+    [
+      680,
+      2270,
+      960,
+      2961
+    ],
+    [
+      910,
+      2420,
+      1075,
+      2550
+    ],
+    [
+      1015,
+      2032,
+      1937,
+      2961
+    ]
+  ],
+  "items": [
+    {
+      "voice": "uriel",
+      "at": [
+        478,
+        175
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "size": 31,
+      "lead": 35,
+      "breaks": [
+        8,
+        6,
+        5,
+        6
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        314,
+        1252
+      ],
+      "size": 31,
+      "lead": 35,
+      "lines": [
+        "So I Added A New",
+        "Structure At",
+        "The Ontological",
+        "Base Of The",
+        "Universe, A Layer",
+        "That Reinterprets",
+        "Adam Kadmon."
+      ],
+      "stands_for": "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE, A LAYER THAT REINTERPRETS ADAM KADMON. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY."
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1534,
+        1217
+      ],
+      "size": 31,
+      "lead": 35,
+      "lines": [
+        "I Converted The World From A Substrate",
+        "Of Divine Light To A Substrate Of",
+        "Mathematics. This Prevented Angels And",
+        "Demons From Existing In Any More",
+        "Than A Metaphorical Way."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        442,
+        2152
+      ],
+      "from": [
+        3,
+        "dialogue",
+        0
+      ],
+      "size": 31,
+      "lead": 35,
+      "breaks": [
+        5,
+        6,
+        7,
+        4
+      ]
+    }
+  ]
+}

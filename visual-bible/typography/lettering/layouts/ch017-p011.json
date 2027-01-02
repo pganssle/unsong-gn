@@ -1,0 +1,234 @@
+{
+  "art": "chapters/ch017/clean-art/page-011.png",
+  "script": [
+    "ch017",
+    11
+  ],
+  "panels": [
+    [
+      107,
+      111,
+      1939,
+      792
+    ],
+    [
+      107,
+      823,
+      1931,
+      1521
+    ],
+    [
+      107,
+      1550,
+      1939,
+      2241
+    ],
+    [
+      107,
+      2270,
+      1939,
+      2963
+    ]
+  ],
+  "keep_clear": [
+    [
+      360,
+      295,
+      1460,
+      785
+    ],
+    [
+      1475,
+      285,
+      1865,
+      625
+    ],
+    [
+      710,
+      1045,
+      955,
+      1340
+    ],
+    [
+      1070,
+      1090,
+      1390,
+      1450
+    ],
+    [
+      1150,
+      960,
+      1495,
+      1510
+    ],
+    [
+      1490,
+      1155,
+      1655,
+      1510
+    ],
+    [
+      1120,
+      1555,
+      1930,
+      2235
+    ],
+    [
+      665,
+      2500,
+      885,
+      2635
+    ],
+    [
+      560,
+      2625,
+      885,
+      2850
+    ],
+    [
+      1195,
+      2305,
+      1435,
+      2560
+    ],
+    [
+      940,
+      2650,
+      1255,
+      2955
+    ]
+  ],
+  "items": [
+    {
+      "voice": "voiceover",
+      "at": [
+        132,
+        130
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        408,
+        1012
+      ],
+      "lines": [
+        "You Went Beyond The Edge",
+        "Of The World And Recited",
+        "The Bible.",
+        "You Injected The Code For",
+        "The Original System Via A",
+        "Buffer Overflow Attack.",
+        "My System Was",
+        "Catastrophically Destabilized."
+      ],
+      "stands_for": "You Went Beyond The Edge Of The World And Recited The Bible. You Injected The Code For The Original System Via A Buffer Overflow Attack. My System Was Catastrophically Destabilized. Even Drawing On The Reserves Of Divine Light I Had Collected Over Millennia, I Was Only Able To Partially Stabilize It.",
+      "size": 32,
+      "lead": 37,
+      "margin": 0.85,
+      "tracking": 0.0
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1706,
+        994
+      ],
+      "lines": [
+        "Even Drawing On",
+        "The Reserves Of",
+        "Divine Light I Had",
+        "Collected Over",
+        "Millennia, I Was",
+        "Only Able To",
+        "Partially Stabilize It."
+      ],
+      "stands_for": "",
+      "size": 32,
+      "lead": 37,
+      "margin": 0.85,
+      "tracking": 0.0
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        530,
+        1720
+      ],
+      "from": [
+        3,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        5,
+        5,
+        7,
+        5,
+        5,
+        5
+      ],
+      "size": 32,
+      "lead": 37
+    },
+    {
+      "voice": "speech",
+      "at": [
+        495,
+        2388
+      ],
+      "from": [
+        4,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        3,
+        3,
+        2
+      ],
+      "tail": [
+        715,
+        2475
+      ],
+      "bend": 0.16,
+      "tail_width": 26
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1684,
+        2462
+      ],
+      "from": [
+        4,
+        "dialogue",
+        1
+      ],
+      "breaks": [
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "size": 32,
+      "lead": 37,
+      "margin": 0.75,
+      "tracking": 0.0
+    }
+  ]
+}

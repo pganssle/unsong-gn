@@ -1,0 +1,387 @@
+{
+  "art": "chapters/ch017/clean-art/page-019.png",
+  "script": [
+    "ch017",
+    19
+  ],
+  "panels": [
+    [
+      108,
+      109,
+      1939,
+      1201
+    ],
+    [
+      108,
+      1235,
+      1007,
+      2145
+    ],
+    [
+      1040,
+      1235,
+      1939,
+      2145
+    ],
+    [
+      108,
+      2179,
+      1939,
+      2962
+    ]
+  ],
+  "keep_clear": [
+    [
+      435,
+      448,
+      655,
+      648
+    ],
+    [
+      400,
+      645,
+      728,
+      1198
+    ],
+    [
+      1140,
+      212,
+      1320,
+      320
+    ],
+    [
+      1042,
+      320,
+      1320,
+      1030
+    ],
+    [
+      1118,
+      458,
+      1228,
+      642
+    ],
+    [
+      1310,
+      212,
+      1525,
+      428
+    ],
+    [
+      1512,
+      162,
+      1898,
+      1060
+    ],
+    [
+      1160,
+      425,
+      1715,
+      1105
+    ],
+    [
+      445,
+      1350,
+      658,
+      1412
+    ],
+    [
+      395,
+      1408,
+      712,
+      1640
+    ],
+    [
+      180,
+      1625,
+      395,
+      1785
+    ],
+    [
+      700,
+      1615,
+      795,
+      1735
+    ],
+    [
+      305,
+      1705,
+      780,
+      2140
+    ],
+    [
+      795,
+      1735,
+      960,
+      2140
+    ],
+    [
+      1325,
+      1315,
+      1675,
+      1795
+    ],
+    [
+      460,
+      2382,
+      700,
+      2618
+    ],
+    [
+      380,
+      2615,
+      778,
+      2958
+    ],
+    [
+      1115,
+      2182,
+      1295,
+      2340
+    ],
+    [
+      1055,
+      2340,
+      1295,
+      2928
+    ],
+    [
+      1285,
+      2182,
+      1515,
+      2398
+    ],
+    [
+      1505,
+      2182,
+      1858,
+      2958
+    ],
+    [
+      1165,
+      2395,
+      1695,
+      2958
+    ]
+  ],
+  "items": [
+    {
+      "voice": "speech",
+      "at": [
+        350,
+        235
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        3,
+        2,
+        3,
+        3
+      ],
+      "tail": [
+        505,
+        424
+      ],
+      "bend": 0.16,
+      "tail_width": 26
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        812,
+        285
+      ],
+      "from": [
+        1,
+        "dialogue",
+        1
+      ],
+      "breaks": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "size": 32,
+      "lead": 37,
+      "tracking": 0.0,
+      "margin": 0.8,
+      "tail": [
+        1114,
+        268
+      ],
+      "tail_from": [
+        1026,
+        268
+      ],
+      "bend": 0,
+      "tail_width": 22
+    },
+    {
+      "voice": "speech",
+      "at": [
+        254,
+        1304
+      ],
+      "lines": [
+        "*I* BELIEVE GOD",
+        "WILL SAVE US!"
+      ],
+      "stands_for": "I BELIEVE GOD WILL SAVE US! THINK ABOUT HOW FANTASTICALLY UNLIKELY ALL OF THIS IS – THE UNIVERSE, YOUR MACHINERY, EVERYTHING FATHER’S DOING. YOU THINK IT’S ALL A COINCIDENCE?",
+      "join": "p19-p2-l",
+      "size": 27,
+      "lead": 32,
+      "tail": [
+        418,
+        1380
+      ],
+      "tail_from": [
+        365,
+        1320
+      ],
+      "bend": 0.16,
+      "tail_width": 22
+    },
+    {
+      "voice": "speech",
+      "at": [
+        257,
+        1450
+      ],
+      "lines": [
+        "THINK",
+        "ABOUT HOW",
+        "FANTASTICALLY",
+        "UNLIKELY ALL OF",
+        "THIS IS"
+      ],
+      "stands_for": "",
+      "join": "p19-p2-l",
+      "size": 27,
+      "lead": 32
+    },
+    {
+      "voice": "speech",
+      "at": [
+        838,
+        1304
+      ],
+      "lines": [
+        "– THE UNIVERSE,",
+        "YOUR MACHINERY,"
+      ],
+      "stands_for": "",
+      "join": "p19-p2-r",
+      "size": 27,
+      "lead": 32,
+      "tail": [
+        638,
+        1326
+      ],
+      "tail_from": [
+        695,
+        1295
+      ],
+      "bend": -0.18,
+      "tail_width": 22
+    },
+    {
+      "voice": "speech",
+      "at": [
+        853,
+        1458
+      ],
+      "lines": [
+        "EVERYTHING",
+        "FATHER’S DOING.",
+        "YOU THINK",
+        "IT’S ALL A",
+        "COINCIDENCE?"
+      ],
+      "stands_for": "",
+      "join": "p19-p2-r",
+      "size": 27,
+      "lead": 32,
+      "margin": 0.94
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1195,
+        1350
+      ],
+      "from": [
+        3,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        1
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        360,
+        2288
+      ],
+      "from": [
+        4,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        3,
+        6,
+        4,
+        4
+      ],
+      "tail": [
+        434,
+        2426
+      ],
+      "tail_from": [
+        392,
+        2376
+      ],
+      "bend": 0.14,
+      "tail_width": 26
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        840,
+        2288
+      ],
+      "from": [
+        4,
+        "dialogue",
+        1
+      ],
+      "breaks": [
+        5,
+        3,
+        4,
+        3
+      ],
+      "size": 32,
+      "lead": 37,
+      "tracking": 0.0,
+      "margin": 0.65,
+      "tail": [
+        1090,
+        2268
+      ],
+      "tail_from": [
+        1042,
+        2268
+      ],
+      "bend": 0,
+      "tail_width": 22
+    }
+  ]
+}

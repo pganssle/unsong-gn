@@ -1,0 +1,227 @@
+{
+  "art": "chapters/ch017/clean-art/page-003.png",
+  "script": [
+    "ch017",
+    3
+  ],
+  "panels": [
+    [
+      110,
+      111,
+      1937,
+      1042
+    ],
+    [
+      110,
+      1079,
+      1126,
+      2009
+    ],
+    [
+      1161,
+      1079,
+      1937,
+      2009
+    ],
+    [
+      110,
+      2046,
+      1937,
+      2960
+    ]
+  ],
+  "keep_clear": [
+    [
+      110,
+      310,
+      670,
+      535
+    ],
+    [
+      600,
+      565,
+      850,
+      685
+    ],
+    [
+      1065,
+      210,
+      1300,
+      790
+    ],
+    [
+      1295,
+      255,
+      1490,
+      455
+    ],
+    [
+      1480,
+      170,
+      1910,
+      820
+    ],
+    [
+      520,
+      1350,
+      815,
+      1705
+    ],
+    [
+      385,
+      1890,
+      560,
+      1990
+    ],
+    [
+      585,
+      1705,
+      955,
+      1965
+    ],
+    [
+      1390,
+      1345,
+      1710,
+      1715
+    ],
+    [
+      585,
+      2485,
+      830,
+      2900
+    ],
+    [
+      1040,
+      2105,
+      1440,
+      2565
+    ],
+    [
+      1110,
+      2655,
+      1450,
+      2955
+    ]
+  ],
+  "items": [
+    {
+      "voice": "caption",
+      "at": [
+        134,
+        133
+      ],
+      "from": [
+        1,
+        "captions",
+        0
+      ],
+      "size": 33,
+      "lead": 40,
+      "breaks": [
+        6
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        855,
+        412
+      ],
+      "from": [
+        1,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        2,
+        2
+      ],
+      "tail_from": [
+        790,
+        465
+      ],
+      "tail": [
+        762,
+        540
+      ],
+      "tail_width": 24,
+      "bend": 0.16
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        618,
+        1214
+      ],
+      "from": [
+        2,
+        "dialogue",
+        0
+      ],
+      "size": 31,
+      "lead": 37,
+      "breaks": [
+        10,
+        8,
+        7,
+        9,
+        8
+      ]
+    },
+    {
+      "voice": "speech",
+      "at": [
+        1548,
+        1198
+      ],
+      "from": [
+        3,
+        "dialogue",
+        0
+      ],
+      "breaks": [
+        3,
+        1
+      ],
+      "tail_from": [
+        1548,
+        1255
+      ],
+      "tail": [
+        1548,
+        1322
+      ],
+      "tail_width": 24,
+      "bend": 0.14
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        528,
+        2219
+      ],
+      "lines": [
+        "Oh. Yes. Yesterday. When I Let Thamiel",
+        "Torture You. It Was For\u2026It Was Because\u2026I",
+        "Am Sorry. You Did Not Blame Me Or Yell At",
+        "Me. You Trusted Me. People Do Not Usually",
+        "Do That. It Was Very Strange.",
+        "You Trusted Me Even Though You",
+        "Were Hurt Very Badly. I\u2026Thank You."
+      ],
+      "size": 31,
+      "lead": 37,
+      "tail_from": [
+        925,
+        2138
+      ],
+      "tail": [
+        1015,
+        2152
+      ],
+      "tail_width": 26,
+      "bend": 0
+    }
+  ]
+}
