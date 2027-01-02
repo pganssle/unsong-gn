@@ -374,6 +374,7 @@ class Item:
     lowercase: bool = False
     quad: tuple[Point, Point, Point, Point] | None = None
     radius: float | None = None
+    behind: tuple[tuple[Point, ...], ...] = ()  # outlines of what is in front of the item in the art
 
     @property
     def name(self) -> str:
@@ -894,6 +895,11 @@ def advisories(layout: Layout, height: float) -> tuple[str, ...]:
     return tuple(notes)
 
 
+def is_in_front(item: Item, area: Box) -> bool:
+    """Whether something in this area was traced to be in front of the item."""
+    return any(overlap((min(xs), min(ys), max(xs), max(ys)), area) for xs, ys in (zip(*shape, strict=True) for shape in item.behind))
+
+
 def words_in_script(item: Item) -> str:
     """The script line that an item accounts for."""
     return joined(item.lines) if item.stands_for is None else item.stands_for
@@ -919,7 +925,7 @@ def problems(layout: Layout, height: float) -> tuple[str, ...]:
                 found.append(f"{item.name}: doesn't fit inside its frame")
         if not (0 <= box[0] and 0 <= box[1] and box[2] <= PAGE_WIDTH and box[3] <= height):
             found.append(f"{item.name}: runs off the page")
-        found.extend(f"{item.name}: covers {tuple(round(v) for v in clear)}, which must stay clear" for clear in layout.keep_clear if overlap(box, clear))
+        found.extend(f"{item.name}: covers {tuple(round(v) for v in clear)}, which must stay clear" for clear in layout.keep_clear if overlap(box, clear) and not is_in_front(item, clear))
     for item, other in itertools.permutations(layout.items, 2):
         if item.join and item.join == other.join:
             continue
@@ -1722,6 +1728,8 @@ def load_item(entry: Mapping[str, object], script: Sequence[object] | None) -> I
         raise SystemExit(f"This version of letter_page.py doesn't know the field {', '.join(sorted(unknown))}.")
     if "from" in entry:
         fields["lines"] = from_script(tuple(script), entry["voice"], tuple(entry["from"]), entry["breaks"], split=entry.get("split", False), shout=entry.get("shout", False), stress=entry.get("stress", ()))
+    if any(len(shape) < 3 for shape in fields.get("behind", ())):
+        raise SystemExit("Each shape in \"behind\" needs at least three points.")
     return Item(**fields)
 
 
@@ -1738,17 +1746,36 @@ def load_layout(path: pathlib.Path) -> Layout:
     )
 
 
+def uncover(before: Image.Image, after: Image.Image, shapes: Sequence[Sequence[Point]]) -> None:
+    """Put back what was there before an item was drawn, inside the outlines of what is in front of it."""
+    for shape in shapes:
+        xs, ys = zip(*shape, strict=True)
+        x0, y0 = max(math.floor(min(xs)), 0), max(math.floor(min(ys)), 0)
+        x1, y1 = min(math.ceil(max(xs)) + 1, after.width), min(math.ceil(max(ys)) + 1, after.height)
+        if x0 >= x1 or y0 >= y1:
+            continue
+        mask = Image.new("L", ((x1 - x0) * SS, (y1 - y0) * SS), 0)
+        ImageDraw.Draw(mask).polygon([((x - x0) * SS, (y - y0) * SS) for x, y in shape], fill=255)
+        after.paste(before.crop((x0, y0, x1, y1)), (x0, y0), mask.resize((x1 - x0, y1 - y0), Image.Resampling.BOX))
+
+
 def draw_items(page: Image.Image, items: Sequence[Item]) -> Image.Image:
     """Draw all the lettering on a copy of the page. Joined balloons are drawn together, in the place of the first one."""
     lettered = page.copy()
     drawn_joins: set[str] = set()
     for item in items:
-        if item.voice == "speech" and item.join:
-            if item.join not in drawn_joins:
-                drawn_joins.add(item.join)
-                draw_joined_speech(lettered, [other for other in items if other.voice == "speech" and other.join == item.join])
+        is_joined = item.voice == "speech" and bool(item.join)
+        if is_joined and item.join in drawn_joins:
+            continue
+        group = [other for other in items if other.voice == "speech" and other.join == item.join] if is_joined else [item]
+        shapes = [shape for member in group for shape in member.behind]
+        before = lettered.copy() if shapes else lettered
+        if is_joined:
+            drawn_joins.add(item.join)
+            draw_joined_speech(lettered, group)
         else:
             draw_item(lettered, item)
+        uncover(before, lettered, shapes)
     return settle(page, lettered)
 
 

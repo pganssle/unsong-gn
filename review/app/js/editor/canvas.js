@@ -12,7 +12,8 @@ import {around, same} from "./geometry.js";
 import {bodyBox, boxHandles, handlesOf} from "./handles.js";
 
 const APP = new URL("../../", import.meta.url);  // the pictures that the engine names are next to the app's own files
-let gradients = 0;
+const BEYOND = 200;  // how far past the page a mask reaches
+let gradients = 0, masks = 0;
 
 /** @param {Box} box */
 const rect = ([x0, y0, x1, y1]) => ({x: x0, y: y0, width: Math.max(x1 - x0, 0), height: Math.max(y1 - y0, 0)});
@@ -59,11 +60,13 @@ export class Canvas {
   constructor(session) {
     this.session = session;
     this.items = s("g", {class: "ed-items"});
+    this.masks = s("defs");
+    /** The mask of each painted group that the art is in front of. @type {Map<any, any>} */ this.maskOf = new Map();
     this.regions = s("g", {class: "ed-regions"});
     this.hits = s("g", {class: "ed-hits"});
     this.overlay = s("g", {class: "ed-overlay"});
     this.handles = s("g", {class: "ed-handles"});
-    this.root = s("g", {class: "ed-root"}, this.items, this.regions, this.hits, this.overlay, this.handles);
+    this.root = s("g", {class: "ed-root"}, this.masks, this.items, this.regions, this.hits, this.overlay, this.handles);
     /** @type {Map<string, any>} the group for each set of items that is painted together */ this.painted = new Map();
     /** What each group shows already. @type {WeakMap<any, readonly Op[]>} */ this.done = new WeakMap();
     /** @type {Map<string, any>} */ this.hitPaths = new Map();
@@ -96,7 +99,7 @@ export class Canvas {
     });
     if (whole) {
       const wanted = new Set(keys);
-      for (const [key, group] of this.painted) if (!wanted.has(key)) { group.remove(); this.painted.delete(key); }
+      for (const [key, group] of this.painted) if (!wanted.has(key)) { this.maskOf.get(group)?.remove(); this.maskOf.delete(group); group.remove(); this.painted.delete(key); }
       this.order(this.items, keys.map(key => this.painted.get(key)));
       for (const [id, path] of this.hitPaths) if (!ids.includes(id)) { path.remove(); this.hitPaths.delete(id); }
     }
@@ -109,11 +112,35 @@ export class Canvas {
     if (whole) this.order(this.hits, ids.map(id => this.hitPaths.get(id)));
   }
 
-  /** @param {any} group @param {readonly Op[]} ops */
-  setOps(group, ops) {
+  /** Cut out the parts of a group that are behind something in the art. @param {any} group @param {Op | undefined} behind @param {boolean} blends  whether some of it mixes with the art */
+  setMask(group, behind, blends) {
+    let mask = this.maskOf.get(group);
+    if (!behind) {
+      if (!mask) return;
+      mask.remove();
+      this.maskOf.delete(group);
+      for (const node of [group, ...group.children]) node.removeAttribute("mask");
+      return;
+    }
+    if (!mask) {
+      const area = {x: -BEYOND, y: -BEYOND, width: 2048 + 2 * BEYOND, height: this.session.height + 2 * BEYOND};
+      mask = s("mask", {id: `ed-mask-${masks++}`, maskUnits: "userSpaceOnUse", ...area}, s("rect", {...area, fill: "#fff"}), s("path", {fill: "#000"}));
+      this.maskOf.set(group, mask);
+      this.masks.append(mask);
+    }
+    put(mask.lastElementChild, "d", behind.d);
+    // A masked group is painted by itself first, and then nothing in it could mix with the art.
+    const url = `url(#${mask.id})`;
+    if (blends) group.removeAttribute("mask"); else put(group, "mask", url);
+    for (const node of group.children) if (blends) put(node, "mask", url); else node.removeAttribute("mask");
+  }
+
+  /** @param {any} group @param {readonly Op[]} all */
+  setOps(group, all) {
     // The engine gives back the same list for a group that didn't change.
-    if (this.done.get(group) === ops) return;
-    this.done.set(group, ops);
+    if (this.done.get(group) === all) return;
+    this.done.set(group, all);
+    const ops = all.filter(({op}) => op !== "behind");
     ops.forEach((op, i) => {
       let node = group.children[i];
       if (node?.dataset.op !== op.op) {
@@ -124,6 +151,7 @@ export class Canvas {
       setOp(node, op);
     });
     while (group.children.length > ops.length) group.lastElementChild.remove();
+    this.setMask(group, all.find(({op}) => op === "behind"), ops.some(({blend}) => blend));
   }
 
   /** Put nodes in order, moving only those that are in the wrong place. @param {any} parent @param {readonly any[]} nodes */
@@ -133,7 +161,11 @@ export class Canvas {
 
   /** Show what is selected: outlines, rectangles and handles. @param {readonly Guide[]} [guides] @param {Box | null} [marquee] */
   show(guides = [], marquee = null) {
+    const {session} = this;
     this.showOutlines(guides, marquee);
+    // What is under an item has to be visible to trace it.
+    const faded = session.tracing || session.shape !== null ? session.only : null;
+    for (const [key, group] of this.painted) group.classList.toggle("ed-faded", faded !== null && key.split(",").includes(faded));
     this.showRegions();
     this.showHandles();
   }
@@ -157,6 +189,12 @@ export class Canvas {
       for (const [i, tail] of (session.only === id ? info.tails : []).entries()) {
         if (info.bend === 0 && session.handle === `bend-${i}` && session.draft) outline(`straight ${i}`, "line", {class: "ed-guide", x1: tail.root[0], y1: tail.root[1], x2: tail.tip[0], y2: tail.tip[1]});
       }
+    }
+    const {only, trace} = session;
+    if (only) (session.raw(only).behind ?? []).forEach((/** @type {Point[]} */ shape, /** @type {number} */ i) => outline(`behind ${i}`, "polygon", {class: `ed-shape ${session.shape === i ? "chosen" : ""}`, points: shape.join(" ")}));
+    if (trace.length) {
+      outline("trace", "polyline", {class: "ed-shape chosen", points: [...trace, ...(session.hover ? [session.hover] : [])].join(" ")});
+      outline("trace start", "circle", {class: "ed-trace-start", cx: trace[0][0], cy: trace[0][1]});
     }
     if (session.selected.length > 1) outline("all", "rect", {class: "ed-frame", ...rect(around(session.boxes(session.selected)))});
     guides.forEach(({axis, value, from, to}, i) => outline(`guide ${i}`, "line", {class: "ed-guide", ...(axis === "x" ? {x1: value, x2: value, y1: from, y2: to} : {y1: value, y2: value, x1: from, x2: to})}));
@@ -258,6 +296,8 @@ function makeHandle(look) {
     bend: () => [s("path", {class: "ed-halo", d: "M0-8 8 0 0 8-8 0z"}), s("path", {class: "ed-mark", d: "M0-8 8 0 0 8-8 0z"})],
     width: () => [s("circle", {class: "ed-halo", r: 4.5}), s("circle", {class: "ed-mark", r: 4.5})],
     corner: () => [s("rect", {class: "ed-mark", x: -5, y: -5, width: 10, height: 10, rx: 2})],
+    point: () => [s("circle", {class: "ed-halo", r: 4.5}), s("circle", {class: "ed-mark", r: 4.5})],
+    between: () => [s("circle", {class: "ed-mark", r: 3})],
     side: () => [s("circle", {class: "ed-mark", r: 4})],
     quad: () => [s("circle", {class: "ed-halo", r: 8}), s("circle", {class: "ed-mark", r: 8}), s("circle", {class: "ed-dot", r: 2})],
     radius: () => [s("circle", {class: "ed-mark", r: 6})],

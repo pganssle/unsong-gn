@@ -15,6 +15,8 @@ pub const LONGEST_TEXT: usize = 2000;
 pub const MOST_LINES: usize = 100;
 pub const MOST_WORDS: usize = 600;
 pub const MOST_TAILS: usize = 20;
+pub const MOST_SHAPES: usize = 20;
+pub const MOST_CORNERS: usize = 500;
 
 #[derive(Clone, Debug)]
 pub struct Item {
@@ -51,6 +53,8 @@ pub struct Item {
     pub lowercase: bool,
     pub quad: Option<[Point; 4]>,
     pub radius: Option<f64>,
+    /// Outlines of what is in front of the item in the art.
+    pub behind: Vec<Vec<Point>>,
     // How the words come from the script.
     pub from: Option<Place>,
     pub breaks: Vec<usize>,
@@ -146,6 +150,11 @@ fn read_points(value: &Value) -> Option<Vec<Point>> {
     value.as_array().filter(|list| list.len() <= MOST_TAILS)?.iter().map(numbers::<2>).collect()
 }
 
+fn read_shapes(value: &Value) -> Option<Vec<Vec<Point>>> {
+    let shapes = value.as_array().filter(|list| list.len() <= MOST_SHAPES)?;
+    shapes.iter().map(|shape| shape.as_array().filter(|list| (3..=MOST_CORNERS).contains(&list.len()))?.iter().map(numbers::<2>).collect()).collect()
+}
+
 impl Item {
     /// Read an item. `panels` is the page's script, if there is one.
     pub fn read(value: &Value, panels: Option<&[Value]>) -> Self {
@@ -196,6 +205,7 @@ impl Item {
             lowercase: r.flag("lowercase"),
             quad,
             radius: r.size("radius"),
+            behind: r.read("behind", read_shapes).unwrap_or_default(),
             from: r.read("from", read_place),
             breaks: r.read("breaks", indexes).unwrap_or_default(),
             split: r.flag("split"),

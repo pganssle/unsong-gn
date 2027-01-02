@@ -23,6 +23,7 @@ LETTERING = pathlib.Path(__file__).resolve().parents[1] / "visual-bible/typograp
 sys.path.insert(0, str(LETTERING))
 
 import editor  # noqa: E402
+import numpy as np  # noqa: E402
 from PIL import Image  # noqa: E402
 import letter_page  # noqa: E402
 
@@ -277,6 +278,58 @@ def test_words_that_do_not_fit_are_reported(item: letter_page.Item) -> None:
     assert not found(None)
     assert not found((900, 700))
     assert found((60, 40))
+
+
+CUT: Final = ((400.0, 400.0), (700.0, 400.0), (700.0, 620.0), (400.0, 620.0))
+
+
+@pytest.mark.parametrize(
+    "items",
+    [
+        (letter_page.Item("caption", (500, 500), ("A caption", "behind something"), behind=(CUT,)),),
+        (letter_page.Item("speech", (650, 600), ("HELLO THERE",), tail=(500, 800), behind=(CUT,)),),
+        (letter_page.Item("sfx", (650, 560), ("BOOM",), behind=(CUT,)),),
+        # The shape of one joined balloon is for the whole group.
+        (letter_page.Item("speech", (650, 600), ("HELLO",), join="a"), letter_page.Item("speech", (700, 680), ("THERE",), join="a", behind=(CUT,))),
+    ],
+)
+def test_the_art_shows_in_front_of_an_item(items: tuple[letter_page.Item, ...]) -> None:
+    page = Image.effect_noise((2048, 1200), 60).convert("RGB")
+    plain = np.asarray(letter_page.draw_items(page, [dataclasses.replace(item, behind=()) for item in items]), int)
+    cut = np.asarray(letter_page.draw_items(page, items), int)
+    art = np.asarray(page, int)
+    inside, outside = (slice(405, 615), slice(405, 695)), (slice(630, None), slice(None))
+    assert (plain[inside] != art[inside]).any()
+    assert (cut[inside] == art[inside]).all()
+    assert (cut[outside] == plain[outside]).all()
+
+
+def test_an_item_shows_through_what_is_in_front_of_another() -> None:
+    page = Image.new("RGB", (2048, 1200), (60, 90, 120))
+    below = letter_page.Item("caption", (450, 450), ("The lower caption",))
+    above = letter_page.Item("caption", (470, 470), ("The upper caption",), behind=(CUT,))
+    alone = np.asarray(letter_page.draw_items(page, [below]), int)
+    both = np.asarray(letter_page.draw_items(page, [below, above]), int)
+    inside = (slice(405, 615), slice(405, 695))
+    assert np.abs(both[inside] - alone[inside]).max() <= 3  # the paper grain depends a little on what is around it
+
+
+@pytest.mark.parametrize("shape", [((-50, -50), (100, -50), (20, 100)), ((5000, 5000), (5100, 5000), (5000, 5100))])
+def test_a_shape_may_leave_the_page(shape: tuple[tuple[float, float], ...]) -> None:
+    page = Image.new("RGB", (2048, 1200), (60, 90, 120))
+    letter_page.draw_items(page, [letter_page.Item("caption", (20, 20), ("Near the edge",), behind=(shape,))])
+
+
+def test_an_item_may_be_behind_what_must_stay_clear() -> None:
+    item = letter_page.Item("caption", (500, 500), ("A caption",))
+    layout = letter_page.Layout(art=pathlib.Path("art.png"), script=None, items=(item,), keep_clear=((450, 450, 650, 600),))
+    assert any("must stay clear" in problem for problem in letter_page.problems(layout, 3072))
+    assert not letter_page.problems(dataclasses.replace(layout, items=(dataclasses.replace(item, behind=(CUT,)),)), 3072)
+
+
+def test_a_shape_needs_three_points() -> None:
+    with pytest.raises(SystemExit, match="three points"):
+        letter_page.load_item({"voice": "caption", "at": [0, 0], "lines": ["A"], "behind": [[[0, 0], [1, 1]]]}, None)
 
 
 @pytest.mark.parametrize("item", SAMPLES, ids=lambda item: item.voice)

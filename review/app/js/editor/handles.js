@@ -13,7 +13,7 @@ const TURN_REACH = 34;  // how far above an item its rotation handle is, in pixe
 /** @typedef {{free: boolean, steady: boolean, centred: boolean}} Modifiers
  *   free: don't snap. steady: keep the proportions, or turn in steps of 15 degrees. centred: resize from the middle. */
 /** @typedef {{id: string, raw: RawItem, info: ItemInfo}} Subject  an item as it was when the drag began */
-/** @typedef {{name: string, look: "tip" | "base" | "bend" | "width" | "corner" | "side" | "turn" | "quad" | "radius",
+/** @typedef {{name: string, look: "tip" | "base" | "bend" | "width" | "corner" | "side" | "turn" | "quad" | "radius" | "point" | "between",
  *   at: Point, away?: Point, cursor?: string, title: string,
  *   drag: (subject: Subject, point: Point, start: Point, how: Modifiers) => Record<string, any> | null,
  *   nudge: (subject: Subject, step: Point) => Record<string, any>}} Handle  "away" moves it by some pixels on the screen.
@@ -119,10 +119,31 @@ export const convex = quad => quad.every((corner, i) => {
 /** @param {number} degrees  as letter_page.py counts them, which is against the clock */
 const normal = degrees => { const turn = (degrees % 360 + 360) % 360; return turn > 180 ? turn - 360 : turn; };
 
+const ROOMY_EDGE = 36;  // how long an edge has to be on the screen before it gets a handle for another point
+
+/** The handles of a traced shape: its points, and a place for a new one on each edge. @param {Session} session @param {readonly Point[]} shape @param {number} which @returns {Handle[]} */
+function shapeHandles(session, shape, which) {
+  const fields = (/** @type {Subject} */ {raw}, /** @type {(points: readonly Point[]) => readonly Point[]} */ change) =>
+    ({behind: raw.behind.map((/** @type {Point[]} */ points, /** @type {number} */ i) => i === which ? change(points) : points)});
+  const points = shape.map((at, k) => {
+    const moved = (/** @type {Subject} */ subject, /** @type {Point} */ by) => fields(subject, old => old.map((point, i) => i === k ? onPage(session, add(point, by)) : point));
+    return /** @type {Handle} */ ({name: `point-${k}`, look: "point", at, cursor: "move", title: "Drag to move this point (Delete: remove it)", drag: (subject, point, start) => moved(subject, minus(point, start)), nudge: moved});
+  });
+  const between = shape.flatMap((from, k) => {
+    const to = shape[(k + 1) % shape.length], at = add(add([0, 0], from, 0.5), to, 0.5);
+    if (size(minus(to, from)) * session.pane.scale < ROOMY_EDGE) return [];
+    return [/** @type {Handle} */ ({name: `between-${k}`, look: "between", at, cursor: "copy", title: "Drag to add a point",
+      drag: (subject, point) => fields(subject, old => old.toSpliced(k + 1, 0, onPage(session, point))), nudge: () => ({})})];
+  });
+  return [...between, ...points];
+}
+
 /** The handles of an item. The later ones are drawn on top. @param {Session} session @param {string} id @returns {Handle[]} */
 export function handlesOf(session, id) {
   const raw = session.raw(id), info = session.info.get(id);
   if (!info) return [];
+  const shape = session.shape !== null && raw.behind?.[session.shape];
+  if (shape) return shapeHandles(session, shape, /** @type {number} */ (session.shape));
   /** @type {Handle[]} */ const handles = [];
   const {box} = info, can = (/** @type {string} */ name) => session.applies(name, raw.voice);
 

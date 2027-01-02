@@ -10,6 +10,7 @@ from __future__ import annotations
 
 from collections.abc import Callable, Iterator, Mapping, Sequence
 import functools
+import io
 import http.server
 import json
 import math
@@ -23,6 +24,7 @@ import pytest
 pytest.importorskip("PIL")
 sync_api = pytest.importorskip("playwright.sync_api")
 
+from PIL import Image  # noqa: E402
 import review_app  # noqa: E402
 
 REPO: Final = pathlib.Path(__file__).resolve().parents[2]
@@ -326,13 +328,129 @@ def test_a_balloon_cant_be_joined_to_a_sound(open_editor: Open) -> None:
 def test_drawing_a_mask(open_editor: Open) -> None:
     editor = open_editor([PLAQUE])
     editor.click(0)
-    editor.page.locator('[data-section="masks"] > summary').click()
     editor.page.locator('[data-field="cover"]').get_by_role("button", name="Draw").click()
     editor.drag(editor.on_page((1200, 500)), editor.on_page((1600, 720)))
     (change,) = editor.changes
     assert change["fields"]["cover"] == pytest.approx([1200, 500, 1600, 720], abs=3)
     editor.keys.press("Delete")
     assert editor.edit is None
+
+
+BACK: Final = {"voice": "caption", "at": [600, 600], "lines": ["A caption that is behind", "something in the picture"], "size": 60}
+TRIANGLE: Final = [[500, 500], [1000, 500], [500, 900]]
+
+
+def colour_at(editor: Editor, point: Point) -> tuple[int, ...]:
+    """The colour that can be seen at a point of the page. The art is empty, so it is that of the lettering or of the stage."""
+    x, y = editor.on_page(point)
+    shot = editor.page.screenshot(clip={"x": x, "y": y, "width": 1, "height": 1})
+    return Image.open(io.BytesIO(shot)).convert("RGB").getpixel((0, 0))
+
+
+def tracing(editor: Editor) -> None:
+    editor.button("Put behind something in the art")
+
+
+def test_tracing_what_is_in_front_by_dragging(open_editor: Open) -> None:
+    editor = open_editor([BACK])
+    empty, inside = colour_at(editor, (300, 300)), (612, 612)
+    assert colour_at(editor, inside) != empty
+    editor.click(0)
+    tracing(editor)
+    assert editor.page.locator(".ed-faded").count() == 1
+    mouse = editor.page.mouse
+    mouse.move(*editor.on_page(TRIANGLE[0]))
+    mouse.down()
+    for corner in (*TRIANGLE[1:], TRIANGLE[0]):
+        mouse.move(*editor.on_page(corner), steps=10)
+    mouse.up()
+    (change,) = editor.changes
+    (shape,) = change["fields"]["behind"]
+    assert 3 <= len(shape) <= 8
+    for corner in TRIANGLE:
+        assert min(math.dist(corner, point) for point in shape) < 8
+    assert editor.page.locator(".ed-faded").count() == 0
+    editor.keys.press("Escape")
+    assert colour_at(editor, inside) == empty
+    assert colour_at(editor, (1100, 690)) != empty
+    editor.keys.press("Control+z")
+    assert editor.edit is None
+    assert colour_at(editor, inside) != empty
+
+
+@pytest.mark.parametrize("finish", ["Enter", "first point", "double click", "button"])
+def test_tracing_what_is_in_front_by_clicking(open_editor: Open, finish: str) -> None:
+    editor = open_editor([BACK])
+    editor.click(0)
+    tracing(editor)
+    mouse = editor.page.mouse
+    for corner in (*TRIANGLE[:2], [1500, 1500]):
+        mouse.click(*editor.on_page(corner))
+        editor.page.wait_for_timeout(20)
+    editor.keys.press("Backspace")  # takes back the last point, and not the caption
+    assert editor.page.get_by_role("button", name="Finish").is_disabled()
+    if finish == "double click":
+        mouse.dblclick(*editor.on_page(TRIANGLE[2]))
+    else:
+        mouse.click(*editor.on_page(TRIANGLE[2]))
+    if finish == "Enter":
+        editor.keys.press("Enter")
+    elif finish == "first point":
+        mouse.click(*editor.on_page(TRIANGLE[0]))
+    elif finish == "button":
+        editor.button("Finish")
+    (change,) = editor.changes
+    (shape,) = change["fields"]["behind"]
+    assert [value for point in shape for value in point] == pytest.approx([value for point in TRIANGLE for value in point], abs=3)
+
+
+def test_escape_stops_tracing(open_editor: Open) -> None:
+    editor = open_editor([BACK])
+    editor.click(0)
+    tracing(editor)
+    editor.page.mouse.click(*editor.on_page((500, 500)))
+    editor.keys.press("Escape")
+    assert editor.edit is None
+    assert editor.page.locator(".ed-trace-start").count() == 0
+    assert editor.page.get_by_role("button", name="Put behind something in the art").is_visible()
+
+
+def test_changing_a_traced_shape(open_editor: Open) -> None:
+    square = [[500, 500], [1000, 500], [1000, 900], [500, 900]]
+    editor = open_editor([{**BACK, "behind": [square]}])
+    editor.click(0)
+    editor.button("Edit points")
+    editor.drag(editor.middle('[data-handle="point-1"] .ed-reach'), editor.on_page((1200, 450)))
+    assert editor.changes[0]["fields"]["behind"][0][1] == pytest.approx([1200, 450], abs=3)
+    editor.drag(editor.middle('[data-handle="between-2"] .ed-reach'), editor.on_page((750, 1000)))
+    assert editor.changes[0]["fields"]["behind"][0][3] == pytest.approx([750, 1000], abs=3)
+    editor.page.mouse.click(*editor.middle('[data-handle="point-3"] .ed-reach'))
+    editor.keys.press("Delete")
+    assert len(editor.changes[0]["fields"]["behind"][0]) == 4
+    # The caption doesn't move while its shape is being changed.
+    x, y = editor.on_page((1100, 690))
+    editor.drag((x, y), (x + 40, y + 40))
+    assert "at" not in editor.changes[0]["fields"]
+    editor.keys.press("Escape")
+    assert editor.page.locator('[data-handle^="point-"]').count() == 0
+    editor.button("Remove area 1")
+    assert editor.changes[0]["fields"] == {"behind": None}
+
+
+def test_what_is_in_front_stays_where_it_is(open_editor: Open) -> None:
+    editor = open_editor([{**BACK, "behind": [TRIANGLE]}])
+    x, y = editor.on_page((1100, 690))
+    editor.drag((x, y), (x + 60, y + 30))
+    assert editor.changes[0]["fields"].keys() == {"at"}
+    editor.keys.press("Control+c")
+    editor.keys.press("Control+v")
+    assert "behind" not in editor.changes[-1]["insert"]
+
+
+def test_ink_still_mixes_with_the_art_behind_something(open_editor: Open) -> None:
+    editor = open_editor([{"voice": "scripture", "at": [600, 600], "lines": ["In the beginning"], "behind": [TRIANGLE]}])
+    masked = editor.page.evaluate("[...document.querySelectorAll('.ed-items [mask]')].map(node => node.parentElement.classList.contains('ed-items'))")
+    assert masked and not any(masked)
 
 
 def test_areas_of_the_page(open_editor: Open) -> None:

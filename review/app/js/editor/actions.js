@@ -2,7 +2,7 @@
 // Everything that can be done to the selection with a button or a key.
 /** @import {Box, Entry, Point, RawItem} from "./types.js" */
 /** @import {Region, Session} from "./session.js" */
-import {add, around, centre, clamp, minus, same, shifted, whole} from "./geometry.js";
+import {add, around, centre, clamp, minus, same, shifted, simplified, whole} from "./geometry.js";
 import {angleOf, bodyBox, handlesOf, movedBy, reshaped, boxHandles, tailKind, tipFields, tipsOf} from "./handles.js";
 import {changed, withItems} from "./model.js";
 import {WORD_FIELDS, markOf, rebroken, remarked} from "./wording.js";
@@ -76,7 +76,14 @@ export function revert(session, ids) {
 
 /** @param {Session} session */
 export function remove(session) {
-  const {region, selected} = session;
+  const {region, selected, only, shape} = session;
+  if (only && shape !== null) {
+    // One point, if that leaves a shape, or else all of it.
+    const point = /^point-(\d+)$/.exec(session.handle), points = session.raw(only).behind[shape];
+    if (!point || points.length < 4) return removeShape(session, only, shape);
+    session.handle = "body";
+    return session.edit([only], {behind: session.raw(only).behind.map((/** @type {Point[]} */ old, /** @type {number} */ i) => i === shape ? old.toSpliced(Number(point[1]), 1) : old)});
+  }
   if (region) {
     session.region = null;
     return session.setRegion(region, null);
@@ -319,6 +326,41 @@ export function placeRegion(session, field, id, box) {
   session.pane.suspendPan(false);
   session.setRegion(region, box);
   session.selectRegion(region);
+}
+
+const MOST_CORNERS = 300;  // the engine takes 500
+const SMALLEST_SHAPE = 6;  // how wide or high a traced shape has to be, in page pixels
+
+/** Turn what was traced into a shape of the selected item. @param {Session} session @returns {boolean} whether it was enough for one */
+export function finishTrace(session) {
+  const {tracing, trace, drawing} = session, id = drawing?.id;
+  if (!tracing || !id) return false;
+  /** @type {Point[]} */ let shape = [];
+  // About one pixel on the screen, and never so fine that the file gets huge.
+  for (let tolerance = Math.min(1 / session.pane.scale, 2); !shape.length || shape.length > MOST_CORNERS; tolerance *= 1.5) {
+    shape = simplified(trace, tolerance).map(([x, y]) => whole([clamp(x, 0, session.pane.size.width), clamp(y, 0, session.height)]));
+    if (shape.length < 3) return false;
+  }
+  if (shape[0].join() === shape[shape.length - 1].join()) shape.pop();
+  const [xs, ys] = [0, 1].map(i => shape.map(point => point[i]));
+  if (shape.length < 3 || Math.max(...xs) - Math.min(...xs) < SMALLEST_SHAPE || Math.max(...ys) - Math.min(...ys) < SMALLEST_SHAPE) return false;
+  session.draw(null);
+  session.edit([id], {[tracing]: [...(session.raw(id)[tracing] ?? []), shape]});
+  return true;
+}
+
+/** @param {Session} session @param {string} id @param {number} which */
+export function removeShape(session, id, which) {
+  const left = session.raw(id).behind.filter((/** @type {any} */ _, /** @type {number} */ i) => i !== which);
+  session.shape = null;
+  session.edit([id], {behind: left.length ? left : undefined});
+}
+
+/** Show or hide the points of a shape. @param {Session} session @param {number | null} which */
+export function editShape(session, which) {
+  session.shape = which;
+  session.handle = "body";
+  session.show(false);
 }
 
 /** Select the next or previous item. @param {Session} session @param {1 | -1} way */

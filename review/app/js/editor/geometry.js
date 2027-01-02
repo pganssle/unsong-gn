@@ -45,3 +45,21 @@ export function same(a, b) {
   const names = Object.keys(a);
   return names.length === Object.keys(b).length && names.every(name => name in b && same(a[name], b[name]));
 }
+
+/** A line with fewer points that is nowhere further than this from the old one. @param {readonly Point[]} points @param {number} tolerance @returns {Point[]} */
+export function simplified(points, tolerance) {
+  const kept = new Set([0, points.length - 1]), parts = [[0, points.length - 1]];
+  for (let part = parts.pop(); part; part = parts.pop()) {
+    const [from, to] = part, [ax, ay] = points[from], [bx, by] = points[to], length = Math.hypot(bx - ax, by - ay);
+    let furthest = tolerance, place = -1;
+    for (let i = from + 1; i < to; i++) {
+      const [x, y] = points[i];
+      const far = length ? Math.abs((bx - ax) * (ay - y) - (ax - x) * (by - ay)) / length : Math.hypot(x - ax, y - ay);
+      if (far > furthest) { furthest = far; place = i; }
+    }
+    if (place < 0) continue;
+    kept.add(place);
+    parts.push([from, place], [place, to]);
+  }
+  return points.filter((_, i) => kept.has(i));
+}

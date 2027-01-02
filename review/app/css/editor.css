@@ -43,6 +43,9 @@
 .ed-bar { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
 .ed-group, .ed-actions { display: inline-flex; gap: 4px; }
 .ed-top, .ed-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+.ed-tracing { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
+.ed-tracing ul:empty { display: none; }
+.ed-tracing li { margin: 4px 0; }
 .ed-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 
 .ed-palette { display: grid; flex: 1 0 100%; gap: 6px; }
@@ -173,6 +176,10 @@
 .ed-chosen { stroke: #1f6feb; stroke-width: calc(2px * var(--ed-px)); }
 .ed-frame { stroke: #1f6feb; stroke-width: calc(1px * var(--ed-px)); stroke-dasharray: calc(5px * var(--ed-px)) calc(4px * var(--ed-px)); }
 .ed-trouble { stroke: #ff7a00; stroke-width: calc(3px * var(--ed-px)); }
+.ed-shape { fill: none; stroke: #ff7a00; stroke-width: calc(1.5px * var(--ed-px)); stroke-dasharray: calc(5px * var(--ed-px)) calc(4px * var(--ed-px)); }
+.ed-shape.chosen { stroke-width: calc(2px * var(--ed-px)); stroke-dasharray: none; }
+.ed-trace-start { r: calc(5px * var(--ed-px)); fill: #fff; stroke: #ff7a00; stroke-width: calc(2px * var(--ed-px)); }
+.ed-faded { opacity: .4; }
 .ed-guide { stroke: #ff2fb3; stroke-width: calc(1px * var(--ed-px)); }
 .ed-marquee { fill: #1f6feb22; stroke: #1f6feb; stroke-width: calc(1px * var(--ed-px)); }
 .ed-drawing, .ed-drawing * { cursor: crosshair !important; }
@@ -190,6 +197,10 @@
 [data-look="bend"] .ed-mark { fill: #ffd40033; stroke: #ffd400; stroke-width: 3; }
 [data-look="quad"] .ed-mark { fill: #fff6; stroke: #1f6feb; stroke-width: 2.5; }
 [data-look="width"] .ed-reach { r: 9px; }
+[data-look="point"] .ed-mark { fill: #fff; stroke: #ff7a00; stroke-width: 2; }
+[data-look="between"] .ed-mark { fill: #ff7a00; stroke: #fff; stroke-width: 1; opacity: .7; }
+:is([data-look="point"], [data-look="between"]) .ed-reach { r: 9px; }
+.ed-handle.active[data-look="point"] .ed-mark { fill: #ff7a00; stroke: #fff; }
 .ed-handle:hover .ed-mark { stroke-width: 4; }
 .ed-handle.active .ed-halo { stroke: #fff; }
 .ed-handle.active :is([data-look], .ed-mark) { filter: brightness(1.1); }

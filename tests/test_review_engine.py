@@ -278,6 +278,35 @@ def test_margins_are_the_same(setting: Setting, margin: float) -> None:
         assert (i in unfit) != module.words_fit(item), raw
 
 
+def test_what_is_in_front_of_an_item(setting: Setting) -> None:
+    shape, other = [[400, 400], [700, 400], [400, 700]], [[600, 300], [500, 800], [900, 800]]
+    plain = {"voice": "caption", "at": [500, 500], "lines": ["A caption"]}
+    joined = [{"voice": "speech", "at": [1200, y], "lines": ["Two"], "join": "a"} for y in (900, 980)]
+    for behind, is_allowed in (([shape, other], True), ([[[1500, 1500], [1600, 1500], [1500, 1600]]], False), ([], False)):
+        layout = {"items": [{**plain, "behind": behind}], "keep_clear": [[450, 450, 560, 560]]}
+        (answer,) = ask([(SCENE, {"layout": layout, "script": None, "height": HEIGHT})], setting.fonts)
+        scene = expanded(answer["ok"])
+        module = setting.module
+        expected = module.problems(module.Layout(art=pathlib.Path("a.png"), script=None, items=(module.load_item(layout["items"][0], None),), keep_clear=((450, 450, 560, 560),)), HEIGHT)
+        assert [problem["text"] for problem in scene["problems"]] == list(expected)
+        assert bool(expected) != is_allowed
+        last = scene["groups"][0]["ops"][-1]
+        assert (last["op"] == "behind") == bool(behind)
+        assert not behind or last["d"].count("M") == len(behind)
+    layout = {"items": [joined[0], {**joined[1], "behind": [shape]}]}
+    (answer,) = ask([(SCENE, {"layout": layout, "script": None, "height": HEIGHT})], setting.fonts)
+    (group,) = expanded(answer["ok"])["groups"]
+    assert [op["op"] for op in group["ops"]].count("behind") == 1
+
+
+@pytest.mark.parametrize("behind", [[[[0, 0], [1, 1]]], [[0, 0]], "all", [[[0, 0]] * 501], [[[0, 0], [1, 1], [1, None]]]])
+def test_shapes_that_cant_be_used(behind: object) -> None:
+    layout = {"items": [{"voice": "caption", "at": [500, 500], "lines": ["A"], "behind": behind}]}
+    (answer,) = ask([(SCENE, {"layout": layout, "script": None, "height": HEIGHT})])
+    (info,) = expanded(answer["ok"])["items"]
+    assert "behind" in info["error"]
+
+
 def shapes_of(module: types.ModuleType, item: object) -> Iterator[Sequence[Point]]:
     """Every outline that letter_page.py draws for a balloon or a radio box, tails included."""
     if item.voice in module.BOXES:

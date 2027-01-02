@@ -151,7 +151,8 @@ export function duplicate(session) {
 /** @param {Session} session */
 export function copy(session) {
   if (!session.selected.length) return false;
-  copied = {raws: taken(session)};
+  // What is in front of it is part of this page.
+  copied = {raws: taken(session).map(raw => changed(raw, {behind: undefined}))};
   session.show(false);
   return true;
 }

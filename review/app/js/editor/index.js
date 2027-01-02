@@ -134,7 +134,7 @@ export function drawLettering({layer, height, engine, page, details, draft, loca
   session.history.place = steps.length - 1;
   const canvas = new Canvas(session);
   // Only the lettering itself: everything else is there to be clicked.
-  canvas.root.replaceChildren(canvas.items);
+  canvas.root.replaceChildren(canvas.masks, canvas.items);
   session.paint = (/** @type {Scene} */ scene, ids, whole) => canvas.paint(scene, ids, whole);
   const stop = onFonts(() => session.measure());
   session.measure();

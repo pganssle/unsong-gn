@@ -19,6 +19,7 @@ enum Kind {
     Boxes,
     Size,
     Quad,
+    Shapes,
     ScriptPlace,
     ScriptPage,
     Breaks,
@@ -242,6 +243,14 @@ const FIELDS: &[Field] = &[
         ..ITEM
     },
     Field {
+        name: "behind",
+        label: "Behind the art",
+        help: "Outlines of the parts of the art that are in front. Nothing of the item is drawn inside them.",
+        kind: Kind::Shapes,
+        default: "null",
+        ..ITEM
+    },
+    Field {
         name: "quad",
         label: "Perspective",
         help: "The four corners of the surface that the words lie on: top left, top right, bottom right, bottom left.",
@@ -393,6 +402,7 @@ impl Kind {
             Self::Boxes => "boxes",
             Self::Size => "size",
             Self::Quad => "quad",
+            Self::Shapes => "shapes",
             Self::ScriptPlace => "script-place",
             Self::ScriptPage => "script-page",
             Self::Breaks => "breaks",
