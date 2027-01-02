@@ -96,61 +96,55 @@
     {
       "voice": "caption",
       "at": [
-        42,
-        34
+        60,
+        60
       ],
-      "from": [
-        1,
-        "captions",
-        0
+      "lines": [
+        "\u201cLet\u2019s play Twister, let\u2019s play Risk. See you in Heaven",
+        "if you make the list.\u201d \u2014 R.E.M., \u201c_Man On The Sphere_\u201d"
       ],
-      "size": 29,
-      "lead": 34,
-      "breaks": [
-        11,
-        10
-      ]
+      "size": 28,
+      "lead": 33
     },
     {
       "voice": "caption",
       "at": [
-        1127,
-        34
+        956,
+        60
       ],
       "from": [
         1,
         "captions",
         1
       ],
-      "size": 29,
-      "lead": 34,
       "breaks": [
-        11,
-        11,
-        4
-      ]
+        14,
+        12
+      ],
+      "size": 28,
+      "lead": 33
     },
     {
       "voice": "caption",
       "at": [
-        42,
-        164
+        60,
+        188
       ],
       "from": [
         1,
         "captions",
         2
       ],
-      "size": 29,
-      "lead": 34,
       "breaks": [
-        14,
         11,
-        12,
         10,
-        13,
-        1
-      ]
+        11,
+        10,
+        10,
+        9
+      ],
+      "size": 28,
+      "lead": 33
     },
     {
       "voice": "caption",
@@ -158,45 +152,60 @@
         122,
         1569
       ],
-      "from": [
-        2,
-        "captions",
-        0
+      "lines": [
+        "Entire weeks repeated themselves, or skipped around,",
+        "or moved backwards. Nobody knew how long it lasted."
       ],
-      "size": 24,
-      "lead": 30,
-      "bubble": [
-        868,
-        138
+      "stands_for": "Entire weeks repeated themselves, or skipped around, or moved backwards. Nobody knew how long it lasted. Probably had been different lengths of time for each person, each shunted on their own separate timelines into weird calendrical eddies and whorls.",
+      "size": 28,
+      "lead": 33
+    },
+    {
+      "voice": "caption",
+      "at": [
+        122,
+        2160
       ],
-      "breaks": [
-        9,
-        11,
-        11,
-        8
-      ]
+      "lines": [
+        "Probably had been different lengths of time for each person,",
+        "each shunted on their own separate timelines into weird",
+        "calendrical eddies and whorls."
+      ],
+      "stands_for": "",
+      "size": 28,
+      "lead": 33
     },
     {
       "voice": "caption",
       "at": [
         1057,
-        1506
+        1726
       ],
-      "from": [
-        3,
-        "captions",
-        0
+      "lines": [
+        "There was a week when",
+        "the weather stopped,",
+        "and it was an even",
+        "twenty-two degrees",
+        "Celsius across",
+        "the entire planet."
       ],
-      "size": 24,
-      "lead": 30,
-      "bubble": [
-        868,
-        86
+      "stands_for": "There was a week when the weather stopped, and it was an even twenty-two degrees Celsius across the entire planet. The heavens turned gray.",
+      "size": 28,
+      "lead": 33
+    },
+    {
+      "voice": "caption",
+      "at": [
+        1625,
+        1726
       ],
-      "breaks": [
-        14,
-        10
-      ]
+      "lines": [
+        "The heavens",
+        "turned gray."
+      ],
+      "stands_for": "",
+      "size": 28,
+      "lead": 33
     },
     {
       "voice": "telepathy",
@@ -225,8 +234,8 @@
     {
       "voice": "caption",
       "at": [
-        1119,
-        2246
+        1348,
+        2161
       ],
       "from": [
         3,
@@ -234,10 +243,12 @@
         2
       ],
       "breaks": [
-        9
+        4,
+        3,
+        2
       ],
-      "size": 25,
-      "lead": 29
+      "size": 28,
+      "lead": 33
     },
     {
       "voice": "caption",
@@ -250,30 +261,35 @@
         "captions",
         0
       ],
-      "size": 29,
-      "lead": 34,
       "breaks": [
-        15,
-        9
-      ]
+        13,
+        11
+      ],
+      "size": 28,
+      "lead": 33
     },
     {
       "voice": "caption",
       "at": [
         124,
-        2848
+        2814
       ],
       "from": [
         4,
         "captions",
         1
       ],
-      "size": 26,
-      "lead": 30,
       "breaks": [
-        27,
-        21
-      ]
+        16,
+        16,
+        16
+      ],
+      "bubble": [
+        1356,
+        134
+      ],
+      "size": 28,
+      "lead": 33
     }
   ]
 }

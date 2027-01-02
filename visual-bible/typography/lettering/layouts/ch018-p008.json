@@ -59,7 +59,7 @@
       295,
       2360,
       565,
-      2710
+      2698
     ],
     [
       630,
@@ -84,34 +84,31 @@
     {
       "voice": "caption",
       "at": [
-        132,
-        132
+        136,
+        136
       ],
-      "from": [
-        1,
-        "captions",
-        0
+      "lines": [
+        "Four days and 250,000 miles later, the lunar module _Eagle_ detached",
+        "from its mother ship. Inside were Neil Armstrong and Buzz Aldrin,",
+        "who had accepted the task of landing on the crystal sphere and taking",
+        "mankind’s first steps upon another heavenly body. Such as it was."
       ],
-      "size": 27,
-      "lead": 34,
-      "breaks": [
-        22,
-        24
-      ]
+      "size": 29,
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        1045,
-        1102
+        1050,
+        1104
       ],
       "from": [
         2,
         "captions",
         0
       ],
-      "size": 27,
-      "lead": 34,
+      "size": 29,
+      "lead": 36,
       "breaks": [
         6,
         7,
@@ -142,27 +139,28 @@
     {
       "voice": "caption",
       "at": [
-        132,
-        2054
+        136,
+        2056
       ],
       "from": [
         3,
         "captions",
         0
       ],
-      "size": 27,
-      "lead": 34,
+      "size": 29,
+      "lead": 36,
       "breaks": [
-        11,
-        13
+        7,
+        8,
+        9
       ]
     },
     {
       "voice": "speech",
       "radio": true,
       "at": [
-        355,
-        2838
+        380,
+        2822
       ],
       "from": [
         3,
@@ -170,21 +168,23 @@
         0
       ],
       "breaks": [
-        3,
-        4
+        1,
+        2,
+        2,
+        2
       ],
-      "size": 26,
-      "lead": 31,
+      "size": 29,
+      "lead": 34,
       "tail": [
-        648,
-        2665
+        608,
+        2699
       ],
       "tail_from": [
-        495,
-        2770
+        520,
+        2788
       ],
-      "bend": 0.15,
-      "tail_width": 26
+      "bend": 0.14,
+      "tail_width": 22
     }
   ]
 }

@@ -92,7 +92,7 @@
 
 **Panel 1.** Nixon, at the left, chest up, slumped at his Oval Office desk with his tie undone, chin on the blotter, complains to Kissinger, at the right, chest up, who has heard this many times and is looking at the ceiling.
 
-- CAPTION (top-right): Richard Nixon had told Kissinger about thirty times. He realized that people needed a goal, something to shake them back into public consciousness, make them realize that America was still on its feet and the government was still in control.
+- CAPTION (top-right): Richard Nixon had told Kissinger that about thirty times. He realized that people needed a goal, something to shake them back into public consciousness, make them realize that America was still on its feet and the government was still in control.
 - NIXON (speech): This is not what I signed up for.
 
 **Panel 2.** Nixon, chest up, under bright television studio lights, sweating nobly, points up toward the heavens.

@@ -78,16 +78,16 @@
     {
       "voice": "caption",
       "at": [
-        128,
-        128
+        126,
+        126
       ],
       "from": [
         1,
         "captions",
         0
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 30,
+      "lead": 38,
       "breaks": [
         6,
         6
@@ -97,68 +97,63 @@
       "voice": "caption",
       "at": [
         1064,
-        128
+        126
       ],
       "from": [
         2,
         "captions",
         0
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 30,
+      "lead": 38,
       "breaks": [
         10,
         6,
         10,
+        10,
+        6,
+        6,
         9,
-        7,
-        7,
-        9,
-        9
+        10
       ]
     },
     {
       "voice": "caption",
       "at": [
-        128,
-        1346
+        126,
+        1344
       ],
       "from": [
         3,
         "captions",
         0
       ],
-      "size": 28,
-      "lead": 35,
+      "size": 30,
+      "lead": 38,
       "breaks": [
-        11,
-        14,
-        12
+        12,
+        12,
+        13
       ]
     },
     {
       "voice": "caption",
       "at": [
-        128,
-        2206
+        126,
+        2204
       ],
-      "from": [
-        4,
-        "captions",
-        0
+      "lines": [
+        "But for the first time, people were starting",
+        "to feel some optimism, like when you\u2019re starting",
+        "to come back from a really bad drug trip",
+        "and the walls are still covered in snakes,",
+        "but they\u2019re _smaller_ snakes now, and your skin",
+        "is still bubbling but it\u2019s bubbling _less_",
+        "and your grip on the real world is a little better",
+        "and you start to wonder what\u2019s for breakfast."
       ],
-      "size": 28,
-      "lead": 35,
-      "breaks": [
-        9,
-        7,
-        9,
-        9,
-        8,
-        8,
-        10,
-        7
-      ]
+      "size": 30,
+      "lead": 38
     }
   ]
 }

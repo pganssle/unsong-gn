@@ -78,8 +78,8 @@
     {
       "voice": "speech",
       "at": [
-        405,
-        305
+        450,
+        282
       ],
       "from": [
         1,
@@ -90,15 +90,18 @@
         4,
         4
       ],
-      "size": 26,
-      "lead": 31,
+      "stress": [
+        2
+      ],
+      "size": 29,
+      "lead": 34,
       "tail": [
-        575,
-        480
+        572,
+        452
       ],
       "tail_from": [
-        485,
-        355
+        512,
+        332
       ],
       "bend": 0.14,
       "tail_width": 24
@@ -106,8 +109,8 @@
     {
       "voice": "caption",
       "at": [
-        690,
-        134
+        805,
+        265
       ],
       "from": [
         1,
@@ -115,18 +118,21 @@
         0
       ],
       "breaks": [
-        13,
-        12,
-        15
+        6,
+        7,
+        7,
+        6,
+        8,
+        7
       ],
-      "size": 27,
-      "lead": 33
+      "size": 29,
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        128,
-        1100
+        134,
+        1102
       ],
       "from": [
         2,
@@ -139,14 +145,14 @@
         11,
         10
       ],
-      "size": 27,
-      "lead": 33
+      "size": 29,
+      "lead": 36
     },
     {
       "voice": "speech",
       "at": [
-        556,
-        1865
+        562,
+        1854
       ],
       "from": [
         2,
@@ -154,68 +160,59 @@
         0
       ],
       "breaks": [
+        4,
         7,
-        10,
-        5,
-        7
+        8,
+        4,
+        6
       ],
-      "size": 26,
-      "lead": 31,
+      "size": 29,
+      "lead": 33,
       "tail": [
-        496,
-        1635
+        665,
+        1612
       ],
       "tail_from": [
-        465,
-        1775
+        695,
+        1742
       ],
-      "bend": -0.1,
+      "bend": 0.16,
       "tail_width": 24
     },
     {
       "voice": "caption",
       "at": [
-        1062,
-        1100
+        1068,
+        1104
       ],
-      "from": [
-        3,
-        "captions",
-        0
+      "lines": [
+        "It had been a politically savvy move. NASA had a lunar",
+        "module all ready to go and sitting in a warehouse.",
+        "After what had happened _last_ time they’d tried",
+        "to get to the moon, the newly discovered crystal",
+        "sphere presented an attractive alternative target."
       ],
-      "breaks": [
-        11,
-        10,
-        8,
-        9,
-        6
-      ],
-      "size": 27,
-      "lead": 33
+      "size": 29,
+      "lead": 36
     },
     {
       "voice": "caption",
       "at": [
-        132,
+        138,
         2060
       ],
-      "from": [
-        4,
-        "captions",
-        0
+      "lines": [
+        "But it wasn’t just political grandstanding.",
+        "Breaking the crystal sphere had caused all these",
+        "problems in the first place. If they could figure out",
+        "what it was and why it was there, maybe they",
+        "could fix it. And if there was an entity beyond",
+        "the crystal sphere – his advisors had warned him",
+        "against using the G word, sounded too unscientific –",
+        "then maybe _it_ would help, if asked nicely."
       ],
-      "breaks": [
-        6,
-        8,
-        10,
-        10,
-        10,
-        9,
-        8,
-        9
-      ],
-      "size": 27,
-      "lead": 33
+      "size": 29,
+      "lead": 36
     }
   ]
 }

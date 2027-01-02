@@ -36,8 +36,8 @@ Portrait 2:3 comic page, left-hand side. 4 panels, with the exact sizes in `visu
 ## Text directives
 These words are added after the art is drawn, using the lettering system in `visual-bible/typography/COMIC_TYPOGRAPHY_BRIEF.md`. They aren't part of the image, so don't pass them to the image generator.
 
-- Panel 1, 1 (top-right), caption: `Richard Nixon had told Kissinger about thirty times. He realized that people needed a goal, something to shake them back into public consciousness, make them realize that America was still on its feet and the government was still in control.`
-- Panel 1, 2 (top-left), Nixon, speech balloon: `This is not what I signed up for.`
+- Panel 1, 1 (top-left), Nixon, speech balloon: `This is not what I signed up for.`
+- Panel 1, 2 (top-right), caption: `Richard Nixon had told Kissinger that about thirty times. He realized that people needed a goal, something to shake them back into public consciousness, make them realize that America was still on its feet and the government was still in control.`
 - Panel 2, 1 (top), caption: `So he appeared on national television – which was working during even-numbered hours only, the eggheads hadn’t quite figured out why that was, but they assured him it would be fixable – and declared that the country would:`
 - Panel 2, 2 (bottom), Nixon, speech balloon: `…commit itself to achieving the goal, before this year is out, of landing a man on the giant crystal sphere surrounding the world, and returning him safely to Earth.`
 - Panel 3, 1 (top), caption: `It had been a politically savvy move. NASA had a lunar module all ready to go and sitting in a warehouse. After what had happened last time they’d tried to get to the moon, the newly discovered crystal sphere presented an attractive alternative target.`

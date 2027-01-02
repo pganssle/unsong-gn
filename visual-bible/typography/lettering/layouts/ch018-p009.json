@@ -87,23 +87,18 @@
         134,
         1106
       ],
-      "from": [
-        2,
-        "captions",
-        0
+      "lines": [
+        "The argument against was that the sphere",
+        "appeared to be some sort of celestial",
+        "mechanism created directly by God that",
+        "either separated Earth from Heaven or in",
+        "some complicated sense was _itself_ Heaven,",
+        "and that for a human nation to claim Heaven",
+        "might be literally the most hubris it was",
+        "even conceptually possible to display."
       ],
       "size": 30,
-      "lead": 38,
-      "breaks": [
-        7,
-        7,
-        6,
-        7,
-        6,
-        8,
-        8,
-        6
-      ]
+      "lead": 38
     }
   ]
 }

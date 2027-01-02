@@ -38,6 +38,18 @@
       585
     ],
     [
+      660,
+      385,
+      820,
+      620
+    ],
+    [
+      620,
+      515,
+      700,
+      720
+    ],
+    [
       1205,
       365,
       1455,
@@ -50,15 +62,15 @@
       1005
     ],
     [
-      1165,
-      1345,
-      1365,
+      1160,
+      1330,
+      1370,
       1560
     ],
     [
-      1495,
-      1370,
-      1695,
+      1490,
+      1358,
+      1700,
       1575
     ]
   ],
@@ -66,8 +78,8 @@
     {
       "voice": "caption",
       "at": [
-        132,
-        134
+        134,
+        132
       ],
       "from": [
         1,
@@ -77,58 +89,80 @@
       "breaks": [
         12
       ],
-      "size": 26,
-      "lead": 32
+      "size": 28,
+      "lead": 34
     },
     {
       "voice": "speech",
       "radio": true,
       "at": [
-        466,
-        436
+        375,
+        402
       ],
-      "from": [
-        1,
-        "dialogue",
-        0
+      "lines": [
+        "HOUSTON, I’M LOOKING",
+        "INTO THE CRACK.",
+        "IT’S VERY BRIGHT,",
+        "MAYBE NOT AS BRIGHT",
+        "AS THE SUN BUT CLOSE.",
+        "I CAN’T SEE ANYTHING",
+        "DOWN THERE."
       ],
-      "size": 25,
-      "lead": 30,
+      "stands_for": "Houston, I’m looking into the crack. It’s very bright, maybe not as bright as the sun but close. I can’t see anything down there. The edge of the cliff is almost perfectly vertical. It seems a couple hundred meters wide – I can just barely see the other side, looks about the same.",
+      "size": 28,
+      "lead": 33,
       "tail": [
-        794,
-        432
+        748,
+        322
       ],
       "tail_from": [
-        725,
-        432
+        598,
+        315
       ],
       "bend": 0.12,
-      "tail_width": 24,
-      "breaks": [
-        6,
-        8,
-        8,
-        7,
-        4,
-        6,
-        8,
-        6
-      ]
+      "tail_width": 22
+    },
+    {
+      "voice": "speech",
+      "radio": true,
+      "at": [
+        1495,
+        245
+      ],
+      "lines": [
+        "THE EDGE OF THE CLIFF IS ALMOST",
+        "PERFECTLY VERTICAL. IT SEEMS A COUPLE HUNDRED",
+        "METERS WIDE – I CAN JUST BARELY SEE THE OTHER",
+        "SIDE, LOOKS ABOUT THE SAME."
+      ],
+      "stands_for": "",
+      "size": 28,
+      "lead": 32,
+      "tail": [
+        1106,
+        360
+      ],
+      "tail_from": [
+        1165,
+        320
+      ],
+      "bend": 0.12,
+      "tail_width": 22
     },
     {
       "voice": "speech",
       "radio": true,
       "at": [
         556,
-        1275
+        1255
       ],
       "from": [
         2,
         "dialogue",
         0
       ],
-      "size": 25,
-      "lead": 30,
+      "size": 28,
+      "lead": 33,
       "breaks": [
         6,
         6,
@@ -140,16 +174,17 @@
     {
       "voice": "caption",
       "at": [
-        1062,
-        1100
+        1067,
+        1099
       ],
       "from": [
         3,
         "captions",
         0
       ],
-      "size": 26,
-      "lead": 32,
+      "size": 28,
+      "lead": 31.2,
+      "margin": 0.65,
       "breaks": [
         12,
         10,
