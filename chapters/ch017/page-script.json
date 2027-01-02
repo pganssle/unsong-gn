@@ -3,7 +3,7 @@
   "title": "Chapter 16: If Perchance With Iron Power He Might Avert His Own Despair",
   "status": "draft_for_review",
   "page_count_policy": "story_first_variable",
-  "actual_page_count": 12,
+  "actual_page_count": 20,
   "source_page_story_plan": "chapters/ch017/chapter-plan.md",
   "script_strategy": "Clarity before word count. A terrible present from a kind friend. The comedy is in how badly Uriel misunderstands, and the sadness is that he means so well. Then two friends on a sinking ship argue about God.",
   "critical_information": [
@@ -41,58 +41,54 @@
   "pages": [
     {
       "page": 1,
-      "source_span": "source/chapters/ch025.txt:L3-L7",
-      "story_job": "Somebody tells the Comet King the story of the starfish.",
+      "source_span": "source/chapters/ch025.txt:L3-L3",
+      "story_job": "The starfish story, from Sohu's hagiography of the Comet King.",
       "required_information": [
         "info-1701"
       ],
       "reader_state": {
-        "known_before": "People wait for the Comet King to save them.",
-        "new_information": "Somebody tells the Comet King the story of the starfish.",
-        "open_question": "Was he joking?"
+        "known_before": "Events prior to ch017.",
+        "new_information": "The starfish story, from Sohu's hagiography of the Comet King.",
+        "open_question": "Leads into: The Comet King calculates how to move the moon, and a footman steals the napkin."
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "He would move the moon to save a starfish."
+        "The Comet King takes even a small kindness literally, and on a cosmic scale."
       ],
       "source_lines": {
         "kept": [
-          "Made a difference to that one!",
-          "I remember when I told the Comet King this story. He got very quiet.",
-          "I reminded him that starfish had evolved for life in the intertidal zone and were probably fine. He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
-          "—Sohu West, The Comet King: A Hagiography"
+          "There’s a story about an old man walking down a beach. He sees a child picking up starfish and throwing them into the water. The man asks the child what he’s doing, and the child says that these starfish are stuck on land at low tide. They can’t survive out of water, so he’s throwing them back in the ocean to save them.",
+          "But surely you know that there are millions of starfish just on this one beach. And there are thousands of beaches all around the world. And this same thing happens at high tide day after day, forever. You’ll never be able to make a difference.",
+          "Made a difference to that one!"
         ],
         "adapted": [
-          "There are millions of starfish. You’ll never be able to make a difference.",
-          "Even a small change to the moon’s orbit could prevent the tidal cycle. Perhaps twenty million instances of the Wrathful Name… no, it still wouldn’t be enough. We’d need a better rocket."
+          "Visualized across 3 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Somebody tells the Comet King the story of the starfish.",
-          "visual_brief": "A child, at the left, and an old man, at the right, both waist up, stand on a beach littered with thousands of starfish. The old man spreads his hands. The child is winding up to throw one.",
-          "dialogue": [
+          "story_function": "scene-to-scene",
+          "visual_brief": "A sunlit beach at low tide littered with thousands of orange and crimson starfish. At the left, a skinny barefoot child bends to scoop up a starfish and toss it toward the surf. At the right, a stout old man with rolled-up trousers walks down the shore, watching in puzzlement.",
+          "dialogue": [],
+          "captions": [
             {
-              "speaker": "extra-oldman",
-              "text": "There are millions of starfish. You’ll never be able to make a difference.",
-              "purpose": "Somebody tells the Comet King the story of the starfish.",
-              "fidelity": "adapted"
+              "text": "There’s a story about an old man walking down a beach. He sees a child picking up starfish and throwing them into the water. The man asks the child what he’s doing, and the child says that these starfish are stuck on land at low tide. They can’t survive out of water, so he’s throwing them back in the ocean to save them.",
+              "purpose": "Deliver verbatim narration/caption for page 1 panel 1."
             }
           ],
-          "captions": [],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Somebody tells the Comet King the story of the starfish.",
-          "visual_brief": "The child, chest up, has thrown it and watches it fly with a face full of light.",
+          "story_function": "action-to-action",
+          "visual_brief": "The old man, at the right, waist up, spreads both hands and gestures down the endless curving shoreline carpeted with starfish. The child, at the left, waist up, holds another starfish, winding up to throw it.",
           "dialogue": [
             {
-              "speaker": "extra-child",
-              "text": "Made a difference to that one!",
-              "purpose": "Somebody tells the Comet King the story of the starfish.",
-              "fidelity": "verbatim"
+              "speaker": "extra-oldman",
+              "type": "speech",
+              "text": "But surely you know that there are millions of starfish just on this one beach. And there are thousands of beaches all around the world. And this same thing happens at high tide day after day, forever. You’ll never be able to make a difference.",
+              "purpose": "Deliver verbatim dialogue for page 1 panel 2."
             }
           ],
           "captions": [],
@@ -100,98 +96,81 @@
         },
         {
           "panel": 3,
-          "story_function": "Somebody tells the Comet King the story of the starfish.",
-          "visual_brief": "At night by lamplight, strong brown hands, large, center, sketch at furious speed on a paper napkin: circles, an ellipse, a slim rocket. Behind them, out of the light, is the dark outline of a tall figure with white hair. Outside the window hangs an enormous moon.",
+          "story_function": "action-to-action",
+          "visual_brief": "The child, chest up, has thrown the starfish high over the sparkling surf and watches it fly with a radiant face.",
           "dialogue": [
             {
-              "speaker": "char-021",
-              "text": "Even a small change to the moon’s orbit could prevent the tidal cycle. Perhaps twenty million instances of the Wrathful Name… no, it still wouldn’t be enough. We’d need a better rocket.",
-              "purpose": "Somebody tells the Comet King the story of the starfish.",
-              "fidelity": "adapted"
+              "speaker": "extra-child",
+              "type": "speech",
+              "text": "Made a difference to that one!",
+              "purpose": "Deliver verbatim dialogue for page 1 panel 3."
             }
           ],
-          "captions": [
-            {
-              "text": "I remember when I told the Comet King this story. He got very quiet.",
-              "purpose": "Somebody tells the Comet King the story of the starfish.",
-              "fidelity": "verbatim"
-            }
-          ],
-          "sfx": []
-        },
-        {
-          "panel": 4,
-          "story_function": "Somebody tells the Comet King the story of the starfish.",
-          "visual_brief": "The tall figure, seen from behind in silhouette against the moonlit window, has turned the edge of one cheek, just enough to show that it's lifted in a smile. The napkin has gone from the desk, and a footman is tiptoeing out of the door with it.",
-          "dialogue": [],
-          "captions": [
-            {
-              "text": "I reminded him that starfish had evolved for life in the intertidal zone and were probably fine. He flashed me one of his fierce smiles, and I couldn’t tell whether or not he had been joking all along.",
-              "purpose": "Somebody tells the Comet King the story of the starfish.",
-              "fidelity": "verbatim"
-            },
-            {
-              "text": "—Sohu West, The Comet King: A Hagiography",
-              "purpose": "Somebody tells the Comet King the story of the starfish.",
-              "fidelity": "verbatim"
-            }
-          ],
+          "captions": [],
           "sfx": []
         }
       ]
     },
     {
       "page": 2,
-      "source_span": "source/chapters/ch025.txt:L10-L15",
-      "story_job": "Sohu wakes up covered in runes.",
+      "source_span": "source/chapters/ch025.txt:L4-L7",
+      "story_job": "The Comet King calculates how to move the moon, and a footman steals the napkin.",
       "required_information": [
-        "info-1702"
+        "info-1701"
       ],
       "reader_state": {
-        "known_before": "Yesterday Uriel let Thamiel torment her.",
-        "new_information": "Sohu wakes up covered in runes.",
-        "open_question": "What has happened to her skin?"
+        "known_before": "The starfish story, from Sohu's hagiography of the Comet King.",
+        "new_information": "The Comet King calculates how to move the moon, and a footman steals the napkin.",
+        "open_question": "Leads into: October 11, 1990: Sohu wakes up covered in runes, and Uriel apologizes for yesterday."
       },
-      "information_density_goal": "Medium",
+      "information_density_goal": "High",
       "non_omittable_causality": [
-        "Uriel is grateful that she trusted him."
+        "The Comet King takes even a small kindness literally, and on a cosmic scale."
       ],
       "source_lines": {
         "kept": [
-          "Uriel! Uriel! What’s happening?",
-          "No, to me! Look!"
+          "Even a small change to the moon’s orbit could prevent the tidal cycle. Moving the moon would take immense energy, but the Wrathful Name has the power of a hydrogen bomb and can be written on a piece of paper weighing only a fraction of a gram.",
+          "I remember when I told the Comet King this story. He got very quiet, and finally I asked what he was thinking. Still half-lost in thought, he answered:",
+          "The Saturn V has a payload of about ten thousand kilograms, so perhaps twenty million instances of the Wrathful Name…hmmmmmm…no, it still wouldn’t be enough. We’d need a better rocket. Perhaps if you could combine a methane/LOX full-flow system with a prayer invoking the Kinetic Name…",
+          "He picked up a napkin and started sketching, and was diverted from his trance only when I reminded him that starfish had evolved for life in the intertidal zone and were probably fine. He flashed me one of his fierce smiles and I couldn’t tell whether or not he had been joking all along.",
+          "An enterprising member of the household staff pocketed the napkin and sold it to Celestial Virgin for an undisclosed sum; the Comet King’s partially-completed sketch became the basis of all modern rocketry.",
+          "—Sohu West, The Comet King: A Hagiography"
         ],
         "adapted": [
-          "THE ICE IS CALVING IN ANTARCTICA. IT IS VERY ANNOYING. I CANNOT EVEN REMEMBER WHY I PUT A CONTINENT THERE. NOBODY EVER USES IT.",
-          "OH. YES. YESTERDAY. YOU TRUSTED ME EVEN THOUGH YOU WERE HURT VERY BADLY. PEOPLE DO NOT USUALLY DO THAT. I…THANK YOU."
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Sohu wakes up covered in runes.",
-          "visual_brief": "Sohu, at the left, large, waist up, in her nightgown and cardigan, tears out of her cottage and skids to a stop on the very edge of the cloud, arms wheeling. Her face, hands and forearms are covered with big dark brushstroke marks. Uriel, at the right, is bent over something far below with a worried frown and hasn't looked round.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "At night by warm lamplight, the tall, white-haired Comet King sits at a study table, seen only from behind in dark silhouette against a tall window where an enormous pale moon hangs in the sky.",
           "dialogue": [
             {
-              "speaker": "char-009",
-              "text": "Uriel! Uriel! What’s happening?",
-              "purpose": "Sohu wakes up covered in runes.",
-              "fidelity": "verbatim"
+              "speaker": "char-021",
+              "type": "speech",
+              "text": "Even a small change to the moon’s orbit could prevent the tidal cycle. Moving the moon would take immense energy, but the Wrathful Name has the power of a hydrogen bomb and can be written on a piece of paper weighing only a fraction of a gram.",
+              "purpose": "Deliver verbatim dialogue for page 2 panel 1."
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "I remember when I told the Comet King this story. He got very quiet, and finally I asked what he was thinking. Still half-lost in thought, he answered:",
+              "purpose": "Deliver verbatim narration/caption for page 2 panel 1."
+            }
+          ],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Sohu wakes up covered in runes.",
-          "visual_brief": "Uriel, chest up, holds a tiny iceberg between finger and thumb and moves it carefully to one side.",
+          "story_function": "action-to-action",
+          "visual_brief": "Close-up by golden lamplight: strong brown hands sketch at furious speed on a paper napkin—orbital ellipses, thrust vectors, and a slim multi-stage rocket. Behind them in shadow looms the dark silhouette of the Comet King's shoulders.",
           "dialogue": [
             {
-              "speaker": "char-008",
-              "text": "THE ICE IS CALVING IN ANTARCTICA. IT IS VERY ANNOYING. I CANNOT EVEN REMEMBER WHY I PUT A CONTINENT THERE. NOBODY EVER USES IT.",
-              "purpose": "Sohu wakes up covered in runes.",
-              "fidelity": "adapted"
+              "speaker": "char-021",
+              "type": "speech",
+              "text": "The Saturn V has a payload of about ten thousand kilograms, so perhaps twenty million instances of the Wrathful Name…hmmmmmm…no, it still wouldn’t be enough. We’d need a better rocket. Perhaps if you could combine a methane/LOX full-flow system with a prayer invoking the Kinetic Name…",
+              "purpose": "Deliver verbatim dialogue for page 2 panel 2."
             }
           ],
           "captions": [],
@@ -199,89 +178,95 @@
         },
         {
           "panel": 3,
-          "story_function": "Sohu wakes up covered in runes.",
-          "visual_brief": "Sohu, chest up, holds both marked arms up in front of her marked face.",
-          "dialogue": [
+          "story_function": "action-to-action",
+          "visual_brief": "The Comet King, seen from behind in silhouette against the moonlit window, has turned the edge of one cheek just enough to show it lifted in a fierce smile. The sketched paper napkin lies abandoned on the desk.",
+          "dialogue": [],
+          "captions": [
             {
-              "speaker": "char-009",
-              "text": "No, to me! Look!",
-              "purpose": "Sohu wakes up covered in runes.",
-              "fidelity": "verbatim"
+              "text": "He picked up a napkin and started sketching, and was diverted from his trance only when I reminded him that starfish had evolved for life in the intertidal zone and were probably fine. He flashed me one of his fierce smiles and I couldn’t tell whether or not he had been joking all along.",
+              "purpose": "Deliver verbatim narration/caption for page 2 panel 3."
             }
           ],
-          "captions": [],
           "sfx": []
         },
         {
           "panel": 4,
-          "story_function": "Sohu wakes up covered in runes.",
-          "visual_brief": "Uriel, at the right, chest up, turns and leans in. He's shy, and he looks at his own fingers. Sohu, at the left, chest up, waits with her arms still in the air.",
-          "dialogue": [
+          "story_function": "action-to-action",
+          "visual_brief": "In the dimly lit study doorway, an enterprising footman in neat dark livery quietly slips the sketched paper napkin into his coat pocket as he tiptoes out.",
+          "dialogue": [],
+          "captions": [
             {
-              "speaker": "char-008",
-              "text": "OH. YES. YESTERDAY. YOU TRUSTED ME EVEN THOUGH YOU WERE HURT VERY BADLY. PEOPLE DO NOT USUALLY DO THAT. I…THANK YOU.",
-              "purpose": "Sohu wakes up covered in runes.",
-              "fidelity": "adapted"
+              "text": "An enterprising member of the household staff pocketed the napkin and sold it to Celestial Virgin for an undisclosed sum; the Comet King’s partially-completed sketch became the basis of all modern rocketry.",
+              "purpose": "Deliver verbatim narration/caption for page 2 panel 4."
+            },
+            {
+              "text": "—Sohu West, The Comet King: A Hagiography",
+              "purpose": "Deliver verbatim narration/caption for page 2 panel 4."
             }
           ],
-          "captions": [],
           "sfx": []
         }
       ]
     },
     {
       "page": 3,
-      "source_span": "source/chapters/ch025.txt:L16-L30",
-      "story_job": "Uriel explains his present.",
+      "source_span": "source/chapters/ch025.txt:L8-L15",
+      "story_job": "October 11, 1990: Sohu wakes up covered in runes, and Uriel apologizes for yesterday.",
       "required_information": [
         "info-1702"
       ],
       "reader_state": {
-        "known_before": "Uriel is grateful.",
-        "new_information": "Uriel explains his present.",
-        "open_question": "What has he done?"
+        "known_before": "The Comet King calculates how to move the moon, and a footman steals the napkin.",
+        "new_information": "October 11, 1990: Sohu wakes up covered in runes, and Uriel apologizes for yesterday.",
+        "open_question": "Leads into: Uriel explains his immortality gift—and offers to kill her if she ever changes her mind."
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "She said, “Please don't let me die.” So he made sure."
+        "Uriel has made Sohu immortal, and she'll be eight for ever."
       ],
       "source_lines": {
         "kept": [
-          "I meant I didn’t want to die right then! Not I didn’t want to die ever!",
-          "PLEASE DO NOT WORRY. I MADE SURE YOU WILL NOT GROW OLDER.",
-          "Wait. Not grow older at all."
+          "Uriel! Uriel! What’s happening?",
+          "October 11, 1990. Gulf of Mexico.",
+          "THE ICE IS CALVING IN ANTARCTICA. I HAVE BEEN BUSY ALL MORNING TRYING TO PREVENT THE ICEBERGS FROM DISRUPTING SHIPPING LANES. IT IS VERY ANNOYING. I CANNOT EVEN REMEMBER WHY I PUT A CONTINENT AT THE SOUTH POLE. NOBODY EVER USES IT.",
+          "No, to me! Look!",
+          "OH. YES. YESTERDAY. WHEN I LET THAMIEL TORTURE YOU. IT WAS FOR…IT WAS BECAUSE…I AM SORRY. YOU DID NOT BLAME ME OR YELL AT ME. YOU TRUSTED ME. PEOPLE DO NOT USUALLY DO THAT. IT WAS VERY STRANGE. YOU TRUSTED ME EVEN THOUGH YOU WERE HURT VERY BADLY. I…THANK YOU."
         ],
         "adapted": [
-          "I WANTED TO DO SOMETHING NICE FOR YOU. YOU SAID ‘PLEASE DON’T LET ME DIE’. NOW YOU ARE IMMORTAL. IT WAS VERY HARD.",
-          "IF YOU EVER FEEL LIKE DYING, LET ME KNOW. THAT IS ACTUALLY MUCH EASIER THAN GRANTING IMMORTALITY."
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Uriel explains his present.",
-          "visual_brief": "Uriel, right of center, huge, beams down with the shy pride of a child who has made his mother a card. Sohu, at the lower left, chest up, small, looks up with her mouth open.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "In the sunlit eye of the hurricane, Sohu, at the left, tears out of her solid wooden cottage on the cloud in her white nightgown and blue cardigan, skidding to a halt at the cloud's edge with arms wheeling. Her face, hands, and forearms are covered in big dark raised brushstroke welts. At the right, gigantic Uriel stands waist-deep in the sea, bent over something far below with a worried frown, not yet looking round.",
           "dialogue": [
             {
-              "speaker": "char-008",
-              "text": "I WANTED TO DO SOMETHING NICE FOR YOU. YOU SAID ‘PLEASE DON’T LET ME DIE’. NOW YOU ARE IMMORTAL. IT WAS VERY HARD.",
-              "purpose": "Uriel explains his present.",
-              "fidelity": "adapted"
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Uriel! Uriel! What’s happening?",
+              "purpose": "Deliver verbatim dialogue for page 3 panel 1."
             }
           ],
-          "captions": [],
+          "captions": [
+            {
+              "text": "October 11, 1990. Gulf of Mexico.",
+              "purpose": "Deliver verbatim narration/caption for page 3 panel 1."
+            }
+          ],
           "sfx": []
         },
         {
           "panel": 2,
-          "story_function": "Uriel explains his present.",
-          "visual_brief": "Sohu runs in circles on her cloud, shown three times in one panel, braids flying, arms in the air.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, chest up, holds a tiny glistening iceberg between thumb and forefinger and nudges it carefully aside from a shipping lane far below, looking mildly vexed.",
           "dialogue": [
             {
-              "speaker": "char-009",
-              "text": "I meant I didn’t want to die right then! Not I didn’t want to die ever!",
-              "purpose": "Uriel explains his present.",
-              "fidelity": "verbatim"
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THE ICE IS CALVING IN ANTARCTICA. I HAVE BEEN BUSY ALL MORNING TRYING TO PREVENT THE ICEBERGS FROM DISRUPTING SHIPPING LANES. IT IS VERY ANNOYING. I CANNOT EVEN REMEMBER WHY I PUT A CONTINENT AT THE SOUTH POLE. NOBODY EVER USES IT.",
+              "purpose": "Deliver verbatim dialogue for page 3 panel 2."
             }
           ],
           "captions": [],
@@ -289,14 +274,14 @@
         },
         {
           "panel": 3,
-          "story_function": "Uriel explains his present.",
-          "visual_brief": "Uriel, chest up, watches her go round. He's trying very hard to be helpful.",
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, chest up, holds both rune-marked forearms right up in front of her marked face.",
           "dialogue": [
             {
-              "speaker": "char-008",
-              "text": "IF YOU EVER FEEL LIKE DYING, LET ME KNOW. THAT IS ACTUALLY MUCH EASIER THAN GRANTING IMMORTALITY.",
-              "purpose": "Uriel explains his present.",
-              "fidelity": "adapted"
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "No, to me! Look!",
+              "purpose": "Deliver verbatim dialogue for page 3 panel 3."
             }
           ],
           "captions": [],
@@ -304,29 +289,14 @@
         },
         {
           "panel": 4,
-          "story_function": "Uriel explains his present.",
-          "visual_brief": "Uriel's face, close, glad to have good news.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, at the right, leans in, scanning her with flaming golden eyes, then looks down shyly at his own fingers. Sohu, small at the left on her cloud, waits with both marked arms still held up.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "PLEASE DO NOT WORRY. I MADE SURE YOU WILL NOT GROW OLDER.",
-              "purpose": "Uriel explains his present.",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 5,
-          "story_function": "Uriel explains his present.",
-          "visual_brief": "Sohu, chest up, seen from behind. She has stopped dead in the middle of a step. One braid is still swinging.",
-          "dialogue": [
-            {
-              "speaker": "char-009",
-              "text": "Wait. Not grow older at all.",
-              "purpose": "Uriel explains his present.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "OH. YES. YESTERDAY. WHEN I LET THAMIEL TORTURE YOU. IT WAS FOR…IT WAS BECAUSE…I AM SORRY. YOU DID NOT BLAME ME OR YELL AT ME. YOU TRUSTED ME. PEOPLE DO NOT USUALLY DO THAT. IT WAS VERY STRANGE. YOU TRUSTED ME EVEN THOUGH YOU WERE HURT VERY BADLY. I…THANK YOU.",
+              "purpose": "Deliver verbatim dialogue for page 3 panel 4."
             }
           ],
           "captions": [],
@@ -336,41 +306,49 @@
     },
     {
       "page": 4,
-      "source_span": "source/chapters/ch025.txt:L31-L42",
-      "story_job": "Eight years old for ever.",
+      "source_span": "source/chapters/ch025.txt:L16-L25",
+      "story_job": "Uriel explains his immortality gift—and offers to kill her if she ever changes her mind.",
       "required_information": [
         "info-1702"
       ],
       "reader_state": {
-        "known_before": "She won't grow older.",
-        "new_information": "Eight years old for ever.",
-        "open_question": "Can he undo it?"
+        "known_before": "October 11, 1990: Sohu wakes up covered in runes, and Uriel apologizes for yesterday.",
+        "new_information": "Uriel explains his immortality gift—and offers to kill her if she ever changes her mind.",
+        "open_question": "Leads into: The Tithonus worry, the reassuring answer, and the sudden awful realization before the page turn."
       },
-      "information_density_goal": "Medium: one dominant face.",
+      "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "She will be eight years old for ever."
+        "Uriel has made Sohu immortal, and she'll be eight for ever."
       ],
       "source_lines": {
         "kept": [
-          "You mean I am going to be eight years old forever?",
-          "UM.",
-          "Trust me this is really important take it back take it back now."
+          "Uriel! The things all over my skin!",
+          "I WANTED TO DO SOMETHING NICE FOR YOU. THE OTHER DAY YOU SAID ‘PLEASE DON’T LET ME DIE’. SO I THOUGHT I WOULD DO THAT FOR YOU. NOW YOU ARE IMMORTAL. IT WAS VERY HARD.",
+          "UM. THE WELTS WILL FADE IN A FEW DAYS.",
+          "That wasn’t what I meant! When I said not to let me die! I meant I didn’t want to die right then! Not I didn’t want to die ever!",
+          "OH. WELL. UM. IF YOU EVER FEEL LIKE DYING, LET ME KNOW AND I WILL KILL YOU. THAT IS ACTUALLY MUCH EASIER THAN GRANTING IMMORTALITY."
         ],
         "adapted": [
-          "None"
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Eight years old for ever.",
-          "visual_brief": "Sohu's face, enormous, center, filling the page from edge to edge. A little girl's round cheeks, dark marks across the brow, one loose front tooth just showing, and in her dark eyes the whole of what this means arriving slowly. Reflected in each eye is a tiny golden angel, smiling.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu, at the lower left, points frantically at the dark marks on her cheeks and arms. Uriel, towering at the right, beams down with the shy pride of a child who has made his mother a handmade card.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "You mean I am going to be eight years old forever?",
-              "purpose": "Eight years old for ever.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "Uriel! The things all over my skin!",
+              "purpose": "Deliver verbatim dialogue for page 4 panel 1."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I WANTED TO DO SOMETHING NICE FOR YOU. THE OTHER DAY YOU SAID ‘PLEASE DON’T LET ME DIE’. SO I THOUGHT I WOULD DO THAT FOR YOU. NOW YOU ARE IMMORTAL. IT WAS VERY HARD.",
+              "purpose": "Deliver verbatim dialogue for page 4 panel 1."
             }
           ],
           "captions": [],
@@ -378,14 +356,14 @@
         },
         {
           "panel": 2,
-          "story_function": "Eight years old for ever.",
-          "visual_brief": "Uriel, chest up. The smile hangs on for a moment by itself.",
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu stares down at the dark welts on her forearms and starts flailing in panic on her cloud; Uriel watches from the right with something between curiosity and discomfort.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "UM.",
-              "purpose": "Eight years old for ever.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "UM. THE WELTS WILL FADE IN A FEW DAYS.",
+              "purpose": "Deliver verbatim dialogue for page 4 panel 2."
             }
           ],
           "captions": [],
@@ -393,14 +371,29 @@
         },
         {
           "panel": 3,
-          "story_function": "Eight years old for ever.",
-          "visual_brief": "Sohu, chest up, grabs the tip of one enormous finger in both arms and shakes it.",
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu runs in circles on her cloud, shown in frantic motion with braids flying and arms waving overhead.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "Trust me this is really important take it back take it back now.",
-              "purpose": "Eight years old for ever.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "That wasn’t what I meant! When I said not to let me die! I meant I didn’t want to die right then! Not I didn’t want to die ever!",
+              "purpose": "Deliver verbatim dialogue for page 4 panel 3."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, chest up, watches her go round, leaning slightly forward with a gentle, earnestly helpful expression.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "OH. WELL. UM. IF YOU EVER FEEL LIKE DYING, LET ME KNOW AND I WILL KILL YOU. THAT IS ACTUALLY MUCH EASIER THAN GRANTING IMMORTALITY.",
+              "purpose": "Deliver verbatim dialogue for page 4 panel 4."
             }
           ],
           "captions": [],
@@ -410,49 +403,42 @@
     },
     {
       "page": 5,
-      "source_span": "source/chapters/ch025.txt:L43-L61",
-      "story_job": "He can't take it back.",
+      "source_span": "source/chapters/ch025.txt:L26-L30",
+      "story_job": "The Tithonus worry, the reassuring answer, and the sudden awful realization before the page turn.",
       "required_information": [
         "info-1702"
       ],
       "reader_state": {
-        "known_before": "Sohu has begged him to undo it.",
-        "new_information": "He can't take it back.",
-        "open_question": "Will she forgive him?"
+        "known_before": "Uriel explains his immortality gift—and offers to kill her if she ever changes her mind.",
+        "new_information": "The Tithonus worry, the reassuring answer, and the sudden awful realization before the page turn.",
+        "open_question": "Page turn beat."
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "He can't undo it. He might be able to add a year by hand on each birthday."
+        "Uriel has made Sohu immortal, and she'll be eight for ever."
       ],
       "source_lines": {
         "kept": [
-          "Are you saying you can’t take it back?",
-          "MAYBE. SORT OF. YES.",
-          "I DON’T THINK I AM A VERY GOOD FRIEND.",
-          "YOU SEEMED SO SCARED."
+          "Aaaaaah Uriel you don’t understand! Is this going to do something horrible like I’m going to grow older and older until I become shriveled and tiny and turn into a grasshopper?",
+          "NO. PLEASE DO NOT WORRY. I MADE SURE YOU WILL NOT GROW OLDER.",
+          "Wait. Not grow older at all.",
+          "YES. IT IS A VERY GOOD IMMORTALITY RITUAL."
         ],
         "adapted": [
-          "UM, ACTUALLY, IT IS NOT ALWAYS POSSIBLE TO RETRACE A COMBINATION OF SPIRITUAL PATHS WITHOUT SOLVING AN NP-COMPLETE PROBLEM THE SIZE OF THE UNIVERSE.",
-          "It’s…okay. You tried to help, I guess."
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "He can't take it back.",
-          "visual_brief": "Uriel, at the right, looks everywhere except at Sohu and talks very fast, with glowing diagrams tangling round his head. Sohu, at the left, chest up, folds her marked arms and waits.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu, chest up, claps both marked hands to her cheeks in wide-eyed mythological horror.",
           "dialogue": [
             {
-              "speaker": "char-008",
-              "text": "UM, ACTUALLY, IT IS NOT ALWAYS POSSIBLE TO RETRACE A COMBINATION OF SPIRITUAL PATHS WITHOUT SOLVING AN NP-COMPLETE PROBLEM THE SIZE OF THE UNIVERSE.",
-              "purpose": "He can't take it back.",
-              "fidelity": "adapted"
-            },
-            {
               "speaker": "char-009",
-              "text": "Are you saying you can’t take it back?",
-              "purpose": "He can't take it back.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "Aaaaaah Uriel you don’t understand! Is this going to do something horrible like I’m going to grow older and older until I become shriveled and tiny and turn into a grasshopper?",
+              "purpose": "Deliver verbatim dialogue for page 5 panel 1."
             }
           ],
           "captions": [],
@@ -460,14 +446,14 @@
         },
         {
           "panel": 2,
-          "story_function": "He can't take it back.",
-          "visual_brief": "Uriel's face, close, eyes sliding away.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, smiling warmly and relieved to have good news.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "MAYBE. SORT OF. YES.",
-              "purpose": "He can't take it back.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "NO. PLEASE DO NOT WORRY. I MADE SURE YOU WILL NOT GROW OLDER.",
+              "purpose": "Deliver verbatim dialogue for page 5 panel 2."
             }
           ],
           "captions": [],
@@ -475,34 +461,29 @@
         },
         {
           "panel": 3,
-          "story_function": "He can't take it back.",
-          "visual_brief": "Sohu, chest up, sits down on the cloud with a bump and howls, fists in her eyes, like the eight-year-old that she is.",
-          "dialogue": [],
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, chest up, seen from behind. She has stopped dead mid-step, utterly still; one black braid is still swinging from the sudden halt.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Wait. Not grow older at all.",
+              "purpose": "Deliver verbatim dialogue for page 5 panel 3."
+            }
+          ],
           "captions": [],
           "sfx": []
         },
         {
           "panel": 4,
-          "story_function": "He can't take it back.",
-          "visual_brief": "Sohu, at the left, chest up, sniffing, wipes her nose on her cardigan. Uriel, at the right, has sunk down until his chin is on the edge of the cloud beside her, wings drooping, the most wretched creature in the universe. She has put one small marked hand on his nose.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, beaming with innocent satisfaction, completely oblivious to the bomb he just dropped.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "I DON’T THINK I AM A VERY GOOD FRIEND.",
-              "purpose": "He can't take it back.",
-              "fidelity": "verbatim"
-            },
-            {
-              "speaker": "char-009",
-              "text": "It’s…okay. You tried to help, I guess.",
-              "purpose": "He can't take it back.",
-              "fidelity": "adapted"
-            },
-            {
-              "speaker": "char-008",
-              "text": "YOU SEEMED SO SCARED.",
-              "purpose": "He can't take it back.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "YES. IT IS A VERY GOOD IMMORTALITY RITUAL.",
+              "purpose": "Deliver verbatim dialogue for page 5 panel 4."
             }
           ],
           "captions": [],
@@ -512,41 +493,46 @@
     },
     {
       "page": 6,
-      "source_span": "source/chapters/ch025.txt:L62-L71",
-      "story_job": "Why Uriel didn't save her.",
+      "source_span": "source/chapters/ch025.txt:L31-L42",
+      "story_job": "Eight years old forever—Sohu demands he take it back.",
       "required_information": [
-        "info-1703"
+        "info-1702"
       ],
       "reader_state": {
-        "known_before": "Uriel could have killed Thamiel.",
-        "new_information": "Why Uriel didn't save her.",
-        "open_question": "What does Uriel know?"
+        "known_before": "The Tithonus worry, the reassuring answer, and the sudden awful realization before the page turn.",
+        "new_information": "Eight years old forever—Sohu demands he take it back.",
+        "open_question": "Leads into: The never-ending thermodynamic excuse, the guilty confession, and the tears."
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "Thamiel won the War in Heaven, and Uriel changed the world so that he couldn't exist."
+        "Uriel has made Sohu immortal, and she'll be eight for ever."
       ],
       "source_lines": {
         "kept": [
-          "UM. I AM TRYING TO KEEP THE WORLD FROM ENDING.",
-          "ALL OF THE ARCHANGELS FOUGHT THAMIEL, AND THAMIEL WON. I DID NOT LIKE THIS RESULT."
+          "You mean I am going to be eight years old forever?",
+          "UM.",
+          "Uriel, take it back!",
+          "WHAT DO YOU MEAN, TAKE IT BACK? YOU WANT TO GROW OLD AND DIE?",
+          "Yes!",
+          "Wait! I mean, no! Not now! But yes! Eventually!",
+          "I DON’T SEE WHY YOU SHOULD WANT TO AGE. YOU WOULD BECOME OLD AND SENILE AND PROBABLY TERRIBLE AT REMEMBERING KABBALAH.",
+          "Uriel I know you don’t always understand humans very well but trust me this is really important take it back take it back now."
         ],
         "adapted": [
-          "Why did you let Thamiel do that to me? Why didn’t you just kill him?",
-          "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY."
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Why Uriel didn't save her.",
-          "visual_brief": "Sohu, chest up, eyes red, asks what she has wanted to ask since yesterday.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu's face, enormous, center, filling the panel edge to edge: a little girl's round cheeks, dark brushstroke marks across her brow, one loose front tooth just showing, and in her wide dark eyes the whole horror arriving. Reflected in each eye is a tiny golden angel, smiling.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "Why did you let Thamiel do that to me? Why didn’t you just kill him?",
-              "purpose": "Why Uriel didn't save her.",
-              "fidelity": "adapted"
+              "type": "speech",
+              "text": "You mean I am going to be eight years old forever?",
+              "purpose": "Deliver verbatim dialogue for page 6 panel 1."
             }
           ],
           "captions": [],
@@ -554,14 +540,20 @@
         },
         {
           "panel": 2,
-          "story_function": "Why Uriel didn't save her.",
-          "visual_brief": "Uriel's face, close, very tired.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's smile falters at the right as Sohu, at the left, grabs the tip of his enormous index finger in both arms and shakes it furiously.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "UM. I AM TRYING TO KEEP THE WORLD FROM ENDING.",
-              "purpose": "Why Uriel didn't save her.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "UM.",
+              "purpose": "Deliver verbatim dialogue for page 6 panel 2."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Uriel, take it back!",
+              "purpose": "Deliver verbatim dialogue for page 6 panel 2."
             }
           ],
           "captions": [],
@@ -569,14 +561,26 @@
         },
         {
           "panel": 3,
-          "story_function": "Why Uriel didn't save her.",
-          "visual_brief": "The War in Heaven. In the foreground Thamiel, at the right, large, waist up, black suit unruffled, stands with his iron staff among fallen archangels whose broken wings lie heaped like snow. His second head, on the right of his neck, screams silently. At the left one last angel, Uriel, waist up, much younger, on his knees, isn't looking at the enemy. He's looking at a sum that he has scratched in the dust.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, at the right, blinks in genuine bewilderment. Sohu, at the left, stops mid-shout with a sudden look of horror at what she just blurted out, waving both hands to backtrack.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "ALL OF THE ARCHANGELS FOUGHT THAMIEL, AND THAMIEL WON. I DID NOT LIKE THIS RESULT.",
-              "purpose": "Why Uriel didn't save her.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "WHAT DO YOU MEAN, TAKE IT BACK? YOU WANT TO GROW OLD AND DIE?",
+              "purpose": "Deliver verbatim dialogue for page 6 panel 3."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Yes!",
+              "purpose": "Deliver verbatim dialogue for page 6 panel 3."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Wait! I mean, no! Not now! But yes! Eventually!",
+              "purpose": "Deliver verbatim dialogue for page 6 panel 3."
             }
           ],
           "captions": [],
@@ -584,14 +588,20 @@
         },
         {
           "panel": 4,
-          "story_function": "Why Uriel didn't save her.",
-          "visual_brief": "Uriel, center, waist up, alone, pulls a bright net of numbers and curves over the whole burning sky, like someone drawing a sheet over a bed. At the right Thamiel, reaching for him, is turning flat and pale like a picture in a book.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, at the right, tilts his head in mild logical confusion. Sohu, at the left, tugs desperately at his giant finger with both hands.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY.",
-              "purpose": "Why Uriel didn't save her.",
-              "fidelity": "adapted"
+              "type": "angelic",
+              "text": "I DON’T SEE WHY YOU SHOULD WANT TO AGE. YOU WOULD BECOME OLD AND SENILE AND PROBABLY TERRIBLE AT REMEMBERING KABBALAH.",
+              "purpose": "Deliver verbatim dialogue for page 6 panel 4."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Uriel I know you don’t always understand humans very well but trust me this is really important take it back take it back now.",
+              "purpose": "Deliver verbatim dialogue for page 6 panel 4."
             }
           ],
           "captions": [],
@@ -601,44 +611,42 @@
     },
     {
       "page": 7,
-      "source_span": "source/chapters/ch025.txt:L72-L77",
-      "story_job": "Then we broke it, and now it's running down.",
+      "source_span": "source/chapters/ch025.txt:L43-L50",
+      "story_job": "The never-ending thermodynamic excuse, the guilty confession, and the tears.",
       "required_information": [
-        "info-1703",
-        "info-1704"
+        "info-1702"
       ],
       "reader_state": {
-        "known_before": "Uriel's machine kept Thamiel out.",
-        "new_information": "Then we broke it, and now it's running down.",
-        "open_question": "How long have we got?"
+        "known_before": "Eight years old forever—Sohu demands he take it back.",
+        "new_information": "The never-ending thermodynamic excuse, the guilty confession, and the tears.",
+        "open_question": "Leads into: Manual birthday increments, wretched guilt, and forgiveness."
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "About fifty years. Every miracle makes it shorter."
+        "Uriel has made Sohu immortal, and she'll be eight for ever."
       ],
       "source_lines": {
         "kept": [
-          "And then we crashed Apollo 8 into the edge of the world.",
-          "Can your reservoir of divine light run out?",
-          "What happens when it collapses?",
-          "HUMAN TECHNOLOGY CEASES TO WORK. THAMIEL BECOMES INVINCIBLE. THE WORLD ENDS."
+          "UM, ACTUALLY, THOUGH THE FLOW OF UNCONDITIONED LIGHT EMANATING FROM THE UPPER SPHERES IS IN THEORY PERFECTLY MATCHED BY THE FLOW OF CONDITIONED LIGHT REFLECTING FROM THE LOWER, THE CHANNELS ARE NOT SYMMETRICAL, AND BY A SPIRITUAL LAW ISOMORPHIC TO THE SECOND LAW OF THERMODYNAMICS IT IS NOT ALWAYS POSSIBLE TO RETRACE A PARTICULAR COMBINATION OF SPIRITUAL PATHS WITHOUT SOLVING AN NP-COMPLETE PROBLEM WITH A SIZE APPROXIMATELY EQUAL TO THE NUMBER OF ATOMS IN THE UNIVERSE TIMES THE NUMBER OF DIVINE NITZUTZOT.",
+          "Are you saying you can’t take it back?",
+          "MAYBE. SORT OF. YES.",
+          "Oh god oh god oh god I’m going to be eight years old forever"
         ],
         "adapted": [
-          "YOU RECITED THE BIBLE. YOU INJECTED THE CODE FOR THE ORIGINAL SYSTEM VIA A BUFFER OVERFLOW ATTACK. MY SYSTEM WAS CATASTROPHICALLY DESTABILIZED. EVEN DRAWING ON THE RESERVES OF DIVINE LIGHT, I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
-          "YES. IN ABOUT FIFTY YEARS. EACH GREAT MIRACLE I PERFORM DEPLETES IT FURTHER."
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Then we broke it, and now it's running down.",
-          "visual_brief": "Three astronauts, chest up, crammed in a tiny capsule, read aloud from a small book. Cracks of white light spread across the window behind them.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Uriel, at the right, looks everywhere except at Sohu and talks very fast, glowing tangled kabbalistic diagrams and geometric loops swirling around his head. Sohu, small at the lower left on her cloud, folds her marked arms and waits flatly.",
           "dialogue": [
             {
-              "speaker": "char-009",
-              "text": "And then we crashed Apollo 8 into the edge of the world.",
-              "purpose": "Then we broke it, and now it's running down.",
-              "fidelity": "verbatim"
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM, ACTUALLY, THOUGH THE FLOW OF UNCONDITIONED LIGHT EMANATING FROM THE UPPER SPHERES IS IN THEORY PERFECTLY MATCHED BY THE FLOW OF CONDITIONED LIGHT REFLECTING FROM THE LOWER, THE CHANNELS ARE NOT SYMMETRICAL, AND BY A SPIRITUAL LAW ISOMORPHIC TO THE SECOND LAW OF THERMODYNAMICS IT IS NOT ALWAYS POSSIBLE TO RETRACE A PARTICULAR COMBINATION OF SPIRITUAL PATHS WITHOUT SOLVING AN NP-COMPLETE PROBLEM WITH A SIZE APPROXIMATELY EQUAL TO THE NUMBER OF ATOMS IN THE UNIVERSE TIMES THE NUMBER OF DIVINE NITZUTZOT.",
+              "purpose": "Deliver verbatim dialogue for page 7 panel 1."
             }
           ],
           "captions": [],
@@ -646,14 +654,14 @@
         },
         {
           "panel": 2,
-          "story_function": "Then we broke it, and now it's running down.",
-          "visual_brief": "Uriel, chest up, throws both arms round a gigantic golden wheel that's coming off its axle, eyes wide.",
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, chest up, arms still folded, staring deadpan.",
           "dialogue": [
             {
-              "speaker": "char-008",
-              "text": "YOU RECITED THE BIBLE. YOU INJECTED THE CODE FOR THE ORIGINAL SYSTEM VIA A BUFFER OVERFLOW ATTACK. MY SYSTEM WAS CATASTROPHICALLY DESTABILIZED. EVEN DRAWING ON THE RESERVES OF DIVINE LIGHT, I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
-              "purpose": "Then we broke it, and now it's running down.",
-              "fidelity": "adapted"
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Are you saying you can’t take it back?",
+              "purpose": "Deliver verbatim dialogue for page 7 panel 2."
             }
           ],
           "captions": [],
@@ -661,20 +669,14 @@
         },
         {
           "panel": 3,
-          "story_function": "Then we broke it, and now it's running down.",
-          "visual_brief": "Uriel, at the right, waist up, holds open his cupped hands. In them lies a pool of liquid gold light, much smaller than the hands, trickling away between his fingers in bright threads. Sohu, at the left, chest up, leans over the edge of her cloud to look, her marked face lit gold from below.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, golden eyes sliding away in guilt.",
           "dialogue": [
             {
-              "speaker": "char-009",
-              "text": "Can your reservoir of divine light run out?",
-              "purpose": "Then we broke it, and now it's running down.",
-              "fidelity": "verbatim"
-            },
-            {
               "speaker": "char-008",
-              "text": "YES. IN ABOUT FIFTY YEARS. EACH GREAT MIRACLE I PERFORM DEPLETES IT FURTHER.",
-              "purpose": "Then we broke it, and now it's running down.",
-              "fidelity": "adapted"
+              "type": "angelic",
+              "text": "MAYBE. SORT OF. YES.",
+              "purpose": "Deliver verbatim dialogue for page 7 panel 3."
             }
           ],
           "captions": [],
@@ -682,29 +684,14 @@
         },
         {
           "panel": 4,
-          "story_function": "Then we broke it, and now it's running down.",
-          "visual_brief": "Sohu, chest up, very quiet.",
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu sits down on the cloud with a bump and bursts into tears, rubbing her fists in her eyes like the eight-year-old she is.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "What happens when it collapses?",
-              "purpose": "Then we broke it, and now it's running down.",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 5,
-          "story_function": "Then we broke it, and now it's running down.",
-          "visual_brief": "Uriel's face, close, stating a fact.",
-          "dialogue": [
-            {
-              "speaker": "char-008",
-              "text": "HUMAN TECHNOLOGY CEASES TO WORK. THAMIEL BECOMES INVINCIBLE. THE WORLD ENDS.",
-              "purpose": "Then we broke it, and now it's running down.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "Oh god oh god oh god I’m going to be eight years old forever",
+              "purpose": "Deliver verbatim dialogue for page 7 panel 4."
             }
           ],
           "captions": [],
@@ -714,48 +701,53 @@
     },
     {
       "page": 8,
-      "source_span": "source/chapters/ch025.txt:L75-L95",
-      "story_job": "Thamiel's plan, and Uriel's.",
+      "source_span": "source/chapters/ch025.txt:L51-L61",
+      "story_job": "Manual birthday increments, wretched guilt, and forgiveness.",
       "required_information": [
-        "info-1704"
+        "info-1702"
       ],
       "reader_state": {
-        "known_before": "The light is running out.",
-        "new_information": "Thamiel's plan, and Uriel's.",
-        "open_question": "What's the plan?"
+        "known_before": "The never-ending thermodynamic excuse, the guilty confession, and the tears.",
+        "new_information": "Manual birthday increments, wretched guilt, and forgiveness.",
+        "open_question": "Leads into: Sohu asks why Uriel didn't kill Thamiel; Uriel admits he is trying to keep the world from ending."
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "Killing Thamiel only wastes light, and he comes back. He's the left hand of God."
+        "Uriel has made Sohu immortal, and she'll be eight for ever."
       ],
       "source_lines": {
         "kept": [
-          "Oh. So how do we prevent that?",
-          "Why does God have a screwy left hand that wants to destroy everything?",
-          "YOU SHOULD READ ISAAC LURIA.",
-          "THAT IS VERY COMPLICATED.",
-          "MAYBE THE COMET KING WILL COME UP WITH SOMETHING BEFORE THEN.",
-          "That’s your plan?",
-          "IT IS A GOOD PLAN."
+          "I AM SORRY.",
+          "You’re sure there’s no way to change this and make me not eight years old forever, or to add back aging, or…",
+          "POSSIBLY I COULD MANUALLY INCREMENT YOUR AGE ON EACH BIRTHDAY. IT WOULD BE VERY INELEGANT, BUT…",
+          "Possibly?",
+          "UM. I DON’T THINK I AM A VERY GOOD FRIEND.",
+          "It’s…okay. You…didn’t know…you…tried to help, I guess.",
+          "YOU SEEMED SO SCARED.",
+          "I was!",
+          "I WANTED TO HELP. I FELT BAD THAT I DID NOT SAVE YOU."
         ],
         "adapted": [
-          "THIS IS HIS PLAN. EVERY TIME I KILL HIM, IT TAKES YEARS OFF THE LIFESPAN OF THE UNIVERSE. THEN HE RECOALESCES A FEW WEEKS LATER UNHARMED.",
-          "I AM NOT SURE THAT WE DO. HE IS THE LEFT HAND OF GOD.",
-          "I’ve read Isaac Luria. Why did God allow the vessels to shatter in the first place?",
-          "Okay. Fair. But…still! What about you? Can’t you at least try to help?"
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Thamiel's plan, and Uriel's.",
-          "visual_brief": "As Uriel tells it. Thamiel, at the right, chest up, smiling thinly, spreads his arms and offers his chest to Uriel's flaming sword. Uriel, at the left, chest up, has the sword drawn back, and gold is pouring down its blade and off the end into nothing.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Uriel, at the right, bows his head miserably with drooping wings. Sohu, at the left, wipes her cheeks and looks up through tears.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "THIS IS HIS PLAN. EVERY TIME I KILL HIM, IT TAKES YEARS OFF THE LIFESPAN OF THE UNIVERSE. THEN HE RECOALESCES A FEW WEEKS LATER UNHARMED.",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "adapted"
+              "type": "angelic",
+              "text": "I AM SORRY.",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 1."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "You’re sure there’s no way to change this and make me not eight years old forever, or to add back aging, or…",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 1."
             }
           ],
           "captions": [],
@@ -763,14 +755,20 @@
         },
         {
           "panel": 2,
-          "story_function": "Thamiel's plan, and Uriel's.",
-          "visual_brief": "Sohu, chest up, paces with her hands behind her back like a small general.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, at the right, taps a giant finger thoughtfully against his chin like a programmer considering a hacky workaround. Sohu, at the left, freezes mid-sniffle and blinks up.",
           "dialogue": [
             {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "POSSIBLY I COULD MANUALLY INCREMENT YOUR AGE ON EACH BIRTHDAY. IT WOULD BE VERY INELEGANT, BUT…",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 2."
+            },
+            {
               "speaker": "char-009",
-              "text": "Oh. So how do we prevent that?",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "Possibly?",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 2."
             }
           ],
           "captions": [],
@@ -778,14 +776,20 @@
         },
         {
           "panel": 3,
-          "story_function": "Thamiel's plan, and Uriel's.",
-          "visual_brief": "Uriel's face, close.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, at the right, has sunk down until his chin rests on the edge of the cloud beside her, wings drooping, the most wretched creature in the universe. Sohu, at the left, wipes her nose on her cardigan and puts one small marked hand gently on his nose.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "I AM NOT SURE THAT WE DO. HE IS THE LEFT HAND OF GOD.",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "adapted"
+              "type": "angelic",
+              "text": "UM. I DON’T THINK I AM A VERY GOOD FRIEND.",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 3."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "It’s…okay. You…didn’t know…you…tried to help, I guess.",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 3."
             }
           ],
           "captions": [],
@@ -793,74 +797,26 @@
         },
         {
           "panel": 4,
-          "story_function": "Thamiel's plan, and Uriel's.",
-          "visual_brief": "Sohu, at the left, chest up, stops pacing and throws up her hands. Uriel's face, at the right, very large, has the look of a teacher whose pupil has just asked the only question that matters.",
-          "dialogue": [
-            {
-              "speaker": "char-009",
-              "text": "Why does God have a screwy left hand that wants to destroy everything?",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "verbatim"
-            },
-            {
-              "speaker": "char-008",
-              "text": "YOU SHOULD READ ISAAC LURIA.",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "verbatim"
-            },
-            {
-              "speaker": "char-009",
-              "text": "I’ve read Isaac Luria. Why did God allow the vessels to shatter in the first place?",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "adapted"
-            },
-            {
-              "speaker": "char-008",
-              "text": "THAT IS VERY COMPLICATED.",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 5,
-          "story_function": "Thamiel's plan, and Uriel's.",
-          "visual_brief": "Uriel, chest up, brightens.",
+          "story_function": "action-to-action",
+          "visual_brief": "Close two-shot: Uriel's luminous face looks at her with aching earnestness; Sohu nods, her red-rimmed eyes still shining.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "MAYBE THE COMET KING WILL COME UP WITH SOMETHING BEFORE THEN.",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 6,
-          "story_function": "Thamiel's plan, and Uriel's.",
-          "visual_brief": "Sohu, chest up, opens her mouth to argue, thinks about it, and has to admit that it's reasonable.",
-          "dialogue": [
+              "type": "angelic",
+              "text": "YOU SEEMED SO SCARED.",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 4."
+            },
             {
               "speaker": "char-009",
-              "text": "That’s your plan?",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "I was!",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 4."
             },
             {
               "speaker": "char-008",
-              "text": "IT IS A GOOD PLAN.",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "verbatim"
-            },
-            {
-              "speaker": "char-009",
-              "text": "Okay. Fair. But…still! What about you? Can’t you at least try to help?",
-              "purpose": "Thamiel's plan, and Uriel's.",
-              "fidelity": "adapted"
+              "type": "angelic",
+              "text": "I WANTED TO HELP. I FELT BAD THAT I DID NOT SAVE YOU.",
+              "purpose": "Deliver verbatim dialogue for page 8 panel 4."
             }
           ],
           "captions": [],
@@ -870,40 +826,43 @@
     },
     {
       "page": 9,
-      "source_span": "source/chapters/ch025.txt:L92-L95",
-      "story_job": "What Uriel does all day.",
+      "source_span": "source/chapters/ch025.txt:L62-L69",
+      "story_job": "Sohu asks why Uriel didn't kill Thamiel; Uriel admits he is trying to keep the world from ending.",
       "required_information": [
-        "info-1704"
+        "info-1703"
       ],
       "reader_state": {
-        "known_before": "The plan is to wait for the Comet King.",
-        "new_information": "What Uriel does all day.",
-        "open_question": "Is that enough?"
+        "known_before": "Manual birthday increments, wretched guilt, and forgiveness.",
+        "new_information": "Sohu asks why Uriel didn't kill Thamiel; Uriel admits he is trying to keep the world from ending.",
+        "open_question": "Leads into: The War in Heaven, the mathematical substrate, and the reservoir of divine light."
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "Uriel's patient work is what keeps the world going."
+        "Uriel rebuilt the world out of mathematics to shut Thamiel out. Apollo 8 broke it."
       ],
       "source_lines": {
         "kept": [
-          "I RUN CONTINENTAL DRIFT, AND GUIDE THE BUTTERFLY MIGRATION, AND KEEP ICEBERGS IN THE RIGHT PLACE, AND PREVENT PEOPLE FROM BOILING GOATS IN THEIR MOTHERS’ MILK.",
-          "IT IS DIFFICULT AND I AM GOOD AT IT AND IT ALLOWS THE WORLD TO ENDURE THAT MUCH LONGER. I WILL NOT BEAT MYSELF UP OVER FAILING TO DO THE IMPOSSIBLE."
+          "Why? Why did you let Thamiel do that to me? You said you could have killed him. Why didn’t you just kill him and save me and then you wouldn’t have had to do some weird ritual to me and now I have to be eight years old forever?",
+          "EIGHT YEARS OLD IS NOT A BAD AGE. I HAVE TO LISTEN TO EVERYONE’S PRAYERS, AND THEY BECOME REALLY WEIRD ONCE PEOPLE HIT PUBERTY.",
+          "Why, Uriel? Why?",
+          "UM. I AM TRYING TO KEEP THE WORLD FROM ENDING.",
+          "And why is the world going to end if you kill Thamiel?"
         ],
         "adapted": [
-          "None"
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "What Uriel does all day.",
-          "visual_brief": "Uriel, center, enormous, waist up in the sea, as he really is: a dozen glowing tasks turn around him at once, and he's tending every one. One hand nudges a continent. One finger turns an iceberg aside from a tiny ship. Orange butterflies pour past his ear in perfect order. At the lower right a farmer's wife has just put a pan on the stove, and a spark of gold gently puts out the flame, while a mother goat and her kid look on. Sohu, small at the lower left on her cloud, watches.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu, chest up, eyes red, fists clenched at her sides as the question she has held back since yesterday finally pours out.",
           "dialogue": [
             {
-              "speaker": "char-008",
-              "text": "I RUN CONTINENTAL DRIFT, AND GUIDE THE BUTTERFLY MIGRATION, AND KEEP ICEBERGS IN THE RIGHT PLACE, AND PREVENT PEOPLE FROM BOILING GOATS IN THEIR MOTHERS’ MILK.",
-              "purpose": "What Uriel does all day.",
-              "fidelity": "verbatim"
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Why? Why did you let Thamiel do that to me? You said you could have killed him. Why didn’t you just kill him and save me and then you wouldn’t have had to do some weird ritual to me and now I have to be eight years old forever?",
+              "purpose": "Deliver verbatim dialogue for page 9 panel 1."
             }
           ],
           "captions": [],
@@ -911,14 +870,14 @@
         },
         {
           "panel": 2,
-          "story_function": "What Uriel does all day.",
-          "visual_brief": "Uriel's face, close, tired, with the light of all the wheels moving across it.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, earnest and mildly uncomfortable as he recalls the prayers he hears.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "IT IS DIFFICULT AND I AM GOOD AT IT AND IT ALLOWS THE WORLD TO ENDURE THAT MUCH LONGER. I WILL NOT BEAT MYSELF UP OVER FAILING TO DO THE IMPOSSIBLE.",
-              "purpose": "What Uriel does all day.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "EIGHT YEARS OLD IS NOT A BAD AGE. I HAVE TO LISTEN TO EVERYONE’S PRAYERS, AND THEY BECOME REALLY WEIRD ONCE PEOPLE HIT PUBERTY.",
+              "purpose": "Deliver verbatim dialogue for page 9 panel 2."
             }
           ],
           "captions": [],
@@ -926,81 +885,14 @@
         },
         {
           "panel": 3,
-          "story_function": "What Uriel does all day.",
-          "visual_brief": "Sohu, chest up, has no answer to that. The marks on her face have stopped looking like an injury and begun to look like writing that she might one day read.",
-          "dialogue": [],
-          "captions": [],
-          "sfx": []
-        }
-      ]
-    },
-    {
-      "page": 10,
-      "source_span": "source/chapters/ch025.txt:L96-L111",
-      "story_job": "An archangel who doesn't believe that God will help.",
-      "required_information": [
-        "info-1705"
-      ],
-      "reader_state": {
-        "known_before": "Uriel is waiting for the Comet King.",
-        "new_information": "An archangel who doesn't believe that God will help.",
-        "open_question": "Is anyone else coming?"
-      },
-      "information_density_goal": "Medium",
-      "non_omittable_causality": [
-        "Uriel has never seen God step in."
-      ],
-      "source_lines": {
-        "kept": [
-          "Matthew 19:26. With God, all things are possible.",
-          "You can’t be a deist! You’re an archangel!",
-          "I AM NOT A VERY GOOD ARCHANGEL."
-        ],
-        "adapted": [
-          "UM. I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY. AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE."
-        ]
-      },
-      "panels": [
-        {
-          "panel": 1,
-          "story_function": "An archangel who doesn't believe that God will help.",
-          "visual_brief": "Sohu, chest up, one finger raised, quoting.",
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, close, shaking her head, refusing to be deflected.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "Matthew 19:26. With God, all things are possible.",
-              "purpose": "An archangel who doesn't believe that God will help.",
-              "fidelity": "verbatim"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 2,
-          "story_function": "An archangel who doesn't believe that God will help.",
-          "visual_brief": "Uriel, chest up, fidgets like a boy who has broken a window.",
-          "dialogue": [
-            {
-              "speaker": "char-008",
-              "text": "UM. I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY. AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE.",
-              "purpose": "An archangel who doesn't believe that God will help.",
-              "fidelity": "adapted"
-            }
-          ],
-          "captions": [],
-          "sfx": []
-        },
-        {
-          "panel": 3,
-          "story_function": "An archangel who doesn't believe that God will help.",
-          "visual_brief": "Sohu, chest up, scandalized.",
-          "dialogue": [
-            {
-              "speaker": "char-009",
-              "text": "You can’t be a deist! You’re an archangel!",
-              "purpose": "An archangel who doesn't believe that God will help.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "Why, Uriel? Why?",
+              "purpose": "Deliver verbatim dialogue for page 9 panel 3."
             }
           ],
           "captions": [],
@@ -1008,14 +900,94 @@
         },
         {
           "panel": 4,
-          "story_function": "An archangel who doesn't believe that God will help.",
-          "visual_brief": "Uriel's face, close, small-voiced.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, at the right, looks suddenly ancient and exhausted. At the left, Sohu's tears stop; she lowers her hands and steadies herself, gripping the edge of her cloud with sudden composure.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "I AM NOT A VERY GOOD ARCHANGEL.",
-              "purpose": "An archangel who doesn't believe that God will help.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "UM. I AM TRYING TO KEEP THE WORLD FROM ENDING.",
+              "purpose": "Deliver verbatim dialogue for page 9 panel 4."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "And why is the world going to end if you kill Thamiel?",
+              "purpose": "Deliver verbatim dialogue for page 9 panel 4."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "source_span": "source/chapters/ch025.txt:L70-L70",
+      "story_job": "The War in Heaven, the mathematical substrate, and the reservoir of divine light.",
+      "required_information": [
+        "info-1703"
+      ],
+      "reader_state": {
+        "known_before": "Sohu asks why Uriel didn't kill Thamiel; Uriel admits he is trying to keep the world from ending.",
+        "new_information": "The War in Heaven, the mathematical substrate, and the reservoir of divine light.",
+        "open_question": "Leads into: Apollo 8 breaks the machine, and the reservoir of divine light is running down."
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel rebuilt the world out of mathematics to shut Thamiel out. Apollo 8 broke it."
+      ],
+      "source_lines": {
+        "kept": [
+          "A LONG TIME AGO THERE WAS A WAR IN HEAVEN. ALL OF THE ARCHANGELS FOUGHT THAMIEL, AND THAMIEL WON. I DID NOT LIKE THIS RESULT,",
+          "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE, A LAYER THAT REINTERPRETS ADAM KADMON. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY.",
+          "WHEN THE DIVINE LIGHT ENTERED THE UNIVERSE I CHANNELED IT INTO A RESERVOIR SO THAT IT DID NOT INTERFERE WITH THE CLOCKWORK."
+        ],
+        "adapted": [
+          "Visualized across 3 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "The War in Heaven. In the foreground at the right, Thamiel, waist up in his unruffled black suit, stands with his iron staff among fallen, unbloodied archangels whose broken wings lie heaped like snow; his second head on the right of his neck screams silently. At the left, a much younger Uriel kneels on the ground, ignoring the enemy to study an equation scratched in the dust.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "A LONG TIME AGO THERE WAS A WAR IN HEAVEN. ALL OF THE ARCHANGELS FOUGHT THAMIEL, AND THAMIEL WON. I DID NOT LIKE THIS RESULT,",
+              "purpose": "Deliver verbatim dialogue for page 10 panel 1."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, center, waist up, pulls a luminous geometric net of numbers, curves, and clockwork equations across the burning sky like someone drawing a sheet over a bed. At the right, Thamiel lunges toward him, turning flat and pale like a picture in a book.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE, A LAYER THAT REINTERPRETS ADAM KADMON. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY.",
+              "purpose": "Deliver verbatim dialogue for page 10 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "action-to-action",
+          "visual_brief": "Rivers of blinding white-gold divine light pour down from the upper heavens; Uriel, at the left, directs them with outstretched hands through brass-and-gold conduits into a vast glowing crystalline reservoir beneath the turning clockwork gears.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "WHEN THE DIVINE LIGHT ENTERED THE UNIVERSE I CHANNELED IT INTO A RESERVOIR SO THAT IT DID NOT INTERFERE WITH THE CLOCKWORK.",
+              "purpose": "Deliver verbatim dialogue for page 10 panel 3."
             }
           ],
           "captions": [],
@@ -1025,43 +997,45 @@
     },
     {
       "page": 11,
-      "source_span": "source/chapters/ch025.txt:L104-L115",
-      "story_job": "Two hands and no head.",
+      "source_span": "source/chapters/ch025.txt:L71-L74",
+      "story_job": "Apollo 8 breaks the machine, and the reservoir of divine light is running down.",
       "required_information": [
-        "info-1705"
+        "info-1703",
+        "info-1704"
       ],
       "reader_state": {
-        "known_before": "Uriel doubts that God steps in.",
-        "new_information": "Two hands and no head.",
-        "open_question": "Is there any reason to hope?"
+        "known_before": "The War in Heaven, the mathematical substrate, and the reservoir of divine light.",
+        "new_information": "Apollo 8 breaks the machine, and the reservoir of divine light is running down.",
+        "open_question": "Leads into: Thamiel's plan to drain the reservoir—and what happens when the celestial machinery collapses."
       },
-      "information_density_goal": "Medium",
+      "information_density_goal": "High",
       "non_omittable_causality": [
-        "Uriel sees a plan, but nobody who will reach down and help."
+        "Uriel rebuilt the world out of mathematics to shut Thamiel out. Apollo 8 broke it.",
+        "The divine light will run out in about fifty years, and killing Thamiel uses it up."
       ],
       "source_lines": {
         "kept": [
-          "Well, I think you’re wrong. Father believes God will save us.",
-          "HE BELIEVES THAT HE WILL SAVE US, AND PLANS TO CREDIT GOD. THERE IS A DIFFERENCE."
+          "And then we crashed Apollo 8 into the edge of the world.",
+          "YOU WENT BEYOND THE EDGE OF THE WORLD AND RECITED THE BIBLE. YOU INJECTED THE CODE FOR THE ORIGINAL SYSTEM VIA A BUFFER OVERFLOW ATTACK. MY SYSTEM WAS CATASTROPHICALLY DESTABILIZED. EVEN DRAWING ON THE RESERVES OF DIVINE LIGHT I HAD COLLECTED OVER MILLENNIA, I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
+          "SCIENCE AND MATHEMATICS STILL WORK, AND THE SUPERNATURAL IS LIMITED TO A FRACTION OF ITS TRUE POWER. BUT IT REQUIRES A CONSTANT INFUSION OF DIVINE LIGHT TO MAINTAIN EVEN THIS LIMITED FUNCTIONALITY.",
+          "Can your reservoir of divine light run out?",
+          "YES. AT THE CURRENT RATE IT WILL RUN OUT IN ABOUT FIFTY YEARS. EACH GREAT MIRACLE I PERFORM BEYOND THE RANGE OF MY ORDINARY POWER DEPLETES IT FURTHER."
         ],
         "adapted": [
-          "What about San Francisco? What about Metatron?",
-          "GOD CAN HAVE A RIGHT HAND AS WELL AS A LEFT HAND. I SEE NO EVIDENCE THAT EITHER IS CONTROLLED BY ANY HEAD. METATRON IS A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL.",
-          "GOD CREATED ADAM KADMON, AND BREATHED FIRE INTO THE STRUCTURE, AND MADE ALL THINGS HAPPEN ACCORDING TO ITS PLAN. BUT THAT PLAN DOES NOT FOLLOW OUR RULES OR OUR HOPES.",
-          "WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL."
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Two hands and no head.",
-          "visual_brief": "Sohu, chest up, ticks off points on her fingers. She's sure that she has him now.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Three 1968 Apollo 8 astronauts, chest up, crammed inside their tiny command module, read aloud from a small open book. Fine glowing golden spiderweb cracks spread across the dark window behind them.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "What about San Francisco? What about Metatron?",
-              "purpose": "Two hands and no head.",
-              "fidelity": "adapted"
+              "type": "voiceover",
+              "text": "And then we crashed Apollo 8 into the edge of the world.",
+              "purpose": "Deliver verbatim dialogue for page 11 panel 1."
             }
           ],
           "captions": [],
@@ -1069,14 +1043,14 @@
         },
         {
           "panel": 2,
-          "story_function": "Two hands and no head.",
-          "visual_brief": "Uriel, chest up, holds up his own two hands and looks from one to the other as if they belonged to somebody else.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, chest up, throws both arms around a gigantic spinning golden clockwork wheel bucking off its axle, eyes wide as fractures race across the celestial vault.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "GOD CAN HAVE A RIGHT HAND AS WELL AS A LEFT HAND. I SEE NO EVIDENCE THAT EITHER IS CONTROLLED BY ANY HEAD. METATRON IS A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL.",
-              "purpose": "Two hands and no head.",
-              "fidelity": "adapted"
+              "type": "voiceover",
+              "text": "YOU WENT BEYOND THE EDGE OF THE WORLD AND RECITED THE BIBLE. YOU INJECTED THE CODE FOR THE ORIGINAL SYSTEM VIA A BUFFER OVERFLOW ATTACK. MY SYSTEM WAS CATASTROPHICALLY DESTABILIZED. EVEN DRAWING ON THE RESERVES OF DIVINE LIGHT I HAD COLLECTED OVER MILLENNIA, I WAS ONLY ABLE TO PARTIALLY STABILIZE IT.",
+              "purpose": "Deliver verbatim dialogue for page 11 panel 2."
             }
           ],
           "captions": [],
@@ -1084,20 +1058,14 @@
         },
         {
           "panel": 3,
-          "story_function": "Two hands and no head.",
-          "visual_brief": "Uriel, center, seen from the chest up, huge and very lonely, looks up past us at the cracked sky. The storm has opened above him, and there's only empty blue and the fine golden web. Sohu, small on her cloud at the lower left, is looking not at the sky but at him.",
+          "story_function": "action-to-action",
+          "visual_brief": "The cracked golden clockwork turns unevenly, held together by thin bright streams of liquid gold light constantly draining from the reservoir into the damaged gears.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "GOD CREATED ADAM KADMON, AND BREATHED FIRE INTO THE STRUCTURE, AND MADE ALL THINGS HAPPEN ACCORDING TO ITS PLAN. BUT THAT PLAN DOES NOT FOLLOW OUR RULES OR OUR HOPES.",
-              "purpose": "Two hands and no head.",
-              "fidelity": "adapted"
-            },
-            {
-              "speaker": "char-008",
-              "text": "WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR, GOD DOES NOT REACH DOWN AND SAVE IT. A FAILURE OF MY OWN MACHINE WILL MERELY BE MORE FINAL.",
-              "purpose": "Two hands and no head.",
-              "fidelity": "adapted"
+              "type": "voiceover",
+              "text": "SCIENCE AND MATHEMATICS STILL WORK, AND THE SUPERNATURAL IS LIMITED TO A FRACTION OF ITS TRUE POWER. BUT IT REQUIRES A CONSTANT INFUSION OF DIVINE LIGHT TO MAINTAIN EVEN THIS LIMITED FUNCTIONALITY.",
+              "purpose": "Deliver verbatim dialogue for page 11 panel 3."
             }
           ],
           "captions": [],
@@ -1105,20 +1073,20 @@
         },
         {
           "panel": 4,
-          "story_function": "Two hands and no head.",
-          "visual_brief": "Sohu, at the left, chest up, has folded her arms. Uriel, at the right, chest up, raises one finger, correcting a small error.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Back in the eye of the hurricane. Uriel, at the right, holds open his cupped hands; in them lies a dwindling pool of liquid gold light trickling away between his fingers in bright threads. Sohu, at the left, leans over the edge of her cloud to look, her marked face lit gold from below.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "Well, I think you’re wrong. Father believes God will save us.",
-              "purpose": "Two hands and no head.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "Can your reservoir of divine light run out?",
+              "purpose": "Deliver verbatim dialogue for page 11 panel 4."
             },
             {
               "speaker": "char-008",
-              "text": "HE BELIEVES THAT HE WILL SAVE US, AND PLANS TO CREDIT GOD. THERE IS A DIFFERENCE.",
-              "purpose": "Two hands and no head.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "YES. AT THE CURRENT RATE IT WILL RUN OUT IN ABOUT FIFTY YEARS. EACH GREAT MIRACLE I PERFORM BEYOND THE RANGE OF MY ORDINARY POWER DEPLETES IT FURTHER.",
+              "purpose": "Deliver verbatim dialogue for page 11 panel 4."
             }
           ],
           "captions": [],
@@ -1128,44 +1096,42 @@
     },
     {
       "page": 12,
-      "source_span": "source/chapters/ch025.txt:L112-L124",
-      "story_job": "Sohu decides what she will teach him.",
+      "source_span": "source/chapters/ch025.txt:L74-L76",
+      "story_job": "Thamiel's plan to drain the reservoir—and what happens when the celestial machinery collapses.",
       "required_information": [
-        "info-1705",
-        "info-1706"
+        "info-1704"
       ],
       "reader_state": {
-        "known_before": "Uriel has no faith.",
-        "new_information": "Sohu decides what she will teach him.",
-        "open_question": "Can an eight-year-old teach an archangel to hope?"
+        "known_before": "Apollo 8 breaks the machine, and the reservoir of divine light is running down.",
+        "new_information": "Thamiel's plan to drain the reservoir—and what happens when the celestial machinery collapses.",
+        "open_question": "Leads into: Sohu tries to troubleshoot the end of the world, and Uriel explains why every fix is impossible."
       },
       "information_density_goal": "Medium",
       "non_omittable_causality": [
-        "“I’m going to teach you to have faith.”"
+        "The divine light will run out in about fifty years, and killing Thamiel uses it up."
       ],
       "source_lines": {
         "kept": [
-          "I believe God will save us! Think about how fantastically unlikely all of this is – the universe, your machinery, everything Father’s doing. You think it’s all a coincidence?",
-          "YES.",
-          "Lamentations 3:24. ‘The Lord is my portion, therefore I will place my hope in Him.’",
-          "I DO NOT THINK THAT WORKED VERY WELL, BASED ON WHAT THEY TITLED THEIR BOOK.",
-          "I AM SORRY. I AM NOT VERY GOOD AT FAITH FOR AN ARCHANGEL."
+          "THAMIEL HOPED I WOULD CALL UPON THE DIVINE LIGHT TO KILL HIM. THEN HE WOULD RECOALESCE A FEW WEEKS OR MONTHS LATER UNHARMED. IT IS IMPOSSIBLE TO KILL HIM PERMANENTLY. HE IS A FACET OF GOD.",
+          "AND EVERY TIME I KILL HIM TEMPORARILY, IT REQUIRES SO MUCH DIVINE LIGHT THAT IT TAKES YEARS OFF THE LIFESPAN OF THE UNIVERSE. THIS IS HIS PLAN. TO TAUNT ME AND TRICK ME INTO EXPENDING MY RESOURCES AND HASTEN THE COLLAPSE OF THE CELESTIAL MACHINERY.",
+          "What happens when it collapses?",
+          "HUMAN TECHNOLOGY CEASES TO WORK. THAMIEL BECOMES INVINCIBLE. THE WORLD ENDS."
         ],
         "adapted": [
-          "I’m going to teach you to have faith. And how to do knock-knock jokes properly. That’s what I’m going to teach you."
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
         ]
       },
       "panels": [
         {
           "panel": 1,
-          "story_function": "Sohu decides what she will teach him.",
-          "visual_brief": "Sohu, chest up, on her feet now, wind in her braids.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "As Uriel tells it: Thamiel, at the right, smiling thinly, spreads his arms and offers his chest to Uriel's flaming sword. Uriel, at the left, holds the sword drawn back while bright liquid gold drains down its blade and pours away into nothing.",
           "dialogue": [
             {
-              "speaker": "char-009",
-              "text": "I believe God will save us! Think about how fantastically unlikely all of this is – the universe, your machinery, everything Father’s doing. You think it’s all a coincidence?",
-              "purpose": "Sohu decides what she will teach him.",
-              "fidelity": "verbatim"
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "THAMIEL HOPED I WOULD CALL UPON THE DIVINE LIGHT TO KILL HIM. THEN HE WOULD RECOALESCE A FEW WEEKS OR MONTHS LATER UNHARMED. IT IS IMPOSSIBLE TO KILL HIM PERMANENTLY. HE IS A FACET OF GOD.",
+              "purpose": "Deliver verbatim dialogue for page 12 panel 1."
             }
           ],
           "captions": [],
@@ -1173,14 +1139,14 @@
         },
         {
           "panel": 2,
-          "story_function": "Sohu decides what she will teach him.",
-          "visual_brief": "Uriel's face, close, truthful.",
+          "story_function": "action-to-action",
+          "visual_brief": "Thamiel reforms intact out of dark smoke amid the cracking celestial gears as the golden reservoir behind him drops dangerously low.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "YES.",
-              "purpose": "Sohu decides what she will teach him.",
-              "fidelity": "verbatim"
+              "type": "voiceover",
+              "text": "AND EVERY TIME I KILL HIM TEMPORARILY, IT REQUIRES SO MUCH DIVINE LIGHT THAT IT TAKES YEARS OFF THE LIFESPAN OF THE UNIVERSE. THIS IS HIS PLAN. TO TAUNT ME AND TRICK ME INTO EXPENDING MY RESOURCES AND HASTEN THE COLLAPSE OF THE CELESTIAL MACHINERY.",
+              "purpose": "Deliver verbatim dialogue for page 12 panel 2."
             }
           ],
           "captions": [],
@@ -1188,14 +1154,14 @@
         },
         {
           "panel": 3,
-          "story_function": "Sohu decides what she will teach him.",
-          "visual_brief": "Sohu, chest up, hand on her heart.",
+          "story_function": "scene-to-scene",
+          "visual_brief": "Back on the cloud. Sohu, chest up, very quiet and still.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "Lamentations 3:24. ‘The Lord is my portion, therefore I will place my hope in Him.’",
-              "purpose": "Sohu decides what she will teach him.",
-              "fidelity": "verbatim"
+              "type": "speech",
+              "text": "What happens when it collapses?",
+              "purpose": "Deliver verbatim dialogue for page 12 panel 3."
             }
           ],
           "captions": [],
@@ -1203,37 +1169,786 @@
         },
         {
           "panel": 4,
-          "story_function": "Sohu decides what she will teach him.",
-          "visual_brief": "Uriel's face, close, deadpan. It's the first real joke that he has ever made, and he doesn't know it.",
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, solemn, stating a bare fact.",
           "dialogue": [
             {
               "speaker": "char-008",
-              "text": "I DO NOT THINK THAT WORKED VERY WELL, BASED ON WHAT THEY TITLED THEIR BOOK.",
-              "purpose": "Sohu decides what she will teach him.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "HUMAN TECHNOLOGY CEASES TO WORK. THAMIEL BECOMES INVINCIBLE. THE WORLD ENDS.",
+              "purpose": "Deliver verbatim dialogue for page 12 panel 4."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 13,
+      "source_span": "source/chapters/ch025.txt:L77-L82",
+      "story_job": "Sohu tries to troubleshoot the end of the world, and Uriel explains why every fix is impossible.",
+      "required_information": [
+        "info-1704"
+      ],
+      "reader_state": {
+        "known_before": "Thamiel's plan to drain the reservoir—and what happens when the celestial machinery collapses.",
+        "new_information": "Sohu tries to troubleshoot the end of the world, and Uriel explains why every fix is impossible.",
+        "open_question": "Leads into: Isaac Luria, the shattering of the vessels, and Uriel's plan: wait for the Comet King."
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The divine light will run out in about fifty years, and killing Thamiel uses it up."
+      ],
+      "source_lines": {
+        "kept": [
+          "Oh. So how do we prevent that?",
+          "I AM NOT SURE THAT WE DO.",
+          "Can’t you repair the machine? Or get it to run without divine light? Or find another way to replenish divine light? Or something?",
+          "NO. I HAVE SPENT AEONS OF SUBJECTIVE TIME CONSIDERING THESE POSSIBILITIES. THEY ARE IMPOSSIBLE. THE SKY IS CRACKED. THE STRUCTURE OF THE HIGHER WORLDS IS MADE ILLEGIBLE. THE MACHINE CANNOT BE FULLY REPAIRED. IT IS IMPOSSIBLE. EVEN IF I TRIED, NOW THAT THAMIEL UNDERSTANDS ITS PURPOSE HE WOULD CERTAINLY STOP ME.",
+          "So kill him with the divine light, then do it before he recoalesces.",
+          "HE IS THE LEFT HAND OF GOD. THERE ARE MANY THINGS HE CAN DO WITHOUT A CORPOREAL BODY."
+        ],
+        "adapted": [
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu, at the left, paces her cloud with her hands clasped behind her back like a small general. Uriel, at the right, looks down at her with quiet honesty.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Oh. So how do we prevent that?",
+              "purpose": "Deliver verbatim dialogue for page 13 panel 1."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM NOT SURE THAT WE DO.",
+              "purpose": "Deliver verbatim dialogue for page 13 panel 1."
             }
           ],
           "captions": [],
           "sfx": []
         },
         {
-          "panel": 5,
-          "story_function": "Sohu decides what she will teach him.",
-          "visual_brief": "Sohu, at the left, large, waist up, sits on the edge of her cloud, swinging her feet over the drop, laughing with tears still on her marked cheeks. Uriel, at the right, has turned back to his glowing wheels and threads, but one golden eye has slid sideways to look at her. Morning sun pours into the eye of the storm.",
+          "panel": 2,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, chest up, stops pacing and ticks off ideas urgently on her fingers.",
           "dialogue": [
             {
               "speaker": "char-009",
-              "text": "I’m going to teach you to have faith. And how to do knock-knock jokes properly. That’s what I’m going to teach you.",
-              "purpose": "Sohu decides what she will teach him.",
-              "fidelity": "adapted"
+              "type": "speech",
+              "text": "Can’t you repair the machine? Or get it to run without divine light? Or find another way to replenish divine light? Or something?",
+              "purpose": "Deliver verbatim dialogue for page 13 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, chest up, looks upward toward the delicate golden spiderweb cracks across the firmament, his expression worn by aeons of thought.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "NO. I HAVE SPENT AEONS OF SUBJECTIVE TIME CONSIDERING THESE POSSIBILITIES. THEY ARE IMPOSSIBLE. THE SKY IS CRACKED. THE STRUCTURE OF THE HIGHER WORLDS IS MADE ILLEGIBLE. THE MACHINE CANNOT BE FULLY REPAIRED. IT IS IMPOSSIBLE. EVEN IF I TRIED, NOW THAT THAMIEL UNDERSTANDS ITS PURPOSE HE WOULD CERTAINLY STOP ME.",
+              "purpose": "Deliver verbatim dialogue for page 13 panel 3."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, at the left, points sharply with a sudden fierce idea. Uriel, at the right, looks back at her gravely.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "So kill him with the divine light, then do it before he recoalesces.",
+              "purpose": "Deliver verbatim dialogue for page 13 panel 4."
             },
             {
               "speaker": "char-008",
-              "text": "I AM SORRY. I AM NOT VERY GOOD AT FAITH FOR AN ARCHANGEL.",
-              "purpose": "Sohu decides what she will teach him.",
-              "fidelity": "verbatim"
+              "type": "angelic",
+              "text": "HE IS THE LEFT HAND OF GOD. THERE ARE MANY THINGS HE CAN DO WITHOUT A CORPOREAL BODY.",
+              "purpose": "Deliver verbatim dialogue for page 13 panel 4."
             }
           ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 14,
+      "source_span": "source/chapters/ch025.txt:L83-L94",
+      "story_job": "Isaac Luria, the shattering of the vessels, and Uriel's plan: wait for the Comet King.",
+      "required_information": [
+        "info-1704"
+      ],
+      "reader_state": {
+        "known_before": "Sohu tries to troubleshoot the end of the world, and Uriel explains why every fix is impossible.",
+        "new_information": "Isaac Luria, the shattering of the vessels, and Uriel's plan: wait for the Comet King.",
+        "open_question": "Leads into: What Uriel does all day—tending every small mechanism that keeps the world enduring."
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The divine light will run out in about fifty years, and killing Thamiel uses it up."
+      ],
+      "source_lines": {
+        "kept": [
+          "Why? Why does God have a screwy left hand that wants to destroy everything?",
+          "YOU SHOULD READ ISAAC LURIA.",
+          "I’ve read Isaac Luria. So what? Why did God allow the vessels to shatter in the first place?",
+          "THAT IS VERY COMPLICATED.",
+          "So what? So you’re just going to hang around for fifty years until you run out of charge, your machine goes dead, and Thamiel takes over the universe?",
+          "MAYBE THE COMET KING WILL COME UP WITH SOMETHING BEFORE THEN.",
+          "That’s your plan?",
+          "IT IS A GOOD PLAN.",
+          "Okay. Fair. Waiting for him to come in and solve every problem has always worked in the past. But…still! What about you? Shouldn’t you…can’t you at least try to help?"
+        ],
+        "adapted": [
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu, at the left, throws up her hands in exasperation. Uriel's face, at the right, has the look of a teacher whose pupil has just asked the oldest question in kabbalah.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Why? Why does God have a screwy left hand that wants to destroy everything?",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 1."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YOU SHOULD READ ISAAC LURIA.",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 1."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, at the left, plants her hands on her hips, unimpressed. Uriel, at the right, looks slightly sideways, unwilling to open that textbook.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I’ve read Isaac Luria. So what? Why did God allow the vessels to shatter in the first place?",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 2."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "THAT IS VERY COMPLICATED.",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, at the left, gestures incredulously up at him. Uriel, at the right, brightens cheerfully.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "So what? So you’re just going to hang around for fifty years until you run out of charge, your machine goes dead, and Thamiel takes over the universe?",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 3."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "MAYBE THE COMET KING WILL COME UP WITH SOMETHING BEFORE THEN.",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 3."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, chest up, opens her mouth to argue, pauses to think about it, nods reluctantly, and then lifts her chin again to challenge him.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "That’s your plan?",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 4."
+            },
+            {
+              "speaker": "char-008",
+              "type": "off_panel",
+              "text": "IT IS A GOOD PLAN.",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 4."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Okay. Fair. Waiting for him to come in and solve every problem has always worked in the past. But…still! What about you? Shouldn’t you…can’t you at least try to help?",
+              "purpose": "Deliver verbatim dialogue for page 14 panel 4."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 15,
+      "source_span": "source/chapters/ch025.txt:L95-L95",
+      "story_job": "What Uriel does all day—tending every small mechanism that keeps the world enduring.",
+      "required_information": [
+        "info-1704"
+      ],
+      "reader_state": {
+        "known_before": "Isaac Luria, the shattering of the vessels, and Uriel's plan: wait for the Comet King.",
+        "new_information": "What Uriel does all day—tending every small mechanism that keeps the world enduring.",
+        "open_question": "Leads into: An archangel who confesses he is a deist."
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "The divine light will run out in about fifty years, and killing Thamiel uses it up."
+      ],
+      "source_lines": {
+        "kept": [
+          "I RUN CONTINENTAL DRIFT, AND GUIDE THE BUTTERFLY MIGRATION, AND KEEP ICEBERGS IN THE RIGHT PLACE, AND PREVENT PEOPLE FROM BOILING GOATS IN THEIR MOTHERS’ MILK.",
+          "IT IS DIFFICULT AND I AM GOOD AT IT AND IT ALLOWS THE WORLD TO ENDURE THAT MUCH LONGER. I WILL NOT BEAT MYSELF UP OVER FAILING TO DO THE IMPOSSIBLE."
+        ],
+        "adapted": [
+          "Visualized across 3 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Uriel, center, enormous, waist-deep in the sea, as he really is: a dozen glowing tasks turn around him at once, and he tends every one. One hand nudges a continent. One finger turns an iceberg aside from a tiny ship. Orange monarch butterflies pour past his ear in perfect order. At the lower right, a farmer's wife has just put a pan on the stove, and a spark of gold gently puts out the flame while a mother goat and her kid look on. Sohu, small at the lower left on her cloud, watches.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I RUN CONTINENTAL DRIFT, AND GUIDE THE BUTTERFLY MIGRATION, AND KEEP ICEBERGS IN THE RIGHT PLACE, AND PREVENT PEOPLE FROM BOILING GOATS IN THEIR MOTHERS’ MILK.",
+              "purpose": "Deliver verbatim dialogue for page 15 panel 1."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, tired and dignified, with the golden light of all the spinning wheels moving across his marble features.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "IT IS DIFFICULT AND I AM GOOD AT IT AND IT ALLOWS THE WORLD TO ENDURE THAT MUCH LONGER. I WILL NOT BEAT MYSELF UP OVER FAILING TO DO THE IMPOSSIBLE.",
+              "purpose": "Deliver verbatim dialogue for page 15 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, chest up, silent and humbled, with no answer to that. The dark brushstroke marks on her face have stopped looking like an injury and begun to look like writing that she might one day read.",
+          "dialogue": [],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 16,
+      "source_span": "source/chapters/ch025.txt:L96-L103",
+      "story_job": "An archangel who confesses he is a deist.",
+      "required_information": [
+        "info-1705"
+      ],
+      "reader_state": {
+        "known_before": "What Uriel does all day—tending every small mechanism that keeps the world enduring.",
+        "new_information": "An archangel who confesses he is a deist.",
+        "open_question": "Leads into: San Francisco, Metatron, and the Sephirot—Sohu's three counterexamples."
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel doesn't believe that God will step in."
+      ],
+      "source_lines": {
+        "kept": [
+          "Matthew 19:26. With God, all things are possible.",
+          "UM.",
+          "What? Out with it.",
+          "I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY. I HAVE DONE MANY INTERESTING THINGS. UM.",
+          "What?",
+          "AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE. HIS ROLE SEEMS TO BE ENTIRELY ONTOLOGICAL.",
+          "You can’t be a deist! You’re an archangel!",
+          "I AM NOT A VERY GOOD ARCHANGEL."
+        ],
+        "adapted": [
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu, at the left, raises one finger to quote scripture, then squints suspiciously as Uriel, at the right, fidgets like a boy who has broken a window.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Matthew 19:26. With God, all things are possible.",
+              "purpose": "Deliver verbatim dialogue for page 16 panel 1."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM.",
+              "purpose": "Deliver verbatim dialogue for page 16 panel 1."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "What? Out with it.",
+              "purpose": "Deliver verbatim dialogue for page 16 panel 1."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel, at the right, glances sideways and stalls awkwardly. Sohu, at the left, leans forward impatiently on her cloud.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I HAVE BEEN IN THIS UNIVERSE SIX THOUSAND YEARS. I HAVE FOUGHT THE DEVIL. I HAVE REWRITTEN THE LAWS OF REALITY. I HAVE DONE MANY INTERESTING THINGS. UM.",
+              "purpose": "Deliver verbatim dialogue for page 16 panel 2."
+            },
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "What?",
+              "purpose": "Deliver verbatim dialogue for page 16 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, staring straight ahead as he finally says it out loud.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "AND I HAVE NEVER SEEN ANYTHING TO CONVINCE ME THAT GOD PLAYS AN ACTIVE PART IN THE UNIVERSE. HIS ROLE SEEMS TO BE ENTIRELY ONTOLOGICAL.",
+              "purpose": "Deliver verbatim dialogue for page 16 panel 3."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, at the left, throws her hands in the air, scandalized. Uriel, at the right, shrinks slightly, small-voiced.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "You can’t be a deist! You’re an archangel!",
+              "purpose": "Deliver verbatim dialogue for page 16 panel 4."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM NOT A VERY GOOD ARCHANGEL.",
+              "purpose": "Deliver verbatim dialogue for page 16 panel 4."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 17,
+      "source_span": "source/chapters/ch025.txt:L104-L110",
+      "story_job": "San Francisco, Metatron, and the Sephirot—Sohu's three counterexamples.",
+      "required_information": [
+        "info-1705"
+      ],
+      "reader_state": {
+        "known_before": "An archangel who confesses he is a deist.",
+        "new_information": "San Francisco, Metatron, and the Sephirot—Sohu's three counterexamples.",
+        "open_question": "Leads into: The chapter's argument: Adam Kadmon, the falling plane, and the preordained conclusion."
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel doesn't believe that God will step in."
+      ],
+      "source_lines": {
+        "kept": [
+          "What about San Francisco?",
+          "GOD CAN HAVE A RIGHT HAND AS WELL AS A LEFT HAND. I SEE NO EVIDENCE THAT EITHER IS CONTROLLED BY ANY HEAD.",
+          "What about Metatron?",
+          "A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL.",
+          "You won against Thamiel! That was a miracle! Don’t you think that God was involved in that?",
+          "UM. THE SEPHIROT WERE INVOLVED. THOSE ARE SORT OF A PART OF GOD. BUT THEY WERE NOT IN A VERY ACTIVE ROLE. THEY MOSTLY JUST SAT THERE AS I REWROTE THEM.",
+          "You know what I mean!"
+        ],
+        "adapted": [
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu, at the left, ticks off her first point on her fingers, sure she has him. Uriel, at the right, holds up both of his own giant hands and looks from one to the other as if they belonged to somebody else.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "What about San Francisco?",
+              "purpose": "Deliver verbatim dialogue for page 17 panel 1."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "GOD CAN HAVE A RIGHT HAND AS WELL AS A LEFT HAND. I SEE NO EVIDENCE THAT EITHER IS CONTROLLED BY ANY HEAD.",
+              "purpose": "Deliver verbatim dialogue for page 17 panel 1."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, at the left, ticks off a second finger. Uriel, at the right, answers dryly without missing a beat.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "What about Metatron?",
+              "purpose": "Deliver verbatim dialogue for page 17 panel 2."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "A VOICE OF GOD WHO NEVER TALKS. A PERFECT SYMBOL.",
+              "purpose": "Deliver verbatim dialogue for page 17 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, at the left, points excitedly, sure she has him cornered. Uriel, at the right, rubs the back of his neck sheepishly and glances away.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "You won against Thamiel! That was a miracle! Don’t you think that God was involved in that?",
+              "purpose": "Deliver verbatim dialogue for page 17 panel 3."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "UM. THE SEPHIROT WERE INVOLVED. THOSE ARE SORT OF A PART OF GOD. BUT THEY WERE NOT IN A VERY ACTIVE ROLE. THEY MOSTLY JUST SAT THERE AS I REWROTE THEM.",
+              "purpose": "Deliver verbatim dialogue for page 17 panel 3."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, chest up, throws up both hands in exasperation.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "You know what I mean!",
+              "purpose": "Deliver verbatim dialogue for page 17 panel 4."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 18,
+      "source_span": "source/chapters/ch025.txt:L111-L111",
+      "story_job": "The chapter's argument: Adam Kadmon, the falling plane, and the preordained conclusion.",
+      "required_information": [
+        "info-1705"
+      ],
+      "reader_state": {
+        "known_before": "San Francisco, Metatron, and the Sephirot—Sohu's three counterexamples.",
+        "new_information": "The chapter's argument: Adam Kadmon, the falling plane, and the preordained conclusion.",
+        "open_question": "Leads into: Father, coincidence, and the Book of Lamentations joke."
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel doesn't believe that God will step in."
+      ],
+      "source_lines": {
+        "kept": [
+          "GOD CREATED ADAM KADMON, THE FUNDAMENTAL STRUCTURE THAT BINDS EVERYTHING TOGETHER. HE BREATHED FIRE INTO THE STRUCTURE AND MADE IT EXIST AND MADE ALL THINGS HAPPEN ACCORDING TO ITS PLAN. BUT THAT PLAN DOES NOT FOLLOW OUR RULES OR OUR HOPES.",
+          "WHEN A HUMAN MACHINE BREAKS – WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR – GOD DOES NOT REACH DOWN AND SAVE IT. THE STRUCTURE CONTINUES TO ITS PREORDAINED CONCLUSION.",
+          "I SEE NO REASON TO BELIEVE A FAILURE OF MY OWN MACHINE WILL BE ANY DIFFERENT. IT WILL MERELY BE MORE FINAL."
+        ],
+        "adapted": [
+          "Visualized across 3 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Uriel, center, seen from the chest up, huge and profoundly lonely, looks up past us at the cracked sky. The hurricane has parted overhead to reveal empty cerulean blue and the fine golden spiderweb of the firmament. Sohu, small on her cloud at the lower left, looks not at the sky, but at him.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "GOD CREATED ADAM KADMON, THE FUNDAMENTAL STRUCTURE THAT BINDS EVERYTHING TOGETHER. HE BREATHED FIRE INTO THE STRUCTURE AND MADE IT EXIST AND MADE ALL THINGS HAPPEN ACCORDING TO ITS PLAN. BUT THAT PLAN DOES NOT FOLLOW OUR RULES OR OUR HOPES.",
+              "purpose": "Deliver verbatim dialogue for page 18 panel 1."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "scene-to-scene",
+          "visual_brief": "A tiny silver passenger plane trailing a thin ribbon of dark smoke from a dead engine falls silently through an immense, indifferent blue sky laced with faint golden cracks.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "voiceover",
+              "text": "WHEN A HUMAN MACHINE BREAKS – WHEN A PLANE’S ENGINES STOP WORKING, AND IT FALLS FROM THE AIR – GOD DOES NOT REACH DOWN AND SAVE IT. THE STRUCTURE CONTINUES TO ITS PREORDAINED CONCLUSION.",
+              "purpose": "Deliver verbatim dialogue for page 18 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Uriel's face, close and solemn, the faint golden reflection of his fragile celestial machinery shining across his unblinking eyes.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I SEE NO REASON TO BELIEVE A FAILURE OF MY OWN MACHINE WILL BE ANY DIFFERENT. IT WILL MERELY BE MORE FINAL.",
+              "purpose": "Deliver verbatim dialogue for page 18 panel 3."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 19,
+      "source_span": "source/chapters/ch025.txt:L112-L120",
+      "story_job": "Father, coincidence, and the Book of Lamentations joke.",
+      "required_information": [
+        "info-1705",
+        "info-1706"
+      ],
+      "reader_state": {
+        "known_before": "The chapter's argument: Adam Kadmon, the falling plane, and the preordained conclusion.",
+        "new_information": "Father, coincidence, and the Book of Lamentations joke.",
+        "open_question": "Leads into: Sohu decides what she will teach him, and Uriel returns to running the universe."
+      },
+      "information_density_goal": "Medium",
+      "non_omittable_causality": [
+        "Uriel doesn't believe that God will step in.",
+        "Sohu promises to teach Uriel to have faith."
+      ],
+      "source_lines": {
+        "kept": [
+          "Well, I think you’re wrong. Father believes God will save us.",
+          "HE BELIEVES THAT HE WILL SAVE US, AND PLANS TO CREDIT GOD. THERE IS A DIFFERENCE.",
+          "I believe God will save us! Think about how fantastically unlikely all of this is – the universe, your machinery, everything Father’s doing. You think it’s all a coincidence?",
+          "YES.",
+          "Book of Lamentations, 3:24. ‘The Lord is my portion, therefore I will place my hope in Him.’",
+          "I DO NOT THINK THAT WORKED VERY WELL, BASED ON WHAT THEY TITLED THEIR BOOK."
+        ],
+        "adapted": [
+          "Visualized across 4 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu, at the left, folds her arms stubbornly. Uriel, at the right, raises one finger, correcting a small factual error.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Well, I think you’re wrong. Father believes God will save us.",
+              "purpose": "Deliver verbatim dialogue for page 19 panel 1."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "HE BELIEVES THAT HE WILL SAVE US, AND PLANS TO CREDIT GOD. THERE IS A DIFFERENCE.",
+              "purpose": "Deliver verbatim dialogue for page 19 panel 1."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, chest up, on her feet now, wind whipping her braids, eyes blazing with conviction.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "I believe God will save us! Think about how fantastically unlikely all of this is – the universe, your machinery, everything Father’s doing. You think it’s all a coincidence?",
+              "purpose": "Deliver verbatim dialogue for page 19 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, completely truthful and matter-of-fact.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "YES.",
+              "purpose": "Deliver verbatim dialogue for page 19 panel 3."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 4,
+          "story_function": "action-to-action",
+          "visual_brief": "Sohu, at the left, presses one hand solemnly to her heart as she quotes scripture. Uriel, at the right, replies completely deadpan—the first real joke he has ever made, and he doesn't know it.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "Book of Lamentations, 3:24. ‘The Lord is my portion, therefore I will place my hope in Him.’",
+              "purpose": "Deliver verbatim dialogue for page 19 panel 4."
+            },
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I DO NOT THINK THAT WORKED VERY WELL, BASED ON WHAT THEY TITLED THEIR BOOK.",
+              "purpose": "Deliver verbatim dialogue for page 19 panel 4."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        }
+      ]
+    },
+    {
+      "page": 20,
+      "source_span": "source/chapters/ch025.txt:L122-L124",
+      "story_job": "Sohu decides what she will teach him, and Uriel returns to running the universe.",
+      "required_information": [
+        "info-1706"
+      ],
+      "reader_state": {
+        "known_before": "Father, coincidence, and the Book of Lamentations joke.",
+        "new_information": "Sohu decides what she will teach him, and Uriel returns to running the universe.",
+        "open_question": "Leads into: End of chapter."
+      },
+      "information_density_goal": "Low",
+      "non_omittable_causality": [
+        "Sohu promises to teach Uriel to have faith."
+      ],
+      "source_lines": {
+        "kept": [
+          "All right then. You’re going to teach me kabbalah. But I’m going to teach you to have faith. How to do knock-knock jokes properly and how to have faith. That’s what I’m going to teach you.",
+          "I AM SORRY. I AM NOT VERY GOOD AT FAITH FOR AN ARCHANGEL."
+        ],
+        "adapted": [
+          "Visualized across 3 panels preserving verbatim dialogue and narration while applying show-don't-tell strictly to literal visible staging."
+        ]
+      },
+      "panels": [
+        {
+          "panel": 1,
+          "story_function": "scene-to-scene",
+          "visual_brief": "Sohu sits on the edge of her cloud, swinging her bare feet over the drop, snorting with laughter while tears still shine on her marked cheeks.",
+          "dialogue": [
+            {
+              "speaker": "char-009",
+              "type": "speech",
+              "text": "All right then. You’re going to teach me kabbalah. But I’m going to teach you to have faith. How to do knock-knock jokes properly and how to have faith. That’s what I’m going to teach you.",
+              "purpose": "Deliver verbatim dialogue for page 20 panel 1."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 2,
+          "story_function": "action-to-action",
+          "visual_brief": "Uriel's face, close, earnest and apologetic, one golden eye sliding sideways to look at her.",
+          "dialogue": [
+            {
+              "speaker": "char-008",
+              "type": "angelic",
+              "text": "I AM SORRY. I AM NOT VERY GOOD AT FAITH FOR AN ARCHANGEL.",
+              "purpose": "Deliver verbatim dialogue for page 20 panel 2."
+            }
+          ],
+          "captions": [],
+          "sfx": []
+        },
+        {
+          "panel": 3,
+          "story_function": "action-to-action",
+          "visual_brief": "Silent closing panel. Morning sun pours into the eye of the hurricane. At the lower left, Sohu sits quietly on the edge of her cloud beside her wooden cottage, legs dangling, saying nothing as she watches him. At the right, enormous Uriel stands waist-deep in the glittering sea, turned away toward the horizon, his hands once more tending the glowing celestial wheels and threads of the universe.",
+          "dialogue": [],
           "captions": [],
           "sfx": []
         }

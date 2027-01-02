@@ -90,7 +90,7 @@
     {
       "voice": "uriel",
       "at": [
-        950,
+        920,
         205
       ],
       "from": [
@@ -98,16 +98,18 @@
         "dialogue",
         0
       ],
+      "size": 38,
+      "lead": 44,
       "breaks": [
         3
       ],
       "tail_from": [
-        1080,
-        235
+        1060,
+        222
       ],
       "tail": [
-        1132,
-        255
+        1112,
+        238
       ],
       "tail_width": 24,
       "bend": 0
@@ -115,68 +117,77 @@
     {
       "voice": "speech",
       "at": [
-        336,
-        435
+        306,
+        362
       ],
-      "from": [
-        1,
-        "dialogue",
-        1
+      "lines": [
+        "YOU\u2019RE SURE",
+        "THERE\u2019S NO WAY",
+        "TO CHANGE THIS",
+        "AND MAKE ME NOT"
       ],
-      "size": 28,
-      "lead": 33,
-      "breaks": [
-        3,
-        4,
-        4,
-        4,
-        4,
-        3
-      ],
+      "join": "p1_sohu",
       "tail_from": [
-        505,
-        420
+        468,
+        392
       ],
       "tail": [
-        565,
-        410
+        522,
+        405
       ],
       "tail_width": 24,
-      "bend": 0.14
+      "bend": 0.14,
+      "stands_for": "You\u2019re sure there\u2019s no way to change this and make me not eight years old forever, or to add back aging, or\u2026"
+    },
+    {
+      "voice": "speech",
+      "at": [
+        306,
+        524
+      ],
+      "lines": [
+        "EIGHT YEARS OLD",
+        "FOREVER, OR TO",
+        "ADD BACK",
+        "AGING, OR\u2026"
+      ],
+      "join": "p1_sohu",
+      "stands_for": ""
     },
     {
       "voice": "uriel",
       "at": [
-        698,
-        945
+        670,
+        950
       ],
       "from": [
         2,
         "dialogue",
         0
       ],
-      "size": 34,
-      "lead": 39,
+      "size": 33,
+      "lead": 38,
       "breaks": [
         5,
         5,
-        6
+        3,
+        3
       ],
       "tail_from": [
-        1010,
-        975
+        1030,
+        922
       ],
       "tail": [
-        1090,
-        1005
+        1072,
+        932
       ],
-      "tail_width": 26,
+      "tail_width": 24,
       "bend": 0
     },
     {
       "voice": "speech",
       "at": [
-        355,
+        345,
         1145
       ],
       "from": [
@@ -184,18 +195,19 @@
         "dialogue",
         1
       ],
-      "size": 28,
-      "lead": 33,
       "breaks": [
         1
       ],
+      "stress": [
+        0
+      ],
       "tail_from": [
-        445,
+        440,
         1140
       ],
       "tail": [
-        515,
-        1130
+        492,
+        1132
       ],
       "tail_width": 22,
       "bend": 0.14
@@ -203,27 +215,27 @@
     {
       "voice": "uriel",
       "at": [
-        565,
-        1642
+        525,
+        1638
       ],
       "from": [
         3,
         "dialogue",
         0
       ],
-      "size": 35,
-      "lead": 41,
+      "size": 33,
+      "lead": 38,
       "breaks": [
-        5,
-        5
+        6,
+        4
       ],
       "tail_from": [
-        815,
-        1690
+        760,
+        1655
       ],
       "tail": [
-        836,
-        1715
+        812,
+        1672
       ],
       "tail_width": 24,
       "bend": 0
@@ -231,28 +243,27 @@
     {
       "voice": "speech",
       "at": [
-        332,
-        1895
+        300,
+        1898
       ],
       "from": [
         3,
         "dialogue",
         1
       ],
-      "size": 28,
-      "lead": 33,
       "breaks": [
-        2,
-        2,
-        3
+        1,
+        1,
+        1,
+        4
       ],
       "tail_from": [
-        485,
-        1865
+        460,
+        1872
       ],
       "tail": [
-        552,
-        1845
+        530,
+        1848
       ],
       "tail_width": 24,
       "bend": -0.14
@@ -260,27 +271,27 @@
     {
       "voice": "uriel",
       "at": [
-        925,
-        2368
+        912,
+        2357
       ],
       "from": [
         4,
         "dialogue",
         0
       ],
-      "size": 36,
-      "lead": 42,
+      "size": 33,
+      "lead": 38,
       "breaks": [
         2,
         2
       ],
       "tail_from": [
-        1055,
-        2405
+        1045,
+        2380
       ],
       "tail": [
-        1106,
-        2444
+        1074,
+        2404
       ],
       "tail_width": 24,
       "bend": 0
@@ -288,26 +299,24 @@
     {
       "voice": "speech",
       "at": [
-        925,
-        2555
+        935,
+        2550
       ],
       "from": [
         4,
         "dialogue",
         1
       ],
-      "size": 28,
-      "lead": 33,
       "breaks": [
         2
       ],
       "tail_from": [
-        855,
-        2585
+        870,
+        2580
       ],
       "tail": [
-        780,
-        2645
+        795,
+        2628
       ],
       "tail_width": 22,
       "bend": 0.14
@@ -315,8 +324,8 @@
     {
       "voice": "uriel",
       "at": [
-        1702,
-        2832
+        1708,
+        2838
       ],
       "from": [
         4,
@@ -327,8 +336,8 @@
       "lead": 38,
       "breaks": [
         4,
-        4,
-        5
+        5,
+        4
       ]
     }
   ]

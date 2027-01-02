@@ -2,13 +2,13 @@
 
 - **Chapter ID**: `ch017`
 - **Source**: `source/chapters/ch025.txt`
-- **Length**: 12 pages. Odd pages are on the right.
+- **Length**: 20 pages. Odd pages are on the right.
 - **Approach**: A terrible present from a kind friend. The comedy is in how badly Uriel misunderstands, and the sadness is that he means so well. Then two friends on a sinking ship argue about God.
 
 ## Must not reveal
 
 - What becomes of Sohu later. Nobody should be shown looking back from a later date.
-- The Comet King's face, and that he is Sohu's father. The first page names its author as Sohu West, and that's the only hint.
+- The Comet King's face, and that he is Sohu's father. Page 2 names its author as Sohu West, and that's the only hint.
 - The Comet King's later choices.
 
 ## Settings
@@ -21,7 +21,7 @@
 
 - People are the subject of every panel.
 - Uriel stands waist-deep in the sea and never floats. Sohu's cloud hangs level with his face. Sohu is on the left and Uriel on the right, as in ch014.
-- From page 2 on, Sohu's face, hands and forearms have big dark raised marks, like brushstrokes. They're shapes and not readable letters. They don't bleed or hurt.
+- From page 3 on, Sohu's face, hands and forearms have big dark raised marks, like brushstrokes. They're shapes and not readable letters. They don't bleed or hurt.
 - Sohu wears a long white nightgown under a blue cardigan.
 - The Comet King is seen only as hands and a silhouette.
 
@@ -29,15 +29,23 @@
 
 | Page | Side | Job | Page turn |
 |---|---|---|---|
-| 01 | R | Somebody tells the Comet King the story of the starfish. |  |
-| 02 | L | Sohu wakes up covered in runes. |  |
-| 03 | R | Uriel explains his present. | “Wait. Not grow older at all.” Turn the page. |
-| 04 | L | Eight years old for ever. |  |
-| 05 | R | He can't take it back. |  |
-| 06 | L | Why Uriel didn't save her. |  |
-| 07 | R | Then we broke it, and now it's running down. |  |
-| 08 | L | Thamiel's plan, and Uriel's. |  |
-| 09 | R | What Uriel does all day. |  |
-| 10 | L | An archangel who doesn't believe that God will help. |  |
-| 11 | R | Two hands and no head. |  |
-| 12 | L | Sohu decides what she will teach him. |  |
+| 01 | R | The starfish story, from Sohu's hagiography of the Comet King. |  |
+| 02 | L | The Comet King calculates how to move the moon, and a footman steals the napkin. |  |
+| 03 | R | October 11, 1990: Sohu wakes up covered in runes, and Uriel apologizes for yesterday. |  |
+| 04 | L | Uriel explains his immortality gift—and offers to kill her if she ever changes her mind. |  |
+| 05 | R | The Tithonus worry, the reassuring answer, and the sudden awful realization before the page turn. | Page turn beat. |
+| 06 | L | Eight years old forever—Sohu demands he take it back. |  |
+| 07 | R | The never-ending thermodynamic excuse, the guilty confession, and the tears. |  |
+| 08 | L | Manual birthday increments, wretched guilt, and forgiveness. |  |
+| 09 | R | Sohu asks why Uriel didn't kill Thamiel; Uriel admits he is trying to keep the world from ending. |  |
+| 10 | L | The War in Heaven, the mathematical substrate, and the reservoir of divine light. |  |
+| 11 | R | Apollo 8 breaks the machine, and the reservoir of divine light is running down. |  |
+| 12 | L | Thamiel's plan to drain the reservoir—and what happens when the celestial machinery collapses. |  |
+| 13 | R | Sohu tries to troubleshoot the end of the world, and Uriel explains why every fix is impossible. |  |
+| 14 | L | Isaac Luria, the shattering of the vessels, and Uriel's plan: wait for the Comet King. |  |
+| 15 | R | What Uriel does all day—tending every small mechanism that keeps the world enduring. |  |
+| 16 | L | An archangel who confesses he is a deist. |  |
+| 17 | R | San Francisco, Metatron, and the Sephirot—Sohu's three counterexamples. |  |
+| 18 | L | The chapter's argument: Adam Kadmon, the falling plane, and the preordained conclusion. |  |
+| 19 | R | Father, coincidence, and the Book of Lamentations joke. |  |
+| 20 | L | Sohu decides what she will teach him, and Uriel returns to running the universe. |  |

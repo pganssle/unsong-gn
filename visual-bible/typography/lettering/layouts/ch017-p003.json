@@ -123,7 +123,7 @@
       ],
       "tail": [
         765,
-        505
+        486
       ],
       "tail_width": 24,
       "bend": 0.16
@@ -131,30 +131,29 @@
     {
       "voice": "uriel",
       "at": [
-        592,
-        1218
+        618,
+        1214
       ],
       "from": [
         2,
         "dialogue",
         0
       ],
-      "size": 28,
-      "lead": 32,
+      "size": 31,
+      "lead": 37,
       "breaks": [
-        6,
+        10,
+        8,
         7,
-        8,
-        8,
         9,
-        4
+        8
       ]
     },
     {
       "voice": "speech",
       "at": [
         1548,
-        1212
+        1198
       ],
       "from": [
         3,
@@ -167,11 +166,11 @@
       ],
       "tail_from": [
         1548,
-        1272
+        1255
       ],
       "tail": [
         1548,
-        1332
+        1322
       ],
       "tail_width": 24,
       "bend": 0.14
@@ -179,30 +178,29 @@
     {
       "voice": "uriel",
       "at": [
-        512,
-        2224
+        528,
+        2219
       ],
       "lines": [
         "Oh. Yes. Yesterday. When I Let Thamiel",
         "Torture You. It Was For\u2026It Was Because\u2026I",
-        "Am Sorry. You Did Not Blame Me",
-        "Or Yell At Me. You Trusted Me.",
-        "People Do Not Usually Do That.",
-        "It Was Very Strange.",
-        "You Trusted Me Even Though You Were",
-        "Hurt Very Badly. I\u2026Thank You."
+        "Am Sorry. You Did Not Blame Me Or Yell At",
+        "Me. You Trusted Me. People Do Not Usually",
+        "Do That. It Was Very Strange.",
+        "You Trusted Me Even Though You",
+        "Were Hurt Very Badly. I\u2026Thank You."
       ],
-      "size": 28,
-      "lead": 32,
+      "size": 31,
+      "lead": 37,
       "tail_from": [
-        880,
-        2250
+        925,
+        2138
       ],
       "tail": [
-        1025,
-        2275
+        1015,
+        2152
       ],
-      "tail_width": 28,
+      "tail_width": 26,
       "bend": 0
     }
   ]

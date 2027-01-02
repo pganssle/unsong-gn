@@ -98,139 +98,159 @@
         "dialogue",
         0
       ],
+      "size": 27,
+      "lead": 32,
       "breaks": [
+        2,
+        4,
+        3,
+        2
+      ],
+      "stress": [
+        2,
         3,
         4,
-        4
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
       ],
       "tail_from": [
-        495,
+        465,
         755
       ],
       "tail": [
-        580,
-        770
+        560,
+        768
       ],
       "tail_width": 26,
-      "bend": -0.14,
-      "size": 27,
-      "lead": 31
+      "bend": -0.14
     },
     {
       "voice": "uriel",
       "at": [
-        970,
-        1265
+        1030,
+        1255
       ],
       "from": [
         2,
         "dialogue",
         0
       ],
+      "size": 36,
+      "lead": 42,
       "breaks": [
         1
       ],
       "tail_from": [
-        1045,
-        1295
+        1095,
+        1260
       ],
       "tail": [
-        1165,
-        1345
+        1170,
+        1272
       ],
       "tail_width": 24,
       "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        290,
+        1390
+      ],
+      "from": [
+        2,
+        "dialogue",
+        1
+      ],
+      "size": 27,
+      "lead": 32,
+      "breaks": [
+        1,
+        3
+      ],
+      "stress": [
+        1,
+        2,
+        3
+      ],
+      "tail_from": [
+        410,
+        1385
+      ],
+      "tail": [
+        472,
+        1372
+      ],
+      "tail_width": 24,
+      "bend": 0.14
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        945,
+        1905
+      ],
+      "from": [
+        3,
+        "dialogue",
+        0
+      ],
+      "size": 30,
+      "lead": 35,
+      "breaks": [
+        4,
+        3,
+        4,
+        3
+      ],
+      "tail_from": [
+        1139,
+        1862
+      ],
+      "tail": [
+        1172,
+        1872
+      ],
+      "tail_width": 24,
+      "bend": 0
+    },
+    {
+      "voice": "speech",
+      "at": [
+        350,
+        2005
+      ],
+      "from": [
+        3,
+        "dialogue",
+        1
+      ],
+      "size": 27,
+      "lead": 32,
+      "breaks": [
+        1
+      ],
+      "tail_from": [
+        410,
+        1995
+      ],
+      "tail": [
+        485,
+        1965
+      ],
+      "tail_width": 22,
+      "bend": 0.14,
+      "join": "p3_sohu"
     },
     {
       "voice": "speech",
       "at": [
         315,
-        1430
-      ],
-      "from": [
-        2,
-        "dialogue",
-        1
-      ],
-      "breaks": [
-        2,
-        2
-      ],
-      "tail_from": [
-        445,
-        1415
-      ],
-      "tail": [
-        515,
-        1405
-      ],
-      "tail_width": 24,
-      "bend": 0.14,
-      "size": 27,
-      "lead": 31
-    },
-    {
-      "voice": "uriel",
-      "at": [
-        922,
-        1888
-      ],
-      "from": [
-        3,
-        "dialogue",
-        0
-      ],
-      "size": 31,
-      "lead": 36,
-      "breaks": [
-        5,
-        6,
-        3
-      ],
-      "tail_from": [
-        1160,
-        1925
-      ],
-      "tail": [
-        1195,
-        1955
-      ],
-      "tail_width": 24,
-      "bend": 0
-    },
-    {
-      "voice": "speech",
-      "at": [
-        356,
-        2042
-      ],
-      "from": [
-        3,
-        "dialogue",
-        1
-      ],
-      "breaks": [
-        1
-      ],
-      "tail_from": [
-        418,
-        2026
-      ],
-      "tail": [
-        510,
-        2000
-      ],
-      "tail_width": 22,
-      "bend": 0.14,
-      "join": "p3_sohu",
-      "size": 27,
-      "lead": 31
-    },
-    {
-      "voice": "speech",
-      "at": [
-        321,
-        2170
+        2145
       ],
       "from": [
         3,
@@ -238,7 +258,7 @@
         2
       ],
       "size": 27,
-      "lead": 31,
+      "lead": 32,
       "breaks": [
         1,
         3,
@@ -250,16 +270,16 @@
     {
       "voice": "uriel",
       "at": [
-        905,
-        2518
+        874,
+        2520
       ],
       "from": [
         4,
         "dialogue",
         0
       ],
-      "size": 29,
-      "lead": 34,
+      "size": 30,
+      "lead": 35,
       "breaks": [
         5,
         4,
@@ -268,12 +288,12 @@
         3
       ],
       "tail_from": [
-        1145,
-        2530
+        1140,
+        2462
       ],
       "tail": [
-        1195,
-        2545
+        1172,
+        2472
       ],
       "tail_width": 24,
       "bend": 0
@@ -281,36 +301,47 @@
     {
       "voice": "speech",
       "at": [
-        298,
-        2786
+        279,
+        2680
       ],
-      "from": [
-        4,
-        "dialogue",
-        1
+      "size": 27,
+      "lead": 32,
+      "lines": [
+        "URIEL I KNOW",
+        "YOU DON\u2019T ALWAYS",
+        "UNDERSTAND",
+        "HUMANS VERY WELL",
+        "BUT TRUST ME"
       ],
-      "size": 25,
-      "lead": 30,
-      "breaks": [
-        3,
-        3,
-        2,
-        4,
-        3,
-        3,
-        3,
-        3
-      ],
+      "join": "p4_sohu",
       "tail_from": [
-        375,
-        2655
+        408,
+        2598
       ],
       "tail": [
-        492,
-        2595
+        462,
+        2555
       ],
       "tail_width": 24,
-      "bend": -0.18
+      "bend": -0.12,
+      "stands_for": "Uriel I know you don\u2019t always understand humans very well but trust me this is really important take it back take it back now."
+    },
+    {
+      "voice": "speech",
+      "at": [
+        277,
+        2856
+      ],
+      "size": 27,
+      "lead": 32,
+      "lines": [
+        "THIS IS REALLY",
+        "IMPORTANT TAKE IT",
+        "BACK TAKE IT",
+        "BACK NOW."
+      ],
+      "join": "p4_sohu",
+      "stands_for": ""
     }
   ]
 }

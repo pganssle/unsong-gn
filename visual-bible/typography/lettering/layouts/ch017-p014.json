@@ -56,14 +56,20 @@
       1175
     ],
     [
-      435,
+      525,
       1810,
+      645,
+      1920
+    ],
+    [
+      435,
+      1855,
       725,
       2145
     ],
     [
       1305,
-      1735,
+      1732,
       1445,
       1900
     ],
@@ -84,8 +90,8 @@
     {
       "voice": "speech",
       "at": [
-        515,
-        225
+        455,
+        215
       ],
       "from": [
         1,
@@ -97,11 +103,9 @@
         5,
         4
       ],
-      "size": 27,
-      "lead": 32,
       "tail": [
-        585,
-        372
+        568,
+        352
       ],
       "bend": 0.16,
       "tail_width": 26
@@ -109,8 +113,8 @@
     {
       "voice": "uriel",
       "at": [
-        1470,
-        215
+        1475,
+        192
       ],
       "from": [
         1,
@@ -121,11 +125,11 @@
         3,
         2
       ],
-      "size": 38,
-      "lead": 44,
+      "size": 34,
+      "lead": 40,
       "tail": [
         1400,
-        305
+        282
       ],
       "bend": 0,
       "tail_width": 24
@@ -133,8 +137,8 @@
     {
       "voice": "speech",
       "at": [
-        540,
-        955
+        415,
+        950
       ],
       "from": [
         2,
@@ -143,14 +147,17 @@
       ],
       "breaks": [
         4,
-        7,
-        7
+        6,
+        4,
+        4
       ],
-      "size": 27,
-      "lead": 32,
       "tail": [
-        575,
-        1082
+        568,
+        1062
+      ],
+      "tail_from": [
+        540,
+        1038
       ],
       "bend": 0.15,
       "tail_width": 26
@@ -158,8 +165,8 @@
     {
       "voice": "uriel",
       "at": [
-        1475,
-        922
+        1455,
+        909
       ],
       "from": [
         2,
@@ -170,11 +177,12 @@
         2,
         2
       ],
-      "size": 38,
-      "lead": 44,
+      "size": 34,
+      "lead": 40,
+      "margin": 0.8,
       "tail": [
-        1395,
-        1012
+        1400,
+        994
       ],
       "bend": 0,
       "tail_width": 24
@@ -182,8 +190,8 @@
     {
       "voice": "speech",
       "at": [
-        525,
-        1676
+        482,
+        1672
       ],
       "from": [
         3,
@@ -191,49 +199,47 @@
         0
       ],
       "breaks": [
-        6,
         8,
-        8,
-        6
-      ],
-      "size": 27,
-      "lead": 32,
-      "tail": [
-        578,
-        1812
-      ],
-      "bend": 0.15,
-      "tail_width": 28
-    },
-    {
-      "voice": "uriel",
-      "at": [
-        1495,
-        1642
-      ],
-      "from": [
-        3,
-        "dialogue",
-        1
-      ],
-      "breaks": [
+        9,
         6,
         5
       ],
-      "size": 34,
-      "lead": 39,
       "tail": [
-        1395,
-        1732
+        506,
+        1798
       ],
-      "bend": 0,
-      "tail_width": 24
+      "tail_from": [
+        465,
+        1765
+      ],
+      "bend": 0.22,
+      "tail_width": 26
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        1278,
+        1648
+      ],
+      "from": [
+        3,
+        "dialogue",
+        1
+      ],
+      "breaks": [
+        4,
+        4,
+        3
+      ],
+      "size": 34,
+      "lead": 40,
+      "margin": 0.75
     },
     {
       "voice": "speech",
       "at": [
-        945,
-        2348
+        960,
+        2345
       ],
       "from": [
         4,
@@ -241,13 +247,12 @@
         0
       ],
       "breaks": [
-        3
+        1,
+        2
       ],
-      "size": 27,
-      "lead": 32,
       "tail": [
-        1172,
-        2475
+        1155,
+        2440
       ],
       "bend": 0.15,
       "tail_width": 24
@@ -255,8 +260,8 @@
     {
       "voice": "uriel",
       "at": [
-        1730,
-        2368
+        1745,
+        2355
       ],
       "from": [
         4,
@@ -267,39 +272,31 @@
         3,
         2
       ],
-      "size": 36,
-      "lead": 42
+      "size": 34,
+      "lead": 40
     },
     {
       "voice": "speech",
       "at": [
-        505,
+        520,
         2568
       ],
-      "from": [
-        4,
-        "dialogue",
-        2
+      "lines": [
+        "OKAY. FAIR. WAITING FOR HIM TO",
+        "COME IN AND SOLVE EVERY PROBLEM HAS",
+        "ALWAYS WORKED IN THE PAST. BUT…*STILL*!",
+        "WHAT ABOUT YOU? SHOULDN’T YOU…",
+        "CAN’T YOU AT LEAST TRY TO HELP?"
       ],
-      "breaks": [
-        6,
-        6,
-        6,
-        4,
-        5,
-        3
-      ],
-      "size": 27,
-      "lead": 32,
       "tail": [
-        1010,
-        2545
+        942,
+        2538
       ],
       "tail_from": [
-        820,
-        2550
+        815,
+        2558
       ],
-      "bend": -0.15,
+      "bend": -0.14,
       "tail_width": 28
     }
   ]

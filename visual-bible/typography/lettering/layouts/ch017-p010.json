@@ -66,16 +66,16 @@
     {
       "voice": "uriel",
       "at": [
-        525,
-        178
+        478,
+        175
       ],
       "from": [
         1,
         "dialogue",
         0
       ],
-      "size": 36,
-      "lead": 42,
+      "size": 31,
+      "lead": 36,
       "breaks": [
         8,
         6,
@@ -86,42 +86,56 @@
     {
       "voice": "uriel",
       "at": [
-        1022,
+        430,
         1205
-      ],
-      "from": [
-        2,
-        "dialogue",
-        0
       ],
       "size": 31,
       "lead": 36,
-      "breaks": [
-        12,
-        13,
-        9,
-        14
-      ]
+      "lines": [
+        "So I Added A New Structure",
+        "At The Ontological Base Of",
+        "The Universe, A Layer That",
+        "Reinterprets Adam Kadmon."
+      ],
+      "stands_for": "SO I ADDED A NEW STRUCTURE AT THE ONTOLOGICAL BASE OF THE UNIVERSE, A LAYER THAT REINTERPRETS ADAM KADMON. I CONVERTED THE WORLD FROM A SUBSTRATE OF DIVINE LIGHT TO A SUBSTRATE OF MATHEMATICS. THIS PREVENTED ANGELS AND DEMONS FROM EXISTING IN ANY MORE THAN A METAPHORICAL WAY."
     },
     {
       "voice": "uriel",
       "at": [
-        411,
-        2178
+        1578,
+        1240
+      ],
+      "size": 31,
+      "lead": 36,
+      "lines": [
+        "I Converted The World From",
+        "A Substrate Of Divine Light To",
+        "A Substrate Of Mathematics.",
+        "This Prevented Angels And Demons",
+        "From Existing In Any More Than",
+        "A Metaphorical Way."
+      ],
+      "stands_for": ""
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        414,
+        2175
       ],
       "from": [
         3,
         "dialogue",
         0
       ],
-      "size": 29,
-      "lead": 34,
+      "size": 31,
+      "lead": 36,
       "breaks": [
-        5,
+        4,
         4,
         5,
-        4,
-        4
+        6,
+        3
       ]
     }
   ]

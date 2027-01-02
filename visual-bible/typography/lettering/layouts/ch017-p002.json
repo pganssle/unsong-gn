@@ -92,42 +92,39 @@
         "captions",
         0
       ],
-      "size": 28,
-      "lead": 35,
       "breaks": [
-        10,
-        11,
-        7
+        7,
+        8,
+        7,
+        6
       ]
     },
     {
       "voice": "speech",
       "at": [
-        475,
-        560
+        485,
+        550
       ],
       "from": [
         1,
         "dialogue",
         0
       ],
-      "size": 24,
-      "lead": 28,
       "breaks": [
-        6,
-        7,
+        5,
         7,
         7,
         8,
         7,
-        5
+        7,
+        6
       ],
       "tail_from": [
-        785,
+        795,
         515
       ],
       "tail": [
-        895,
+        890,
         495
       ],
       "tail_width": 28,
@@ -136,38 +133,48 @@
     {
       "voice": "speech",
       "at": [
-        285,
-        1468
+        280,
+        1106
       ],
-      "from": [
-        2,
-        "dialogue",
-        0
+      "lines": [
+        "THE SATURN V HAS",
+        "A PAYLOAD OF ABOUT TEN",
+        "THOUSAND KILOGRAMS, SO",
+        "PERHAPS TWENTY MILLION",
+        "INSTANCES OF THE WRATHFUL",
+        "NAME\u2026HMMMMMM\u2026NO,",
+        "IT STILL WOULDN\u2019T",
+        "BE ENOUGH."
       ],
-      "size": 24,
-      "lead": 28,
-      "breaks": [
-        7,
-        4,
-        4,
-        4,
-        4,
-        6,
-        5,
-        3,
-        5,
-        4
-      ],
+      "join": "p2_ck",
       "tail_from": [
-        250,
-        1295
+        470,
+        995
       ],
       "tail": [
-        315,
-        1175
+        575,
+        955
       ],
       "tail_width": 26,
-      "bend": -0.15
+      "bend": -0.14,
+      "stands_for": "The Saturn V has a payload of about ten thousand kilograms, so perhaps twenty million instances of the Wrathful Name\u2026hmmmmmm\u2026no, it still wouldn\u2019t be enough. We\u2019d need a better rocket. Perhaps if you could combine a methane/LOX full-flow system with a prayer invoking the Kinetic Name\u2026"
+    },
+    {
+      "voice": "speech",
+      "at": [
+        306,
+        1378
+      ],
+      "lines": [
+        "WE\u2019D NEED A BETTER",
+        "ROCKET. PERHAPS IF YOU COULD",
+        "COMBINE A METHANE/LOX",
+        "FULL-FLOW SYSTEM WITH",
+        "A PRAYER INVOKING",
+        "THE KINETIC NAME\u2026"
+      ],
+      "join": "p2_ck",
+      "stands_for": ""
     },
     {
       "voice": "caption",
@@ -180,21 +187,19 @@
         "captions",
         0
       ],
-      "size": 28,
-      "lead": 35,
       "breaks": [
+        8,
         9,
-        10,
-        9,
-        9,
-        9,
-        8
+        8,
+        8,
+        11,
+        10
       ]
     },
     {
       "voice": "caption",
       "at": [
-        1161,
+        1140,
         2384
       ],
       "from": [
@@ -202,26 +207,25 @@
         "captions",
         0
       ],
-      "size": 28,
-      "lead": 35,
       "breaks": [
-        8,
-        10,
         6,
-        8
+        7,
+        7,
+        6,
+        6
       ]
     },
     {
       "voice": "caption",
       "at": [
-        1262,
-        2856
+        1615,
+        2778
       ],
       "lines": [
-        "\u2014Sohu West, _The Comet King: A Hagiography_"
-      ],
-      "size": 28,
-      "lead": 35
+        "\u2014Sohu West,",
+        "_The Comet King:_",
+        "_A Hagiography_"
+      ]
     }
   ]
 }
