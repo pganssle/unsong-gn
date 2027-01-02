@@ -7,7 +7,7 @@
 /** @import {Session} from "./session.js" */
 /** @import {Control} from "./controls.js" */
 /** @import {Checkpoint, Checkpoints} from "./checkpoints.js" */
-import {align, distribute, join, joinTrouble, kinds, originalOf, remove, reorder, revert, setLines, setVoice, unjoin} from "./actions.js";
+import {align, distribute, finishTrace, join, joinTrouble, kinds, originalOf, remove, reorder, revert, setLines, setVoice, unjoin} from "./actions.js";
 import {REGION_NAMES} from "./canvas.js";
 import {copy, duplicate, hasCopy, paste, pasteStyle, split} from "./copying.js";
 import {choices, contextFor, makeControl, tailButtons, tailUses} from "./controls.js";
@@ -22,7 +22,7 @@ import {emphasise, markOf, wordFields} from "./wording.js";
 const SECTIONS = [
   {name: "look", title: "Look", open: true, fields: ["thought", "burst", "radio", "sms", "style", "fill", "frame", "colour", "size", "lead", "tracking", "swell", "radius", "angle", "bubble", "margin", "quad", "centred", "lowercase"]},
   {name: "tail", title: "Tail", open: true, fields: ["bend", "tail_width", "tail_behind", "tail", "tails", "tail_from"]},
-  {name: "masks", title: "Masks", fields: ["cover", "room"]},
+  {name: "masks", title: "Masks", open: true, fields: ["behind", "cover", "room"]},
   {name: "script", title: "Script and emphasis", fields: ["from", "stress", "shout", "split", "breaks", "stands_for"]},
   {name: "place", title: "Position and group", fields: ["at", "join"]},
 ];
@@ -107,7 +107,7 @@ export class Panel {
       regions.setAttribute("aria-pressed", String(session.showRegions));
       snap.setAttribute("aria-pressed", String(session.snapping));
       // A selected item needs the room for its own controls.
-      palette.hidden = (session.selected.length > 0 || session.several) && !session.drawing;
+      palette.hidden = (session.selected.length > 0 || session.several) && !session.drawing?.kind;
       for (const {kind, node} of adding) node.setAttribute("aria-pressed", String(chosen(kind)));
     }};
   }
@@ -201,6 +201,12 @@ export class Panel {
     const {session} = this, kind = session.drawing?.kind;
     if (kind) return [this.heading(kind.label), h("p", {}, "Click on the page to place it."), button({text: "Cancel", keys: "Esc", press: () => session.draw(null)})];
     const field = session.drawing?.field && session.fields.get(session.drawing.field);
+    if (session.tracing) {
+      const finish = button({text: "Finish", keys: "Enter", class: "button-main", press: () => finishTrace(session)});
+      return [this.heading("Trace what's in front"),
+        h("p", {}, "Drag around the part of the art that should be in front, or click to add one point at a time. Only the edge that crosses the lettering has to be exact."),
+        h("div", {class: "ed-buttons"}, this.use({node: finish, refresh: () => { finish.disabled = session.trace.length < 3; }}), button({text: "Cancel", keys: "Esc", press: () => session.draw(null)}))];
+    }
     return [this.heading(`Draw: ${(field && (REGION_NAMES[field.name] ?? field.label)) ?? ""}`), h("p", {}, "Drag on the page to draw a rectangle."), button({text: "Cancel", keys: "Esc", press: () => session.draw(null)})];
   }
 
@@ -220,7 +226,7 @@ export class Panel {
     for (const {name, title, fields, open = false} of [...SECTIONS, {name: "other", title: "Other", fields: applying.map(field => field.name).filter(field => !placed.has(field))}]) {
       const here = fields.flatMap(wanted => applying.filter(field => field.name === wanted));
       if (!here.length) continue;
-      const node = this.section(name, title, open || here.some(field => field.name === "cover" || field.name === "room" ? raw[field.name] !== undefined : false));
+      const node = this.section(name, title, open);
       const shapes = SHAPES.filter(([field]) => here.some(other => other.name === field));
       if (shapes.length) node.append(this.use(this.shapes(id, shapes), node));
       if (name === "tail") node.append(this.use(tailButtons(session, id), node));

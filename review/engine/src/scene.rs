@@ -349,11 +349,12 @@ impl Scenes {
             };
             let key: Vec<u32> = members.iter().map(|k| built[*k].id).collect();
             if !self.groups.contains_key(&key) {
-                let ops = if first.item.group().is_some() {
+                let mut ops = if first.item.group().is_some() {
                     draw::draw_joined(fonts, &members.iter().map(|k| (&built[*k].item, &*built[*k].block, &built[*k].placed)).collect::<Vec<_>>())
                 } else {
                     first.placed.draw(fonts, &first.item, &first.block)
                 };
+                ops.behind(members.iter().flat_map(|k| &built[*k].item.behind));
                 self.groups.insert(key.clone(), Rc::new(Group { id: self.next, ops: ops.into_text() }));
                 self.next += 1;
             }
@@ -373,10 +374,15 @@ fn problems(layout: &Value, panels: Option<&[Value]>, built: &[Rc<Built>], heigh
         if !(outer[0] >= 0.0 && outer[1] >= 0.0 && outer[2] <= PAGE_WIDTH && outer[3] <= height) {
             found.push(Note { text: format!("{}: runs off the page", b.name), items: vec![i] });
         }
-        found.extend(keep_clear.iter().filter(|clear| overlap(outer, **clear, 0.0)).map(|clear| {
-            let [x0, y0, x1, y1] = clear.map(f64::round_ties_even);
-            Note { text: format!("{}: covers ({x0}, {y0}, {x1}, {y1}), which must stay clear", b.name), items: vec![i] }
-        }));
+        found.extend(
+            keep_clear
+                .iter()
+                .filter(|clear| overlap(outer, **clear, 0.0) && !b.item.behind.iter().any(|shape| overlap(path::bounds(shape), **clear, 0.0)))
+                .map(|clear| {
+                    let [x0, y0, x1, y1] = clear.map(f64::round_ties_even);
+                    Note { text: format!("{}: covers ({x0}, {y0}, {x1}, {y1}), which must stay clear", b.name), items: vec![i] }
+                }),
+        );
     }
     for (i, b) in built.iter().enumerate().filter(|(_, b)| !b.item.tail_behind && !b.placed.checked.is_empty()) {
         let reach = path::bounds(&b.placed.checked);

@@ -126,7 +126,7 @@ Run cargo inside `review/engine/`, because rustup reads the pinned version from 
         // Edits the file's text and leaves everything it doesn't change as it was
 
     Field = {name, label, help, type, voices: string[] | null, default, min?, max?, step?, options?, scope: "item"|"layout", fixed?: true}
-        // type: number | degrees | flag | choice | text | lines | point | points | box | boxes | size | quad | script-place | script-page | breaks | indexes
+        // type: number | degrees | flag | choice | text | lines | point | points | box | boxes | size | quad | shapes | script-place | script-page | breaks | indexes
         // fixed: applyChanges() refuses it. min and max are for controls; a layout may go beyond them.
 
     Scene = {
@@ -151,6 +151,7 @@ Run cargo inside `review/engine/`, because rustup reads the pinned version from 
        | {op: "gradient", d, from: [x, y], to: [x, y], stops: [[offset, colour]…], width?}   // width: also stroke it with the gradient
        | {op: "shadow", d, colour, opacity, blur}     // blur is the standard deviation in page pixels, as in CSS blur()
        | {op: "image", name: "frames/cream.webp", box, opacity?}
+       | {op: "behind", d}     // last in its group: nothing of the group is painted inside d, because the art is in front there
        // d is an SVG path in page pixels. Text comes as glyph outlines.
        // An item or group that is the same as in the last scene is the same object (===). Don't change them.
 

@@ -5,7 +5,7 @@
 // all others get a control for their type, so a field that the engine learns later works without a change here.
 /** @import {Field} from "./types.js" */
 /** @import {Session} from "./session.js" */
-import {addRegion, addTail, filled, removeTail, setPlace, setSplit, straighten, toggleQuad, unjoin, valueOf} from "./actions.js";
+import {addRegion, addTail, editShape, filled, removeShape, removeTail, setPlace, setSplit, straighten, toggleQuad, unjoin, valueOf} from "./actions.js";
 import {button, h} from "./dom.js";
 import {rounded, same} from "./geometry.js";
 import {bodyBox, resizable, tailKind, tipsOf, widthRange} from "./handles.js";
@@ -27,7 +27,7 @@ const REQUIRED = new Set(["voice", "at", "lines"]);
 export const LABELS = {
   size: "Size", lead: "Line height", tracking: "Spacing", tail_width: "Width", bend: "Bend", tail_from: "Base direction", tail: "Tip", tails: "Tips",
   tail_behind: "Allow overlap with other balloons", at: "Position", bubble: "Balloon size", stands_for: "Replaces", from: "Script line", breaks: "Words per line",
-  split: "Break long Names", shout: "Shout (all bold italic)", stress: "Emphasized words", join: "Joined group", centred: "Center lines", lowercase: "Lowercase", quad: "Four corners", fill: "Fill",
+  split: "Break long Names", shout: "Shout (all bold italic)", stress: "Emphasized words", join: "Joined group", centred: "Center lines", lowercase: "Lowercase", quad: "Four corners", fill: "Fill", behind: "Put behind something in the art",
 };
 
 /** @param {Session} session @param {Field} field @param {string | null} id  the item, or null for the page @returns {Context} */
@@ -174,6 +174,7 @@ const TYPES = {
   },
   points: context => listOf(context, ["x", "y"], "Add a point", value => value.length ? /** @type {number[]} */ ([value.at(-1)[0] + 80, value.at(-1)[1]]) : /** @type {number[]} */ ([200, 200])),
   boxes: context => boxesControl(context),
+  shapes: context => shapesControl(context),
   breaks: context => numberList(context),
   indexes: context => numberList(context),
   "script-place": context => TYPES.json(context),
@@ -190,6 +191,26 @@ const TYPES = {
     return {node: line.node, refresh() { line.refresh(); fill(input, get() === undefined ? "" : JSON.stringify(get())); }};
   },
 };
+
+/** Traced shapes: a button to trace one, and a row for each. @param {Context} context @returns {Control} */
+function shapesControl({session, field, id, get}) {
+  const adding = button({text: labelOf(field), title: field.help, press: () => session.draw({field: field.name, id})}), words = /** @type {Element} */ (adding.lastElementChild);
+  const list = h("ul", {class: "ed-shapes"}), hint = h("p", {class: "ed-hint"});
+  return {node: h("div", {class: "ed-stack ed-tracing"}, adding, list, hint), refresh() {
+    const shapes = /** @type {any[]} */ (get() ?? []);
+    words.textContent = shapes.length ? "Trace another area" : labelOf(field);
+    while (list.children.length > shapes.length) list.lastElementChild?.remove();
+    while (list.children.length < shapes.length) {
+      const i = list.children.length;
+      list.append(h("li", {class: "ed-buttons"}, h("span", {}, `Area ${i + 1}`),
+        button({text: "Edit points", press: () => editShape(session, session.shape === i ? null : i)}),
+        button({icon: "remove", title: `Remove area ${i + 1}`, press: () => { if (id !== null) removeShape(session, id, i); }})));
+    }
+    [...list.children].forEach((row, i) => row.querySelector("button")?.setAttribute("aria-pressed", String(session.shape === i)));
+    hint.textContent = session.shape !== null ? "Drag a point to move it, or the middle of an edge to add one. Press Esc when you're done." : "";
+    hint.hidden = !hint.textContent;
+  }};
+}
 
 /** What page a layout is for can be seen, but not changed. @param {Context} context @returns {Control} */
 function fixed({field, get}) {

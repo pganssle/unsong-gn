@@ -5,7 +5,7 @@
 /** @import {Canvas} from "./canvas.js" */
 /** @import {Panel} from "./panel.js" */
 import {settings as viewer} from "../store.js";
-import {addItem, addTail, join, nudge, remove, reorder, step, straighten, turn, unjoin} from "./actions.js";
+import {addItem, addTail, editShape, finishTrace, join, nudge, remove, reorder, step, straighten, turn, unjoin} from "./actions.js";
 import {copy, duplicate, paste, pasteStyle} from "./copying.js";
 
 const ARROWS = /** @type {Record<string, Point>} */ ({ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1]});
@@ -19,6 +19,7 @@ export function makeKeys({session, canvas, panel, addCheckpoint, compare}) {
     if (session.cancel()) return true;
     if (session.drawing) { session.draw(null); return true; }
     if (session.several) { session.selectSeveral(false); return true; }
+    if (session.shape !== null) { editShape(session, null); return true; }
     if (!chosen()) return false;
     session.select([]);
     return true;
@@ -33,9 +34,16 @@ export function makeKeys({session, canvas, panel, addCheckpoint, compare}) {
     return true;
   };
 
+  /** Delete what is selected, or the last point of a shape that is being traced. */
+  const erase = () => {
+    if (session.tracing) { session.trace = session.trace.slice(0, -1); session.show(false); return true; }
+    return chosen() && (remove(session), true);
+  };
+
   /** @type {Record<string, () => boolean | void>} */
   const plain = {
-    Escape: escape, Delete: () => chosen() && (remove(session), true), Backspace: () => chosen() && (remove(session), true), Enter: () => {
+    Escape: escape, Delete: erase, Backspace: erase, Enter: () => {
+      if (session.tracing) { finishTrace(session); return true; }
       const kind = session.drawing?.kind;
       if (!kind) return panel.editWords();
       session.draw(null);

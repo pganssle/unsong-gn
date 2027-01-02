@@ -1,7 +1,7 @@
 // @ts-check
 // What is being edited, what the engine says about it, and what is selected. The stage and the panel show this, and
 // pointer.js, keys.js and actions.js change it.
-/** @import {Box, Engine, Entry, Field, ItemInfo, Note, Pane, RawItem, Scene, Schema, Snapshot} from "./types.js" */
+/** @import {Box, Engine, Entry, Field, ItemInfo, Note, Pane, Point, RawItem, Scene, Schema, Snapshot} from "./types.js" */
 import {touches} from "./geometry.js";
 import {History, layoutOf, withItems, withPage} from "./model.js";
 import {scriptLines} from "./wording.js";
@@ -44,6 +44,9 @@ export class Session {
     this.showRegions = false;
     this.snapping = true;
     /** Lines that show what a drag snapped to. @type {readonly import("./snapping.js").Guide[]} */ this.guides = [];
+    /** The shape of the selected item whose points can be moved, by its number in "behind". @type {number | null} */ this.shape = null;
+    /** The points of the shape that is being traced. @type {readonly Point[]} */ this.trace = [];
+    /** Where the pointer is while a shape is being traced point by point. @type {Point | null} */ this.hover = null;
     /** The rectangle that is being drawn. @type {Box | null} */ this.marquee = null;
     this.fresh = 0;  // for the names of new items
     this.checked = 0;
@@ -64,6 +67,9 @@ export class Session {
   raw(id) { return this.entry(id)?.raw ?? {voice: "", at: [0, 0]}; }
   /** The only selected item, or null. */
   get only() { return this.selected.length === 1 ? this.selected[0] : null; }
+
+  /** The field that a shape is being traced for, or null. */
+  get tracing() { const {field} = this.drawing ?? {}; return field && this.fields.get(field)?.type === "shapes" ? field : null; }
 
   /** @param {string} name */
   voice(name) { return this.schema.voices.find(voice => voice.name === name); }
@@ -178,6 +184,7 @@ export class Session {
   settle() {
     this.selected = this.selected.filter(id => this.entry(id));
     if (this.region && !this.regionBox(this.region)) this.region = null;
+    if (!this.only || !this.raw(this.only).behind?.[this.shape ?? 0]) this.shape = null;
     this.measure();
     this.show(false);
   }
@@ -195,6 +202,7 @@ export class Session {
   select(ids, handle = "body") {
     this.selected = ids;
     this.region = null;
+    this.shape = null;
     this.handle = handle;
     this.show(false);
   }
@@ -205,13 +213,14 @@ export class Session {
   /** @param {boolean} on */
   selectSeveral(on) {
     this.several = on;
-    if (on) { this.region = null; this.drawing = null; this.pane.suspendPan(false); }
+    if (on) { this.region = null; this.shape = null; this.trace = []; this.drawing = null; this.pane.suspendPan(false); }
     this.show(false);
   }
 
   /** @param {Region | null} region */
   selectRegion(region) {
     this.region = region;
+    this.shape = null;
     this.selected = region?.id ? [region.id] : [];
     this.handle = "body";
     this.show(false);
@@ -220,6 +229,9 @@ export class Session {
   /** @param {Drawing | null} drawing */
   draw(drawing) {
     this.drawing = drawing;
+    this.shape = null;
+    this.trace = [];
+    this.hover = null;
     if (drawing) this.several = false;
     this.pane.suspendPan(Boolean(drawing));
     this.show(false);

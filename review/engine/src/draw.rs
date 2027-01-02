@@ -134,6 +134,16 @@ impl Ops {
         }
     }
 
+    /// Where the art is in front of everything that was painted so far.
+    pub fn behind<'a>(&mut self, shapes: impl Iterator<Item = &'a Vec<Point>>) {
+        let mut d = Path::default();
+        // All the same way round, so that shapes that overlap don't cancel out.
+        shapes.for_each(|shape| d.polygon(&path::turned_alike(shape.clone())));
+        if self.start("behind", &d) {
+            self.0.push('}');
+        }
+    }
+
     pub fn into_text(self) -> String {
         self.0
     }

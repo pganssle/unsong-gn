@@ -8,7 +8,7 @@
 /** @import {Handle, Modifiers, Subject} from "./handles.js" */
 /** @import {Canvas} from "./canvas.js" */
 /** @import {Guide, Lines} from "./snapping.js" */
-import {addItem, addRegion, heldOnPage, placeRegion, unjoin} from "./actions.js";
+import {addItem, addRegion, finishTrace, heldOnPage, placeRegion, unjoin} from "./actions.js";
 import {h} from "./dom.js";
 import {add, around, between, centre, minus, touches} from "./geometry.js";
 import {LEAST_REGION, boxHandles, movedBy, reshaped} from "./handles.js";
@@ -17,7 +17,7 @@ import {linesFor, snapped} from "./snapping.js";
 /** Kinds whose position is their top left corner. The position of the others is their centre. */
 const CORNERED = new Set(["caption", "voiceover", "verse", "scripture"]);
 
-/** @typedef {{move(point: Point, how: Modifiers): void, end?(moved: boolean): void, cancel?(): void}} Gesture */
+/** @typedef {{each?(point: Point): void, move(point: Point, how: Modifiers): void, end?(moved: boolean): void, cancel?(): void}} Gesture */
 
 /** @param {Session} session @param {Canvas} canvas @param {{editWords: () => void}} options @returns {() => void} a function that stops listening */
 export function listen(session, canvas, {editWords}) {
@@ -29,6 +29,10 @@ export function listen(session, canvas, {editWords}) {
   const carried = h("div", {class: "ed-carried", hidden: true});
   element.append(carried);
   const carry = (/** @type {PointerEvent} */ event) => {
+    if (session.tracing && session.trace.length && !gesture) {
+      session.hover = event.type === "pointerleave" || event.pointerType === "touch" ? null : pane.toPage(event);
+      canvas.showOutlines([], null);
+    }
     const kind = session.drawing?.kind, box = kind && element.getBoundingClientRect();
     carried.hidden = !kind || event.type === "pointerleave" || event.pointerType === "touch";
     if (!kind || !box) return;
@@ -143,6 +147,29 @@ export function listen(session, canvas, {editWords}) {
     };
   };
 
+  /** Trace a shape: a drag draws its outline, and each click adds a point. @param {PointerEvent} event @returns {Gesture} */
+  const traceShape = event => {
+    const start = pane.toPage(event), before = session.trace, near = (event.pointerType === "touch" ? 22 : 10) / pane.scale;
+    const far = (/** @type {Point} */ a, /** @type {Point} */ b) => Math.hypot(...minus(a, b));
+    const closes = before.length > 2 && far(start, before[0]) < near;
+    session.hover = null;
+    if (!closes) session.trace = [...before, start];
+    session.show(true);
+    return {
+      // Every move counts here, and not only the last one in each frame.
+      each(point) { if (!closes && far(point, session.trace[session.trace.length - 1]) * pane.scale > 2) session.trace = [...session.trace, point]; },
+      move() { session.show(true); },
+      end(moved) {
+        // A drag from the start is a whole outline. Something shorter was meant as a click.
+        const reach = Math.max(...session.trace.map(point => far(point, start)));
+        const outlined = moved && !before.length && reach > 2 * near;
+        if (!before.length && !outlined) session.trace = [start];
+        if (!((closes || outlined) && finishTrace(session))) session.show(false);
+      },
+      cancel() { session.trace = before; },
+    };
+  };
+
   const onPress = (/** @type {PointerEvent} */ event) => {
     if (gesture) {
       // A second finger means that the user wants to zoom, not to drag.
@@ -153,6 +180,7 @@ export function listen(session, canvas, {editWords}) {
     const target = /** @type {Element} */ (event.target), many = event.shiftKey || event.ctrlKey || event.metaKey;
     if (session.drawing) {
       const {field, id, kind} = session.drawing;
+      if (session.tracing) return begin(event, traceShape(event));
       if (kind) {
         const at = pane.toPage(event);
         begin(event, {move() {}, end() {
@@ -191,6 +219,8 @@ export function listen(session, canvas, {editWords}) {
         begin(event, {move() {}, end(moved) { if (!moved) session.toggle(id); }});
         return;
       }
+      // While its points are being moved, a slip shouldn't move the item.
+      if (session.shape !== null && session.only === id) return event.preventDefault();
       if (!session.selected.includes(id) || session.region) session.select([id]); else session.handle = "body";
       if (!session.readOnly) begin(event, moveItems(event, id)); else event.preventDefault();
       return;
@@ -223,6 +253,7 @@ export function listen(session, canvas, {editWords}) {
     const far = Math.hypot(event.clientX - gesture.from[0], event.clientY - gesture.from[1]);
     if (!gesture.moved && far < (gesture.coarse ? 8 : 3)) return;
     gesture.moved = true;
+    if (gesture.each) for (const part of event.getCoalescedEvents?.() ?? [event]) gesture.each(pane.toPage(part));
     latest = event;
     frame ||= requestAnimationFrame(work);
   };
@@ -236,6 +267,11 @@ export function listen(session, canvas, {editWords}) {
   const onCancel = (/** @type {PointerEvent} */ event) => { if (gesture?.id === event.pointerId) finish(false); pressed = null; };
   const onLost = (/** @type {PointerEvent} */ event) => { if (gesture?.id === event.pointerId) finish(true); };
   const onDouble = (/** @type {MouseEvent} */ event) => {
+    if (session.tracing) {
+      event.preventDefault();
+      finishTrace(session);
+      return;
+    }
     if (!/** @type {Element} */ (event.target).closest?.("[data-id], [data-handle], [data-region]")) return;
     event.preventDefault();  // the viewer would zoom
     if (session.only && !session.region) editWords();
