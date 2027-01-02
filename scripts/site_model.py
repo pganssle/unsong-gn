@@ -1,4 +1,4 @@
-"""What the site's pages are made from, and the pieces of HTML that don't depend on its design."""
+"""Data model and shared HTML fragments for the site."""
 
 from __future__ import annotations
 
@@ -15,7 +15,7 @@ FORMATS: Final = {
     "pdf": "for computers and printing",
     "cbz": "for comic reader apps",
 }
-"""Every format in the order to offer it, with a hint for people who don't know it."""
+"""Download formats in display order, with short descriptions."""
 FEED_LINKS: Final = (("pages.xml", "pages"), ("chapters.xml", "issues"), ("books.xml", "books"))
 BOOK_URL: Final = "https://unsongbook.com/"
 DESCRIPTION: Final = "An unofficial, non-commercial graphic novel of Scott Alexander's Unsong. Read it free online or download it."
@@ -94,7 +94,7 @@ class Site:
 
     @property
     def latest(self) -> Entry | None:
-        """The furthest issue in the story. The one released last may be a correction to an old one."""
+        """The latest issue in story order (the most recently released one may be a revision to an earlier issue)."""
         return self.issues[-1] if self.issues else None
 
     def book_of(self, issue: release_manifest.Artifact) -> Book | None:
@@ -126,9 +126,9 @@ def readable_size(size: int) -> str:
 
 
 def render_downloads(entry: Entry) -> str:
-    """Render a list of an entry's files that says what each is for."""
+    """Render an entry's download links with format descriptions."""
     if not entry.files:
-        return '<p class="no-files">The files are made when this is released.</p>'
+        return '<p class="no-files">Download files are generated on release.</p>'
     items = "".join(
         f'<li><a href="{html.escape(entry.release.file_url(file))}"><b>{file.format.upper()}</b> '
         f"<span>{FORMATS[file.format]}</span> <small>{readable_size(file.size)}</small></a></li>"
@@ -158,13 +158,13 @@ def render_version(entry: Entry) -> str:
 
 
 def render_feeds(site: Site, root: str) -> str:
-    """Link to the feeds. A pull request's draft has none of its own, so it links to the public ones."""
+    """Render RSS feed links. Pull request previews link to the public feeds."""
     base = release_manifest.SITE_URL if site.preview else root
     return ", ".join(f'<a href="{base}{path}">{name}</a>' for path, name in FEED_LINKS)
 
 
 def render_banner(site: Site, root: str) -> str:
-    """Render the notice at the top of a pull request's draft."""
+    """Render the banner at the top of a pull request preview."""
     if not site.preview:
         return ""
     summary = html.escape(site.changes)

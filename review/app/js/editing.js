@@ -62,7 +62,7 @@ export class Editing {
 
   /** Why a page can't be edited, or "". @param {Page} page */
   whyNot(page) {
-    if (this.source.data.engineError) return `The caption editor failed to build: ${this.source.data.engineError}`;
+    if (this.source.data.engineError) return `The lettering editor failed to build: ${this.source.data.engineError}`;
     if (!page.after) return "This page was removed.";
     if (page.outdated) return "This is an older version. Compare with the latest version to edit its lettering.";
     if (!page.layout?.after || !page.details) return "This page has no layout file, so its lettering can't be edited.";
@@ -161,7 +161,7 @@ export class Editing {
       this.body.replaceChildren(h("p", { class: "empty" }, reason));
       return;
     }
-    this.body.replaceChildren(h("p", { class: "empty" }, "Loading the caption editor…"));
+    this.body.replaceChildren(h("p", { class: "empty" }, "Loading lettering editor…"));
     try {
       const [{ engine, mountEditor }, details] = await Promise.all([loadTools(), this.source.getDetails(page)]);
       // Somebody who leafs on doesn't want the editor of the page before.
@@ -196,7 +196,7 @@ export class Editing {
       if (turn !== this.turn) return;
       console.warn(error);
       this.body.replaceChildren(
-        h("p", { class: "notice" }, `The caption editor failed to load: ${error instanceof Error ? error.message : error}`),
+        h("p", { class: "notice" }, `The lettering editor failed to load: ${error instanceof Error ? error.message : error}`),
         h("button", { type: "button", class: "button", onclick: () => this.start(page, guest) }, "Try again"),
       );
     }
@@ -231,7 +231,7 @@ export class Editing {
     this.head.replaceChildren(
       h("h2", null, page.label),
       h("p", { class: "page-note" }, layout ? `${plural(layout.changes.length, "lettering edit")}, saved with your review` : "Edits are saved with your review"),
-      ...(layout && !this.guest ? [h("button", { type: "button", class: "button", title: "Go back to the lettering in the file", onclick: () => this.discard(page) }, "Discard edits")] : []),
+      ...(layout && !this.guest ? [h("button", { type: "button", class: "button", title: "Revert to the lettering in the file", onclick: () => this.discard(page) }, "Discard edits")] : []),
       ...(others.length ? [whose] : []),
       ...(canSave
         ? [

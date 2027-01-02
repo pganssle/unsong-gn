@@ -142,11 +142,11 @@ def test_shows_the_working_folder_first(repo: pathlib.Path, client: Client) -> N
     script = client.get(f"{app}js/main.js")
     assert script.body == b"one" and script.headers["content-type"] == "text/javascript"
     engine = client.get(f"{app}engine.wasm")
-    assert engine.status == 503 and "source code is missing" in engine.json["error"]
+    assert engine.status == 503 and "source files are missing" in engine.json["error"]
 
     review = client.get("/review.json?base=main&head=WORKTREE").json
     assert review["local"] == {"refs": "refs?base=main&head=WORKTREE", "save": "save", "fonts": "fonts"}
-    assert "source code is missing" in review["engineError"]
+    assert "source files are missing" in review["engineError"]
     (changed,) = review["pages"]
     assert client.get(f"/{changed['after']['thumb']}").headers["content-type"] == "image/webp"
     for side, color in (("before", (255, 0, 0)), ("after", (0, 128, 0))):
@@ -226,7 +226,7 @@ def test_refs(client: Client, github: pathlib.Path, has_github: bool) -> None:
     assert refs["current"] == {"base": "main", "head": "work", "direct": False, "pull": None}
     groups = {group["label"]: group["options"] for group in refs["groups"]}
     assert {option["ref"] for option in groups["Branches"]} == {"main", "work"}
-    assert groups["This computer"][0]["ref"] == "WORKTREE"
+    assert groups["Local"][0]["ref"] == "WORKTREE"
     assert "<change>" in groups["Recent commits"][0]["label"]
     assert ("Pull requests" in groups) is has_github
     if has_github:

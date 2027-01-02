@@ -387,9 +387,9 @@ LINES = {"voice": "speech", "at": [1, 2], "lines": ["OLD WORDS"]}
         ({**LINES, "stands_for": "First"}, "OTHER WORDS", {"lines": ["OTHER WORDS"], "stands_for": "First"}),
         ({**LINES, "stands_for": "First"}, "FIRST", {"lines": ["FIRST"]}),
         ({**LINES, "stands_for": ""}, "MORE", {"lines": ["MORE"], "stands_for": ""}),
-        (LINES, "\n ", "at least one word"),
-        (LINES, "*OLD\nWORDS*", "no partner"),
-        (LINES, "OLD\n**", "no words"),
+        (LINES, "\n ", "Enter some text"),
+        (LINES, "*OLD\nWORDS*", "Unmatched * or _"),
+        (LINES, "OLD\n**", "Empty line"),
         ({**LINES, "voice": "uriel"}, "A * B", {"lines": ["A * B"], "stands_for": "OLD WORDS"}),
     ],
 )
@@ -655,7 +655,7 @@ def test_a_file_changed_by_another_program_is_not_overwritten(client: Client) ->
     changed = path.read_bytes()
     status, answer = client.save(MOVE, version=version)
     assert status == 409
-    assert "Another program changed page.json" in answer["error"]
+    assert "page.json was modified on disk" in answer["error"]
     assert path.read_bytes() == changed
 
 

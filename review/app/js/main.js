@@ -40,7 +40,7 @@ const TOOLS = [
 ];
 
 const SHORTCUTS = [
-  ["Pages", [["J / K", "Next, previous page"], ["U", "Next unreviewed page"], ["G", "Approve and go to next"], ["X", "Request changes and go to next"], ["Shift+G / X", "Approve or request changes only"], ["Ctrl+click", "Select pages in the list"], ["Shift+click", "Select a range of pages"]]],
+  ["Pages", [["J / K", "Next, previous page"], ["U", "Next unreviewed page"], ["G", "Approve and go to next"], ["X", "Request changes and go to next"], ["Shift+G / X", "Approve or request changes without advancing"], ["Ctrl+click", "Select pages in the list"], ["Shift+click", "Select a range of pages"]]],
   ["Comparing", [["1", "Single page; press again to flip, hold to peek"], ["2 3 4 5", "Side by side, swipe, overlay, differences"], ["N / Shift+N", "Next, previous change"], ["R", "Outline changes"], ["+ / -", "Zoom"], ["0 / 9 / 8", "Fit page, fit width, actual size"], ["Space, or middle button", "Pan"]]],
   ["Marks", [["V C B O", "Select, pin, box, ellipse"], ["A L D T", "Arrow, line, pen, text"], ["Enter", "Edit comment, or place a mark at the center"], ["Arrow keys", "Move mark or pan (Shift: faster, Alt: resize)"], ["Shift while drawing", "Square, circle or 15° steps"], ["Shift+click with Pin", "Add to the selected comment"], ["Delete", "Delete mark"], ["Ctrl+Z / Ctrl+Shift+Z", "Undo, redo"]]],
   ["Comments", [["M", "Comment on the whole page"], ["] / [", "Next, previous comment"], ["Esc or Ctrl+Enter", "Finish editing"], ["H", "Show or hide marks"]]],
@@ -286,7 +286,7 @@ class App {
       item("Add caption", () => this.addLettering()),
       item("Reviews", () => this.openReviews()),
       this.readerLink,
-      this.data.site && h("a", { href: this.source.resolve(this.data.site), target: "_blank", rel: "noopener", onclick: close }, "Open draft site"),
+      this.data.site && h("a", { href: this.source.resolve(this.data.site), target: "_blank", rel: "noopener", onclick: close }, "Open preview site"),
       h("hr"),
       choice("Theme", "theme", "auto", [["auto", "System"], ["light", "Light"], ["dark", "Dark"]], applyTheme),
       choice("Mouse wheel", "wheel", "auto", [["auto", "Auto"], ["zoom", "Zoom"], ["pan", "Scroll"]], (value) => (this.stage.wheel = /** @type {any} */ (value))),
@@ -500,7 +500,7 @@ class App {
       let found = comment ? await github.readComment(this.data, comment) : await posted();
       // The review may have been posted since the last answer from GitHub.
       if (!found.length && !comment) found = await posted(true);
-      if (!found.length) toast("That review wasn't found in the pull request's comments.");
+      if (!found.length) toast("Review not found in the pull request comments.");
       for (const each of found) this.addGuest(each, true);
       if (found.length) this.showFirst(found[0].review, index >= 0);
     } catch (error) {
@@ -905,10 +905,10 @@ class App {
       this.saved.title = reason ?? "";
       if (!this.saved.querySelector("button")) {
         this.saved.replaceChildren("Not saved. ", h("button", { type: "button", class: "link", onclick: async () => (await import("./share.js")).downloadReview(this.store) }, "Download review"));
-        toast(`Your review isn't being saved. ${reason}`);
+        toast(`Could not save your review. ${reason}`);
       }
     } else {
-      this.saved.title = "Saved in this browser. Use Share to send it.";
+      this.saved.title = "Saved locally in this browser. Use Share to post or export it.";
       this.saved.textContent = state === "waiting" ? "Saving…" : isEmpty(this.store.review) ? "" : "Saved";
     }
   }

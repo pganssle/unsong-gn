@@ -83,7 +83,7 @@ export async function reviewsOf(data, commit) {
 export async function compareVersions(whole, store, search) {
   const { from, to } = versionsIn(search) ?? { from: null, to: null };
   const { data } = whole;
-  for (const commit of [from, to]) if (commit && !COMMIT.test(commit)) throw new Error("The address has an invalid commit.");
+  for (const commit of [from, to]) if (commit && !COMMIT.test(commit)) throw new Error("Invalid commit hash in URL.");
   const [older, newer, posted] = await Promise.all([
     from ? readVersion(data.repository, from) : null,
     to ? readVersion(data.repository, to) : null,
@@ -178,7 +178,7 @@ export function versionChoices(source, store) {
       h("h3", null, "Changes since a review"),
       reviewed.size
         ? h("div", { class: "pull-list" }, ...[...reviewed].map(([commit, text]) => choice(addressOf({ from: commit }), text, commit.slice(0, 7), now?.from === commit && !now.to)))
-        : h("p", { class: "hint" }, "Nothing has changed since the last review, or nobody has posted one."),
+        : h("p", { class: "hint" }, "No earlier reviewed versions found, or nothing has changed since the last review."),
       h("h3", null, "Other versions"),
       h(
         "form",

@@ -75,7 +75,7 @@ export async function fetchJson(url, options) {
 export async function loadSource(url) {
   const absolute = new URL(url, document.baseURI).href;
   const data = await fetchJson(absolute);
-  if (data.format !== "unsong-review-data/1") throw new Error("review.json is in a format that this version of the tool doesn't know.");
+  if (data.format !== "unsong-review-data/1") throw new Error("Unsupported review.json format version.");
   return new Source(data, absolute);
 }
 
@@ -90,11 +90,11 @@ export function describeStatus(page) {
     case "removed":
       return "Removed page";
     case "moved":
-      return `Moved from ${page.movedFrom ?? "another page"}, not changed`;
+      return `Moved from ${page.movedFrom ?? "another page"} (unchanged)`;
     case "lettering":
       return "Layout or clean art changed, finished page did not";
     case "same":
-      return "Not changed since that version";
+      return "Unchanged since that version";
     default:
       return "Changed page";
   }

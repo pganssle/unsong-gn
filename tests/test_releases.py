@@ -259,8 +259,8 @@ def test_publish_says_when_only_the_site_failed(
     [
         ("empty", "Nothing has been prepared"),
         ("uncommitted", "Commit and push"),
-        ("unpushed", "isn't the tip of main"),
-        ("damaged", "isn't the file that was prepared"),
+        ("unpushed", "HEAD does not match origin/main"),
+        ("damaged", "does not match the prepared checksum"),
         ("skipped", "never published"),
     ],
 )
@@ -629,7 +629,7 @@ def test_deploy_builds_a_preview_of_each_pull_request(
     assert [(page["id"], page["status"]) for page in review["pages"]] == [
         ("ch002/page-001", "changed"), ("ch002/page-002", "added")
     ]
-    assert "source code is missing" in review["engineError"]
+    assert "source files are missing" in review["engineError"]
     assert review["pull"]["title"] == "<PR 1>"
     # The merged commits only exist during the build, so it names the ones that were pushed.
     assert review["head"] == {"commit": pulls[0]["headRefOid"], "label": "pr-1"}

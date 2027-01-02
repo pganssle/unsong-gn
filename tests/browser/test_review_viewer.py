@@ -538,12 +538,12 @@ def test_warns_about_pictures_that_changed_since(context: Any, page: Any, site: 
     other.goto(site)
     ready(other)
     assert other.get_by_text("This page has changed since you reviewed it").is_visible()
-    assert other.locator(".card").get_by_text("The page has changed since this comment").is_visible()
+    assert other.locator(".card").get_by_text("This page has changed since this comment was written").is_visible()
     assert "0 of 4 reviewed" in other.locator(".progress").inner_text()
     other.keyboard.press("Shift+G")
     # The verdict is about the new picture, but the comment is still about the old one.
     assert "1 of 4 reviewed" in other.locator(".progress").inner_text()
-    assert other.locator(".card").get_by_text("The page has changed since this comment").is_visible()
+    assert other.locator(".card").get_by_text("This page has changed since this comment was written").is_visible()
     assert comments(saved(other))[0]["blob"] == "c" * 40
 
 
@@ -629,7 +629,7 @@ def test_compares_two_chosen_commits(context: Any, site: str, reviewed_before: M
     page.locator(".pane").nth(1).locator(f'.picture img[src*="{OLD}"]').first.wait_for()
 
 
-@pytest.mark.parametrize("version, message", [("nonsense", "invalid commit"), (OLD, "doesn't have that version any more")])
+@pytest.mark.parametrize("version, message", [("nonsense", "Invalid commit"), (OLD, "no longer available on GitHub")])
 def test_says_when_a_version_cant_be_had(context: Any, site: str, version: str, message: str) -> None:
     context.route("https://api.github.com/**", lambda route: route.fulfill(status=404, json={}) if "/git/trees/" in route.request.url else route.fulfill(json=[]))
     page = context.new_page()

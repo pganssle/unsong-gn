@@ -31,7 +31,7 @@ jobs:
           - name: Review tool in a browser
             target: test-browser
             rust: true
-          # Whatever the others leave out, so that a new file can't be forgotten.
+          # Run any remaining test files so newly added tests aren't missed.
           - name: Other tests
             tests: >-
               tests --ignore=tests/test_releases.py --ignore=tests/test_lettering_editor.py
@@ -89,8 +89,8 @@ jobs:
         shell: bash
         run: |
           make ${{ matrix.target || 'test' }} TESTS='${{ matrix.tests }}' PYTEST_FLAGS=-rs | tee "$RUNNER_TEMP/tests.log"
-          # Tests are skipped if a program they need is missing. Here that's a mistake in this file.
-          # The page number test has nothing to do if no chapter changed.
+          # Tests skip when a required tool is missing; in CI that indicates a workflow setup bug.
+          # The page-number test has no parameters when no chapter changed.
           if grep '^SKIPPED' "$RUNNER_TEMP/tests.log" | grep -v 'got empty parameter set'; then
             echo '::error::Some tests were skipped.'
             exit 1

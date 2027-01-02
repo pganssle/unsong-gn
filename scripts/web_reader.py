@@ -1,8 +1,7 @@
-"""Work out the pages of the comic and make web-sized images of them.
+"""Collect released comic pages and generate web-sized WebP images for them.
 
-The images are made from the exact pages in the
-latest release, which ``releases.json`` identifies by git blob. Work that has
-been committed but not released can't appear here.
+Images are built from the exact git blobs recorded in ``releases.json``, so
+committed but unreleased changes are never included.
 """
 
 from __future__ import annotations
@@ -49,7 +48,7 @@ def image_path(blob: str, kind: ImageKind = FINISHED) -> str:
 
 
 def web_size(width: int, height: int, kind: ImageKind = FINISHED) -> tuple[int, int]:
-    """Return the size of the web copy of a picture."""
+    """Return the resized dimensions for a web image."""
     if width <= kind.width:
         return width, height
     return kind.width, round(height * kind.width / width)
@@ -223,9 +222,9 @@ def write_thumb(folder: pathlib.Path, blob: str) -> pathlib.Path:
 
 
 def remove_unused_images(output_dir: pathlib.Path) -> None:
-    """Delete images from earlier builds that nothing in the site mentions.
+    """Delete cached images from earlier builds that are no longer referenced.
 
-    Reviews list their images in JSON files.
+    Reviews reference their images from JSON files.
     """
     used = {
         name

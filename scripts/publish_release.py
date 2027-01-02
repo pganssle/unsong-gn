@@ -49,7 +49,7 @@ PLAN_PATHS: Final = tuple(path.relative_to(build_release.REPO_ROOT) for _, path 
 
 
 class ReleaseError(Exception):
-    """A problem the person running the command needs to fix."""
+    """User-facing error raised when a release step cannot proceed."""
 
 
 @dataclasses.dataclass(frozen=True)
@@ -390,7 +390,7 @@ def publish(root: pathlib.Path) -> release_manifest.Release:
     head = run(root, "git", "rev-parse", "HEAD").decode().strip()
     remote = run(root, "git", "ls-remote", "origin", "refs/heads/main").decode().split()
     if not remote or remote[0] != head:
-        raise ReleaseError("The current commit isn't the tip of main on GitHub. Merge and push first.")
+        raise ReleaseError("HEAD does not match origin/main. Merge and push before publishing.")
 
     remote_tags = {
         line.split("refs/tags/", 1)[1]
@@ -406,7 +406,7 @@ def publish(root: pathlib.Path) -> release_manifest.Release:
     files = [(release_dir / file.name, file) for artifact in release.artifacts for file in artifact.files]
     for path, file in files:
         if not path.is_file() or file_hash(path) != file.sha256:
-            raise ReleaseError(f"{path.relative_to(root)} is missing or isn't the file that was prepared.")
+            raise ReleaseError(f"{path.relative_to(root)} is missing or does not match the prepared checksum.")
 
     # gh uploads to a hidden draft and publishes it at the end, so this sends one notification.
     run(

@@ -62,13 +62,13 @@ export async function openPicker(source, store) {
     },
     base.element,
     head.element,
-    h("p", { class: "hint" }, "Branch, tag or commit. WORKTREE means your uncommitted files."),
+    h("p", { class: "hint" }, "Branch, tag, or commit (use WORKTREE for uncommitted local files)."),
     h("label", { class: "check" }, direct, h("span", null, "Compare directly instead of from the merge base")),
     h("button", { type: "submit", class: "button button-main" }, "Compare"),
   );
   body.replaceChildren(
     choices,
-    source.data.pull ? h("details", null, h("summary", null, "Compare other branches or files on this computer"), form) : form,
+    source.data.pull ? h("details", null, h("summary", null, "Compare other local branches or files"), form) : form,
     ...(pulls.length
       ? [
           h("h3", null, "Open pull requests"),

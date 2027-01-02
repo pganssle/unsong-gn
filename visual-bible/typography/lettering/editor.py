@@ -58,7 +58,7 @@ HERE: Final = pathlib.Path(__file__).resolve().parent
 HOST: Final = "127.0.0.1"
 LONGEST_REQUEST: Final = 1_000_000
 LONGEST_TEXT: Final = 2000
-OUTDATED: Final = "The editor's own files have changed since it started. Restart it to use the new version."
+OUTDATED: Final = "The editor files changed on disk. Restart the editor to use the new version."
 GOOD_WIDTH: Final[Mapping[str, float]] = {"caption": 560, "voiceover": 560}  # of a line, when the editor has to choose the breaks
 WIDEST_TAIL: Final = 400
 FURTHEST: Final = 10_000  # no position on a page is further out than this
@@ -229,9 +229,9 @@ REQUIRED: Final = frozenset({"voice", "at"})
 def parse_item(raw: object) -> Mapping[str, Value]:
     """Check a whole item from the browser."""
     if not isinstance(raw, dict) or raw.keys() - EDITABLE.keys() or REQUIRED - raw.keys():
-        raise ValueError("This item can't be used here.")
+        raise ValueError("Invalid layout item.")
     if "lines" not in raw and not {"from", "breaks"} <= raw.keys():
-        raise ValueError("This item has no words.")
+        raise ValueError("Layout item has no text.")
     return {field: EDITABLE[field](value) for field, value in raw.items()}
 
 
@@ -243,7 +243,7 @@ def parse_change(raw: object) -> Change | Removal | Insertion:
             return Removal(item)
         case {"insert": int(item), "value": value} if item >= 0:
             return Insertion(item, parse_item(value))
-    raise ValueError("This change can't be made here.")
+    raise ValueError("Unsupported edit operation.")
 
 
 def skip_space(text: str, position: int) -> int:
@@ -578,7 +578,7 @@ class Editor:
 
     def read(self, name: str, version: str | None = None) -> tuple[str, str]:
         """The text of a layout and its version. Given a version, refuse if the file has changed since."""
-        gone = RequestError(http.HTTPStatus.NOT_FOUND, f"{name}.json isn't in the layouts folder. It may have been moved or deleted.")
+        gone = RequestError(http.HTTPStatus.NOT_FOUND, f"{name}.json was not found in the layouts directory (it may have been moved or deleted).")
         if name not in self.pages():
             raise gone
         try:
@@ -587,7 +587,7 @@ class Editor:
             raise gone from None
         current = hashlib.sha256(data).hexdigest()
         if version is not None and version != current:
-            raise RequestError(http.HTTPStatus.CONFLICT, f"Another program changed {name}.json after you opened it. Your changes are not saved.")
+            raise RequestError(http.HTTPStatus.CONFLICT, f"{name}.json was modified on disk after you opened it; changes were not saved.")
         return data.decode("utf-8"), current
 
     def describe(self, name: str) -> Mapping[str, object]:
@@ -717,17 +717,17 @@ class Handler(http.server.BaseHTTPRequestHandler):
                 return f"image/{path.suffix.lower().removeprefix('.').replace('jpg', 'jpeg')}", path.read_bytes()
             case "font" if name in fonts():
                 return "application/octet-stream", fonts()[name].read_bytes()
-        raise RequestError(http.HTTPStatus.NOT_FOUND, "There is nothing here.")
+        raise RequestError(http.HTTPStatus.NOT_FOUND, "Not found.")
 
     def post(self, area: str, name: str) -> tuple[str, bytes]:
         # Browsers always say which site a POST comes from, so a request that doesn't say is refused too.
         if self.headers.get("Origin") != f"http://{self.headers['Host']}" or self.headers.get("Sec-Fetch-Site", "same-origin") != "same-origin":
-            raise RequestError(http.HTTPStatus.FORBIDDEN, "Changes can only come from the editor itself.")
+            raise RequestError(http.HTTPStatus.FORBIDDEN, "Save requests must originate from the editor page.")
         if self.headers.get_content_type() != "application/json":
             raise RequestError(http.HTTPStatus.UNSUPPORTED_MEDIA_TYPE, "Changes must be sent as JSON.")
         length = self.headers.get("Content-Length", "")
         if not length.isdecimal() or int(length) > LONGEST_REQUEST:
-            raise RequestError(http.HTTPStatus.REQUEST_ENTITY_TOO_LARGE, "That request has no length, or is too long.")
+            raise RequestError(http.HTTPStatus.REQUEST_ENTITY_TOO_LARGE, "Missing or oversized Content-Length header.")
         match json.loads(self.rfile.read(int(length))):
             case {"items": list(items)} if area == "measure":
                 with self.server.editor.lock:
@@ -735,10 +735,10 @@ class Handler(http.server.BaseHTTPRequestHandler):
             case {"version": str(version), "changes": list(raw)}:
                 changes = tuple(map(parse_change, raw))
             case _:
-                raise ValueError("That request is incomplete.")
+                raise ValueError("Incomplete request.")
         actions = {"save": self.server.editor.save, "preview": self.server.editor.preview}
         if area not in actions:
-            raise RequestError(http.HTTPStatus.NOT_FOUND, "There is nothing here.")
+            raise RequestError(http.HTTPStatus.NOT_FOUND, "Not found.")
         with self.server.editor.lock:
             return as_json(actions[area](name, version, changes))
 

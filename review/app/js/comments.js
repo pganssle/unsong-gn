@@ -211,7 +211,7 @@ export class CommentPanel {
       },
     });
     const old = h("button", { type: "button", class: "link" });
-    const notice = h("p", { class: "notice", hidden: true }, h("span", null, "The page has changed since this comment. "), old);
+    const notice = h("p", { class: "notice", hidden: true }, h("span", null, "This page has changed since this comment was written. "), old);
     const resolve = iconButton("resolve", "Mark as resolved", () => store.editComment(page, id, ({ resolved, ...comment }) => (resolved ? comment : { ...comment, resolved: true })));
     const add = iconButton("addmark", "Add another mark", () => {
       this.adding = this.adding === id ? null : id;
@@ -302,7 +302,7 @@ export class CommentPanel {
               h("p", { class: comment.text ? "" : "empty" }, commentText(comment)),
             ),
           ),
-          entry.layout && h("p", { class: "empty" }, `${plural(entry.layout.changes.length, "lettering edit")}. Choose Edit lettering to view.`),
+          entry.layout && h("p", { class: "empty" }, `${plural(entry.layout.changes.length, "lettering edit")}. Open Edit lettering to view.`),
         );
       });
     this.others.replaceChildren(...sections);

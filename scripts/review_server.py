@@ -7,17 +7,19 @@
 #   "pillow",
 # ]
 # ///
-"""Review the changes between any two versions of the comic in the browser.
+"""Serve the comic review tool locally to compare any two revisions in a browser.
 
-  review_server.py                  the working folder, compared with origin/main
-  review_server.py main my-branch   any two branches, tags or commits
+  review_server.py                  uncommitted working tree vs. origin/main
+  review_server.py main my-branch   any two branches, tags, or commits
   review_server.py --pull 24        an open pull request
 
-Like a pull request, this shows what changed since the two split. ``--direct`` compares
-the two as they are. The page can switch to other versions while this runs.
+By default this compares from the merge base, matching pull request diffs;
+pass ``--direct`` to compare the two revisions directly. You can switch
+revisions from the browser without restarting.
 
-It serves this computer only. Images are made when the page asks for them and kept in
-``output/review-cache/``. The page and its engine are built again when their source changes.
+Listens on localhost only. Images are generated on demand and cached under
+``output/review-cache/``, and the app and WebAssembly engine rebuild
+automatically when their sources change.
 """
 
 from __future__ import annotations
@@ -123,7 +125,7 @@ class Choice:
         fields = dict(urllib.parse.parse_qsl(query))
         if pull := fields.get("pull"):
             if not pull.isdecimal():
-                raise RequestError(http.HTTPStatus.BAD_REQUEST, "That isn't the number of a pull request.")
+                raise RequestError(http.HTTPStatus.BAD_REQUEST, "Invalid pull request number.")
             return cls(pull=int(pull))
         if not {"base", "head"} & fields.keys():
             return default
@@ -221,11 +223,11 @@ class Reviewer:
                 ("gh", *arguments), cwd=self.root, capture_output=True, text=True, check=True, timeout=20
             )
         except FileNotFoundError:
-            raise publish_release.ReleaseError("Opening a pull request needs GitHub's `gh` program.") from None
+            raise publish_release.ReleaseError("Viewing a pull request requires the GitHub CLI (`gh`).") from None
         except subprocess.TimeoutExpired:
-            raise publish_release.ReleaseError("GitHub didn't answer in time.") from None
+            raise publish_release.ReleaseError("Timed out waiting for GitHub.") from None
         except subprocess.CalledProcessError as error:
-            raise publish_release.ReleaseError(f"GitHub refused: {error.stderr.strip()}") from None
+            raise publish_release.ReleaseError(f"GitHub CLI failed: {error.stderr.strip()}") from None
         return json.loads(result.stdout)
 
     def pull_request(self, number: int) -> Mapping[str, Any]:
@@ -286,12 +288,12 @@ class Reviewer:
         ]
         groups = [
             {
-                "label": "This computer",
+                "label": "Local",
                 "options": [{"ref": review_data.WORKTREE, "label": "Working folder", "detail": "Includes uncommitted files"}],
             },
             {"label": "Pull requests", "options": pull_options},
             {"label": "Branches", "options": branches("refs/heads")},
-            {"label": "Branches on GitHub", "options": branches("refs/remotes")},
+            {"label": "Remote branches", "options": branches("refs/remotes")},
             {"label": "Tags", "options": branches("refs/tags")},
             {"label": "Recent commits", "options": commits},
         ]
@@ -371,9 +373,9 @@ class Reviewer:
         try:
             data = path.read_bytes() if path else web_reader.read_blob(self.root, blob)
         except (RuntimeError, OSError):
-            raise RequestError(http.HTTPStatus.NOT_FOUND, "There is no such picture.") from None
+            raise RequestError(http.HTTPStatus.NOT_FOUND, "Image not found.") from None
         if not data.startswith(PNG_SIGNATURE):
-            raise RequestError(http.HTTPStatus.NOT_FOUND, "That isn't a picture.")
+            raise RequestError(http.HTTPStatus.NOT_FOUND, "Not a valid PNG image.")
         return data
 
     def size(self, blob: str, kind: web_reader.ImageKind) -> review_data.Size:
@@ -401,7 +403,7 @@ class Reviewer:
         try:
             return publish_release.run(self.root, "git", "rev-parse", "--verify", f"{prefix}^{{blob}}").decode().strip()
         except publish_release.ReleaseError:
-            raise RequestError(http.HTTPStatus.NOT_FOUND, "There is no such picture.") from None
+            raise RequestError(http.HTTPStatus.NOT_FOUND, "Image not found.") from None
 
     def image(self, blob: str, kind: web_reader.ImageKind) -> pathlib.Path:
         """Return the web copy of a picture, making it if this is the first time."""
@@ -458,7 +460,7 @@ class Reviewer:
         with self.lock:
             engine = self.engines.get(key)
         if engine is None:
-            raise RequestError(http.HTTPStatus.NOT_FOUND, "This version of the page is gone. Reload it.")
+            raise RequestError(http.HTTPStatus.NOT_FOUND, "This build of the review app is no longer available. Reload the page.")
         if rest == review_app.ENGINE_NAME and (error := engine.result().engine_error):  # Waits for the compiler.
             raise RequestError(http.HTTPStatus.SERVICE_UNAVAILABLE, error)
         return inside(self.apps / key, rest)
@@ -481,8 +483,8 @@ class Reviewer:
             (sys.executable, "-c", FIND_FONTS, str(lettering)), capture_output=True, text=True, check=False
         )
         if result.returncode:
-            reason = (result.stderr.strip().splitlines() or ["It failed."])[-1]
-            raise RequestError(http.HTTPStatus.SERVICE_UNAVAILABLE, f"letter_page.py can't look for fonts. {reason}")
+            reason = (result.stderr.strip().splitlines() or ["command failed"])[-1]
+            raise RequestError(http.HTTPStatus.SERVICE_UNAVAILABLE, f"Could not resolve fonts via letter_page.py: {reason}")
         return {font["role"]: font for font in json.loads(result.stdout)}
 
     @functools.cached_property
@@ -592,16 +594,16 @@ def check_layout(text: str, old_text: str) -> None:
     except (ValueError, RecursionError):
         raise refuse("The layout isn't valid JSON.") from None
     if not isinstance(layout, dict) or not isinstance(layout.get("items"), list):
-        raise refuse("The layout has no list of items.")
+        raise refuse("Layout is missing an `items` list.")
     if any(layout.get(field) != old.get(field) for field in KEPT_FIELDS):
-        raise refuse("The page can't change which art or script a layout uses.")
+        raise refuse("Cannot modify `art` or `script` from the review editor.")
 
 
 def inside(folder: pathlib.Path, name: str) -> pathlib.Path:
     """Return a file in a folder. Refuse a path that leads out of it."""
     path = (folder / name).resolve()
     if not path.is_relative_to(folder.resolve()) or not path.is_file():
-        raise RequestError(http.HTTPStatus.NOT_FOUND, "There is nothing here.")
+        raise RequestError(http.HTTPStatus.NOT_FOUND, "Not found.")
     return path
 
 
@@ -675,7 +677,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
     def get(self, path: str, query: str) -> Response:
         reviewer = self.server.reviewer
         if self.headers.get("Sec-Fetch-Site") == "cross-site" and self.headers.get("Sec-Fetch-Mode") != "navigate":
-            raise RequestError(http.HTTPStatus.FORBIDDEN, "Other sites can't use this.")
+            raise RequestError(http.HTTPStatus.FORBIDDEN, "Cross-site requests are not allowed.")
         folder, _, name = path.rpartition("/")
         match folder, name:
             case "", "":
@@ -717,7 +719,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
             file = reviewer.app_file(path.removeprefix("review-app/"))
             kind = "application/wasm" if file.suffix == ".wasm" else mimetypes.guess_type(file.name)[0]
             return Response(kind or "application/octet-stream", file.read_bytes(), {"Cache-Control": FOREVER})
-        raise RequestError(http.HTTPStatus.NOT_FOUND, "There is nothing here.")
+        raise RequestError(http.HTTPStatus.NOT_FOUND, "Not found.")
 
     def choice(self, query: str) -> Choice:
         return Choice.from_query(query, self.server.choice)
@@ -726,23 +728,23 @@ class Handler(http.server.BaseHTTPRequestHandler):
         # Browsers always say which site a POST comes from, so a request that doesn't say is refused too.
         own = f"http://{self.headers['Host']}"
         if self.headers.get("Origin") != own or self.headers.get("Sec-Fetch-Site", "same-origin") != "same-origin":
-            raise RequestError(http.HTTPStatus.FORBIDDEN, "Changes can only come from the page itself.")
+            raise RequestError(http.HTTPStatus.FORBIDDEN, "Save requests must originate from the review page.")
         if self.headers.get_content_type() != "application/json":
             raise RequestError(http.HTTPStatus.UNSUPPORTED_MEDIA_TYPE, "Changes must be sent as JSON.")
         length = self.headers.get("Content-Length", "")
         if not length.isdecimal() or int(length) > LONGEST_REQUEST:
-            raise RequestError(http.HTTPStatus.REQUEST_ENTITY_TOO_LARGE, "That request has no length, or is too long.")
+            raise RequestError(http.HTTPStatus.REQUEST_ENTITY_TOO_LARGE, "Missing or oversized Content-Length header.")
         if path != "save":
-            raise RequestError(http.HTTPStatus.NOT_FOUND, "There is nothing here.")
+            raise RequestError(http.HTTPStatus.NOT_FOUND, "Not found.")
         try:
             request = json.loads(self.rfile.read(int(length)))
         except (ValueError, RecursionError):
-            raise RequestError(http.HTTPStatus.BAD_REQUEST, "That isn't JSON.") from None
+            raise RequestError(http.HTTPStatus.BAD_REQUEST, "Invalid JSON body.") from None
         match request:
             case {"path": str(name), "base": str(base), "text": str(text)}:
                 render = request.get("render") is True
                 return as_json(dataclasses.asdict(self.server.reviewer.save(name, base, text, render)))
-        raise RequestError(http.HTTPStatus.BAD_REQUEST, "That request is incomplete.")
+        raise RequestError(http.HTTPStatus.BAD_REQUEST, "Incomplete save request.")
 
     def log_message(self, format: str, *args: object) -> None:
         """Keep the terminal quiet. The page shows every error."""

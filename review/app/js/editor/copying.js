@@ -77,7 +77,7 @@ export function split(session, id, text, cursor = 0) {
   while (place > 0 && place < text.length && !/\s/.test(text[place - 1]) && !/\s/.test(text[place])) place--;
   if (!text.slice(0, place).trim() || !text.slice(place).trim()) place = middleOf(text);
   const parts = halves(text, place, raw.voice);
-  if (parts.some(part => !part.trim())) return "One word can't be split.";
+  if (parts.some(part => !part.trim())) return "Cannot split a single word.";
   const atLineEnd = /\n\s*$/.test(text.slice(0, place)) || /^\s*\n/.test(text.slice(place));
 
   const wide = measured(session, changed(raw, {bubble: undefined})).size[0];

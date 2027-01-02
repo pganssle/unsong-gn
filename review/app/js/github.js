@@ -52,8 +52,8 @@ async function get(url, again = false, missing = "Comment or pull request not fo
   if (old) return old;
   if (response.status === 403 || response.status === 429) {
     const reset = Number(response.headers.get("x-ratelimit-reset"));
-    const when = reset ? ` It starts again at ${new Date(reset * 1000).toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" })}.` : "";
-    throw new GitHubError(`GitHub's rate limit was reached.${when} You can still paste a comment's text here.`);
+    const when = reset ? ` Resets at ${new Date(reset * 1000).toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" })}.` : "";
+    throw new GitHubError(`GitHub API rate limit reached.${when} You can still paste a comment's text here.`);
   }
   if (response.status === 404) throw new GitHubError(missing);
   throw new GitHubError(`GitHub returned an error (${response.status}).`);
@@ -130,7 +130,7 @@ export async function listCommits(data) {
 
 /** The chapters' files in a commit: their hashes by path. @param {string} repository @param {string} commit @returns {Promise<Map<string, string>>} */
 export async function readTree(repository, commit) {
-  const response = await get(`${API}/repos/${repository}/git/trees/${commit}:chapters?recursive=1`, false, "GitHub doesn't have that version any more.");
+  const response = await get(`${API}/repos/${repository}/git/trees/${commit}:chapters?recursive=1`, false, "That commit is no longer available on GitHub.");
   /** @type {{tree: {path: string, type: string, sha: string}[], truncated: boolean}} */
   const { tree, truncated } = await response.json();
   if (truncated) throw new GitHubError("That version has too many files to compare.");
@@ -139,7 +139,7 @@ export async function readTree(repository, commit) {
 
 /** A picture that isn't on the branch any more. @param {string} repository @param {string} blob @returns {Promise<string>} a URL for this page only */
 export async function readBlob(repository, blob) {
-  if (!/^[0-9a-f]{7,64}$/.test(blob)) throw new GitHubError("The review refers to an invalid image.");
+  if (!/^[0-9a-f]{7,64}$/.test(blob)) throw new GitHubError("Invalid image blob hash in review.");
   let response;
   try {
     response = await fetch(`${API}/repos/${repository}/git/blobs/${blob}`, { headers: { Accept: "application/vnd.github.raw+json" } });

@@ -154,7 +154,7 @@ export class Store {
     try {
       this.stored = localStorage.getItem(this.key);
     } catch {
-      this.saving = { state: "failed", reason: "This browser is blocking storage for the site." };
+      this.saving = { state: "failed", reason: "Browser storage is blocked for this site." };
       return null;
     }
     if (!this.stored) return null;
@@ -312,7 +312,7 @@ export class Store {
       const full = error instanceof DOMException && error.name === "QuotaExceededError";
       this.setSaving({
         state: "failed",
-        reason: full ? "Browser storage for this site is full." : "This browser is blocking storage for the site.",
+        reason: full ? "Browser storage for this site is full." : "Browser storage is blocked for this site.",
       });
     }
   }

@@ -29,17 +29,16 @@ jobs:
             scripts
             site
             review
-      # Caches can't be changed once saved, so a run that made something new
-      # saves its own, and each run starts from the newest. Change "v1" after
-      # changing how the images are made in scripts/web_reader.py.
+      # GitHub Actions caches are immutable, so runs that generate new images
+      # save a fresh entry and subsequent runs restore the latest one. Bump "v1"
+      # after changing image generation in scripts/web_reader.py.
       - uses: actions/cache/restore@v6
         id: images
         with:
           path: _site/read/images
           key: web-pages-v1-${{ github.run_id }}
           restore-keys: web-pages-v1-
-      # The review tool's compiled engine, named after its source code, and
-      # what cargo needs to compile another version of it quickly.
+      # Compiled review engine (keyed by source hash) and Cargo build artifacts.
       - uses: actions/cache/restore@v6
         id: engine
         with:

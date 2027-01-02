@@ -231,7 +231,7 @@ def test_unrelated_history(repo: pathlib.Path) -> None:
     git(repo, "checkout", "-q", "--orphan", "other")
     redraw(repo)
     commit(repo)
-    with pytest.raises(publish_release.ReleaseError, match="no commit in common"):
+    with pytest.raises(publish_release.ReleaseError, match="No common ancestor"):
         review_data.merge_base(repo, "main", "other")
 
 
@@ -324,7 +324,7 @@ def test_only_builds_what_changed(
 def test_app_works_without_an_engine(sources: pathlib.Path, cargo: pathlib.Path) -> None:
     write(sources, "review/engine/src/lib.rs", "broken")
     app = build(sources)
-    assert app.engine_error == "The engine didn't compile. error[E1]: <no>"
+    assert app.engine_error == "Failed to compile the review engine: error[E1]: <no>"
     folder = sources.parent / "apps" / app.key
     assert (folder / "js/main.js").is_file() and not (folder / "engine.wasm").exists()
     assert build(sources) == app

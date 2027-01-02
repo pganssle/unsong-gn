@@ -284,4 +284,4 @@ def test_list_finds_the_repository(root: pathlib.Path, capsys: pytest.CaptureFix
     assert "--repository" in capsys.readouterr().err
     git(root, "remote", "add", "origin", "git@github.com:example/comic.git")
     assert review_file.main(command, github()) == 0
-    assert "no reviews" in capsys.readouterr().out
+    assert "No review tool comments found" in capsys.readouterr().out
