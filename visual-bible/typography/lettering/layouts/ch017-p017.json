@@ -32,40 +32,160 @@
   ],
   "keep_clear": [
     [
-      415,
-      510,
-      760,
-      865
+      502,
+      352,
+      722,
+      548
     ],
     [
-      1135,
-      455,
-      1655,
-      875
+      752,
+      472,
+      838,
+      642
     ],
     [
-      420,
-      1220,
-      735,
-      1580
+      425,
+      545,
+      818,
+      895
     ],
     [
-      1160,
-      1158,
-      1655,
-      1580
+      1125,
+      110,
+      1295,
+      200
     ],
     [
-      415,
-      2040,
-      760,
-      2385
+      1080,
+      200,
+      1295,
+      335
     ],
     [
-      1145,
-      1970,
-      1650,
-      2390
+      1055,
+      335,
+      1295,
+      868
+    ],
+    [
+      1285,
+      110,
+      1518,
+      330
+    ],
+    [
+      1510,
+      110,
+      1858,
+      895
+    ],
+    [
+      1080,
+      325,
+      1685,
+      895
+    ],
+    [
+      488,
+      1136,
+      718,
+      1348
+    ],
+    [
+      732,
+      1282,
+      850,
+      1462
+    ],
+    [
+      375,
+      1345,
+      815,
+      1605
+    ],
+    [
+      1110,
+      932,
+      1295,
+      1068
+    ],
+    [
+      1065,
+      1068,
+      1295,
+      1605
+    ],
+    [
+      1280,
+      972,
+      1538,
+      1212
+    ],
+    [
+      1505,
+      932,
+      1858,
+      1605
+    ],
+    [
+      1165,
+      1210,
+      1688,
+      1605
+    ],
+    [
+      462,
+      1852,
+      718,
+      2060
+    ],
+    [
+      715,
+      1995,
+      992,
+      2145
+    ],
+    [
+      370,
+      2055,
+      755,
+      2415
+    ],
+    [
+      1042,
+      1845,
+      1300,
+      2095
+    ],
+    [
+      1075,
+      1644,
+      1312,
+      2105
+    ],
+    [
+      1065,
+      2105,
+      1312,
+      2350
+    ],
+    [
+      1290,
+      1692,
+      1534,
+      1920
+    ],
+    [
+      1538,
+      1644,
+      1860,
+      2370
+    ],
+    [
+      1175,
+      1915,
+      1695,
+      2415
     ],
     [
       585,
@@ -90,8 +210,8 @@
     {
       "voice": "speech",
       "at": [
-        520,
-        325
+        285,
+        215
       ],
       "from": [
         1,
@@ -103,17 +223,21 @@
         2
       ],
       "tail": [
-        575,
-        486
+        478,
+        350
       ],
-      "bend": 0.16,
+      "tail_from": [
+        380,
+        265
+      ],
+      "bend": 0.15,
       "tail_width": 26
     },
     {
       "voice": "uriel",
       "at": [
-        1410,
-        250
+        765,
+        228
       ],
       "from": [
         1,
@@ -128,18 +252,24 @@
       ],
       "size": 34,
       "lead": 40,
+      "tracking": 0.0,
+      "margin": 0.75,
       "tail": [
-        1380,
-        426
+        1102,
+        165
+      ],
+      "tail_from": [
+        1060,
+        165
       ],
       "bend": 0,
-      "tail_width": 24
+      "tail_width": 22
     },
     {
       "voice": "speech",
       "at": [
-        525,
-        1055
+        315,
+        1045
       ],
       "from": [
         2,
@@ -151,17 +281,21 @@
         1
       ],
       "tail": [
-        575,
-        1196
+        464,
+        1148
       ],
-      "bend": 0.16,
+      "tail_from": [
+        395,
+        1094
+      ],
+      "bend": 0.14,
       "tail_width": 26
     },
     {
       "voice": "uriel",
       "at": [
-        1425,
-        1030
+        845,
+        1032
       ],
       "from": [
         2,
@@ -177,8 +311,12 @@
       "lead": 40,
       "margin": 0.8,
       "tail": [
-        1380,
-        1136
+        1085,
+        1012
+      ],
+      "tail_from": [
+        1038,
+        1012
       ],
       "bend": 0,
       "tail_width": 24
@@ -186,53 +324,77 @@
     {
       "voice": "speech",
       "at": [
-        510,
-        1825
+        274,
+        1749
       ],
-      "from": [
-        3,
-        "dialogue",
-        0
+      "lines": [
+        "YOU WON",
+        "AGAINST THAMIEL!",
+        "THAT WAS",
+        "A MIRACLE!"
       ],
-      "breaks": [
-        4,
-        4,
-        5,
-        4
+      "stands_for": "You won against Thamiel! That was a miracle! Don’t you think that God was involved in that?",
+      "join": "p17-p3-sohu"
+    },
+    {
+      "voice": "speech",
+      "at": [
+        274,
+        1910
       ],
+      "lines": [
+        "DON’T YOU",
+        "THINK THAT GOD",
+        "WAS INVOLVED",
+        "IN THAT?"
+      ],
+      "stands_for": "",
+      "join": "p17-p3-sohu",
       "tail": [
-        578,
-        2016
+        438,
+        1908
       ],
-      "bend": 0.16,
-      "tail_width": 28
+      "tail_from": [
+        408,
+        1910
+      ],
+      "bend": 0.12,
+      "tail_width": 24
     },
     {
       "voice": "uriel",
       "at": [
-        1410,
-        1786
+        740,
+        1749
       ],
-      "from": [
-        3,
-        "dialogue",
-        1
+      "lines": [
+        "Um. The Sephirot Were Involved.",
+        "Those Are Sort Of A Part Of God.",
+        "But They Were Not In",
+        "A Very Active Role."
       ],
-      "breaks": [
-        5,
-        8,
-        9,
-        5,
-        4
+      "stands_for": "UM. THE SEPHIROT WERE INVOLVED. THOSE ARE SORT OF A PART OF GOD. BUT THEY WERE NOT IN A VERY ACTIVE ROLE. THEY MOSTLY JUST SAT THERE AS I REWROTE THEM.",
+      "size": 31,
+      "lead": 36,
+      "tracking": 0.0,
+      "margin": 0.5
+    },
+    {
+      "voice": "uriel",
+      "at": [
+        880,
+        1922
       ],
-      "size": 34,
-      "lead": 40,
-      "tail": [
-        1388,
-        1944
+      "lines": [
+        "They Mostly Just",
+        "Sat There As",
+        "I Rewrote Them."
       ],
-      "bend": 0,
-      "tail_width": 26
+      "stands_for": "",
+      "size": 31,
+      "lead": 36,
+      "tracking": 0.0,
+      "margin": 0.5
     },
     {
       "voice": "speech",
