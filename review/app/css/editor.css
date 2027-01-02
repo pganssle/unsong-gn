@@ -138,6 +138,8 @@
 
 .ed-notes { display: flex; flex-direction: column; gap: 6px; }
 .ed-notes:empty { display: none; }
+/* After the controls of an item, they are always visible at the bottom of the panel. */
+:is(.ed-section, h3) ~ .ed-notes { position: sticky; bottom: 0; z-index: 1; max-height: 30vh; margin: 0 -12px -12px; padding: 8px 12px; overflow-y: auto; background: var(--ed-panel, Canvas); border-top: 1px solid var(--ed-line); }
 .ed-notes li { margin: 4px 0; padding-left: 9px; border-left: 3px solid var(--ed-dim); overflow-wrap: anywhere; }
 .ed-notes li.bad { border-color: var(--ed-bad); }
 .ed-notes li button, .ed-others { padding: 0; font: inherit; color: inherit; text-align: left; background: none; border: 0; cursor: pointer; }

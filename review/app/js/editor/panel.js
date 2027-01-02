@@ -217,7 +217,7 @@ export class Panel {
     const kind = {node: h("div", {class: "ed-row", "data-field": "voice"}, h("span", {class: "ed-label"}, "Kind"), h("div", {class: "ed-inputs"}, voices)), refresh: () => { voices.value = session.raw(id).voice; }};
     const parts = [
       h("div", {class: "ed-top"}, button({text: "‹ All items", title: "Back to all items", keys: "Esc", press: () => session.select([])}), this.itemActions()),
-      this.use(this.reverting()), this.use(this.copying()), this.use(kind), ...this.buildWords(id), this.notes,
+      this.use(this.reverting()), this.use(this.copying()), this.use(kind), ...this.buildWords(id),
     ];
     if (info?.unsupported.length) parts.push(h("p", {class: "ed-hint"}, `Not shown in this preview: ${info.unsupported.join(", ")}.`));
 
@@ -242,6 +242,8 @@ export class Panel {
       parts.push(node);
     }
     if (session.readOnly) for (const node of parts) for (const input of node.querySelectorAll("input, select, textarea, button")) if (!input.closest(".ed-top")) input.disabled = true;
+    // At the end, where they can come and go without moving the controls.
+    parts.push(this.notes);
     return parts;
   }
 
@@ -259,8 +261,12 @@ export class Panel {
   /** Discarding one's changes to the selection. @returns {Control} */
   reverting() {
     const {session} = this;
-    const node = h("div", {class: "ed-buttons"}, button({text: session.selected.length > 1 ? "Discard changes to these" : "Discard changes to this", title: "Go back to the lettering in the file", press: () => revert(session, session.selected)}));
-    return {node, refresh() { node.hidden = session.readOnly || !session.selected.some(id => originalOf(session, id)); }};
+    const discard = button({text: session.selected.length > 1 ? "Discard changes to these" : "Discard changes to this", title: "Go back to the lettering in the file", press: () => revert(session, session.selected)});
+    // It is there before the first change too. Otherwise it would push the other controls away from the pointer.
+    return {node: h("div", {class: "ed-buttons"}, discard), refresh() {
+      discard.parentElement.hidden = session.readOnly;
+      discard.disabled = !session.selected.some(id => originalOf(session, id));
+    }};
   }
 
   /** Copying and pasting, for those who don't know the keys. @returns {Control} */
@@ -399,12 +405,12 @@ export class Panel {
     if (count < 3) for (const node of /** @type {Iterable<any>} */ (spread.children)) { node.disabled = true; node.title += " (needs three or more)"; }
     if (session.several && count < 2) return [this.heading("Select several"), h("p", {}, "Select items on the page or in this list."), this.notes, this.use(this.items(), null, true)];
     const parts = [
-      this.heading(`${count} items`), h("div", {class: "ed-top"}, button({text: "‹ All items", title: "Back to all items", keys: "Esc", press: () => session.select([])}), this.itemActions()), this.use(this.reverting()), this.use(this.copying()), this.notes,
+      this.heading(`${count} items`), h("div", {class: "ed-top"}, button({text: "‹ All items", title: "Back to all items", keys: "Esc", press: () => session.select([])}), this.itemActions()), this.use(this.reverting()), this.use(this.copying()),
       h("h3", {}, "Join"), this.use({node: h("div", {class: "ed-buttons"}, joining, parting), refresh}), why,
       ...(session.several ? [this.use(this.items(), null, true)] : []), h("h3", {}, "Align"),
       row([["alignLeft", "Align left", () => align(session, "left")], ["alignCentre", "Align center", () => align(session, "centre")], ["alignRight", "Align right", () => align(session, "right")],
         ["alignTop", "Align top", () => align(session, "top")], ["alignMiddle", "Align middle", () => align(session, "middle")], ["alignBottom", "Align bottom", () => align(session, "bottom")]]),
-      spread, h("h3", {}, "Type"), ...["size", "lead", "tracking"].flatMap(name => this.sharedNumber(name)),
+      spread, h("h3", {}, "Type"), ...["size", "lead", "tracking"].flatMap(name => this.sharedNumber(name)), this.notes,
     ];
     if (session.readOnly) for (const node of parts) for (const input of /** @type {NodeListOf<any>} */ (node.querySelectorAll("input, button"))) input.disabled = !input.closest(".ed-top");
     return parts;
