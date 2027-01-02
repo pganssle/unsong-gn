@@ -2296,6 +2296,99 @@
           }
         }
       ]
+    },
+    {
+      "tag": "2027.01.02",
+      "date": "2027-01-02T06:35:40+00:00",
+      "title": "2027.01.02: Issue 16",
+      "notes": "Add Chapter 16 (O Where Shall I Hide My Face?, 15 pages) and update Book 1 volume.",
+      "artifacts": [
+        {
+          "id": "ch016",
+          "kind": "chapter",
+          "version": 0,
+          "title": "Issue 16: Chapter 15: O Where Shall I Hide My Face?",
+          "fingerprint": "58489df65f2e08140e7e66c571f55b7d33fd161ffc8702240bfe841a14da82bf",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-ch016-v0.pdf",
+              "size": 8341273,
+              "sha256": "64b2a1d821aad6fa852dd19ed713fd586ccbd24fc0d47851ac727accfa31b187"
+            },
+            {
+              "name": "unsong-ch016-v0.cbz",
+              "size": 13300189,
+              "sha256": "71637ddef9d104a9c6908984794d45e6d764f16aedf70f0413277663a63e62db"
+            },
+            {
+              "name": "unsong-ch016-v0.epub",
+              "size": 12127316,
+              "sha256": "e39625dea9e8e311f0e8a27a3895b9f47c317f235c13ff278fce2253411ef43a"
+            }
+          ],
+          "pages": {
+            "page-001.png": "53c6268cf920623dfe2f4f0ea1f155059680af20bd7377cac06a838f9199d15b",
+            "page-002.png": "3d18b4cbb4c9b3de7bc6e3d579272bfb79be32223542f68cf8d68f93e28b63ed",
+            "page-003.png": "06e87c345350fe799131b777681b374ca5c0cdb22e8ab6a7624fc83091b973de",
+            "page-004.png": "d264e10ce0917166d643770a70ad9f72203722d085f931476d74bac5b1076bc4",
+            "page-005.png": "8351dc2627514575992242e6fa0948516c145997e03a38bf3c8df705edd3f64e",
+            "page-006.png": "a26a55ebbba93eb165720632ee4dbacf67b764929dfb6a77a1a72f40a1dc898f",
+            "page-007.png": "2a4117760de47bb2706f8c684aa2757194f30a275c260b655ac60907c1321644",
+            "page-008.png": "075d8378ce50dae61f4d17492207e6dbab39728f1422840d99f9eb4151138ac4",
+            "page-009.png": "5d7f5c1392250318dc22b5ddeb636d248c643340df6c16cee78dfd7b67bf6312",
+            "page-010.png": "1ff738c0b293dcb2412129e6dd8bd037f2e6082a7d16dfcbd6e9b98830534e11",
+            "page-011.png": "d1597ebe558809d3c30487bcee7f50a0249935b7956f60a32fa334abfe02b24d",
+            "page-012.png": "4c993aae1b2a59f4fa180922c8c8ffac27405a2ec4c3aa94d492476a034a53b4",
+            "page-013.png": "de4c843d36702a50724baeea74c544bf9fb3da9a6731525af1501c596e363d4e",
+            "page-014.png": "de8db731c16925b31bcd3019a9f8aaad286bb95c292dc9ddf7721ee3f6d45354",
+            "page-015.png": "80886bb14c5ac34552c00e49d2d859dfd60e900dbc5d7d99365e376c60057554"
+          }
+        },
+        {
+          "id": "book-1",
+          "kind": "book",
+          "version": 13,
+          "title": "Book I: Genesis",
+          "fingerprint": "a55228fa83682aa43206c53f533dd79f9fd34e340e63b08a8567ec3260ed8eee",
+          "draft": true,
+          "files": [
+            {
+              "name": "unsong-book-1-v13.pdf",
+              "size": 133060156,
+              "sha256": "c5c5854e22b5cb78cb595c6acd918235a3c97f7e3053cfdba8e1fce26a7fdf88"
+            },
+            {
+              "name": "unsong-book-1-v13.cbz",
+              "size": 211043692,
+              "sha256": "43837d057548ea26a72b42344f7b27973f38f22687cf107433745a07988b24c1"
+            },
+            {
+              "name": "unsong-book-1-v13.epub",
+              "size": 192615770,
+              "sha256": "a5bfd4b1cf7cc274824555eb0d93ddeaa054dd60457ae932038e3c4d9470f1c1"
+            }
+          ],
+          "contents": {
+            "ch001": 4,
+            "ch002": 1,
+            "ch003": 5,
+            "ch004": 1,
+            "ch005": 2,
+            "ch006": 7,
+            "ch007": 3,
+            "ch008": 2,
+            "ch009": 1,
+            "ch010": 1,
+            "ch011": 0,
+            "ch012": 0,
+            "ch013": 0,
+            "ch014": 0,
+            "ch015": 0,
+            "ch016": 0
+          }
+        }
+      ]
     }
   ]
 }
